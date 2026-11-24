@@ -1,0 +1,476 @@
+
+{% extends "layout.html" %}
+
+{% block body %}
+<div class="about-page-wrapper">
+
+    <!-- 1. Hero Section -->
+    <section class="about-hero-section">
+        <div class="about-hero-text">
+            <h1 class="about-main-title">
+                About <span class="curq-title-highlight">CURQ</span>
+            </h1>
+            <p class="about-main-subtitle">
+                An open-source business solution, built to help organisations manage, grow, and succeed with a flexible and reliable ERP platform.
+            </p>
+            <div class="about-hero-actions">
+                <a href="#solutions" class="about-btn-primary">
+                    Discover our solutions <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="#why-curq" class="about-btn-secondary">
+                    <i class="fa-solid fa-circle-play"></i> Why CURQ?
+                </a>
+            </div>
+        </div>
+
+        <div class="about-hero-visual">
+            <img src="{{ pathto('_static/images/about-hero-laptop.png', 1) }}"
+                 alt="CURQ business management platform displayed on a laptop"
+                 class="about-hero-image">
+        </div>
+    </section>
+
+    <!-- 2. Our Vision -->
+    <section class="about-vision-section" id="vision">
+        <div class="about-vision-visual">
+            <img src="{{ pathto('_static/images/about-vision-mountain.png', 1) }}"
+                 alt="A person looking towards a mountain sunrise"
+                 class="vision-image" loading="lazy">
+        </div>
+
+        <div class="about-vision-content">
+            <div class="about-section-eyebrow">
+                <span>OUR VISION</span>
+                <span class="eyebrow-accent-bar"></span>
+            </div>
+            <h2 class="about-section-heading">
+                Making Business Management Simpler
+            </h2>
+            <p class="about-vision-desc">
+                We believe business software should support your organisation, not complicate it.
+            </p>
+            <p class="about-vision-desc">
+                With CURQ, you can manage your accounting, keep your stock up to date, send quotations and invoices, and always have insight into the progress of your projects.
+            </p>
+            <p class="about-vision-desc">
+                Everything you need to run your business is brought together in one place, offering the flexibility of open-source technology without unnecessary complexity.
+            </p>
+        </div>
+    </section>
+
+    <!-- 3. The CURQ Experience -->
+    <section class="about-experience-section" id="experience">
+        <div class="about-experience-card">
+            <div class="about-section-eyebrow">
+                <span>THE CURQ EXPERIENCE</span>
+                <span class="eyebrow-accent-bar"></span>
+            </div>
+            <h2 class="about-section-heading">
+                CURQ Gives You the Freedom to Do Business Again
+            </h2>
+
+            <div class="about-experience-grid">
+                <div class="about-experience-text">
+                    <p>
+                        CURQ is designed to simplify the way you work. Manage your administration, website, webshop and business processes from one integrated platform.
+                    </p>
+                    <p>
+                        Whether you are handling customer relationships, managing financial records or coordinating projects, CURQ helps you keep everything organised and accessible.
+                    </p>
+                    <p>
+                        With its open-source foundation, CURQ gives you the freedom to choose, adapt and grow without being tied to a single software ecosystem.
+                    </p>
+                </div>
+
+                <div class="about-experience-badges">
+                    <div class="exp-badge">
+                        <i class="fa-solid fa-cube"></i>
+                        <span>Unified Platform</span>
+                    </div>
+                    <div class="exp-badge">
+                        <i class="fa-solid fa-unlock-keyhole"></i>
+                        <span>Open & Vendor-Free</span>
+                    </div>
+                    <div class="exp-badge">
+                        <i class="fa-solid fa-arrow-trend-up"></i>
+                        <span>Scalable Growth</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Who We Support -->
+    <section class="about-support-section" id="who-we-support">
+        <div class="about-section-header">
+            <div class="about-section-eyebrow">
+                <span>WHO WE SUPPORT</span>
+                <span class="eyebrow-accent-bar"></span>
+            </div>
+            <h2 class="about-section-heading">
+                CURQ Grows With Your Company
+            </h2>
+            <p class="about-section-intro">
+                CURQ is designed for organisations of different sizes and across various industries. Its flexible functionality supports both independent professionals and growing businesses.
+            </p>
+        </div>
+
+        <div class="about-industries-grid">
+            <article class="industry-card">
+                <div class="industry-card-icon">
+                    <i class="fa-solid fa-store"></i>
+                </div>
+                <h3 class="industry-card-title">Retail</h3>
+                <p class="industry-card-desc">
+                    Manage purchasing, sales and stock activities while maintaining a clear overview of your retail operations.
+                </p>
+            </article>
+
+            <article class="industry-card">
+                <div class="industry-card-icon">
+                    <i class="fa-solid fa-briefcase"></i>
+                </div>
+                <h3 class="industry-card-title">Business Services</h3>
+                <p class="industry-card-desc">
+                    Track working hours, manage customer relationships and organise projects. Easily handle service activities and invoicing.
+                </p>
+            </article>
+
+            <article class="industry-card">
+                <div class="industry-card-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+                <h3 class="industry-card-title">E-commerce</h3>
+                <p class="industry-card-desc">
+                    Build and manage your website and webshop while connecting online sales with your inventory and business operations.
+                </p>
+            </article>
+
+            <article class="industry-card">
+                <div class="industry-card-icon">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <h3 class="industry-card-title">Associations</h3>
+                <p class="industry-card-desc">
+                    Keep track of members, declarations and projects while managing your organisation's activities in one place.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 5. Our Solutions -->
+    <section class="about-solutions-section" id="solutions">
+        <div class="about-section-header">
+            <div class="about-section-eyebrow">
+                <span>OUR SOLUTIONS</span>
+                <span class="eyebrow-accent-bar"></span>
+            </div>
+            <h2 class="about-section-heading">
+                Complete Solutions for Every Stage of Your Business
+            </h2>
+        </div>
+
+        <div class="about-solutions-grid">
+            <article class="solution-card">
+                <div class="solution-card-icon">
+                    <i class="fa-solid fa-layer-group"></i>
+                </div>
+                <h3 class="solution-card-title">
+                    CURQ SaaS – Your All-in-One Business Platform
+                </h3>
+                <p class="solution-card-desc">
+                    A standardized and complete business package that brings essential business functionalities together in one integrated platform. Get started with the tools you need to manage your business.
+                </p>
+            </article>
+
+            <article class="solution-card">
+                <div class="solution-card-icon">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <h3 class="solution-card-title">Custom Implementations</h3>
+                <p class="solution-card-desc">
+                    For larger organisations, we offer specialised implementations tailored to specific business processes and requirements, supported by advanced tools for dashboards, data analysis and digital security.
+                </p>
+            </article>
+
+            <article class="solution-card">
+                <div class="solution-card-icon">
+                    <i class="fa-solid fa-puzzle-piece"></i>
+                </div>
+                <h3 class="solution-card-title">Additional Services</h3>
+                <p class="solution-card-desc">
+                    Extend your business environment with complementary services such as Matomo for web analytics, Nextcloud for secure file exchange, email, VoIP and domain registration.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 6. Key Principles -->
+    <section class="about-highlights-banner">
+        <div class="highlight-item">
+            <div class="highlight-icon">
+                <i class="fa-brands fa-github"></i>
+            </div>
+            <div class="highlight-info">
+                <h3 class="highlight-title">Built on Open-Source</h3>
+                <p class="highlight-desc">
+                    Powered by Odoo Community and enriched with carefully selected modules from the OCA.
+                </p>
+            </div>
+        </div>
+
+        <div class="highlight-item">
+            <div class="highlight-icon">
+                <i class="fa-solid fa-cubes-stacked"></i>
+            </div>
+            <div class="highlight-info">
+                <h3 class="highlight-title">Flexible & Scalable</h3>
+                <p class="highlight-desc">
+                    Start with a complete business solution and easily extend its capabilities as your business grows.
+                </p>
+            </div>
+        </div>
+
+        <div class="highlight-item">
+            <div class="highlight-icon">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <div class="highlight-info">
+                <h3 class="highlight-title">Reliable & Secure</h3>
+                <p class="highlight-desc">
+                    A stable and professional foundation with secure hosting and technical support for your daily operations.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Accounting & Financial Management -->
+    <section class="about-finance-section" id="accounting-finance">
+        <div class="about-section-header">
+            <div class="about-section-eyebrow">
+                <span>ACCOUNTING & FINANCIAL MANAGEMENT</span>
+                <span class="eyebrow-accent-bar"></span>
+            </div>
+            <h2 class="about-section-heading">
+                Easy Accounting According to RGS Standards
+            </h2>
+            <p class="about-section-intro">
+                CURQ supports accounting according to the Reference General Ledger Schema (RGS), providing a standardised and consistent structure for financial administration. RGS helps improve the exchange of financial data between accounting software, organisations and financial service providers.
+            </p>
+        </div>
+
+        <div class="rgs-benefits-grid">
+            <div class="rgs-box">
+                <div class="rgs-box-header">
+                    <div class="rgs-icon"><i class="fa-solid fa-table-list"></i></div>
+                    <h4 class="rgs-box-title">Standardisation</h4>
+                </div>
+                <p class="rgs-box-desc">
+                    Consistent classification of general ledger accounts makes financial information easier to compare and analyse.
+                </p>
+            </div>
+
+            <div class="rgs-box">
+                <div class="rgs-box-header">
+                    <div class="rgs-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <h4 class="rgs-box-title">Efficiency</h4>
+                </div>
+                <p class="rgs-box-desc">
+                    Simplified accounting processes help reduce manual work and improve financial administration.
+                </p>
+            </div>
+
+            <div class="rgs-box">
+                <div class="rgs-box-header">
+                    <div class="rgs-icon"><i class="fa-solid fa-network-wired"></i></div>
+                    <h4 class="rgs-box-title">Compatibility</h4>
+                </div>
+                <p class="rgs-box-desc">
+                    A unified financial language facilitates the exchange of information between different accounting systems.
+                </p>
+            </div>
+        </div>
+
+        <div class="financial-features-container">
+            <div class="financial-features-heading-row">
+                <h3 class="financial-features-subtitle">Stay in Control of Your Finances</h3>
+            </div>
+
+            <div class="financial-features-grid">
+                <div class="fin-card">
+                    <div class="fin-card-icon"><i class="fa-solid fa-building-columns"></i></div>
+                    <h4 class="fin-card-title">Automatically Synchronised Bank Feeds</h4>
+                    <p class="fin-card-desc">
+                        Connect your bank account and import bank statements directly into your financial administration, reducing manual data entry.
+                    </p>
+                </div>
+
+                <div class="fin-card">
+                    <div class="fin-card-icon"><i class="fa-solid fa-book-bookmark"></i></div>
+                    <h4 class="fin-card-title">Financial Journals at a Glance</h4>
+                    <p class="fin-card-desc">
+                        Access your financial journals and statements easily, giving you a clear overview of your company's financial position.
+                    </p>
+                </div>
+
+                <div class="fin-card">
+                    <div class="fin-card-icon"><i class="fa-solid fa-credit-card"></i></div>
+                    <h4 class="fin-card-title">Simple Invoicing with Online Payments</h4>
+                    <p class="fin-card-desc">
+                        CURQ integrates with Mollie to support online payment methods such as iDEAL, credit cards and Klarna, making it easier for customers to settle their invoices.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Technology Partners -->
+    <section class="about-partners-section">
+        <div class="about-section-header">
+            <div class="about-section-eyebrow">
+                <span>OUR TECHNOLOGY PARTNERS</span>
+                <span class="eyebrow-accent-bar"></span>
+            </div>
+            <h2 class="about-section-heading">
+                Trusted Partners for a Complete Solution
+            </h2>
+        </div>
+
+        <div class="about-partners-grid">
+            <article class="partner-card">
+                <div class="partner-image-wrapper">
+                    <img src="{{ pathto('_static/images/about-smoose-datacenter.png', 1) }}"
+                         alt="Data centre infrastructure representing Smoose hosting"
+                         class="partner-image" loading="lazy">
+                </div>
+
+                <div class="partner-card-body">
+                    <span class="partner-category">Hosting</span>
+                    <h3 class="partner-title">Reliable Hosting by Smoose</h3>
+                    <p class="partner-desc">
+                        Through our partnership with Smoose, we offer professional hosting solutions supported by advanced infrastructure, reliable performance and technical support.
+                    </p>
+                </div>
+            </article>
+
+            <article class="partner-card">
+                <div class="partner-image-wrapper">
+                    <img src="{{ pathto('_static/images/about-quividet-security.png', 1) }}"
+                         alt="Digital security illustration representing Quividet"
+                         class="partner-image" loading="lazy">
+                </div>
+
+                <div class="partner-card-body">
+                    <span class="partner-category">Security</span>
+                    <h3 class="partner-title">Security by Quividet</h3>
+                    <p class="partner-desc">
+                        Together with Quividet, we provide security solutions designed to protect business infrastructure and data against digital threats, helping organisations operate with confidence.
+                    </p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- 10. Why Choose CURQ? -->
+    <section class="about-why-curq-section" id="why-curq">
+        <div class="why-curq-intro">
+            <h2 class="why-curq-title">Why Choose CURQ?</h2>
+            <p class="why-curq-subtitle-lead">
+                A Complete Business Solution Built Around Your Needs
+            </p>
+            <p class="why-curq-desc">
+                Choosing CURQ means choosing an integrated, flexible and open-source business solution backed by professional expertise.
+            </p>
+        </div>
+
+        <div class="why-curq-grid">
+            <div class="why-item">
+                <div class="why-item-icon">
+                    <i class="fa-solid fa-shapes"></i>
+                </div>
+                <div class="why-item-text">
+                    <h3 class="why-item-title">One Integrated Platform</h3>
+                    <p class="why-item-desc">
+                        Manage your essential business processes in one connected environment instead of relying on multiple disconnected applications.
+                    </p>
+                </div>
+            </div>
+
+            <div class="why-item">
+                <div class="why-item-icon">
+                    <i class="fa-solid fa-code-branch"></i>
+                </div>
+                <div class="why-item-text">
+                    <h3 class="why-item-title">Built on Open-Source Technology</h3>
+                    <p class="why-item-desc">
+                        Benefit from the flexibility and transparency of Odoo Community, enriched with carefully selected OCA modules and additional functionalities.
+                    </p>
+                </div>
+            </div>
+
+            <div class="why-item">
+                <div class="why-item-icon">
+                    <i class="fa-solid fa-layer-group"></i>
+                </div>
+                <div class="why-item-text">
+                    <h3 class="why-item-title">Flexible and Scalable</h3>
+                    <p class="why-item-desc">
+                        Start with a complete business solution and extend its capabilities as your organisation grows.
+                    </p>
+                </div>
+            </div>
+
+            <div class="why-item">
+                <div class="why-item-icon">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+                <div class="why-item-text">
+                    <h3 class="why-item-title">Complete Business Support</h3>
+                    <p class="why-item-desc">
+                        From implementation and configuration to hosting, security and ongoing technical maintenance, CURQ brings together the expertise and services your business needs.
+                    </p>
+                </div>
+            </div>
+
+            <div class="why-item why-item-span">
+                <div class="why-item-icon">
+                    <i class="fa-solid fa-handshake"></i>
+                </div>
+                <div class="why-item-text">
+                    <h3 class="why-item-title">A Long-Term Technology Partner</h3>
+                    <p class="why-item-desc">
+                        We support your organisation beyond software implementation, helping you establish and maintain a reliable digital foundation for the future.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Onestein Card -->
+    <div class="support-onestein-footer-card">
+        <div class="onestein-card-brand">
+            <img src="{{ pathto('_static/images/onestein-logo.png', 1) }}"
+                 alt="Onestein" class="onestein-badge-logo" loading="lazy">
+        </div>
+
+        <div class="onestein-card-text">
+            <h3 class="onestein-card-title">
+                {{ _('CURQ is a proud product of Onestein') }}
+            </h3>
+            <p class="onestein-card-desc">
+                {{ _("Backed by Onestein's specialized open-source ERP consultants and engineers, we provide enterprise guidance, system configuration, hosting, and ongoing technical maintenance.") }}
+            </p>
+        </div>
+
+        <div class="onestein-card-action">
+            <a href="https://www.onestein.eu" target="_blank"
+               rel="noopener noreferrer" class="onestein-visit-btn">
+                {{ _('Visit onestein.eu') }} <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </div>
+    </div>
+
+</div>
+{% endblock %}
+
+{% block right_sidebar %}{% endblock %}

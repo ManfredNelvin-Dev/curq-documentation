@@ -12,6 +12,13 @@
             <span class="sidebar-search-placeholder">{{ _('Search for a content...') }}</span>
         </div>
 
+        <div class="menu-group single-item-group">
+            <a href="{{ pathto('docs/about-curq') }}"
+                class="menu-title single-page-link{% if pagename == 'docs/about-curq' or pagename == 'about-curq' %} active{% endif %}">
+                <span>{{ _('About CURQ') }}</span>
+            </a>
+        </div>
+
         <div class="sidebar-heading">
             {{ _('MODULES') }}
         </div>

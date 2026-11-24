@@ -15,6 +15,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/viewerjs/1.11.7/viewer.min.css">
     <link rel="stylesheet" href="{{ pathto('_static/css/style.css', 1) }}">
     <link rel="stylesheet" href="{{ pathto('_static/css/sidebar.css', 1) }}">
+    <link rel="stylesheet" href="{{ pathto('_static/css/about.css', 1) }}">
 
     <script>
         window.MathJax = {
@@ -72,6 +73,9 @@
                 <span class="separator">/</span>
                 <a href="javascript:void(0)" class="current-section">{{ title|striptags }}</a>
                 {% endif %}
+                {% elif pagename == 'docs/about-curq' or pagename == 'about-curq' %}
+                <span class="separator">/</span>
+                <a href="javascript:void(0)" class="current-section">{{ _('About CURQ') }}</a>
                 {% elif pagename == 'docs/faq' or pagename == 'faq' %}
                 <span class="separator">/</span>
                 <a href="javascript:void(0)" class="current-section">{{ _('FAQ') }}</a>
@@ -122,7 +126,7 @@
             </nav>
 
             <div
-                class="content-wrapper{% if pagename in ['docs/support', 'support', 'docs/whats-new', 'whats-new'] %} support-content-layout full-width-layout{% endif %}">
+                class="content-wrapper{% if pagename in ['docs/support', 'support', 'docs/whats-new', 'whats-new', 'docs/about-curq', 'about-curq'] %} support-content-layout full-width-layout{% endif %}">
                 <div class="sphinx-content">
                     {% block body %}{{ body|safe }}{% endblock %}
 
@@ -137,7 +141,7 @@
                 </div>
 
                 {% block right_sidebar %}
-                {% if pagename not in ['docs/support', 'support', 'docs/whats-new', 'whats-new'] %}
+                {% if pagename not in ['docs/support', 'support', 'docs/whats-new', 'whats-new', 'docs/about-curq', 'about-curq'] %}
                 {% set is_standalone = is_standalone_page if is_standalone_page is defined else
                 (pagename.lower().endswith('faq') or pagename.lower() == 'docs/faq' or pagename == 'faq') %}
                 {% if toc or not is_standalone %}
@@ -153,7 +157,7 @@
                     {% endif %}
                     {% endblock %}
 
-                    {% set is_standalone = ('faq' in pagename.lower() or
+                    {% set is_standalone = ('faq' in pagename.lower() or 'about-curq' in pagename.lower() or
                     'popular_articles' in pagename or 'landing_faq' in pagename) %}
                     {% if not is_standalone %}
                     <div class="right-sidebar-section">
@@ -163,7 +167,7 @@
                             {% for page in ns.current_mod.pages %}
                             {% if page.page_path != pagename %}
                             <li><a href="{{ pathto(page.page_path) }}?module={{ ns.current_mod.sidebar_key }}">{{
-                                    _(page.label) }}</a></li>
+                                    t(page.label) }}</a></li>
                             {% endif %}
                             {% endfor %}
                             {% else %}
@@ -171,9 +175,9 @@
                             {% if not ns.current_mod or mod.folder != ns.current_mod.folder %}
                             {% if mod.has_docs %}
                             <li><a href="{{ pathto(mod.pages[0].page_path) }}?module={{ mod.sidebar_key }}">{{
-                                    _(mod.display_name) }}</a></li>
+                                    t(mod.display_name) }}</a></li>
                             {% else %}
-                            <li><a href="{{ pathto('docs') }}?module={{ mod.sidebar_key }}">{{ _(mod.display_name)
+                            <li><a href="{{ pathto('docs') }}?module={{ mod.sidebar_key }}">{{ t(mod.display_name)
                                     }}</a></li>
                             {% endif %}
                             {% endif %}

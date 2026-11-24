@@ -181,6 +181,9 @@ function initSidebarMenu() {
     sidebarContent.addEventListener('click', (e) => {
         const title = e.target.closest('.menu-title');
         if (title && sidebarContent.contains(title)) {
+            if (title.tagName === 'A' || title.classList.contains('single-page-link')) {
+                return;
+            }
             const group = title.closest('.menu-group');
             const icon = title.querySelector('.toggle-icon');
             if (group) {

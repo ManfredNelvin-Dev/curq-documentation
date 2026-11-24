@@ -58,8 +58,12 @@
     align-items: center;
     justify-content: space-between;
     padding: 0 12px;
-    margin-bottom: 20px;
+    margin-bottom: 12px;
     cursor: pointer;
+}
+
+.single-item-group {
+    margin-bottom: 14px;
 }
 
 .sidebar-search-placeholder {
@@ -88,6 +92,17 @@
     border-radius: 6px;
     padding: 6px 10px;
     transition: background-color 0.15s ease;
+}
+
+.menu-title.single-page-link {
+    text-decoration: none;
+    color: var(--color-primary);
+}
+
+.menu-title.single-page-link.active {
+    background: #f8edb4;
+    color: var(--color-primary);
+    font-weight: 600;
 }
 
 .menu-title:hover {
