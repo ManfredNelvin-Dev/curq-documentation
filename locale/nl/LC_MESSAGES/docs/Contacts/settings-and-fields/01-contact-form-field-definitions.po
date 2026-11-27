@@ -1,0 +1,1215 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:1
+#: 22e87003d0a44f68bdda9486bb3d95b8
+msgid "Contact Form Field Definitions"
+msgstr "Velddefinities van het contactformulier"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:3
+#: 82868191e01442859fa318f566353aee
+msgid ""
+"This document provides a factual, scannable catalog of all fields, "
+"toggles, and options available on CURQ contact forms."
+msgstr ""
+"Dit document biedt een feitelijk en overzichtelijk overzicht van alle "
+"velden, schakelaars en opties die beschikbaar zijn op CURQ-"
+"contactformulieren."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:7
+#: b65d8c77b1a8447486f052222970e72d
+msgid "1. Header and Identity Fields"
+msgstr "1. Kop- en identiteitsvelden"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:9
+#: 2bf105a4a39a443c9a32ed32b33d3c67
+msgid ""
+"**Warning - Cross-System Impact (Contact Identity & Accounting):** "
+"Toggling **Contact Type** between Company and Individual, modifying "
+"**VAT**, or changing linked parent entities alters tax computation "
+"algorithms and address inheritance on active Sales Quotations, open "
+"Vendor Bills, and pending Delivery Orders. Always verify child address "
+"mappings after modifying master contact properties."
+msgstr ""
+"**Waarschuwing - Systeembrede impact (Contactidentiteit & Boekhouding):**"
+" Het wisselen van het **Contacttype** tussen Bedrijf en Persoon, het "
+"wijzigen van het **Btw-nummer** of het aanpassen van gekoppelde "
+"moederbedrijven verandert belastingberekeningsalgoritmen en adresovername"
+" op actieve verkoopoffertes, openstaande leveranciersfacturen en lopende "
+"uitgaande leveringen. Controleer na het wijzigen van stamgegevens altijd "
+"de koppelingen van onderliggende adressen."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:11
+#: 53a13607b3e94fdb9d9e01bba3dfabf6
+msgid "1.1 Header Smart Buttons (Stat Metrics)"
+msgstr "1.1 Slimme knoppen in de kop (statistieken)"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:13
+#: b0ff1cbfcf8d40298d4da1e9bd9b882b
+msgid ""
+"The top ribbon of the contact form provides quick-access smart buttons "
+"that aggregate commercial, operational, and financial interactions linked"
+" to this partner:"
+msgstr ""
+"De bovenste balk van het contactformulier bevat slimme knoppen voor "
+"snelle toegang die commerciële, operationele en financiële interacties "
+"van deze relatie bundelen:"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 8398b61d113341dcbbcfc7b4408735c6
+msgid "Smart Button"
+msgstr "Slimme knop"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 1fa28d1ed9c547d8b61fa5ed4be22987
+msgid "Metric Description"
+msgstr "Beschrijving van de statistiek"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 5a61616aef554fbe9ffd000993ccd79c
+msgid "**Meetings**"
+msgstr "**Afspraken**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: a32ce901760545cebe7ee86dd6532be8
+msgid ""
+"Displays the count of scheduled calendar meetings linked to this partner "
+"*(e.g., `0 Meetings`)*. Clicking opens the linked Calendar view."
+msgstr ""
+"Toont het aantal geplande agenda-afspraken gekoppeld aan deze relatie "
+"*(bijv. `0 Afspraken`)*. Klikken opent de gekoppelde agendaweergave."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 4a7507241b7f44d9a41327b90d03245e
+msgid "**Opportunities**"
+msgstr "**Kansen**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 88bb09c2b5db47b6a3b7f204f58fb660
+msgid ""
+"Shows active commercial CRM opportunities and pipeline leads associated "
+"with this partner *(e.g., `0 Opportunities`)*."
+msgstr ""
+"Toont actieve commerciële CRM-kansen en pipeline-leads die aan deze "
+"relatie zijn gekoppeld *(bijv. `0 Kansen`)*."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 303cb3d312584d3a8eb52c5aaa7c5d92
+msgid "**Sales**"
+msgstr "**Verkoop**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 9c7046d689024967ac6f842d89c6865b
+msgid ""
+"Tracks total commercial sales order value and active quotations *(e.g., "
+"`$ 0 Sales`)*."
+msgstr ""
+"Volgt de totale commerciële verkooporderwaarde en actieve offertes "
+"*(bijv. `€ 0 Verkoop`)*."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: c40c831f47b54586bc26e52822ebfc8d
+msgid "**Invoiced**"
+msgstr "**Gefactureerd**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 160aacf8b13f4e27a1897f8cb9811dc8
+msgid ""
+"Aggregates total customer billing and invoice amounts issued to this "
+"partner *(e.g., `0.00 Invoiced`)*."
+msgstr ""
+"Telt de totale uitgaande factuurbedragen op die aan deze relatie zijn "
+"gefactureerd *(bijv. `€ 0,00 Gefactureerd`)*."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 287f8cb5dd1849569801aa6de2f52fe8
+msgid "**Tasks**"
+msgstr "**Taken**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 019785511b3847a4abe9986ad974af8e
+msgid ""
+"Displays open project tasks assigned to or requested by this partner "
+"*(e.g., `0 Tasks`)*."
+msgstr ""
+"Toont openstaande projecttaken die aan deze relatie zijn toegewezen of "
+"door hen zijn aangevraagd *(bijv. `0 Taken`)*."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 5b9c3c314a944f4caffaacc4736a70f1
+msgid "**Purchases**"
+msgstr "**Inkoop**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 6d55596b1069441391e3fd18c30a38d3
+msgid ""
+"Tracks total purchase order volume issued to this partner as a supplier "
+"*(e.g., `0 Purchases`)*."
+msgstr ""
+"Volgt het totale volume aan inkooporders dat aan deze relatie als "
+"leverancier is verstrekt *(bijv. `0 Inkoop`)*."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: bbbaf84c127a413dba34cc3452bdaca9
+msgid "**On-time Rate**"
+msgstr "**Tijdigheidspercentage**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 43f444634d8d4039a1c91fc70a1c7607
+msgid ""
+"Supplier fulfillment reliability score measuring the percentage of "
+"shipments delivered on or before the scheduled date *(e.g., `0 % On-time "
+"Rate`)*."
+msgstr ""
+"Betrouwbaarheidsscore van de leverancier die het percentage leveringen "
+"meet dat op of vóór de geplande datum is afgeleverd *(bijv. `0 % "
+"Tijdigheidspercentage`)*."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 2aecf6ed157e41138ed10d9084293f71
+msgid "**More (▼)**"
+msgstr "**Meer (▼)**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 211d1c510294417d979a7b3333d66cee
+msgid ""
+"Contextual overflow dropdown providing access to additional module "
+"statistics *(e.g., Helpdesk Tickets, Subscriptions, Direct Debit "
+"Mandates)*."
+msgstr ""
+"Contextueel vervolgkeuzemenu met toegang tot statistieken van aanvullende"
+" modules *(bijv. Helpdesktickets, Abonnementen, Automatische "
+"incassomandaten)*."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:26
+#: c5c4c96f8acc4070baa19dd9408b408c
+msgid "1.2 Primary Identity & Address Fields"
+msgstr "1.2 Primaire identiteits- & adresvelden"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 5d42af9c1c1c4d50adb069bd881689b1 b4c6af48aada425a9a847e62b0aac4f9
+#: b5e26097cb1b4e159db5e35949dc8f21 b9072240cec3445daf2b6943ec449523
+#: d03fe14b3b114dd0be9a08a2419e000d d9392853352d420880dec2cc1c129ac4
+#: ea5aa937fc304673a43d564d0cb8e2d0 ea7101c1147e461e9f1e5cccf80276e0
+#: f08bff04cf9d46069c70115a9aed651c f944f14186514082b0136c54f209a794
+#: fd27c3e745c6443eb7ea37c2f3510ef1
+msgid "Field Name"
+msgstr "Veldnaam"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 0164431a4a22408488d8897f5dece1a7 1121fc8057a24c54badc50a5a9ef5463
+#: 3cfa613ae54e440bbea188cdd8deab2b 64f45be9cb48498eae31e5604d4a60d4
+#: 69d7d8588a254631a2bec6247dab3adb 6bcddb8ada9347499cef0fc3fcbb739f
+#: 955af46099814acc983ef2b6c2c0f63e a046d83c1be740859f40ca91673a35e7
+#: acb2b7d627e1457bb0cfd42d7ca91a57 c19653a9a9024af3b80751e985aa855b
+#: ceff16d169364f80bc3e542b663d5120 d8edb1276bb34a7787490f1719041d5f
+#: ea7d009f1c354ea09b0b3b48228aaff2 f36eed4b71cb4e11a4b32936834e172d
+msgid "Description"
+msgstr "Beschrijving"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: f0143acdaa6e42a9bc964f38ce4eae82
+msgid "**Contact Type (Radio)**"
+msgstr "**Contacttype (keuzerondje)**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: b6d0612f34584924ae612792da962dd1
+msgid ""
+"Selects whether the record represents an **Individual** *(private "
+"customer, employee, freelancer)* or a **Company** *(legal business "
+"entity, e.g., Acme Technologies)*. Modifies visible fields across the "
+"form."
+msgstr ""
+"Bepaalt of het record een **Persoon** *(particuliere klant, medewerker, "
+"freelancer)* of een **Bedrijf** *(rechtspersoon, bijv. Acme "
+"Technologies)* vertegenwoordigt. Past de zichtbare velden op het "
+"formulier aan."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 360fd6a441da4e44b27d799ee8117c38
+msgid "**Name**"
+msgstr "**Naam**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 93919075c6934aefaeae7af08e90e589
+msgid ""
+"The primary legal business name *(e.g., `Acme Technologies`)* or person's"
+" full name. Forms the primary record title and appears on all "
+"transactional documents."
+msgstr ""
+"De officiële bedrijfsnaam *(bijv. `Acme Technologies`)* of de volledige "
+"persoonsnaam. Vormt de hoofdtitel van het record en verschijnt op alle "
+"transactiedocumenten."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: c6bda8f52ced45ccb45e2df540e36f93
+msgid "**Avatar / Logo**"
+msgstr "**Avatar / Logo**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: b48216c21ac341e8b1fde1c28ee6f14d
+msgid ""
+"Image upload box *(camera icon)* on the upper-right corner for uploading "
+"an official company logo or individual portrait photo."
+msgstr ""
+"Afbeeldingsuploadveld *(camerapictogram)* in de rechterbovenhoek voor het"
+" uploaden van een bedrijfslogo of pasfoto."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 2f2a3957988243ce9e2e8edbf7b8143c
+msgid "**Company Name**"
+msgstr "**Bedrijfsnaam**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: f67279e32be840dc80cf2d3ff022903c
+msgid ""
+"*(Individual only)* The parent corporate entity this person is associated"
+" with. When selected, automatically links the person and copies the "
+"company's business address."
+msgstr ""
+"*(Alleen voor Persoon)* De bovenliggende bedrijfsentiteit waaraan deze "
+"persoon is gekoppeld. Bij selectie wordt de persoon automatisch gekoppeld"
+" en wordt het bedrijfsadres overgenomen."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 78afecc79a604dfe9cadb0a0bc35c9fa
+msgid "**Address**"
+msgstr "**Adres**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: faa0b4e704b64c72aefd1581150f2fbd
+msgid ""
+"Multi-field structured postal block configured for the partner's "
+"geographic location: <br>• **Street**: Primary street address and "
+"building number *(e.g., `100 Innovation Way`)*. <br>• **Street 2...**: "
+"Secondary address line for suite, unit, building, or PO Box. <br>• "
+"**Municipality**: Local municipal district, county, or township. <br>• "
+"**ZIP**: Postal or ZIP code *(e.g., `78701`)*. <br>• **City**: City or "
+"locality name *(e.g., `Austin`)*. <br>• **State**: State, province, or "
+"regional division dropdown selector *(e.g., `Texas`)*. <br>• **Country**:"
+" Country dropdown selector governing postal formatting, address layout, "
+"and tax rules *(e.g., `United States`)*."
+msgstr ""
+"Gestructureerd postadresblok geconfigureerd voor de geografische locatie "
+"van de relatie: <br>• **Straat**: Primaire straatnaam en huisnummer "
+"*(bijv. `100 Innovation Way`)*. <br>• **Straat 2...**: Tweede adresregel "
+"voor toevoeging, gebouw of postbus. <br>• **Gemeente**: Lokale gemeente "
+"of wijk. <br>• **Postcode**: Postcode *(bijv. `78701` of `1012 AB`)*. "
+"<br>• **Plaats**: Woonplaats of stad *(bijv. `Austin` of `Amsterdam`)*. "
+"<br>• **Staat/Provincie**: Vervolgkeuzemenu voor provincie of deelstaat "
+"*(bijv. `Texas` of `Noord-Holland`)*. <br>• **Land**: Keuzelijst voor het"
+" land die de adresopmaak en belastingregels bepaalt *(bijv. `Verenigde "
+"Staten` of `Nederland`)*."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 2c59ea34788e4d42853816bbcc509a12
+msgid "**VAT**"
+msgstr "**Btw-nummer**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 13f78d6f0389492fa678b6c1e39b8434
+msgid ""
+"Business tax identification number, VAT ID, GSTIN, or EIN *(placeholder: "
+"`/ If not applicable`)*. Clicking the help icon (`?`) details validation "
+"rules; validated against national tax schemas based on the selected "
+"country."
+msgstr ""
+"Fiscaal identificatienummer van het bedrijf, btw-nummer, GSTIN of KvK-"
+"nummer *(plaatshouder: `/ Indien niet van toepassing`)*. Klikken op het "
+"helpsymbool (`?`) toont validatieregels; wordt gevalideerd volgens "
+"landspecifieke belastingcontroles."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 1d19b05ac5a34f809c6df756050d55cc
+msgid "**Job Position**"
+msgstr "**Functie**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: daca6a78f995426aa86e3eca9e29e1b2
+msgid ""
+"*(Individual only)* Professional role or functional title within their "
+"organization *(e.g., `Procurement Director`)*."
+msgstr ""
+"*(Alleen voor Persoon)* Professionele rol of functietitel binnen de "
+"organisatie *(bijv. `Inkoopdirecteur`)*."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 86b522f31b5c4b8faa3a523d4018fe92
+msgid "**Title**"
+msgstr "**Titel**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: a8710fa912c0462890b1b333977e8cf7
+msgid ""
+"*(Individual only)* Formal salutation *(e.g., `Mr.`, `Mrs.`, `Dr.`, "
+"`Prof.`)* used in automated correspondence and printed documents."
+msgstr ""
+"*(Alleen voor Persoon)* Formele aanspreektitel *(bijv. `Dhr.`, `Mevr.`, "
+"`Dr.`, `Prof.`)* die wordt gebruikt in geautomatiseerde correspondentie "
+"en afgedrukte documenten."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:39
+#: 3b2ccdbeb52d496f8e9eeea868ec3078
+msgid "1.3 Communication & Contact Channels"
+msgstr "1.3 Communicatie- & contactkanalen"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 1ee58ed8d3ea4eb2affcb4c3fda33821
+msgid "**Phone**"
+msgstr "**Telefoon**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 23881efc4d9546d5bd8bff5162fc4eec
+msgid ""
+"Primary landline or corporate switchboard telephone number *(e.g., `+1 "
+"512-555-0199`)*."
+msgstr ""
+"Primair vast telefoonnummer of zakelijk doorkiesnummer *(bijv. `+1 "
+"512-555-0199`)*."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 93fa55e7cc6f470fb9e1bc14618b661b
+msgid "**Mobile**"
+msgstr "**Mobiel**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 1bd79285dfa04526b30f58030e69c63f
+msgid ""
+"Direct mobile cellular phone number used for direct calling and SMS "
+"notifications."
+msgstr "Direct mobiel telefoonnummer voor bellen en sms-berichten."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 9747385a1def47d5b7ed441faf10216a
+msgid "**Email**"
+msgstr "**E-mail**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 031e8e65ad0e4987895f65028b138992
+msgid ""
+"Primary electronic mail address for system-generated quotations, sales "
+"confirmations, and invoices *(e.g., `info@acmetech.com`)*. Features an "
+"add (`+`) icon and an **Ignore** button to bypass automated email bounce "
+"or blacklist filters."
+msgstr ""
+"Primair e-mailadres voor systeemoffertes, verkoopbevestigingen en "
+"facturen *(bijv. `info@acmetech.com`)*. Bevat een toevoegpictogram (`+`) "
+"en een knop **Negeren** om automatische bounce- of blacklist-filters te "
+"omzeilen."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 437f9e97fee740f8baefe82d77c153ec
+msgid "**Email Score**"
+msgstr "**E-mailscore**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: b808f7a7cc34466ab2ac7b3e56827764
+msgid ""
+"Visual deliverability and quality rating bar *(e.g., `50 %`)* calculated "
+"from email syntax validity, MX record responsiveness, and delivery "
+"history."
+msgstr ""
+"Visuele afleverings- en kwaliteitsbalk *(bijv. `50 %`)* berekend op basis"
+" van e-mailsyntaxis, MX-recordrespons en bezorgingshistorie."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: ccb04d9b70404427af128de2641ed83c
+msgid "**Email Bounced**"
+msgstr "**E-mail bounced**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: a3a5bf22b213458aba334a7e7fab7e1d
+msgid ""
+"Checkbox indicator denoting whether system emails dispatched to this "
+"address encountered delivery rejections or hard bounces."
+msgstr ""
+"Selectievakje dat aangeeft of verzonden systeeme-mails naar dit adres "
+"zijn geweigerd of hard zijn gebounced."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: b6c2e08e33f448b68a9501324e0e9a6c b7963891147b4db5956526dbac7a2993
+msgid "**Website**"
+msgstr "**Website**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: ca16dc67c71f467081c3b7c2619695e6
+msgid "Corporate website URL *(e.g., placeholder `e.g. https://www.odoo.com`)*."
+msgstr ""
+"Bedrijfswebsite-URL *(bijv. plaatshouder `bijvoorbeeld "
+"https://www.odoo.com`)*."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 94e6e6e3aaa2444e8d678dc0feb3480f
+msgid "**Telegram Link**"
+msgstr "**Telegram Link**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 7bd7ad33b7fe4a20adc30682d53b93e6
+msgid ""
+"Direct handle or web link for instant messaging and notifications via "
+"Telegram."
+msgstr "Directe gebruikersnaam of weblink voor chat en notificaties via Telegram."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: d22bae2636694707a3c369a086a9b321
+msgid "**Language**"
+msgstr "**Taal**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: c51931c2820140468b587bf4777cd840
+msgid ""
+"Preferred communication and localization language *(e.g., `Dutch / "
+"Nederlands`)* with help tooltip (`?`). Governs the language used for "
+"automated emails, customer portal views, sales quotations, and PDF "
+"invoices."
+msgstr ""
+"Voorkeurstaal voor communicatie en lokalisatie *(bijv. `Dutch / "
+"Nederlands`)* met help-tooltip (`?`). Bepaalt de taal van automatische "
+"e-mails, het klantenportaal, offertes en pdf-facturen."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 7763c43ff58b437bac01306e3eb314b3
+msgid "**Tags**"
+msgstr "**Labels**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 2040fb47798e42f9b2ad8586f4d5863f
+msgid ""
+"Multi-select classification tags *(e.g., `B2B`, `VIP`, `Consulting`)* "
+"used for categorizing, segmenting, and filtering contacts across CURQ. "
+"<br>• **Search Before Creating**: The **Create** option appears quickly "
+"in the dropdown. Always select **Search more...** first to locate an "
+"existing tag before creating a new one to prevent unnecessary duplicates."
+" <br>• **Accuracy & Spacing**: Enter tag names accurately and avoid "
+"leading spaces *(e.g., `\" VIP\"`)*, as even an extra space creates a "
+"separate tag and disrupts search results."
+msgstr ""
+"Meervoudig selecteerbare labels *(bijv. `B2B`, `VIP`, `Consulting`)* voor"
+" categorisering, segmentatie en filters in CURQ. <br>• **Zoek voor het "
+"aanmaken**: De optie **Aanmaken** verschijnt direct in de "
+"vervolgkeuzelijst. Selecteer altijd eerst **Zoek meer...** om een "
+"bestaand label te vinden voordat u een nieuw label aanmaakt, om "
+"duplicaten te voorkomen. <br>• **Nauwkeurigheid & spaties**: Voer "
+"labelnamen nauwkeurig in en vermijd spaties aan het begin *(bijv. `\" "
+"VIP\"`)*, aangezien een extra spatie een afzonderlijk label creëert en "
+"zoekresultaten verstoort."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:55
+#: 96990f8df75b4360a74ded7cfd7fa5e5
+msgid "2. Contacts and Addresses Tab"
+msgstr "2. Tabblad Contacten & Adressen"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: af066aeaa03846f4a32867f10bb32495
+msgid "Address Type"
+msgstr "Adrestype"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: c70dc2a34573409dba06889a566d8bc1
+msgid "Key Behaviors & Purpose"
+msgstr "Belangrijkste gedrag & doel"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 7eac98f435874181a2508d1c15f57569
+msgid "**Contact**"
+msgstr "**Contact**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 82e26be744b143a38c738ec5cd6dfec5
+msgid ""
+"Adds an employee, account manager, or representative working at this "
+"business. Inherits company billing/accounting settings."
+msgstr ""
+"Voegt een medewerker, accountmanager of vertegenwoordiger toe die bij dit"
+" bedrijf werkt. Neemt facturatie- en boekhoudinstellingen van het bedrijf"
+" over."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 7bfbc6443eea4645a952beb3a9b16cf8
+msgid "**Invoice Address**"
+msgstr "**Factuuradres**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 2fce5d4066c149daae265e724f0c2e20
+msgid ""
+"The default billing destination. Sales invoices and credit notes "
+"automatically route to this destination address and email."
+msgstr ""
+"De standaard factuurbestemming. Verkoopfacturen en creditnota's worden "
+"automatisch naar dit adres en e-mailadres gestuurd."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 4bae58a7719542c481318e2ed839999f
+msgid "**Delivery Address**"
+msgstr "**Afleveradres**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 6c00958dd30a41c480f186355f94d4f2
+msgid ""
+"The physical shipping destination. Delivery orders, picking slips, and "
+"warehouse dispatches automatically route to this location."
+msgstr ""
+"De fysieke verzendbestemming. Uitgaande leveringen, pakbonnen en "
+"magazijnzendingen worden automatisch naar deze locatie gerouteerd."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 7bbbe55c5daa492ba92151e080854c42
+msgid "**Other Address**"
+msgstr "**Ander adres**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 1c421ba597e8455bb5612a3db8f4ebb2
+msgid ""
+"Alternate physical locations, such as regional storage depots, secondary "
+"corporate offices, or temporary job sites."
+msgstr ""
+"Alternatieve fysieke locaties, zoals regionale opslagdepots, bijkantoren "
+"of tijdelijke projectlocaties."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:66
+#: 5947e75a32a2473fa7e96f6a28b96a1e
+msgid "3. Sales and Purchase Tab"
+msgstr "3. Tabblad Verkoop & Inkoop"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:68
+#: cef51b4387b14db8abc3813dd2d99308
+msgid "3.1 Sales Section"
+msgstr "3.1 Sectie Verkoop"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 68b0f6c59e9f404a8952d45ee429044b
+msgid "**Salesperson**"
+msgstr "**Verkoper**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: fff50dd6d3d84b85bf0ef6fb073a40d0
+msgid ""
+"Internal system user assigned to manage customer relationships and "
+"commercial transactions."
+msgstr ""
+"Interne systeemgebruiker die is toegewezen om de klantrelatie en "
+"commerciële transacties te beheren."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 58c4ade74066499f9008790305d711d8 a6c4bd6c41ee4d2ab9f885f9b6d4152b
+msgid "**Payment Terms**"
+msgstr "**Betalingsvoorwaarden**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: e240571078c746668ce20f105f49a2c2
+msgid ""
+"Default credit and payment timeline applied to customer sales orders and "
+"customer invoices (e.g., `Immediate Payment`, `15 Days`, `30 Days`, `End "
+"of Following Month`)."
+msgstr ""
+"Standaard betalingstermijn toegepast op verkooporders en klantfacturen "
+"(bijv. `Directe betaling`, `15 dagen`, `30 dagen`, `Einde volgende "
+"maand`)."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 50e06bec8e6a4ab48a2d02d17b67b931 7b100472f4c94405ba8f93165961ac54
+msgid "**Payment Method**"
+msgstr "**Betaalmethode**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 82da25cdcbf8413d8f0b49bd8f69b0d0
+msgid ""
+"Preferred customer payment channel for incoming transactions (e.g., "
+"`Manual`, `Credit Card`, `Direct Debit`)."
+msgstr ""
+"Voorkeursbetaalkanaal van de klant voor inkomende transacties (bijv. "
+"`Handmatig`, `Creditcard`, `Automatische incasso`)."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 019e26151c1d48c0a11e80c8ec6aa719
+msgid "**Pricelist**"
+msgstr "**Prijslijst**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 07fad5235c4a474d9bfb807ca63be49e
+msgid ""
+"Commercial pricelist governing customer discounts, margin rules, and "
+"transaction currency. Inherited from parent company if linked."
+msgstr ""
+"Commerciële prijslijst voor klantkortingen, margeregels en "
+"transactievaluta. Wordt overgenomen van het moederbedrijf indien "
+"gekoppeld."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: f1a794365b494316b488bbeeec0abfce
+msgid "**Delivery Method**"
+msgstr "**Leveringswijze**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: df1401d70fe64e83a6ef68f5f91a8b0e
+msgid ""
+"Default shipping carrier or fulfillment rule applied to customer "
+"deliveries (e.g., `Standard Delivery`, `Express Freight`)."
+msgstr ""
+"Standaard vervoerder of verzendregel toegepast op klantleveringen (bijv. "
+"`Standaardlevering`, `Expressvracht`)."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:77
+#: e4db8147e7fc451f8ef1a6bb2d6335ec
+msgid "3.2 Purchase Section"
+msgstr "3.2 Sectie Inkoop"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: f01f3ce547cf4499852a5c24a4de86c5
+msgid ""
+"Agreed settlement deadline applied to incoming vendor bills and purchase "
+"orders."
+msgstr ""
+"Overeengekomen betalingstermijn toegepast op inkomende "
+"leveranciersfacturen en inkooporders."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: c22a690106ee46b0991941e4b5b26ea8
+msgid ""
+"Default payment channel used by the enterprise to settle vendor payables "
+"(e.g., `Manual`, `Bank Transfer`, `Checks`)."
+msgstr ""
+"Standaard betaalkanaal waarmee de onderneming leveranciersschulden "
+"voldoet (bijv. `Handmatig`, `Bankoverschrijving`, `Cheques`)."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:83
+#: f31e6308b3f84574afd8dd607f5f2bb4
+msgid "3.3 Fiscal Information Section"
+msgstr "3.3 Sectie Fiscale informatie"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: ee9e53f3ec3e42a28876f36034f28872
+msgid "**Fiscal Position**"
+msgstr "**Fiscale positie**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 8d5678b73d584289b4ddb17b4e6a7729
+msgid ""
+"Tax mapping rule that replaces or adapts product taxes according to "
+"domestic, intra-community, or international trade agreements."
+msgstr ""
+"Fiscale toewijzingsregel die productbelastingen vervangt of aanpast "
+"volgens binnenlandse, intracommunautaire of internationale "
+"handelsverdragen."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:88
+#: 4fe8536601cc45f39511a974769741f9
+msgid "3.4 Miscellaneous Section"
+msgstr "3.4 Sectie Diversen"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 4ac445bf84d849beac50b519bc3f6993
+msgid "**Reference**"
+msgstr "**Referentie**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 3e2fb76a070b453e8cf8086b49c453f4
+msgid ""
+"Internal alphanumeric identifier or legacy account number assigned by the"
+" internal organization."
+msgstr ""
+"Interne alfanumerieke identificatiecode of debiteuren-/crediteurennummer "
+"toegekend door de eigen organisatie."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 96cb68ce79964116b7833d488a02efde
+msgid "**Company ID**"
+msgstr "**Bedrijfs-ID**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: f0d5da1588e042b9958ae895d97fdaf8
+msgid "Official commercial register number, SIRET, or Chamber of Commerce ID."
+msgstr "Officieel handelsregisternummer, KvK-nummer of SIRET."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 2355c2dd59804672bdacef4624ee33eb
+msgid "**Company**"
+msgstr "**Bedrijf**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: e9cdb54488354f72b014394712907e60
+msgid ""
+"In multi-company environments, designates the internal legal operating "
+"branch that owns this contact record."
+msgstr ""
+"In multi-bedrijfsomgevingen geeft dit aan welke interne juridische "
+"bedrijfseenheid eigenaar is van dit contactrecord."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 2b178aa8628a4f1ea506ad89377910b2
+msgid ""
+"Restricts e-commerce customer account access to a specific storefront "
+"instance."
+msgstr ""
+"Beperkt de toegang van het e-commerce klantaccount tot een specifieke "
+"webshop-instantie."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 26504f6dacf64c9a9f341caa3fa6fded
+msgid "**Industry**"
+msgstr "**Sector**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 3db8155aff9f45b1b4953ca565a728b0
+msgid ""
+"*(Company only)* Economic activity classification (e.g., `Manufacturing`,"
+" `Wholesale/Retail`)."
+msgstr ""
+"*(Alleen voor Bedrijf)* Classificatie van economische activiteit (bijv. "
+"`Productie`, `Groothandel/Detailhandel`)."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:99
+#: 1dee213d57f444f2a5f544464eb62b44
+msgid "4. Invoicing Tab"
+msgstr "4. Tabblad Facturatie"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:101
+#: 057e9d1078eb4c04a304a376b1bd6743
+msgid "4.1 Bank Accounts Sub-Table"
+msgstr "4.1 Subtabel Bankrekeningen"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: e10f065f85d34f6c9e37de4e685d43e6
+msgid "Column"
+msgstr "Kolom"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 447d6b2dbe1e48b88ed731eb03b667a4
+msgid "**Account Number**"
+msgstr "**Rekeningnummer**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: bcda4b2f428d42699890ecbc7800cf7c
+msgid "Full bank account number or IBAN."
+msgstr "Volledig bankrekeningnummer of IBAN."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 4d3b05b75b1b4c21ba86f81557f2962a
+msgid "**Bank**"
+msgstr "**Bank**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: a5646c9662e44acbb4fcc66c1a7572f9
+msgid "Linked banking institution from the Bank Registry."
+msgstr "Gekoppelde bankinstelling uit het bankenoverzicht."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 5a92d31be71749f7849f2b9330ad357a
+msgid "**Send Money**"
+msgstr "**Betalen**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 292ecf5997f44eef99368dab75aa40e5
+msgid ""
+"Toggle switch indicating **Untrusted** or **Trusted** status for outgoing"
+" cash disbursements."
+msgstr ""
+"Schakelaar die de status **Niet vertrouwd** of **Vertrouwd** aangeeft "
+"voor uitgaande betalingen."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:108
+#: 8c0450ba5b844ea2bbe0344d558b5dfe
+msgid "4.2 Customer Invoices Section"
+msgstr "4.2 Sectie Klantfacturen"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: adb158bdcaba4256a4e247d370bd2204
+msgid "**Invoice sending**"
+msgstr "**Factuur verzenden**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: d4b19135b55e4089b37592acabb6d80e
+msgid ""
+"Default delivery mode when finalizing customer invoices (`Download` or "
+"`by Email`)."
+msgstr ""
+"Standaard verzendwijze bij het definitief maken van klantfacturen "
+"(`Download` of `per e-mail`)."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 997ed70228264d7f946d17e6259407d3
+msgid "**eInvoice format**"
+msgstr "**Formaat eFactuur**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: ed7cf720c690420897c9f7bb8796ad3e
+msgid ""
+"Electronic Data Interchange (EDI) format standard used when exporting "
+"structured invoice files for government gateways (e.g., `France "
+"(FacturX)`, `EU Standard (Peppol Bis 3.0)`, `Germany (ZUGFeRD)`, `Germany"
+" (XRechnung)`, `Netherlands (NLCIUS)`)."
+msgstr ""
+"Elektronisch gegevensuitwisselingsformaat (EDI) dat wordt gebruikt bij de"
+" export van gestructureerde factuurbestanden voor overheidsportalen "
+"(bijv. `France (FacturX)`, `EU Standard (Peppol Bis 3.0)`, `Germany "
+"(ZUGFeRD)`, `Germany (XRechnung)`, `Netherlands (NLCIUS)`)."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 1c39b6b1088e4b59813933c4a913e0d5
+msgid "**Peppol ID**"
+msgstr "**Peppol ID**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: f044a33292164b8c81945deeab26b08f
+msgid ""
+"Official public registry identifier (e.g., SIRET, KvK, Leitweg-ID, EIN) "
+"used for cross-border e-invoicing transmission."
+msgstr ""
+"Officiële identificatiecode (bijv. KvK-nummer, SIRET, Leitweg-ID, OIN) "
+"gebruikt voor grensoverschrijdende e-facturatie."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:115
+#: 27dc79dc708a4570b80ecfa0bc415032
+msgid "4.3 Automation Section"
+msgstr "4.3 Sectie Automatisering"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 4a15db409d4243e09b6c948f034876d5 6f157160aec340ec8f7d2a4229a4c561
+msgid "Setting"
+msgstr "Instelling"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: cc848851fa974e0894e4de76fc5816cf
+msgid "**Auto-post bills**"
+msgstr "**Facturen automatisch boeken**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 2be3ea5448dd41a99d19bab936ba16fd
+msgid ""
+"Controls validation behavior for incoming vendor bills from this partner:"
+" **Always** (automatically posts upon creation), **Ask after 3 "
+"validations without edits** (prompts to enable after three unmodified "
+"bills), or **Never** (mandates manual confirmation)."
+msgstr ""
+"Bepaalt het validatiegedrag voor inkomende leveranciersfacturen van deze "
+"relatie: **Altijd** (boekt automatisch na aanmaken), **Vraag na 3 "
+"validaties zonder bewerkingen** (vraagt activatie na drie ongewijzigde "
+"facturen) of **Nooit** (vereist handmatige bevestiging)."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:122
+#: 02fa218d339046b39a2112e0f59f0401
+msgid "5. Internal Notes and Warnings Tab"
+msgstr "5. Tabblad Interne notities en waarschuwingen"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: aad3e3a286724c408d3ccc2996422439
+msgid "**Internal Notes**"
+msgstr "**Interne notities**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 3c2f7e4da1634e729959d606c12239d0
+msgid ""
+"Private background notes and reminders. Visible only to internal staff; "
+"omitted from customer-facing documents."
+msgstr ""
+"Interne achtergrondnotities en herinneringen. Uitsluitend zichtbaar voor "
+"eigen medewerkers; wordt weggelaten op klantdocumenten."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: ba778f5729e94766b2bec2c9594b3b8d
+msgid "**Warning on the Sales Order**"
+msgstr "**Waarschuwing bij een verkooporder**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: b6daf138dbd642af97f483f3116e00a1
+msgid ""
+"Determines the alert behavior when this customer is selected on "
+"quotations or sales orders: **No Message** (standard operation), "
+"**Warning** (informational popup alert), or **Blocking Message** (halts "
+"order creation completely)."
+msgstr ""
+"Bepaalt het waarschuwingsgedrag wanneer deze klant wordt geselecteerd op "
+"offertes of verkooporders: **Geen bericht** (standaard), **Waarschuwing**"
+" (informatieve pop-up) of **Blokkerend bericht** (blokkeert de order "
+"volledig)."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: b47270665e414c3490d86a6111401296
+msgid "**Warning on the Picking**"
+msgstr "**Waarschuwing op de picking**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 5c05c89daeae46cda982cca435d3ccbe
+msgid ""
+"Determines the alert behavior when this partner is selected on warehouse "
+"delivery orders or incoming receipts: **No Message**, **Warning**, or "
+"**Blocking Message**."
+msgstr ""
+"Bepaalt het waarschuwingsgedrag wanneer deze relatie wordt geselecteerd "
+"op uitgaande leveringen of inkomende ontvangsten: **Geen bericht**, "
+"**Waarschuwing** of **Blokkerend bericht**."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: c0e3fb1bbfde486a842736565bbcc950
+msgid "**Message**"
+msgstr "**Bericht**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: d578f57f5ce8413b8a4c3f9748c9f521
+msgid "The exact text string rendered in the warning or blocking modal dialog."
+msgstr ""
+"De exacte tekst die in het pop-upvenster van de waarschuwing of "
+"blokkering wordt getoond."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:133
+#: 1ef6d094fcff42ea9f727cf71175e63f
+msgid "6. Personal Information Tab"
+msgstr "6. Tabblad Persoonlijke informatie"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: a5d3f2425c4b40bfafcbf1a1e2e9d82b
+msgid "**Birthdate**"
+msgstr "**Geboortedatum**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: fd84811c197a479097e405aad705d796
+msgid ""
+"*(Individual only)* Contact date of birth used for demographic profiling,"
+" legal age verification, or automated greeting messages."
+msgstr ""
+"*(Alleen voor Persoon)* Geboortedatum van de contactpersoon gebruikt voor"
+" demografische profilering, leeftijdsverificatie of geautomatiseerde "
+"felicitaties."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:141
+#: fbcd749f8102455bbfaa51084ef44acd
+msgid "7. Partner Assignment Tab"
+msgstr "7. Tabblad Partnertoekenning"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 161bf7746e5c426c81b8219b13efa6f0
+msgid "**Geo Location**"
+msgstr "**Geolocatie**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: f1c0595910164bafbdde6a37d26f5991
+msgid ""
+"Precise GPS coordinates (**Latitude** and **Longitude**) calculated from "
+"the partner's address or entered manually."
+msgstr ""
+"Nauwkeurige gps-coördinaten (**Breedtegraad** en **Lengtegraad**) "
+"berekend op basis van het relatieadres of handmatig ingevoerd."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: f03b4881634e4d9db79dca78d7ae7d9e
+msgid "**Compute based on address**"
+msgstr "**Berekenen op basis van adres**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 42bde349c1604644ae5e5c9f5e280bd8
+msgid ""
+"System action button that queries geocoding services to resolve latitude "
+"and longitude coordinates automatically."
+msgstr ""
+"Systeemactieknop die geocoderingsdiensten raadpleegt om breedte- en "
+"lengtegraadcoördinaten automatisch op te halen."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:150
+#: 1d9525a2f8634821bdfeeebf4e87a3ce
+msgid "8. Membership Tab"
+msgstr "8. Tabblad Lidmaatschap"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: abcfaf6e8be6443b82549377f4dd9cf1
+msgid "**Free Member**"
+msgstr "**Gratis lid**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: ea547c73e41f419389b1445b9c5f5034
+msgid ""
+"Flags whether the contact holds complimentary membership status with "
+"voting rights without requiring subscription fees."
+msgstr ""
+"Geeft aan of het contact een gratis lidmaatschapsstatus met stemrecht "
+"heeft zonder dat contributie vereist is."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 7953daa223174721980955a24a7aa94f
+msgid "**Membership Application Date**"
+msgstr "**Aanvraagdatum lidmaatschap**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 079cb1e5de33455587ba62ced7cd74f0
+msgid ""
+"Official timestamp recording when the member application was received or "
+"registered."
+msgstr ""
+"Officiële datum waarop de lidmaatschapsaanvraag is ontvangen of "
+"geregistreerd."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 96a7bf0055824468869a8db3bff2f03e
+msgid "**Membership Categories**"
+msgstr "**Lidmaatschapscategorieën**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 3cd9d50a3baf43a2a2019725338acc86
+msgid ""
+"Organizational membership tiers or interest groups associated with the "
+"partner."
+msgstr ""
+"Lidmaatschapsniveaus of belangengroepen van de organisatie die aan de "
+"relatie zijn gekoppeld."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 211b9f959a1849b9a335684dc3e4a48b
+msgid "**Current Membership Status**"
+msgstr "**Huidige lidmaatschapsstatus**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: eea72afa46e1493381ab5b4002b57b20
+msgid ""
+"Active standing of the member (e.g., `Non Member`, `Paid Member`, "
+"`Cancelled`). Includes shortcut to **Buy Membership**."
+msgstr ""
+"Actuele status van het lid (bijv. `Geen lid`, `Betaald lid`, "
+"`Geannuleerd`). Bevat een snelkoppeling naar **Lidmaatschap kopen**."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: e0d0686f426249e6af01a49a324457f0
+msgid "**Membership Lines**"
+msgstr "**Lidmaatschapsregels**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: dfd8b344e3c546ce903946b20b201d92
+msgid ""
+"History table recording **Join Date**, membership intervals (**From** / "
+"**To**), billing invoices, and payment statuses."
+msgstr ""
+"Historietabel met vermelding van **Lid geworden op**, "
+"lidmaatschapsperioden (**Van** / **Tot**), facturen en "
+"betalingsstatussen."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:162
+#: 50d31b0694da471ba222ba0ff31d1425
+msgid "9. Privacy Tab"
+msgstr "9. Tabblad Privacy"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: b6d0a50720c84bb7b695c86cf8174d0b
+msgid "**Website Privacy Level**"
+msgstr "**Website Privacy Level**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: d882517148c340af870a7c3f9b98008b
+msgid ""
+"Defines public profile visibility on e-commerce and portal websites "
+"(e.g., `Use Name`, `Public`, `Private`)."
+msgstr ""
+"Bepaalt de zichtbaarheid van het openbare profiel op e-commerce- en "
+"portaalwebsites (bijv. `Use Name`, `Public`, `Private`)."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: c64c4babc9b649dfa20e1db3dcf8e023
+msgid "**Show Email**"
+msgstr "**Show Email**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 1ffaee42671a4ad8b8ca726839388556
+msgid ""
+"Controls whether the contact's email address is publicly visible in "
+"online community directories."
+msgstr ""
+"Bepaalt of het e-mailadres van het contact openbaar zichtbaar is in "
+"online community-overzichten."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: bdba2a1a4a2a4966aea01d875938ca0d
+msgid "**Show Address**"
+msgstr "**Show Address**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: d1643bb31e0c4e1594fbee8c5ff8ee15
+msgid ""
+"Controls whether physical address coordinates are displayed on web "
+"directory profiles."
+msgstr "Bepaalt of het fysieke adres wordt getoond op openbare profieloverzichten."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: cf03718c5197491c8d14ff12e7548326
+msgid "**Show Phone**"
+msgstr "**Show Phone**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: bb78b04ef91f403e93f00781a61856d6
+msgid ""
+"Toggles telephone visibility on customer-facing portal and directory "
+"listings."
+msgstr ""
+"Bepaalt of het telefoonnummer zichtbaar is op het klantenportaal en in "
+"adreslijsten."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 5b82c36fbc794250956eaa954cd7ba60
+msgid "**Show Website**"
+msgstr "**Show Website**"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md
+#: 006b60cd64e641b9ad59b4c3c20a9a6d
+msgid "Toggles external website link visibility on published community cards."
+msgstr ""
+"Bepaalt of de link naar de externe website zichtbaar is op gepubliceerde "
+"kaarten."
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:174
+#: 8ea717eb95e24898a470030112601299
+msgid "Related Documentation"
+msgstr "Gerelateerde documentatie"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:176
+#: c23226ae82034d6fa405714ce0411d3b
+msgid ""
+"[Create and Manage Contacts](../task-guides/01-create-and-manage-"
+"contacts.md)"
+msgstr ""
+"[Contacten aanmaken en beheren](../task-guides/01-create-and-manage-"
+"contacts.md)"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:177
+#: e4b76efb3ec64f80a0a83379b5087a8b
+msgid ""
+"[Bank Account Fields and Security Badges](./02-bank-account-security-and-"
+"fields.md)"
+msgstr ""
+"[Bankrekeningvelden en beveiligingsbadges](./02-bank-account-security-"
+"and-fields.md)"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:178
+#: 37d3c44c11b84bf0ac4deed6112f9ab9
+msgid ""
+"[Geographic and Localization Settings](./03-localization-and-country-"
+"settings.md)"
+msgstr ""
+"[Geografische en lokalisatie-instellingen](./03-localization-and-country-"
+"settings.md)"
+
+#: ../../docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:179
+#: 15a0adc9905042b7b6f36e81c8436807
+msgid ""
+"[Understanding Unified Partner Architecture and Hierarchies](../core-"
+"concepts/01-understanding-unified-partner-architecture-and-"
+"hierarchies.md)"
+msgstr ""
+"[Inzicht in uniforme relatiearchitectuur en hiërarchieën](../core-"
+"concepts/01-understanding-unified-partner-architecture-and-"
+"hierarchies.md)"
+

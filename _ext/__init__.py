@@ -8,6 +8,24 @@ import re
 import sys
 from typing import Any, Dict, List
 
+import sphinx.transforms.i18n
+
+# Patch Sphinx i18n msgstr publisher for Markdown:
+# When using myst_parser, headings starting with an integer and a period (e.g., '1. ', '2. ')
+# are parsed as CommonMark ordered list items (<enumerated_list>) instead of titles/paragraphs.
+# This causes Sphinx's i18n transform to silently discard the title translation.
+# Escaping the dot ('1\. ') prevents CommonMark list parsing and correctly generates title nodes.
+_orig_publish_msgstr = sphinx.transforms.i18n.publish_msgstr
+
+
+def _patched_publish_msgstr(app, source, source_path, source_line, config, settings):
+    if isinstance(source, str) and re.match(r"^\d+\.\s", source):
+        source = re.sub(r"^(\d+)\.\s", r"\1\\. ", source)
+    return _orig_publish_msgstr(app, source, source_path, source_line, config, settings)
+
+
+sphinx.transforms.i18n.publish_msgstr = _patched_publish_msgstr
+
 from .git_metadata import get_git_file_dates_for_ref
 from .modules_context import build_modules_context
 from .whats_new import get_whats_new_from_git
@@ -29,9 +47,15 @@ __all__ = [
 
 def get_available_doc_versions(app) -> List[str]:
     """
-    Returns all available doc versions: active release (18.0)
-    plus all numeric Git tags (0.4, 0.3, 0.2, 0.1) in descending order.
+    Returns available doc versions for single-version builds.
+    In local preview / single-version builds (such as make livehtml), returns
+    an empty list so only the active local version is displayed without Git tags.
+    Set SMV_SHOW_TAGS_IN_SINGLE_VERSION=1 if Git tags are ever desired in single-version builds.
     """
+    import os
+    if not os.getenv("SMV_SHOW_TAGS_IN_SINGLE_VERSION"):
+        return []
+
     import subprocess
     import re
 

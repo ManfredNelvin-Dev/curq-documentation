@@ -1,0 +1,729 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:1
+#: 3d0b67b392484e5f9744b715928cd541
+msgid "Understanding Unified Partner Architecture and Hierarchies"
+msgstr "Inzicht in uniforme relatiearchitectuur en hiërarchieën"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:3
+#: 19d465cce32d468a852dc2b988f00d8f
+msgid ""
+"This document explains the architectural principles, data models, and "
+"business logic governing partner management in CURQ, contrasting the "
+"common business challenges of legacy systems with CURQ's unified "
+"solution."
+msgstr ""
+"Dit document legt de architecturale principes, datamodellen en "
+"bedrijfslogica uit achter relatiebeheer in CURQ, en stelt de "
+"veelvoorkomende uitdagingen van verouderde systemen tegenover de uniforme"
+" oplossing van CURQ."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:7
+#: da83558ed1824b44af675fc4d1bc593b
+msgid "1. The Business Problem: Fragmented Systems & Address Desynchronization"
+msgstr ""
+"1. Het bedrijfsprobleem: Gefragmenteerde systemen en gedesynchroniseerde "
+"adressen"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:9
+#: d6e7c4b0716643e3894824ba345bd7bf
+msgid ""
+"In enterprise operations, managing business relationships across multiple"
+" departments—sales, procurement, warehousing, and accounting—presents "
+"fundamental structural challenges. Traditional ERP and CRM software "
+"suites typically maintain separate, isolated databases or tables for "
+"customers, vendors, employees, and subcontractors. While this separation "
+"appears intuitive initially, it creates severe operational bottlenecks "
+"and financial risks:"
+msgstr ""
+"In enterprise-bedrijfsvoering brengt het beheer van zakelijke relaties "
+"over meerdere afdelingen (verkoop, inkoop, magazijn en boekhouding) "
+"fundamentele structurele uitdagingen met zich mee. Traditionele ERP- en "
+"CRM-softwarepakketten onderhouden doorgaans afzonderlijke, geïsoleerde "
+"databases of tabellen voor klanten, leveranciers, werknemers en "
+"onderaannemers. Hoewel deze scheiding op het eerste gezicht intuïtief "
+"lijkt, veroorzaakt zij ernstige operationele knelpunten en financiële "
+"risico's:"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:11
+#: 43455851f3ba43aaaa5c31c30eb6e06c
+msgid "1.1 The Breakdown of Siloed Customer and Vendor Databases"
+msgstr "1.1 De nadelen van gescheiden klant- en leveranciersdatabases"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:12
+#: ad7c266336e8467bb5ba6b9129dedb1a
+msgid ""
+"**Dual-Role Commercial Counterparties**: Many modern business partners "
+"act simultaneously as both suppliers and buyers. For instance, a "
+"manufacturing company may buy raw materials from a vendor while selling "
+"specialized consulting services or recycled scrap materials back to that "
+"same vendor. In segregated systems, this requires creating two completely"
+" unconnected records: a \"Customer\" entry and a \"Vendor\" entry."
+msgstr ""
+"**Commerciële tegenpartijen met een dubbele rol**: Veel moderne "
+"zakenrelaties treden tegelijkertijd op als leverancier én als klant. Een "
+"productiebedrijf kan bijvoorbeeld grondstoffen inkopen bij een "
+"leverancier, terwijl het gespecialiseerde adviesdiensten of gerecyclede "
+"restmaterialen aan diezelfde leverancier verkoopt. In gescheiden systemen"
+" vereist dit het aanmaken van twee volledig losstaande records: een "
+"\"Klant\"-item en een \"Leverancier\"-item."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:13
+#: 33fa3a9594d54e858fbaa9792593098b
+msgid ""
+"**Fractured Transactional Visibility**: Commercial teams see only "
+"outgoing sales, while purchasing teams see only incoming purchases. "
+"Neither team has a 360-degree view of the relationship."
+msgstr ""
+"**Gefragmenteerd transactie-inzicht**: Verkoopteams zien alleen de "
+"uitgaande verkoop, terwijl inkoopteams uitsluitend de inkomende inkopen "
+"zien. Geen van beide teams heeft een 360-gradenbeeld van de relatie."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:14
+#: f4c684ae60d04c7b8e008de2b2a8389d
+msgid ""
+"**Disjointed Financial Netting**: Accounts receivable and accounts "
+"payable balances remain isolated. Finance teams cannot easily reconcile "
+"or offset mutual debts, leading to missed cash flow netting opportunities"
+" and awkward credit holds on valuable suppliers."
+msgstr ""
+"**Ongecoördineerde financiële saldering**: Debiteuren- en "
+"crediteurensaldi blijven van elkaar gescheiden. Financiële teams kunnen "
+"onderlinge vorderingen en schulden niet eenvoudig salderen of verrekenen,"
+" wat leidt tot gemiste kansen op het gebied van cashflowsaldering en "
+"ongemakkelijke kredietblokkades voor gewaardeerde leveranciers."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:15
+#: 1e7bbc517d5743a1bf1e63487da6dc76
+msgid ""
+"**Internal Entities and Employee Expense Chaos**: Employees frequently "
+"act as expense claimants, internal sales representatives, project "
+"managers, and authorized buyers. When employee profiles are segregated "
+"from the commercial address book, tracking expense reimbursements or "
+"attributing sales commissions requires brittle cross-system "
+"synchronization."
+msgstr ""
+"**Interne entiteiten en declaratiechaos bij werknemers**: Werknemers "
+"fungeren regelmatig als declaratie-indieners, interne vertegenwoordigers,"
+" projectmanagers en geautoriseerde inkopers. Wanneer werknemersprofielen "
+"gescheiden zijn van het commerciële adresboek, vereist het opvolgen van "
+"onkostenvergoedingen of het toewijzen van verkoopcommissies kwetsbare "
+"synchronisaties tussen systemen."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:16
+#: d076ee2923f4482683b80e171e8d2739
+msgid ""
+"**Scattered Communication History**: A single interaction history "
+"(emails, meeting notes, call logs, and contracts) is essential for "
+"cohesive account management. In siloed architectures, sales communication"
+" lives in the CRM, vendor dispute notes live in procurement, and payment "
+"reminders live in accounting, leaving teams blind to recent interactions."
+msgstr ""
+"**Verspreide communicatiegeschiedenis**: Een eenduidige "
+"interactiegeschiedenis (e-mails, vergadernotities, gespreksverslagen en "
+"contracten) is essentieel voor samenhangend relatiebeheer. In gescheiden "
+"architecturen bevindt verkoopcommunicatie zich in het CRM, staan "
+"leveranciersgeschillen in de inkoopmodule en betalingsherinneringen in de"
+" boekhouding, waardoor teams geen zicht hebben op recente "
+"contactmomenten."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:18
+#: a23ba76bcc434ad08a78ac92d489953e
+msgid "1.2 Multi-Site Logistics and Billing Desynchronization"
+msgstr "1.2 Logistieke en facturatie-desynchronisatie tussen meerdere locaties"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:19
+#: 2f23cff53b0a4aca871a16b898fea9ed
+msgid ""
+"In real-world commercial engagements, legal liability and physical goods "
+"rarely flow to the same destination:"
+msgstr ""
+"In de dagelijkse zakelijke praktijk gaan juridische aansprakelijkheid en "
+"fysieke goederen zelden naar dezelfde bestemming:"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:20
+#: b658d5a971dc4e49ba25a15c938182e6
+msgid ""
+"Invoices and formal tax notices must be directed to an Accounts Payable "
+"department at corporate headquarters or a centralized financial shared-"
+"services center."
+msgstr ""
+"Facturen en formele belastingberichten moeten worden gericht aan een "
+"crediteurenadministratie op het hoofdkantoor of een centraal "
+"administratief shared-service center."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:21
+#: bb07fbb4857742fa808a557002af8983
+msgid ""
+"Physical deliveries must be dispatched to regional fulfillment centers, "
+"manufacturing assembly plants, or temporary job sites equipped with "
+"specific loading docks, receiving hours, and freight requirements."
+msgstr ""
+"Fysieke leveringen moeten worden verzonden naar regionale "
+"distributiecentra, assemblagefabrieken of tijdelijke projectlocaties met "
+"specifieke laadperrons, ontvangsttijden en vrachtvereisten."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:30
+#: ffb4b22c1fe34ae7b574e17c3722f6e0
+msgid ""
+"When software uses a simplistic single-address model, companies suffer "
+"continuous logistical failures:"
+msgstr ""
+"Wanneer software een simplistisch model met slechts één adres hanteert, "
+"ondervinden bedrijven voortdurend logistieke problemen:"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:31
+#: f611f4bed5214c72a2fb72df6b1d1f5f
+msgid ""
+"**Misdirected Deliveries**: Carriers deliver bulk freight to executive "
+"offices rather than industrial receiving docks, generating costly carrier"
+" re-consignment fees, project delays, and damaged goods."
+msgstr ""
+"**Verkeerd bezorgde leveringen**: Vervoerders leveren bulkvracht af bij "
+"hoofdkantoren in plaats van bij industriële laadperrons, wat leidt tot "
+"kostbare herrouteringskosten, projectvertragingen en beschadigde "
+"goederen."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:32
+#: 769c2d09bd6f486d97b5a0ec09e68fc8
+msgid ""
+"**Disputed and Delayed Invoices**: Billing documents delivered to "
+"warehouse docks sit unacknowledged, triggering supplier credit holds, "
+"vendor payment disputes, and lost early-payment discounts."
+msgstr ""
+"**Betwiste en vertraagde facturen**: Facturen die bij magazijndocks "
+"worden afgeleverd, blijven onopgemerkt liggen, wat leidt tot "
+"leveranciersblokkades, betalingsgeschillen en het mislopen van "
+"betalingskortingen."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:34
+#: 191b191d590840b79d49d8f325157aaa
+msgid "1.3 Redundant Data Entry and Configuration Drift"
+msgstr "1.3 Overtollige gegevensinvoer en configuratieafwijkingen"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:35
+#: 0a5fd265536c46a3973019559da9a7ef
+msgid ""
+"Enterprise customers operate extensive corporate networks comprising "
+"holding companies, regional subsidiaries, retail storefronts, and "
+"independent procurement officers. In legacy systems, setting up a new "
+"branch often requires manually re-entering payment terms, credit limits, "
+"tax identification numbers, and custom pricelists. This repetitive data "
+"entry leads to configuration drift, where different branches of the same "
+"corporate client receive inconsistent pricing or conflicting credit "
+"terms."
+msgstr ""
+"Grote zakelijke klanten beheren omvangrijke bedrijfsnetwerken bestaande "
+"uit holdings, regionale dochterondernemingen, winkelfilialen en "
+"zelfstandige inkoopfunctionarissen. In verouderde systemen vereist het "
+"opzetten van een nieuw filiaal vaak het handmatig opnieuw invoeren van "
+"betalingsvoorwaarden, kredietlimieten, btw-nummers en klantspecifieke "
+"prijslijsten. Deze repetitieve gegevensinvoer veroorzaakt "
+"configuratieafwijkingen, waardoor verschillende vestigingen van dezelfde "
+"zakelijke klant inconsistente prijzen of tegenstrijdige "
+"kredietvoorwaarden krijgen."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:39
+#: b11817a40822469991bc8e654ccbcbbb
+msgid "2. How CURQ Solves It: The Unified Partner Model"
+msgstr "2. Hoe CURQ dit oplost: Het uniforme relatiemodel"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:41
+#: 9c12a05ccb5143c7a0ad7e1b35cea667
+msgid ""
+"To eliminate data silos, commercial blind spots, and logistics failures, "
+"CURQ unifies all business actors into a single architectural entity: the "
+"**Partner** model."
+msgstr ""
+"Om datasilo's, commerciële blinde vlekken en logistieke fouten te "
+"elimineren, brengt CURQ alle zakelijke partijen samen in één "
+"architecturale entiteit: het **Relatiemodel** (Partner model)."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:43
+#: a9c0124635244148bf0f92533b41e1dd
+msgid "2.1 Single Architectural Registry with Dynamic Relational Roles"
+msgstr "2.1 Eén architecturaal register met dynamische relationele rollen"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:44
+#: 63c7e88e3bec4572a9ff741ad84d9ee6
+msgid ""
+"Rather than relying on static database flags or separate tables, CURQ "
+"determines a partner's role through its **relational transaction links**:"
+msgstr ""
+"In plaats van te vertrouwen op statische database-indicatoren of "
+"afzonderlijke tabellen, bepaalt CURQ de rol van een relatie aan de hand "
+"van diens **relationele transactiekoppelingen**:"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:45
+#: 331557ae1e8149f8b66a4157993bf0f6
+msgid ""
+"If a partner is linked to a sales order or CRM deal, the partner "
+"automatically functions as a customer."
+msgstr ""
+"Als een relatie is gekoppeld aan een verkooporder of CRM-kans, "
+"functioneert deze automatisch als klant."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:46
+#: d149d4f28c10413aaf9562ca6a8e6646
+msgid ""
+"If that same partner is linked to a purchase order or vendor bill, they "
+"function as a vendor."
+msgstr ""
+"Als diezelfde relatie is gekoppeld aan een inkooporder of "
+"leveranciersfactuur, functioneert deze als leverancier."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:47
+#: ea4933b8cbf84335b7b7d1949cf26a4b
+msgid ""
+"If an employee files an expense report or signs into the system, their "
+"user profile anchors back to their partner record."
+msgstr ""
+"Wanneer een medewerker een onkostendeclaratie indient of inlogt op het "
+"systeem, is diens gebruikersprofiel verankerd in zijn relatierecord."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:49
+#: bafd1935f3b64425a3a783179d631144
+msgid "This architectural unification provides immediate operational benefits:"
+msgstr "Deze architecturale uniformiteit biedt directe operationele voordelen:"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:50
+#: 80d395d43d6643f182e98339d503c4ec
+msgid ""
+"**360-Degree Partner Dashboard**: Opening a partner record displays their"
+" complete transaction history across all departments—total revenue "
+"generated, vendor bills outstanding, open quotations, active projects, "
+"and past communications—on a single interactive dashboard."
+msgstr ""
+"**360-graden relatiedashboard**: Het openen van een relatiedossier toont "
+"de complete transactiegeschiedenis over alle afdelingen (totale "
+"gerealiseerde omzet, openstaande leveranciersfacturen, openstaande "
+"offertes, actieve projecten en eerdere communicatie) op één interactief "
+"dashboard."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:51
+#: 039be1461a174f35a7b994a3fd325dd5
+msgid ""
+"**Unified Financial Reconciliation**: Accounting teams can view total "
+"open receivables alongside open payables for the same entity, enabling "
+"bilateral debt netting and accurate risk assessment."
+msgstr ""
+"**Geünificeerde financiële afstemming**: Boekhoudteams kunnen de totale "
+"openstaande vorderingen naast openstaande schulden voor dezelfde entiteit"
+" inzien, wat bilaterale schuldverrekening en een nauwkeurige "
+"risicobeoordeling mogelijk maakt."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:52
+#: d7b457c7f9d6421ba5b98ef5170598e4
+msgid ""
+"**Centralized Chatter Audit Stream**: All emails, quotes, notes, and "
+"activity reminders roll into a single immutable Chatter feed, ensuring "
+"every department is informed of past correspondence."
+msgstr ""
+"**Centrale Chatter-auditstroom**: Alle e-mails, offertes, notities en "
+"activiteitsherinneringen komen samen in één onveranderlijke Chatter-feed,"
+" zodat elke afdeling op de hoogte is van eerdere correspondentie."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:56
+#: 7f0da8520b964059a3f3c3d5e6669bfc
+msgid "3. How CURQ Solves It: Companies vs. Individuals"
+msgstr "3. Hoe CURQ dit oplost: Bedrijven versus Personen"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:58
+#: 9a6bef76af4843f7a2c7d4bf54e38d32
+msgid ""
+"CURQ structures relationships through an intuitive parent-child hierarchy"
+" that separates **Legal Business Entities** (`Company`) from **Physical "
+"People** (`Individual`):"
+msgstr ""
+"CURQ structureert relaties via een intuïtieve relatiehiërarchie die "
+"**Juridische bedrijfsentiteiten** (`Bedrijf`) scheidt van **Natuurlijke "
+"personen** (`Persoon`):"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:72
+#: cd2ff909e5d24c47bf9f9bdd59df1761
+msgid "3.1 Company Records as Statutory & Fiscal Anchors"
+msgstr "3.1 Bedrijfsrecords als statutaire & fiscale ankers"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:73
+#: b1bf48bcf2474d848908fb6e9fa3bb82
+msgid ""
+"A Company record represents the legal personhood of the organization. It "
+"holds statutory registration numbers (Tax ID, VAT number, corporate "
+"registration), commercial credit limits, default fiscal tax positions, "
+"and negotiated contract terms."
+msgstr ""
+"Een Bedrijfsrecord vertegenwoordigt de rechtspersoonlijkheid van de "
+"organisatie. Het bevat statutaire registratienummers (btw-nummer, KvK-"
+"nummer, handelsregisternummer), commerciële kredietlimieten, standaard "
+"fiscale posities en overeengekomen contractvoorwaarden."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:75
+#: 5439422fafca452a8ea2e9b430a3f93f
+msgid "3.2 Individual Contacts as Operational Nodes"
+msgstr "3.2 Individuele contacten als operationele knooppunten"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:76
+#: b36bafacac854372945933bd343e2f8a
+msgid ""
+"Individual records represent actual people (such as purchasing managers, "
+"accounting clerks, or sales executives). When attached to a parent "
+"company:"
+msgstr ""
+"Individuele records vertegenwoordigen echte personen (zoals "
+"inkoopmanagers, administratief medewerkers of accountmanagers). Wanneer "
+"zij gekoppeld zijn aan een moederbedrijf:"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:77
+#: e8a30008f2214b25af0da888530e3d86
+msgid ""
+"**Inherited Commercial Rules**: The individual automatically inherits the"
+" company's fiscal position, payment terms, and negotiated pricelist."
+msgstr ""
+"**Overgenomen commerciële regels**: Het individu neemt automatisch de "
+"fiscale positie, betalingsvoorwaarden en overeengekomen prijslijst van "
+"het bedrijf over."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:78
+#: 9ba6f5220bbe4c90b340eb64b20b6311
+msgid ""
+"**Distinct Personal Coordinates**: The individual maintains their own "
+"direct telephone extension, verified email address, job title, and "
+"notification preferences."
+msgstr ""
+"**Afzonderlijke persoonlijke gegevens**: Het individu behoudt zijn eigen "
+"directe doorkiesnummer, geverifieerd e-mailadres, functietitel en "
+"meldingsvoorkeuren."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:79
+#: 2fe7c0f1f5314420a8625822e11b6584
+msgid ""
+"**B2C Independence**: Independent contractors, freelancers, and retail "
+"consumers can operate as standalone individuals without being attached to"
+" any corporate entity."
+msgstr ""
+"**B2C-onafhankelijkheid**: Zelfstandige ondernemers, freelancers en "
+"particuliere consumenten kunnen functioneren als zelfstandige personen "
+"zonder aan een bedrijfsentiteit te zijn gekoppeld."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:83
+#: 55c8913f2d874c778dc4d3fdff3adf88
+msgid "4. How CURQ Solves It: Specialized Multi-Address Routing"
+msgstr "4. Hoe CURQ dit oplost: Gespecialiseerde multi-adresroutering"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:85
+#: da6a567454be4987bf3b0fe6490fe727
+msgid ""
+"To solve the friction between physical logistics and legal billing, CURQ "
+"decouples addresses into specialized operational records attached "
+"directly to the parent company:"
+msgstr ""
+"Om de frictie tussen fysieke logistiek en juridische facturatie op te "
+"lossen, ontkoppelt CURQ adressen in gespecialiseerde operationele records"
+" die direct aan het moederbedrijf zijn gekoppeld:"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:96
+#: ea03e94fc92141149e76c289e9eaa156
+msgid ""
+"**Invoice Address**: Anchors financial and legal documents. Automated PDF"
+" invoices, Peppol electronic EDI streams, and billing reminders are "
+"dispatched directly to the accounts payable email address."
+msgstr ""
+"**Factuuradres**: Verankert financiële en juridische documenten. "
+"Geautomatiseerde pdf-facturen, Peppol elektronische EDI-stromen en "
+"betalingsherinneringen worden direct naar het e-mailadres van de "
+"crediteurenadministratie verzonden."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:97
+#: 98f3c47fa5f04e7a9e1b49df86d21f98
+msgid ""
+"**Delivery Address**: Anchors warehouse operations and transport "
+"logistics. Delivery orders, freight waybills, carrier shipping labels, "
+"and picking slips populate this address, including specific delivery "
+"notes and localized dock hours."
+msgstr ""
+"**Afleveradres**: Verankert magazijnoperaties en transportlogistiek. "
+"Uitgaande leveringen, vrachtbrieven, verzendlabels van vervoerders en "
+"verzamellijsten maken gebruik van dit adres, inclusief specifieke "
+"leveringsinstructies en lokale openingstijden van laadperrons."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:98
+#: 57e14a1393db4b99bb9571b8e7506cb8
+msgid ""
+"**Other Address**: Represents secondary branch locations, regional "
+"showrooms, retail sites, or training facilities."
+msgstr ""
+"**Ander adres**: Vertegenwoordigt secundaire filiaallocaties, regionale "
+"showrooms, winkellocaties of trainingsfaciliteiten."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:100
+#: d6632616f4254119841bce8d40969ca2
+msgid "4.1 Automated Order Splitting"
+msgstr "4.1 Geautomatiseerde order- en documentroutering"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:101
+#: 3125f6cdbc64463b8cff6dac4795594a
+msgid ""
+"When a commercial representative confirms a sales order or purchase "
+"order, CURQ's business logic automatically inspects the customer's "
+"partner hierarchy:"
+msgstr ""
+"Wanneer een verkoopmedewerker een verkooporder of inkooporder bevestigt, "
+"controleert de bedrijfslogica van CURQ automatisch de relatiehiërarchie "
+"van de klant:"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:102
+#: a19892439c474c9186a308e6e42c7823
+msgid "Physical goods shipments are routed to the specified **Delivery Address**."
+msgstr ""
+"Fysieke goederenzendingen worden doorgestuurd naar het opgegeven "
+"**Afleveradres**."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:103
+#: a945fc293370453cabb6da050819430f
+msgid ""
+"Accounting entries and formal tax invoices are addressed to the specified"
+" **Invoice Address**."
+msgstr ""
+"Boekhoudkundige boekingen en formele belastingfacturen worden "
+"geadresseerd aan het opgegeven **Factuuradres**."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:105
+#: b1c0263757b04c6fb90280ba04df5cd6
+msgid ""
+"This automation completely eliminates carrier re-routing costs and "
+"ensures invoices reach accounting promptly."
+msgstr ""
+"Deze automatisering elimineert herrouteringskosten van vervoerders "
+"volledig en zorgt ervoor dat facturen de boekhouding snel en correct "
+"bereiken."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:109
+#: 48323f0fa3804db18edda20ed71f1ce1
+msgid "5. How CURQ Solves It: Top-Down Configuration Inheritance"
+msgstr "5. Hoe CURQ dit oplost: Configuratieovername van boven naar beneden"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:111
+#: 81b162934cf748a08cfb68b6732780b5
+msgid ""
+"To eliminate duplicate administrative setup across enterprise accounts "
+"with dozens of subsidiary locations and contacts, CURQ applies automated "
+"top-down configuration inheritance:"
+msgstr ""
+"Om dubbele administratieve invoer bij zakelijke accounts met tientallen "
+"dochterlocaties en contacten te voorkomen, past CURQ geautomatiseerde "
+"top-down overname van configuraties toe:"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:113
+#: f9ac12f10ed44c25a6e0b90d496ab4c8
+msgid ""
+"**Pricelist & Currency Cascading**: Assigning a wholesale pricelist or "
+"specific currency to the parent company automatically applies that "
+"pricing structure across all linked employee contacts and delivery "
+"locations."
+msgstr ""
+"**Doorwerking van prijslijst en valuta**: Het toewijzen van een "
+"groothandelsprijslijst of specifieke valuta aan het moederbedrijf past "
+"die prijsstructuur automatisch toe op alle gekoppelde werknemerscontacten"
+" en afleverlocaties."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:114
+#: fca687fed3b04402abe35e3c9d3b5a10
+msgid ""
+"**Fiscal Position & Tax Mapping**: Domestic or international tax rules "
+"configured on the parent record dynamically govern all child branches."
+msgstr ""
+"**Fiscale positie en belastingtoewijzing**: Binnenlandse of "
+"internationale belastingregels die op het hoofdrecord zijn "
+"geconfigureerd, zijn dynamisch van toepassing op alle onderliggende "
+"filialen."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:115
+#: 39a542a79e7342a387a98f684e24fbb2
+msgid ""
+"**Address Synchronization**: When a corporate headquarters updates its "
+"primary corporate address, all linked individual employees without custom"
+" override addresses update automatically, maintaining pristine database "
+"hygiene without manual overhead."
+msgstr ""
+"**Adressynchronisatie**: Wanneer een hoofdkantoor zijn primaire "
+"bedrijfsadres bijwerkt, worden alle gekoppelde individuele werknemers "
+"zonder afwijkend overschrijvend adres automatisch bijgewerkt, wat zorgt "
+"voor een zuivere database zonder handmatige werklast."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:119
+#: 56d83c9a1ca84aaf8fd52636f2b0b19a
+msgid "6. Summary: Business Problem vs. CURQ Solution"
+msgstr "6. Samenvatting: Bedrijfsprobleem versus CURQ-oplossing"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:87
+#: b76dc793918246b5ab226789ed83817b
+msgid "Business Challenge"
+msgstr "Zakelijke uitdaging"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:87
+#: c070408ae5b34588ab684df85c9f6642
+msgid "Traditional Legacy Approach"
+msgstr "Traditionele verouderde aanpak"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:87
+#: 55a0db737acb41d7a4cc513249909f9c
+msgid "How CURQ Solves It"
+msgstr "Hoe CURQ dit oplost"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:87
+#: 6839dccfb7fd4dcda949bdb50b74229f
+msgid "**Dual-Role Counterparties**"
+msgstr "**Commerciële tegenpartijen met dubbele rol**"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:87
+#: 07eb877dce7d4817bd203b6bcc5739a4
+msgid ""
+"Separate customer and vendor tables create duplicate records, isolated "
+"credit limits, and fragmented balances."
+msgstr ""
+"Afzonderlijke klant- en leverancierstabellen creëren dubbele records, "
+"geïsoleerde kredietlimieten en gefragmenteerde saldi."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:87
+#: f539b1861d604dc9a2532315710a6b07
+msgid ""
+"Unified Partner model allows the same record to hold both sales orders "
+"and vendor bills, providing a single 360-degree ledger."
+msgstr ""
+"Het uniforme relatiemodel stelt hetzelfde record in staat om zowel "
+"verkooporders als leveranciersfacturen te bevatten, wat één enkel "
+"360-gradenoverzicht biedt."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:87
+#: 65d4430c7a9b49a18488c530b77e0c9e
+msgid "**Logistics Desynchronization**"
+msgstr "**Logistieke desynchronisatie**"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:87
+#: 21bc1cbfc184489dba68ce917f1aeba5
+msgid ""
+"Single address field forces shipping and billing to the same location, "
+"sending freight to offices or invoices to docks."
+msgstr ""
+"Eén enkel adresveld dwingt verzending en facturatie naar dezelfde "
+"locatie, waardoor vracht naar kantoren of facturen naar laaddocks worden "
+"gestuurd."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:87
+#: da69e0260d0e4184ad9395a35f18cbc8
+msgid ""
+"Dedicated address types (Delivery, Invoice, Other) automatically route "
+"warehouse pickings and accounting invoices to distinct locations."
+msgstr ""
+"Toegewijde adrestypes (Afleveradres, Factuuradres, Ander adres) sturen "
+"magazijnleveringen en boekhoudfacturen automatisch naar verschillende "
+"locaties."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:87
+#: 106fc3a0e90c4690b541a8526df20697
+msgid "**Administrative Redundancy**"
+msgstr "**Administratieve redundantie**"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:87
+#: bf0b547c6e094938b2eeddf1cf1d5194
+msgid ""
+"Payment terms, pricelists, and tax positions must be manually configured "
+"on every single employee and branch contact."
+msgstr ""
+"Betalingsvoorwaarden, prijslijsten en belastingposities moeten handmatig "
+"worden geconfigureerd op elk afzonderlijk werknemers- en filiaalcontact."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:87
+#: cafd60a0a37348ba8ea597dbdf9b147c
+msgid ""
+"Top-down inheritance cascades credit terms, wholesale pricelists, and "
+"fiscal positions from the parent company to all linked records."
+msgstr ""
+"Overname van boven naar beneden zorgt ervoor dat kredietvoorwaarden, "
+"groothandelsprijslijsten en fiscale posities van het moederbedrijf "
+"doorwerken naar alle gekoppelde records."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:87
+#: 2e98368140904dae890cb009d8408de5
+msgid "**Disjointed Communication**"
+msgstr "**Gefragmenteerde communicatie**"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:87
+#: ec4c06837d474d0d9c6dcc587b57a0ff
+msgid ""
+"Emails and internal notes are scattered across departmental silos, "
+"leaving sales, billing, and support out of sync."
+msgstr ""
+"E-mails en interne notities liggen verspreid over afdelingssilo's, "
+"waardoor verkoop, facturatie en support niet synchroon lopen."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:87
+#: 722981392bfa4a2b8c78a7291c19c09d
+msgid ""
+"Centralized Chatter feed consolidates all commercial correspondence, "
+"quotes, and audit history onto the partner's unified timeline."
+msgstr ""
+"De centrale Chatter-feed brengt alle commerciële correspondentie, "
+"offertes en audithistorie samen op de uniforme tijdlijn van de relatie."
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:130
+#: 2903a16017c845688004ace608ef2418
+msgid "Related Documentation"
+msgstr "Gerelateerde documentatie"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:132
+#: 08641379499047e6aaa3015fa91298e0
+msgid ""
+"[Understanding Contact Deduplication and Data Integrity](./02"
+"-understanding-contact-deduplication-and-data-integrity.md)"
+msgstr ""
+"[Inzicht in ontdubbeling van contacten en gegevensintegriteit](./02"
+"-understanding-contact-deduplication-and-data-integrity.md)"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:133
+#: 2d07061d029c45b78e512c863976a5de
+msgid ""
+"[Overview & Create Your First Contact](../getting-started/01-create-your-"
+"first-contact.md)"
+msgstr ""
+"[Overzicht & Maak uw eerste contact aan](../getting-started/01-create-"
+"your-first-contact.md)"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:134
+#: 192a87a3267f475abc8414ca3ef65e38
+msgid ""
+"[Create and Manage Contacts](../task-guides/01-create-and-manage-"
+"contacts.md)"
+msgstr ""
+"[Contacten aanmaken en beheren](../task-guides/01-create-and-manage-"
+"contacts.md)"
+
+#: ../../docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:135
+#: 8bddc5c40a304d32ab606cd11e9ab641
+msgid ""
+"[Contact Form Field Definitions](../settings-and-fields/01-contact-form-"
+"field-definitions.md)"
+msgstr ""
+"[Velddefinities van het contactformulier](../settings-and-fields/01"
+"-contact-form-field-definitions.md)"
+

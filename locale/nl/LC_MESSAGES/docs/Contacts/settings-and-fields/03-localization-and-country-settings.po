@@ -1,0 +1,357 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md:1
+#: 544a954eeecd4caaae091b1e9af6533f
+msgid "Geographic and Localization Settings"
+msgstr "Geografische en lokalisatie-instellingen"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md:3
+#: fb8c3cf96adf4d94a7421bc4778faac8
+msgid ""
+"This document details the configuration parameters, ISO standards, and "
+"data tables governing geographic localization in CURQ."
+msgstr ""
+"Dit document beschrijft de configuratieparameters, ISO-standaarden en "
+"gegevenstabellen voor geografische lokalisatie in CURQ."
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md:7
+#: 3a63c08cea754502a14cab55c7568da6
+msgid "1. Country Fields"
+msgstr "1. Landvelden"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 075cef5ecc40494489130ff51cfe5e90 237a3449c960427ca563bd89bcbfca90
+#: 23f908519a3048049b3750e279f25721 380009f6d90d49edbe1dafa3bad691d5
+msgid "Field Name"
+msgstr "Veldnaam"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 10fc54c63160493f9e7fd84bd37e8edf 4d1d7428692444fbad01411cb896373a
+#: 5071b16cb7d14ff8a91e302a5c797f48 8306fd4c230e488b80e5c0884af3a7c5
+msgid "Description"
+msgstr "Beschrijving"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: da154f49fd1f4e2f9e67b7fcd8ba7ece
+msgid "**Country Name**"
+msgstr "**Landnaam**"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 1b1503f653c947c699cb60dbc4f25e2a
+msgid "Official sovereign nation name (e.g., `United States`, `Germany`)."
+msgstr ""
+"Officiële soevereine landnaam (bijv. `Nederland`, `België`, `Verenigde "
+"Staten`)."
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 84eab433cc074ff4ba0da2c6294e9e8b
+msgid "**Country Code**"
+msgstr "**Landcode**"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 3665df3e25f74b7296d784c7f9c75d46
+msgid ""
+"Two-letter ISO 3166-1 alpha-2 country code (e.g., `US`, `DE`, `FR`, "
+"`IN`). Used in tax validation and international address matching."
+msgstr ""
+"Tweeletterige ISO 3166-1 alpha-2 landcode (bijv. `NL`, `BE`, `US`, `DE`)."
+" Wordt gebruikt bij belastingvalidatie en internationale "
+"adresvergelijking."
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: bc4f29ea30874d5da75126ca3d0d2180
+msgid "**Country Calling Code**"
+msgstr "**Landnetnummer**"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 92c924366096444891f0f32d065d3ab8
+msgid ""
+"International dialing code prefix (e.g., `1`, `49`, `91`) used to format "
+"telephone and mobile inputs."
+msgstr ""
+"Internationaal landnetnummer (bijv. `31`, `32`, `1`, `49`) gebruikt voor "
+"de formattering van telefoon- en mobiele invoer."
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 0d28325eb4194736bf322d4e0af41cb4
+msgid "**Currency**"
+msgstr "**Valuta**"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 8a1d044911df4dbcaf50aab572bc5d40
+msgid ""
+"Default transactional currency assigned when creating sales orders and "
+"invoices with partners in this nation."
+msgstr ""
+"Standaard transactievaluta die wordt toegewezen bij het aanmaken van "
+"verkooporders en facturen voor relaties in dit land."
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: b58764100fff4076bffa112a0dae25c0
+msgid "**Vat Label**"
+msgstr "**Btw-label**"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 81732a07b3dc4324b549da887139d025
+msgid ""
+"Country-specific tax identifier label displayed on contact forms "
+"replacing the generic \"Tax ID\" (e.g., `VAT`, `GSTIN`, `UID`, `EIN`)."
+msgstr ""
+"Landspecifiek belastinglabel dat op contactformulieren wordt getoond ter "
+"vervanging van het algemene \"Btw-nummer\" (bijv. `Btw`, `KvK`, `GSTIN`, "
+"`UID`)."
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 38d6d5dd80134694878815a7c6055e67
+msgid "**Enforce Cities**"
+msgstr "**Plaatsen afdwingen**"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 19099c748fd7493da562fbcf9e899538
+msgid ""
+"When enabled, requires contact addresses in this nation to choose an "
+"existing registered city rather than entering arbitrary text."
+msgstr ""
+"Indien ingeschakeld, moeten contactadressen in dit land een bestaande "
+"geregistreerde plaats kiezen in plaats van willekeurige tekst in te "
+"voeren."
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 100dc4eb12bf44fa93d4e3b5a474a742
+msgid "**Zip Required**"
+msgstr "**Postcode verplicht**"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 7e904b7146b24bb9ac79b7d872f0e058
+msgid ""
+"When enabled, prevents saving an address record if the postal/ZIP code is"
+" omitted."
+msgstr ""
+"Indien ingeschakeld, voorkomt dit het opslaan van een adresrecord als de "
+"postcode ontbreekt."
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 714a7b05413c48f7b21a3c5f95777177
+msgid "**State Required**"
+msgstr "**Staat/provincie verplicht**"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 36ddb01f25d0414ebd565fa4a2224ccb
+msgid ""
+"When enabled, prevents saving an address record if the federal "
+"state/province is omitted."
+msgstr ""
+"Indien ingeschakeld, voorkomt dit het opslaan van een adresrecord als de "
+"staat of provincie ontbreekt."
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: c1154fb9d91a4ee39d858f03387c2ef9
+msgid "**States**"
+msgstr "**Staten/Provincies**"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 00bc8f5629344e798997f349c0a35dd4
+msgid ""
+"Registry of administrative subdivisions (states, provinces, cantons) "
+"recognized for this nation."
+msgstr ""
+"Register van bestuurlijke onderverdelingen (provincies, staten, kantons) "
+"voor dit land."
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md:23
+#: 96d33222b36e40a896eb6e8231a9e291
+msgid "2. Federal State Fields"
+msgstr "2. Velden staat / provincie"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 26efd357b09f4033bbac6c8908f5307a
+msgid "**State Name**"
+msgstr "**Naam provincie/staat**"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 433d94cd936a4b6fb861857152a0d36b
+msgid ""
+"Full name of the state, province, or canton (e.g., `California`, "
+"`Bavaria`)."
+msgstr ""
+"Volledige naam van de provincie, staat of het kanton (bijv. `Gelderland`,"
+" `Beieren`, `Californië`)."
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 696bad441b8844f2bdd527e1bc480164
+msgid "**State Code**"
+msgstr "**Code provincie/staat**"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 966c3e2a4fbf49b4949522c0226f2428
+msgid ""
+"Standard postal or fiscal abbreviation (e.g., `CA`, `BY`, `ON`) printed "
+"on shipping manifests and tax reports."
+msgstr ""
+"Standaard postale of fiscale afkorting (bijv. `GE`, `BY`, `CA`) afgedrukt"
+" op vrachtbrieven en belastingrapporten."
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 8b51aee06de945219c4ff8ed03c39357 dbe7076f2c68472b99d983fb889671f3
+msgid "**Country**"
+msgstr "**Land**"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 76d5cdc6500f483783eb4bd2ac7a20c7
+msgid "Sovereign nation to which this administrative subdivision belongs."
+msgstr "Soevereine natie waartoe deze bestuurlijke onderverdeling behoort."
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md:33
+#: 3e76c7af8c024a01992ce1129c4b69fd
+msgid "3. City Fields"
+msgstr "3. Plaatsvelden"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 7b33faca68b549509e10de3fda805048
+msgid "**Name**"
+msgstr "**Naam**"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 43e351f5034c4ef58827faf1e010c211
+msgid "Official municipality or town name (e.g., `Austin`, `Munich`)."
+msgstr ""
+"Officiële naam van de gemeente of plaats (bijv. `Amsterdam`, `Rotterdam`,"
+" `München`)."
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 06d84dfdf57241c4b15aed3ebda606be
+msgid "**Zip**"
+msgstr "**Postcode**"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 7296ea501d3f4171ae395a0173539e8a
+msgid ""
+"Postal code associated with this municipality. Triggers automated address"
+" completion when typed on contact forms."
+msgstr ""
+"Postcode gekoppeld aan deze gemeente. Activeert automatische "
+"adresaanvulling wanneer deze op contactformulieren wordt getypt."
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 1ed92c6c5b94433e9a2093ef7087a00f
+msgid "Sovereign nation where the city is located."
+msgstr "Soevereine natie waar de plaats zich bevindt."
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 38fafa69663d4c2892133855d0985b7e
+msgid "**State**"
+msgstr "**Staat/provincie**"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: a51574ed660f49ada816aa484df5eaf5
+msgid "Subordinate state or province governing this municipality."
+msgstr "Bovenliggende provincie of staat die deze gemeente bestuurt."
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md:44
+#: 19e137beda0a453ca6848ed389b1ead0
+msgid "4. Country Group Fields"
+msgstr "4. Velden landengroep"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: e6fab429fb8a4141984d516d61d5516e
+msgid "**Group Name**"
+msgstr "**Groepsnaam**"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 7277e0fdcd314cd7b96775a662f0f70d
+msgid ""
+"Name of the regional or economic zone (e.g., `European Union`, `North "
+"America`, `SEPA`)."
+msgstr ""
+"Naam van de regionale of economische zone (bijv. `Europese Unie`, "
+"`Benelux`, `SEPA`)."
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 4b8dd996c2b245bf96caa68938409bb7
+msgid "**Countries**"
+msgstr "**Landen**"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: b42e580d89a24b0b9f47f1bfb52fff96
+msgid ""
+"Set of member nations belonging to this economic or geographic trade "
+"cluster."
+msgstr ""
+"Groep lidstaten die deel uitmaken van dit economische of geografische "
+"handelsblok."
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 3322e018b1034e40a326adfc87380f88
+msgid "**Pricelists**"
+msgstr "**Prijslijsten**"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md
+#: 903ee810ea784fbb98251f1db2d56797
+msgid ""
+"Commercial sales pricelists automatically scoped to partners residing "
+"within member countries of this group."
+msgstr ""
+"Commerciële verkoopprijslijsten die automatisch van toepassing zijn op "
+"relaties die gevestigd zijn in de lidstaten van deze groep."
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md:54
+#: 3484ae16fcdf4139b3410794a3774afd
+msgid "Related Documentation"
+msgstr "Gerelateerde documentatie"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md:56
+#: fe85c060c9254234816741452f39d329
+msgid ""
+"[Bank Account Fields and Security Badges](./02-bank-account-security-and-"
+"fields.md)"
+msgstr ""
+"[Bankrekeningvelden en beveiligingsbadges](./02-bank-account-security-"
+"and-fields.md)"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md:57
+#: b2fcf41977e948cca4e380e71c5b2538
+msgid "[Contact Form Field Definitions](./01-contact-form-field-definitions.md)"
+msgstr ""
+"[Velddefinities van het contactformulier](./01-contact-form-field-"
+"definitions.md)"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md:58
+#: f2cb6ef208ee4936a61e42a1087b87db
+msgid ""
+"[Configure Geographic Data and Country Groups](../task-guides/09"
+"-configure-geographic-localization.md)"
+msgstr ""
+"[Geografische gegevens en landengroepen configureren](../task-guides/09"
+"-configure-geographic-localization.md)"
+
+#: ../../docs/Contacts/settings-and-fields/03-localization-and-country-settings.md:59
+#: 4088944cc3294591aa65cba3e1eac4b7
+msgid ""
+"[Understanding Unified Partner Architecture and Hierarchies](../core-"
+"concepts/01-understanding-unified-partner-architecture-and-"
+"hierarchies.md)"
+msgstr ""
+"[Inzicht in uniforme relatiearchitectuur en hiërarchieën](../core-"
+"concepts/01-understanding-unified-partner-architecture-and-"
+"hierarchies.md)"
+

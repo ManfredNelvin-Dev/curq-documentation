@@ -1,0 +1,801 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:1
+#: 2309c2f9a9f542659d327f5b75d24484
+msgid "Understanding Contact Deduplication and Data Integrity"
+msgstr "Inzicht in ontdubbeling van contacten en gegevensintegriteit"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:3
+#: 18056c6c865343b4b3e67f270ff94b4e
+msgid ""
+"Duplicate contacts are more than an address-book problem. In an "
+"integrated business system, customer records connect sales opportunities,"
+" quotations, invoices, deliveries, and communication history. When the "
+"same customer exists under multiple records, these relationships can "
+"become fragmented, making it harder for teams to maintain consistent "
+"information and understand the complete business relationship."
+msgstr ""
+"Dubbele contacten zijn meer dan een adresboekprobleem. In een "
+"geïntegreerd bedrijfssysteem verbinden klantrecords verkoopkansen, "
+"offertes, facturen, leveringen en communicatiegeschiedenis. Wanneer "
+"dezelfde klant onder meerdere records voorkomt, kunnen deze relaties "
+"gefragmenteerd raken, waardoor het voor teams moeilijker wordt om "
+"consistente informatie te onderhouden en de volledige zakelijke relatie "
+"te begrijpen."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:5
+#: 0d7df68b85dc452f9bdd9d7c52567043
+msgid ""
+"This article explains why duplicate contacts create operational problems,"
+" how contact merging differs from archiving, and why preserving "
+"relationships between contacts and business transactions matters in CURQ."
+msgstr ""
+"Dit artikel legt uit waarom dubbele contacten operationele problemen "
+"veroorzaken, hoe het samenvoegen van contacten verschilt van archiveren "
+"en waarom het behoud van relaties tussen contacten en zakelijke "
+"transacties van belang is in CURQ."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:9
+#: 3395c4003790451fb3a243f06907daea
+msgid "1. The Business Problem: One Customer, Multiple Records"
+msgstr "1. Het bedrijfsprobleem: Eén klant, meerdere records"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:11
+#: 2ac8b7c0981f4cc99ca90579524f301b
+msgid ""
+"Imagine that a company named Acme Industries already exists in CURQ. A "
+"salesperson creates a customer record using the name Acme Industries "
+"Ltd., while another employee creates a second record as Acme Industrial."
+msgstr ""
+"Stel dat er in CURQ al een bedrijf bestaat met de naam Acme Industries. "
+"Een verkoper maakt een klantrecord aan onder de naam Acme Industries "
+"Ltd., terwijl een andere medewerker een tweede record aanmaakt als Acme "
+"Industrial."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:13
+#: 2efaeeb7c1d34e5980d0448f80af2898
+msgid ""
+"Both records represent the same business, but CURQ may treat them as "
+"separate contacts until someone identifies and resolves the duplication. "
+"Over time, different transactions and communications may become "
+"associated with different records."
+msgstr ""
+"Beide records vertegenwoordigen hetzelfde bedrijf, maar CURQ kan ze als "
+"afzonderlijke contacten behandelen totdat iemand de duplicatie "
+"identificeert en oplost. Na verloop van tijd kunnen verschillende "
+"transacties en communicaties gekoppeld raken aan verschillende records."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:15
+#: 9dc18da49e094aa99d2aa33ebd993c13
+msgid "1.1 Fragmented Customer Information"
+msgstr "1.1 Gefragmenteerde klantinformatie"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:16
+#: 6ec18732aa6646f5943a204a27b0bc60
+msgid ""
+"When multiple records represent the same customer, employees may not know"
+" which record contains the most accurate or complete information."
+msgstr ""
+"Wanneer meerdere records dezelfde klant vertegenwoordigen, weten "
+"medewerkers mogelijk niet welk record de meest accurate of volledige "
+"informatie bevat."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:18
+#: 34ef3df4e42d47e2b14d79ca3dcfea42
+msgid "For example:"
+msgstr "Bijvoorbeeld:"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:19
+#: 91de7014b55c4487aaff381c023ae5ca
+msgid "Sales quotations are associated with one contact."
+msgstr "Verkoopoffertes zijn gekoppeld aan het ene contact."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:20
+#: ee1c3b7f90b7496191d310e5d3747457
+msgid "Previous orders and invoices are associated with another."
+msgstr "Eerdere orders en facturen zijn gekoppeld aan een ander contact."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:21
+#: 7be745968adf4e8a90e6f8701fdb9e14
+msgid "Emails, meeting notes, and activities are spread across both records."
+msgstr ""
+"E-mails, vergadernotities en activiteiten zijn verspreid over beide "
+"records."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:23
+#: c92c9464a6cd4e22b7e62270d3921996
+msgid ""
+"Employees may have to search multiple records to understand the "
+"customer's history. They may also create additional quotations or "
+"activities without realizing that another employee is already working "
+"with the same customer."
+msgstr ""
+"Medewerkers moeten mogelijk meerdere records doorzoeken om de "
+"klanthistorie te begrijpen. Zij kunnen ook aanvullende offertes of "
+"activiteiten aanmaken zonder te beseffen dat een andere medewerker al met"
+" dezelfde klant bezig is."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:25
+#: 6a4ec28f52ad44ebb7b8f9a7a4cc30a5
+msgid "1.2 Inconsistent Business Decisions"
+msgstr "1.2 Inconsistente zakelijke beslissingen"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:26
+#: 74ee772abc854444a37c5909483d3d35
+msgid ""
+"Duplicate records can make it harder to evaluate a customer's overall "
+"relationship with the business."
+msgstr ""
+"Dubbele records kunnen het lastiger maken om de totale relatie van een "
+"klant met het bedrijf te beoordelen."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:28
+#: 7b4aa6576ad74966a14b2e84cc4dcf71
+msgid ""
+"If transaction history is split across several records, users may not see"
+" the complete picture when reviewing previous sales, outstanding "
+"balances, or ongoing opportunities."
+msgstr ""
+"Als de transactiegeschiedenis is verdeeld over verschillende records, "
+"zien gebruikers mogelijk niet het volledige beeld bij het beoordelen van "
+"eerdere verkopen, openstaande saldi of lopende verkoopkansen."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:30
+#: 7ffa39aa13f94d3c806b3ad235fde695
+msgid ""
+"This does not automatically mean that every duplicate causes a financial "
+"error. However, fragmented information increases the risk of incomplete "
+"reviews, inconsistent customer handling, and inaccurate reporting."
+msgstr ""
+"Dit betekent niet automatisch dat elk duplicaat leidt tot een financiële "
+"fout. Gefragmenteerde informatie vergroot echter wel het risico op "
+"onvolledige beoordelingen, inconsistente klantbehandeling en "
+"onnauwkeurige rapportages."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:32
+#: c85cd53e033b46d8b357a20ffe1686fd
+msgid "1.3 The Risk of Removing the Wrong Record"
+msgstr "1.3 Het risico van het verwijderen van het verkeerde record"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:33
+#: 2be4203de985461285405967e609099c
+msgid ""
+"Deleting a duplicate may appear to be a simple cleanup operation. "
+"However, a contact can be connected to many other business records."
+msgstr ""
+"Het verwijderen van een duplicaat lijkt wellicht een eenvoudige "
+"opschoonactie. Een contact kan echter verbonden zijn met vele andere "
+"bedrijfsrecords."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:35
+#: 457555c871274d59bd5e542a6c8d64d3
+msgid ""
+"A contact associated with historical invoices, sales orders, or CRM "
+"opportunities is not just an isolated entry in an address book. Removing "
+"it without considering those relationships can affect access to related "
+"information or conflict with database restrictions."
+msgstr ""
+"Een contact dat is gekoppeld aan historische facturen, verkooporders of "
+"CRM-kansen is niet zomaar een geïsoleerde vermelding in een adresboek. "
+"Het verwijderen ervan zonder rekening te houden met die relaties kan de "
+"toegang tot gerelateerde informatie beïnvloeden of in strijd zijn met "
+"databaserestricties."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:37
+#: fb63121d984e44e3b4f7fa8ea1c417a7
+msgid ""
+"The challenge is therefore twofold: identify duplicate records and "
+"resolve them without unnecessarily losing business context."
+msgstr ""
+"De uitdaging is daarom tweeledig: identificeer dubbele records en los "
+"deze op zonder onnodig zakelijke context te verliezen."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:41
+#: bc2206a30ced41d3a3c1142a4f825c06
+msgid "2. Why Contact Records Are Connected to Business Data"
+msgstr "2. Waarom contactrecords verbonden zijn met bedrijfsgegevens"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:43
+#: bd5d9bee7ecd4d4b87cd5cf1ee207241
+msgid ""
+"CURQ's Contacts module is part of a wider business system. Contact "
+"records can be referenced by other applications, depending on the "
+"installed modules and how the system is configured."
+msgstr ""
+"De module Contacten van CURQ maakt deel uit van een breder "
+"bedrijfssysteem. Naar contactrecords kan worden verwezen vanuit andere "
+"applicaties, afhankelijk van de geïnstalleerde modules en de inrichting "
+"van het systeem."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:45
+#: 53264e4f9a1e4f578f2a1d69f3e5bfe4
+msgid "A simplified view of these relationships is shown below:"
+msgstr "Een vereenvoudigde weergave van deze relaties wordt hieronder weergegeven:"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:60
+#: 2710a72833154f8c8ebd3fc5fd7c5182
+msgid ""
+"These relationships explain why contact cleanup requires more care than "
+"deleting a duplicate row from a spreadsheet."
+msgstr ""
+"Deze relaties verklaren waarom het opschonen van contacten meer "
+"zorgvuldigheid vereist dan het verwijderen van een dubbele rij uit een "
+"spreadsheet."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:62
+#: 23107cff1dda4ec8aa0223b114977cbf
+msgid ""
+"The contact provides a common point of reference for business "
+"transactions. Maintaining that relationship helps users access relevant "
+"information and understand how a customer or supplier has interacted with"
+" the organization."
+msgstr ""
+"Het contact biedt een gemeenschappelijk referentiepunt voor zakelijke "
+"transacties. Het behoud van die relatie helpt gebruikers toegang te "
+"krijgen tot relevante informatie en te begrijpen hoe een klant of "
+"leverancier interactie heeft gehad met de organisatie."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:64
+#: 10fc99c1acb840778d59f6d73916fcf9
+msgid ""
+"The exact relationships available depend on the modules installed and the"
+" records created in the system."
+msgstr ""
+"De exacte relaties die beschikbaar zijn, hangen af van de geïnstalleerde "
+"modules en de records die in het systeem zijn aangemaakt."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:68
+#: 34459ff4391740b597cbf60e5676d84c
+msgid "3. How CURQ Addresses Duplicate Contacts"
+msgstr "3. Hoe CURQ omgaat met dubbele contacten"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:70
+#: bd58607444924dd29389625c58a69e0c
+msgid ""
+"CURQ provides contact-management functionality that allows users to "
+"identify duplicate records and merge them when they represent the same "
+"person or organization."
+msgstr ""
+"CURQ biedt contactbeheerfunctionaliteit waarmee gebruikers dubbele "
+"records kunnen identificeren en samenvoegen wanneer zij dezelfde persoon "
+"of organisatie vertegenwoordigen."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:72
+#: 9e7fbe4d29114ef3b67b46900a9bc2db
+msgid ""
+"The objective is to reduce unnecessary duplication while maintaining a "
+"usable, consistent set of contact records."
+msgstr ""
+"Het doel is onnodige duplicatie te verminderen met behoud van een "
+"bruikbare, consistente set contactrecords."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:74
+#: 2620c1ef8b724bb8830338eb6c782957
+msgid "3.1 Identify Records That Represent the Same Entity"
+msgstr "3.1 Records identificeren die dezelfde entiteit vertegenwoordigen"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:75
+#: 1d9266b93c3d4e059a1deb5a542056a9
+msgid ""
+"Duplicate identification begins with recognizing that different records "
+"may refer to the same real-world person or organization."
+msgstr ""
+"Het identificeren van duplicaten begint met het herkennen dat "
+"verschillende records naar dezelfde werkelijke persoon of organisatie "
+"kunnen verwijzen."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:77
+#: 800bd016cbcb47fb977dc30d1307f69e
+msgid "Users can compare information such as:"
+msgstr "Gebruikers kunnen gegevens vergelijken zoals:"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:78
+#: 4eced78f581e4ba1b1c079aa72877306
+msgid "Contact or company name."
+msgstr "Contact- of bedrijfsnaam."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:79
+#: 358b3b7df8b747aa8bd73887941ce309
+msgid "Email address and telephone number."
+msgstr "E-mailadres en telefoonnummer."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:80
+#: ec84fdc2bef2432fae00a6371f6a3719
+msgid "Company affiliation and address."
+msgstr "Bedrijfskoppeling en adres."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:81
+#: 28401a61db6145379d79291d633f3926
+msgid "Existing transactions and communication history."
+msgstr "Bestaande transacties en communicatiegeschiedenis."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:83
+#: 8d10efa2c9114b3cb8f74b0ef148e1fe
+msgid ""
+"Similar names alone do not prove that two records are duplicates. "
+"Different branches, subsidiaries, or people within the same organization "
+"may legitimately require separate records. Users should therefore review "
+"the available information before merging contacts."
+msgstr ""
+"Gelijkaardige namen bewijzen op zichzelf niet dat twee records duplicaten"
+" zijn. Verschillende filialen, dochterondernemingen of personen binnen "
+"dezelfde organisatie kunnen legitiem afzonderlijke records vereisen. "
+"Gebruikers dienen daarom de beschikbare informatie te beoordelen alvorens"
+" contacten samen te voegen."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:85
+#: 089c34f319c14628bc9f7aabb07d5735
+msgid "3.2 Merge Genuine Duplicates"
+msgstr "3.2 Echte duplicaten samenvoegen"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:86
+#: 7e9e81f59d2242109a05dabdc88140b4
+msgid ""
+"When two or more records represent the same entity, merging can "
+"consolidate them into a selected surviving contact."
+msgstr ""
+"Wanneer twee of meer records dezelfde entiteit vertegenwoordigen, kunnen "
+"ze door samenvoeging worden geconsolideerd in een gekozen overblijvend "
+"contact."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:88
+#: 5755acd3c06242509c8f6a474964ddbe
+msgid "Conceptually, the process is:"
+msgstr "Conceptueel verloopt dit proces als volgt:"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:104
+#: eed6308e5ddc4f0db39b57a4904268bd
+msgid ""
+"The purpose of merging is to reduce duplicate contact entries and "
+"maintain a more coherent customer or supplier record."
+msgstr ""
+"Het doel van samenvoegen is het aantal dubbele contactitems te "
+"verminderen en een consistenter klant- of leveranciersdossier te "
+"behouden."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:106
+#: 5c704499f62f4fd58b35c7a062a3a958
+msgid ""
+"The precise behavior of the merge operation—including which field values "
+"are retained, how related records are handled, and which information is "
+"transferred—depends on the implemented functionality. Users should review"
+" the resulting contact and verify important related records after "
+"merging."
+msgstr ""
+"Het exacte gedrag van de samenvoegbewerking (inclusief welke veldwaarden "
+"behouden blijven, hoe gerelateerde records worden afgehandeld en welke "
+"informatie wordt overgedragen) hangt af van de geïmplementeerde "
+"functionaliteit. Gebruikers dienen na het samenvoegen het resulterende "
+"contact te controleren en belangrijke gerelateerde records te verifiëren."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:108
+#: 57eff440a6254aac8c9c4845e171c7a5
+msgid ""
+"For the step-by-step procedure, see [**Merge Duplicate Contacts"
+"**](../task-guides/03-merge-duplicate-contacts.md)."
+msgstr ""
+"Zie [**Dubbele contacten samenvoegen**](../task-guides/03-merge-"
+"duplicate-contacts.md) voor de stapsgewijze procedure."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:110
+#: 5b4605c42d164249bcc7dcf4453cb7af
+msgid "3.3 Archive Contacts That Are No Longer Active"
+msgstr "3.3 Contacten archiveren die niet langer actief zijn"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:111
+#: 8ca1eba966f1486a8ad295bfd50c8d0a
+msgid ""
+"Not every contact that should disappear from day-to-day work is a "
+"duplicate. A supplier may stop trading, a customer relationship may end, "
+"or an individual contact may no longer be active. In these situations, "
+"archiving may be more appropriate than merging."
+msgstr ""
+"Niet elk contact dat uit de dagelijkse werkzaamheden moet verdwijnen, is "
+"een duplicaat. Een leverancier kan zijn activiteiten staken, een "
+"klantrelatie kan eindigen of een individueel contact kan niet langer "
+"actief zijn. In deze situaties kan archiveren geschikter zijn dan "
+"samenvoegen."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: d384930298a3498da983bea9acd90a2e
+msgid "Action"
+msgstr "Actie"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: 917f63eb5a88433b9ad7bc6aca44be51
+msgid "Purpose"
+msgstr "Doel"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: 143d77c6ca3540a6949e0788dc98673c
+msgid "When to Use It"
+msgstr "Wanneer te gebruiken"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: 053e0714390247a6bed5a969476c9a74
+msgid "**Merge**"
+msgstr "**Samenvoegen**"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: 5dcabe78f9744d8ba4fbcf429993b621
+msgid "Resolve duplicate records representing the same entity"
+msgstr "Los dubbele records op die dezelfde entiteit vertegenwoordigen"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: 346a44b143ca4dd8b63e2fba83d0019b
+msgid "Two records describe the same customer, supplier, or person"
+msgstr "Twee records beschrijven dezelfde klant, leverancier of persoon"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: c7dc0a35b8034752bc290653c5f987e8
+msgid "**Archive**"
+msgstr "**Archiveren**"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: fa1b6e7ddfcb4b85a2ff12d6d2c07e99
+msgid "Deactivate a record that should no longer be used in routine operations"
+msgstr ""
+"Deactiveer een record dat niet langer in routinematige werkzaamheden mag "
+"worden gebruikt"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: 936232aa94594a75bff0f8b4ed2cb018
+msgid ""
+"A genuine contact is inactive but may still be relevant to historical "
+"transactions"
+msgstr ""
+"Een authentiek contact is inactief maar kan nog steeds relevant zijn voor"
+" historische transacties"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:118
+#: 00183166806642f7a52d23773c73cc53
+msgid ""
+"Archiving is conceptually different from deleting a contact. Whether an "
+"archived record remains accessible through particular searches, "
+"dropdowns, or historical views depends on the application's behavior."
+msgstr ""
+"Archiveren verschilt conceptueel van het verwijderen van een contact. Of "
+"een gearchiveerd record toegankelijk blijft via specifieke "
+"zoekopdrachten, vervolgkeuzelijsten of historische weergaven hangt af van"
+" het gedrag van de applicatie."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:120
+#: 8669960500924cdd9c2f632a9d08e0fc
+msgid ""
+"For related contact-management tasks, see [**Create and Manage Contacts"
+"**](../task-guides/01-create-and-manage-contacts.md)."
+msgstr ""
+"Zie [**Contacten aanmaken en beheren**](../task-guides/01-create-and-"
+"manage-contacts.md) voor gerelateerde contactbeheertaken."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:124
+#: a4552193a9f04edca78161849f0a060e
+msgid "4. How Deduplication Improves Data Integrity"
+msgstr "4. Hoe ontdubbeling de gegevensintegriteit verbetert"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:126
+#: 51dbe9cbd5e14a1cbbc7f95f34cdd2fb
+msgid "Resolving duplicates supports several important business objectives:"
+msgstr ""
+"Het oplossen van duplicaten ondersteunt verschillende belangrijke "
+"bedrijfsdoelstellingen:"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:128
+#: dffdb33fbb3845a1a2c93beaaec469cf
+msgid "4.1 A More Complete Customer View"
+msgstr "4.1 Een completer klantbeeld"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:129
+#: 8f62fe59139c46cca82f6817cc287543
+msgid ""
+"Reducing duplicate records makes it easier for employees to locate the "
+"intended contact and review the information associated with it. Where "
+"related transactions and communications are retained or correctly linked,"
+" users can work from a more coherent view of the relationship."
+msgstr ""
+"Het verminderen van dubbele records maakt het voor medewerkers "
+"eenvoudiger om het beoogde contact te vinden en de daaraan gekoppelde "
+"informatie te bekijken. Wanneer gerelateerde transacties en communicatie "
+"behouden blijven of correct zijn gekoppeld, kunnen gebruikers vanuit een "
+"consistenter overzicht van de relatie werken."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:131
+#: 5e09b2e75cde464798f7b9afeba1b7d2
+msgid "4.2 More Consistent Reporting"
+msgstr "4.2 Meer consistente rapportages"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:132
+#: 8109567a0aef48f9bc8e040297bc0132
+msgid ""
+"When the same entity is represented by multiple records, reports grouped "
+"by contact can show fragmented results. Cleaning up genuine duplicates "
+"can reduce this fragmentation, although historical reporting may still "
+"depend on how transactions were recorded and how reports aggregate data."
+msgstr ""
+"Wanneer dezelfde entiteit door meerdere records wordt vertegenwoordigd, "
+"kunnen rapportages gegroepeerd op contact gefragmenteerde resultaten "
+"tonen. Het opschonen van echte duplicaten kan deze fragmentatie "
+"verminderen, hoewel historische rapportages mede afhangen van hoe "
+"transacties zijn vastgelegd en hoe rapporten gegevens consolideren."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:134
+#: 87457f1d7c384d5c8e0e55b75e2b9343
+msgid "4.3 Safer Record Management"
+msgstr "4.3 Veiliger recordbeheer"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:135
+#: 09b8ce81e5784f31bff8b538db33bb8a
+msgid ""
+"Understanding the difference between merging, archiving, and deleting "
+"helps users choose an appropriate action for each situation."
+msgstr ""
+"Inzicht in het verschil tussen samenvoegen, archiveren en verwijderen "
+"helpt gebruikers een passende actie voor elke situatie te kiezen."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:137
+#: 080153d3c2a74696b252de79f9a0f3c0
+msgid ""
+"Because contacts may be referenced by business transactions, users should"
+" not assume that a record is safe to delete merely because it appears "
+"redundant. System restrictions, historical requirements, and related "
+"records should be considered before removal."
+msgstr ""
+"Omdat naar contacten kan worden verwezen vanuit zakelijke transacties, "
+"mogen gebruikers er niet van uitgaan dat een record veilig kan worden "
+"verwijderd louter omdat het overbodig lijkt. Systeembeperkingen, "
+"historische vereisten en gerelateerde records moeten vóór verwijdering in"
+" overweging worden genomen."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:139
+#: ca1157c76c3e413dbbe0cb6e3e429ec0
+msgid "4.4 Better Long-Term Data Quality"
+msgstr "4.4 Betere gegevenskwaliteit op de lange termijn"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:140
+#: f40627fb07b0408f9486634f22b70f5f
+msgid ""
+"Deduplication is most effective when combined with consistent data-entry "
+"practices. Using clear naming conventions, maintaining accurate contact "
+"details, and reviewing records during imports can reduce the creation of "
+"unnecessary duplicates."
+msgstr ""
+"Ontdubbeling is het meest effectief wanneer het wordt gecombineerd met "
+"consistente gegevensinvoerpraktijken. Het gebruik van duidelijke "
+"naamgevingsconventies, het accuraat bijhouden van contactgegevens en het "
+"controleren van records tijdens imports kan het ontstaan van onnodige "
+"duplicaten beperken."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:144
+#: c8d521f4eaa84f629c71fd0a566739f0
+msgid "5. An Example: Cleaning Up a Customer Relationship"
+msgstr "5. Een voorbeeld: Een klantrelatie opschonen"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:146
+#: bc3d8975d00d4278899d2bf9aa6fbd69
+msgid "Consider a business that has two records for the same customer."
+msgstr "Denk aan een bedrijf dat twee records heeft voor dezelfde klant."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:148
+#: 58694181ba1842b18e94d03741814da2
+msgid ""
+"The first record contains the customer's correct company name and contact"
+" details. The second contains an older email address and several "
+"historical interactions."
+msgstr ""
+"Het eerste record bevat de juiste bedrijfsnaam en contactgegevens van de "
+"klant. Het tweede bevat een ouder e-mailadres en diverse historische "
+"interacties."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:150
+#: 4a23ee03215a4c7ab2920f09c2131e22
+msgid ""
+"An effective deduplication strategy evaluates potential matches across "
+"three structured dimensions:"
+msgstr ""
+"Een effectieve ontdubbelingsstrategie beoordeelt potentiële "
+"overeenkomsten over drie gestructureerde dimensies:"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:151
+#: 336f4d572bd5481fa4417f0d3aeb6db8
+msgid ""
+"**Identity and Relationship Verification**: Validating common legal "
+"identifiers, tax registrations, and corporate relationships to confirm "
+"that separate entries indeed represent the same commercial counterparty."
+msgstr ""
+"**Identiteits- en relatieverificatie**: Het valideren van "
+"gemeenschappelijke wettelijke identificatiemiddelen, btw-registraties en "
+"zakelijke relaties om te bevestigen dat afzonderlijke vermeldingen "
+"inderdaad dezelfde commerciële tegenpartij vertegenwoordigen."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:152
+#: 57e41abf7cd7485ba3292edacf7e8883
+msgid ""
+"**Master Record Precedence**: Designating the authoritative surviving "
+"profile based on data completeness, currency of communication channels, "
+"and historical transaction volume."
+msgstr ""
+"**Voorrang van het hoofdrecord**: Het bepalen van het leidende "
+"overblijvende profiel op basis van gegevensvolledigheid, actualiteit van "
+"communicatiekanalen en historisch transactievolume."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:153
+#: 0c3316ae3ab54b218c76674863c7c5d0
+msgid ""
+"**Relational Integrity Preservation**: Ensuring that linked commercial "
+"history—such as sales quotations, open invoices, and communication "
+"chatter—is consolidated into the primary profile without data loss or "
+"broken links."
+msgstr ""
+"**Behoud van relationele integriteit**: Ervoor zorgen dat gekoppelde "
+"commerciële historie (zoals verkoopoffertes, openstaande facturen en "
+"chattercommunicatie) in het primaire profiel wordt geconsolideerd zonder "
+"gegevensverlies of verbroken koppelingen."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:155
+#: d649e34f59564767b68319b4e6439701
+msgid ""
+"The goal is not simply to reduce the number of contacts. It is to "
+"maintain reliable information while preserving the business context that "
+"employees need."
+msgstr ""
+"Het doel is niet louter het aantal contacten te verminderen. Het is het "
+"behouden van betrouwbare informatie met instandhouding van de zakelijke "
+"context die medewerkers nodig hebben."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:159
+#: 4ceb7b45105f464dad5bbfc20664c18b
+msgid "6. Summary: Business Problem and CURQ's Approach"
+msgstr "6. Samenvatting: Bedrijfsprobleem en CURQ's aanpak"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: cacc5cac81e941e2a8fcd030a5a26b71
+msgid "Business Challenge"
+msgstr "Zakelijke uitdaging"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: 92325dbd36bc4649950a8cbfb6c2a4ae
+msgid "Why It Matters"
+msgstr "Waarom het belangrijk is"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: 2f0c44efcba54c08a8f9a2639ae4e72c
+msgid "CURQ Approach"
+msgstr "CURQ-aanpak"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: 1c09bafba800430091b9e2e35fd45500
+msgid "**Multiple records for one customer**"
+msgstr "**Meerdere records voor één klant**"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: 9cefb6f757394df98a2b49c0534840fa
+msgid "Information becomes fragmented"
+msgstr "Informatie raakt gefragmenteerd"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: 1de957de9a204968bc675615208afc2a
+msgid "Identify and merge genuine duplicates"
+msgstr "Identificeer en voeg echte duplicaten samen"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: c5b449cd038646dea38b038fa31d0873
+msgid "**Transactions associated with different records**"
+msgstr "**Transacties gekoppeld aan verschillende records**"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: cd816319d8944d4b97d566fdfe0949d4
+msgid "Employees may not see the complete relationship"
+msgstr "Medewerkers zien mogelijk niet de volledige relatie"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: 2237af60f19b4d4b9da4128c6f8c3fc3
+msgid "Review related records and verify merge results"
+msgstr "Beoordeel gerelateerde records en controleer het samenvoegresultaat"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: 110dc51cb1884e2e8218005b2ab8850c
+msgid "**Inactive contacts remain in routine workflows**"
+msgstr "**Inactieve contacten blijven in routinematige workflows staan**"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: 444b7735d288489a87975b11cf858135
+msgid "Users may select outdated records"
+msgstr "Gebruikers kunnen verouderde records selecteren"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: 7ff8d239e55b41b3a3b8ee01bae9f691
+msgid "Archive contacts when deactivation is appropriate"
+msgstr "Archiveer contacten wanneer deactivering gepast is"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: 654d5654086a4240906ad7a94ac416dc
+msgid "**Inconsistent contact information**"
+msgstr "**Inconsistente contactinformatie**"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: 87e64d230b564448a65bb4400ceedc39
+msgid "Duplicate creation and reporting fragmentation become more likely"
+msgstr ""
+"Het ontstaan van duplicaten en gefragmenteerde rapportages wordt "
+"waarschijnlijker"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:90
+#: c200b215e0ab401c9165984a63741fc3
+msgid "Maintain consistent data-entry practices and periodically review records"
+msgstr "Hanteer consistente gegevensinvoer en controleer records periodiek"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:168
+#: 98345d3fc6b447fabd7da0a59bc6dbe4
+msgid ""
+"Contact deduplication is ultimately a data-quality practice, not just an "
+"administrative cleanup task. By identifying genuine duplicates, choosing "
+"between merging and archiving, and checking the outcome, organizations "
+"can maintain more reliable contact data and reduce confusion across "
+"connected business workflows."
+msgstr ""
+"Ontdubbeling van contacten is uiteindelijk een praktijk voor "
+"gegevenskwaliteit, niet slechts een administratieve opruimtaak. Door "
+"echte duplicaten te identificeren, te kiezen tussen samenvoegen en "
+"archiveren en het resultaat te controleren, kunnen organisaties "
+"betrouwbaardere contactgegevens onderhouden en verwarring in gekoppelde "
+"bedrijfsprocessen verminderen."
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:172
+#: c83a908e027e409eb24ef73152844ed8
+msgid "Related Documentation"
+msgstr "Gerelateerde documentatie"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:174
+#: d07bed7b14ce43898786fed931e8cf8b
+msgid ""
+"[Understanding Unified Partner Architecture and Hierarchies](./01"
+"-understanding-unified-partner-architecture-and-hierarchies.md)"
+msgstr ""
+"[Inzicht in uniforme relatiearchitectuur en hiërarchieën](./01"
+"-understanding-unified-partner-architecture-and-hierarchies.md)"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:175
+#: 39abc9e5c15948a995cb8bfec0277326
+msgid "[Merge Duplicate Contacts](../task-guides/03-merge-duplicate-contacts.md)"
+msgstr ""
+"[Dubbele contacten samenvoegen](../task-guides/03-merge-duplicate-"
+"contacts.md)"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:176
+#: f3b59054e1e441ad8fabb6ff12700226
+msgid ""
+"[Perform Bulk Actions on Contacts](../task-guides/04-perform-bulk-"
+"actions.md)"
+msgstr ""
+"[Bulkacties uitvoeren op contacten](../task-guides/04-perform-bulk-"
+"actions.md)"
+
+#: ../../docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:177
+#: 425c48646aec4aa592a6906d5277c8ea
+msgid ""
+"[Contact Form Field Definitions](../settings-and-fields/01-contact-form-"
+"field-definitions.md)"
+msgstr ""
+"[Velddefinities van het contactformulier](../settings-and-fields/01"
+"-contact-form-field-definitions.md)"
+

@@ -1,0 +1,483 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:1
+#: ee6db12008e74335b1079eae367d5545
+msgid "Register and Authorize Partner Bank Accounts"
+msgstr "Relatiebankrekeningen registreren en autoriseren"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:3
+#: 7129dacf30eb4a2cb61d3cbb61514da3
+msgid ""
+"Register banking institutions, link account numbers to vendor and "
+"customer cards, authorize accounts for outgoing electronic payments, and "
+"resolve security risk warnings."
+msgstr ""
+"Registreer bankinstellingen, koppel rekeningnummers aan leveranciers- en "
+"klantkaarten, autoriseer rekeningen voor uitgaande elektronische "
+"betalingen en los beveiligingswaarschuwingen op."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:5
+#: 88c9e693820c482d948f36a823eead30
+msgid "**Prerequisites**"
+msgstr "**Vereisten**"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:6
+#: fee331905a4645b9809b5f66bcfc7737
+msgid "Active user account with **Contacts / User** rights."
+msgstr "Actief gebruikersaccount met rechten voor **Contacten / Gebruiker**."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:7
+#: f0e0af0cd27848d98d3a8aa2e08b5ddd
+msgid "Partner master directory active in the **Contacts** application."
+msgstr "Relatiestambestand actief in de applicatie **Contacten**."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:11
+#: b9ff159b7a5248d3b1d0ff5391449ccd
+msgid "1. Register Bank Institutions and Accounts"
+msgstr "1. Bankinstellingen en rekeningen registreren"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:13
+#: 7174e3346c304fbbba54ec3ea59239e1
+msgid "1.1 Register a Bank Institution"
+msgstr "1.1 Een bankinstelling registreren"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:15
+#: ee118fa39b564065bdce3b9e4988b80f
+msgid ""
+"Before adding partner accounts, register the banking institution with its"
+" official identifier:"
+msgstr ""
+"Registreer vóór het toevoegen van relatierekeningen de bankinstelling met"
+" diens officiële identificatiecode:"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:17
+#: 31a854240b704bcfa7fc04d975ac5e2e
+msgid "Open the **Contacts** app."
+msgstr "Open de app **Contacten**."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:18
+#: 8b79987e966a45f5857da0813b2a4618
+msgid ""
+"In the top navigation bar, click **Configuration > Banks** (under the "
+"**Bank Accounts** heading)."
+msgstr ""
+"Klik in de bovenste navigatiebalk op **Configuratie > Banken** (onder het"
+" kopje **Bankrekeningen**)."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:20
+#: 9ec76c124b5c480590f972743075c2fd
+msgid "![Configuration menu dropdown showing Banks highlighted](../media/033.png)"
+msgstr ""
+"![Vervolgkeuzemenu Configuratie met markering van "
+"Banken](../media/033.png)"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:20
+#: 8ebe0f7851654039915c35fd76e4a147
+msgid "Configuration menu dropdown showing Banks highlighted"
+msgstr "Vervolgkeuzemenu Configuratie met markering van Banken"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:22
+#: 5443057aedf34b209deab963cf4b3c31
+msgid "Review the existing registry."
+msgstr "Bekijk het bestaande bankenoverzicht."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:24
+#: ca52511f0f7d4c0daaf96173039623f7
+msgid "![Banks list view with New button highlighted](../media/034.png)"
+msgstr "![Lijstweergave van banken met knop Nieuw gemarkeerd](../media/034.png)"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:24
+#: c34da28b2ed048229308218cdbdf6307
+msgid "Banks list view with New button highlighted"
+msgstr "Lijstweergave van banken met knop Nieuw gemarkeerd"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:26
+#: 42fa9da075eb43ec961a3d3a5ec5960f
+msgid "Click **+ New** at the top left."
+msgstr "Klik linksboven op **+ Nieuw**."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:27
+#: e88ee927c40d42828f3b576cc3089178
+msgid "Fill in the bank details:"
+msgstr "Vul de bankgegevens in:"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:29
+#: 4e8376328cda45f79b0455574136c925
+msgid "![Bank form view](../media/035.png)"
+msgstr "![Formulierweergave van bank](../media/035.png)"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:29
+#: fd19ccbd1cbd49a6b7099baf2f846c46
+msgid "Bank form view"
+msgstr "Formulierweergave van bank"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:31
+#: ec6b284623c94fd584d0a1b0640709b8
+msgid ""
+"**Name**: Legal bank name (such as `JPMorgan Chase` or `ABN AMRO Bank "
+"N.V.`)."
+msgstr ""
+"**Naam**: Officiële banknaam (zoals `JPMorgan Chase` of `ABN AMRO Bank "
+"N.V.`)."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:32
+#: 68051d025ee54483bb991eae0a2bbec1
+msgid ""
+"**Bank Identifier Code**: BIC / SWIFT code (such as `CHASUS33` or "
+"`ABNANL2A`)."
+msgstr ""
+"**Bank identificatiecode**: BIC- / SWIFT-code (zoals `CHASUS33` of "
+"`ABNANL2A`)."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:33
+#: aa2f10e32292452fb07a6c3b2739d9e2
+msgid ""
+"**Bank Address**: Physical branch address (`Street`, `City`, `State`, "
+"`ZIP`, `Country`)."
+msgstr ""
+"**Bankadres**: Fysiek vestigingsadres (`Straat`, `Plaats`, "
+"`Staat/Provincie`, `Postcode`, `Land`)."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:34
+#: 87359adeb9984bfa95c85f3e412ab6fa
+msgid "**Phone** & **Email**: Branch communication contacts."
+msgstr "**Telefoon** & **E-mail**: Contactgegevens van de bankvestiging."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:35
+#: 56500b10e128457c9f012e1553f4b716
+msgid "Click the cloud icon to save."
+msgstr "Klik op het wolkpictogram om op te slaan."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:37
+#: 14ea59799ef9426fb2d4993d3aa6e832
+msgid ""
+"For specifications and validation rules of institutional fields, see "
+"[**Bank Directory Fields**](../settings-and-fields/02-bank-account-"
+"security-and-fields.md#1-bank-directory-fields)."
+msgstr ""
+"Zie [**Velden bankenoverzicht**](../settings-and-fields/02-bank-account-"
+"security-and-fields.md#1-bank-directory-fields) voor specificaties en "
+"validatieregels van bankinstellingsvelden."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:41
+#: 9dda7b537abf42fb9589eb3abc498d9f
+msgid "1.2 Add a Bank Account to a Partner Contact"
+msgstr "1.2 Een bankrekening toevoegen aan een relatiecontact"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:43
+#: 8da9ec40dce344cb9aaee7deef236ad7
+msgid ""
+"You can attach a bank account directly from the partner's contact form or"
+" manage accounts from the centralized registry:"
+msgstr ""
+"U kunt een bankrekening rechtstreeks toevoegen via het contactformulier "
+"van de relatie of rekeningen beheren via het centrale register:"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:45
+#: 510eb464cc7c4a029b686373e343bf3d
+msgid "1.2.1 Option A: Directly on the Contact Form"
+msgstr "1.2.1 Optie A: Rechtstreeks op het contactformulier"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:47
+#: 045b0216c3c6495c924419f58409123e
+msgid "In **Contacts**, open the vendor or customer card."
+msgstr "Open in **Contacten** de gewenste leveranciers- of klantkaart."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:48
+#: b85a53b8fa3542f99f0da298314ce60b
+msgid "Select the **Invoicing** tab."
+msgstr "Selecteer het tabblad **Facturatie**."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:49
+#: a59bba7d720c41cc8314c5ede5859769
+msgid "In the **Bank Accounts** table, click **Add a line**."
+msgstr "Klik in de tabel **Bankrekeningen** op **Regel toevoegen**."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:50
+#: 99865910c7514589a859065633f9919c
+msgid ""
+"Enter the **Account Number** (or IBAN) and select the **Bank** from the "
+"registry."
+msgstr ""
+"Voer het **Rekeningnummer** (of IBAN) in en selecteer de **Bank** uit het"
+" overzicht."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:51
+#: 477b9bc6bd194f62b1827a44349c247c
+msgid "Click **Save**."
+msgstr "Klik op **Opslaan**."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:53
+#: 2780158a29f5418cbd0c7685a453b40e
+msgid ""
+"For column definitions of the contact form's **Bank Accounts** grid, see "
+"[**Bank Accounts Sub-Table**](../settings-and-fields/01-contact-form-"
+"field-definitions.md#41-bank-accounts-sub-table)."
+msgstr ""
+"Zie [**Subtabel Bankrekeningen**](../settings-and-fields/01-contact-form-"
+"field-definitions.md#41-bank-accounts-sub-table) voor kolomdefinities van"
+" het bankrekeningenoverzicht op het contactformulier."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:55
+#: 6a9a38fdde0f4fe7acef028bbb126026
+msgid "1.2.2 Option B: Centralized Bank Accounts Registry"
+msgstr "1.2.2 Optie B: Centraal bankrekeningenoverzicht"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:57
+#: 428bc968323e4bd39a61505802b176e6
+msgid "In the top navigation bar, click **Configuration > Bank Accounts**."
+msgstr "Klik in de bovenste navigatiebalk op **Configuratie > Bankrekeningen**."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:59
+#: 34b485f5934d4437a4654659aa7642ad
+msgid ""
+"![Configuration menu dropdown showing Bank Accounts "
+"highlighted](../media/036.png)"
+msgstr ""
+"![Vervolgkeuzemenu Configuratie met markering van "
+"Bankrekeningen](../media/036.png)"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:59
+#: 0a4c348d1d0f4de281d07b8b90d7a823
+msgid "Configuration menu dropdown showing Bank Accounts highlighted"
+msgstr "Vervolgkeuzemenu Configuratie met markering van Bankrekeningen"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:61
+#: 12c912bff4114724a9d1b7dad76ac673
+msgid ""
+"Review the list of all configured partner accounts across the "
+"organization."
+msgstr ""
+"Bekijk de lijst met alle geconfigureerde relatierekeningen binnen de "
+"organisatie."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:63
+#: 1c8acff04f1948e7a690804d952dbcaf
+msgid ""
+"![Partner Bank Accounts list view with New button "
+"highlighted](../media/037.png)"
+msgstr ""
+"![Lijstweergave van relatiebankrekeningen met knop Nieuw "
+"gemarkeerd](../media/037.png)"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:63
+#: bcdf8166f42f4dc2a4d8d4493ecfe864
+msgid "Partner Bank Accounts list view with New button highlighted"
+msgstr "Lijstweergave van relatiebankrekeningen met knop Nieuw gemarkeerd"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:65
+#: f44c42bca82240d789417a7ab0bf3d58
+msgid ""
+"Click **+ New** to register an account directly—specifying **Account "
+"Number**, **Bank**, **ABA / Routing** *(for domestic clearing)*, "
+"**Account Holder**, **Account Holder Name** *(for payee reconciliation)*,"
+" and **Company**—or click into an existing account to manage its "
+"verification status and **Send Money** toggle."
+msgstr ""
+"Klik op **+ Nieuw** om direct een rekening te registreren (waarbij u "
+"**Rekeningnummer**, **Bank**, **ABA / Routing** *(voor binnenlandse "
+"clearing)*, **Rekeninghouder**, **Naam rekeninghouder** *(voor "
+"betalingsafstemming)* en **Bedrijf** opgeeft) of klik op een bestaande "
+"rekening om de verificatiestatus en de schakelaar **Betalen** te beheren."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:67
+#: e3d5714df42f4f20bf037c0327efb980
+msgid ""
+"![Bank Account form view showing account details and Send Money "
+"toggle](../media/038.png)"
+msgstr ""
+"![Formulierweergave bankrekening met rekeninggegevens en schakelaar "
+"Betalen](../media/038.png)"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:67
+#: 06c869dee8034f8fa51b91960f227cd2
+msgid "Bank Account form view showing account details and Send Money toggle"
+msgstr "Formulierweergave bankrekening met rekeninggegevens en schakelaar Betalen"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:69
+#: b72e4b23e843499496d0e8ded10f8fe1
+msgid ""
+"For parameter definitions of routing numbers and account holder "
+"reconciliation, see [**Partner Bank Account Fields**](../settings-and-"
+"fields/02-bank-account-security-and-fields.md#2-partner-bank-account-"
+"fields)."
+msgstr ""
+"Zie [**Velden relatiebankrekening**](../settings-and-fields/02-bank-"
+"account-security-and-fields.md#2-partner-bank-account-fields) voor "
+"parameterdefinities van routingnummers en rekeninghouder-afstemming."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:73
+#: 7d892bd08afc4e3a808ed027e5e91957
+msgid "2. Authorize and Trust an Account for Outgoing Payments"
+msgstr "2. Een rekening autoriseren en vertrouwen voor uitgaande betalingen"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:75
+#: 6e46688c94334d69a47b94a968446dea
+msgid ""
+"To prevent payment fraud, all newly added bank accounts start with an "
+"**Untrusted** status. Outgoing batch payments (vendor payouts and "
+"customer refunds) are blocked until verified:"
+msgstr ""
+"Om betalingsfraude te voorkomen, beginnen alle nieuw toegevoegde "
+"bankrekeningen met de status **Niet vertrouwd**. Uitgaande "
+"batchbetalingen (leveranciersbetalingen en terugbetalingen aan klanten) "
+"worden geblokkeerd totdat de rekening is geverifieerd:"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:77
+#: 38cf69eb1b2146edb5617dd5ffa268d9
+msgid ""
+"An authorized financial controller contacts the vendor or verifies the "
+"official bank confirmation letter."
+msgstr ""
+"Een bevoegde financiële controller neemt contact op met de leverancier of"
+" verifieert de officiële bankbevestigingsbrief."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:78
+#: 22569c77854d4467a2612c10bb59c3ec
+msgid ""
+"Open the partner's contact form and go to the **Invoicing** tab (or open "
+"**Configuration > Bank Accounts**)."
+msgstr ""
+"Open het contactformulier van de relatie en ga naar het tabblad "
+"**Facturatie** (of open **Configuratie > Bankrekeningen**)."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:79
+#: 76ee7b1e52fd4614a45677ba23058c2c
+msgid "Click on the bank account record."
+msgstr "Klik op het desbetreffende bankrekeningrecord."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:80
+#: 7b0729b9fa5547e18dcf15a7bbfdc4cb
+msgid "Turn on the **Send Money** toggle."
+msgstr "Schakel de schakelaar **Betalen** in."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:81
+#: 8b64d5c5ff7b46118ba076fd85342726
+msgid "The status badge updates from **Untrusted** to **Trusted**."
+msgstr "De statusbadge verandert van **Niet vertrouwd** naar **Vertrouwd**."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:82
+#: 3fd55ab23346432e923c99c71699ffba
+msgid ""
+"Save the record. CURQ now allows outgoing automated wire payments to this"
+" account."
+msgstr ""
+"Sla het record op. CURQ staat nu uitgaande geautomatiseerde overboekingen"
+" naar deze rekening toe."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:84
+#: 267f0bf1cf6f4cebaf2f14feda3f52a2
+msgid ""
+"For system trigger conditions and behavior matrices of trust badges and "
+"alert banners, see [**Security Badges and Risk Levels**](../settings-and-"
+"fields/02-bank-account-security-and-fields.md#3-security-badges-and-risk-"
+"levels)."
+msgstr ""
+"Zie [**Beveiligingsbadges en risiconiveaus**](../settings-and-fields/02"
+"-bank-account-security-and-fields.md#3-security-badges-and-risk-levels) "
+"voor systeemvoorwaarden en gedragsmatrices van vertrouwensbadges en "
+"waarschuwingsbanners."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:88
+#: c1004f4066ad49e5b2a73b1657f3764a
+msgid "3. Edge Cases & Security Warnings"
+msgstr "3. Uitzonderingen en beveiligingswaarschuwingen"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:90
+#: b7c5d6df6f73493bbc70612301be843c
+msgid ""
+"**High Risk Warning (Payment Service Provider)**: If CURQ detects that an"
+" account number belongs to a money transfer intermediary or virtual "
+"wallet rather than an established commercial bank, a **High Risk** banner"
+" appears. Perform a phone verification using known company numbers before"
+" authorizing the account."
+msgstr ""
+"**Waarschuwing Hoog Risico (Betaaldienstaanbieder)**: Als CURQ detecteert"
+" dat een rekeningnummer behoort tot een betalingstussenpersoon of "
+"virtuele portemonnee in plaats van een gevestigde commerciële bank, "
+"verschijnt er een banner **Hoog risico**. Voer een telefonische "
+"verificatie uit via bekende bedrijfsnummers voordat u de rekening "
+"autoriseert."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:91
+#: c8f300eda69746f3ba141edb0546025a
+msgid ""
+"**Medium Risk Warning (Country Mismatch)**: If a vendor's primary "
+"business address is in one country (e.g., France) but the IBAN country "
+"code is from another (e.g., Cyprus), CURQ flags a **Country Mismatch** "
+"alert. Confirm cross-border invoicing validity with the vendor's finance "
+"team."
+msgstr ""
+"**Waarschuwing Gemiddeld Risico (Afwijkend land)**: Als het primaire "
+"vestigingsadres van een leverancier in het ene land ligt (bijv. "
+"Frankrijk), maar de landcode van het IBAN uit een ander land komt (bijv. "
+"Cyprus), toont CURQ een melding **Afwijkend land**. Controleer de "
+"geldigheid van grensoverschrijdende facturatie bij het financiële team "
+"van de leverancier."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:92
+#: 36228a0755f3410ca6cfe42eecabdad6
+msgid ""
+"**Modifying an Existing Account**: If a vendor requests to change their "
+"bank account details via email, treat this as a high-risk event. Create a"
+" new bank line and verify via a second channel before enabling **Send "
+"Money**."
+msgstr ""
+"**Een bestaande rekening wijzigen**: Als een leverancier per e-mail "
+"verzoekt om zijn bankrekeninggegevens te wijzigen, behandel dit dan als "
+"een incident met een hoog risico. Maak een nieuwe bankregel aan en "
+"verifieer via een tweede kanaal voordat u **Betalen** inschakelt."
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:96
+#: 94829975ece34fa0b8dabbe09e5cfd4d
+msgid "Related Documentation"
+msgstr "Gerelateerde documentatie"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:98
+#: 9b301794ea324ca78645f255464c44fd
+msgid "[Create and Manage Contacts](./01-create-and-manage-contacts.md)"
+msgstr "[Contacten aanmaken en beheren](./01-create-and-manage-contacts.md)"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:99
+#: c964ac984cce49399f44fbf5bf8c4528
+msgid ""
+"[Configure Geographic Data and Country Groups](./09-configure-geographic-"
+"localization.md)"
+msgstr ""
+"[Geografische gegevens en landengroepen configureren](./09-configure-"
+"geographic-localization.md)"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:100
+#: 0241394dc4224b3b8b21e1f17ce0b8c2
+msgid "[Perform Bulk Actions on Contacts](./04-perform-bulk-actions.md)"
+msgstr "[Bulkacties uitvoeren op contacten](./04-perform-bulk-actions.md)"
+
+#: ../../docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:101
+#: 2947b6bccff4479bb6dc9ae602ec65d5
+msgid ""
+"[Bank Account Fields and Security Badges](../settings-and-fields/02-bank-"
+"account-security-and-fields.md)"
+msgstr ""
+"[Bankrekeningvelden en beveiligingsbadges](../settings-and-fields/02"
+"-bank-account-security-and-fields.md)"
+

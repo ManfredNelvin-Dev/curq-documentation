@@ -1,0 +1,487 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:1
+#: 0cd37ccefca141919407713c48c6079b
+msgid "Search, Filter, and Group Contacts"
+msgstr "Contacten zoeken, filteren en groeperen"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:3
+#: a24f04d8efc747f781bf535b60159c4f
+msgid ""
+"Search across partner details, apply built-in and custom multi-criteria "
+"filters, group contacts hierarchically, and save custom search views for "
+"quick access."
+msgstr ""
+"Doorzoek relatiegegevens, pas standaard en aangepaste filters toe, "
+"groepeer contacten hiërarchisch en sla aangepaste zoekweergaven op voor "
+"snelle toegang."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:5
+#: 9304b0bedc77413bae8a2be60713f545
+msgid "**Prerequisites**"
+msgstr "**Vereisten**"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:6
+#: a56d76b8123b4842b5f5ea0798449ccc
+msgid "Active user account with **Contacts / User** rights."
+msgstr "Actief gebruikersaccount met rechten voor **Contacten / Gebruiker**."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:7
+#: 39f182e923774916ba7cc9a15c5f5705
+msgid "Partner master directory active in the **Contacts** application."
+msgstr "Relatiestambestand actief in de applicatie **Contacten**."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:11
+#: d55ce49a2ec1466e85cb2683e7c01ee2
+msgid "1. Search, Filter, and Group Contacts"
+msgstr "1. Contacten zoeken, filteren en groeperen"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:13
+#: daaae479e87d45c5852f5594580230a7
+msgid "1.1 Search Across Contact Records"
+msgstr "1.1 Zoeken in contactrecords"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:15
+#: b4a69cbdcc544667892b447f536370b1
+msgid "Open the **Contacts** app."
+msgstr "Open de app **Contacten**."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:16
+#: d726cde13f634c4597defc58dcd927f0
+msgid "Click into the search bar at the top center of the screen."
+msgstr "Klik in de zoekbalk bovenaan in het midden van het scherm."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:17
+#: 7667887794434d6183a36a1b10297036
+msgid "Type your query. CURQ dynamically searches across:"
+msgstr "Typ uw zoekopdracht. CURQ zoekt dynamisch in:"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:18
+#: f27df0ac907e42fca855966af6df8257
+msgid "**Name**: Individual personal names and business titles."
+msgstr "**Naam**: Persoonsnamen en officiële handelsnamen."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:19
+#: 751e5047a67d40a3a06cb891ede02b1c
+msgid "**Related Company**: Associated parent organizations."
+msgstr "**Gerelateerd bedrijf**: Gekoppelde bovenliggende organisaties."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:20
+#: 94da38a292b64e6194125945e1e10105
+msgid "**Email**: Contact email addresses."
+msgstr "**E-mail**: E-mailadressen van contactpersonen."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:21
+#: bce4246ca8454adbad90e6692602cea6
+msgid "**Phone / Mobile**: Direct telephone numbers."
+msgstr "**Telefoon / Mobiel**: Directe telefoonnummers."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:22
+#: 2945334c512043a394e4a83687d41c8b
+msgid "**Tag**: Assigned classification badges."
+msgstr "**Label**: Toegewezen classificatiebadges."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:23
+#: c6462ef452b54c6fa2821da0cd8f43cd
+msgid "**Mailing List**: Associated marketing mailing lists."
+msgstr "**Mailinglijst**: Gekoppelde marketing-mailinglijsten."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:24
+#: 9c4d1a996639476b8f12e3485b281085
+msgid "**Department**: Internal or partner business unit."
+msgstr "**Afdeling**: Interne afdeling of bedrijfsonderdeel van de relatie."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:25
+#: 96efb0705fb840a68e1647f79a03a657
+msgid "**Salesperson**: The internal user managing the account."
+msgstr "**Verkoper**: De interne medewerker die het account beheert."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:26
+#: c6e306f58bfe4fb688dc950ed8573fb4
+msgid ""
+"Select the specific field match from the search dropdown (for example, "
+"`Search Name for: john`), or press **Enter** to search globally across "
+"names."
+msgstr ""
+"Selecteer het specifieke veld in het zoek-vervolgkeuzemenu (bijvoorbeeld "
+"`Zoeken Naam voor: john`), of druk op **Enter** om algemeen op namen te "
+"zoeken."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:28
+#: b5262f82c641415b8575c5e5d286b4e3
+msgid "![Contacts dynamic search dropdown](../media/015.png)"
+msgstr "![Vervolgkeuzemenu dynamisch zoeken in Contacten](../media/015.png)"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:28
+#: 26e0844fdba6493aa99ec10b48380a58
+msgid "Contacts dynamic search dropdown"
+msgstr "Vervolgkeuzemenu dynamisch zoeken in Contacten"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:30
+#: e986142e4bf145d6aada24dd2e061bed
+msgid ""
+"For complete field definitions and search attribute details, see "
+"[**Contact Form Field Definitions**](../settings-and-fields/01-contact-"
+"form-field-definitions.md#1-header-and-identity-fields)."
+msgstr ""
+"Zie [**Velddefinities van het contactformulier**](../settings-and-"
+"fields/01-contact-form-field-definitions.md#1-header-and-identity-fields)"
+" voor volledige velddefinities en zoekdetails."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:34
+#: 1657ddc9a62443a8aa20d0b5524a5a4f
+msgid "1.2 Apply Filters and Custom Rules"
+msgstr "1.2 Filters en aangepaste regels toepassen"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:36
+#: 19a7df97a4a54ceea8881ba918b9b54f
+msgid "Click inside the search bar to reveal the filter dropdown options."
+msgstr "Klik in de zoekbalk om de filteropties weer te geven."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:37
+#: 43d23110441440a5baf58b8275cdb9c9
+msgid "Under the **Filters** section, click one or more preset filters:"
+msgstr "Klik onder de sectie **Filters** op een of meer voorgedefinieerde filters:"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:38
+#: 6c1686dc45444fd1a4f9690b7b388810
+msgid "**Individuals**: Shows only personal contacts and linked people."
+msgstr "**Personen**: Toont uitsluitend individuele contactpersonen."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:39
+#: 75e2a36fb9174fc7a80af129d4b934b7
+msgid "**Companies**: Shows only legal organizations and corporate entities."
+msgstr "**Bedrijven**: Toont uitsluitend rechtspersonen en bedrijfsorganisaties."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:40
+#: 30e6c47b97ed4296a28b368bcfe21c30
+msgid "**Email bounced**: Highlights contacts with delivery failures."
+msgstr "**E-mail bounced**: Markeert contacten met bezorgingsproblemen."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:41
+#: b3df0743c4234d078428951b35189941
+msgid "**Employees**: Shows internal team members and staff."
+msgstr "**Werknemers**: Toont interne teamleden en personeel."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:42
+#: f0f09758ce9e4bbf872e75923e322177
+msgid "**Customers**: Filters for client partner records."
+msgstr "**Klanten**: Filtert op klantrelaties."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:43
+#: 9a9e44bda74744b39265f0a2c8d79661
+msgid "**Suppliers**: Filters for vendor and supplier records."
+msgstr "**Leveranciers**: Filtert op leveranciersrecords."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:44
+#: 60a40bf617444b1fabbe6a040adc5176
+msgid "**Archived**: Displays deactivated records hidden from standard views."
+msgstr ""
+"**Gearchiveerd**: Toont gedeactiveerde records die verborgen zijn in de "
+"standaardweergaven."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:45
+#: ac333f223d7e43a1bcc7c1d416f6cbf0
+msgid ""
+"**With running contracts**: Shows partners with active contractual "
+"engagements."
+msgstr "**Met lopende contracten**: Toont relaties met actieve lopende contracten."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:46
+#: 57667222b2b04cb39199f4f3e208280a
+msgid ""
+"**Failed sent messages**: Identifies partners with outgoing message "
+"delivery issues."
+msgstr ""
+"**Mislukte verzonden berichten**: Identificeert relaties met "
+"verzendproblemen bij uitgaande berichten."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:48
+#: dd913f721438458b8f4794ed6fa8f7e4
+msgid "![Contacts Search Filters and Group By Menu](../media/016.png)"
+msgstr "![Zoekfilters en Groeperen op-menu in Contacten](../media/016.png)"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:48
+#: 8265a632785b4eebbfd0b58efe23094a
+msgid "Contacts Search Filters and Group By Menu"
+msgstr "Zoekfilters en Groeperen op-menu in Contacten"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:50
+#: 56d70146727342a28f922400d51f5690
+msgid "**Add a Custom Filter**:"
+msgstr "**Een aangepast filter toevoegen**:"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:51
+#: edf5d51c094a45ef8f99321c02880d12
+msgid "Click **Add Custom Filter** at the bottom of the dropdown."
+msgstr "Klik onderaan de vervolgkeuzelijst op **Aangepast filter toevoegen**."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:52
+#: fa7364de188a4fff8b1a010d799f7978
+msgid ""
+"Set your rule (for example, `Country` is equal to `United States` or "
+"`City` contains `Austin`)."
+msgstr ""
+"Stel uw regel in (bijvoorbeeld `Land` is gelijk aan `Nederland` of "
+"`Plaats` bevat `Amsterdam`)."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:53
+#: 460821e3e09a4eaf9c01885c0300b335
+msgid "Click **Apply**."
+msgstr "Klik op **Toepassen**."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:57
+#: 61bd54c5b7964cc7bde5065c73c19f72
+msgid "1.3 Group Contacts Multi-Level"
+msgstr "1.3 Contacten op meerdere niveaus groeperen"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:59
+#: c693b7aa022f44dcb56269a20069b712
+msgid "In the search dropdown, locate the **Group By** section."
+msgstr "Zoek in het zoekmenu de sectie **Groeperen op**."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:60
+#: 482f91ae015a43eeb58167c4ba9e0515
+msgid "Select a primary grouping criterion:"
+msgstr "Selecteer een primair groeperingscriterium:"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:61
+#: 3eca53a740f84c298a469230fcf07708
+msgid "**Salesperson**: Organizes records by internal account manager."
+msgstr "**Verkoper**: Groepeert records per interne accountmanager."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:62
+#: a5f1e460903648798106f07126120785
+msgid "**Department**: Groups contacts by business unit."
+msgstr "**Afdeling**: Groepeert contacten per afdeling."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:63
+#: ef783cf544304a62a1a45cb3fcf6a95e
+msgid ""
+"**Company**: Groups all employees and branch addresses beneath their "
+"parent company."
+msgstr ""
+"**Bedrijf**: Groepeert alle werknemers en filiaaladressen onder hun "
+"moederbedrijf."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:64
+#: a23d6bb2fb704131aff01efe4d4abaa7
+msgid "**Country**: Clusters partners by geographic territory."
+msgstr "**Land**: Groepeert relaties per geografisch gebied."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:65
+#: 99eac241013d463daa1fe8d4fe229c24
+msgid ""
+"**Add a Custom Grouping**: Click **Add Custom Group** to cluster by any "
+"field, such as `Industry` or `Payment Terms`."
+msgstr ""
+"**Een aangepaste groepering toevoegen**: Klik op **Aangepaste groep "
+"toevoegen** om te groeperen op een veld zoals `Sector` of "
+"`Betalingsvoorwaarden`."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:66
+#: 0411bbefa72f4720af18bada2f948b51
+msgid ""
+"To apply multi-level grouping, click a second group criterion (for "
+"example, Group by **Country**, then by **Company**)."
+msgstr ""
+"Om een meervoudige groepering toe te passen, klikt u op een tweede "
+"criterium (bijvoorbeeld Groepeer op **Land**, vervolgens op **Bedrijf**)."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:68
+#: 53126424565e4f828679a39e0206d662
+msgid ""
+"For descriptions of filterable and groupable commercial and localization "
+"attributes (such as **Salesperson**, **Payment Terms**, **Industry**, and"
+" **Country**), see [**Sales and Purchase Tab**](../settings-and-fields/01"
+"-contact-form-field-definitions.md#3-sales-and-purchase-tab) and "
+"[**Country Fields**](../settings-and-fields/03-localization-and-country-"
+"settings.md#1-country-fields)."
+msgstr ""
+"Zie [**Tabblad Verkoop & Inkoop**](../settings-and-fields/01-contact-"
+"form-field-definitions.md#3-sales-and-purchase-tab) en [**Landvelden"
+"**](../settings-and-fields/03-localization-and-country-settings.md#1"
+"-country-fields) voor beschrijvingen van filterbare en groepeerbare "
+"commerciële en lokalisatiekenmerken."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:72
+#: cb9ffc0d4db4409fa7c0ca05c7dd0c51
+msgid "2. Switch Views and Save Search Favorites"
+msgstr "2. Weergaven wisselen en zoekfavorieten opslaan"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:74
+#: 7612a911baba4f9299f0df9bd65d2a42
+msgid "2.1 Switch Directory Views"
+msgstr "2.1 Wisselen tussen adresboekweergaven"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:75
+#: 661d740eb6444fa4873bb8cbcab58732
+msgid "At the top right of the screen, click the view switcher icons:"
+msgstr ""
+"Klik rechtsboven in het scherm op de pictogrammen om van weergave te "
+"wisselen:"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:77
+#: 53d8f0535d7b4834b891ba9adefb5a4a
+msgid "![Contacts View Switcher](../media/017.png)"
+msgstr "![Weergavekiezer in Contacten](../media/017.png)"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:77
+#: 7fcd5b2b3f694d7e8625f5e3ee7fa46b
+msgid "Contacts View Switcher"
+msgstr "Weergavekiezer in Contacten"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:79
+#: 9801f02af2e445daa46c410cb173828c
+msgid ""
+"**Kanban Card View**: Displays visual cards with contact photos, badges, "
+"and quick smart-button metrics."
+msgstr ""
+"**Kanban-kaartweergave**: Toont visuele kaarten met contactfoto's, labels"
+" en directe overzichten via slimme knoppen."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:80
+#: 06ada2d7862a4f018bf4170aeba228b9
+msgid ""
+"**List View**: Displays records in a dense tabular format for bulk "
+"operations and comparison."
+msgstr ""
+"**Lijstweergave**: Toont records in een compact tabelformaat voor "
+"bulkbewerkingen en gegevensvergelijking."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:81
+#: 98632e1b85584498b3e248255b06ab1b
+msgid ""
+"**Activity View**: Displays an agenda grid of scheduled phone calls, "
+"meetings, and upcoming follow-ups."
+msgstr ""
+"**Activiteitenweergave**: Toont een agendaraster van geplande "
+"telefoongesprekken, afspraken en naderende opvolgingen."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:83
+#: 023f1b656a0d487385002288c31675fb
+msgid "2.2 Save a Search View as a Favorite"
+msgstr "2.2 Een zoekweergave opslaan als favoriet"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:84
+#: 1574ba1883d94f34b336113c3b736651
+msgid ""
+"Once your desired combination of search keywords, filters, and groupings "
+"is active:"
+msgstr ""
+"Zodra uw gewenste combinatie van trefwoorden, filters en groeperingen "
+"actief is:"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:85
+#: a51b8dcb6a7546589e3284b08a6c3794
+msgid "Click into the search bar dropdown."
+msgstr "Klik in het zoekbalkmenu."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:86
+#: c6595df6dc68460daee3a841fc4eafbe
+msgid "Under the **Favorites** section, click **Save current search**."
+msgstr "Klik onder de sectie **Favorieten** op **Huidige zoekopdracht opslaan**."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:87
+#: 66fb091d504d4528983adb0baaba9617
+msgid "Enter a memorable title (such as `US Enterprise Customers`)."
+msgstr "Voer een herkenbare naam in (zoals `Grote Nederlandse klanten`)."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:88
+#: 872f49d1d09349ce9bbd62b65efef6ee
+msgid ""
+"(Optional) Check **Use by default** to load this view automatically when "
+"opening Contacts, or **Share with all users** to make it accessible to "
+"your team."
+msgstr ""
+"(Optioneel) Vink **Standaard gebruiken** aan om deze weergave automatisch"
+" te laden bij het openen van Contacten, of **Delen met alle gebruikers** "
+"om deze beschikbaar te maken voor uw team."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:89
+#: 0aeb7e96e49e402dafced6a6879928de
+msgid "Click **Save**."
+msgstr "Klik op **Opslaan**."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:93
+#: 20014d792c814f0f948729067ae88cf8
+msgid "3. Edge Cases & Recovery Steps"
+msgstr "3. Uitzonderingen en herstelstappen"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:95
+#: 22e1a367714a4c279639ff5709cd2a6b
+msgid ""
+"**Contact Missing from Directory**: If you cannot locate an existing "
+"contact, click the search bar, remove any lingering filter chips, and "
+"select **Filters > Archived** to check if the record was deactivated."
+msgstr ""
+"**Contact ontbreekt in het adresboek**: Als u een bestaand contact niet "
+"kunt vinden, klikt u op de zoekbalk, verwijdert u eventuele actieve "
+"filters en selecteert u **Filters > Gearchiveerd** om te controleren of "
+"het record is gedeactiveerd."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:96
+#: 980280bd83bd453f8d2b7f9532eb4747
+msgid ""
+"**Too Many Search Results**: Combine multiple filters simultaneously (for"
+" example, `Companies` + `Customers` + `Country: Germany`) to narrow down "
+"large directories."
+msgstr ""
+"**Te veel zoekresultaten**: Combineer meerdere filters tegelijkertijd "
+"(bijvoorbeeld `Bedrijven` + `Klanten` + `Land: Nederland`) om grote "
+"bestanden effectief te verfijnen."
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:100
+#: 2f6285c15a1b48e699ded167ffee121f
+msgid "Related Documentation"
+msgstr "Gerelateerde documentatie"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:102
+#: 1a6a9b77148643b3b22585619f21b160
+msgid "[Create and Manage Contacts](./01-create-and-manage-contacts.md)"
+msgstr "[Contacten aanmaken en beheren](./01-create-and-manage-contacts.md)"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:103
+#: c0c6c027ebfd4988a64e21b99b2188de
+msgid "[Perform Bulk Actions on Contacts](./04-perform-bulk-actions.md)"
+msgstr "[Bulkacties uitvoeren op contacten](./04-perform-bulk-actions.md)"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:104
+#: 666dafbce8174e7391b5a8c91530a18d
+msgid "[Merge Duplicate Contacts](./03-merge-duplicate-contacts.md)"
+msgstr "[Dubbele contacten samenvoegen](./03-merge-duplicate-contacts.md)"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:105
+#: 77303b511de54ebfa9b99f370d784f3e
+msgid "[Configure and Assign Contact Tags](./05-configure-contact-tags.md)"
+msgstr "[Contactlabels configureren en toewijzen](./05-configure-contact-tags.md)"
+
+#: ../../docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:106
+#: 0b954de9c22e4486845b2b1dbf043743
+msgid ""
+"[Contact Form Field Definitions](../settings-and-fields/01-contact-form-"
+"field-definitions.md)"
+msgstr ""
+"[Velddefinities van het contactformulier](../settings-and-fields/01"
+"-contact-form-field-definitions.md)"
+

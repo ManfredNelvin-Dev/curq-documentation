@@ -1,0 +1,363 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md:1
+#: d48a2e6aeff345aaa457eed550d69282
+msgid "Bank Account Fields and Security Badges"
+msgstr "Bankrekeningvelden en beveiligingsbadges"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md:3
+#: 10f7ab75e0e54a4c9ef0341e7daccc8c
+msgid ""
+"This document details the data fields, validation specifications, and "
+"security risk indicators used within the CURQ banking directories."
+msgstr ""
+"Dit document beschrijft de gegevensvelden, validatiespecificaties en "
+"beveiligingsrisico-indicatoren die worden gebruikt binnen de CURQ-"
+"bankenoverzichten."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md:7
+#: c908c253bb7c4532a8ccbee8502104fb
+msgid "1. Bank Directory Fields"
+msgstr "1. Velden van het bankenoverzicht"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 1eefac2eb6744ccdb3cae6c7ea0a2914 d41c816b6147424ea8160e8b8d1b5c8b
+msgid "Field Name"
+msgstr "Veldnaam"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: b7fcef85b3d64711ada4993f84a4c8ab c3f3d502bb1e40ad9cbf6813943b05a6
+msgid "Description"
+msgstr "Beschrijving"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 3b122fb2f9cc415c990e88ceef1cb44c
+msgid "**Name**"
+msgstr "**Naam**"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 2d6a31ebdce5434e9ee17c535591d22d
+msgid ""
+"The registered, legal name of the financial institution (e.g., `JPMorgan "
+"Chase`, `BNP Paribas`)."
+msgstr ""
+"De officiële, statutaire naam van de financiële instelling (bijv. "
+"`JPMorgan Chase`, `ABN AMRO Bank N.V.`, `BNP Paribas`)."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: ddb7ae3d11a949fba68d4bb1a3b8cd99
+msgid "**Bank Identifier Code**"
+msgstr "**Bank identificatiecode**"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 0a994923aad04715aa4d15445de5db5c
+msgid ""
+"Standardized SWIFT / BIC code used for domestic and international "
+"interbank clearing (e.g., `CHASUS33`)."
+msgstr ""
+"Gestandaardiseerde SWIFT-/BIC-code die wordt gebruikt voor binnenlandse "
+"en internationale interbancaire clearing (bijv. `CHASUS33`, `ABNANL2A`)."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 0f2487676fa44626b7d4b8205a4bceb6
+msgid "**Bank Address**"
+msgstr "**Bankadres**"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: a29b82889b984ab19731393a00c66803
+msgid ""
+"Street, City, State, ZIP, and Country of the primary branch or "
+"institutional headquarters."
+msgstr ""
+"Straat, plaats, staat/provincie, postcode en land van het hoofdkantoor of"
+" de primaire bankvestiging."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 053285eb85f54c588f3b269ea82f0440
+msgid "**Phone**"
+msgstr "**Telefoon**"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: e39b237cea5d4e4c8020b79c5669c601
+msgid "Official telephone contact for the financial institution."
+msgstr "Officieel telefoonnummer van de financiële instelling."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 9a196d6add6c4115aac4a122aa763b2c
+msgid "**Email**"
+msgstr "**E-mail**"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: cba7584156e0460ca397e2973e201f76
+msgid "Official administrative or clearing inquiry email address."
+msgstr "Officieel e-mailadres voor administratieve vragen of clearing-navraag."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md:19
+#: 4b2934d82c7345abb31af5601d8b5752
+msgid "2. Partner Bank Account Fields"
+msgstr "2. Velden relatiebankrekening"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 2fc649aa24eb41e4a0cfc6dbf10eed84
+msgid "**Account Number**"
+msgstr "**Rekeningnummer**"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 0d910daa39554a1fb32f0b2595954d74
+msgid ""
+"The bank account number or International Bank Account Number (IBAN). "
+"Validated according to the nation's checksum algorithm when an IBAN "
+"structure is recognized."
+msgstr ""
+"Het bankrekeningnummer of International Bank Account Number (IBAN). "
+"Gevalideerd volgens het controlegetalalgoritme van het land wanneer een "
+"IBAN-structuur wordt herkend."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: a0f60ae9379a4f72831e65288d0dc685
+msgid "**Bank**"
+msgstr "**Bank**"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: f811efc6154b44358d916678d7854fe9
+msgid ""
+"Linked record from the Bank Directory. Automatically resolves BIC/SWIFT "
+"code for payment files."
+msgstr ""
+"Gekoppeld record uit het bankenoverzicht. Lost automatisch de BIC-/SWIFT-"
+"code op voor betaalbestanden."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 3d4c0e1448bc49de848f5f2c7bd1b041
+msgid "**ABA / Routing**"
+msgstr "**ABA / Routing**"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 7dd33836b4884220a1f3d92cf91a1e30
+msgid ""
+"Domestic routing transit number (used for Fedwire/ACH clearing in the "
+"United States and equivalent domestic clearing systems)."
+msgstr ""
+"Binnenlands routing transit number (gebruikt voor Fedwire/ACH-clearing in"
+" de Verenigde Staten en vergelijkbare nationale clearingstelsels)."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: ceb5279da6704acc8d091d05eb3f9853
+msgid "**Account Holder**"
+msgstr "**Rekeninghouder**"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 65111c72b8ea45bc87183f1a57623028
+msgid "The CURQ partner entity (individual or company) that owns this account."
+msgstr ""
+"De CURQ-relatie-entiteit (persoon of bedrijf) die eigenaar is van deze "
+"rekening."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: f2c420ef3eb642dd8a5bd3e4513b5966
+msgid "**Account Holder Name**"
+msgstr "**Naam rekeninghouder**"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 4a450e18ccc345069a781a4b3500ddae
+msgid ""
+"The exact legal entity name registered on the external bank statement. "
+"Used for payee reconciliation."
+msgstr ""
+"De exacte statutaire naam zoals geregistreerd op het externe "
+"bankafschrift. Wordt gebruikt voor de reconciliatie van de begunstigde."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: e68b5a124d7f4e29b71d08560f450d8b
+msgid "**Company**"
+msgstr "**Bedrijf**"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: e9efbce857224d209bd0c01bf479c3a9
+msgid ""
+"Internal legal operating unit that manages transactions with this account"
+" in a multi-company database."
+msgstr ""
+"Interne juridische bedrijfseenheid die transacties met deze rekening "
+"beheert in een multi-bedrijfsomgeving."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 210e7ea8fe7c4f5c88e5fdeeb86b01ee
+msgid "**Send Money**"
+msgstr "**Betalen**"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 076edda73cce4bcaa4cd140d13f5e22b
+msgid ""
+"Authorizes outgoing cash disbursements. Directly controls the "
+"**Untrusted** vs. **Trusted** status badge."
+msgstr ""
+"Autoriseert uitgaande betalingen. Bepaalt direct de statusbadge **Niet "
+"vertrouwd** versus **Vertrouwd**."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md:33
+#: a8946ebd25d74a11a1cd17c9a57dafc5
+msgid "3. Security Badges and Risk Levels"
+msgstr "3. Beveiligingsbadges en risiconiveaus"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 4ec8e7a33e914e15a0802716d8d6053a
+msgid "Status Badge / Warning"
+msgstr "Statusbadge / Waarschuwing"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: ebb4f10775ef4c77ade54ebdf3a24afc
+msgid "Trigger Condition"
+msgstr "Trigger-voorwaarde"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 6cc0e4c4a72f40daa5446db6ca0388c5
+msgid "System Behavior"
+msgstr "Systeemgedrag"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 6d7bdddd831444d7a7e9a981b2da94bc
+msgid "**Untrusted**"
+msgstr "**Niet vertrouwd**"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 2247fa392bff4134b9c09f7225eeaeae
+msgid "Any newly created bank account before verification."
+msgstr "Elke nieuw aangemaakte bankrekening voorafgaand aan verificatie."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 645922efd10d4944bfc00b2c0e0056e4
+msgid ""
+"Outgoing automated wire payments, batch payouts, and customer refunds are"
+" blocked."
+msgstr ""
+"Uitgaande geautomatiseerde overboekingen, batchbetalingen en "
+"terugbetalingen aan klanten worden geblokkeerd."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 8bcf8b381cfa4ee5b8cde67c16492cc9
+msgid "**Trusted**"
+msgstr "**Vertrouwd**"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 291a69885a6c4ffd9f0f19d277ef0bfc
+msgid "The **Send Money** toggle is turned on by an authorized user."
+msgstr ""
+"De schakelaar **Betalen** is ingeschakeld door een geautoriseerde "
+"gebruiker."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 621618b2c759402397470db485a4999c
+msgid ""
+"Outgoing payment orders and SEPA/NACHA payment export files are fully "
+"enabled."
+msgstr ""
+"Uitgaande betalingsopdrachten en SEPA-/NACHA-betaalexportbestanden zijn "
+"volledig ingeschakeld."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 9b2a8d14180c4ea993de645653a454a1
+msgid "**High Risk (Payment Provider)**"
+msgstr "**Hoog risico (Payment Provider)**"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: fea2718085e5465eb7562741dadd567f
+msgid ""
+"Account number matches known ranges for money service businesses (MSBs), "
+"virtual accounts, or electronic wallets rather than clearing banks."
+msgstr ""
+"Het rekeningnummer komt overeen met bekende reeksen voor "
+"geldtransactiekantoren (MSB's), virtuele rekeningen of elektronische "
+"portemonnees in plaats van clearingbanken."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 04dbebdacfae4a15a773b7352de921da
+msgid ""
+"Renders high-visibility alert banner on the account form advising "
+"immediate verbal verification."
+msgstr ""
+"Toont een opvallende waarschuwingsbanner op het rekeningformulier met het"
+" advies tot onmiddellijke telefonische verificatie."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 5d8a58b1e6d0471d9754822a9f309fb0
+msgid "**Medium Risk (Country Mismatch)**"
+msgstr "**Gemiddeld risico (Afwijkend land)**"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 41688754c86c486eabc1243b1f4d1248
+msgid ""
+"The country code of the IBAN differs from the primary registered country "
+"of the partner contact card."
+msgstr ""
+"De landcode van het IBAN wijkt af van het primaire geregistreerde land op"
+" de relatiekaart."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md
+#: 114af53fde424ca69b2353290589b846
+msgid ""
+"Renders cautionary banner on the account form flagging cross-border "
+"routing discrepancy."
+msgstr ""
+"Toont een waarschuwingsbanner op het rekeningformulier die wijst op een "
+"grensoverschrijdende routeringsafwijking."
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md:44
+#: afcb893190ec428585e72e62e3cab1b1
+msgid "Related Documentation"
+msgstr "Gerelateerde documentatie"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md:46
+#: 3ac454daa3834e9391541c9d89d4593d
+msgid "[Contact Form Field Definitions](./01-contact-form-field-definitions.md)"
+msgstr ""
+"[Velddefinities van het contactformulier](./01-contact-form-field-"
+"definitions.md)"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md:47
+#: a8e68d7a45ae49e8b4c1adce7d497663
+msgid ""
+"[Geographic and Localization Settings](./03-localization-and-country-"
+"settings.md)"
+msgstr ""
+"[Geografische en lokalisatie-instellingen](./03-localization-and-country-"
+"settings.md)"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md:48
+#: 1e8c2553d92048da89d0182a93bfea30
+msgid ""
+"[Register and Authorize Partner Bank Accounts](../task-guides/08-manage-"
+"partner-bank-accounts.md)"
+msgstr ""
+"[Relatiebankrekeningen registreren en autoriseren](../task-guides/08"
+"-manage-partner-bank-accounts.md)"
+
+#: ../../docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md:49
+#: 7823b072d68142dbba3d187467125079
+msgid ""
+"[Understanding Contact Deduplication and Data Integrity](../core-"
+"concepts/02-understanding-contact-deduplication-and-data-integrity.md)"
+msgstr ""
+"[Inzicht in ontdubbeling van contacten en gegevensintegriteit](../core-"
+"concepts/02-understanding-contact-deduplication-and-data-integrity.md)"
+

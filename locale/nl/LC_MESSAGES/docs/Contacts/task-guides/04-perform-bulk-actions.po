@@ -1,0 +1,373 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:1
+#: 5276dd375ab94c5db28a4828f2852d4a
+msgid "Perform Bulk Actions on Contacts"
+msgstr "Bulkacties uitvoeren op contacten"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:3
+#: 2c6d0f99c33e43f69483d3b677228e74
+msgid ""
+"Execute batch operations across multiple contacts simultaneously, "
+"including data export, archiving, reinstating records, bulk email and SMS"
+" messaging, and customer portal invitations."
+msgstr ""
+"Voer batchbewerkingen gelijktijdig uit op meerdere contacten, waaronder "
+"gegevensexport, archivering, het herstellen van records, bulk-e-mail- en "
+"sms-berichten en uitnodigingen voor het klantenportaal."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:5
+#: 35c5d46792de4be1a66af5320eef0342
+msgid "**Prerequisites**"
+msgstr "**Vereisten**"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:6
+#: 0539cd8bb7c54a468d7472f0a464dd00
+msgid "Active user account with **Contacts / User** rights."
+msgstr "Actief gebruikersaccount met rechten voor **Contacten / Gebruiker**."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:7
+#: 08317637620c4b5c8d6fb1fabbb40738
+msgid "Partner master directory active in the **Contacts** application."
+msgstr "Relatiestambestand actief in de applicatie **Contacten**."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:11
+#: 5dede45490e146c5ac64639656caf639
+msgid "1. Access the Bulk Actions Menu"
+msgstr "1. Het menu Bulkacties openen"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:13
+#: af17d7c05d7a437ea59c1f951ee0c27d
+msgid "Open the **Contacts** app."
+msgstr "Open de app **Contacten**."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:14
+#: 226b53bc355f47f19fd504979ef19742
+msgid "In the top right, switch to the **List View**."
+msgstr "Schakel rechtsboven over naar de **Lijstweergave**."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:15
+#: d3e379e868ca4d0ca01e27c5d49098e0
+msgid ""
+"Select the checkboxes on the rows of the contacts you want to process (or"
+" select the checkbox in the table header to select all visible records)."
+msgstr ""
+"Vink de selectievakjes aan op de rijen van de contacten die u wilt "
+"verwerken (of schakel het selectievakje in de tabelkop in om alle "
+"zichtbare records te selecteren)."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:16
+#: 8882e704df074c4b9a07fe00055f22f5
+msgid "Click the **Actions** gear icon at the top of the table."
+msgstr "Klik op het tandwielpictogram **Acties** bovenaan de tabel."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:18
+#: 97c36713852b4a89941edffa60d3de3d
+msgid "![Contacts List View Bulk Actions](../media/021.png)"
+msgstr "![Contacten lijstweergave bulkacties](../media/021.png)"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:18
+#: 299c81f4676b4347b4556bdc8c3f70d7
+msgid "Contacts List View Bulk Actions"
+msgstr "Contacten lijstweergave bulkacties"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:22
+#: df45be26f5864251bbbf25b66df3518b
+msgid "2. Common Bulk Operations"
+msgstr "2. Veelvoorkomende bulkbewerkingen"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:24
+#: a71ddfd5fd584cfdb2ffefbdc9e655f1
+msgid "2.1 Batch Export to Excel or CSV"
+msgstr "2.1 Batchexport naar Excel of CSV"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:25
+#: 9390b59df5ad48f2bcca8f2ed6fcc7cb
+msgid "Select your target contacts."
+msgstr "Selecteer uw doelcontacten."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:26
+#: e36e84df80824fcaa4611d948cac512c
+msgid "Click **Actions > Export**."
+msgstr "Klik op **Acties > Exporteren**."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:27
+#: 8e88bcecbc9948ce84e337679db82b20
+msgid "Choose the export format (**XLSX** or **CSV**)."
+msgstr "Kies het exportformaat (**XLSX** of **CSV**)."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:28
+#: d699dd4eb07c4c4eaacc9feafa23de79
+msgid "Select the fields you wish to include, or use a saved export template."
+msgstr ""
+"Selecteer de velden die u wilt opnemen, of gebruik een opgeslagen "
+"exportsjabloon."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:29
+#: 4fbcbbbbdb4e4ddcae32118194e7892f
+msgid "Click **Export**."
+msgstr "Klik op **Exporteren**."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:31
+#: 3e59d2ce67824a4fbec087b72bdd9c2c
+msgid ""
+"For complete field definitions and exportable partner attributes, see "
+"[**Contact Form Field Definitions**](../settings-and-fields/01-contact-"
+"form-field-definitions.md)."
+msgstr ""
+"Zie [**Velddefinities van het contactformulier**](../settings-and-"
+"fields/01-contact-form-field-definitions.md) voor volledige "
+"velddefinities en exporteerbare relatiekenmerken."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:33
+#: 8dd1316d7b6747f1abc858ecb4128c72
+msgid "2.2 Archive or Unarchive Contacts in Bulk"
+msgstr "2.2 Contacten in bulk archiveren of dearchiveren"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:34
+#: acc1b2d484824339ae884191eb58915f
+msgid ""
+"To clean up inactive leads or expired vendors without deleting past "
+"transactions:"
+msgstr ""
+"Om inactieve leads of verlopen leveranciers op te schonen zonder eerdere "
+"transacties te verwijderen:"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:35
+#: 0aea5746c80f42fa9c5c6bfa12499544
+msgid ""
+"**To Archive**: Select the contacts, click **Actions > Archive**, and "
+"confirm. The contacts will disappear from default views."
+msgstr ""
+"**Archiveren**: Selecteer de contacten, klik op **Acties > Archiveren** "
+"en bevestig. De contacten verdwijnen uit de standaardweergaven."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:36
+#: b4680fc3e95441e0a9c8f4fc164fd141
+msgid "**To Unarchive**:"
+msgstr "**Dearchiveren**:"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:37
+#: 23de4794b87d4d73842329d2e387215c
+msgid "Click into the search bar and select **Filters > Archived**."
+msgstr "Klik in de zoekbalk en selecteer **Filters > Gearchiveerd**."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:38
+#: 5efb123d835643538822d88e4968326b
+msgid "Select the records you want to reinstate."
+msgstr "Selecteer de records die u opnieuw wilt activeren."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:39
+#: 50757e5a09e04a1e8d09233f1b9536ec
+msgid "Click **Actions > Unarchive**."
+msgstr "Klik op **Acties > Dearchiveren**."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:41
+#: ed748c733cd9483ba8405c812d989fa2
+msgid "2.3 Send Bulk Emails or SMS"
+msgstr "2.3 Bulk-e-mails of sms verzenden"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:42
+#: 3fb5a2216af94b08bab52c949c29e1a4
+msgid "Select the recipients from the list."
+msgstr "Selecteer de ontvangers uit de lijst."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:43
+#: 7761b9e4acd04fea8c8b15fd0b91d2e7
+msgid "Click **Actions > Send email** (or **Send SMS**)."
+msgstr "Klik op **Acties > E-mail verzenden** (of **Sms verzenden**)."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:44
+#: 470dc7d0ffc04b0db674ef62eebba965
+msgid "Select an email template or write a custom message."
+msgstr "Selecteer een e-mailsjabloon of schrijf een aangepast bericht."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:45
+#: e86c239901b74368aec47a1af7fe3666
+msgid ""
+"Click **Send**. Individual messages are queued and sent to each contact's"
+" primary address."
+msgstr ""
+"Klik op **Verzenden**. Individuele berichten worden in de wachtrij "
+"geplaatst en verzonden naar het primaire adres van elk contact."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:47
+#: a0acd98a0e5842bfba177b49ee0aaa29
+msgid ""
+"For details on **Email**, **Email Score**, **Email Bounced**, and "
+"**Mobile** fields governing bulk messaging deliverability, see "
+"[**Communication & Contact Channels**](../settings-and-fields/01-contact-"
+"form-field-definitions.md#13-communication--contact-channels)."
+msgstr ""
+"Zie [**Communicatie- & contactkanalen**](../settings-and-fields/01"
+"-contact-form-field-definitions.md#13-communication--contact-channels) "
+"voor details over de velden **E-mail**, **E-mailscore**, **E-mail "
+"bounced** en **Mobiel** die de aflevering van bulkberichten bepalen."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:49
+#: 0cfdec8090fd462d8a0c5bd4414c2f64
+msgid "2.4 Grant Customer Portal Access"
+msgstr "2.4 Toegang tot het klantenportaal verlenen"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:50
+#: de7176330c014f34800587b7049b2260
+msgid ""
+"To allow multiple customers to view their invoices, deliveries, and "
+"quotes online:"
+msgstr ""
+"Om meerdere klanten online inzage te geven in hun facturen, leveringen en"
+" offertes:"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:51
+#: 3a6744dea9894450a3acfe7c7100ce6a
+msgid "Select the desired customer records."
+msgstr "Selecteer de gewenste klantrecords."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:52
+#: c57e0d74e8de45169800e2973971e42f
+msgid "Click **Actions > Grant portal access**."
+msgstr "Klik op **Acties > Portaaltoegang verlenen**."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:53
+#: 8c927e3450194cdb9292aee429ea88f2
+msgid "Verify the email addresses in the dialog box."
+msgstr "Controleer de e-mailadressen in het dialoogvenster."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:54
+#: 221892f12f454ae69f89421b448cdd0d
+msgid ""
+"Select the **In Portal** checkbox for each customer and click **Apply**. "
+"An email invitation with account setup instructions is dispatched to each"
+" contact."
+msgstr ""
+"Vink het selectievakje **In portaal** aan voor elke klant en klik op "
+"**Toepassen**. Er wordt naar elk contact een e-mailuitnodiging met "
+"instructies voor het instellen van het account gestuurd."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:56
+#: fec7f343386741f3a7105382f09dab39
+msgid "2.5 Export vCards for Mobile & Outlook"
+msgstr "2.5 vCards exporteren voor mobiel & Outlook"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:57
+#: ea7fe6f145c3417dbe92516f6ada4525
+msgid "Select the contacts."
+msgstr "Selecteer de contacten."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:58
+#: 58b21f15caf64494a7dfd51a44003d5a
+msgid "Click **Actions > Download (vCard)**."
+msgstr "Klik op **Acties > Downloaden (vCard)**."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:59
+#: 2463ff496d49415cae900083ea17a2cd
+msgid ""
+"CURQ downloads standardized `.vcf` files that can be imported directly "
+"into mobile address books or email clients."
+msgstr ""
+"CURQ downloadt gestandaardiseerde `.vcf`-bestanden die rechtstreeks "
+"kunnen worden geïmporteerd in mobiele adresboeken of e-mailprogramma's."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:63
+#: 7f07e0d52b474f81b598b01fab24c062
+msgid "3. Edge Cases & Recovery Steps"
+msgstr "3. Uitzonderingen en herstelstappen"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:65
+#: f41386b433984fb39c21a132fbe86d0f
+msgid ""
+"**\"Cannot delete contact\" Error**: If you select **Actions > Delete** "
+"and receive a validation error, one or more selected contacts are linked "
+"to posted financial transactions (such as validated invoices or journal "
+"entries). CURQ blocks deletion to preserve statutory accounting "
+"integrity."
+msgstr ""
+"**Fout \"Kan contact niet verwijderen\"**: Als u **Acties > Verwijderen**"
+" selecteert en een validatiefout ontvangt, zijn een of meer geselecteerde"
+" contacten gekoppeld aan geboekte financiële transacties (zoals "
+"bevestigde facturen of boekingen). CURQ blokkeert verwijdering om de "
+"wettelijke boekhoudkundige integriteit te waarborgen."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:66
+#: 49c17283a4cb409397c21ae12dfdbaad
+msgid ""
+"**Solution**: Use **Actions > Archive** instead. This hides the partner "
+"from new lookups while maintaining legal accounting records."
+msgstr ""
+"**Oplossing**: Gebruik in plaats daarvan **Acties > Archiveren**. Hiermee"
+" wordt de relatie verborgen voor nieuwe zoekopdrachten, terwijl de "
+"wettelijke boekhoudgegevens behouden blijven."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:67
+#: f789cb1b6b7f473b8f6e4c8804a7b607
+msgid ""
+"**Accidental Bulk Archiving**: If you archived contacts by mistake, "
+"filter by **Archived**, select the affected records, and click **Actions "
+"> Unarchive**."
+msgstr ""
+"**Per ongeluk in bulk gearchiveerd**: Als u per ongeluk contacten hebt "
+"gearchiveerd, filtert u op **Gearchiveerd**, selecteert u de "
+"desbetreffende records en klikt u op **Acties > Dearchiveren**."
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:71
+#: 10fe8958c77849959df5123f36e8b16a
+msgid "Related Documentation"
+msgstr "Gerelateerde documentatie"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:73
+#: ab8e7b4bb326407ca3e26e1e15834c1a
+msgid ""
+"[Search, Filter, and Group Contacts](./02-search-filter-and-group-"
+"contacts.md)"
+msgstr ""
+"[Contacten zoeken, filteren en groeperen](./02-search-filter-and-group-"
+"contacts.md)"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:74
+#: 6bffd65c5d7f44b9bb9bc34e056fb459
+msgid "[Configure and Assign Contact Tags](./05-configure-contact-tags.md)"
+msgstr "[Contactlabels configureren en toewijzen](./05-configure-contact-tags.md)"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:75
+#: 37d7ec065d2b4b9b902eb58fb9e9820a
+msgid "[Merge Duplicate Contacts](./03-merge-duplicate-contacts.md)"
+msgstr "[Dubbele contacten samenvoegen](./03-merge-duplicate-contacts.md)"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:76
+#: 064742640bbd4e0cbfca700ed6077dd4
+msgid ""
+"[Understanding Contact Deduplication and Data Integrity](../core-"
+"concepts/02-understanding-contact-deduplication-and-data-integrity.md)"
+msgstr ""
+"[Inzicht in ontdubbeling van contacten en gegevensintegriteit](../core-"
+"concepts/02-understanding-contact-deduplication-and-data-integrity.md)"
+
+#: ../../docs/Contacts/task-guides/04-perform-bulk-actions.md:77
+#: 563660dbd2e7467d9b1005850b6e85ce
+msgid ""
+"[Contact Form Field Definitions](../settings-and-fields/01-contact-form-"
+"field-definitions.md)"
+msgstr ""
+"[Velddefinities van het contactformulier](../settings-and-fields/01"
+"-contact-form-field-definitions.md)"
+

@@ -1,0 +1,628 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:1
+#: 94aa9b182d1b4c91a0dbbc733b6cc9b1
+msgid "Configure Geographic Data and Country Groups"
+msgstr "Geografische gegevens en landengroepen configureren"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:3
+#: 6631f296624449e59a8826f99beb364a
+msgid ""
+"Configure country address formatting, add federal states, register cities"
+" for automated postal code completion, and build regional country groups "
+"for pricelists and tax positions."
+msgstr ""
+"Configureer landspecifieke adresformattering, voeg provincies en staten "
+"toe, registreer plaatsen voor automatische postcode-aanvulling en stel "
+"regionale landengroepen samen voor prijslijsten en fiscale posities."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:5
+#: 40101e809444409bbd55b1d0cd58cf78
+msgid "**Prerequisites**"
+msgstr "**Vereisten**"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:6
+#: ae929242b092467b93c4babad43e119c
+msgid "Active user account with **Contacts / Administrator** rights."
+msgstr "Actief gebruikersaccount met rechten voor **Contacten / Beheerder**."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:7
+#: eeef0f6fa5894318a1bae117516558fc
+msgid "Configured base system records and access permissions."
+msgstr "Geconfigureerde basissysteemrecords en toegangsrechten."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:9
+#: 572db0eb0fa44752875312388e307e84
+msgid ""
+"**Warning (Configuration Advisory):** Modifying geographic localization "
+"requires administrative privileges. Because misconfiguration can lead to "
+"operational disruptions or workflow errors, configuration by a user "
+"administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+"**Waarschuwing (Configuratieadvies):** Het wijzigen van geografische "
+"lokalisatie vereist beheerdersrechten. Omdat een onjuiste configuratie "
+"kan leiden tot operationele verstoringen of workflowfouten, wordt "
+"configuratie door een gebruikersbeheerder met hulp van een geautoriseerde"
+" CURQ-adviseur of consultant aanbevolen."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:14
+#: f7ee9f7b8a2e4332aa3963a054be4d96
+msgid "1. Access Localization Settings"
+msgstr "1. Toegang tot lokalisatie-instellingen"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:16
+#: ce3d55b7f6124da39d96d3c96320b5a2
+msgid "Open the **Contacts** app."
+msgstr "Open de app **Contacten**."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:17
+#: 23ebeaef332c40f99b5dcd68a002af7c
+msgid "In the top navigation bar, click **Configuration**."
+msgstr "Klik in de bovenste navigatiebalk op **Configuratie**."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:18
+#: 137596243d544253997c490b93c8a8d6
+msgid "Under the **Localization** section, select from the directories:"
+msgstr "Selecteer onder de sectie **Lokalisatie** een van de overzichten:"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:19
+#: c1a4b1cbf9de4e63a39b5cce1822600e
+msgid "**Countries**"
+msgstr "**Landen**"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:20
+#: 20b59a7e4e0d4b4db313c6c8de36392c
+msgid "**Fed. States**"
+msgstr "**Staat / Provincies**"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:21
+#: b84ed57807ed424bbdbe210abc58351f
+msgid "**Cities**"
+msgstr "**Plaatsen**"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:22
+#: ce95634ffe92472b8fb59bb0f013f6bb
+msgid "**Country Group**"
+msgstr "**Landengroep**"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:23
+#: c1810d6e87d54aae8037dad961049660
+msgid "**Municipalities**"
+msgstr "**Gemeentes**"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:25
+#: e73d6011765045b58a99937af09974ce
+msgid ""
+"![Configuration menu dropdown showing Localization section "
+"highlighted](../media/039.png)"
+msgstr ""
+"![Vervolgkeuzemenu Configuratie met markering van "
+"Lokalisatie](../media/039.png)"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:25
+#: 2e8fda2e91654d38b0ac0ac08e603d0d
+msgid "Configuration menu dropdown showing Localization section highlighted"
+msgstr "Vervolgkeuzemenu Configuratie met markering van Lokalisatie"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:29
+#: f76bc8ccc23f4c98848cb5a2efe82d1c
+msgid "2. Country, State, and City Formatting Rules"
+msgstr "2. Formatteringsregels voor landen, provincies en plaatsen"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:31
+#: a7ba96de604e4d48adb384d56d87f95e
+msgid "2.1 Manage Country Formatting and Validation Rules"
+msgstr "2.1 Landformattering en validatieregels beheren"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:33
+#: 25dfaadcc2db4cf0a22a11dd6ddbd1cf
+msgid "Navigate to **Configuration > Countries**."
+msgstr "Ga naar **Configuratie > Landen**."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:35
+#: cf25883e86a8459094ea7e7d40ed6d6b
+msgid ""
+"![Countries list view showing standard nations and search "
+"bar](../media/040.png)"
+msgstr ""
+"![Lijstweergave van landen met standaardlanden en "
+"zoekbalk](../media/040.png)"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:35
+#: 7142b02cd9824367a0d9e6cc7df93506
+msgid "Countries list view showing standard nations and search bar"
+msgstr "Lijstweergave van landen met standaardlanden en zoekbalk"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:37
+#: 66b8792b0b6c47c6ab0f1f2494f03800
+msgid ""
+"Click on the country you want to modify (such as `India` or `United "
+"States`)."
+msgstr ""
+"Klik op het land dat u wilt bewerken (zoals `India` of `Verenigde "
+"Staten`)."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:39
+#: 4671427a3b25432680ef7f63c005d509
+msgid ""
+"![Country configuration form view showing address settings and states "
+"directory](../media/041.png)"
+msgstr ""
+"![Landconfiguratie formulierweergave met adresinstellingen en "
+"statenoverzicht](../media/041.png)"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:39
+#: fd62ea817c2f41f5b413af3bf08495b7
+msgid ""
+"Country configuration form view showing address settings and states "
+"directory"
+msgstr ""
+"Landconfiguratie formulierweergave met adresinstellingen en "
+"statenoverzicht"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:41
+#: bb86989eecac4e6b902f6c31144981d6
+msgid ""
+"Review or configure core identification, currency, and address formatting"
+" rules:"
+msgstr ""
+"Controleer of configureer de primaire identificatie-, valuta- en "
+"adresformatteringregels:"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:42
+#: 983c5ea24f454d1cabf275e84c7de353
+msgid ""
+"**Country Name**, **Country Code**, **Country Calling Code**, and "
+"**Currency**: Official nation label, ISO 3166-1 code, dialing prefix, and"
+" default transaction currency."
+msgstr ""
+"**Landnaam**, **Landcode**, **Landnetnummer** en **Valuta**: Officiële "
+"landnaam, ISO 3166-1-code, internationaal netnummer en standaard "
+"transactievaluta."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:43
+#: f0530a8362234215924408001f114dd3
+msgid ""
+"**Enforce Cities**: Turn on to require users to pick from verified cities"
+" rather than typing free-text."
+msgstr ""
+"**Plaatsen afdwingen**: Schakel in om gebruikers te verplichten te kiezen"
+" uit gevalideerde plaatsen in plaats van vrije tekst in te voeren."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:44
+#: 6ea951168d00480883cf1a183906296d
+msgid "**Zip Required**: Turn on to block saving addresses without postal codes."
+msgstr ""
+"**Postcode verplicht**: Schakel in om het opslaan van adressen zonder "
+"postcode te blokkeren."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:45
+#: c02aa480f80a4349a3616e163b64631c
+msgid "**State Required**: Turn on to mandate state/province selection."
+msgstr ""
+"**Staat/provincie verplicht**: Schakel in om selectie van een staat of "
+"provincie verplicht te stellen."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:46
+#: b69e242a13144360a2d0f8f500999638
+msgid ""
+"**Vat Label**: Customize the tax identification label (e.g., `GSTIN`, "
+"`VAT`, or `EIN`)."
+msgstr ""
+"**Btw-label**: Pas het label voor het fiscaal identificatienummer aan "
+"(bijv. `Btw`, `KvK` of `GSTIN`)."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:47
+#: a7ee5bb94a87416f956b00a9d0efca9e
+msgid ""
+"**Customer Name Position**: Choose where the recipient name appears "
+"relative to the street address (`Before Address` or `After Address`)."
+msgstr ""
+"**Positie klantnaam**: Kies waar de naam van de ontvanger verschijnt ten "
+"opzichte van het straatadres (`Voor adres` of `Na adres`)."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:48
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:115
+#: 37b0a01dd5164c328e4617e6dedbda54 660ea885e8584fa0b7c6e2c7bdec042c
+msgid "Click the cloud icon to save."
+msgstr "Klik op het wolkpictogram om op te slaan."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:50
+#: 8e7a042237404855b65aa2e17d74ae70
+msgid ""
+"For ISO schemas, currency bindings, and address formatting toggles, see "
+"[**Country Fields**](../settings-and-fields/03-localization-and-country-"
+"settings.md#1-country-fields)."
+msgstr ""
+"Zie [**Landvelden**](../settings-and-fields/03-localization-and-country-"
+"settings.md#1-country-fields) voor ISO-schema's, valutakoppelingen en "
+"opties voor adresformattering."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:54
+#: 64c36fcc0d104359b00bbbae8c911ca3
+msgid "2.2 Add a Federal State or Province"
+msgstr "2.2 Een federale staat of provincie toevoegen"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:56
+#: a20ee23cf0244aab8e1b6ee0a648c967
+msgid "Navigate to **Configuration > Fed. States**."
+msgstr "Ga naar **Configuratie > Staat / Provincies**."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:57
+#: 0b9989288fa8415ba096a8bdf238d537
+msgid ""
+"Click **+ New** at the top left (or click into an empty row at the "
+"bottom)."
+msgstr "Klik linksboven op **+ Nieuw** (of klik in een lege rij onderaan)."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:59
+#: 5c8c3898413845a49340bcec31edf305
+msgid "![Federal States list view highlighting the New button](../media/042.png)"
+msgstr ""
+"![Lijstweergave van staten/provincies met gemarkeerde knop "
+"Nieuw](../media/042.png)"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:59
+#: 4b32b40c6f224977b463d869bbd36739
+msgid "Federal States list view highlighting the New button"
+msgstr "Lijstweergave van staten/provincies met gemarkeerde knop Nieuw"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:61
+#: e0fb87d5da264481838fe6b718460bae
+msgid "Enter the required information:"
+msgstr "Voer de vereiste gegevens in:"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:62
+#: 3c0a69d1c5574efba4de3572ab2e75b4
+msgid "**State Name**: Full name (such as `Bavaria`, `Ontario`, or `Loreto`)."
+msgstr ""
+"**Naam provincie/staat**: Volledige naam (zoals `Beieren`, `Ontario` of "
+"`Gelderland`)."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:63
+#: 1b776a4e7a3e49b6a7ff5fb9120152c3
+msgid ""
+"**State Code**: Standard administrative code (such as `BY`, `ON`, or "
+"`16`)."
+msgstr ""
+"**Code provincie/staat**: Standaard administratieve code (zoals `BY`, "
+"`ON` of `GE`)."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:64
+#: ca762f474f514e02a4f8d731856e79d2
+msgid "**Country**: Select the parent nation."
+msgstr "**Land**: Selecteer het desbetreffende land."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:66
+#: 2c6664345b1841fea1430566aa8902e6
+msgid ""
+"![Federal States table showing the inline row entry at the "
+"bottom](../media/043.png)"
+msgstr ""
+"![Tabel met staten/provincies met inline invoerrij "
+"onderaan](../media/043.png)"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:66
+#: a3488f99986143ec81862cd477a439aa
+msgid "Federal States table showing the inline row entry at the bottom"
+msgstr "Tabel met staten/provincies met inline invoerrij onderaan"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:68
+#: 2cb76b42dce64265924fbc6bc1ef1821
+msgid "Click outside the row or click **Save**."
+msgstr "Klik buiten de rij of klik op **Opslaan**."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:70
+#: bf0c334011844a88bd8ef9134fcc6ba8
+msgid ""
+"For administrative subdivision specifications, see [**Federal State "
+"Fields**](../settings-and-fields/03-localization-and-country-"
+"settings.md#2-federal-state-fields)."
+msgstr ""
+"Zie [**Velden staat / provincie**](../settings-and-fields/03"
+"-localization-and-country-settings.md#2-federal-state-fields) voor "
+"specificaties van bestuurlijke onderverdelingen."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:74
+#: bc1afd431b31418397bb3be3ab377da1
+msgid "2.3 Add Cities for Postal Code Auto-Fill"
+msgstr "2.3 Plaatsen toevoegen voor automatisch aanvullen van postcodes"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:76
+#: c72d3ec254244157a452a7569340be4b
+msgid ""
+"When cities and postal codes are entered into this registry, typing a "
+"postal code on any contact form automatically populates the city, state, "
+"and country:"
+msgstr ""
+"Wanneer plaatsen en postcodes in dit register zijn ingevoerd, vult het "
+"invoeren van een postcode op een contactformulier automatisch de plaats, "
+"provincie en het land in:"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:78
+#: 06306e09818041398f081da4d6de7fb2
+msgid "Navigate to **Configuration > Cities**."
+msgstr "Ga naar **Configuratie > Plaatsen**."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:79
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:105
+#: 02214d5c752e40d8839dc8bd4cd1afd5 8db2708b3541474593fbe4022051831e
+msgid "Click **+ New** at the top left."
+msgstr "Klik linksboven op **+ Nieuw**."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:81
+#: a133dbccfb214309b611e2de0d1487dd
+msgid ""
+"![Cities directory list view highlighting the New "
+"button](../media/044.png)"
+msgstr ""
+"![Plaatsenoverzicht lijstweergave met markering van de knop "
+"Nieuw](../media/044.png)"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:81
+#: e17354866d094f5e9565bab088fe954f
+msgid "Cities directory list view highlighting the New button"
+msgstr "Plaatsenoverzicht lijstweergave met markering van de knop Nieuw"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:83
+#: e75b0758da2340c5aabcca1aa6054ffa
+msgid "Fill in the row:"
+msgstr "Vul de regel in:"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:84
+#: 43070835da77468ea76d52870d923a93
+msgid "**Name**: City or municipality name (such as `East Delhi` or `Austin`)."
+msgstr "**Naam**: Naam van plaats of gemeente (zoals `Oost-Delhi` of `Amsterdam`)."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:85
+#: 907ba63bfa6d4b84919d7fa1734568c7
+msgid "**Zip**: Postal code (such as `44002` or `78701`)."
+msgstr "**Postcode**: Postcode (zoals `1012 AB` of `78701`)."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:86
+#: 5cb9cf21611d4e7db26558ab06a4cb17
+msgid "**Country**: Select the nation (`India`)."
+msgstr "**Land**: Selecteer het land (`Nederland` of `India`)."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:87
+#: a466087a22394280bac696576acef21c
+msgid "**State**: Select the corresponding state (`Delhi (IN)`)."
+msgstr ""
+"**Staat/provincie**: Selecteer de bijbehorende staat of provincie "
+"(`Noord-Holland` of `Delhi (IN)`)."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:89
+#: bf3e1e11081748038ac2d1729be3553f
+msgid ""
+"![Cities list view showing inline entry of municipality name, zip, "
+"country, and state](../media/045.png)"
+msgstr ""
+"![Lijstweergave van plaatsen met inline invoer van plaatsnaam, postcode, "
+"land en provincie](../media/045.png)"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:89
+#: ae90a0d6e99e4490994c753c9e10f14f
+msgid ""
+"Cities list view showing inline entry of municipality name, zip, country,"
+" and state"
+msgstr ""
+"Lijstweergave van plaatsen met inline invoer van plaatsnaam, postcode, "
+"land en provincie"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:91
+#: f5af9d7f39c4456e9ae1edd90b493cf4
+msgid "Click **Save** at the top left (or click outside the line)."
+msgstr "Klik linksboven op **Opslaan** (of klik buiten de regel)."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:93
+#: 18820c8dfbc44ba0a20beda7b94bf8f0
+msgid ""
+"For municipality parameter constraints, see [**City Fields"
+"**](../settings-and-fields/03-localization-and-country-settings.md#3"
+"-city-fields)."
+msgstr ""
+"Zie [**Plaatsvelden**](../settings-and-fields/03-localization-and-"
+"country-settings.md#3-city-fields) voor de beperkingen van gemeentelijke "
+"parameters."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:97
+#: 6ff9a47997724be58f1fc164902a6383
+msgid "3. Create a Regional Country Group"
+msgstr "3. Een regionale landengroep aanmaken"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:99
+#: 7a66f040262b4d52a2770716faf81bee
+msgid ""
+"Country groups combine multiple nations to apply shared sales pricelists "
+"or fiscal tax rules (e.g., *European Union*, *SEPA Countries*, or *Gulf "
+"Cooperation Council (GCC)*):"
+msgstr ""
+"Landengroepen combineren meerdere landen om gezamenlijke prijslijsten of "
+"fiscale btw-regels toe te passen (bijv. *Europese Unie*, *SEPA-landen* of"
+" *Golf-Samenwerkingsraad (GCC)*):"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:101
+#: 9ee14bfbdcaa4b13a9ea06aa78c2f581
+msgid "Navigate to **Configuration > Country Group**."
+msgstr "Ga naar **Configuratie > Landengroep**."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:103
+#: d64a47d9143a439f884160b1661ffd0f
+msgid ""
+"![Country Group list view showing default regional economic "
+"zones](../media/046.png)"
+msgstr ""
+"![Lijstweergave van landengroepen met standaard regionale economische "
+"zones](../media/046.png)"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:103
+#: 90e7e3dac9af417691553fd0e0545f1d
+msgid "Country Group list view showing default regional economic zones"
+msgstr "Lijstweergave van landengroepen met standaard regionale economische zones"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:107
+#: 271dd724269a470dbe08743c2940b7e0
+msgid "![Country Group list view highlighting the New button](../media/047.png)"
+msgstr ""
+"![Lijstweergave van landengroepen met gemarkeerde knop "
+"Nieuw](../media/047.png)"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:107
+#: b2e731a9024b4348851141067cafc8a1
+msgid "Country Group list view highlighting the New button"
+msgstr "Lijstweergave van landengroepen met gemarkeerde knop Nieuw"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:109
+#: 73d56521d37b4a66a7c2874851f0e4af
+msgid ""
+"In the **Group Name** field, enter a descriptive title (such as `European"
+" Union` or `DACH Region`)."
+msgstr ""
+"Voer in het veld **Groepsnaam** een beschrijvende titel in (zoals "
+"`Europese Unie` of `Benelux`)."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:110
+#: 1cd2bb406d5a4443a9d2259cd815762f
+msgid ""
+"In the **Countries** field, select the member nations (such as `Austria`,"
+" `Belgium`, `Germany`, `Netherlands`)."
+msgstr ""
+"Selecteer in het veld **Landen** de lidstaten (zoals `België`, "
+"`Duitsland`, `Nederland`, `Oostenrijk`)."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:111
+#: 2e651f7d055c4143af9bcbaa1e0c7fe1
+msgid ""
+"(Optional) In the **Pricelists** section, link specific commercial "
+"pricelists that apply across this region."
+msgstr ""
+"(Optioneel) Koppel in de sectie **Prijslijsten** specifieke commerciële "
+"prijslijsten die gelden voor deze regio."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:113
+#: 2bd62a42c3b84e21969a9c83c79d6e96
+msgid ""
+"![Country Group form view showing member nations and regional pricelist "
+"configuration](../media/048.png)"
+msgstr ""
+"![Formulierweergave landengroep met lidstaten en configuratie van "
+"regionale prijslijst](../media/048.png)"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:113
+#: 6e737960d09946bba90d28ac7802f0f3
+msgid ""
+"Country Group form view showing member nations and regional pricelist "
+"configuration"
+msgstr ""
+"Formulierweergave landengroep met lidstaten en configuratie van regionale"
+" prijslijst"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:117
+#: d2b4c3a8105b4f9c82a561ad8b87bede
+msgid ""
+"For zone definitions and pricelist scoping rules, see [**Country Group "
+"Fields**](../settings-and-fields/03-localization-and-country-"
+"settings.md#4-country-group-fields)."
+msgstr ""
+"Zie [**Velden landengroep**](../settings-and-fields/03-localization-and-"
+"country-settings.md#4-country-group-fields) voor zonedefinities en "
+"toepassingsregels van prijslijsten."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:121
+#: 77420a14ffa54fc8a1e056d661572c2e
+msgid "4. Edge Cases & Recovery Steps"
+msgstr "4. Uitzonderingen en herstelstappen"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:123
+#: 2a0b4e8030254680946ec07877078907
+msgid ""
+"**ZIP Auto-Fill Not Triggering**: Verify that the city record in "
+"**Configuration > Cities** has the exact ZIP code entered and that the "
+"**Country** matches the country selected on the contact form."
+msgstr ""
+"**Postcode automatisch aanvullen werkt niet**: Controleer of het "
+"plaatsrecord in **Configuratie > Plaatsen** exact de ingevoerde postcode "
+"bevat en of het **Land** overeenkomt met het geselecteerde land op het "
+"contactformulier."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:124
+#: 85c1bc4aa6d44c36a8de9a02ac93733b
+msgid ""
+"**State Dropdown Empty**: Ensure the parent country is selected first on "
+"the contact form; CURQ filters the **State** dropdown to only show states"
+" linked to that nation."
+msgstr ""
+"**Vervolgkeuzemenu Staat/Provincie leeg**: Zorg dat eerst het "
+"desbetreffende land op het contactformulier is geselecteerd; CURQ filtert"
+" de vervolgkeuzelijst **Staat / Provincies** om alleen staten of "
+"provincies te tonen die aan dat land zijn gekoppeld."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:128
+#: e9642e70ce4640cdbcf8dab75b4964aa
+msgid ""
+"**Tip (Advised Settings):** Maintain official ISO country codes and "
+"standard state/province codes to preserve tax calculation and delivery "
+"routing integrity."
+msgstr ""
+"**Tip (Aanbevolen instellingen):** Handhaaf officiële ISO-landcodes en "
+"standaard provinciecodes om de integriteit van belastingberekeningen en "
+"transportroutering te waarborgen."
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:132
+#: 1086b76a8be0469980d8f5011abc7760
+msgid "Related Documentation"
+msgstr "Gerelateerde documentatie"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:134
+#: 9f547114e62a4855b3280a8fc4ac8b83
+msgid ""
+"[Register and Authorize Partner Bank Accounts](./08-manage-partner-bank-"
+"accounts.md)"
+msgstr ""
+"[Relatiebankrekeningen registreren en autoriseren](./08-manage-partner-"
+"bank-accounts.md)"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:135
+#: a1788a2f2f344b9798e0f9c9dd9c1194
+msgid "[Create and Manage Contacts](./01-create-and-manage-contacts.md)"
+msgstr "[Contacten aanmaken en beheren](./01-create-and-manage-contacts.md)"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:136
+#: 927a9d3c618a484d82764952e1fe1a83
+msgid ""
+"[Set Up an Enterprise Customer with Branch Locations](../getting-"
+"started/02-set-up-an-enterprise-customer-with-branch-locations.md)"
+msgstr ""
+"[Een zakelijke klant instellen met filiaallocaties](../getting-started/02"
+"-set-up-an-enterprise-customer-with-branch-locations.md)"
+
+#: ../../docs/Contacts/task-guides/09-configure-geographic-localization.md:137
+#: 2500334cec9e45238956bb29638eb99e
+msgid ""
+"[Geographic and Localization Settings](../settings-and-fields/03"
+"-localization-and-country-settings.md)"
+msgstr ""
+"[Geografische en lokalisatie-instellingen](../settings-and-fields/03"
+"-localization-and-country-settings.md)"
+

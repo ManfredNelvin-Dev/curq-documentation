@@ -1,0 +1,179 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Contacts/faq.md:1 59aab9da6d77473f9bbf69a1db5c85b0
+msgid "Contacts FAQ"
+msgstr "Veelgestelde vragen over Contacten"
+
+#: ../../docs/Contacts/faq.md:3 347553e00da74e5e8fd43b37c83c00a1
+msgid "When should I set a partner as a Company versus an Individual?"
+msgstr "Wanneer moet ik een relatie instellen als Bedrijf versus Persoon?"
+
+#: ../../docs/Contacts/faq.md:4 301afac06a284b929107f3d31fde8339
+msgid ""
+"Set a partner as a **Company** if it represents a legal entity that holds"
+" fiscal liabilities, tax IDs, and credit terms. Set a partner as an "
+"**Individual** for employees or contacts, who can be linked to a parent "
+"company to inherit its commercial and accounting settings while keeping "
+"direct contact details."
+msgstr ""
+"Stel een relatie in als **Bedrijf** als deze een rechtspersoon "
+"vertegenwoordigt met fiscale verplichtingen, btw-nummers en "
+"kredietvoorwaarden. Stel een relatie in als **Persoon** voor werknemers "
+"of contactpersonen; zij kunnen worden gekoppeld aan een bovenliggend "
+"bedrijf om de commerciële en boekhoudkundige instellingen over te nemen, "
+"terwijl hun directe contactgegevens behouden blijven."
+
+#: ../../docs/Contacts/faq.md:6 1f05dc285bf748dcaf0eeafc4eea7656
+msgid ""
+"How do I ship orders to a branch warehouse while sending the invoice "
+"to corporate headquarters?"
+msgstr ""
+"Hoe verzend ik orders naar een filiaalmagazijn terwijl de factuur naar"
+" het hoofdkantoor wordt gestuurd?"
+
+#: ../../docs/Contacts/faq.md:7 d95987d602cc4986a6faa580c553168b
+msgid ""
+"Under the customer company record in **Contacts**, add distinct child "
+"addresses for **Delivery Address** and **Invoice Address**. When creating"
+" a sales order, select the parent company as the customer, then choose "
+"the branch location in **Delivery Address** and headquarters in **Invoice"
+" Address**."
+msgstr ""
+"Voeg onder het bedrijfsrecord van de klant in **Contacten** afzonderlijke"
+" onderliggende adressen toe voor **Afleveradres** en **Factuuradres**. "
+"Selecteer bij het aanmaken van een verkooporder het moederbedrijf als "
+"klant en kies vervolgens de vestigingslocatie bij **Afleveradres** en het"
+" hoofdkantoor bij **Factuuradres**."
+
+#: ../../docs/Contacts/faq.md:9 25a10488305046aca85a87e903be63a4
+msgid ""
+"How do I merge duplicate contact records without losing transaction "
+"history?"
+msgstr ""
+"Hoe voeg ik dubbele contactrecords samen zonder de "
+"transactiegeschiedenis te verliezen?"
+
+#: ../../docs/Contacts/faq.md:10 d647c3545a824a0f9e662c96ad49dcf3
+msgid ""
+"In the **Contacts** list view, select the duplicate records, open the "
+"**Action** menu, and click **Merge**. Select the surviving master record;"
+" CURQ automatically reassigns all open sales orders, invoices, CRM "
+"opportunities, and chatter history to the destination contact."
+msgstr ""
+"Selecteer in de lijstweergave van **Contacten** de dubbele records, open "
+"het menu **Acties** en klik op **Samenvoegen**. Selecteer het "
+"overblijvende hoofdrecord; CURQ wijst automatisch alle openstaande "
+"verkooporders, facturen, CRM-verkoopkansen en chattergeschiedenis opnieuw"
+" toe aan het doelcontact."
+
+#: ../../docs/Contacts/faq.md:12 f6bdd4887704490cb28d70383541ab41
+msgid ""
+"How do Fiscal Positions automatically apply the correct taxes based on"
+" customer location?"
+msgstr ""
+"Hoe passen fiscale posities automatisch de juiste belastingen toe op "
+"basis van de locatie van de klant?"
+
+#: ../../docs/Contacts/faq.md:13 2fc48cba58f04bbb99601f11260ac0f2
+msgid ""
+"Fiscal Positions map standard domestic tax rates to destination-specific "
+"taxes or zero-rate exemptions based on the customer's delivery country "
+"and state. With **Detect Automatically** enabled, CURQ detects the "
+"address on the sales order and replaces standard product taxes with the "
+"appropriate tax rules."
+msgstr ""
+"Fiscale posities koppelen standaard binnenlandse belastingtarieven aan "
+"bestemmingsspecifieke belastingen of nul-tariefvrijstellingen op basis "
+"van het land en de staat van levering van de klant. Wanneer **Automatisch"
+" detecteren** is ingeschakeld, detecteert CURQ het adres op de "
+"verkooporder en vervangt het de standaard productbelastingen door de "
+"juiste belastingregels."
+
+#: ../../docs/Contacts/faq.md:15 ae5fab0a040244338cf1ab08571bb734
+msgid ""
+"How can I prevent sales orders from being created for delinquent "
+"customers?"
+msgstr ""
+"Hoe kan ik voorkomen dat er verkooporders worden aangemaakt voor "
+"wanbetalende klanten?"
+
+#: ../../docs/Contacts/faq.md:16 a365f02cda754069b4678d02af637067
+msgid ""
+"Open the contact record, go to the **Internal Notes** tab, and set "
+"**Warning on the Sales Order** to **Blocking Message** with an "
+"explanation. When a salesperson attempts to draft or confirm an order for"
+" this customer, the system displays a hard modal block that stops the "
+"transaction."
+msgstr ""
+"Open het contactrecord, ga naar het tabblad **Interne notities** en stel "
+"**Waarschuwing bij een verkooporder** in op **Blokkerend bericht** met "
+"een toelichting. Wanneer een verkoper probeert een order voor deze klant "
+"op te stellen of te bevestigen, toont het systeem een harde blokkerende "
+"melding die de transactie tegenhoudt."
+
+#: ../../docs/Contacts/faq.md:20 210cc9ca9e524b5eb334a1b8e224e992
+msgid "Related Documentation"
+msgstr "Gerelateerde documentatie"
+
+#: ../../docs/Contacts/faq.md:22 48b1f6bb62834c7d8ccac77ed0442b3b
+msgid ""
+"[Create Your First Contact](./getting-started/01-create-your-first-"
+"contact.md)"
+msgstr ""
+"[Maak uw eerste contact aan](./getting-started/01-create-your-first-"
+"contact.md)"
+
+#: ../../docs/Contacts/faq.md:23 9edc81c811614ae997586967024b66d5
+msgid ""
+"[Set Up an Enterprise Customer with Branch Locations](./getting-"
+"started/02-set-up-an-enterprise-customer-with-branch-locations.md)"
+msgstr ""
+"[Een zakelijke klant instellen met filiaallocaties](./getting-started/02"
+"-set-up-an-enterprise-customer-with-branch-locations.md)"
+
+#: ../../docs/Contacts/faq.md:24 d9f9aa575b4543469ca10f42586007c4
+msgid ""
+"[Understanding Unified Partner Architecture and Hierarchies](./core-"
+"concepts/01-understanding-unified-partner-architecture-and-"
+"hierarchies.md)"
+msgstr ""
+"[Inzicht in uniforme relatiearchitectuur en hiërarchieën](./core-"
+"concepts/01-understanding-unified-partner-architecture-and-"
+"hierarchies.md)"
+
+#: ../../docs/Contacts/faq.md:25 6cd7addf2ff54076a3accae79be0caf0
+msgid ""
+"[Understanding Contact Deduplication and Data Integrity](./core-"
+"concepts/02-understanding-contact-deduplication-and-data-integrity.md)"
+msgstr ""
+"[Inzicht in ontdubbeling van contacten en gegevensintegriteit](./core-"
+"concepts/02-understanding-contact-deduplication-and-data-integrity.md)"
+
+#: ../../docs/Contacts/faq.md:26 4b829ec169bf4b1d9e8961033fafae20
+msgid ""
+"[Contact Form Field Definitions](./settings-and-fields/01-contact-form-"
+"field-definitions.md)"
+msgstr ""
+"[Velddefinities van het contactformulier](./settings-and-fields/01"
+"-contact-form-field-definitions.md)"
+

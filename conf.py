@@ -73,12 +73,34 @@ myst_heading_anchors = 3
 # ---------------------------------------------------------
 
 smv_tag_whitelist = r"^v?\d+(\.\d+)*$"
-smv_branch_whitelist = r"^(main|18\.0)$"
+smv_branch_whitelist = os.getenv("SMV_BRANCH_WHITELIST", r"^$")
 smv_remote_whitelist = None
 smv_released_pattern = r"^tags/.*$"
 smv_outputdir_format = "{ref.name}"
 smv_prefer_remote_refs = False
-smv_latest_version = "18.0"
+
+def _get_latest_git_tag() -> str:
+    """Dynamically determine the latest release tag matching smv_tag_whitelist."""
+    try:
+        import subprocess
+        import re
+        repo_dir = Path(__file__).resolve().parent
+        out = subprocess.check_output(
+            ["git", "tag", "-l", "--sort=-v:refname"],
+            cwd=repo_dir,
+            text=True,
+            stderr=subprocess.DEVNULL,
+        )
+        pat = re.compile(smv_tag_whitelist)
+        for tag in out.splitlines():
+            tag = tag.strip()
+            if pat.match(tag):
+                return tag
+    except Exception:
+        pass
+    return ""
+
+smv_latest_version = os.getenv("SMV_LATEST_VERSION") or _get_latest_git_tag() or ""
 
 # ---------------------------------------------------------
 # Paths and exclusions
@@ -106,6 +128,7 @@ language = "en"
 locale_dirs = ["locale/"]
 gettext_compact = False
 gettext_uuid = True
+figure_language_filename = "{path}{language}/{basename}{ext}"
 
 # ---------------------------------------------------------
 # HTML configuration
@@ -140,6 +163,7 @@ html_context = {
 }
 
 html_additional_pages = {
+    "docs/about-curq": "about_curq.html",
     "docs/support": "support.html",
     "docs/whats-new": "whats_new.html",
 }

@@ -1,0 +1,707 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:1
+#: 858dc5ad521944fb82370fca59a02fba
+msgid "Overview & Create Your First Contact"
+msgstr "Overzicht & Maak uw eerste contact aan"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:3
+#: 2fb93d7434654755a241766fd73c5ede
+msgid ""
+"Welcome to the CURQ Contacts application. CURQ uses a single, unified "
+"address book to manage all commercial counterparties—companies, "
+"individual contacts, branch delivery hubs, billing departments, and "
+"vendor bank accounts."
+msgstr ""
+"Welkom bij de applicatie CURQ Contacten. CURQ gebruikt één uniform "
+"adresboek om alle commerciële tegenpartijen te beheren: bedrijven, "
+"individuele contacten, filiaal-afleverlocaties, facturatieafdelingen en "
+"bankrekeningen van leveranciers."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:5
+#: d001a1f339314f8a85ba374dad29858c
+msgid ""
+"In this tutorial, you will complete a hands-on exercise to create your "
+"first company contact and link an individual employee to it in 3 quick "
+"steps."
+msgstr ""
+"In deze handleiding voltooit u een praktische oefening om in 3 snelle "
+"stappen uw eerste bedrijfscontact aan te maken en er een individuele "
+"medewerker aan te koppelen."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:7
+#: bf6bc02553a0454bba55d80b64eb7204
+msgid "**Prerequisites**"
+msgstr "**Vereisten**"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:8
+#: 50f8219732234efdabd6f3f30f393b0c
+msgid "Access to a standard CURQ instance with the **Contacts** app installed."
+msgstr ""
+"Toegang tot een standaard CURQ-omgeving met de app **Contacten** "
+"geïnstalleerd."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:9
+#: d31f753725434ebb8b310d1ac40abec7
+msgid ""
+"Standard default settings. No prior configuration or administrative "
+"permissions are necessary."
+msgstr ""
+"Standaard fabrieksinstellingen. Er zijn geen voorafgaande configuraties "
+"of beheerdersrechten vereist."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:13
+#: 4090ae3bbec343aa8ecf83b36a859634
+msgid "1. Hands-On Exercise: Create Your First Contact"
+msgstr "1. Praktische oefening: Maak uw eerste contact aan"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:15
+#: 47066337f2e449c0aa91bf3a2cf23c19
+msgid "1.1 Open Contacts and Create a Company"
+msgstr "1.1 Contacten openen en een bedrijf aanmaken"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:17
+#: 8ad8de4b42064ae9ba8cde144850de16
+msgid "From the main CURQ dashboard, click the **Contacts** app icon."
+msgstr "Klik op het hoofd-dashboard van CURQ op het app-pictogram **Contacten**."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:18
+#: 7f0ef671d07944539a965dab11ade984
+msgid "At the top left of the directory view, click the **New** button."
+msgstr "Klik linksboven in de adresboekweergave op de knop **Nieuw**."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:20
+#: 1506c6b8df1b46b1ae1cc4e2d04b7db8
+msgid "![Click New to create a contact](../media/001.png)"
+msgstr "![Klik op Nieuw om een contact aan te maken](../media/001.png)"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:20
+#: abe7d10f9f55412e83bd6d92d95af77f
+msgid "Click New to create a contact"
+msgstr "Klik op Nieuw om een contact aan te maken"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:22
+#: 81a38b555bb949108903a35d7c8969c0
+msgid ""
+"Notice the radio buttons at the top of the form: **Individual** and "
+"**Company**. Select **Company**."
+msgstr ""
+"Let op de keuzerondjes bovenaan het formulier: **Persoon** en "
+"**Bedrijf**. Selecteer **Bedrijf**."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:24
+#: c0d96e5cbc3148edbb69d85a9e688437
+msgid "![Acme Technologies company contact form](../media/002.png)"
+msgstr "![Bedrijfscontactformulier van Acme Technologies](../media/002.png)"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:24
+#: d9d8be5e29b342f0876f262a25ccf805
+msgid "Acme Technologies company contact form"
+msgstr "Bedrijfscontactformulier van Acme Technologies"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:26
+#: 5608ecd890a74a9a8ea57f03d2d54763
+msgid "Enter the primary company information:"
+msgstr "Voer de primaire bedrijfsgegevens in:"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:27
+#: b085db8e061c4fbca7846a5e829b3e67
+msgid "**Name**: Type `Acme Technologies`."
+msgstr "**Naam**: Typ `Acme Technologies`."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:28
+#: bb91cc91dd5e411094fc3c6c9d1e640e
+msgid ""
+"**Address**: Enter a street address, city, state, postal code, and "
+"country (for example, `100 Innovation Way, Austin, TX 78701, United "
+"States`)."
+msgstr ""
+"**Adres**: Voer een straatnaam, plaats, staat/provincie, postcode en land"
+" in (bijvoorbeeld `100 Innovation Way, Austin, TX 78701, Verenigde "
+"Staten`)."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:29
+#: e2e6fd156e7f411d869e729a36a31dd3
+msgid "**Phone**: Enter `+1 512-555-0199`."
+msgstr "**Telefoon**: Voer `+1 512-555-0199` in."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:30
+#: 3fdbfd082af34953879e5293ce872358
+msgid "**Email**: Enter `info@acmetech.com`."
+msgstr "**E-mail**: Voer `info@acmetech.com` in."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:32
+#: e285a1b18f0c45158aceec8e77b75910
+msgid ""
+"Leave all advanced tabs (**Sales & Purchase**, **Invoicing**, etc.) at "
+"their default settings for now."
+msgstr ""
+"Laat alle geavanceerde tabbladen (**Verkoop & Inkoop**, **Facturatie**, "
+"enz.) voorlopig op hun standaardwaarden staan."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:33
+#: 32408c5d86854f0c852208291b7c0d49
+msgid ""
+"Look at the top left near the document title—CURQ saves changes "
+"automatically. You can also click the cloud icon to confirm saving."
+msgstr ""
+"Kijk linksboven naast de documenttitel; CURQ slaat wijzigingen "
+"automatisch op. U kunt ook op het wolkpictogram klikken om het opslaan te"
+" bevestigen."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:35
+#: 9714f91dc7544c8681f92aadbaeee971
+msgid ""
+"For complete field descriptions, smart button metrics, and validation "
+"rules shown on this form, see [**Header and Identity Fields"
+"**](../settings-and-fields/01-contact-form-field-definitions.md#1-header-"
+"and-identity-fields)."
+msgstr ""
+"Zie [**Kop- en identiteitsvelden**](../settings-and-fields/01-contact-"
+"form-field-definitions.md#1-header-and-identity-fields) voor volledige "
+"veldbeschrijvingen, slimme knoppen en validatieregels van dit formulier."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:37
+#: 4c00cbc9cebc4f86ab9af967880ccdf0
+msgid "You now have your first corporate partner record in CURQ."
+msgstr "U hebt nu uw eerste zakelijke relatiedossier in CURQ aangemaakt."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:41
+#: cb331f58eeeb4e19b494e081499eb1ae
+msgid "1.2 Add an Employee Linked to the Company"
+msgstr "1.2 Een gekoppelde medewerker toevoegen aan het bedrijf"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:43
+#: 2656a99b444b42a8a827c8065d8ab65e
+msgid "Now, let's attach a real person to Acme Technologies:"
+msgstr "Koppel nu een echte persoon aan Acme Technologies:"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:45
+#: 0e2d617b1e214e56998379201bdd3072
+msgid ""
+"On the Acme Technologies company form, select the **Contacts & "
+"Addresses** tab."
+msgstr ""
+"Selecteer op het bedrijfsformulier van Acme Technologies het tabblad "
+"**Contacten & Adressen**."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:46
+#: a4ad36b796f94febbb1b0f69e9ea8da6
+msgid "Click the **Add** button. A popup window opens."
+msgstr "Klik op de knop **Toevoegen**. Er wordt een pop-upvenster geopend."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:48
+#: e8a66db2970144ed8ce4481e7f0b4ea8
+msgid ""
+"![Create contact modal with Add and Contact radio "
+"highlighted](../media/003.png)"
+msgstr ""
+"![Pop-upvenster contact aanmaken met knop Toevoegen en keuzerondje "
+"Contact gemarkeerd](../media/003.png)"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:48
+#: 7d4753895b2746e9ab60a8931b0a6c9e
+msgid "Create contact modal with Add and Contact radio highlighted"
+msgstr ""
+"Pop-upvenster contact aanmaken met knop Toevoegen en keuzerondje Contact "
+"gemarkeerd"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:50
+#: 1c2e011aa8434e968abd6e8f0ee5f910
+msgid ""
+"Keep the radio option set to **Contact** (this represents an individual "
+"employee)."
+msgstr ""
+"Laat het keuzerondje op **Contact** staan (dit vertegenwoordigt een "
+"individuele medewerker)."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:51
+#: 26e678f62021430fb3cbbc6069643172
+msgid "Enter the employee's details:"
+msgstr "Voer de gegevens van de medewerker in:"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:52
+#: 480d8230e9914edc89ab5a0be72914d8
+msgid "**Contact Name**: Enter First name `George` and Last name `Willson`."
+msgstr ""
+"**Naam contactpersoon**: Voer voornaam `George` en achternaam `Willson` "
+"in."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:53
+#: fc772962c28f4bd9a540f23467bda10f
+msgid "**Title**: Select `Mister`."
+msgstr "**Titel**: Selecteer `Dhr.`."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:54
+#: 5872d8a7a9fb474dbe9b86d3a6a3b003
+msgid "**Job Position**: `Sales Director`."
+msgstr "**Functie**: `Sales Director`."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:55
+#: 5b15887c77614fec9425c3d9ffd5b818
+msgid "**Email**: `george@example.com`."
+msgstr "**E-mail**: `george@example.com`."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:56
+#: c2fab8da48934a139486d7391e143854
+msgid "**Phone**: `+1 512-555-0142`."
+msgstr "**Telefoon**: `+1 512-555-0142`."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:57
+#: eb03b56158734b13b9438b99ac11f0ff
+msgid ""
+"Notice that CURQ automatically inherits the street address from Acme "
+"Technologies. Leave it as is."
+msgstr ""
+"Merk op dat CURQ het straatadres automatisch overneemt van Acme "
+"Technologies. Laat dit ongewijzigd."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:58
+#: f5bdd090ba3f472aaf36d84911561aa8
+msgid "Click **Save & Close** at the bottom of the popup window."
+msgstr "Klik onderaan het pop-upvenster op **Opslaan & Sluiten**."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:60
+#: 1b32666c092a49ffbe9885ef7869db3e
+msgid ""
+"![Create contact modal with George Willson details and Save & Close "
+"highlighted](../media/049.png)"
+msgstr ""
+"![Pop-upvenster contact aanmaken met gegevens van George Willson en knop "
+"Opslaan & Sluiten gemarkeerd](../media/049.png)"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:60
+#: 75925d396b3849df86bd498037de1df4
+msgid ""
+"Create contact modal with George Willson details and Save & Close "
+"highlighted"
+msgstr ""
+"Pop-upvenster contact aanmaken met gegevens van George Willson en knop "
+"Opslaan & Sluiten gemarkeerd"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:62
+#: b0b78bf6ab3242af9bfe00a7dc556c12
+msgid ""
+"George Willson now appears as an employee card directly under Acme "
+"Technologies."
+msgstr ""
+"George Willson verschijnt nu als een medewerkerskaart rechtstreeks onder "
+"Acme Technologies."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:64
+#: 22bfc5d3592948a1a2ab794e641754dd
+msgid ""
+"For technical descriptions of sub-contact types and address inheritance "
+"behavior, see [**Contacts and Addresses Tab**](../settings-and-fields/01"
+"-contact-form-field-definitions.md#2-contacts-and-addresses-tab)."
+msgstr ""
+"Zie [**Tabblad Contacten & Adressen**](../settings-and-fields/01-contact-"
+"form-field-definitions.md#2-contacts-and-addresses-tab) voor technische "
+"beschrijvingen van onderliggende contacttypes en adresovername."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:68
+#: ebdba6c435be49d9945edfb156abbbd5
+msgid "1.3 Find Your Contacts in the Directory"
+msgstr "1.3 Uw contacten terugvinden in het adresboek"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:70
+#: e3028ca6489a4199ba439f584eb08d7e
+msgid ""
+"Let's verify that both records are visible and accessible in the main "
+"address book:"
+msgstr ""
+"Laten we verifiëren of beide records zichtbaar en toegankelijk zijn in "
+"het hoofdadresboek:"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:72
+#: afb417ffdb7c4931aa1df1eaf3c9307f
+msgid ""
+"Click **Contacts** in the breadcrumbs bar at the top left to return to "
+"the main directory."
+msgstr ""
+"Klik linksboven in het kruimelpad op **Contacten** om terug te keren naar"
+" het hoofdadresboek."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:73
+#: 46ecb17621c2433fb078eeb532ac8d5e
+msgid "In the search bar at the top center, type `Acme`."
+msgstr "Typ in de zoekbalk bovenaan in het midden `Acme`."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:74
+#: cc5ffe8ed4ef4217a6f760ea67e5357e
+msgid ""
+"Press **Enter**. You will see both `Acme Technologies` and `Acme "
+"Technologies, George Willson` displayed as cards."
+msgstr ""
+"Druk op **Enter**. U ziet zowel de kaart van `Acme Technologies` als die "
+"van `Acme Technologies, George Willson` weergegeven."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:76
+#: 50ef5f5a8e244360a3c053a73d0542a4
+msgid ""
+"![Contacts directory showing Acme Technologies company and employee "
+"cards](../media/050.png)"
+msgstr ""
+"![Adresboek van Contacten met de kaarten van bedrijf Acme Technologies en"
+" medewerker](../media/050.png)"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:76
+#: e9db3bbd5e2a4930a540c51c713740de
+msgid "Contacts directory showing Acme Technologies company and employee cards"
+msgstr ""
+"Adresboek van Contacten met de kaarten van bedrijf Acme Technologies en "
+"medewerker"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:78
+#: fdb426727b2649c194bea5759917965c
+msgid "Next, clear the search bar, type `George Willson`, and press **Enter**."
+msgstr ""
+"Maak vervolgens de zoekbalk leeg, typ `George Willson` en druk op "
+"**Enter**."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:79
+#: df9af8852ce241deb688c7e50c4340e6
+msgid "Click on George Willson's card. Notice that:"
+msgstr "Klik op de kaart van George Willson. Let op het volgende:"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:80
+#: cc2d4eb54740413db1b800e61ab2538d
+msgid "His contact type is **Individual**."
+msgstr "Zijn contacttype is **Persoon**."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:81
+#: 9f8eb58f7d3942dd84237bee2f0ce741
+msgid ""
+"The **Company Name** field is automatically linked to **Acme "
+"Technologies**."
+msgstr ""
+"Het veld **Bedrijfsnaam** is automatisch gekoppeld aan **Acme "
+"Technologies**."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:82
+#: 2e8f3668e1f549b09ce51bcc15d1a22b
+msgid "His business address matches the parent company."
+msgstr "Zijn zakelijke adres komt overeen met dat van het moederbedrijf."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:84
+#: 2d33f1681a9247aa88d00e107ca153b1
+msgid ""
+"Congratulations! You have completed your first exercise in CURQ Contacts."
+" You now understand how CURQ links individual people to corporate "
+"entities."
+msgstr ""
+"Gefeliciteerd! U hebt uw eerste oefening in CURQ Contacten voltooid. U "
+"begrijpt nu hoe CURQ individuele personen koppelt aan bedrijfsentiteiten."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:86
+#: 6cfd13448b6f40808f3d3a4a5f57943d
+msgid ""
+"For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Contact Form Field Definitions](../settings-"
+"and-fields/01-contact-form-field-definitions.md)."
+msgstr ""
+"Raadpleeg [Velddefinities van het contactformulier](../settings-and-"
+"fields/01-contact-form-field-definitions.md) voor gedetailleerde "
+"parameterbeschrijvingen en veldspecificaties."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:90
+#: c463e412a6964fecb1b3794a038e2797
+msgid "2. Exploring Further: Key Capabilities of CURQ Contacts"
+msgstr "2. Meer ontdekken: Belangrijke mogelijkheden van CURQ Contacten"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:92
+#: d031c8c62dc04c93a9c49ee026cddd5f
+msgid ""
+"Now that you have created your first contact, explore the core "
+"capabilities and architectural principles that govern the Contacts "
+"module:"
+msgstr ""
+"Nu u uw eerste contact hebt aangemaakt, kunt u de kernfuncties en "
+"architecturale principes verkennen die ten grondslag liggen aan de module"
+" Contacten:"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:94
+#: 1d17ed572b74403f804db2b00d455f8b
+msgid "2.1 Unified Partner Architecture & Hierarchies"
+msgstr "2.1 Uniforme relatiearchitectuur & hiërarchieën"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:95
+#: 4ac560d64bd04ef9a12a0e2e7bb95332
+msgid ""
+"**Single Address Book**: Eliminates data silos by storing all commercial "
+"counterparties (clients, suppliers, subcontractors, service providers) in"
+" one standardized structure."
+msgstr ""
+"**Eén uniform adresboek**: Elimineert datasilo's door alle commerciële "
+"tegenpartijen (klanten, leveranciers, onderaannemers, dienstverleners) in"
+" één gestandaardiseerde structuur op te slaan."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:96
+#: c06c623c9a5b4193a6e7d14ba89e73f9
+msgid "**Company vs. Individual Roles**:"
+msgstr "**Rollen Bedrijf versus Persoon**:"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:97
+#: 77eaab07cda14273bd829d983dfd2b5a
+msgid ""
+"*Company Records*: Represent legal entities holding legal corporate "
+"names, VAT/tax IDs, commercial credit terms, and consolidated financial "
+"balances."
+msgstr ""
+"*Bedrijfsrecords*: Vertegenwoordigen rechtspersonen met officiële "
+"handelsnamen, btw-nummers, commerciële kredietvoorwaarden en "
+"geconsolideerde financiële saldi."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:98
+#: b219d6ec5b734085b68681ac559ff990
+msgid ""
+"*Individual Contacts*: Represent real people (buyers, department heads, "
+"accounts payable officers). When linked to a company, an individual "
+"inherits the company's commercial rules while retaining distinct job "
+"titles, direct telephone numbers, and email addresses."
+msgstr ""
+"*Individuele contacten*: Vertegenwoordigen echte personen (inkopers, "
+"afdelingshoofden, crediteurenadministrateurs). Bij koppeling aan een "
+"bedrijf neemt een individu de commerciële regels van het bedrijf over, "
+"met behoud van afzonderlijke functietitels, directe telefoonnummers en "
+"e-mailadressen."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:99
+#: bab22ca40b204adebade33407e56a60d
+msgid ""
+"**Standalone Individuals**: Independent contractors, freelancers, and B2C"
+" consumers operate as independent commercial entities without a parent "
+"organization."
+msgstr ""
+"**Zelfstandige personen**: Zelfstandige ondernemers, freelancers en "
+"particuliere B2C-consumenten opereren als zelfstandige commerciële "
+"entiteiten zonder bovenliggende organisatie."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:101
+#: e7c8e3d4ffcc43ba90b1cdbccc4b379a
+msgid "2.2 Multi-Address Routing & Commercial Logistics"
+msgstr "2.2 Multi-adresroutering & commerciële logistiek"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:102
+#: 6950b72c6dc54378afc18ef293de6f4d
+msgid ""
+"**Decoupled Address Types**: Attach multiple specialized address records "
+"to a single parent company:"
+msgstr ""
+"**Ontkoppelde adrestypes**: Koppel meerdere gespecialiseerde adresrecords"
+" aan één moederbedrijf:"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:103
+#: d8cee62d9fc34a909bfa9782b527ef3e
+msgid ""
+"*Invoice Address*: Directs formal billing documents, tax identifiers, and"
+" Peppol electronic invoices to corporate accounting."
+msgstr ""
+"*Factuuradres*: Stuurt officiële facturatiedocumenten, fiscale "
+"identificatienummers en elektronische Peppol-facturen naar de financiële "
+"administratie."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:104
+#: 755e70a0ca8b4b2ba0043e99b42ad75c
+msgid ""
+"*Delivery Address*: Directs warehouse pickings, shipping labels, and "
+"carrier dispatch to regional distribution facilities, manufacturing "
+"plants, or retail job sites."
+msgstr ""
+"*Afleveradres*: Stuurt magazijnverzamelopdrachten, verzendlabels en "
+"expeditie naar regionale distributiecentra, productiefaciliteiten of "
+"verkooplocaties."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:105
+#: 2c154f30c6cb4080b402ac64d89dccac
+msgid ""
+"*Other Address*: Tracks secondary offices, showrooms, and satellite "
+"branches."
+msgstr ""
+"*Ander adres*: Houdt secundaire kantoren, showrooms en nevenvestigingen "
+"bij."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:106
+#: 23b8bc28f7014eb3af8b691a8ab3138a
+msgid ""
+"**Automated Order Splitting**: Sales and purchase orders automatically "
+"split physical logistics to branch delivery locations while posting "
+"accounting entries to central corporate headquarters."
+msgstr ""
+"**Geautomatiseerde ordersplitsing**: Verkoop- en inkooporders splitsen "
+"fysieke logistiek automatisch af naar afleverlocaties van vestigingen, "
+"terwijl boekingen op het centrale hoofdkantoor worden geregistreerd."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:108
+#: 40bfb4c8045843a6a1a59c744b25c267
+msgid "2.3 Data Integrity & Deduplication Governance"
+msgstr "2.3 Gegevensintegriteit & beheer van ontdubbeling"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:109
+#: fededd96811241bc882ba4a3ee0c2271
+msgid ""
+"**Deduplication & Merge Engine**: Safeguards database hygiene by "
+"detecting and merging duplicate contact records."
+msgstr ""
+"**Ontdubbelings- & samenvoegingsengine**: Waarborgt databasehygiëne door "
+"dubbele contactrecords te detecteren en samen te voegen."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:110
+#: f11917250d3c40188969255d7384fa2e
+msgid ""
+"**Foreign Key Preservation**: When merging duplicate partners, the engine"
+" automatically reassigns all foreign key pointers—including open "
+"quotations, confirmed sales orders, vendor bills, posted ledger items, "
+"CRM deals, and scheduled activities—to the surviving destination contact "
+"without data corruption or orphan records."
+msgstr ""
+"**Behoud van foreign keys**: Bij het samenvoegen van dubbele relaties "
+"wijst de engine automatisch alle relationele koppelingen (inclusief "
+"openstaande offertes, bevestigde verkooporders, leveranciersfacturen, "
+"geboekte journaalposten, CRM-kansen en geplande activiteiten) opnieuw toe"
+" aan het overblijvende doelcontact, zonder datacorruptie of zwevende "
+"records."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:111
+#: f5fb4d4072e14eadba300418dc81877a
+msgid ""
+"**Audit Logging**: Full contact revision history, outbound emails, and "
+"customer portal activities remain permanently tracked in the Chatter "
+"audit feed."
+msgstr ""
+"**Auditlogboek**: De volledige revisiegeschiedenis van contacten, "
+"uitgaande e-mails en activiteiten in het klantenportaal worden permanent "
+"bijgehouden in de Chatter-auditstroom."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:113
+#: bfb597bc212c4f559fe3fc17fe058c64
+msgid "2.4 Banking, Security & Verification"
+msgstr "2.4 Bankieren, beveiliging & verificatie"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:114
+#: 9c38f9856c0b469784d4321dc375607f
+msgid ""
+"**Partner Bank Registries**: Store multiple IBAN, BIC/SWIFT, and domestic"
+" routing numbers for each commercial counterparty."
+msgstr ""
+"**Relatiebankregisters**: Sla meerdere IBAN-, BIC/SWIFT- en binnenlandse "
+"bankrekeningnummers op voor elke commerciële tegenpartij."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:115
+#: e5c0fb700a3b4950871769eda42a6d07
+msgid ""
+"**Bank Account Verification**: Protect against wire fraud and vendor "
+"email compromise (BEC) attacks through dedicated security verification "
+"workflows. Unverified bank details trigger visual warning badges before "
+"vendor disbursements can be authorized."
+msgstr ""
+"**Bankrekeningverificatie**: Bescherm tegen overboekingsfraude en CEO-"
+"fraude (BEC) via speciale beveiligde verificatieworkflows. Niet-"
+"geverifieerde bankgegevens activeren visuele waarschuwingsbadges voordat "
+"betalingen aan leveranciers kunnen worden geautoriseerd."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:117
+#: cdad7486ecae4e48bc1e4db55aa0d038
+msgid "2.5 Fiscal Localization & Commercial Restrictions"
+msgstr "2.5 Fiscale lokalisatie & commerciële beperkingen"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:118
+#: 216dceacfdc74b7ba650df1e90fc0a99
+msgid ""
+"**Automatic Tax Mapping (Fiscal Positions)**: Dynamically adapt "
+"transaction taxes based on customer geographic location (domestic VAT, "
+"intra-community B2B reverse charge, export zero-rating, or US state tax "
+"jurisdictions)."
+msgstr ""
+"**Automatische belastingtoewijzing (fiscale posities)**: Pas "
+"transactiebelastingen dynamisch aan op basis van de geografische locatie "
+"van de klant (binnenlandse btw, intracommunautaire verleggingsregeling, "
+"btw-nultarief bij export of specifieke buitenlandse belastingstelsels)."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:119
+#: 420c00b208ea4211b08dbc67515ec575
+msgid ""
+"**Commercial Warning & Blocking System**: Set customer-specific alerts on"
+" the **Internal Notes** tab. Choose between informative warnings (non-"
+"blocking notification banners) or hard blocking messages that prevent "
+"sales reps from creating or confirming orders for delinquent or high-risk"
+" accounts."
+msgstr ""
+"**Commercieel waarschuwings- en blokkeringssysteem**: Stel "
+"klantspecifieke meldingen in op het tabblad **Interne notities**. Kies "
+"tussen informatieve waarschuwingen (niet-blokkerende meldingsbanners) of "
+"harde blokkerende berichten die verkoopmedewerkers beletten orders aan te"
+" maken of te bevestigen voor wanbetalers of risicovolle accounts."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:120
+#: cb8ec550c281414f883a9f15ec2eccbd
+msgid ""
+"**Geographic Registries**: Centralized management of countries, states, "
+"provinces, and city ZIP code auto-fill definitions."
+msgstr ""
+"**Geografische registers**: Centraal beheer van landen, staten, "
+"provincies en automatische postcode-plaatskoppelingen."
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:124
+#: 3979808755d246eab3710bc160b97565
+msgid "Related Documentation"
+msgstr "Gerelateerde documentatie"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:126
+#: 51c081ad6704474a9be4db6713f86465
+msgid ""
+"[Set Up an Enterprise Customer with Branch Locations](./02-set-up-an-"
+"enterprise-customer-with-branch-locations.md)"
+msgstr ""
+"[Een zakelijke klant instellen met filiaallocaties](./02-set-up-an-"
+"enterprise-customer-with-branch-locations.md)"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:127
+#: bfa4e0ebedc040d2bcd7beecc5c6b887
+msgid ""
+"[Create and Manage Contacts](../task-guides/01-create-and-manage-"
+"contacts.md)"
+msgstr ""
+"[Contacten aanmaken en beheren](../task-guides/01-create-and-manage-"
+"contacts.md)"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:128
+#: 7c65cdf9127b406892f9f1412b31fa6f
+msgid ""
+"[Understanding Unified Partner Architecture and Hierarchies](../core-"
+"concepts/01-understanding-unified-partner-architecture-and-"
+"hierarchies.md)"
+msgstr ""
+"[Inzicht in uniforme relatiearchitectuur en hiërarchieën](../core-"
+"concepts/01-understanding-unified-partner-architecture-and-"
+"hierarchies.md)"
+
+#: ../../docs/Contacts/getting-started/01-create-your-first-contact.md:129
+#: 0a4d0b12afde4b40a8cc3d78b5c68941
+msgid ""
+"[Contact Form Field Definitions](../settings-and-fields/01-contact-form-"
+"field-definitions.md)"
+msgstr ""
+"[Velddefinities van het contactformulier](../settings-and-fields/01"
+"-contact-form-field-definitions.md)"
+

@@ -7,50 +7,57 @@ SPHINXOPTS          ?=
 SPHINXBUILD         ?= $(VENV)sphinx-build
 SPHINXMULTIVERSION  ?= $(VENV)sphinx-multiversion
 SPHINXAUTOBUILD     ?= $(VENV)sphinx-autobuild
+SPHINXINTL          ?= $(VENV)sphinx-intl
 SOURCEDIR           = .
 BUILDDIR            = _build
 ACTIVE_BRANCH       := $(shell git symbolic-ref --short -q HEAD 2>/dev/null || git describe --tags --exact-match 2>/dev/null || echo "main")
-DEFAULT_VERSION     ?= 18.0
 
 # Put it first so that "make" without argument is like "make help".
 help:
 	@$(SPHINXBUILD) -M help "$(SOURCEDIR)" "$(BUILDDIR)" $(SPHINXOPTS) $(O)
 
-.PHONY: help Makefile multiversion multiversion-prod prod livehtml clean
+.PHONY: help Makefile multiversion livehtml clean gettext update-po build-po dutch serve
 
-# Build multi-version documentation for local development (includes working-tree preview overlay)
+# Translation workflow
+LOCALE ?= nl
+
+gettext:
+	@rm -rf "$(BUILDDIR)/gettext"
+	$(SPHINXBUILD) -b gettext "$(SOURCEDIR)" "$(BUILDDIR)/gettext" $(SPHINXOPTS)
+
+update-po: gettext
+	$(SPHINXINTL) update -p "$(BUILDDIR)/gettext" -l $(LOCALE)
+
+build-po:
+	$(SPHINXINTL) build
+
+# Build Dutch documentation
+dutch:
+	@echo "[*] Building Dutch documentation..."
+	$(SPHINXBUILD) -b html -D language=nl "$(SOURCEDIR)" "$(BUILDDIR)/html/nl" $(SPHINXOPTS)
+	@echo "[✓] Dutch documentation built at $(BUILDDIR)/html/nl"
+
+# Serve the built HTML documentation (both English root and /nl/)
+serve:
+	python3 -m http.server 8000 --directory "$(BUILDDIR)/html"
+
+# Build multi-version documentation (tags only, no branches)
 multiversion:
-	@echo "[*] Fetching latest remote tags..."
-	@git fetch --tags --quiet 2>/dev/null || true
-	$(SPHINXMULTIVERSION) "$(SOURCEDIR)" "$(BUILDDIR)/html" $(SPHINXOPTS)
-	@echo "[*] Building $(DEFAULT_VERSION) from current working tree..."
-	@$(SPHINXBUILD) -b html "$(SOURCEDIR)" "$(BUILDDIR)/html/$(DEFAULT_VERSION)" $(SPHINXOPTS)
-	@if [ -d "$(BUILDDIR)/html/main" ]; then \
-		cp -r "$(BUILDDIR)/html/$(DEFAULT_VERSION)/." "$(BUILDDIR)/html/main/"; \
-	fi
-	@echo '<!DOCTYPE html><html><head><meta http-equiv="refresh" content="0; url=/$(DEFAULT_VERSION)/index.html"><script>window.location.replace("/$(DEFAULT_VERSION)/index.html" + window.location.search + window.location.hash);</script></head><body><p>Redirecting to <a href="/$(DEFAULT_VERSION)/index.html">$(DEFAULT_VERSION)</a>...</p></body></html>' > $(BUILDDIR)/html/index.html
-	@echo "[✓] Local multi-version build complete. Root redirect -> /$(DEFAULT_VERSION)/index.html"
-
-# Build multi-version documentation for production
-multiversion-prod:
 	@echo "[*] Ensuring git safe directory..."
 	@git config --global --add safe.directory "$$(pwd)" 2>/dev/null || true
 	@echo "[*] Fetching remote tags..."
 	@git fetch --tags --quiet 2>/dev/null || true
-	$(SPHINXMULTIVERSION) "$(SOURCEDIR)" "$(BUILDDIR)/html" $(SPHINXOPTS)
-	@echo "[*] Building $(DEFAULT_VERSION) from current working tree..."
-	@$(SPHINXBUILD) -b html "$(SOURCEDIR)" "$(BUILDDIR)/html/$(DEFAULT_VERSION)" $(SPHINXOPTS)
-	@if [ ! -d "$(BUILDDIR)/html/$(DEFAULT_VERSION)" ] && [ -d "$(BUILDDIR)/html/main" ]; then \
-		echo "[*] Aliasing main -> $(DEFAULT_VERSION)..."; \
-		cp -r "$(BUILDDIR)/html/main" "$(BUILDDIR)/html/$(DEFAULT_VERSION)"; \
-	fi
-	@echo '<!DOCTYPE html><html><head><meta http-equiv="refresh" content="0; url=/$(DEFAULT_VERSION)/index.html"><script>window.location.replace("/$(DEFAULT_VERSION)/index.html" + window.location.search + window.location.hash);</script></head><body><p>Redirecting to <a href="/$(DEFAULT_VERSION)/index.html">$(DEFAULT_VERSION)</a>...</p></body></html>' > $(BUILDDIR)/html/index.html
-	@echo "[✓] Production multi-version build complete. Root redirect -> /$(DEFAULT_VERSION)/index.html"
+	@rm -rf "$(BUILDDIR)/html"
+	@LATEST_TAG=$$(git tag -l --sort=-v:refname | grep -E '^v?[0-9]+(\.[0-9]+)*$$' | head -n 1); \
+	TARGET_VERSION=$${LATEST_TAG:-latest}; \
+	echo "[*] Building multi-version docs (tags only, latest: $$TARGET_VERSION)..."; \
+	SMV_BRANCH_WHITELIST='^$$' SMV_LATEST_VERSION="$$TARGET_VERSION" $(SPHINXMULTIVERSION) -D smv_branch_whitelist='^$$' -D smv_latest_version="$$TARGET_VERSION" "$(SOURCEDIR)" "$(BUILDDIR)/html" $(SPHINXOPTS); \
+	echo "<!DOCTYPE html><html><head><meta http-equiv=\"refresh\" content=\"0; url=/$$TARGET_VERSION/index.html\"><script>window.location.replace(\"/$$TARGET_VERSION/index.html\" + window.location.search + window.location.hash);</script></head><body><p>Redirecting to <a href=\"/$$TARGET_VERSION/index.html\">$$TARGET_VERSION</a>...</p></body></html>" > $(BUILDDIR)/html/index.html; \
+	echo "[✓] Multi-version build complete (tags only). Root redirect -> /$$TARGET_VERSION/index.html"
 
-prod: multiversion-prod
-
-# Live preview server with auto-rebuild (official sphinx-doc/sphinx-autobuild)
+# Live preview server with auto-rebuild (shows current working tree / uncommitted changes)
 livehtml:
+	@rm -rf "$(BUILDDIR)/html"
 	$(SPHINXAUTOBUILD) "$(SOURCEDIR)" "$(BUILDDIR)/html" $(SPHINXOPTS)
 
 # Clean build directory

@@ -1,0 +1,902 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:1
+#: 917c56d5dfdc42c994c44b927960a934
+msgid "Create and Manage Contacts"
+msgstr "Contacten aanmaken en beheren"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:3
+#: 6e0beee0d5c54b49bad549e573639ec1
+msgid ""
+"Create corporate or individual partner profiles, link employees to parent"
+" companies, configure dedicated delivery and invoice addresses, and set "
+"commercial credit terms and sales order alerts."
+msgstr ""
+"Maak zakelijke of individuele relatieprofielen aan, koppel medewerkers "
+"aan moederbedrijven, configureer specifieke aflever- en factuuradressen "
+"en stel commerciële kredietvoorwaarden en verkooporderwaarschuwingen in."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:5
+#: 5a933efe3b894743b8053e995a746509
+msgid "**Prerequisites**"
+msgstr "**Vereisten**"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:6
+#: 3e2db93a4f3246d3aa96f8ffd54f1176
+msgid "Active user account with **Contacts / User** rights."
+msgstr "Actief gebruikersaccount met rechten voor **Contacten / Gebruiker**."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:7
+#: 787a1001f15040b4b6e18d7ab6c48542
+msgid "Partner master directory active in the **Contacts** application."
+msgstr "Relatiestambestand actief in de applicatie **Contacten**."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:11
+#: 8195e00f0c744c8b8dbb06475d88e748
+msgid "1. Create and Configure Partner Contacts"
+msgstr "1. Relatiecontacten aanmaken en configureren"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:13
+#: 33f987d11adf43c997638dfef5482275
+msgid "1.1 Create a Company or Individual Contact"
+msgstr "1.1 Een bedrijf of individueel contact aanmaken"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:15
+#: 39581c40089b49e9b98d074724e6cf4c
+msgid "Navigate to the **Contacts** app from your main dashboard."
+msgstr "Navigeer vanaf uw hoofddashboard naar de app **Contacten**."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:16
+#: 81aae5f5bfad47778b4ced52fcde51e2
+msgid "In the top-left corner, click **New**."
+msgstr "Klik linksboven op **Nieuw**."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:18
+#: 9abb9e6ae458493fb636013aae65c95e
+msgid "![Click New to create a contact](../media/001.png)"
+msgstr "![Klik op Nieuw om een contact aan te maken](../media/001.png)"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:18
+#: 689aa55b2b6b4ef4bfdf30a04c194bcb
+msgid "Click New to create a contact"
+msgstr "Klik op Nieuw om een contact aan te maken"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:20
+#: abf23255d66b47c5b8b0937f3e09fda2
+msgid "Choose the contact type:"
+msgstr "Kies het contacttype:"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:21
+#: f0941f3619b84a7aae354c90aeb04839
+msgid ""
+"**Individual**: Select for private customers, independent contractors, or"
+" specific employees."
+msgstr ""
+"**Persoon**: Selecteer voor particuliere klanten, zelfstandige "
+"ondernemers of specifieke medewerkers."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:23
+#: 20e26791970840b2933ec5b78f58831c
+msgid "![Contact form showing individual contact details](../media/007.png)"
+msgstr "![Contactformulier met individuele contactgegevens](../media/007.png)"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:23
+#: 6cb3171a40d44950bc9610ef2adc42d5
+msgid "Contact form showing individual contact details"
+msgstr "Contactformulier met individuele contactgegevens"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:25
+#: 5c364e918f1d44f891d7350563d202cd
+msgid "**Company**: Select for corporate organizations, vendors, or institutions."
+msgstr ""
+"**Bedrijf**: Selecteer voor rechtspersonen, bedrijven, leveranciers of "
+"instellingen."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:27
+#: a454c627194e4e5d9042d8aa8b70fbc8
+msgid "![Company contact form](../media/002.png)"
+msgstr "![Bedrijfscontactformulier](../media/002.png)"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:27
+#: b7d34eedbdcd4765885d84fb5c9b4ac5
+msgid "Company contact form"
+msgstr "Bedrijfscontactformulier"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:29
+#: 0d559aab030847eb99a9b57278de71b4
+msgid "Enter the primary details:"
+msgstr "Voer de primaire gegevens in:"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:30
+#: f26d0b7e95894a58aeab2752c57fc05f
+msgid ""
+"**Name**: Enter the personal name or legal company name, and optionally "
+"upload an **Avatar / Logo** using the camera icon on the upper right."
+msgstr ""
+"**Naam**: Voer de persoonsnaam of officiële bedrijfsnaam in en upload "
+"eventueel een **Avatar / Logo** via het camerapictogram rechtsboven."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:31
+#: f0be747460a346229792844a6d1cf2d0
+msgid ""
+"**Company Name** *(Individual only)*: If the person works for an existing"
+" organization, select or type the parent company name. If they are "
+"independent, leave this field blank."
+msgstr ""
+"**Bedrijfsnaam** *(alleen voor Persoon)*: Als de persoon voor een "
+"bestaande organisatie werkt, selecteert of typt u de naam van het "
+"moederbedrijf. Als deze zelfstandig is, laat u dit veld leeg."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:32
+#: 44d013626e6844d68b0ddc980a2445dc
+msgid ""
+"**Address**: Enter **Street**, **Street 2**, **Municipality**, **ZIP**, "
+"**City**, **State**, and **Country**."
+msgstr ""
+"**Adres**: Voer **Straat**, **Straat 2**, **Gemeente**, **Postcode**, "
+"**Plaats**, **Staat/Provincie** en **Land** in."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:33
+#: 9de0f6179c4149f39006a531529834ae
+msgid ""
+"**VAT / Tax ID**: Enter the business VAT, GSTIN, or national tax "
+"registration number *(placeholder reads `/ If not applicable`)*."
+msgstr ""
+"**Btw-nummer**: Voer het btw-nummer of fiscaal identificatienummer in "
+"*(plaatshouder toont `/ Indien niet van toepassing`)*."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:34
+#: 2ea3242f5e9c4620a2abee4da94d215a
+msgid ""
+"**Communication & Channels**: Enter **Phone**, **Mobile**, **Email**, "
+"**Website**, **Telegram Link**, preferred **Language**, and "
+"classification **Tags**. *(You can also monitor **Email Score** and "
+"**Email Bounced** status directly on the form).*"
+msgstr ""
+"**Communicatie & Kanalen**: Voer **Telefoon**, **Mobiel**, **E-mail**, "
+"**Website**, **Telegram Link**, gewenste **Taal** en "
+"classificatie-**Labels** in. *(U kunt ook de **E-mailscore** en status "
+"van **E-mail bounced** direct op het formulier volgen).* "
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:36
+#: e2e47048b9a94807aab07ab10a665865
+msgid ""
+"For descriptions, formats, and allowed values of every field and top "
+"ribbon metric on this form, see [**Header Smart Buttons (Stat Metrics"
+")**](../settings-and-fields/01-contact-form-field-definitions.md#11"
+"-header-smart-buttons-stat-metrics), [**Primary Identity & Address Fields"
+"**](../settings-and-fields/01-contact-form-field-definitions.md#12"
+"-primary-identity--address-fields), and [**Communication & Contact "
+"Channels**](../settings-and-fields/01-contact-form-field-"
+"definitions.md#13-communication--contact-channels)."
+msgstr ""
+"Zie [**Slimme knoppen in de kop (statistieken)**](../settings-and-"
+"fields/01-contact-form-field-definitions.md#11-header-smart-buttons-stat-"
+"metrics), [**Primaire identiteits- & adresvelden**](../settings-and-"
+"fields/01-contact-form-field-definitions.md#12-primary-identity--address-"
+"fields) en [**Communicatie- & contactkanalen**](../settings-and-fields/01"
+"-contact-form-field-definitions.md#13-communication--contact-channels) "
+"voor beschrijvingen, formaten en toegestane waarden van elk veld."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:38
+#: 108f74330cc54d6db6c3aaf5866f23cd
+msgid "Click the cloud icon at the top of the form (or navigate away) to save."
+msgstr ""
+"Klik bovenaan het formulier op het wolkpictogram (of navigeer weg) om op "
+"te slaan."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:39
+#: 1a5e90417bb1482797f600ce267fcdf1
+msgid ""
+"Once saved, monitor linked commercial and operational activity directly "
+"from the top header smart buttons (**Meetings**, **Opportunities**, "
+"**Sales**, **Invoiced**, **Tasks**, **Purchases**, **On-time Rate**, and "
+"**More**)."
+msgstr ""
+"Volg na het opslaan gekoppelde commerciële en operationele activiteiten "
+"rechtstreeks via de slimme knoppen in de kop (**Afspraken**, **Kansen**, "
+"**Verkoop**, **Gefactureerd**, **Taken**, **Inkoop**, "
+"**Tijdigheidspercentage** en **Meer**)."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:43
+#: 2b1f6ffed19046c99f036f217ce1fd19
+msgid "1.2 Add Separate Delivery, Invoice, and Sub-Contact Addresses"
+msgstr ""
+"1.2 Afzonderlijke aflever-, factuur- en onderliggende contactadressen "
+"toevoegen"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:45
+#: 573ce5d00b164092a924c268152e7f32
+msgid ""
+"Large clients and vendors often operate across multiple locations. To "
+"ensure invoices and shipments are routed to the correct locations "
+"automatically:"
+msgstr ""
+"Grote klanten en leveranciers opereren vaak over meerdere vestigingen. Om"
+" te waarborgen dat facturen en leveringen automatisch naar de juiste "
+"locaties worden gerouteerd:"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:47
+#: c68a489ec6d14434a63d21c7b1989d84
+msgid "Open the target company contact record."
+msgstr "Open het gewenste bedrijfscontactrecord."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:48
+#: 7948609bfe0d4e1093b92ef8dd53e918
+msgid "Select the **Contacts & Addresses** tab and click **Add**."
+msgstr "Selecteer het tabblad **Contacten & Adressen** en klik op **Toevoegen**."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:50
+#: 2c88bbd5a8204248b2589745047d3bc5
+msgid "![Create contact and address modal](../media/003.png)"
+msgstr "![Pop-upvenster contact en adres aanmaken](../media/003.png)"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:50
+#: 60d34a8548344401b6f5c59ce6091933
+msgid "Create contact and address modal"
+msgstr "Pop-upvenster contact en adres aanmaken"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:52
+#: 13ba0403954b40aabbb3e7c80ef14420
+msgid "In the modal dialog, select the address type:"
+msgstr "Selecteer in het pop-upvenster het gewenste adrestype:"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:53
+#: 4a688143426440b2861edf5d62b72e89
+msgid ""
+"**Contact**: Adds a named employee or representative working at this "
+"business."
+msgstr ""
+"**Contact**: Voegt een individuele werknemer of vertegenwoordiger toe die"
+" bij dit bedrijf werkzaam is."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:54
+#: 2b0740a2bf30441c904cf5bbb92ff6a1
+msgid ""
+"**Invoice Address**: Sets the billing destination for accounting invoices"
+" and credit notes."
+msgstr ""
+"**Factuuradres**: Bepaalt de facturatiebestemming voor verkoopfacturen en"
+" creditnota's."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:55
+#: 00160a5fd0c94ab6910ab28b80b0689e
+msgid ""
+"**Delivery Address**: Sets the shipping destination for delivery slips "
+"and physical goods."
+msgstr ""
+"**Afleveradres**: Bepaalt de afleverbestemming voor pakbonnen en fysieke "
+"goederen."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:56
+#: 47e091afb6684826b30e062a612dff53
+msgid ""
+"**Other Address**: Adds a subsidiary office, factory site, or secondary "
+"location."
+msgstr "**Ander adres**: Voegt een bijkantoor, fabrieksruimte of nevenlocatie toe."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:57
+#: d5679f365e2a4169bfe03475452332ed
+msgid "Enter the location name, direct contact phone, email, and street address."
+msgstr ""
+"Voer de vestigingsnaam, het directe telefoonnummer, e-mailadres en "
+"straatadres in."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:58
+#: 38c7ffb1fb91449788ba490955ac9005
+msgid ""
+"Click **Save & Close** (or **Save & New** to add another location "
+"immediately)."
+msgstr ""
+"Klik op **Opslaan & Sluiten** (of **Opslaan & Nieuw** om direct nog een "
+"locatie toe te voegen)."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:60
+#: 054f9e0621a44fd7acef46ccdd89414f
+msgid ""
+"For technical definitions of each address type and delivery/billing "
+"routing rules, see [**Contacts and Addresses Tab**](../settings-and-"
+"fields/01-contact-form-field-definitions.md#2-contacts-and-addresses-"
+"tab)."
+msgstr ""
+"Zie [**Tabblad Contacten & Adressen**](../settings-and-fields/01-contact-"
+"form-field-definitions.md#2-contacts-and-addresses-tab) voor technische "
+"definities van elk adrestype en routeringsregels voor levering en "
+"facturatie."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:62
+#: 1caaf5e30d3342aaa63793c398e57dc4
+msgid ""
+"**Tip:** When creating a Sales Order or Vendor Bill for this company, "
+"CURQ automatically defaults the **Delivery Address** and **Invoice "
+"Address** to the destinations configured here."
+msgstr ""
+"**Tip:** Bij het aanmaken van een verkooporder of leveranciersfactuur "
+"voor dit bedrijf stelt CURQ het **Afleveradres** en **Factuuradres** "
+"automatisch in op de hier geconfigureerde bestemmingen."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:66
+#: 2cc883c9af7c4859b53940d90ec8b083
+msgid "1.3 Configure Commercial, Accounting, and Invoicing Settings"
+msgstr "1.3 Commerciële, boekhoudkundige en facturatie-instellingen configureren"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:68
+#: 5f06ae11b4d94078982d65beca0a8ea7
+msgid "1.3.1 Assign Sales and Purchase Terms"
+msgstr "1.3.1 Verkoop- en inkoopvoorwaarden toewijzen"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:69
+#: ae78aa0a020a40d6b8886d9bf84d69b1
+msgid "Open the contact record and select the **Sales & Purchase** tab."
+msgstr "Open het contactrecord en selecteer het tabblad **Verkoop & Inkoop**."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:71
+#: 0dc55cdb465e4b01840add3f0627e4f1
+msgid "![Sales and Purchase tab settings](../media/008.png)"
+msgstr "![Instellingen tabblad Verkoop & Inkoop](../media/008.png)"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:71
+#: 4f7ba7c220f7417aa769adaefdece773
+msgid "Sales and Purchase tab settings"
+msgstr "Instellingen tabblad Verkoop & Inkoop"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:73
+#: 55c014d38ef9426e9081201411fa848f
+msgid "Under the **Sales** column:"
+msgstr "Onder de kolom **Verkoop**:"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:74
+#: 87c8ed52a5f04a908295f29d519ce6f2
+msgid "Verify **Is a Customer** is checked if they purchase goods or services."
+msgstr ""
+"Controleer of **Is een klant** is aangevinkt als zij goederen of diensten"
+" afnemen."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:75
+#: 052d3d84deb44f33b754976d62f258fc
+msgid "Select a dedicated internal **Salesperson**."
+msgstr "Selecteer een vaste interne **Verkoper**."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:76
+#: 11b07caaa5004c3694cfeb3537904419
+msgid ""
+"Choose customer **Payment Terms** (such as `Immediate Payment`, `15 "
+"Days`, or `30 Days`), **Payment Method**, default **Pricelist**, and "
+"**Delivery Method**."
+msgstr ""
+"Kies de **Betalingsvoorwaarden** voor de klant (zoals `Directe betaling`,"
+" `15 dagen` of `30 dagen netto`), **Betaalmethode**, standaard "
+"**Prijslijst** en **Leveringswijze**."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:77
+#: 9b92a52301ff4f8e961f2bfe060f6b2c
+msgid "Under the **Purchase** column:"
+msgstr "Onder de kolom **Inkoop**:"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:78
+#: 276fb9bb12a145d5b7f9c7c7bc389faa
+msgid ""
+"Select **Is a Supplier** if you procure goods or services from this "
+"partner, and assign a responsible **Buyer**."
+msgstr ""
+"Selecteer **Is een leverancier** als u goederen of diensten inkoopt bij "
+"deze relatie, en wijs een verantwoordelijke **Inkoper** toe."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:79
+#: 3f3f2dbfcff844c1a5d34eef06662ee7
+msgid "Set supplier **Payment Terms** and **Payment Method**."
+msgstr ""
+"Stel de **Betalingsvoorwaarden** en **Betaalmethode** van de leverancier "
+"in."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:80
+#: 6436d71600234e2d93c023502ec28292
+msgid "Under **Fiscal Information** and **Misc**:"
+msgstr "Onder **Fiscale informatie** en **Diversen**:"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:81
+#: 1399a5ee59274aa384ecdb580a3fea61
+msgid ""
+"Assign a **Fiscal Position** if domestic, intra-community, or export tax "
+"mapping applies."
+msgstr ""
+"Wijs een **Fiscale positie** toe als binnenlandse, intracommunautaire of "
+"exportbelastingtoewijzing van toepassing is."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:82
+#: 21c0a7b3411743c1ad03cbc18d122076
+msgid ""
+"Optionally configure **Reference**, **Company ID** *(commercial "
+"registry/KvK/SIRET)*, **Company**, **Website** *(e-commerce scoping)*, "
+"and **Industry**."
+msgstr ""
+"Configureer desgewenst **Referentie**, **Bedrijfs-ID** *(handelsregister"
+"/KvK-nummer)*, **Bedrijf**, **Website** *(e-commerce selectie)* en "
+"**Sector**."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:84
+#: 4c8ed94011c04cc68dcdcf6b862f8ab2
+msgid ""
+"For detailed field definitions across each group, see [**Sales Section"
+"**](../settings-and-fields/01-contact-form-field-definitions.md#31-sales-"
+"section), [**Purchase Section**](../settings-and-fields/01-contact-form-"
+"field-definitions.md#32-purchase-section), [**Fiscal Information Section"
+"**](../settings-and-fields/01-contact-form-field-definitions.md#33"
+"-fiscal-information-section), and [**Miscellaneous Section"
+"**](../settings-and-fields/01-contact-form-field-definitions.md#34"
+"-miscellaneous-section)."
+msgstr ""
+"Zie [**Sectie Verkoop**](../settings-and-fields/01-contact-form-field-"
+"definitions.md#31-sales-section), [**Sectie Inkoop**](../settings-and-"
+"fields/01-contact-form-field-definitions.md#32-purchase-section), "
+"[**Sectie Fiscale informatie**](../settings-and-fields/01-contact-form-"
+"field-definitions.md#33-fiscal-information-section) en [**Sectie Diversen"
+"**](../settings-and-fields/01-contact-form-field-definitions.md#34"
+"-miscellaneous-section) voor gedetailleerde velddefinities."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:86
+#: 5e8ec53cad2d40b48ee680eef337e8a4
+msgid "1.3.2 Configure Invoicing and Auto-Post Bill Rules"
+msgstr "1.3.2 Facturatie en automatische boekingsregels configureren"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:87
+#: 808c32949ba94c2683f5c5add897d6aa
+msgid "Select the **Invoicing** tab on the contact form."
+msgstr "Selecteer het tabblad **Facturatie** op het contactformulier."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:89
+#: bdda79dfe4e44f94b39407012cb7edf0
+msgid "![Invoicing tab settings](../media/009.png)"
+msgstr "![Instellingen tabblad Facturatie](../media/009.png)"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:89
+#: 83a99a43d1b34ec6a880306e8fb89a09
+msgid "Invoicing tab settings"
+msgstr "Instellingen tabblad Facturatie"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:91
+#: e5c570c959cb4fa6894a06b553aea411
+msgid "Under **Bank Accounts**:"
+msgstr "Onder **Bankrekeningen**:"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:92
+#: 3d5333f814db440d838f4b4fa686638a
+msgid ""
+"Add partner bank records (**Account Number**, **Bank**, and **Send "
+"Money** authorization toggle) to enable direct payments and refunds."
+msgstr ""
+"Voeg relatiebankrekeningen toe (**Rekeningnummer**, **Bank** en "
+"autorisatieschakelaar **Betalen**) om directe betalingen en "
+"terugbetalingen mogelijk te maken."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:93
+#: 8163a86b2a6e48099aced886bc824c7b
+msgid "Under **Customer Invoices** and **Accounting Entries**:"
+msgstr "Onder **Klantfacturen** en **Boekingen**:"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:94
+#: 9ccbce9a74c448ee80df00954ba1b496
+msgid ""
+"Set **Invoice sending** (`Download` or `by Email`), **eInvoice format** "
+"*(such as `EU Standard (Peppol Bis 3.0)`, `Netherlands (NLCIUS)`, or "
+"`France (FacturX)`)*, and **Peppol ID**."
+msgstr ""
+"Stel **Factuur verzenden** in (`Download` of `per e-mail`), het **Formaat"
+" eFactuur** *(zoals `EU Standard (Peppol Bis 3.0)`, `Nederland (NLCIUS)` "
+"of `Frankrijk (FacturX)`)* en het **Peppol ID**."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:95
+#: b91c9902f81d4e1ab76ca7d5a046fc7a
+msgid ""
+"Verify the **Account Receivable**, **Account Payable**, and **Fiscal "
+"Position** defaults."
+msgstr ""
+"Controleer de standaardwaarden voor **Debiteurenrekening**, "
+"**Crediteurenrekening** en **Fiscale positie**."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:96
+#: ea68630f0e16498fbd95b7d954d53e13
+msgid "Under **Automation**:"
+msgstr "Onder **Automatisering**:"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:97
+#: db05f4d55cc541109c0a024598bdb9a2
+msgid ""
+"Set **Auto-post bills** to govern how incoming vendor bills from this "
+"partner are handled:"
+msgstr ""
+"Stel **Facturen automatisch boeken** in om te bepalen hoe inkomende "
+"leveranciersfacturen van deze relatie worden verwerkt:"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:98
+#: 3a3230d2ca2948b2a61675e90e5fbe81
+msgid ""
+"**Always**: Automatically validates and posts bills as soon as they are "
+"registered."
+msgstr ""
+"**Altijd**: Valideert en boekt facturen automatisch zodra deze zijn "
+"geregistreerd."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:99
+#: a70a26c73ce44eaabecdcd262e628ffe
+msgid ""
+"**Ask after 3 validations without edits**: Prompts to automate bill "
+"posting after three consecutive bills without manual modifications."
+msgstr ""
+"**Vraag na 3 validaties zonder bewerkingen**: Vraagt om geautomatiseerd "
+"boeken in te schakelen na drie opeenvolgende facturen zonder handmatige "
+"aanpassingen."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:100
+#: 64364a11c4564cec8146029c1dddde84
+msgid ""
+"**Never**: Mandates manual confirmation for every bill received from this"
+" supplier."
+msgstr ""
+"**Nooit**: Vereist handmatige bevestiging voor elke factuur van deze "
+"leverancier."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:102
+#: bba2184d1c57405e83b273a0777eae6b
+msgid ""
+"For detailed descriptions of every invoicing sub-section, see [**Bank "
+"Accounts Sub-Table**](../settings-and-fields/01-contact-form-field-"
+"definitions.md#41-bank-accounts-sub-table), [**Customer Invoices Section"
+"**](../settings-and-fields/01-contact-form-field-definitions.md#42"
+"-customer-invoices-section), and [**Automation Section**](../settings-"
+"and-fields/01-contact-form-field-definitions.md#43-automation-section)."
+msgstr ""
+"Zie [**Subtabel Bankrekeningen**](../settings-and-fields/01-contact-form-"
+"field-definitions.md#41-bank-accounts-sub-table), [**Sectie Klantfacturen"
+"**](../settings-and-fields/01-contact-form-field-definitions.md#42"
+"-customer-invoices-section) en [**Sectie Automatisering**](../settings-"
+"and-fields/01-contact-form-field-definitions.md#43-automation-section) "
+"voor gedetailleerde toelichtingen."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:104
+#: a66159679b8c44afb47504c7be99c22f
+msgid "1.3.3 Configure Internal Notes and Operational Alerts"
+msgstr "1.3.3 Interne notities en operationele waarschuwingen configureren"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:105
+#: 05a4c6d3c0f14f6c9c757be72807998d
+msgid "To alert your sales team about special handling or block bad debtors:"
+msgstr ""
+"Om uw verkoopteam te attenderen op speciale afspraken of wanbetalers te "
+"blokkeren:"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:106
+#: 489b26d5766348e28a33a08807e22c20
+msgid "Select the **Internal Notes** tab."
+msgstr "Selecteer het tabblad **Interne notities**."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:108
+#: 3702f9e260b6488cbcb6fd1a83e158a9
+msgid "![Internal notes and warnings](../media/010.png)"
+msgstr "![Interne notities en waarschuwingen](../media/010.png)"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:108
+#: 5cf26f018e724516b4add9020eb691d2
+msgid "Internal notes and warnings"
+msgstr "Interne notities en waarschuwingen"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:110
+#: 61df0e59793a49ea80afcd0b874507f4
+msgid "In the notes area, enter internal reminders or background information."
+msgstr "Voer in het notitieveld interne herinneringen of achtergrondinformatie in."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:111
+#: a120c3cb3b8844f48b2b8391c6706546
+msgid ""
+"Under the **Warning on the Sales Order** or **Warning on the Picking** "
+"dropdown, select an action:"
+msgstr ""
+"Selecteer in het vervolgkeuzemenu **Waarschuwing bij een verkooporder** "
+"of **Waarschuwing op de picking** een actie:"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:112
+#: d2321feb469043569a9f8bc8a40abd4c
+msgid "**No Message**: Standard operation without alerts."
+msgstr "**Geen bericht**: Standaardwerking zonder waarschuwingen."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:113
+#: 69f8013c1c3c4022860d3904c1b44cfb
+msgid ""
+"**Warning**: Displays an informational popup reminder to the operator "
+"when this partner is selected, but permits them to proceed."
+msgstr ""
+"**Waarschuwing**: Toont een informatieve pop-up aan de medewerker wanneer"
+" deze relatie wordt geselecteerd, maar staat toe om door te gaan."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:114
+#: 007af8f604394fd5a3f8fa7ec98bea59
+msgid ""
+"**Blocking Message**: Displays an error popup and completely halts "
+"transaction creation for this partner."
+msgstr ""
+"**Blokkerend bericht**: Toont een foutmelding in een pop-up en blokkeert "
+"het aanmaken van transacties voor deze relatie volledig."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:115
+#: c924f94c5d2c4bbbb028a5df741bb794
+msgid "In the text area below, type the exact message the user should see."
+msgstr ""
+"Typ in het tekstveld eronder het exacte bericht dat de gebruiker te zien "
+"krijgt."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:116
+#: 0e8506ff02274fd9a52ea35013e2c859
+msgid "Save the contact."
+msgstr "Sla het contact op."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:118
+#: c93865a3998e4895a69dff43e1170004
+msgid ""
+"For behavioral rules and popup dialog specifications of alert levels, see"
+" [**Internal Notes and Warnings Tab**](../settings-and-fields/01-contact-"
+"form-field-definitions.md#5-internal-notes-and-warnings-tab)."
+msgstr ""
+"Zie [**Tabblad Interne notities en waarschuwingen**](../settings-and-"
+"fields/01-contact-form-field-definitions.md#5-internal-notes-and-"
+"warnings-tab) voor gedragsregels en pop-updialogen per "
+"waarschuwingsniveau."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:120
+#: 949b0f1e002f40048e167c7a2265c18a
+msgid ""
+"1.3.4 Configure Personal Information, Geolocation, Membership, and "
+"Privacy (Optional)"
+msgstr ""
+"1.3.4 Persoonlijke informatie, geolocatie, lidmaatschap en privacy "
+"configureren (optioneel)"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:121
+#: acf865081f9f4d08bab81f48756750b8
+msgid ""
+"Depending on your operational requirements, configure secondary partner "
+"profile tabs:"
+msgstr ""
+"Configureer afhankelijk van uw operationele vereisten de aanvullende "
+"profieltabbladen:"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:123
+#: 8a095756ad1f434eb7752c6c5c4273dc
+msgid "**Personal Information** *(Individual contacts)*:"
+msgstr "**Persoonlijke informatie** *(individuele contacten)*:"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:124
+#: 36c29a3759214b76a14e27d6540a1fae
+msgid ""
+"Select the **Personal Information** tab to record private demographic "
+"details such as **Birthdate**."
+msgstr ""
+"Selecteer het tabblad **Persoonlijke informatie** om privégegevens zoals "
+"de **Geboortedatum** vast te leggen."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:126
+#: 7b281d54223140d88173523c12dfb334
+msgid "![Personal Information tab](../media/011.png)"
+msgstr "![Tabblad Persoonlijke informatie](../media/011.png)"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:126
+#: b604261a031344a4b41c2cd2575fb635
+msgid "Personal Information tab"
+msgstr "Tabblad Persoonlijke informatie"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:128
+#: 480ccd34d1b64d2e8d0e0abd4f093493
+msgid "**Partner Assignment & Geolocation**:"
+msgstr "**Partnertoekenning & Geolocatie**:"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:129
+#: 3d3409b6c9ee4522b73b5b624bc2872e
+msgid "Select the **Partner Assignment** tab."
+msgstr "Selecteer het tabblad **Partnertoekenning**."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:130
+#: 045cbf202e904ada9a6e33f02fb25ec1
+msgid ""
+"Click **Compute based on address** to populate the **Geo Location** "
+"(**Latitude** and **Longitude**) coordinates for delivery dispatch and "
+"map routing."
+msgstr ""
+"Klik op **Berekenen op basis van adres** om de coördinaten voor "
+"**Geolocatie** (**Breedtegraad** en **Lengtegraad**) in te vullen voor "
+"expeditie en routeplanning."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:132
+#: b9a08acd521c44d9997bbc14be1e26d5
+msgid "![Partner Assignment tab](../media/012.png)"
+msgstr "![Tabblad Partnertoekenning](../media/012.png)"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:132
+#: 4b70694dea0347ada0c7e905aa693c5d
+msgid "Partner Assignment tab"
+msgstr "Tabblad Partnertoekenning"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:134
+#: 67399bbf7510437ca71c24d01f204c8d
+msgid "**Membership Subscriptions**:"
+msgstr "**Lidmaatschapsabonnementen**:"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:135
+#: 2e820f02443743f9b2b6bb7fcd059a75
+msgid ""
+"For organizations, associations, or clubs, select the **Membership** tab "
+"to manage **Free Member** voting rights, **Membership Application Date**,"
+" **Membership Categories**, **Current Membership Status**, and historical"
+" **Membership Lines**."
+msgstr ""
+"Voor organisaties, verenigingen of clubs selecteert u het tabblad "
+"**Lidmaatschap** om stemrechten voor **Gratis lid**, **Aanvraagdatum "
+"lidmaatschap**, **Lidmaatschapscategorieën**, **Huidige "
+"lidmaatschapsstatus** en historische **Lidmaatschapsregels** te beheren."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:137
+#: 9b372f3bd2694d188d68675a62c5e3fe
+msgid "![Membership tab](../media/013.png)"
+msgstr "![Tabblad Lidmaatschap](../media/013.png)"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:137
+#: b173c4550ecc4b0bac3c8bfc3397cad1
+msgid "Membership tab"
+msgstr "Tabblad Lidmaatschap"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:139
+#: 620f0d498a6c4ccf8773500b1f2d4bb9
+msgid "**Website Privacy Settings**:"
+msgstr "**Privacyinstellingen website**:"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:140
+#: 04053982be924e16b2fff29b29053dc2
+msgid ""
+"Select the **Privacy** tab to govern how contact information is exposed "
+"on public websites or community portals—configuring **Website Privacy "
+"Level** and toggling **Show Email**, **Show Address**, **Show Phone**, "
+"and **Show Website**."
+msgstr ""
+"Selecteer het tabblad **Privacy** om te bepalen hoe contactgegevens "
+"worden weergegeven op openbare websites of community-portalen, door het "
+"**Website Privacy Level** in te stellen en **Show Email**, **Show "
+"Address**, **Show Phone** en **Show Website** in of uit te schakelen."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:142
+#: 87ca7648f504491482ed2189e5828b9d
+msgid ""
+"![Privacy tab showing website privacy level and disclosure "
+"toggles](../media/014.png)"
+msgstr ""
+"![Tabblad Privacy met weergave van het website-privacyniveau en weergave-"
+"opties](../media/014.png)"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:142
+#: 1352544a35944c9cb1cce06e03806883
+msgid "Privacy tab showing website privacy level and disclosure toggles"
+msgstr ""
+"Tabblad Privacy met weergave van het website-privacyniveau en weergave-"
+"opties"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:144
+#: 844f1cd0d6d74d5e87c461e6b48cf2c2
+msgid ""
+"For detailed parameter definitions across these tabs, see [**Personal "
+"Information Tab**](../settings-and-fields/01-contact-form-field-"
+"definitions.md#6-personal-information-tab), [**Partner Assignment Tab"
+"**](../settings-and-fields/01-contact-form-field-definitions.md#7"
+"-partner-assignment-tab), [**Membership Tab**](../settings-and-fields/01"
+"-contact-form-field-definitions.md#8-membership-tab), and [**Privacy Tab"
+"**](../settings-and-fields/01-contact-form-field-definitions.md#9"
+"-privacy-tab)."
+msgstr ""
+"Zie [**Tabblad Persoonlijke informatie**](../settings-and-fields/01"
+"-contact-form-field-definitions.md#6-personal-information-tab), "
+"[**Tabblad Partnertoekenning**](../settings-and-fields/01-contact-form-"
+"field-definitions.md#7-partner-assignment-tab), [**Tabblad Lidmaatschap"
+"**](../settings-and-fields/01-contact-form-field-definitions.md#8"
+"-membership-tab) en [**Tabblad Privacy**](../settings-and-fields/01"
+"-contact-form-field-definitions.md#9-privacy-tab) voor gedetailleerde "
+"parameterdefinities."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:148
+#: f6e1c81ac99d4082956da4928b55747e
+msgid "2. Edge Cases & Recovery Steps"
+msgstr "2. Uitzonderingen en herstelstappen"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:150
+#: deca1ca1516f46f9ae7d6559cd98bb72
+msgid ""
+"**Contact Linked to the Wrong Company**: Open the individual's record, "
+"click the **Company Name** field, click the **X** to remove the link, and"
+" select or type the correct company."
+msgstr ""
+"**Contact gekoppeld aan het verkeerde bedrijf**: Open het record van de "
+"desbetreffende persoon, klik op het veld **Bedrijfsnaam**, klik op het "
+"**X**-pictogram om de koppeling te verwijderen en selecteer of typ het "
+"juiste bedrijf."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:151
+#: 6714e309ad04404db05a712b64a4c23d
+msgid ""
+"**Employee Address Differs from Company**: By default, linked contacts "
+"inherit their parent company's address. To set a private home or branch "
+"address, open the employee record, edit the address fields directly, and "
+"save."
+msgstr ""
+"**Adres van werknemer wijkt af van het bedrijf**: Gekoppelde contacten "
+"nemen standaard het adres van het moederbedrijf over. Om een privé- of "
+"ander vestigingsadres in te stellen, opent u het record van de "
+"medewerker, past u de adresvelden direct aan en slaat u op."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:152
+#: a0114458bfcd47838a115c75047e2e18
+msgid ""
+"**Deleted Address Recovery**: If an address line was accidentally "
+"removed, check the chatter audit log at the bottom right of the record or"
+" restore from the **Archived** filter if deactivated."
+msgstr ""
+"**Herstel van verwijderd adres**: Als een adresregel per ongeluk is "
+"verwijderd, controleert u het auditlogboek in de Chatter rechtsonder op "
+"het record of herstelt u het record via het filter **Gearchiveerd** "
+"indien het is gedeactiveerd."
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:156
+#: e964fb92ac99435e9bd2ee2d27c06a86
+msgid "Related Documentation"
+msgstr "Gerelateerde documentatie"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:158
+#: e834e117e8d349ebae43ce4b6507157a
+msgid ""
+"[Overview & Create Your First Contact](../getting-started/01-create-your-"
+"first-contact.md)"
+msgstr ""
+"[Overzicht & Maak uw eerste contact aan](../getting-started/01-create-"
+"your-first-contact.md)"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:159
+#: 7f2c3571ae08454b9953c498f40c14f3
+msgid ""
+"[Search, Filter, and Group Contacts](./02-search-filter-and-group-"
+"contacts.md)"
+msgstr ""
+"[Contacten zoeken, filteren en groeperen](./02-search-filter-and-group-"
+"contacts.md)"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:160
+#: aa6981559fa14630ae294f7771003afd
+msgid ""
+"[Register and Authorize Partner Bank Accounts](./08-manage-partner-bank-"
+"accounts.md)"
+msgstr ""
+"[Relatiebankrekeningen registreren en autoriseren](./08-manage-partner-"
+"bank-accounts.md)"
+
+#: ../../docs/Contacts/task-guides/01-create-and-manage-contacts.md:161
+#: 1088eb8cf46f4bee90048213057365a0
+msgid ""
+"[Contact Form Field Definitions](../settings-and-fields/01-contact-form-"
+"field-definitions.md)"
+msgstr ""
+"[Velddefinities van het contactformulier](../settings-and-fields/01"
+"-contact-form-field-definitions.md)"
+

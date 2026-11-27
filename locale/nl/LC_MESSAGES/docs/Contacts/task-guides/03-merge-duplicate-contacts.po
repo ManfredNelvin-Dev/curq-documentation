@@ -1,0 +1,350 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:1
+#: bd9b00af1bb54935aea142c888bc478b
+msgid "Merge Duplicate Contacts"
+msgstr "Dubbele contacten samenvoegen"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:3
+#: 9e35c119a86e4fb2b0d5f4f34992d0b6
+msgid ""
+"Identify and consolidate duplicate contact records into a single master "
+"profile, automatically reassigning all sales orders, invoices, stock "
+"moves, and communication logs."
+msgstr ""
+"Identificeer en consolideer dubbele contactrecords in één hoofdprofiel, "
+"waarbij alle verkooporders, facturen, voorraadverplaatsingen en "
+"communicatielogboeken automatisch opnieuw worden toegewezen."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:6
+#: 310776ecd43f47ad931ed53ae7541342
+msgid "**Prerequisites**"
+msgstr "**Vereisten**"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:7
+#: 1dc15b7bcaf7470884e816d36effd3f2
+msgid "You must have permissions to modify and delete contact records."
+msgstr ""
+"U moet beschikken over rechten om contactrecords te wijzigen en te "
+"verwijderen."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:8
+#: 8344cebb99044036ab96d9817f6eddc7
+msgid ""
+"The records to be merged should represent the same legal entity or "
+"individual person."
+msgstr ""
+"De samen te voegen records moeten dezelfde rechtspersoon of individuele "
+"persoon vertegenwoordigen."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:10
+#: e028ef6961f4461fae0f2a5b463a7db6
+msgid ""
+"**Caution (Irreversible Action Advisory):** Merging contacts is permanent"
+" and cannot be undone. All linked commercial transactions (Sales Orders, "
+"Invoices, Delivery Slips, Purchase Orders, and Chatter messages) from the"
+" secondary records will be re-parented to the Destination Master Contact,"
+" and the secondary contact cards will be permanently deleted. Never merge"
+" contacts with different Tax IDs or differing legal entities."
+msgstr ""
+"**Let op (Onomkeerbare actie):** Het samenvoegen van contacten is "
+"definitief en kan niet ongedaan worden gemaakt. Alle gekoppelde "
+"commerciële transacties (verkooporders, facturen, pakbonnen, inkooporders"
+" en chatterberichten) van de secundaire records worden overgeheveld naar "
+"het gekozen hoofdcontact, en de secundaire contactkaarten worden "
+"definitief verwijderd. Voeg nooit contacten samen met verschillende btw-"
+"nummers of verschillende juridische entiteiten."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:14
+#: 4bd0608db7624423880f12397dbc18ad
+msgid "1. Merge Duplicate Contacts Workflow"
+msgstr "1. Werkstroom voor het samenvoegen van dubbele contacten"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:16
+#: 4ba5032ebd564db597671ea12f25c2e2
+msgid "1.1 Locate Duplicates in List View"
+msgstr "1.1 Dubbele records lokaliseren in de lijstweergave"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:17
+#: 216b9ea8346140b18530833c1d76f74f
+msgid "Open the **Contacts** app."
+msgstr "Open de app **Contacten**."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:18
+#: 6e8acd7baed44b40b3c9b9960d8cdadb
+msgid "In the top-right corner, switch to the **List View** icon."
+msgstr "Schakel in de rechterbovenhoek over naar het pictogram **Lijstweergave**."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:19
+#: 87e354098c4540a9bf5159456d7a73bb
+msgid ""
+"In the search bar, search for the contact name, email, or company name to"
+" view potential duplicates side by side."
+msgstr ""
+"Zoek in de zoekbalk op contactnaam, e-mailadres of bedrijfsnaam om "
+"potentiële duplicaten naast elkaar te bekijken."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:20
+#: b7473aa203d142479282ae9cd0206247
+msgid "Select the checkbox next to each duplicate record you wish to combine."
+msgstr "Vink het selectievakje aan naast elk dubbel record dat u wilt combineren."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:22
+#: 674893c4ccec401ea94a7b70eec1378f
+msgid "![Select Duplicate Contacts in List View](../media/018.png)"
+msgstr "![Selecteer dubbele contacten in lijstweergave](../media/018.png)"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:22
+#: 2779e90834a94b5285a1a8cf03ba7a75
+msgid "Select Duplicate Contacts in List View"
+msgstr "Selecteer dubbele contacten in lijstweergave"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:24
+#: b243843a8a4f403cb3d4b7918f48514a
+msgid "1.2 Open the Merge Dialog"
+msgstr "1.2 Het dialoogvenster Samenvoegen openen"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:25
+#: a2a90d4a7034495fa3b8b1feb0b30f67
+msgid ""
+"Click the **Actions** dropdown menu (gear icon) located at the top center"
+" of the list."
+msgstr ""
+"Klik op het vervolgkeuzemenu **Acties** (tandwielpictogram) bovenaan in "
+"het midden van de lijst."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:26
+#: c1f3ead3131d4d61be1a70070e30cd46
+msgid "Select **Merge**."
+msgstr "Selecteer **Samenvoegen**."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:28
+#: 6ccbdecad87545f1949b3fb1de037914
+msgid "![Actions Menu Merge Option](../media/019.png)"
+msgstr "![Menu Acties optie Samenvoegen](../media/019.png)"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:28
+#: eeba1499433b4b32ae47ce62d0b38766
+msgid "Actions Menu Merge Option"
+msgstr "Menu Acties optie Samenvoegen"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:30
+#: 428b2337ff4b41df99cef6c1fe14f9d8
+msgid "1.3 Choose the Destination Master Contact"
+msgstr "1.3 Kies het definitieve hoofdcontact"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:31
+#: 4a1ad60154a942dc9224bdb37f7630f7
+msgid ""
+"The **Merge** window displays the selected records and lets you define "
+"the surviving profile:"
+msgstr ""
+"Het venster **Samenvoegen** toont de geselecteerde records en stelt u in "
+"staat het overblijvende profiel te bepalen:"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:33
+#: f4564d55e80f45018bc0a146a061dea5
+msgid "![Merge Duplicate Contacts Modal](../media/020.png)"
+msgstr "![Pop-upvenster Dubbele contacten samenvoegen](../media/020.png)"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:33
+#: 4b2b0717c5ee40ec95b6ed9b4a030521
+msgid "Merge Duplicate Contacts Modal"
+msgstr "Pop-upvenster Dubbele contacten samenvoegen"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:35
+#: 6968c1d39854497fba94163b5ad6d30d
+msgid ""
+"In the **Destination Contact** field, select which record will remain as "
+"the permanent master profile."
+msgstr ""
+"Selecteer in het veld **Doelcontact** welk record behouden blijft als het"
+" permanente hoofdprofiel."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:36
+#: 7df4155b4dc7495288a5d4beccf514af
+msgid ""
+"Review the list of contacts being merged in the sub-table (verifying "
+"`ID`, `Display Name`, `Email`, `Is a Company`, `Tax ID`, and `Country`):"
+msgstr ""
+"Controleer de lijst met samen te voegen contacten in de subtabel "
+"(controleer `ID`, `Weergavenaam`, `E-mail`, `Is een bedrijf`, `Btw-"
+"nummer` en `Land`):"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:37
+#: ab9c37c5bc5c450db7b3d94c4419f0a1
+msgid ""
+"To exclude a record selected by mistake, click the **X** (remove) icon on"
+" that row."
+msgstr ""
+"Om een per ongeluk geselecteerd record uit te sluiten, klikt u op het "
+"**X**-pictogram (verwijderen) op die rij."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:38
+#: 1b571cb240004e4fac7f269a2289fa18
+msgid ""
+"To add another duplicate record, click **Add a line** and search for the "
+"contact."
+msgstr ""
+"Om nog een dubbel record toe te voegen, klikt u op **Regel toevoegen** en"
+" zoekt u naar het contact."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:39
+#: 55778781c8734ffab5cc5c6c1db6b7dc
+msgid ""
+"Click **Merge Contacts** (or **Cancel** / **Skip these contacts** to "
+"abort without altering records)."
+msgstr ""
+"Klik op **Contacten samenvoegen** (of **Annuleren** / **Deze contacten "
+"overslaan** om af te breken zonder records te wijzigen)."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:41
+#: 447fa941dd7c4983a087628498b5cd57
+msgid ""
+"For complete field definitions and identity attributes, see [**Header and"
+" Identity Fields**](../settings-and-fields/01-contact-form-field-"
+"definitions.md#1-header-and-identity-fields)."
+msgstr ""
+"Zie [**Kop- en identiteitsvelden**](../settings-and-fields/01-contact-"
+"form-field-definitions.md#1-header-and-identity-fields) voor volledige "
+"velddefinities en identiteitskenmerken."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:45
+#: 1d3a4a70414d464e9c79c02179081a4a
+msgid "2. What Happens During the Merge"
+msgstr "2. Wat gebeurt er tijdens het samenvoegen"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:47
+#: 5297ed4976fc4736842b21eab14bec97
+msgid "When CURQ executes the consolidation:"
+msgstr "Wanneer CURQ de consolidatie uitvoert:"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:48
+#: 4ca0573332974c7794727371ad044a8e
+msgid ""
+"All past **Sales Orders**, **Vendor Bills**, **Invoices**, and **Delivery"
+" Orders** are reassigned to the Destination Contact."
+msgstr ""
+"Alle eerdere **Verkooporders**, **Leveranciersfacturen**, **Facturen** en"
+" **Uitgaande leveringen** worden opnieuw toegewezen aan het doelcontact."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:49
+#: 110c31911aab4d048cc27d469271d70b
+msgid ""
+"All **Chatter messages**, notes, and activities are unified onto the "
+"surviving record's timeline."
+msgstr ""
+"Alle **Chatterberichten**, notities en activiteiten worden samengevoegd "
+"op de tijdlijn van het overblijvende record."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:50
+#: f2fcf35249f54d7da7e90bcc208c26a3
+msgid ""
+"Secondary email addresses and phone numbers are preserved on the master "
+"profile."
+msgstr ""
+"Secundaire e-mailadressen en telefoonnummers blijven behouden op het "
+"hoofdprofiel."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:51
+#: 8ff0573c3d944fd08a9f57ea03a56d4c
+msgid "The redundant duplicate contact cards are permanently removed."
+msgstr "De overbodige dubbele contactkaarten worden definitief verwijderd."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:55
+#: 08545d705f4040c399690eefd1830863
+msgid "3. Edge Cases & Recovery Steps"
+msgstr "3. Uitzonderingen en herstelstappen"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:57
+#: b2b7351c2da64029bd81d7e472573a87
+msgid ""
+"**Accidentally Merged Wrong Contacts**: Merges are permanent database "
+"redirections and cannot be automatically \"unmerged\" with a single "
+"click. If an unintended merge occurs, you must manually create a new "
+"contact card and reassign specific transactions or employees from the "
+"chatter history. Always verify the Destination Contact carefully before "
+"clicking **Merge Contacts**."
+msgstr ""
+"**Per ongeluk verkeerde contacten samengevoegd**: Samenvoegingen zijn "
+"definitieve database-omleidingen en kunnen niet automatisch met één klik "
+"ongedaan worden gemaakt. Als er een onbedoelde samenvoeging plaatsvindt, "
+"moet u handmatig een nieuwe contactkaart aanmaken en specifieke "
+"transacties of medewerkers opnieuw toewijzen vanuit de "
+"chattergeschiedenis. Controleer het doelcontact altijd zorgvuldig voordat"
+" u op **Contacten samenvoegen** klikt."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:58
+#: fed6a0135afb4497b87eb0b7c39d2ab8
+msgid ""
+"**Merging an Individual with a Company**: Ensure you choose the "
+"**Company** as the Destination Contact if the goal is to keep the "
+"business entity, or convert the individual into an employee contact "
+"beforehand."
+msgstr ""
+"**Een persoon samenvoegen met een bedrijf**: Zorg ervoor dat u het "
+"**Bedrijf** kiest als doelcontact als het doel is om de bedrijfsentiteit "
+"te behouden, of zet het individu vooraf om in een werknemerscontact."
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:62
+#: 07013070ce5741d780794c773dcb30b4
+msgid "Related Documentation"
+msgstr "Gerelateerde documentatie"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:64
+#: 80555836c3dc4665957923693ca7587e
+msgid ""
+"[Search, Filter, and Group Contacts](./02-search-filter-and-group-"
+"contacts.md)"
+msgstr ""
+"[Contacten zoeken, filteren en groeperen](./02-search-filter-and-group-"
+"contacts.md)"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:65
+#: 636c519e5e3d4c39bf2355176f41735f
+msgid "[Perform Bulk Actions on Contacts](./04-perform-bulk-actions.md)"
+msgstr "[Bulkacties uitvoeren op contacten](./04-perform-bulk-actions.md)"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:66
+#: 571f30653c904045bc715a98fabab23a
+msgid "[Create and Manage Contacts](./01-create-and-manage-contacts.md)"
+msgstr "[Contacten aanmaken en beheren](./01-create-and-manage-contacts.md)"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:67
+#: b7ebe53065e842a38fdf042ea47b79f4
+msgid ""
+"[Understanding Contact Deduplication and Data Integrity](../core-"
+"concepts/02-understanding-contact-deduplication-and-data-integrity.md)"
+msgstr ""
+"[Inzicht in ontdubbeling van contacten en gegevensintegriteit](../core-"
+"concepts/02-understanding-contact-deduplication-and-data-integrity.md)"
+
+#: ../../docs/Contacts/task-guides/03-merge-duplicate-contacts.md:68
+#: c079a70fce644dba94ff3b55eb9102b3
+msgid ""
+"[Contact Form Field Definitions](../settings-and-fields/01-contact-form-"
+"field-definitions.md)"
+msgstr ""
+"[Velddefinities van het contactformulier](../settings-and-fields/01"
+"-contact-form-field-definitions.md)"
+
