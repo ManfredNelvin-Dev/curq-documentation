@@ -17,9 +17,8 @@ Inline quick-add provides high-velocity backlog intake without navigating away f
 
 1. Navigate to **Project > Projects** and select your project card *(e.g., `Website Redesign`)*.
 2. In the target pipeline column *(typically `To Do`)*, click the **`+`** icon on the column header:
-   * CURQ renders the inline task creation card:
 
-![CURQ inline task creation card in the To Do column showing Task Title, Sprint, Assignees, Add, and Edit controls](../media/006.png)
+![CURQ Project task board for Website Redesign highlighting the quick-add button in the To Do column](../media/006.png)
 
 3. In **Task Title**, enter a concise, actionable summary of the work item *(e.g., `Design Responsive Homepage Layout`)*.
 4. *(Optional)* In **Sprint**, assign the task to an active or planned agile sprint iteration.

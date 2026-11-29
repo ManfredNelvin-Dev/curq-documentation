@@ -17,19 +17,17 @@ This task guide provides step-by-step procedures for provisioning project worksp
 ### 1.1 Provision a Project Workspace
 
 1. In the top navigation bar, select **Projects**.
-2. Click **+ New** in the upper-left action bar.
+2. Click **+ New** in the upper-left action bar:
+
+![CURQ Projects overview highlighting the New action button in the upper toolbar](../media/002.png)
+
 3. CURQ launches the **Create a Project** modal dialog:
-
-![CURQ Create a Project modal showing project name, timesheets toggle, billable toggle, and email task creation](../media/002.png)
-
 4. In the **Name** field, enter the formal project title *(e.g., `Website Redesign`)*.
 5. Configure tracking and communication options:
    * Keep **Timesheets** checked to enable task time logs.
-   * Enter the inbound email prefix *(e.g., `web`)* to enable email task creation:
+6. Click **Create project** to commit the workspace:
 
-![Configured Create a Project modal with Website Redesign, timesheets active, and web email alias](../media/003.png)
-
-6. Click **Create project** to commit the workspace.
+![Configured Create a Project modal with Website Redesign and Create project button highlighted](../media/003.png)
 
 > For a detailed explanation of project creation parameters and timesheet toggles, see [**Project Creation Modal Field Definitions**](../settings-and-fields/01-project-dashboard-and-kanban-card-definitions.md#3-project-creation-modal-field-definitions).
 

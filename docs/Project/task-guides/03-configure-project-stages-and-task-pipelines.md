@@ -15,10 +15,11 @@ This task guide provides step-by-step procedures for defining custom project sta
 
 When initializing a new project workspace or expanding existing delivery pipelines:
 
-1. Open the project workspace *(e.g., `Projects / Website Redesign`)*.
-2. CURQ presents the stage setup canvas:
+1. On the **Projects** overview dashboard, locate the target project card *(e.g., `Website Redesign`)*:
 
-![CURQ Project task board showing stage definition interface with New, Assigned, In Progress, and Done pipeline columns](../media/004.png)
+![CURQ Projects overview displaying the newly created Website Redesign project card](../media/004.png)
+
+2. Click the project card to open the workspace and view its Kanban task board:
 
 3. Review the standard 4-stage pipeline template:
    * **New**: Intake and unprioritized backlog tasks.

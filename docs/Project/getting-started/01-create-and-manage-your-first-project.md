@@ -16,7 +16,7 @@ This tutorial guides you through the foundational workflow in CURQ Project, from
 1. From the main CURQ application switcher, click **Project**.
 2. CURQ opens the primary **Projects** overview:
 
-![CURQ Project overview displaying the Development project card with tasks, tickets, and start work controls](../media/001.png)
+![CURQ Project overview highlighting the Projects tab in the top navigation](../media/001.png)
 
 3. Review the top navigation structure:
    * **Projects**: Primary operational dashboard displaying active project workspaces as interactive Kanban cards.
@@ -28,33 +28,32 @@ This tutorial guides you through the foundational workflow in CURQ Project, from
 
 ### 1.2 Create a New Project Workspace
 
-1. In the upper-left action bar, click **+ New**.
-2. CURQ opens the project initialization dialog:
+1. In the upper-left action bar, click **+ New**:
 
-![CURQ Create a Project modal showing project name, timesheets toggle, billable toggle, and email task creation](../media/002.png)
+![CURQ Projects overview highlighting the New action button in the upper toolbar](../media/002.png)
 
+2. CURQ opens the project initialization dialog.
 3. Configure initial workspace parameters:
    * **Name**: Type `Website Redesign`.
    * **Timesheets**: Ensure this option remains selected *(checked by default)* to enable task time logging.
    * **Billable**: Leave unchecked for internal operations, or check to rebill client hours.
-   * **Create tasks by sending an email to**: Enter `web` to establish `web@yourcompany.com`:
-
-![Configured Create a Project modal with Website Redesign, timesheets active, and web email alias](../media/003.png)
-
 4. Click **Create project**:
-   * CURQ provisions the workspace and redirects you directly into the project's internal task board:
+
+![Configured Create a Project modal with Website Redesign and Create project button highlighted](../media/003.png)
+
+   * CURQ provisions the workspace and displays the new project card on the Projects overview dashboard:
+
+![CURQ Projects overview displaying the newly created Website Redesign project card](../media/004.png)
 
 > For a detailed explanation of all project creation fields and settings toggles, see [**Project Creation Modal Field Definitions**](../settings-and-fields/01-project-dashboard-and-kanban-card-definitions.md#3-project-creation-modal-field-definitions).
-
-![CURQ Project task board showing stage definition interface with New, Assigned, In Progress, and Done pipeline columns](../media/004.png)
 
 ---
 
 ### 1.3 Establish Project Task Stages
 
-1. When first opening a new project, CURQ presents the stage initialization interface:
+1. Click the **Website Redesign** project card to open the workspace and view its Kanban task board:
 
-![CURQ Project task board showing stage definition interface with New, Assigned, In Progress, and Done pipeline columns](../media/004.png)
+![CURQ Project task board for Website Redesign with active stages To Do, Started, Doing, Pending, Done, and empty state](../media/005.png)
 
 2. Configure the operational stages to match your team workflow:
    * **To Do**: Initial intake queue for newly identified requirements.
@@ -62,20 +61,15 @@ This tutorial guides you through the foundational workflow in CURQ Project, from
    * **Doing**: Active development, design, and implementation work.
    * **Pending**: Tasks paused awaiting external assets, client feedback, or reviews.
    * **Done**: Completed deliverables meeting definition-of-done criteria.
-3. Once stages are added, CURQ displays the active Kanban board ready for task creation:
-
-![CURQ Project task board for Website Redesign with active stages To Do, Started, Doing, Pending, Done, and empty state](../media/005.png)
-
-4. Each column features a **`+`** quick-add button and active task counter *(currently `0`)*. With no tasks created yet, CURQ displays the onboarding prompt: `No tasks found. Let's create one!`.
+3. Each column features a **`+`** quick-add button and active task counter *(currently `0`)*. With no tasks created yet, CURQ displays the onboarding prompt: `No tasks found. Let's create one!`.
 
 ---
 
 ### 1.4 Create a Task Using Inline Quick-Add
 
 1. In the target stage column *(e.g., `To Do`)*, click the **`+`** icon:
-   * CURQ opens the inline task creation card:
 
-![CURQ inline task creation card in the To Do column showing Task Title, Sprint, Assignees, Add, and Edit controls](../media/006.png)
+![CURQ Project task board for Website Redesign highlighting the quick-add button in the To Do column](../media/006.png)
 
 2. Enter the initial task parameters:
    * **Task Title**: Type `Design Responsive Homepage Layout`.
