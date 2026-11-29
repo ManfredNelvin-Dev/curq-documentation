@@ -25,12 +25,22 @@ This tutorial guides you through the end-to-end support lifecycle in CURQ Helpde
 
 ### 1.2 Open the Ticket Register
 
-1. In the top navigation bar, click **Tickets**.
-2. CURQ displays the centralized ticket register:
+1. In the top navigation bar, click **Tickets**. A dropdown menu provides two listing options:
+   * **My Tickets**: Lists all support tickets assigned to you.
+   * **All Tickets**: Lists all support tickets across the entire organization.
 
-![Helpdesk Tickets list view with columns for Priority, Ticket number, Title, Partner Name, and Stage](../media/002.png)
+2. Select your desired ticket view:
+   * Click **My Tickets** to list only your tickets:
 
-3. Click **+ New** in the top-left action bar (or click **Create new document** in the central workspace).
+![CURQ Helpdesk Tickets menu highlighting My Tickets](../media/021.png)
+
+   * Click **All Tickets** to list all tickets in the system:
+
+![CURQ Helpdesk Tickets menu highlighting All Tickets](../media/022.png)
+
+3. In the ticket register toolbar, click **+ New** to begin logging a new support ticket (or click **Create new document** in the central workspace):
+
+![Helpdesk Tickets register highlighting the New action button in the upper toolbar](../media/002.png)
 
 ---
 
@@ -38,6 +48,7 @@ This tutorial guides you through the end-to-end support lifecycle in CURQ Helpde
 
 CURQ presents a new ticket creation form:
 
+<!-- UPDATE_SC: Ticket creation form. Add visual markers (red boxes) on Title, Contact, and Priority star controls. -->
 ![Helpdesk Ticket creation form with customer details, priority, and description](../media/003.png)
 
 1. In the **Title** field, enter a concise summary of the issue:
@@ -62,6 +73,7 @@ CURQ presents a new ticket creation form:
 6. Click the Save icon:
    * CURQ commits the ticket, registers the creation event in the chatter, and assigns a permanent sequential ticket number with prefix **`HT`** *(e.g., `HT00065`)*:
 
+   <!-- UPDATE_SC: Confirmed ticket HT00065. Add red box/arrow highlighting the stage progression ribbon (New, In Progress, Awaiting, Done). -->
    ![Confirmed Helpdesk ticket HT00065 with assigned sequence number, stage bar, and audit chatter](../media/006.png)
 
 ---
@@ -70,7 +82,7 @@ CURQ presents a new ticket creation form:
 
 1. Select the **Other Information** tab:
 
-![Helpdesk Ticket Other Information tab](../media/004.png)
+![Helpdesk Ticket form highlighting the Other Information tab](../media/004.png)
 
 2. Verify that CURQ automatically recorded the **Last Stage Update** timestamp *(e.g., `11/02/2026 15:29:44`)*.
 3. As the ticket progresses, CURQ automatically populates the **Assigned Date** and **Closed Date** markers for SLA compliance tracking.
@@ -83,7 +95,7 @@ CURQ presents a new ticket creation form:
 
 1. Select the **Related tickets** tab:
 
-![Helpdesk Ticket Related tickets tab](../media/005.png)
+![Helpdesk Ticket form highlighting the Related tickets tab](../media/005.png)
 
 2. If this issue relates to recurring incidents or duplicate inquiries submitted by the same client, click **Add a line** to establish cross-ticket relationships.
 
@@ -110,6 +122,7 @@ CURQ presents a new ticket creation form:
    * Click **Done** once the solution is verified and operational access is restored.
 3. Review the confirmed resolved ticket:
 
+<!-- UPDATE_SC: Resolved ticket HT00065. Add red box highlighting the 'Done' stage badge and automated rating email in chatter. -->
 ![Resolved Helpdesk ticket HT00065 in Done stage with automated customer closure notification and audit chatter](../media/015.png)
 
 4. Observe the automated system actions triggered upon moving to **Done**:
@@ -128,3 +141,4 @@ CURQ presents a new ticket creation form:
 * [Navigate and Use the Helpdesk Dashboard](../task-guides/02-navigate-and-use-the-helpdesk-dashboard.md)
 * [Understanding Ticket Lifecycle and Routing](../core-concepts/01-understanding-ticket-lifecycle-and-routing.md)
 * [Helpdesk Ticket and Register Field Definitions](../settings-and-fields/01-helpdesk-ticket-field-definitions.md)
+* [Collaborate Using Record Chatter](../../Discuss/task-guides/09-collaborate-using-record-chatter.md)
