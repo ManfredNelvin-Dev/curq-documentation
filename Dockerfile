@@ -15,22 +15,16 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY . /app/
 
 RUN git config --global --add safe.directory /app || true
-RUN make multiversion-prod
+RUN make prod || (make build-po && make html && make dutch)
 
 FROM nginx:alpine
 
-RUN printf 'server {\n\
-    listen 8000;\n\
-    server_name _;\n\
-    root /usr/share/nginx/html;\n\
-    index index.html;\n\
-    location / {\n\
-        try_files $uri $uri/ =404;\n\
-    }\n\
-}\n' > /etc/nginx/conf.d/default.conf
-
+COPY nginx/default.conf /etc/nginx/conf.d/default.conf
 COPY --from=builder /app/_build/html /usr/share/nginx/html
 
 EXPOSE 8000
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=5s --retries=3 \
+  CMD wget --no-verbose --tries=1 --spider http://127.0.0.1:8000/ || exit 1
 
 CMD ["nginx", "-g", "daemon off;"]

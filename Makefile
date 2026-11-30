@@ -16,7 +16,7 @@ ACTIVE_BRANCH       := $(shell git symbolic-ref --short -q HEAD 2>/dev/null || g
 help:
 	@$(SPHINXBUILD) -M help "$(SOURCEDIR)" "$(BUILDDIR)" $(SPHINXOPTS) $(O)
 
-.PHONY: help Makefile multiversion livehtml clean gettext update-po build-po dutch serve
+.PHONY: help Makefile multiversion livehtml clean gettext update-po build-po dutch serve prod
 
 # Translation workflow
 LOCALE ?= nl
@@ -30,6 +30,10 @@ update-po: gettext
 
 build-po:
 	$(SPHINXINTL) build
+
+# Production build: compile translation catalogs, build multiversion site, and compile Dutch documentation
+prod: build-po multiversion dutch
+	@echo "[✓] Full production build completed successfully."
 
 # Build Dutch documentation
 dutch:
