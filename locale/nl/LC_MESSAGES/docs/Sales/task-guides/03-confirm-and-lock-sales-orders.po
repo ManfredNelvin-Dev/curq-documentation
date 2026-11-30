@@ -1,0 +1,361 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:1
+#: 4587f6160dfc49a48af9a2fe211f40fa
+msgid "Confirm and Lock Sales Orders"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:3
+#: 64a62945c8994fa9b32060b58b0b6b94
+msgid ""
+"Transition quotations into binding sales orders, manage automatic order "
+"locking, perform authorized revisions, and process order cancellations in"
+" CURQ 18 Sales."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:6
+#: 740f688d684347419b34783669d24ca6
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:7
+#: 550cc135eba84b64b8ba396154a48643
+msgid "An open quotation in **Draft** or **Quotation Sent** status."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:8
+#: 6d116d40ea83414b8c54889e7cd9837a
+msgid "Appropriate user access rights (Sales User or Sales Administrator)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:12
+#: e2e2e74b54d2482492dc106c88b45c86
+msgid "1. Confirm and Lock Sales Orders"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:14
+#: d382df9e12fd47c5b1dd24603b0d4af0
+msgid "1.1 Manually Confirm a Quotation into a Sales Order"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:16
+#: c9205f6516c140c5be1e8a239836bb32
+msgid ""
+"When a customer accepts a proposal via phone, email, or in-person "
+"agreement:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:18
+#: c937112849f444cbb7d92d177ac240fb
+msgid "Open the quotation (e.g., `S00044`) from **Sales > Orders > Quotations**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:19
+#: e95ad655a89d4b94b21fd533434c9e88
+msgid "In the top action bar, click **Confirm**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:21
+#: bb4a5e0b6f344f6f92e88a3bb61c6949
+msgid "![Confirm sales order button](../media/028.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:21
+#: 42bbbdbfcc534145be7e6baf94219355
+msgid "Confirm sales order button"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:23
+#: 6b4f87fad6d9446593d7259f86d2566c
+msgid "Observe the operational triggers executed by CURQ:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:24
+#: 3e7f8d0fc260437d9501353ecc054150
+msgid "The status progression bar advances to **Sales Order**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:25
+#: 21813164672848648aeefca2a9a0bab9
+msgid ""
+"A **Delivery** smart button appears in the top stat bar (e.g., `Delivery "
+"1`), tracking linked warehouse pickings."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:26
+#: cde8ada4faf04042aee24de33c49190c
+msgid "The primary action button updates to **Create Invoice**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:27
+#: c98a5ccae24b4591a2c910def9bb8b0a
+msgid ""
+"If automatic locking is active, a black **Locked** badge appears in the "
+"sheet header and the **Unlock** button is displayed."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:28
+#: 9cd4d3d93c6b41888e7cc4dc2001a825
+msgid "The chatter records the confirmation and lock transitions."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:30
+#: 7855fdfcb7984ee89de42cd45f0bf99b
+msgid "![Confirmed sales order form view](../media/029.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:30
+#: 1757a1d6021543f78a31dad6761d1be9
+msgid "Confirmed sales order form view"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:34
+#: e673fb5a50664816b484b7385619293a
+msgid "1.2 Lock and Unlock Confirmed Sales Orders"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:36
+#: 627cbd259ada4ffc98617f3e09125b8f
+msgid ""
+"To prevent accidental price tampering or unauthorized alterations once "
+"production or shipping begins:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:38
+#: 3721d5c464094598a5b1f50a779ab141
+msgid ""
+"In **Sales > Configuration > Settings**, ensure **Lock Confirmed Sales** "
+"is checked under the **Quotations & Orders** section."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:39
+#: 597ada25578b434fa4d01942b3f1fd82
+msgid ""
+"When enabled, confirmed orders automatically display a **Locked** badge "
+"in the upper right of the form sheet."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:40
+#: 4ad0bd953026438899614741f0146501
+msgid ""
+"If an authorized modification is required *(such as increasing ordered "
+"quantities or updating shipping notes)*:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:41
+#: 1ab9b970789f49f7962fad2eea86a57e
+msgid "Click **Unlock** in the top action bar."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:42
+#: 365467a1915b4ac7a447d11c97444f19
+msgid "The order enters an editable state."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:43
+#: 30a5e93068214e42ac7b75a215029079
+msgid "Make your adjustments, save, and click **Lock** to re-secure the contract."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:45
+#: 320ce569cdab4e59a4d495a7ef59456f
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Quotation and Sales Order Field Definitions"
+"](../settings-and-fields/01-quotation-and-sales-order-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:49
+#: fcf8d2d8ee97434da5b23a5653fc065c
+msgid "2. Cancel a Sales Order"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:51
+#: 8543afd55b49407e99a08d5c1b30964b
+msgid "If a customer retracts an order or a commercial agreement dissolves:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:53
+#: 06f014761c19494292c0165523cef3d7
+msgid "Open the confirmed sales order."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:54
+#: 6f5ce981e6fa4b5b99e9d7283f74e501
+msgid "In the top action bar, click **Cancel**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:56
+#: ba22dadfe8794d54bcd8d3afbf376164
+msgid "![Cancel sales order action button](../media/030.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:56
+#: 908991a962e8464e8d0bdb1f85b5e5b1
+msgid "Cancel sales order action button"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:58
+#: 9a86f7daca084583b64b0449bec8e7d7
+msgid ""
+"The **Cancel Sales Order** dialog opens with the prompt *\"Are you sure "
+"you want to cancel this order?\"*, pre-populating customer **Recipients**"
+" and the cancellation email template."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:59
+#: c1629016dfdb4901a63ba0c13767ac42
+msgid "Select your preferred cancellation action:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:60
+#: 4ac310d8e487427fb39bf84ad6d4e69d
+msgid ""
+"Click **Send and cancel** to deliver the cancellation notification email "
+"to the customer and cancel the order simultaneously."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:61
+#: fcce5f45d4214e55bfddaa3fdbb87fe9
+msgid ""
+"Click **Cancel** to cancel the sales order immediately without sending an"
+" email notification. *(Or click **Discard** to abort the cancellation and"
+" retain the active order).*"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:63
+#: 90c439ed10114bdf98c40ec612a19d13
+msgid "CURQ executes safety rollbacks:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:64
+#: 09be1c7a2d104ee5bf682995af3a3433
+msgid "The status bar updates to **Cancelled**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:65
+#: 575b57efea774622bcb84eb867a8842e
+msgid ""
+"Any linked unfulfilled warehouse delivery pickings are cancelled "
+"automatically."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:66
+#: 02783a147338488b985fe09892ab1b23
+msgid ""
+"Reserved stock quantities are immediately released back into available "
+"inventory."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:67
+#: eefceb9ce4a54e01bbf9033d0dc6e3f2
+msgid "Chatter logs the cancellation and any sent customer communications."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:71
+#: 61d835fed2d14c8d9fe929509aaeb5f9
+msgid "3. Reactivate a Cancelled Order"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:73
+#: f91ad2edf5e04b7d8edb48f1ef20bbf5
+msgid "If a customer reconsiders or a cancellation was executed prematurely:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:75
+#: 4bc35cfe72544447946009f344e5ef3f
+msgid "Open the cancelled sales order."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:76
+#: 1198b98426564a879fb984a0ddff49f6
+msgid "In the top action bar, click **Set to Quotation**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:77
+#: 97824ae2181345cfa9d8cb034cbf53e4
+msgid "The order resets to **Draft Quotation** status."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:78
+#: bf8a9e84d2e74035a65b85ba037c63ed
+msgid ""
+"Modify prices, terms, or quantities as required, and click **Confirm** "
+"when ready to proceed."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:82
+#: 888808bc953c4004abd295ca720abb4f
+msgid "4. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:84
+#: 22b1b66014004652a00c94cf7645ab22
+msgid ""
+"**Order Has Draft or Posted Invoices**: You cannot cancel a sales order "
+"if an active posted invoice exists. You must first open the invoice via "
+"the **Invoices** smart button, click **Add Credit Note** (or **Reset to "
+"Draft > Cancel**), and then return to cancel the sales order."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:85
+#: 281cb2834c414693bd491f51bd4b8324
+msgid ""
+"**Partial Deliveries Already Processed**: If warehouse personnel already "
+"validated shipment for part of the order, cancelling the sales order will"
+" cancel remaining backorders, but will preserve the historical record of "
+"already-delivered items for billing."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:89
+#: a29b6ab6c3ba48c9933fd7005b715562
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:90
+#: 9a93379798c240728255100a1116e96b
+msgid ""
+"[Process Your First Sale from Quote to Invoice](../getting-started/01"
+"-process-your-first-sale.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:91
+#: 3ff6f9ca8048405c90566691ff4da064
+msgid "[Invoice Sales Orders](./04-invoice-sales-orders.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:92
+#: f13882595adb4017b4ecb55c94739178
+msgid ""
+"[Understanding the Sales Order Lifecycle and State Machine](../core-"
+"concepts/01-understanding-the-sales-order-lifecycle.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:93
+#: e7d9c258e5884d44935187182f49890b
+msgid ""
+"[Quotation and Sales Order Field Definitions](../settings-and-fields/01"
+"-quotation-and-sales-order-field-definitions.md)"
+msgstr ""
+

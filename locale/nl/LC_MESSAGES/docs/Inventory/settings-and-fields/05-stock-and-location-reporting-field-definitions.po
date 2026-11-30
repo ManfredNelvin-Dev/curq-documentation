@@ -1,0 +1,472 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:1
+#: 4d6eb957bea34ba4bbfbccdbff6146db
+msgid "Stock and Location Reporting Field Definitions"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:3
+#: e7b8fa6b1342425190192766e2975371
+msgid ""
+"This document provides a comprehensive data dictionary for enterprise "
+"stock balance reports, historical inventory at date snapshots, storage "
+"bin tracking, and location visualizers in CURQ Inventory."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:7
+#: d8f068a442be48f2b78c2c45abe43430
+msgid "1. Stock Register Columns and Row Controls Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:9
+#: f1e6c8a02f334386b19fd3d5da8143fb
+msgid ""
+"The Stock register itemizes physical quantities, valuation costs, "
+"unallocated availability, and incoming/outgoing pipelines per catalog "
+"item:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:11
+#: ef6d319ba93c4f239671a6cbd7704df2
+msgid "1.1 Register Columns"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 4c68c4da0d214b4987f9697fa2f82d42 df45445f7ac840a9b750113263ad06dc
+#: f55b08f2bd894499953e75cdbff4d4f7 f771afa63d694f42b20e70561ead8ae8
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 3f92db2b4bef4ea688c7798b0f607a45 d18f70394fc64bb4bc11df2e4ac64941
+#: e211c5944c1c4849b811709da12fc240 f873a6a0cc264fe2b93965b53f0856b7
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 4cfaf1d7a05c4182a9735895a415d790 9fc8c4466b7a4c66985bacb837499407
+#: b3e01db731df4e9b8f81439ca233413a
+msgid "**Product**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 300301b2783e49a39c7e3433e2de8af7
+msgid "Inventory catalog item title and specification *(e.g., `Fairphone 5`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 345b2298fe834df7a6248881af2f4ed9
+msgid "**Unit Cost**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: f057993e10df45ccaca950aae10671bd
+msgid "Valuation standard cost per inventory unit *(e.g., `€ 99.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: b8ab092cc3f549d88adcede041f77477
+msgid "**Total Value**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 73c8ece21c0f4a3c8e379481d0d4e384
+msgid ""
+"Extended financial inventory valuation calculated as on-hand quantity "
+"multiplied by unit cost *(e.g., `€ 4,950.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 12bead2826ed4ae99ca5b2505cf0d802
+msgid "**On Hand**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 1346e52f740443d4ac1a965a1d42abeb
+msgid ""
+"Total physical unit count currently stored in warehouse premises *(e.g., "
+"`50.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 9f4d2fb9e1df4c4b90ec50b582f9375b
+msgid "**Free to Use**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 73610dc0b364413cbc460dc4fe421ee1
+msgid ""
+"Unallocated physical unit count available for new customer orders, equal "
+"to on-hand stock minus outgoing reservations *(e.g., `50.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 6643b19936a647339b0371d355191ce9
+msgid "**Incoming**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 7d8cdb87e66e4e27971f9d495f418d9d
+msgid ""
+"Total units scheduled for arrival on approved purchase orders or pending "
+"inbound receipts *(e.g., `0.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: a95da7e782cd4f6a839f1699fcbc61e5
+msgid "**Outgoing**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 69e39daea3b24fbba24542715d28f261
+msgid ""
+"Total units committed to confirmed customer delivery orders or work "
+"orders awaiting dispatch *(e.g., `0.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 33a86c560a2543d28fea9dc7b7b778fe 43aeccf804074f619f319a5521945958
+#: 97d0e3fa42b141dfaf973b80f1bb8d08
+msgid "**Unit**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: ae44fd7290374a668089529d27f4f319
+msgid ""
+"Standard measurement unit applied to the product inventory count *(e.g., "
+"`Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:24
+#: 2c78adcfd0aa4b47b2061acb47b29547
+msgid "1.2 Row Action Buttons"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 20c2bcb6d8dd4ed0af77e614fcdfb42b e9811104c0cf49f8822a7ffb8c53866e
+#: fd3d61364def4c45b8393fc1abe44a21
+msgid "Button"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 8bc5e33c13a243c9ba301537563c78c9 dcb69347cf6648b4bc9d3264445af158
+#: de83902b3e914f14ae4f76bb12382ca6
+msgid "Behavior"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 5735e9b7ba8e4ed88535a3b954677980 9a01cc7173474a629759acce32c7212d
+msgid "**History**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 9e0db1d60c504c2485519b382d1ee487
+msgid "Opens the Moves History register pre-filtered to this product."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 1202840030244ad087facb7fc634327c 9da69916cdbe4363a8339df791acc63b
+msgid "**Replenishment**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 04d518b567c4467b86ef78bda19d6b33
+msgid "Opens reordering rules and safety stock thresholds for this product."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:33
+#: 5eeb38cdb67f49e39051d710cdf34752
+msgid "2. Inventory at Date Modal Controls Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:35
+#: 9f0814321bad453d86438bf4ac65aa97
+msgid ""
+"Auditors use the Inventory at Date wizard to recalculate point-in-time "
+"historical stock balances and asset valuations:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:37
+#: 49bd6ecbbb3b42078c6207f1815ff883
+msgid "2.1 Modal Fields"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: b852c3b7b12f4901ad6116b780fc9902
+msgid "**Inventory at Date Datetime Field**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 421aa0cd5ee345a9bee480f1da220378
+msgid ""
+"Timestamp input determining the exact historical cutoff for recalculating"
+" warehouse stock balances *(e.g., `11/09/2026 10:29:11`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:43
+#: 73e27a38f8274d76b1d941e56528e283
+msgid "2.2 Modal Buttons"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 86b4ca7296484bfe83e1c7d8009b32db
+msgid "**Confirm**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 59f86b58a2534712aa08fc8cd7a4502f
+msgid ""
+"Executes the historical balance recalculation and updates the register "
+"display."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 2b25f3c8c54844ad818db68903d2830e
+msgid "**Cancel**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 77c61f4169c54743932d51ef831a35a7
+msgid "Closes the popup without altering current on-hand quantities."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:52
+#: 890f842247884726a66e643ae2ac37fd
+msgid "3. Locations List Register and Action Controls Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:54
+#: 37f61b70c5504429847b2f6184440b9d
+msgid ""
+"The tabular view details physical quantities, reserved units, and "
+"operational shortcuts for each storage bin:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:56
+#: 99e94452db3e46dda6e417460708d474
+msgid "3.1 Register Columns"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 0fb16872a35a4b468e6ec5244b640fc9 97b7659870e1412fadfd1d8e23085696
+msgid "**Location**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 105c995e5b3043b48d71c7441ad1c2b0
+msgid ""
+"Hierarchical warehouse storage path *(e.g., `WH/Stock`)* indicating "
+"physical bin placement."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 11cb2f6377fc46ea9d88804c27efea0c
+msgid ""
+"Inventory catalog item description and specification *(e.g., `Fairphone "
+"5`)* stored in that location."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 8018c7a9dbb74c47ab6d666bad986cfb
+msgid "**Package**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: aed13731a7df41b39ca3240bcf33c334
+msgid ""
+"Container, tote, or pallet identifier *(optional)* grouping items within "
+"the location."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: b8ab4be1d1ca4a00b224486f5634b6ac f5bbfca4bb1d4059839bd4b8c74af007
+msgid "**Lot/Serial Number**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 1f896aa152874afa906a15526bf14b1f
+msgid ""
+"Hardware serial identifier or production batch number tracked in that "
+"location."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 110a8865a6a04ab8a070e60a81906d03
+msgid "**On Hand Quantity**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 7f37f3c5764c40f494236d02ac70645b
+msgid ""
+"Total physical unit count residing in that specific location *(e.g., "
+"`50.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: e9969c2c95004b7b82a053315c6182cf
+msgid "**Reserved Quantity**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: d7b8257ff2cb417aacdd482be8def9d2
+msgid ""
+"Units allocated to pending outbound delivery orders or manufacturing "
+"orders awaiting physical picking *(e.g., `0.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 923f8e0316e647d79454549e02cafb20 99eb09c4b17b4f439d7a7aefd2e14592
+msgid ""
+"Measurement unit associated with the stored inventory balance *(e.g., "
+"`Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 5a075ab6f8124facb45cccd797af2055
+msgid "**Summary Total Row**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: fa908261409344c9b878a9d0e38da07d
+msgid ""
+"Bottom register row aggregating total on hand and reserved inventory "
+"quantities across all active lines *(e.g., `50.00` on hand, `0.00` "
+"reserved)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:69
+#: 30bf1d76e83243968fb4f21f82711d3f
+msgid "3.2 Row Action Buttons"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 7a0c9d0c02284c9ba482d85fdf63c589
+msgid ""
+"Clicking the clock icon opens the Moves History register pre-filtered to "
+"this product and location."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: b52efae4439f4454bcef05d570a18fb7
+msgid ""
+"Clicking the cycle icon navigates to replenishment rules for this product"
+" at this location."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:78
+#: fb499be0e156404c8e2da413e6d43755
+msgid "4. Inline Stock Balance Entry Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:80
+#: 1f75353ca2154860b78f2400ccbedd80
+msgid ""
+"Clicking **+ New** transitions the register to inline edit mode for "
+"manual stock balance intake:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 0c33cbc7e41148c097dd7cdedfcad5e0
+msgid ""
+"Searchable selection field defaulting to internal storage *(e.g., "
+"`WH/Stock`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 494cc1206d4d426eaf3dfcbbccd855c1
+msgid ""
+"Dropdown lookup menu to search and assign the target catalog item to this"
+" storage location."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 5a37631ff7a0440c80fdab66909f3e9d
+msgid ""
+"Optional input dropdown assigning tracked serial numbers or production "
+"lot identifiers to the stock line."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 23661ed6611648489cfbd93df3071019
+msgid "**On Hand Quantity Input Field**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: a5ea44204f834527a2eae006170c2ac3
+msgid ""
+"Numeric field entering the initial opening balance or physical count "
+"adjustment *(defaults to `0.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: eab7bcf437c14a618009a5e6ef9bc97e
+msgid "**Reserved Quantity Display**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md
+#: 2278ddc2b90643efad2b1ce523847a0c
+msgid ""
+"Read-only system calculation showing committed outgoing units *(defaults "
+"to `0.00` for new entries)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:93
+#: 61c60af93fe24bc9af2ba800ff8233ab
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:95
+#: 2e55c1fdf775477eb98475d90d36063f
+msgid ""
+"[Track Enterprise Stock Balances and Inventory at Date](../task-guides/13"
+"-track-enterprise-stock-balances-and-inventory-at-date.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:96
+#: cab744db810b4e9faf361d0c8c16f046
+msgid ""
+"[Track Inventory by Location and Storage Bins](../task-guides/12-track-"
+"inventory-by-location-and-storage-bins.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:97
+#: 6be253e55d864d20943d73c5ed8af273
+msgid ""
+"[Stock Moves Analysis and Valuation Field Definitions](./06-stock-moves-"
+"analysis-and-valuation-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:98
+#: 99d951a1e4d64269ab13415ff11ade58
+msgid ""
+"[Warehouse Operations and Transfer Field Definitions](./01-warehouse-"
+"operations-and-transfer-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:99
+#: 8e65358a161b48e0b4e14b582a6d7f84
+msgid ""
+"[Product Catalog and Traceability Field Definitions](./02-product-"
+"catalog-and-traceability-field-definitions.md)"
+msgstr ""
+

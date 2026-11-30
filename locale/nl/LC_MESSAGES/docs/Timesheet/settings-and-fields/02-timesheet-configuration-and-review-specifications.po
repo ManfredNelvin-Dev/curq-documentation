@@ -1,0 +1,278 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md:1
+#: 65e885a19c5c4c18bdce5f66cd5e0378
+msgid "Timesheet Configuration and Review Specifications"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md:3
+#: 4973fdaf11ba4ef597d47840e82cfa2e
+msgid ""
+"This reference guide outlines configuration settings, review policy "
+"behaviors, service billing integration rules, and workflow lifecycle "
+"specifications in CURQ Timesheets."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md:7
+#: 280c577f7021467ca0ea1663e7ac74b2
+msgid "1. Global System Settings"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md:9
+#: cdd710ec3c484c6f91853ea4774b3931
+msgid ""
+"**Warning - Cross-System Impact (Billing & Cost Accounting):** Altering "
+"the **Encoding Method** (`Hours / Minutes` vs `Days / Half-Days`) or "
+"**Time Billing** policies will impact ongoing project tracking and "
+"customer invoicing. Additionally, modifying an employee's hourly cost "
+"rate on their HR profile retroactively alters profitability margins on "
+"previously completed Project tasks. Always consult your project "
+"accounting manager before making policy changes."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md:11
+#: 796dc567471047b78135e0451bbc5fa0
+msgid ""
+"The following settings govern global timesheet recording and governance "
+"under **Configuration > Settings**:"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: 092746b5645146819d494bb020913884
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: 4b1c7564cd354a98bb89e923a3c2f6ad
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: 6a3e0d9860a946c09937ebc3e672382d
+msgid "**Encoding Method**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: b3c8b4d43eb949a3aeeafd329edc8673
+msgid ""
+"Select `Hours / Minutes` for standard task-level tracking or `Days / "
+"Half-Days` for day-rate consulting. Enforces the unit of measure across "
+"all timesheet entry views."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: b819dd3e8bfa4f599b8e2707daa76ed1
+msgid "**Time Billing**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: c1a1b507ebee4c6ab8cd0ebf192e5b3e
+msgid ""
+"Enables sales order item linkage on timesheets and automated customer "
+"invoicing based on delivered working hours."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: 1ccb87ccae944cfebd4290be4263a185
+msgid "**Time Off Integration**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: f51648a5cea2477394c4932db4b48ee4
+msgid ""
+"Automatically generates non-billable timesheet records for approved "
+"employee leaves and public holidays."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: 6a67adf214eb411e98ed522f744a5020
+msgid "**Time Off Project**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: 20b2925fd2b14a5ebc7df7aeab482dd1
+msgid ""
+"Designates the internal administrative project that hosts non-working "
+"leave hours *(default: `Internal`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: 39e01c68d6224091b5e3bfad96021942
+msgid "**Time Off Task**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: a66f56a9df2848e4a825995cec5f0a4a
+msgid ""
+"Identifies the specific deliverable task dedicated to leave allocations "
+"*(default: `Time Off`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: 06b914919bd5410a8a2609600839310d
+msgid "**Sheet Range**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: 8ee816f20e6e41fbb844e38c27f8aa63
+msgid ""
+"Defines periodic boundary containers for timesheet sheets *(e.g., `Week` "
+"or `Month`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: 3a2800e42e4c470f92b579ce12d48ad6
+msgid "**Week Start Day**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: cbd619c2cf694eeeafed82b46818edd2
+msgid ""
+"Sets the beginning day of the weekly cycle *(e.g., `Monday` or "
+"`Sunday`)*, orienting column one in weekly summary matrix grids."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: 52c939ca81f7499dbe2b7eeb22455fc9
+msgid "**Review Policy**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: 166bc2330cd14aa6b557ea3a4f77fc89
+msgid ""
+"Determines managerial validation routing: **By HR Officers**, **By HR "
+"Managers**, or **By Timesheets Managers**."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md:26
+#: 9c8b072b02934019a9daf5b8624ff83f
+msgid "2. Service Product Billing Rules"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md:28
+#: 2399967030e94ee292c94f5d0aafe8f5
+msgid "When configuring billable services in **Sales / Inventory > Products**:"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: 59fc52c0c01349688f543e9b861f4cf7
+msgid "Invoicing Policy"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: 52f9782c16f94c5d9d253b6fc83cb5e0
+msgid "Timesheet Behavior"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: a5e74cbef23946e4bf21723e451b6511
+msgid "Customer Invoicing Result"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: 8bece3575c3f4d898a9200cbcfe52c52
+msgid "**Prepaid (Fixed Price)**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: c4a7115911c642be8cbccf94c1b6329e
+msgid "Timesheets log internal hours and compute labor cost against the project."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: 0ea05a01f35745de9dbae1c99054977f
+msgid ""
+"Delivered quantities do not increment invoiceable lines; invoices "
+"generated based on upfront sales terms."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: 5f5347ac0496459e8c3c9a24829b788b
+msgid "**Based on Timesheets**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: dca9d2747dc6404cabfc6eab5e596e5b
+msgid ""
+"Timesheets increment delivered quantities on sales order lines upon "
+"approval."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: fb0a7bf9b1474416b99ada2637baa4b4
+msgid ""
+"Generates draft customer invoices directly reflecting approved hours "
+"multiplied by agreed hourly rates."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: d7d558291bc74a12b703d0d814f93f53
+msgid "**Milestones**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: 2f51a9ef216f4dba83c53b9bda27078c
+msgid "Timesheets track project effort toward deliverables."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md
+#: 9cd649fe3c0447b2b236548ecc6095cd
+msgid ""
+"Invoicing triggers manually or automatically when defined project "
+"milestone tasks reach completion."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md:38
+#: 70b4573df13b4e44a6ee690dbbde1512
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md:40
+#: 78b4e70a8bcb474a96a63065ab0a6082
+msgid ""
+"[Timesheet Line and Sheet Field Definitions](./01-timesheet-line-and-"
+"sheet-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md:41
+#: 3776f8d2654e4a6cbe139a1f7aee761e
+msgid ""
+"[Configure Timesheet Policies and Encoding Rules](../task-guides/06"
+"-configure-timesheet-policies-and-encoding-rules.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md:42
+#: d22bd04c048e44a1a5d0199911c83a57
+msgid ""
+"[Understanding Timesheet Sheet Approval and Billing Workflows](../core-"
+"concepts/02-understanding-timesheet-sheet-approval-and-billing-"
+"workflows.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md:43
+#: 36181da6d0144434897d28df8322e348
+msgid ""
+"[Timesheet Line and Sheet Field Definitions](01-timesheet-line-and-sheet-"
+"field-definitions.md)"
+msgstr ""
+

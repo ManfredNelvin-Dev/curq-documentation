@@ -1,0 +1,488 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:1
+#: c8483763875346628deb62216897ff43
+msgid "Receive Products and Manage Backorders"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:3
+#: c8f522759edf4ae0b6afc9dbedc2b0bf
+msgid ""
+"This guide covers how to process incoming vendor shipments directly from "
+"purchase orders, validate physical warehouse receipts, manage partial "
+"shipments with automated backorders, handle over-deliveries, and process "
+"vendor returns in CURQ 18."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:5
+#: 0a83182a667a47b290c224c77efc2a68
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:6
+#: 518ceb4a6f7f44d286f7018aeec4d87f
+msgid "Active user account with **Purchase / User** rights."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:7
+#: 47c7377c0e3a4cd18ea0f2524a57fc97
+msgid "Configured base system records and access permissions."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:11
+#: f0671ff2258e4abea010043c3d71adfc
+msgid "1. Receive Products and Validate Deliveries"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:13
+#: addae2e391224c9592bbce6b465e2902
+msgid "1.1 Open the Incoming Warehouse Receipt"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:15
+#: f75b49bf022e45a4ae0c62164d37147c
+msgid ""
+"Open the confirmed purchase order from **Purchase → Orders → Purchase "
+"Orders**."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:16
+#: 6d8044255b554aa38f60e5b34c5f9200
+msgid ""
+"Click the **Receive Products** button in the top action bar, or click the"
+" **Receipt** smart button in the top-right stat area."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:18
+#: e4bdc50343dd444592d9a53ff0c26e49
+msgid ""
+"![Confirmed Purchase Order with Receive Products and Receipt Smart "
+"Button](../media/025.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:18
+#: 4981ea415506443abde6a8f9cb422592
+msgid "Confirmed Purchase Order with Receive Products and Receipt Smart Button"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:20
+#: 0b9a7ba5d85c467bad7c3b3c175d4ffb
+msgid "CURQ opens the linked incoming receipt form (`WH/IN/`)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:22
+#: d80516e2aa794b859a6c962270460735
+msgid ""
+"For complete field definitions of warehouse receipts and operation lines,"
+" see [**Warehouse Receipt Header Fields**](../settings-and-fields/02"
+"-warehouse-receipt-and-vendor-bill-field-definitions.md#1-warehouse-"
+"receipt-header-fields) and [**Receipt Operations Line Columns"
+"**](../settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-"
+"definitions.md#2-receipt-operations-line-columns)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:26
+#: ad7daa2bddc9442e9cbcddcbdf5b8140
+msgid "1.2 Validate Full Delivery Receipts"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:28
+#: 1d376573a3424da296d3a0de6414abe5
+msgid ""
+"Under the **Operations** tab, verify that physical deliveries match the "
+"**Demand** column."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:29
+#: 0178897e613f446faaffc38cf4d043a8
+msgid "If quantities match exactly, click **Validate** in the top action bar."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:31
+#: 5878389a1f544cdb99591e95f68377e1
+msgid "![Validate Incoming Warehouse Receipt](../media/026.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:31
+#: 754115826e7b44e49fb8ca3656c4cae9
+msgid "Validate Incoming Warehouse Receipt"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:33
+#: 03845c06969341b99b0849f310a23d0e
+msgid ""
+"CURQ automatically marks the receipt as **Done** and updates warehouse "
+"on-hand stock counts."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:37
+#: 87f0ec79f82e461ba354984450206701
+msgid "2. Handle Partial Deliveries and Automated Backorders"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:39
+#: f51162cd97834e609b47d031a8727ae0
+msgid "When a supplier delivers fewer items than originally ordered:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:41
+#: 1a7e7a33d88c4388a5126f41f55a6646
+msgid ""
+"Under the **Operations** tab of the receipt, click into the **Quantity** "
+"column and enter the actual physical count received (e.g., `1.00` out of "
+"`3.00`)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:42
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:78
+#: 8758a4e610f247a9a653ee50ca917acb c94024deb2b64d1e98291a28a5578a71
+msgid "Click **Validate** in the top action bar."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:44
+#: 7a6ce4b8f29145cca07bf41f1b2c4cee
+msgid ""
+"![Receipt Operations tab showing partial received "
+"quantity](../media/027.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:44
+#: 69ca3662571a435d81a30fb611d8d6e4
+msgid "Receipt Operations tab showing partial received quantity"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:46
+#: 8ae24d884758455fb37489aea20ae42e
+msgid ""
+"CURQ detects the partial quantity and opens the **Create Backorder?** "
+"modal dialog:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:48
+#: c0cc8ea91ef7491d8ec2fcd64998293f
+msgid "![Create Backorder prompt modal](../media/028.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:48
+#: 5fa855184c6244e495045ad6ea3eece6
+msgid "Create Backorder prompt modal"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:50
+#: da8462153f634784ba383a86ea9c69e8
+msgid "Select your fulfillment handling:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:51
+#: c73b4270952e4d458a6c54f368fc2959
+msgid ""
+"**Create Backorder**: Validates the received units and automatically "
+"generates a secondary receipt record (`WH/IN/...`) for the remaining "
+"balance."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:52
+#: 067c9bcf24ae4ad39f56decf6eae19c4
+msgid ""
+"**NO BACKORDER**: Closes the shipment at the received count and cancels "
+"remaining undelivered lines."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:53
+#: 36e3e4e470884744a282cd709ebcec0a
+msgid "**Discard**: Returns to the receipt form without validating."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:55
+#: 47c0710099a14d5abf3a453e7404ae91
+msgid "When you click **Create Backorder**:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:56
+#: 464c85028d29485fbc692b2dea741b7c
+msgid ""
+"The initial receipt is validated and marked as **Done** for the received "
+"quantity."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:57
+#: 0a8514d6f5d84599a4ac7e2d19b4878d
+msgid ""
+"CURQ logs the created backorder in the chatter and adjusts the initial "
+"demand of the processed receipt to match the delivered units."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:59
+#: 7b1ea5ee7e0747e68f16651ae49bc846
+msgid "![Processed receipt marked Done with backorder logged](../media/029.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:59
+#: 706a482061a547ffbdcd9354ef5bc372
+msgid "Processed receipt marked Done with backorder logged"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:61
+#: b26c7bac1d074c2aa48efdd8744e454d
+msgid ""
+"Click the **Transfers** breadcrumb or the **Receipt** smart button on the"
+" purchase order to view linked warehouse shipments. CURQ displays both "
+"the completed transfer (`Done`) and the new backorder transfer in "
+"**Ready** status."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:63
+#: 395a6b8e89534fad8d5cee5c2969d46f
+msgid ""
+"![Purchase order transfers list showing completed receipt and pending "
+"backorder](../media/030.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:63
+#: ee228e8187084deaa911bb035e3ce11e
+msgid ""
+"Purchase order transfers list showing completed receipt and pending "
+"backorder"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:65
+#: 725a32a7473147fb909e1dd07dc5ba3f
+msgid "Open the pending backorder (`WH/IN/...`) to inspect details:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:66
+#: 3f30ebc7c49945679c450e8748140983
+msgid "The **Back Order of** field references the original receipt."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:67
+#: c0321dc492214fd6bb4934ced0ebd866
+msgid ""
+"The **Demand** reflects the exact remaining balance (e.g., `2.00` units),"
+" ready to be validated when the subsequent shipment arrives."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:69
+#: c439f6c3fa4346a09ed6343d75f4e27f
+msgid "![Pending backorder receipt with remaining demand](../media/031.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:69
+#: e2a500c7e5524772a11b4677473b42e3
+msgid "Pending backorder receipt with remaining demand"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:73
+#: 87892a2b8c3246ae8c8563fafec1ed84
+msgid "3. Handle Over-Deliveries"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:75
+#: 89afe8731ac2407abb1b89536adfbbac
+msgid "When a supplier ships more items than ordered:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:77
+#: cfbd58a9602a44d4b4aa1fbd56f71b23
+msgid ""
+"Under the **Operations** tab of the receipt, click into the **Quantity** "
+"column and enter the higher physical count delivered (e.g., `10.00` "
+"instead of initial demand of `6.00`)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:80
+#: d00177fb0e4e44c5832ddbb81ec6f2b9
+msgid ""
+"![Receipt Operations tab displaying over-delivered "
+"quantity](../media/032.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:80
+#: 0947558237784a25b0ffe26d996c1468
+msgid "Receipt Operations tab displaying over-delivered quantity"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:82
+#: b79734ea18f64ceca09a4bdd8c4d8d11
+msgid ""
+"CURQ receives the entire delivered count into inventory and updates the "
+"originating purchase order line to reflect the increased received "
+"quantity."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:86
+#: 7cbbcbcc6be2402a8dc21d07d0760897
+msgid "4. Process Vendor Returns"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:88
+#: 8539e3b190a4434889ba8b4798db6958
+msgid ""
+"If received goods are damaged, defective, or incorrect and must be "
+"returned to the supplier:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:90
+#: d0eacfad714c4e66bdae2a5d5edfdc54
+msgid "Open the validated receipt (`WH/IN/`) in **Done** status."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:91
+#: 85f27d90323449658f943243398af8bd
+msgid "Click the **Return** button in the top action bar."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:93
+#: 0e6178ae6d734e3391174aa29ae24997
+msgid "![Receipt in Done status highlighting Return button](../media/033.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:93
+#: 2afb01edd46648489e9a382148f11884
+msgid "Receipt in Done status highlighting Return button"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:95
+#: f6633af1322647f68c32df187cc36e03
+msgid "In the **Return** modal dialog:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:96
+#: fb0c0bd7f94a4857bc0034b773c7f25b
+msgid "Specify the exact **Quantity** to return for each product line."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:97
+#: 6706c83dee2b4db1a5a488b21490399f
+msgid ""
+"Keep **Update quantities** checked to automatically synchronize inventory"
+" valuation and warehouse balances."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:98
+#: b6dfa04eb09542bfa9283e2df8fd6354
+msgid "Choose the appropriate return action:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:99
+#: 692cf6c6abac4147bce79062b9b45b19
+msgid ""
+"**Return**: Generates an outgoing return transfer to ship the specified "
+"items back to the vendor."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:100
+#: 1c80402bb385401b968a93ae361ac249
+msgid ""
+"**Return All**: Automatically populates all line quantities to return the"
+" entire delivery."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:101
+#: b5acb95074b44070a58b255bebee0c6a
+msgid ""
+"**Return for Exchange**: Processes the return while scheduling an "
+"incoming replacement transfer from the vendor."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:103
+#: 769d8aa813e44b80ba667ea217e4a7de
+msgid "![Return product modal with quantity confirmation](../media/034.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:103
+#: 192c1a82e60047d9ba1a4a6a213ca87e
+msgid "Return product modal with quantity confirmation"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:105
+#: 92b011e771dc4422b753a923a01ab60d
+msgid ""
+"CURQ generates an outgoing delivery order (`WH/OUT/`). Click **Validate**"
+" in the top action bar to confirm dispatch back to the vendor."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:107
+#: 5ab377775f9245bfa537e5e02af2ca8a
+msgid "![Outgoing return picking ready for validation](../media/035.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:107
+#: 6009996f516e41e2b9d13272530b3bcd
+msgid "Outgoing return picking ready for validation"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:109
+#: a6448b2066ad48e3b7bb4f57d86e5d22
+msgid ""
+"Returning the shipment automatically decreases the **Received** quantity "
+"on the originating purchase order line (e.g., decreasing from `3.00` down"
+" to `2.00`), with an automated tracking note recorded in the order "
+"chatter."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:111
+#: c030e2eb6de1445392f9ce3a3d80d8e8
+msgid ""
+"![Purchase Order line showing updated received quantity after "
+"return](../media/036.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:111
+#: 88986b0690ca4832ba9e7c770b406141
+msgid "Purchase Order line showing updated received quantity after return"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:115
+#: 16e54dd18a924453bacb1a5182ce490f
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:117
+#: b62729227e3c4a7b8db76d07141615ce
+msgid ""
+"[Generate and Validate Vendor Bills](./06-generate-and-validate-vendor-"
+"bills.md)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:118
+#: 05402c32da084b1b8d52a8035a4e2520
+msgid ""
+"[Reconcile Vendor Bills with Bill Matching](./07-reconcile-vendor-bills-"
+"with-bill-matching.md)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:119
+#: 42683acf7a884acd9d27abadd1db2856
+msgid ""
+"[Warehouse Receipt and Vendor Bill Field Definitions](../settings-and-"
+"fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:120
+#: 561823b242114fd88c79e04fcc65f040
+msgid ""
+"[Understanding Bill Control and 3-Way Matching](../core-concepts/02"
+"-understanding-bill-control-and-3-way-matching.md)"
+msgstr ""
+

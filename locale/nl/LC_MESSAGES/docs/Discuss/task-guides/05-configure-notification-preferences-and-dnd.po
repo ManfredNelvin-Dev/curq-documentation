@@ -1,0 +1,391 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:1
+#: d7dd1898916840f3b36a05d594499d97
+msgid "Configure Notification Preferences and Do-Not-Disturb"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:3
+#: 093dcacd925a4c0d895bd752c472ef03
+msgid ""
+"Set global notification defaults, configure temporary Do-Not-Disturb "
+"focus timers, and customize channel alert overrides in CURQ Discuss."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:5
+#: 4670d3b4ebb94d67937da99e3d545117
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:6
+#: 2b3c62a6284e4939a4a10c1a5dec6875
+msgid "Active user account with **Discuss / Administrator** rights."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:7
+#: cbc44caadea84420aacc7b4a2a55b0da
+msgid "Configured base system records and access permissions."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:9
+#: 98a43b3579ed49c480c6e288ecff3921
+msgid ""
+"**Warning (Configuration Advisory):** Modifying notification preferences "
+"requires administrative privileges. Because misconfiguration can lead to "
+"operational disruptions or workflow errors, configuration by a user "
+"administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:14
+#: 9d3f3012924e40558f6f371799f7e486
+msgid "1. Global Notification Rules and Focus Timers"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:16
+#: 09a12fab34ed4152a821e5a08059e481
+msgid "1.1 Configure Global Channel Notification Rules"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:18
+#: aec521dfe00a4f0b9245f2e937c037f3
+msgid ""
+"Set baseline alert behaviors across all channels you join to prevent "
+"notification overload:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:20
+#: 457ff0e81cb0484791e8dd896109c2dd
+msgid "Open the **Discuss** application."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:21
+#: eb5f22e0511a4e6b88ea046350046347
+msgid ""
+"In the top navigation menu, click **Configuration** and select "
+"**Notifications**:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:23
+#: 9e1bc710c1014e9fb807ad7052592d41
+msgid "![Discuss configuration menu notifications](../media/030.png)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:23
+#: 485327bc912c40fc9ea2a525d8419084
+msgid "Discuss configuration menu notifications"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:25
+#: 9c1858c3b79445859b47fcd01d8e66a0
+msgid ""
+"In the **Notifications** dialog, locate the **Channel Notifications** "
+"section:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:27
+#: e2b1093fd3f444fc82e9e584b3290732
+msgid "![Discuss notifications configuration dialog](../media/031.png)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:27
+#: 4e86108f723a4b5fbb58fcc348fe323d
+msgid "Discuss notifications configuration dialog"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:29
+#: 629f8fb3d9a9468d9ee93f1e8ef5c4ce
+msgid "Select one of the three baseline options:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:30
+#: 2ded03704e81455faee1ad32c2e87843
+msgid ""
+"**All Messages**: Triggers an alert popup and sound for every message "
+"posted in every channel. (Recommended only for small teams or dedicated "
+"monitoring workstations)."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:31
+#: 596e000e432041b098a13ad9522bedc6
+msgid ""
+"**Mentions Only** *(Default & Recommended)*: Alerts you only when someone"
+" directly tags you (`@yourname`) or uses `@channel`."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:32
+#: c2e7c70d4af74d4ebbe7247cbe3fc4ab
+msgid ""
+"**Nothing**: Completely suppresses channel alerts. New messages appear "
+"only when you actively navigate to the room."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:33
+#: d781e343e23042fc9decac5c4a36faac
+msgid ""
+"Click outside the modal or close the window; changes take effect "
+"immediately across all default channels."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:37
+#: 25619b19cfa4413cab2a7dcd7436c7e5
+msgid "1.2 Enable Temporary Do-Not-Disturb Focus Timers"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:39
+#: e3f6c8fa4d594dd590529a8f7992001b
+msgid ""
+"When presenting during meetings, hosting calls, or focusing on high-"
+"priority deep work, silence all incoming notification sounds and desktop "
+"popups across the entire system:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:41
+#: bb35c0ff08804146843150fe0f9a668e
+msgid "Navigate to **Discuss > Configuration > Notifications**."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:42
+#: a5aaa7a9002742299ac305bdd026e7e5
+msgid ""
+"Click the toggle switch next to **Mute all conversations** to turn it on "
+"(displays green):"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:44
+#: c2705715e5b640cfa00a0eed3863449d
+msgid "![Mute all conversations duration setting](../media/032.png)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:44
+#: 2d376feef7664920848ad44209cde290
+msgid "Mute all conversations duration setting"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:46
+#: e4904c54308c43568a7e896455de785e
+msgid "Under **Mute duration**, select the desired silence window:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:47
+#: 02c5fdcc2437438b9c5a289485b3ab43
+msgid "**For 15 minutes**"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:48
+#: 217acbfc19c44f0d8a5c51d31ade4df4
+msgid "**For 1 hour**"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:49
+#: 53dff75ec73641b3bc56f2557a6d530e
+msgid "**For 3 hours**"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:50
+#: 719772702de74c6997f38d8ed7e0f680
+msgid "**For 8 hours**"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:51
+#: 7275379b8259486786325902cad67e00
+msgid "**For 24 hours**"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:52
+#: edba9be00dcd4ba480f0e07d3767f09a
+msgid "**Until I turn it back on** (permanent mute until manually disabled)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:54
+#: 615c8c1a801644b2b4c2030a2104a7a6
+msgid "1.2.1 Operational Behaviors While Muted"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:55
+#: 2c4976d669e44ed1a63f5c9f14b918b6
+msgid "Desktop banner alerts and chime audio effects are completely silenced."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:56
+#: 7b21c6669e33480e871b2b80ee4ddcdf
+msgid "Numerical unread counters are suppressed to eliminate visual distraction."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:57
+#: 25fbe73bef524d1592072af17aac8368
+msgid ""
+"A prominent warning banner appears at the top of conversations reminding "
+"you that notifications are paused."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:58
+#: a53f0fc32e8e44f3b6c93a66fb30eda8
+msgid ""
+"Once the timer elapses, CURQ restores standard alert delivery "
+"automatically."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:59
+#: 2152d1d606514bf7ba48b4135d69c581
+msgid ""
+"To cancel the mute early, return to the dialog and switch **Mute all "
+"conversations** off, or click **Unmute Conversation** from the banner."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:61
+#: 918930cd19c649ca9c40508ec5ce5a1d
+msgid ""
+"For default values and behavior of **Mute all conversations**, **Mute "
+"duration**, and **Channel Notifications**, see [**Global Notification "
+"Configuration Parameters**](../settings-and-fields/02-notifications-and-"
+"user-preferences-specifications.md#1-global-notification-configuration-"
+"parameters)."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:65
+#: 450b604e0e3c49c799510f93be8e540d
+msgid "2. Set Per-Channel Notification Overrides"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:67
+#: c69977d6d86b4d9e984b977f8eb69737
+msgid ""
+"If a critical channel requires immediate attention or a high-volume "
+"social channel is too noisy, override your global baseline for that "
+"specific room:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:69
+#: fb082f7d4d06412eba4bc8cd0d87d304
+msgid "Open the channel from the left sidebar (e.g., `#operations`)."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:70
+#: c6fc36838b5644efa97cae082bebebef
+msgid ""
+"In the top-right header toolbar, click the **Bell Icon** to open the "
+"**Notification Settings** menu:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:72
+#: 3844e34e2d4c4d37b1002ec0b08d7a5d
+msgid "![Channel notification settings dropdown](../media/033.png)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:72
+#: 1c39ce1390be43b598b706d030006e26
+msgid "Channel notification settings dropdown"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:74
+#: 0193b333a536470c86202d2e62bb4f6a
+msgid "Select an override rule:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:75
+#: 6d9c9932f9574f9aaa214ada882dde3b
+msgid ""
+"**Use Default**: Follows your global rules configured in Discuss settings"
+" (displays your current default, such as *Mentions Only*)."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:76
+#: 524b919177a54dc08b72a3a7e6d457b7
+msgid ""
+"**All Messages**: Notifies you of every message posted in this room, "
+"regardless of global settings."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:77
+#: 55c05cab078247e3b667bc0180807e9d
+msgid "**Mentions Only**: Alerts you only when directly tagged."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:78
+#: faafe8e0c1084a4c86ae96723479cb15
+msgid ""
+"**Nothing**: Completely silences this channel while keeping alerts active"
+" for other rooms."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:79
+#: b59b734300c7488c9aa88a907fab4461
+msgid ""
+"To silence this single room temporarily without muting company-wide "
+"chats, click **Mute Conversation** (**Muted**) and choose an individual "
+"duration (e.g., *For 1 hour* or *For 8 hours*). The bell turns into a red"
+" slashed bell."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:81
+#: 51ec2455d86c4b789df4fad9c8649617
+msgid ""
+"For visual bell state indicators and operational criteria across all "
+"levels, see [**Channel Notification Level Options**](../settings-and-"
+"fields/02-notifications-and-user-preferences-specifications.md#2-channel-"
+"notification-level-options)."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:85
+#: 649971f7a5e24bbfa4f6d528093f0d6e
+msgid ""
+"**Tip (Advised Settings):** Default notification handling to email "
+"digests or desktop popups with muted off-hours schedules to prevent alert"
+" fatigue."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:89
+#: a2074642a42b426f876f366ec2b4e9cb
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:90
+#: 64818c4add8642d5a71a4a334e8896fa
+msgid ""
+"[Manage Conversation Header Tools and Search](07-manage-conversation-"
+"header-tools-and-search.md)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:91
+#: 03e40f5899ba441794b51b5e0425ab52
+msgid ""
+"[Notifications and User Preferences Specifications](../settings-and-"
+"fields/02-notifications-and-user-preferences-specifications.md)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:92
+#: cc285fb2979b4a60af6b3ed4aa3b4a45
+msgid ""
+"[Understanding Unified Business Communication and Chatter Architecture"
+"](../core-concepts/01-understanding-unified-business-communication-and-"
+"chatter-architecture.md)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:93
+#: 7777e0e202a24ad89642d9a46d84c897
+msgid ""
+"[Voice, Video, and Canned Responses Specifications](../settings-and-"
+"fields/03-voice-video-and-canned-responses-specifications.md)"
+msgstr ""
+

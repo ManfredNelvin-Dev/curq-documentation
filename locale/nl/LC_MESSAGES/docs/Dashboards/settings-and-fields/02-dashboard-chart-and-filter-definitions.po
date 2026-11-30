@@ -1,0 +1,476 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md:1
+#: 422bbcee97984837b3830c48349e0da3
+msgid "Dashboard Chart and Filter Definitions"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md:3
+#: f55575523d314b29beb7b21174a34e47
+msgid ""
+"This document details visual chart types, analytical metrics, global "
+"filter parameters, and layout specifications used across CURQ Dashboards."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md:7
+#: 19d3717ab3344c328d283bdab458f8a5
+msgid "1. Chart and Metric Types Catalog"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md:9
+#: 80ce9150ac3b42df976e74ae5b15e50e
+msgid ""
+"CURQ Dashboards support diverse visual formats optimized for operational "
+"and financial analysis:"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: adeaf54c09a547bb855e4a51bd1d6bff
+msgid "Chart / Metric Type"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: c82f427782824db6ba93e569775c3da2
+msgid "Analytical Purpose"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 22acfc263b2a49f3b3d7ab8b03d00e80
+msgid "Key Configuration Attributes"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 2ae75b6c4d604a8389c1dd822656896d
+msgid "**Scorecard**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 1caea24bfd7a41beba37bedba0149110
+msgid ""
+"Displays a single high-priority KPI value (e.g., Total Revenue, New "
+"Leads) with optional period-over-period comparison variance."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 311fe6c68d9348d395c398b8bb467d78
+msgid ""
+"Metric cell reference, headline label, baseline comparison range, "
+"positive/negative color inversion."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 3df50185d0a64ec1a1168eff9b196451
+msgid "**Column Chart**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: c4c9da87caf74c9980a7146a5adb0ecc
+msgid ""
+"Compares discrete categories vertically (e.g., Sales by Product Category,"
+" Invoiced Revenue by Month)."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 7381a3f0d2f5450c812c4c5ff8b2f186
+msgid ""
+"Data series range, category labels range, legend visibility, stacked "
+"format toggle."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 8d2d5d804bb54a7a99d609714717db83
+msgid "**Bar Chart**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: bff437a8ac1a4bbe937c1ecfc9b698e4
+msgid ""
+"Compares ranking lists horizontally (e.g., Top 10 Sales Representatives, "
+"Best Seller Products)."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 4ecf286e81f74bc78d7abc0243982b61
+msgid "Value series, category labels, descending sorting, data label display."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: fe4eff0ea6fd4ae79473b07043d620b0
+msgid "**Stacked Bar Chart**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: ed3741e4742b4076aebf58ce904fbeb8
+msgid ""
+"Breaks down aggregate totals into sub-segments across categories (e.g., "
+"Department Expenses split by meals, travel, supplies)."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 2616f4d4acb54132966fab55594bf10b
+#, python-format
+msgid ""
+"Multiple value series sharing a single category axis, normalized 100% or "
+"absolute value display."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 524291e4a7694974b76a004c6d8174bf
+msgid "**Line Chart**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: cc1a66f9d08d4e94bad60c02241e9939
+msgid ""
+"Tracks continuous trends, milestones, or pacing over sequential time "
+"periods (e.g., Monthly Order Volume)."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 4620f2ebaf9f4ca1a8f0c1f1ca4ad0e9
+msgid ""
+"Time sequence axis, one or more value series, smooth curve toggle, data "
+"markers."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: cda67c6e770e47c1b01d80d1c9aaea15
+msgid "**Area Chart**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: e556a6cf560a45b2b010db02ef3e9310
+msgid ""
+"Highlights cumulative volume and magnitude beneath historical trends "
+"(e.g., Cumulative Annual Revenue)."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 9bfd94f3be7f4162acaba8e5ae886178
+msgid "Time sequence axis, filled area beneath curve, opacity setting."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: c2ef54fda49d44278954913bfca34c9b
+msgid "**Combo Chart**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 4f597da553c94ee29a9421dac0e42b16
+msgid ""
+"Evaluates two correlated metrics utilizing distinct scales (e.g., Total "
+"Revenue as vertical columns with Average Margin as an overlay line)."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: cc6baa064be748d992f6d6df0ade4851
+msgid ""
+"Primary Y-axis series (bars), secondary Y-axis series (line), category "
+"axis."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 17906bc073db40578939b17fb3158796
+msgid "**Pie / Donut Chart**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 7a5c1b30766242a6b699fcc12cbfeb23
+msgid ""
+"Illustrates proportional shares of a whole (e.g., Tasks by Status, Leads "
+"by Channel)."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 9fba3329936d490284e2f82ba5d9ed61
+msgid ""
+"Value series, slice labels, hole size (donut vs full pie), legend "
+"positioning."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: c46ddc07dbaa46b0bdf5cb13e25bdbe4
+msgid "**Gauge / Rating**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 340d1c4702394447ae9a6c16d7588578
+msgid ""
+"Illustrates performance benchmarks against qualitative target ranges "
+"(e.g., Customer Satisfaction Score, SLA Adherence)."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 462ac9eb520a4744af7f9bf66c15ff67
+msgid ""
+"Metric cell, minimum bound, maximum bound, threshold bands "
+"(green/yellow/red)."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md:25
+#: ebe51b1ba02642d1b426f57bb67f7993
+msgid "2. Standard Dashboard Global Filter Parameters"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md:27
+#: f6378c23d0114791bbdee78aa0ce9b37
+msgid ""
+"The global filter bar at the top of standard dashboards allows users to "
+"isolate specific transaction subsets:"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: bb539a22e2ab4b659912b80dc398269e
+msgid "Filter Parameter"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: d93f49bd56e44658be768ab4aa95cd13
+msgid "Operational Behavior & Scope"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 3481d16a19754760adcbb2474975c405
+msgid "**Timeframe / Date Range**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: a5418c790c234ffd8506758ff9ff9057
+msgid ""
+"Applies temporal boundaries across all date-sensitive queries (e.g., "
+"*Last 30 Days*, *Last 90 Days*, *This Month*, *This Quarter*, *This "
+"Year*, or *Custom Range*)."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: f41bfacda00e41cf80111f746126ee7b
+msgid "**Country**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: dcf87beb44e34ae28f36555f840612bb
+msgid ""
+"Restricts records based on the associated partner's delivery or billing "
+"country."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 97410fb380d4435cb39e6f39cba23bef
+msgid "**Product / Category**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 42e49b826217457ca0e8de3cf2a50a05
+msgid ""
+"Filters transactional lines to isolate specific products, variants, or "
+"broader product families."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 7f2b8cf70a2d42e5a388c883f9462431
+msgid "**Customer / Account**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: b0b1d9b1b62348a8bad55df18af52021
+msgid ""
+"Limits calculations to transactions tied to a specific customer company "
+"or partner profile."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 0679cdf536b346fe8b0d78acde0ecae7
+msgid "**Sales Team**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: eabd404698ad4c90b8c0250ea02e30be
+msgid ""
+"Filters commercial records to evaluate performance for an individual "
+"sales division or department."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 8ec6334627c64d4689691f61d0dbe764
+msgid "**Salesperson**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: d35d823005d14a9d81c2dbe241300bb1
+msgid ""
+"Isolates deals, quotes, and activities owned by an individual "
+"representative."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 15f479a996cf4d32aad1ca30e698c52e
+msgid "**UTM Campaign Source**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 0d783e8b23174b8a84d57419dfcc0022
+msgid ""
+"Analyzes lead generation and revenue attributed to specific marketing "
+"channels (e.g., Google, Newsletter)."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 104aa792aac9457dbdb9b3f8642e9767
+msgid "**UTM Medium**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: b1f779feac2e47d98c1caac69b33c3ea
+msgid "Evaluates inbound conversion channels (e.g., CPC, organic, referral)."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md:42
+#: 5a2d21c5da884419a2d177f021f394c3
+msgid "3. My Dashboard Layout and Action Parameters"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md:44
+#: 1942f9c4dc9848a89818ef0b81e2ef9a
+msgid ""
+"The following configuration options manage widgets and layouts within "
+"**My Dashboard**:"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 42bad312f35c44d4ae1d6005dcca47dd
+msgid "Layout / Action"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 1f36446dd1b048f98eaaf707f3d22aaf
+msgid "Function & Display Behavior"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 92de296934724057b2e98cc4a2ac0180
+msgid "**1 Column Layout**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: b71fb7ef6f2f467999c20321f20e4c7f
+msgid ""
+"Single full-width column grid. Maximizes horizontal space for complex "
+"lists, Kanban boards, and multi-column tables."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 04ce49cbf8064f10969ca1ca99ed18dd
+msgid "**2 Columns Layout**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: b1465adc32824385a4754bcda8fca99d
+msgid ""
+"Two equal-width parallel columns. Standard default balance for comparing "
+"daily queues side-by-side."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 59d00933b3b541089ac3490b69747514
+msgid "**3 Columns Layout**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 7c44467407394843a03f69b05a18a790
+msgid ""
+"Three equal-width vertical columns. Suited for wide displays, high-"
+"density KPI monitoring, and multitasking."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 803a4e20bde545ff8bf4bf3a983bb2e6
+msgid "**Drag-and-Drop Reorder**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 4a5cac5ac9df49a29982e3b3f68db83c
+msgid ""
+"Click and hold on widget header to dynamically reposition cards across "
+"vertical stacks or different columns."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 6fb761bf2e0c447fb92e59fe86f593fe
+msgid "**Minimize / Collapse (`-`)**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 2b40e18505884038bcbae6b22689a196
+msgid ""
+"Collapses the widget body into a single-line title bar while maintaining "
+"its position in the grid layout."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 7c38e44bc1da43818e0d314ec598aa45
+msgid "**Maximize / Expand (`+`)**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: fd9c23493f114861913b73642983a8c4
+msgid "Reopens a collapsed widget back to its full dimensions."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: e82eddd68e264126a6b3ef455b790ee5
+msgid "**Close / Remove (`x`)**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md
+#: 395b0fb548794cb89b0239bc34a1ec0c
+msgid ""
+"Permanently deletes the widget from the user's personal dashboard profile"
+" upon confirmation."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md:58
+#: 7a8944641b7a4628b23cbf30b1139f7b
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md:60
+#: 640ae2d45a354d7d814589286275c400
+msgid ""
+"[Navigate and Filter Standard Dashboards](../task-guides/01-navigate-and-"
+"filter-standard-dashboards.md)"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md:61
+#: d208bd95191749568dd7c79640e676c4
+msgid ""
+"[Dashboard Configuration and Group Specifications](./01-dashboard-"
+"configuration-and-group-specifications.md)"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md:62
+#: 815aae9a14614373988d70a8e8b578de
+msgid ""
+"[Understanding Spreadsheet Dashboards vs. My Dashboard](../core-"
+"concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md)"
+msgstr ""
+

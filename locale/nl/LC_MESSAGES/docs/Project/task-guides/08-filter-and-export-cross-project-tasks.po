@@ -1,0 +1,254 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:1
+#: be74dd2ea89149d19a72a651437d01d8
+msgid "Filter and Export Cross-Project Tasks"
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:3
+#: 2d156385dcb144969700f9bc6ce4f447
+msgid ""
+"This guide walks through using the centralized **All Tasks** list view in"
+" CURQ Project to audit organizational workloads, filter tasks across "
+"projects, track cumulative timesheets, and launch work timers."
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:6
+#: 3d1361671e9a45ac9535eccd94bebc49
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:7
+#: 923e27b64cd0416b987b8f599dbc1584
+msgid "Access permissions to the CURQ Project application."
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:8
+#: e6ea6296b0574b62a02b00a9ae54f111
+msgid ""
+"Active tasks distributed across one or more project workspaces *(e.g., "
+"`Development`, `Internal`, `Website Redesign`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:12
+#: 981e9a2226174d75ba3730d4279cd09b
+msgid "1. Filter and Export Cross-Project Tasks"
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:14
+#: b1f322680cef4a95b20285d39f1b198d
+msgid "1.1 Access the Global Task Register in List View"
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:16
+#: 763380be1d1949e8a1af2220866af298
+msgid ""
+"While Kanban boards excel at day-to-day visual flow within a single "
+"project or individual workload, the tabular list view provides "
+"centralized oversight across the entire enterprise portfolio:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:18
+#: 5f69f15015d24ff5b164fcf9a4e97fe6
+msgid "In the top navigation bar, click **Tasks**."
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:19
+#: 25b2cd29a63248ebb029cd2d1d5fe629
+msgid ""
+"In the upper-right view switcher, click the **List View** icon *(second "
+"icon from the left)*:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:20
+#: 32222d8836e3435691385a420556f23c
+msgid "CURQ displays the comprehensive **All Tasks** register:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:22
+#: 8c1e0a68e8c445d48b1a1919ca02fdfa
+msgid ""
+"![CURQ All Tasks list register displaying cross-project tasks with Title,"
+" Project, Assignees, Time Spent, Progress, and Start work "
+"actions](../media/016.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:22
+#: 01f43bc5aba74cb59a7b5218d5dbebe8
+msgid ""
+"CURQ All Tasks list register displaying cross-project tasks with Title, "
+"Project, Assignees, Time Spent, Progress, and Start work actions"
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:24
+#: eda09432370c4337aa5002e67980336e
+msgid "Review the register summary footer:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:25
+#: f63f574b64fb4c60ade8f97fb73294ea
+msgid ""
+"**Total Time Spent**: Aggregates all recorded labor hours across visible "
+"tasks *(e.g., `521:34`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:26
+#: 8d37cc1a400641bd831d0e62a1492cd9
+msgid ""
+"**Overall Progress**: Displays weighted milestone completion percentages "
+"*(e.g., `0%`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:27
+#: 89d3d59b5fbb40d283c61db83b45d2e2
+msgid ""
+"**Pagination Counter**: Displays the active range and total count *(e.g.,"
+" `1-10 / 10`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:29
+#: 1562240b80954f538aa6493fa09ecea0
+msgid ""
+"For a detailed explanation of list view columns, timesheet rollups, and "
+"task row controls, see [**All Tasks List Register Data Dictionary"
+"**](../settings-and-fields/05-project-reporting-and-analytics-field-"
+"definitions.md#1-all-tasks-list-register-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:33
+#: 448fd1b5f13142faa249d4ada05ff776
+msgid "1.2 Filter and Audit Tasks by Project and Visibility"
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:35
+#: c616321bc952475cb05464b966ba4975
+msgid ""
+"**Open Tasks Filter**: By default, the search bar applies the `Open "
+"Tasks` tag filter to isolate incomplete deliverables."
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:36
+#: 2d834349df6640378833f850f01b6027
+msgid "**Project Segregation**:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:37
+#: dc55830e065a4f71b8cc2e253f4d2085
+msgid ""
+"**Commercial Projects**: Tasks linked to customer workspaces *(e.g., "
+"`Website Redesign`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:38
+#: 79d4f811fdca4bb8b91a3b3e1ee93890
+msgid ""
+"**Technical Projects**: Core infrastructure and engineering workspaces "
+"*(e.g., `Development`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:39
+#: 0e6c10e803c34eb7befb1eab525df291
+msgid ""
+"**Internal Administration**: Non-billable operational activities *(e.g., "
+"`Internal` for Time Off, Meetings, Training)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:40
+#: 3f0e203d24534243add67e4b6177fe0d
+msgid ""
+"**Private Tasks**: Confidential personal items flagged with the red "
+"**Private** badge."
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:41
+#: a797addf5b6e440e9b4fd4e0eb1c1e55
+msgid ""
+"**Execute One-Click Work Timers**: Click **Start work** directly within "
+"any table row to start active time tracking without opening the task "
+"form."
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:45
+#: f94d9b0089814e73b3f6fb2b9fad3ea6
+msgid "2. Best Practices for Portfolio Auditing"
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:47
+#: 08fa15c6a3174b1faa5321a3a7ada7d0
+msgid ""
+"**Batch Verification**: Use the leftmost checkboxes to select multiple "
+"tasks for bulk stage updates or reassignment."
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:48
+#: 893b142986b547e9aaada552f54b5e59
+msgid ""
+"**Overdue Surveillance**: Scan the **Next Activity** column for clock "
+"icons indicating scheduled follow-ups or approaching deadlines."
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:49
+#: 15fb249ccd224dd4ac7174fd553e955b
+msgid ""
+"**Timesheet Discrepancy Checks**: Compare cumulative **Time Spent** "
+"across projects to detect labor overruns early."
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:53
+#: 8baeed06a102482a8d34d7c0aba86f44
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:55
+#: 2047100b0d5945cd9a50c0e050c59377
+msgid ""
+"[Manage Personal Workloads with My Tasks](./07-manage-personal-workloads-"
+"with-my-tasks.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:56
+#: 2283d5255dcf404c8515207cdfa26311
+msgid "[Create and Manage Project Tasks](./04-create-and-manage-project-tasks.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:57
+#: 9eec00cab0554bc8bb73830738075ed9
+msgid ""
+"[Track Task Time and Manage Timesheets](./06-track-task-time-and-manage-"
+"timesheets.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:58
+#: 6e3995e81aad49bb8a12c2c5dfa8c418
+msgid ""
+"[Analyze Project Performance and Reporting](./09-analyze-project-"
+"performance-and-reporting.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:59
+#: 6f26d08561c54282bc798bbcc3ad2a3c
+msgid ""
+"[Project Task Field Definitions](../settings-and-fields/03-project-task-"
+"field-definitions.md)"
+msgstr ""
+

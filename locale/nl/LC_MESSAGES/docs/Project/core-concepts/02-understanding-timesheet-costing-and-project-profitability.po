@@ -1,0 +1,314 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:1
+#: f4bc1d05d295430484f379727abf5e98
+msgid "Understanding Timesheet Costing and Project Profitability"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:3
+#: 416d3e3c355a4e84beda4fbd0c3a162e
+msgid ""
+"Accurate project cost accounting requires continuous reconciliation "
+"between human effort, operational overhead, and commercial billing terms."
+" In CURQ Project, timesheet entries serve as the fundamental transaction "
+"unit connecting daily development activities with corporate financial "
+"ledgers."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:5
+#: f45be6057fa446b2b9e08b94f4fac12e
+msgid ""
+"This guide explains the conceptual architecture of timesheet valuation, "
+"billable realization, and project margin calculations across integrated "
+"enterprise workflows."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:9
+#: a1a763739dea4be3a3b4a699d2c0c714
+msgid "1. The Timesheet Cost-Revenue Valuation Model"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:11
+#: 1a4f3da60f574d5dbed4585197b579ad
+msgid ""
+"Every labor hour logged against a project task carries both a cost basis "
+"*(internal expense)* and, where applicable, a billing value *(external "
+"revenue)*:"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:28
+#: 117aae5065f948a9afa7f4a0afb20f29
+msgid "1.1 Internal Labor Cost Valuation"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:29
+#: 0308807358964480882f4bfd5ea409d3
+msgid ""
+"**Employee Cost Rate**: Configured within the employee or user profile, "
+"reflecting direct payroll expenses, employer contributions, and overhead "
+"allocation per working hour."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:30
+#: b6ad15c7d5564a759a13b21bf4be3ca8
+#, python-brace-format
+msgid ""
+"**Direct Task Cost**: Calculated continuously as: $$\\text{Task Labor "
+"Cost} = \\text{Logged Hours} \\times \\text{Employee Hourly Cost}$$"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:32
+#: eca4065f95c346b0a6412a5da4106bf9
+msgid ""
+"**Budget Variance**: Comparing logged hours against the **Allocated "
+"Time** defined on the task reveals delivery velocity and labor budget "
+"overruns before delivery deadlines are breached."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:34
+#: bda05aa45b9f4ca28b681a80cae47387
+msgid "1.2 Commercial Realization and Invoicing Models"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:35
+#: 99f56f976c54421399987e9ca87177bd
+msgid ""
+"When a project workspace has the **Billable** parameter enabled, recorded"
+" timesheets flow into CURQ Sales and Invoicing under one of two pricing "
+"strategies:"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:36
+#: 1ffc7b7576304a3594121ecb46b75261
+msgid ""
+"**Time and Materials (T&M)**: Logged hours are multiplied by agreed "
+"customer billing rates. Approved timesheet lines generate draft customer "
+"invoices periodically."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:37
+#: fa3b173543814a3393cb66814e73aab7
+#, python-format
+msgid ""
+"**Fixed Price Milestones**: Project revenues are fixed to contract "
+"milestones *(e.g., `50% upon wireframe approval`, `50% upon "
+"deployment`)*. Timesheet hours track delivery expenditure to determine "
+"true milestone margins."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:41
+#: 8333860ada054a039c630f2ffdcb647b
+msgid "2. The Timesheet Verification and Approval Lifecycle"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:43
+#: 791be209c3e94fd1a2bf1ce0402aec8b
+msgid ""
+"Timesheet records progress through structured operational states to "
+"ensure financial integrity:"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:58
+#: 5c8349e2f85249ce91bd8bf86768ac6e
+msgid ""
+"**Draft**: Initial entry created via the real-time **Start work** timer "
+"or manual entry on the **Timesheets** tab. The specialist can edit "
+"descriptions and durations freely."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:59
+#: ce02fb70990c4ceea2dd9ab59ce8de3b
+msgid ""
+"**Submitted**: Locked entries bundled for periodic review by team leads "
+"or project managers."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:60
+#: aa8864649da94b2b8dfadf71d2c151a1
+msgid ""
+"**Approved**: Certified hours verified for technical accuracy and "
+"customer billability. Approved entries lock against modifications and "
+"update project financial metrics."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:61
+#: 4c6f66f6b7c04444be7d99c620828a87
+msgid ""
+"**Invoiced**: Timesheet entries incorporated into a validated customer "
+"invoice in CURQ Accounting."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:65
+#: c4eebcaf45384ce7ba32874b884f1145
+msgid "3. Billable versus Internal Project Overhead"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:67
+#: bab0dd6ed77f4858be0d0cf927852fe3
+msgid ""
+"Organizations manage both external client deliverables and internal "
+"initiatives within CURQ Project:"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:45
+#: e4a0a1e229a54ce9aebfa9baed720d2e
+msgid "Dimension"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:45
+#: f952239ab7d24a89964b80c4feab7512
+msgid "Billable Projects *(Client Delivery)*"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:45
+#: 7d530dba243849dd8d46871ad6aea608
+msgid "Non-Billable Projects *(Internal / R&D)*"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:45
+#: b277a4b87d014250896d32c2c786c0c6
+msgid "**Primary Objective**"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:45
+#: 54001f74ad594dc1a4fef1e2bb754e9b
+msgid "Revenue generation, milestone delivery, margin realization."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:45
+#: dddfb673ffbe40fbbfe8133e3755778b
+msgid "Capitalized software development, operational support, training."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:45
+#: ecabbcebeb6a4a7391dd628bc019fe0b
+msgid "**Timesheet Function**"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:45
+#: f8d2ca2ab18a4c7c997b5b56ecd21601
+msgid "Generates billable units for customer invoicing and contractor costs."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:45
+#: fbd5b4d72a854289a7b1065f25e5950c
+msgid "Measures internal departmental resource utilization and labor expenditure."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:45
+#: 5c6d517e26b74a88a3984d1c39d993ae
+msgid "**Cost Allocation**"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:45
+#: 1ea7fa510f1a47a4953f062767c2b667
+msgid "Cost of Goods Sold (COGS) tied to sales orders."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:45
+#: 7bace6c7c55e4bb7b5f7ee0699c7c31b
+msgid "Operating Expenses (OPEX) or Capitalized R&D Assets."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:45
+#: d4e17f3b48fa442489bbd0437d1db39c
+msgid "**Commercial Linkage**"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:45
+#: 6b6fd3bc216c4ea0b3279779add5fb48
+msgid "Directly tied to CURQ Sales Orders and Accounting Invoices."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:45
+#: 7a06c60640684ad6aad07ace863e7aeb
+msgid "Linked to internal cost centers and analytical accounts."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:78
+#: 5f3b562ed58d45359f967c82dd0d8930
+msgid "4. Cross-Module Financial Integration"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:80
+#: 053ac327155a4bec9a5d2ddba00921b7
+msgid ""
+"Timesheet data flows seamlessly across CURQ modules to eliminate "
+"duplicate entries:"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:97
+#: 8b4d2509cf2b4a44bd90243836ecf000
+msgid ""
+"**CURQ Project**: Provides real-time capacity feedback, burn-down "
+"visibility, and completion forecasts based on historical timesheet "
+"velocity."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:98
+#: 95089c4b415540a2896d67e4ebc50089
+msgid ""
+"**CURQ Sales**: Automatically marks service order lines as delivered "
+"based on validated timesheets."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:99
+#: 11b1bcf2fb1c4329bc2cd61c080b5153
+msgid ""
+"**CURQ Accounting**: Generates accurate customer invoices without manual "
+"spreadsheet reconciliation and posts labor costs to analytical accounts."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:103
+#: d0e80d335614484f80c3481a6adb5ef0
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:105
+#: 41f58a2e3b6449e1afe019539efd127c
+msgid ""
+"[Track Work Hours and Manage Timesheets](../getting-started/02-track-"
+"work-hours-and-manage-timesheets.md)"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:106
+#: b50889b89c7246a79234bbc1472f0939
+msgid ""
+"[Track Task Time and Manage Timesheets](../task-guides/06-track-task-"
+"time-and-manage-timesheets.md)"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:107
+#: ff5171e1cf574df590926845d4b3f551
+msgid ""
+"[Understanding Project Task Lifecycles and Stage Workflows](./01"
+"-understanding-project-task-lifecycles-and-stages.md)"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:108
+#: a7f9bf5a94044908ac0a306fd3a69f7e
+msgid ""
+"[Project Task Field Definitions](../settings-and-fields/03-project-task-"
+"field-definitions.md)"
+msgstr ""
+

@@ -1,0 +1,319 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:1
+#: 1db2f056489c401da2e7456ae01eada9
+msgid "Send and Print Requests for Quotation"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:3
+#: 89fb528e0ecf40148c9577621a68e53b
+msgid ""
+"This guide covers how to email Requests for Quotation (RFQs) with "
+"automated PDF attachments directly to suppliers, print physical quotation"
+" documents, and monitor document progression in the RFQ Sent stage in "
+"CURQ 18."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:5
+#: 5c02b5bff2de4635b279704052b47f03
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:6
+#: cb5b252c602d44159d6e6b6855724de9
+msgid "Active user account with **Purchase / User** rights."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:7
+#: 0c4db592f2b544d4b124099237cf543c
+msgid "Defined product catalog with sales pricing and active customer records."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:11
+#: c1cb392c8a4f4e6d8690c88b8d33f875
+msgid "1. Dispatch Requests for Quotation"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:13
+#: d5f081860d6c44e5a39e732fb8e2d832
+msgid "1.1 Send the RFQ by Email"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:15
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:42
+#: 4c50b62f84d343cfadd08c21d7a144a0 64b9faf6b37748d59e570191e07cc53a
+msgid "Open the draft RFQ from **Purchase → Orders → Requests for Quotation**."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:16
+#: 43d6f64c98f146c18b728c076569bbb0
+msgid "Click the **Send by Email** button in the top action bar."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:18
+#: 440d73b9a7374b65a160f6aa93135d33
+msgid ""
+"![Send by Email and Print RFQ action buttons on the RFQ "
+"form](../media/005.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:18
+#: c130394bd44d4039a93b5a8e24e86a25
+msgid "Send by Email and Print RFQ action buttons on the RFQ form"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:20
+#: 3ef471a3b68f4f54a828ae3d086314e3
+msgid ""
+"An email composer modal appears, pre-populated with standard procurement "
+"details:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:21
+#: 1d535b672b7b4451abf2562bf1936238
+msgid ""
+"**Recipients**: Defaults to the supplier's contact card and assigned "
+"buyer (for example, *Acme Technologies* and *George Watson*). You can add"
+" additional recipient email addresses if required."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:22
+#: ec1b9ccf5723480abc49f486c2702b77
+msgid ""
+"**Subject**: Pre-filled with your company name and order reference (such "
+"as *Order (Ref P00093)* or localized *Inkooporder (Ref P00093)*)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:23
+#: 815f26cd7ee54b8ba4c4ea6ea79b416f
+msgid ""
+"**Body**: Standard procurement text requesting price and availability "
+"confirmation, including action buttons for supplier quote acceptance."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:24
+#: cd2c2756f812493da6608296c127c626
+msgid ""
+"**Attachments**: An automatically compiled PDF document titled `Request "
+"for Quotation - P00093.pdf` (or localized `Offerteaanvraag - "
+"P00093.pdf`)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:25
+#: 8f9929809ea54348a149a98d20b2e870
+msgid ""
+"*(Optional)* Click the paperclip attachment icon to attach external "
+"technical drawings, specifications, or compliance documents."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:27
+#: 0f29748c4149405785eda72f7bcc1af6
+msgid ""
+"For complete field definitions across quotation headers and document "
+"states, see [**Request for Quotation / Purchase Order Header Fields"
+"**](../settings-and-fields/01-rfq-and-purchase-order-field-"
+"definitions.md#1-request-for-quotation--purchase-order-header-fields) and"
+" [**Understanding the Procurement Lifecycle and Order States**](../core-"
+"concepts/01-understanding-the-procurement-lifecycle-and-order-states.md)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:29
+#: 818f9133eb7f4a748d9aee5e2358c523
+msgid ""
+"![Compose Email popup with attached RFQ PDF and message "
+"body](../media/006.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:29
+#: 1a462421ba164afeaa87a65c49b44c3e
+msgid "Compose Email popup with attached RFQ PDF and message body"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:31
+#: 9386243c40734eb488c5a4b67cda9ca7
+msgid "Review or edit the message text, then click **Send**."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:32
+#: 835b033cd830407ba1dd237b5eb0466d
+msgid "Upon sending:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:33
+#: 7a98e4bd02e547b08e30ccb20f534a6a
+msgid ""
+"The status badge in the upper right automatically advances from **RFQ** "
+"to **RFQ Sent**."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:34
+#: b82c65da1f1843258f31fbc0e2ee6d89
+msgid ""
+"A permanent audit copy of the outgoing email, recipient list, and "
+"attached PDF is recorded in the record chatter."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:38
+#: 44da8cd6ff064b73824d6e0d0c170d34
+msgid "1.2 Print the RFQ Document"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:40
+#: 8171c44f5c5f4b2abad9905df460e9ef
+msgid ""
+"For suppliers who require physical paperwork or when hand-delivering "
+"procurement documents:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:43
+#: 66e72ee7064a496fa910ff620c8f75d9
+msgid "Click the **Print RFQ** button in the top action bar."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:45
+#: b5278dcf4d8c4717a23d860ba61d14fb
+msgid "![Print RFQ action button on the RFQ form](../media/007.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:45
+#: 8a00709995d14930961262d76c8f528f
+msgid "Print RFQ action button on the RFQ form"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:47
+#: 16c80577c5bb41fd9a73773e62174d65
+msgid ""
+"CURQ immediately compiles and downloads the official PDF document to your"
+" computer (e.g., `Request for Quotation - P00093.pdf` or localized "
+"`Inkoopofferte P00093.pdf`)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:48
+#: dca619eb63584a3ab26117ae2987723e
+msgid ""
+"The downloaded document includes your company branding, delivery "
+"destination, vendor address, product descriptions, expected arrival "
+"dates, and requested quantities:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:50
+#: 34a0a622263b4983afd339bbccf034b5
+msgid "![Generated Request for Quotation PDF document](../media/008.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:50
+#: 1bfe08b7331646529ee4585d911ffe78
+msgid "Generated Request for Quotation PDF document"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:52
+#: a9912b3fe7494bdd83977c7b7a3c9d0b
+msgid ""
+"The system automatically updates the status badge from **RFQ** to **RFQ "
+"Sent**."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:56
+#: 841ca88a759645a38f13e2bb6e393867
+msgid "2. Monitor the RFQ Sent Stage"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:58
+#: b31f3d990fbd44db9932da4e512ade20
+msgid "While the document remains in the **RFQ Sent** stage:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:59
+#: cde18296a2bf43368312785a2e582321
+msgid ""
+"**Primary Highlighted Action**: The **Confirm Order** button becomes "
+"highlighted in dark blue, ready to convert the quotation into an active "
+"purchase order once the vendor accepts your terms."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:60
+#: c46b5f271cc24652a13ac83e2e3898a4
+msgid ""
+"**Re-Send Options**: A **Re-Send by Email** button becomes available in "
+"the action bar to transmit follow-up reminders or revised quotations to "
+"the vendor."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:61
+#: 38eb025889f34e839f9ceee94ed0c77e
+msgid ""
+"**Vendor Feedback & Updates**: If the vendor proposes price or delivery "
+"date revisions, open the form and update the unit prices or expected "
+"arrival dates directly before confirming."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:62
+#: c4e55fb343024fda9760a93b0d7ac2ba
+msgid ""
+"**Audit Trail**: Any subsequent vendor correspondence can be logged into "
+"the chatter via **Log note** or by replying to the tracked thread."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:64
+#: 716f3592dc8f4f63b94fc437f722de17
+msgid "![RFQ in Sent status highlighting Confirm Order button](../media/009.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:64
+#: 905bb51d6f0c48cf92ae94d36ab212dc
+msgid "RFQ in Sent status highlighting Confirm Order button"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:68
+#: bd98c78a36164dee85ee01417426f963
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:70
+#: 5ff487caab0d491ea1171ca77f2b4ee5
+msgid ""
+"[Create and Manage Requests for Quotation](./01-create-and-manage-"
+"requests-for-quotation.md)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:71
+#: 8f18e92b6b354496b2b1f65ad6a034ff
+msgid ""
+"[Confirm Purchase Orders and Manage Approvals](./03-confirm-purchase-"
+"orders-and-manage-approvals.md)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:72
+#: bc0a991d503d430dbd510d255bf7ff19
+msgid ""
+"[RFQ and Purchase Order Field Definitions](../settings-and-fields/01-rfq-"
+"and-purchase-order-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:73
+#: 2fbf1e792c174266bfb90ae40dd562c6
+msgid ""
+"[Understanding the Procurement Lifecycle and Order States](../core-"
+"concepts/01-understanding-the-procurement-lifecycle-and-order-states.md)"
+msgstr ""
+

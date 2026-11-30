@@ -1,0 +1,277 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/faq.md:1 26693b21603f402a8e7eae0c819d16ab
+msgid "Accounting FAQ"
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:3 a3d1354a643b4c4e805fc95d2389696e
+msgid ""
+"Frequently asked technical, operational, and architectural questions "
+"regarding CURQ Accounting, double-entry bookkeeping, Dutch RGS accounts, "
+"bank reconciliation, lock dates, and statutory reporting."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:7 0d8e4393622c4710a199738c22bfeb03
+msgid ""
+"1. Why does an invoice or vendor bill display \"In Payment\" instead of "
+"\"Paid\" after registering a payment?"
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:9 bd2e88f5290242d69593cb50f8a3ac26
+msgid "CURQ uses a **two-step payment clearing architecture**:"
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:10 cfaef603074a4b6eab74663847aef019
+msgid ""
+"When you click **Pay** (or **Register Payment**) on a posted invoice or "
+"bill, the system credits or debits the counterparty control account "
+"(`1101010 Handelsdebiteuren nominaal` or `1203010 Handelscrediteuren`) "
+"and offsets the balance to an **interim liquidity clearing account** "
+"(`1002017 Outstanding Receipts` or `1002018 Outstanding Payments`). At "
+"this stage, the document transitions to **In Payment**."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:11 6e8864956cdc4e849829066e76100c97
+msgid ""
+"The document reaches **Paid** status only when you import the official "
+"bank statement line and execute **Reconcile**, which clears the interim "
+"clearing account item into the actual bank general ledger account "
+"(`1002010 Rekening-courant bank`)."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:15 7deaf81b82fb4d7c8a4e14b612386650
+msgid ""
+"2. How do I generate the Profit & Loss statement and Balance Sheet in "
+"CURQ?"
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:17 7faad239351c409b85b14d737275eefc
+msgid ""
+"In CURQ, statutory Dutch financial statements are generated through the "
+"**MIS Reporting engine**:"
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:18 de7d172ae2eb475c9925b4cbc00e070c
+msgid "Navigate to **Reporting > MIS Reports**."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:19 0f59f58eed5d4ea49d2b15e9a212d97e
+msgid "In the upper-left action bar, click **+ New**."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:20 558543acfd67437b987266f3be731827
+msgid "In the **Report** field, select the pre-installed Dutch RGS template:"
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:21 01d2fe103d9842ab9a231624c26ba310
+msgid "**`NL RGS Profit Loss`** for the statutory Profit and Loss statement."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:22 cdd969ae7ec840be8d6a5aa8f466a922
+msgid "**`NL RGS Balance Sheet`** for the statutory Balance Sheet."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:23 b58d5233d242440b9e1ea48bcbbcb59f
+msgid ""
+"Select your target accounting period or comparison intervals, then click "
+"**Preview**, **Print** (PDF), or **Export** (Excel)."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:27 f863bd02c0b94014908f17125d03d5ef
+msgid "3. Can I modify or delete a customer invoice or vendor bill after posting?"
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:29 a9d66c84dcfd42e98cc27edd31c7087e
+msgid "**No.** Under statutory gapless numbering and audit compliance rules:"
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:30 9212524e3fb245cb8caaa96820da2cb4
+msgid ""
+"Once an invoice or bill is **Posted**, it receives an immutable legal "
+"sequence number *(e.g., `INV/2026/00005` or `BILL/2026/10/0001`)* and "
+"cannot be deleted or modified."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:31 ee9f6579ff2f4424bc7e57b421d87462
+msgid ""
+"To rectify errors, click **Credit Note** (or **Reverse**) on the document"
+" header to generate a full or partial credit note. Validating the credit "
+"note generates offsetting reverse ledger entries, neutralizing the "
+"financial effect while preserving the legal audit trail."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:35 b1dd2f3bb8764a4788bc47d8821fdc18
+msgid ""
+"4. How do I transfer funds between two company bank accounts without "
+"distorting revenue or expense figures?"
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:37 181f72f6670e4d159339bd213b02f429
+msgid ""
+"Never record an inter-bank transfer as a customer invoice, vendor bill, "
+"or direct P&L entry. Instead:"
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:38 e7a1ab94e6eb4973b1caffb4ef2674a6
+msgid ""
+"Route the transfer through an interim **liquidity transit account** "
+"(*Kruisposten*), such as `1003010 Stortingen onderweg`."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:39 87964663854344b280b078b1f2f97435
+msgid ""
+"When the originating bank account statement reflects the withdrawal, "
+"match the statement line with a credit to `1003010`."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:40 92370cd370bd4fa9a58f09823f3ce6bc
+msgid ""
+"When the receiving bank account statement reflects the deposit, match the"
+" statement line with a debit to `1003010`."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:41 02a702b3ba6e406a9977f5adf5d23d01
+msgid ""
+"The two entries offset each other in `1003010`, leaving the transit "
+"account balance at zero and reflecting true liquidity across both bank "
+"accounts."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:45 9a7460f31bdc4f3c8dedf5a548d2fe01
+msgid ""
+"5. What is the difference between the Global Lock Date and Hard Lock Date"
+" in CURQ?"
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:47 6a1df8503f7a433c834cf6be0396b463
+msgid ""
+"CURQ uses a multi-tier lock date framework to prevent unauthorized "
+"modifications to closed fiscal periods:"
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:48 ae0f530215594e6c910ede1ff954b917
+msgid ""
+"**Global Lock Date (Reversible)**: Blocks regular non-adviser users "
+"*(such as sales reps, purchasing agents, and billing clerks)* from "
+"creating, editing, posting, or cancelling journal entries dated on or "
+"before the selected cutoff date. Users with the **Financial Adviser** or "
+"**Accountant** role retain permission to record adjusting entries behind "
+"this date. Authorized advisers can advance, modify, or temporarily remove"
+" this date if an audit correction is required."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:49 a500374949d74ad381830fa83d3f5fb7
+msgid ""
+"**Hard Lock Date (Irreversible)**: Completely and permanently freezes all"
+" accounting records, journal entries, and financial documents dated on or"
+" before the selected cutoff date. No user *(including financial advisers,"
+" controllers, and system administrators)* can modify, post, unpost, "
+"cancel, or reconcile entries prior to this date. This lock date cannot be"
+" moved backward or removed once confirmed."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:50 9ebcd94aa64b4694b8b165fd52e9a904
+msgid ""
+"**Sub-ledger and Tax Lock Dates**: CURQ also provides granular reversible"
+" locks:"
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:51 3a3a28b381b6413faca191e913c04517
+msgid "**Sale Lock Date**: Blocks customer invoices and sales transactions."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:52 fcd093ebcf5c406fa17ca174be842bb2
+msgid "**Purchase Lock Date**: Blocks vendor bills and purchasing transactions."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:53 7d3d26de1e5c468491ec70d4a68227fa
+msgid ""
+"**Tax Return Lock Date**: Protects submitted tax periods by locking all "
+"entries bearing VAT grids."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:57 da0c2e3edd0e43c5a77d20d2ffa08bfd
+msgid ""
+"6. How do Fiscal Positions handle cross-border VAT for EU and export "
+"sales?"
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:59 759bc7b0350e4498b73436aa305fa29b
+msgid ""
+"A **Fiscal Position** (*Fiscale positie*) acts as an automatic tax and "
+"account translation rule:"
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:60 b75d840b0047447bbf9f89f002a5bb43
+msgid ""
+"When a customer from an EU country with a verified VAT number is "
+"selected, CURQ detects the **`EU landen`** fiscal position."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:61 f03845e648b343158bf0afe7f1841506
+msgid ""
+"It dynamically maps standard domestic VAT *(e.g., `Verkopen - BTW hoog "
+"(21%)`)* to the EU reverse-charge tax *(e.g., `Verkopen - Export goederen"
+" binnen EU (Sales)`)*, reporting under statutory VAT grid `3b`."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:62 58770a7fcea846b4a18c7f2cc8b5847a
+msgid ""
+"For non-EU exports, it maps taxes to export zero-rated rules (`0% BTW`) "
+"reporting under statutory VAT grid `3a`."
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:66 f38668c7613d49848accc2cfd381c22e
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:68 7de9743fba654e73b2af8d751e96e5ad
+msgid ""
+"[Process Your First Customer Invoice and Payment](./getting-started/01"
+"-process-your-first-customer-invoice-and-payment.md)"
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:69 d597eecab7084ff588a4cf4c5ef9a147
+msgid ""
+"[Understanding Double-Entry Bookkeeping and Journals](./core-concepts/01"
+"-understanding-double-entry-bookkeeping-and-journals.md)"
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:70 874bf44824c94bce99aa16aee82f5ec8
+msgid ""
+"[Understanding the Invoice and Bill Lifecycle](./core-concepts/02"
+"-understanding-the-invoice-and-bill-lifecycle.md)"
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:71 daa3ed7a76f64aca95fd8c08677362ca
+msgid ""
+"[Customer Invoice and Vendor Bill Field Definitions](./settings-and-"
+"fields/01-customer-invoice-and-vendor-bill-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Accounting/faq.md:72 282f442332d64ea2adf3621f4df1f0c3
+msgid ""
+"[Chart of Accounts and Taxes Field Definitions](./settings-and-fields/02"
+"-chart-of-accounts-and-taxes-field-definitions.md)"
+msgstr ""
+

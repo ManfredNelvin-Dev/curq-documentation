@@ -1,0 +1,321 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:1
+#: 0f5d97948db24d98a54efa025b12955c
+msgid "Configure Timesheet Policies and Encoding Rules"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:3
+#: 58a470ecd78f4b16854e4e11756ff9e5
+msgid ""
+"This guide outlines how system administrators and operations leads "
+"configure time encoding units, reporting period ranges, workweek calendar"
+" start days, and managerial review policies in CURQ Timesheets."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:5
+#: 65d7d0cee6814446986a2187d4a11644
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:6
+#: 2944cbcc0c454031a8b6b5954b5b6b28
+msgid "Active user account with **Timesheets / Administrator** rights."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:7
+#: 26806d4ec7c745aa8d63056ba48a9886
+msgid "Assigned project tasks and active analytic accounts in **Projects**."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:11
+#: 5f90d2b9e16d47ceabab3d5d50c2b169
+msgid "1. Configure Encoding Units and Review Policies"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:13
+#: 24f462f73f8649abba27f262e2965df2
+msgid "1.1 Access Timesheets Configuration"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:15
+#: 66eeaae8cccf440a88b9d76fc592bb39
+msgid "Open the global configuration interface:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:17
+#: c22b4d69790747738fbc1db9b8d5ce01
+msgid "Open the **Timesheets** application."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:18
+#: d110180cbf2e4ec581c7bb4275b6d306
+msgid "In the top navigation bar, click **Configuration**:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:20
+#: c95846ea1435480f991ee22cae311e8d
+msgid ""
+"![Navigating to Configuration Settings in the Timesheets top navigation "
+"bar](../media/031.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:20
+#: b22eab4326dc45c1956cadb502df5513
+msgid "Navigating to Configuration Settings in the Timesheets top navigation bar"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:22
+#: 2f897680351f41b6bf051382d6ba83ab
+msgid ""
+"The settings panel opens, displaying operational parameters for time "
+"recording, billing, and review governance."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:26
+#: 65368be20bdb4d5586bb477c6904f8a3
+msgid "1.2 Configure Time Encoding Units"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:28
+#: b531d80976454a17af1707c5f251eee6
+msgid ""
+"Determine how employees enter their working durations across all "
+"timesheet views:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:30
+#: 50abfd4d680748ddb696781ac57ea151
+msgid ""
+"![Time Encoding settings pane in Timesheets "
+"configuration](../media/032.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:30
+#: 7df9e6f828f143b1a5234218b24cee3b
+msgid "Time Encoding settings pane in Timesheets configuration"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:32
+#: a1d3728f4afe40d5a046c4e574325b31
+msgid "Locate the **Time Encoding** section."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:33
+#: 0a5cea582e3e4fc294bd2db74e7d7fdc
+msgid "Select your organization's encoding method:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:34
+#: ab03c3b82a8341c383346b0dab144d0e
+msgid ""
+"**Hours / Minutes**: Allows employees to record time with granular "
+"precision *(e.g., `01:45` or decimal `1.75`)*. Ideal for hourly billing "
+"and task-level tracking."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:35
+#: 06acb501276447498b9fb43c2c17f696
+msgid ""
+"**Days / Half-Days**: Restricts time entry to full or half-day blocks. "
+"Best suited for project-based professional services where consultants "
+"work in day-rate increments."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:39
+#: 8e36aa7a437146259481b1d9d9082872
+msgid "1.3 Define Timesheet Sheet Period and Calendar Boundaries"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:41
+#: 0b3bcfbddd07409d8043a240d4cb41ae
+msgid "Establish the periodic cycle and starting boundary for timesheet sheets:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:43
+#: 7c3345fb221047949eb4522f5e161d5a
+msgid ""
+"![Timesheet Options settings pane displaying Sheet Range, Week Start Day,"
+" and Review Policy options](../media/033.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:43
+#: 5f11548738224dc0bbcabcf24b1a44e7
+msgid ""
+"Timesheet Options settings pane displaying Sheet Range, Week Start Day, "
+"and Review Policy options"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:45
+#: a2a35590246f4cdcadd4d5349b1fce34
+msgid "Navigate to the **Timesheet Options** section."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:46
+#: 9f89db1ce804435cabbcc0af24130afb
+msgid "Set the **Timesheet Sheet Range**:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:47
+#: 52c9d518b52444d2bdc4337b93be0981
+msgid ""
+"**Week**: Automatically generates weekly timesheet containers covering 7 "
+"consecutive days."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:48
+#: cb03e5e19f464e6cae10fa14b64c622a
+msgid "Configure the **Week Start Day**:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:49
+#: b93207fd91154e709c9c0c0577bd4c41
+msgid ""
+"Select the day on which your organization's workweek begins *(e.g., "
+"`Monday` or `Sunday`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:50
+#: c8ff8bce9808472782e9b083b57c52f8
+msgid ""
+"The matrix grid columns in **My Timesheet Sheets** automatically adjust "
+"to reflect this chosen day as column one."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:54
+#: d14e80f349b04191bc871dcebaacbe00
+msgid "1.4 Establish Review Policies and Approval Governance"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:56
+#: f36ff07406224da08eda904c51112b51
+msgid ""
+"Designate who is authorized to review and validate submitted employee "
+"timesheets:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:58
+#: c5a0f948f3c34943b9c5fab59b134e19
+msgid ""
+"In the **Timesheet Options** section, locate **Timesheet Sheet Review "
+"Policy**."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:59
+#: 732e469dab8b467abeec266fd0c5395f
+msgid "Select the appropriate approval authority:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:60
+#: 82b029c523b74ae8a44d23cb32c19168
+msgid ""
+"**By HR Officers**: Routes submitted sheets to designated human resource "
+"officers."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:61
+#: 98a1c0331f72496b81a3faf967e3a2f0
+msgid ""
+"**By HR Managers**: Restricts validation authority exclusively to senior "
+"HR managers."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:62
+#: 984e447688bc4e868eb922bfcc8c9559
+msgid ""
+"**By Timesheets Managers**: Directs review notifications to departmental "
+"timesheet supervisors."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:64
+#: f8bf735c36224723aefa062808a0e985
+msgid ""
+"For complete parameter descriptions, default values, and operational "
+"impacts of each setting, see [**Global System Settings**](../settings-"
+"and-fields/02-timesheet-configuration-and-review-specifications.md#1"
+"-global-system-settings)."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:68
+#: ce66338f05bf4330b4238d671f2dcded
+msgid "2. Save and Apply System Changes"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:70
+#: 622d83273ce04951aa96f3578b0ee0e4
+msgid "Review all updated selections to ensure alignment with HR guidelines."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:71
+#: 54e155e7f8864591b78566904eac9c91
+msgid "Click **Save** in the top action bar."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:72
+#: 47621d2e9960483088101e21add88f32
+msgid ""
+"The new settings apply immediately to newly generated timesheet sheets "
+"and tracking sessions."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:76
+#: e85cb30a0d41448d87ed072e69b906ec
+msgid ""
+"**Tip (Advised Settings):** Enforce weekly sheet submission deadlines and"
+" activate billing rates linked directly to employee contract profiles."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:80
+#: 98d958132c8f4fc7995876f2280f553c
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:82
+#: 0eb6c76121cd4f5db12d4b4ebbef9962
+msgid ""
+"[Timesheet Configuration and Review Specifications](../settings-and-"
+"fields/02-timesheet-configuration-and-review-specifications.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:83
+#: 773b22ccd9824310ac5fe14c0cc4b943
+msgid ""
+"[Generate and Analyze Timesheet Reports](./07-generate-and-analyze-"
+"timesheet-reports.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:84
+#: 6396b3d2604445e99341b420132a3708
+msgid ""
+"[Review, Approve, and Refuse Timesheet Sheets](./04-review-approve-and-"
+"refuse-timesheet-sheets.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:85
+#: 74478561771444648300d8ffa2788c16
+msgid ""
+"[Understanding Timesheet Architecture and Project Integration](../core-"
+"concepts/01-understanding-timesheet-architecture-and-project-"
+"integration.md)"
+msgstr ""
+

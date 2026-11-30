@@ -1,0 +1,396 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:1
+#: c607cdade4fa4c82bca093df01199339
+msgid "Generate and Track Sales Quotations from Opportunities"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:3
+#: 74677442c7e446ea82659260d14f0627
+msgid ""
+"Create commercial quotations directly from CRM opportunities, manage "
+"quote revisions, track customer proposals, and convert accepted quotes "
+"into confirmed sales orders."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:5
+#: 8e7664a329974891bda4aba460d61d34
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:6
+#: 569c4016da4b445095c8dbea0c9a66d7
+msgid "Active user account with **CRM / User** rights."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:7
+#: 6c9808062fbe4d36ad9227f75d59b678
+msgid "Defined product catalog with sales pricing and active customer records."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:11
+#: 8709054177ef446b9a7ceab570cc007c
+msgid "1. Quotation Generation and Dispatch"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:13
+#: 49a876204e344668b044bd7e053ec62e
+msgid "1.1 Create a Quotation from an Opportunity"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:15
+#: 3fe15db19eab4e04a031ce92a6066b9f
+msgid "Open **CRM > Sales > My Pipeline**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:16
+#: fddf021c3dfe470996d7688d27a89972
+msgid ""
+"Click into the target opportunity card to open its full form view (e.g., "
+"`Test Deal - Cloud Migration` or `Northstar Logisctics - Modernization`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:17
+#: 101608e2d4ae44e0b6d48c34b3549f52
+msgid ""
+"In the top action bar, click the **New Quotation** button (highlighted in"
+" red):"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:19
+#: 4ff4a7b275e24ef994c640c1eed935d0
+msgid "![CRM opportunity new quotation button](../media/018.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:19
+#: 01b4b57774fc4519a3f9433864820361
+msgid "CRM opportunity new quotation button"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:21
+#: 22c08fa4951d45d6a8c31cd2b921631d
+msgid "CURQ automatically generates a draft quotation pre-filled with:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:22
+#: e8067a62c0dc454b8f7229124508cc26
+msgid ""
+"**Customer**: Inherited from the opportunity's linked contact (`Daan van "
+"den Berg`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:23
+#: 2028d0e05a6840d8bdb4d967611a0eac
+msgid ""
+"**Addresses**: Inherits the billing coordinates (`Invoice Address: Daan "
+"van den Berg`, `Keizersgracht 421, Gebouw B, Suite 304, 1016 EK "
+"Amsterdam, Netherlands`) and shipping destination (`Delivery Address: "
+"Daan van den Berg, Sanne de Vries`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:24
+#: d84d2a16c3774b498daf63c4d6a0f3f3
+msgid "**Expiration**: Pre-set expiration date (e.g., `11/16/2026`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:25
+#: e42b5c1d74d1476882067f786797000d
+msgid ""
+"**Commercial Terms**: Default currency pricelist (`Default (EUR)`) and "
+"payment terms (`Immediate`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:26
+#: ce24d6ee7f1a45449c7609e5039fc7a3
+msgid "**Salesperson**: Inherited from the deal record (`Siddharth Sathyan`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:27
+#: 4358022e578e428885c0fa56728769e4
+msgid ""
+"In the **Order Lines** tab, click **Add a product** to select goods, "
+"software subscriptions, or consulting services."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:28
+#: fd838d4313124e559f99d45940d8f9da
+msgid "The draft quotation saves automatically (or click the cloud icon)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:32
+#: 334a53a9d54644ccac89ecd1ecd95d44
+msgid "1.2 Send the Quotation to the Prospect"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:34
+#: 44f7dfac4606487090ecb1c86de43fe7
+msgid ""
+"On the quotation form view, click the **Send by Email** button in the top"
+" action bar (highlighted in red):"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:36
+#: bfc6550559f54a059ca16dfd93e30f6d
+msgid "![CRM quotation Send by Email button](../media/088.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:36
+#: b54431b9e2724b9093ddd1f6c2b9a6a3
+msgid "CRM quotation Send by Email button"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:38
+#: 0a0ec6685ab340288575e22c7a00040b
+msgid ""
+"In the email composer dialog, review the pre-configured email template "
+"and proposal attachment:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:40
+#: 1c076ea318fe41ff892729eac384f01d
+msgid "![CRM quotation email composer modal](../media/089.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:40
+#: 605db42be9a2499e9a1f17049d333439
+msgid "CRM quotation email composer modal"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:42
+#: f121e47287274251a3ee798d0bf8999d
+msgid ""
+"**To**: Recipient contact email (`Daan van den Berg "
+"<corporate@globallogistics.com>`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:43
+#: 020aa4634f514cbeaffaf3a855fc5688
+msgid ""
+"**Subject**: Proposal notification subject line (`Siddharth Quotation "
+"(Ref S00041)`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:44
+#: d8ec6e9eadf54e45899784f651374d64
+msgid ""
+"**Body**: Standardized message referencing the quotation reference "
+"(`S00041`), the opportunity title (`Northstar Logisctics - "
+"Modernization`), and quotation amount."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:45
+#: da4988bec3544ec7854857c455311010
+msgid ""
+"**Attachment**: Auto-generated proposal document (`Quotation - "
+"S00041.pdf`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:46
+#: 80274af5502d46498243ef8d07dae390
+msgid ""
+"Click the dark blue **Send** button at the bottom left of the modal "
+"dialog."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:47
+#: e13811be9b014162ba0f72f435bae01f
+msgid ""
+"The quotation state advances from **Quotation** to **Quotation Sent**, "
+"and the sent email log and PDF copy are recorded in the record's Chatter "
+"feed on the right."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:49
+#: b91d610c12c0419b8bd2e15594374a07
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Lead and Opportunity Form Field Definitions"
+"](../settings-and-fields/01-lead-and-opportunity-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:53
+#: 120deef412544aa5b745181ae715d2a0
+msgid "2. Quotation Tracking and Opportunity Finalization"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:55
+#: b4921491b31948c5ac56bb121721b2e9
+msgid "2.1 Track Quotations on the Opportunity Card"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:57
+#: 6a55bcf9bf874f48a7df7a357e9eda6a
+msgid ""
+"Click the breadcrumbs link at the top to return to the opportunity record"
+" (`Pipeline / Northstar Logisctics - Modernization`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:58
+#: 387ce87875cc482a875a4c3e23025e60
+msgid ""
+"In the form header, notice the **Quotations** smart button (highlighted "
+"in red):"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:60
+#: b6ba6ab408c74d1abdc80c4ed4cc07e2
+msgid "![CRM opportunity Quotations smart button](../media/090.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:60
+#: bfcdb5da996c48f9b712580da5cd70e2
+msgid "CRM opportunity Quotations smart button"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:62
+#: 62ace2a8a0624d999dfa4e7c26f40212
+msgid ""
+"It displays the total count of active quotations linked to this deal "
+"(`Quotations 1`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:63
+#: b6cd31e2d4c34ab6a729e9260a2d8d34
+msgid ""
+"Notice that the deal details display the expected revenue (`€ "
+"12,000.00`), contact (`Daan van den Berg`), email "
+"(`corporate@globallogistics.com`), phone (`+31 20 555 0148`), probability"
+" (`at 50.00 %`), and salesperson (`Siddharth Sathyan`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:64
+#: 8e7aa05a6d9046bda23d8601e684c62c
+msgid ""
+"If negotiations evolve and the client requests an alternate scope, click "
+"**New Quotation** again to issue a secondary proposal without overwriting"
+" the original."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:68
+#: 8b94a23d37d64ea9bba4631baeb80c98
+msgid "2.2 Confirm the Sale and Finalize the Opportunity"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:70
+#: 609854a9ebc94d49bc45baea67f13e7a
+msgid "When the customer approves the proposal:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:71
+#: 6bf3e49a3a7d41deb878bce16d5a28f3
+msgid ""
+"Open the quotation (`S00041`), currently in the **Quotation Sent** stage,"
+" and click the **Confirm** button in the top action bar (highlighted in "
+"red):"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:73
+#: a063085f11764273969b1eb4ae4e1bf3
+msgid "![CRM quotation Confirm sales order button](../media/091.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:73
+#: dea3b2bb9b16475289153247cbf4fbb4
+msgid "CRM quotation Confirm sales order button"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:75
+#: 5a048339b0ca4aec9819601dfa28d273
+msgid ""
+"CURQ advances the quotation into a confirmed **Sales Order** (the status "
+"indicator advances from `Quotation Sent` to `Sales Order`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:76
+#: 67f855c3cb9a46e9a9b2d0930fb7b8b3
+msgid "Return to the opportunity:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:77
+#: ec8842b286114872b0378ee35a1c5ae6
+msgid ""
+"The **Expected Revenue** synchronizes with the confirmed sales order "
+"total."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:78
+#: 2eb8ff03031545f6a0570b63ace0646a
+msgid ""
+"In the top action bar, click **Won** to transition the deal to the Won "
+"stage at 100% probability and record the closed deal."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:82
+#: 8cdeec408082410fa79fa4d372f2b7d2
+msgid "3. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:84
+#: 30e45bb306814e66bc8ec0778a646fb9
+msgid ""
+"**Multiple Competing Quotations**: If you send multiple alternate quotes "
+"to a client, only the quotation that is confirmed will update the final "
+"order revenue; remaining draft quotes can be cancelled."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:85
+#: fbef1b68bfc449489433c5e86c8ec731
+msgid ""
+"**Customer Cancels Before Confirmation**: If the deal falls through, "
+"click **Cancel** on the draft quotation and click **Lost** on the "
+"opportunity record, selecting the appropriate rejection reason."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:89
+#: da92db6e21ba44e5ba218ee00f7c5f32
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:90
+#: fca4c630918349d6805e8da0847d7c58
+msgid ""
+"[Opportunity Form Fields](../settings-and-fields/01-lead-and-opportunity-"
+"field-definitions.md#1-opportunity-form-fields)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:91
+#: 8ac4fed0e8184c55b5321e44d686b5b4
+msgid ""
+"[Create and Manage Pipeline Opportunities](./01-create-and-manage-"
+"opportunities.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:92
+#: f4d3ff39a2c04b91a0a535f87a2ca5e6
+msgid ""
+"[Understanding Leads vs. Opportunities in CURQ](../core-concepts/01"
+"-understanding-leads-vs-opportunities.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:93
+#: 3cc70f4377494b2eb525bf7a8e774a75
+msgid ""
+"[Lead and Opportunity Form Field Definitions](../settings-and-fields/01"
+"-lead-and-opportunity-field-definitions.md)"
+msgstr ""
+

@@ -1,0 +1,1191 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:1
+#: 49bb41720538414385358d261179777b
+msgid "Chart of Accounts, Taxes, and Journals Field Definitions"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:3
+#: 42d13bdf98ba4c3392e6a81ef208910d
+msgid ""
+"This document provides factual technical specifications, field behaviors,"
+" and configuration dictionaries for the Chart of Accounts (COA), Tax "
+"rules, Financial Journals, and Fiscal Positions in CURQ Accounting."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:7
+#: 7853af1f034c4a1985a7c034bc8f0df3
+msgid "1. Chart of Accounts Field Definitions"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:9
+#: 1f20612008204e068684faf5656142a6
+msgid ""
+"**Caution - Cross-System Impact (General Ledger & Automated "
+"Accounting):** The Chart of Accounts defines the financial foundation for"
+" the entire enterprise. Default accounts assigned to product categories, "
+"journals, and partners govern automatic journal entries triggered by "
+"Sales invoicing, Purchase billing, Inventory valuation, and Expense "
+"reimbursements. Modifying, deprecating, or re-coding active accounts "
+"without consulting an authorized financial adviser can halt transactional"
+" workflows across all modules and distort statutory financial statements."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:11
+#: 527f45c66f954fd2823d403b56d238e1
+msgid ""
+"The Chart of Accounts establishes the complete ledger account hierarchy "
+"under the Dutch Reference Chart of Accounts (*Referentie Grootboekschema "
+"- RGS*)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:13
+#: 5cb206fb4d1949b398a6338c758ccfa7
+msgid "Navigate to: **Accounting > Configuration > Chart of Accounts**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:15
+#: 7775ddf921874b6c9600bc1ba7d0c6f1
+msgid "1.1 Header Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 07059ce20cee423c8ed54fa521a66fd7 1c483b9c70a6471d8abced4b4483354c
+#: 42393f7d61d441dfbe3f2bf6383a682d 64dab0f2ce0d4722b81d75ac20ebacb1
+#: 654f9529d1004961868614f9c3ba5f1b 66a3118ec5bd42df91a4a5e54f602a24
+#: 67a903e849cc4fc680eadc8d34b750dc 6c0a505aa34d4d97a6ebb236f710d0e9
+#: 6dd53c94e7fa4d3a892585953e5adff0 7ff8b4e338c9458bb6974778cd3ebb4e
+#: 81922c64b5a947dea752e00705d7f40c 94131a8a6ea34146b173622f4e79ff38
+#: a6878bcf2a8d49ddab648b4557d3893d a9ab7402d87743709d6f5192bd69e95e
+#: b56e46e4357e475588da50457784afbc e7d870e2a69a4a5cbcc585fd8f6b8c91
+#: fb0a0d212aac48ddb6674c4d3eb62250
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 01ed07e9c27f4af797110b2121b1abd7 02a9c0afc2c0426fb28b316731c6aa7a
+#: 181286da555d43519c3eaa89d5f7abf9 302244cf26eb4f10aa3aacff00a3e5cb
+#: 30aaa28cfd264ce598e8574a0b366e24 381cf0dab9f34011b154844029f5fbe8
+#: 3a534b820da5458caa6f2f23a883c723 5e70581ed8934407a5e28242421df227
+#: 7a24c0c5c2f9439288318bdb33313164 7c672a7177094d319027c8a5c3248dfd
+#: 8ffc33899ed249beb33ecdbfc155b979 99c1908230614dfdb1547921e4b79f9a
+#: 9e0d5553b7024ebda8c7a2887cd44681 a914dd8f15af49bb8edf40d1a6c9cfc9
+#: b98440a682f2422da8507793f4f15554 ba0ad435dbfd4b74a8ed17825a1f1760
+#: cc2a60a7252a4568b6ce14571a3360df
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: be0b300f829a4dea8adf2af58183fb92
+msgid "**Code**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: c9680ded42234a59bdbbf585b3d63534
+msgid ""
+"Unique numerical identifier for the general ledger account *(e.g., "
+"`1002010` for Bank Current Account or `1101010` for Accounts "
+"Receivable)*. Determines sorting order and RGS class grouping."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 712ecacc209740c9b6a377419d4845b0
+msgid "**Account Name**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 22deaa8aa86146a2b8431934fa209a72
+msgid ""
+"The formal accounting title displayed across balance sheets, trial "
+"balances, and journal vouchers *(e.g., `Rekening-courant bank` or "
+"`Handelsdebiteuren nominaal`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:21
+#: cef612a4982046b8b3f4a42b124b7427
+msgid "1.2 Accounting Tab"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 5307eb60e1c54f3b8023493e04ca146d
+msgid "**Asset Profile**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: d1a9294e9eb94388811d0b1fa90ce8dc
+msgid ""
+"Links a fixed asset depreciation model *(e.g., `Inventaris`)* to the "
+"account. When this account is selected on a vendor bill line, CURQ "
+"automatically creates a linked capital asset record."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 9de60d77f31347b8a84ea2192a9583d5 f488bde728d443e3850262be73f6e965
+msgid "**Type**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 10897ea4450f40968d4b63efc71fb32b
+msgid ""
+"The fundamental financial classification governing ledger behavior, "
+"normal balance polarity, and financial statement routing: `Receivable`, "
+"`Payable`, `Bank and Cash`, `Current Assets`, `Non-current Assets`, "
+"`Prepayments`, `Current Liabilities`, `Non-current Liabilities`, "
+"`Equity`, `Current Year Earnings`, `Operating Income`, `Other Income`, "
+"`Expenses`, `Depreciation`, or `Cost of Revenue`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: c6bb1aac6c4b4833bc84ea2d4005fd31
+msgid "**Default Taxes**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 24e05f32cd6941aab64233b4884bc9a0
+msgid ""
+"Standard tax codes automatically inserted into invoice or bill lines when"
+" this ledger account is selected manually *(e.g., `Verkopen - BTW hoog "
+"(21%)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 2d6ec157d8c54c32b6840e3e231b3e5f
+msgid "**Tags**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 759f03f1a1804b2ba4cf9e539c1ca6ba
+msgid ""
+"Reporting labels assigned for statutory tax declarations, cash flow "
+"statements, or specialized financial ratio analysis *(e.g., `Tegoeden op "
+"bankgirorekeningen`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 2bfa59bf581843a68efb3908382f9a1c
+msgid "**Allowed Journals**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 8f284faad55643c8b069e657b1338f5d
+msgid ""
+"Restricts the use of this general ledger account strictly to designated "
+"journals *(e.g., allowing `1002010` only inside the `Bank` journal)*. If "
+"left empty, the account is selectable across all journals."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: e3d9019ad8cb47648b71f0673a52b315
+msgid "**Account Currency**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: b7f11d932f734f3b9b4da9b35de86922
+msgid ""
+"Forces all journal entries on this account to be denominated in a "
+"specific foreign currency *(e.g., `USD`)*. If left empty, the account "
+"accepts transactions in the company base currency (`EUR`)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: ecba3bcbf6994a7f938b279bc44732fe
+msgid "**Deprecated**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 44bce07886a24d26b450246815191b4d
+msgid ""
+"Checkbox that deactivates the account. Prevents any future transactions "
+"from selecting this account while preserving historical audit records and"
+" prior financial reports."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 2fa92487de94493babb39c011e6b8afd
+msgid "**Centralized**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: e7b5fc96b6844d05a02f7f16ab19ae07
+msgid ""
+"When enabled, entries recorded in this account during journal entry "
+"validation are summarized into a single consolidated journal item rather "
+"than multiple detailed lines."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 53e721dccf804d5ba8f1cba9d316863d
+msgid "**Group**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 5af86809abc44042b8af8019b86150c0
+msgid ""
+"Dutch RGS parent hierarchy classification grouping accounts into "
+"standardized categories *(e.g., `1002 Tegoeden op bankgirorekeningen`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: de637f2196ce47bda9a2539d80607e17
+msgid "**Referentiecode**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: ed47067618f04f00a786f79a659d8dff
+msgid ""
+"Technical reference code under the Dutch Reference Chart of Accounts "
+"(*Referentie Grootboekschema - RGS*) linking the account directly to "
+"statutory SBR/XBRL reporting boxes *(e.g., `BLimBanRba`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:37
+#: 0cfb906906104bb8adc328c1f08c4b3b
+msgid "2. Tax Configuration Field Definitions"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:39
+#: 8f2d3a986b9c4d1ba203a5ff1fa9891e
+msgid ""
+"**Warning (Tax Group & Pricing Risk):** Altering tax rates, tax scopes, "
+"or computation rules directly impacts customer pricing in Sales and "
+"eCommerce, vendor bill validation in Purchase, and statutory VAT "
+"declarations (*BTW-aangifte*). Never modify active tax definitions in "
+"production while commercial transactions are being processed; always test"
+" changes in a staging environment."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:41
+#: 7817fb889b424893a324c7782eb0b202
+msgid ""
+"Taxes define the calculation algorithms, VAT rates, and general ledger "
+"distribution rules applied across commercial documents and tax returns "
+"(*BTW-aangifte*)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:43
+#: 1cf55d2ac81642db893e7642d32ffc60
+msgid "Navigate to: **Accounting > Configuration > Taxes**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:45
+#: 51007d172bed4c088e81d128fa61401f
+msgid "2.1 Header Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 89332ce9586c4790a44de5e117b8f2af
+msgid "**Tax Name**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 9c821d8df70147819c3e4aea3a068f30
+msgid ""
+"The operational name displayed to users on invoices, bills, and tax "
+"configuration lists *(e.g., `Verkopen - BTW hoog (21%)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 9bf453b23c3f43c98ff3506a480babae
+msgid "**Tax Computation**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 6a5c9b0f9f7f4abcb11456c19022bde8
+msgid ""
+"The mathematical logic applied to line net amounts: `Percentage` "
+"*(standard percentage rate)*, `Fixed` *(flat monetary levy)*, `Group of "
+"Taxes` *(bundles multiple sub-taxes)*, or `Percentage of Price Tax "
+"Included` *(gross pricing)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: fe9f4393ca1c45abaf80b5af52233aba
+msgid "**Active**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: e235f41edf6c413d95c00b4fea48d969
+msgid ""
+"Toggle switch enabling or archiving the tax rule. Archiving prevents "
+"selection on new lines without altering historical invoices."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: ff4ccfa8956f460db28bd81fa67e71bc
+msgid "**Tax Type**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 617f4a24a1f64f9284d00c005e403013
+msgid ""
+"Restricts the tax rule to a specific commercial workflow: `Sales` "
+"*(customer invoices)*, `Purchases` *(vendor bills)*, or `None` "
+"*(miscellaneous adjustments)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 40e6a1ef58904b91b2d323a56ecbb7ae
+msgid "**Tax Scope**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 2d9e858105564146920aaac724e0febd
+msgid ""
+"Differentiates applicability between physical merchandise (`Goods`) and "
+"professional services (`Services`) for EU tax reporting."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 32e116e5d1194acfa6fc51be5ec2e5f7
+msgid "**Amount**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 66c6219104c54b7882ef5922bec0affa
+msgid ""
+"The numerical rate or monetary amount applied by the computation formula "
+"*(e.g., `21.0000 %` for standard Dutch high VAT)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:55
+#: 3c057cb0fcf5402baedaeef6d422045f
+msgid "2.2 Definition Tab"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:56
+#: b0bcdc992af646208eec7437583d76cf
+msgid ""
+"Configures the general ledger split and tax return box mapping for "
+"invoices and credit notes."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:58
+#: 78cbd2b56954433f8897421efd0ee17d
+msgid "2.2.1 Distribution for Invoices"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 241ca6c551da439d9fec89822b2ca6ec fae9deeada734610893816d10043b74e
+msgid "**% Based On**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 539c09eeb3c84e4a8a5970cca7b4045c
+#, python-format
+msgid ""
+"The computation base for this distribution row: `Base` *(allocates the "
+"untaxed line amount to the revenue/expense account)* or `% of tax` "
+"*(e.g., `100.00 of tax` allocating the tax amount)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: a32f9a6eb2074e2c91245b393f61a651 a7175df96cfa4e1a8214a5d6e1a63bdc
+msgid "**Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: cb7dc9c6817c4dad8e2330b8040ba68d
+msgid ""
+"The destination general ledger account where this distribution line is "
+"posted *(e.g., `1205010.00 Af te dragen BTW hoog tarief` for VAT "
+"payable)*. Left empty for the base row so the revenue/expense account "
+"from the product line is used."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 0550576b94d54b428058b73d375a578d c828fbf7d156421a93fdf432e0b5d1b3
+msgid "**Tax Grids**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 893786dfa6e64a6391fe32b9dce468b3
+msgid ""
+"Statutory Dutch VAT return (*BTW-aangifte*) boxes affected by the "
+"transaction *(e.g., `+1a (omzet)` for high-rate turnover and `+1a (BTW)` "
+"for high-rate VAT payable)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:65
+#: e52cc1ee147841dba2a767139ad8fdb4
+msgid "2.2.2 Distribution for Refunds"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: d5fd9e1e443247b891db36d56f837cbf
+#, python-format
+msgid ""
+"The computation base applied when credit notes or vendor refunds are "
+"posted (`Base` or `% of tax`)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: f8c3479cc8164869b3f68067214df444
+msgid ""
+"The destination general ledger account where the corrective credit note "
+"line is posted *(e.g., `1205010.00 Af te dragen BTW hoog tarief`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: b1a818928c9a4f64a563bd4a427ef5ed
+msgid ""
+"Reversing statutory tax return boxes assigned to credit notes *(e.g., "
+"`-1a (omzet)` and `-1a (BTW)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:72
+#: 7a8bb15efefc49f7ac97239085b3d9f9
+msgid "2.3 Advanced Options Tab"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:73
+#: 201b8e5660ae475ea4458653f8a3d63c
+msgid ""
+"Configures document presentation, grouping, and compound calculation "
+"behavior."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 3d021a9007f14fcebb8a35e48d3ef822
+msgid "**Label on Invoices**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 4c7fbcd01274498d940373bfaf00a61e
+msgid ""
+"Short tax code printed directly on customer-facing invoice PDFs *(e.g., "
+"`21% VAT`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: c7f0d2db5698480fbc8143e4b40016f3
+msgid "**Description**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: f32b17a5e2514ca490e5d8adb667ad12
+msgid "Internal descriptive text explaining the tax rate *(e.g., `21% BTW`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: af1ad7c70d2a44c08e6efdf170aaae90
+msgid "**Tax Group**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 5d021cda8a394311bfce1247be49b586
+msgid ""
+"Aggregation category used to summarize taxes on printed invoices and "
+"financial reports *(e.g., `BTW Hoog`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 0c53af1c9cdf42eda7adf65813224756
+msgid "**Include in Analytic Cost**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: e8f7c792c1a94caf9f780876c01f94b6
+msgid ""
+"When enabled, includes the computed tax amount in analytic cost "
+"distributions."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 639f1ba76ba84612978b7e807a12a37a
+msgid "**Country**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 2b90f171b2bc4a2783ac4df1157a5c28
+msgid ""
+"The sovereign jurisdiction governing the tax rule *(defaults to "
+"`Netherlands`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 103d7381d88e4b9cab490d2acca0ab54 245baf30ee78433bbe5fdb1c54bec736
+msgid "**Legal Notes**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: eb84c1029f5a4580b01b0b586b1c8949
+msgid ""
+"Statutory legal notes, tax treaty clauses, or reverse-charge disclaimers "
+"printed on customer invoices."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: f3bb26614b9146f29fe2936b2ac96191
+msgid "**Included in Price**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 1a6553754d0f49ce9aebbdaa7edb8163
+msgid ""
+"Governs whether catalog unit prices include this tax by default: "
+"`Default`, `Tax Included`, or `Tax Excluded`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: abda26a80350494f89e76649ce91b09d
+msgid "**Affect Base of Subsequent Taxes**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: d998313bf7e0466cb268337b445734ab
+msgid ""
+"When enabled within grouped taxes, adds this tax amount into the taxable "
+"base for subsequent tax layers *(compound tax)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 07f071fe7aea427bacd97947a5415aa0
+msgid "**Base Affected by Previous Taxes**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 27644afdeace423997e5bb79307e61d8
+msgid ""
+"Checkbox indicating that the taxable base for this rate incorporates "
+"taxes computed in earlier stages of a tax group."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:89
+#: 9cd84a0fbb10483097d0160ecb73e937
+msgid "3. Financial Journals Field Definitions"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:91
+#: 4d289182ea1e45ef83563bf470200f51
+msgid ""
+"Journals segregate double-entry transactions into dedicated operational "
+"sub-ledgers with independent chronological numbering sequences."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:93
+#: 4c0fc30830614a758c0374f7b9142175
+msgid "Navigate to: **Accounting > Configuration > Journals**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:95
+#: 898a4a7ed793468598bce186a6226be2
+msgid "3.1 Header Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 26e8bfec57b4459f9df7843c24cb7b52
+msgid "**Journal Name**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 8d95a77af8654973803549a9fa00ea54
+msgid ""
+"Formal ledger name displayed on transaction forms, dashboards, and audit "
+"trails *(e.g., `Bank`, `Customer Invoices`, `Vendor Bills`, or "
+"`Miscellaneous Operations`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: b5203a4aede645c1872a340c486ae7f3
+msgid ""
+"Governs entry constraints, sequence behavior, and UI actions: `Sale` "
+"*(customer billing)*, `Purchase` *(vendor bills)*, `Cash` *(cash "
+"registers)*, `Bank` *(electronic statements)*, or `General` *(manual "
+"adjustments and asset depreciations)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 1c7320ff22b14125b99de383f1ff3861
+msgid "**Operating Unit**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 7055619e5c68440c86176844a13f95f5
+msgid ""
+"Organizational division or operational branch associated with "
+"transactions posted inside this journal."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:102
+#: 6301afc4f07e407f9b341f6e6f9f5f2a
+msgid "3.2 Journal Entries Tab"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:103
+#: 2a878964c38d47c896d564dce40d405f
+msgid ""
+"Configures primary accounting accounts, reconciliation parameters, and "
+"bank feed methods."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:105
+#: e9dd70bda88f423eb2491f8fb3aee697
+msgid "3.2.1 Accounting Information"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: e5dd3c476edd4c999899e07b8b052457
+msgid "**Bank Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 6a76148a78ad447088d05b178bd6e30b
+msgid ""
+"General ledger liquidity account linked to this journal *(e.g., `1002010 "
+"Rekening-courant bank`)*. For `Sale` journals, this field is replaced by "
+"`Default Income Account`; for `Purchase` journals, it is replaced by "
+"`Default Expense Account`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 0ca66cd9f86b439abbef725073fbc510
+msgid "**Reconcile Mode**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 8a37d83776784c33a1a2c6f7ff163725
+msgid ""
+"The operational method used to process bank statement reconciliation "
+"*(e.g., `Edit Move`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 9bff4914b5be4ab78d32da48ccc6d754
+msgid "**Reconcile aggregation**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 952a286449664e85bb94d7f2a9896a1c
+msgid ""
+"Aggregation strategy applied when multiple statement lines match against "
+"journal items."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: bcf1bbea729c48be828cb57481da01dd
+msgid "**Suspense Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 4705821a52ba43bf88f006c06fd4dfda
+msgid ""
+"Interim transit account *(e.g., `1002016 Bank Suspense Account`)* holding"
+" unreconciled electronic bank statement lines until formally matched "
+"against open invoices, bills, or GL accounts."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: bfa0e73bf38546cc86a7b8feb12a5db3
+msgid "**Profit Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 5ff2d36bb52c46a9b031f4b65c665a61
+msgid ""
+"Profit & Loss account absorbing realized positive cash/currency rounding "
+"differences during reconciliation *(e.g., `4210070 "
+"Betalingsverschillen`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 9c226317cdcd4de9927ecf9e33902724
+msgid "**Loss Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 0d1bf56bc06c4dc9871a56cdbd623cf6
+msgid ""
+"Profit & Loss account absorbing realized negative cash/currency rounding "
+"differences during reconciliation *(e.g., `4210070 "
+"Betalingsverschillen`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: c744b3825a1641c7a7ed1e5a8349956e
+msgid "**Dedicated Payment Sequence**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 20fd99ae56824273b2da5af511c5d685
+msgid ""
+"When enabled, generates payments processed through this journal using an "
+"independent sequential numbering rule rather than sharing the general "
+"journal entry sequence."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: e738f6eb97e24463a6d20be0826e50ed
+msgid "**Short Code**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 8dbb80fb4de341b39c33a08ed8c051f4
+msgid ""
+"Compact 3 to 5 character prefix used to construct statutory document "
+"numbers *(e.g., `BNK1` for bank moves, `INV` for customer invoices, "
+"`BILL` for vendor bills)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: d43665e807a642d6885d894887aa69d9
+msgid "**Currency**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: ba57821e56704e4690a6965166549cac
+msgid ""
+"Dedicated currency for foreign bank accounts *(e.g., `USD`)*. If left "
+"blank, the journal operates in company currency (`EUR`)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:118
+#: 2857ec4c6b614be1a7b26fdb9eac4e07
+msgid "3.2.2 Bank Account Number"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: fb97ddb70bd74ebcba9a61b11241398f
+msgid "**Account Number**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: f21c7724838043c297af349f1340c9ae
+msgid ""
+"The company's official International Bank Account Number (IBAN) or bank "
+"account number."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: c7747d2c55774a4297826a282a13d564
+msgid "**Bank Feeds**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 653d6010f8ac44a1b613b1c9b20cdad4
+msgid ""
+"The method used to synchronize bank transactions into CURQ: `Import (OCA)"
+" (TXT/CSV/XSLX, camt.053.001.02, camt.054.001.02)` for manual file "
+"imports, `Undefined Yet` for manual entry, `Mollie Synchronization` for "
+"Mollie gateway integration, or `Online (OCA)` for live automated banking "
+"feeds."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:124
+#: 2e23746a6a48401984d6ae80c7b853ef
+msgid "3.3 Incoming Payments Tab"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:125
+#: 60307a6d14a9475ca9afe7a6dd95d08f
+msgid ""
+"Defines the settlement methods and clearing accounts for customer "
+"payments."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: c57a287832044c8cac3ae1ea5fb4f472 d9eda0bd80194191a9d34991eaef84f3
+msgid "**Payment Method**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 87ef7d29179f4addb4cd8fa65d4b196c
+msgid ""
+"System-supported inbound payment protocol *(e.g., `[manual] Manual "
+"Payment (inbound)`, `[sepa_direct_debit] SEPA Direct Debit for customers "
+"(inbound)`, or `[demo] Demo (inbound)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 4775f2040ba24150b710db9b9517368d 671587b2d65f42beb8358cbbc0e41448
+msgid "**Name**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 2d56c6bb14034e2c9663112154608544
+msgid ""
+"Display title for the payment method displayed to users when registering "
+"payments."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 5bcceedce1ab45e8815c03eb61bd2f53
+msgid "**Outstanding Receipts accounts**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 6ba806186d6c4677a6453e6545073fe3
+msgid ""
+"Interim clearing account *(e.g., `1002017 Outstanding Receipts`)* where "
+"customer payments are staged upon registration until electronic bank "
+"statement reconciliation clears them into the main bank account."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:133
+#: 42a5641d6ed74eafa299d787023f7abd
+msgid "3.4 Outgoing Payments Tab"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:134
+#: 6526d73096c140b9b511e45f4b1d2607
+msgid ""
+"Defines the disbursement methods and clearing accounts for supplier "
+"payments."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: a5ce44432e9244f4af737c585a4dc440
+msgid ""
+"System-supported outbound disbursement protocol *(e.g., `[manual] Manual "
+"Payment (outbound)` or `[sepa_credit_transfer] SEPA Credit Transfer to "
+"suppliers (outbound)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 9902957e733d497a95ad2ac80cc48973
+msgid ""
+"Display title for the payment method displayed when registering vendor "
+"bill payments."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: f453840b540142e389e3bd431ee64c0f
+msgid "**Outstanding Payments accounts**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: b0ea3a7a2c8e4110be4b9bafc68c893e
+msgid ""
+"Interim clearing account where vendor disbursements are staged until "
+"electronic bank statement reconciliation confirms settlement."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:142
+#: 03edd8d0f3eb4f86964f32055a6b2e8c
+msgid "3.5 Advanced Settings Tab"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:143
+#: e7e14723a22947f9af0d3b9d19cdf5e9
+msgid "Configures posting controls, lock dates, and statement import mapping."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:145
+#: f503c5d5b87947d6b7ada5ead52993eb
+msgid "3.5.1 Control-Access"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 3ec4b4547f0a40449c69cdeb03b3cbd1
+msgid "**Allowed accounts**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: a7f4a230575f400f80561274e0fea4a4
+msgid ""
+"Restricts which general ledger accounts can be manually posted into this "
+"journal. If left empty (`Keep empty for no control`), any active account "
+"is selectable."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 0194c9369df04f159571e38e556116a3
+msgid "**Add balance Line ?**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 0bf7aa0478284e42b016aaa8cacf0fec
+msgid ""
+"When enabled, automatically generates an offsetting balance line on "
+"journal entries created within this journal."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 6a5cb43f1e2842aa8e30e3934d86fe09
+msgid "**Lock Date ?**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 0cfaff765deb4f1a95977b7a02973ecf
+msgid ""
+"Journal-specific accounting lock date. Transactions dated on or before "
+"this date cannot be posted or edited in this journal."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: c2d450c4fa1244349737b84bc018eeaa
+msgid "**Lock Date for Non-Advisers ?**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: b7e4668924964078b28ad934d2f3eea5
+msgid ""
+"Journal-specific lock date restricting entry modifications for standard "
+"accounting users, while allowing senior advisers/controllers access."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 87f71518c14b49499b2b0a9e3b6873f8
+msgid "**Auto-Check on Post**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 92380c34f7c64d319cf6565ee7cbbd33
+msgid ""
+"When enabled, automatically marks journal entries as reviewed (`Checked`)"
+" upon posting."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:154
+#: 3fd929ae3b26443eb9ffebfba23f41b1
+msgid "3.5.2 Statement Import Map"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 8b41042a1c094d85a3ae0f1d06ff2868
+msgid "**Default Sheet Mapping**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 75e992e2f71d44f9997d048db7c9e1c3
+msgid ""
+"Preconfigured spreadsheet and column mapping profile used when parsing "
+"imported bank statement files."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:161
+#: f6cd94d9ad0e4ffeaa056be824e8c740
+msgid "4. Fiscal Positions Field Definitions"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:163
+#: 007bcc6d319a44eda0fb812184425f36
+msgid ""
+"Fiscal Positions automatically translate product default taxes and "
+"income/expense accounts based on counterparty geographic jurisdiction and"
+" VAT registration status."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:165
+#: 4402be0d53df4748bc613b997715c064
+msgid "Navigate to: **Accounting > Configuration > Fiscal Positions**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:167
+#: 5c038ae641f14f51b91b1fcdade29586
+msgid "4.1 Header Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 4f64cbbfbf944ed393b9f4a932113601
+msgid "**Fiscal Position**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: cca3570d43374b4f8385bdd2c353eafe
+msgid ""
+"Descriptive title identifying the tax policy *(e.g., `EU landen`, `Niet-"
+"EU landen`, or `National`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: f67f4cc1006d40f4839ed4df84b88738
+msgid "**Detect Automatically ?**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: eacfaf0b1b9841f68af21e19a7d8432e
+msgid ""
+"Enables automatic assignment of this tax profile on customer sales "
+"orders, customer invoices, and vendor bills when partner address criteria"
+" match."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 577d550576a343f8869240d432f74924
+msgid "**VAT required ?**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: ecfb417157e54f7e919c29cb0ca0b307
+msgid ""
+"Requires the partner record to have a verified VAT identification number "
+"before the fiscal position can be applied automatically *(mandatory for "
+"intra-EU B2B reverse charge)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 428f4e91ae3e4b5cae021bb1b27eeea8
+msgid "**Foreign Tax ID ?**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 6e8a5a17d07e4f56be7aad0ee9424566
+msgid ""
+"Directs CURQ to record and display the partner's foreign VAT registration"
+" number on invoices."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 5e468d8d56e54d11a14ec9837ecf73f1
+msgid "**Country Group ?**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 68265778b96f4d79a3d4c378c9215111
+msgid ""
+"Automatically triggers the fiscal position when the delivery or billing "
+"address belongs to an established economic area *(e.g., `European "
+"Union`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 2f4413d1fe094dda98d22c4d42c75424
+msgid "**Country ?**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 22d323ca77084b479dbd7bd28081434e
+msgid ""
+"Restricts automatic trigger strictly to a specific sovereign state "
+"*(e.g., `Germany` or `Belgium`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:177
+#: f3cb9e31d4e44ba29ddb12fc0dd42010
+msgid "4.2 Tax Mapping Tab"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:178
+#: b76e9fc4252449c7b24e31df9acf0367
+msgid "Translates catalog taxes to destination fiscal taxes."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 6ba389cf99364017acf3680df216bfeb
+msgid "**Tax on Product**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: cb711c7076cc4243abc6f9fa1c70bc82
+msgid ""
+"The default baseline tax assigned to products in the catalog *(e.g., "
+"`Verkopen - BTW hoog (21%) (Sales)` or `Inkopen - BTW hoog (21%) "
+"(Purchases)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: c45f83117a134c2c9bd7b76edf834bcd
+msgid "**Tax to Apply**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 9a9b8e0481cf41fdae1b694f545aca0c
+msgid ""
+"The replacement tax substituted by CURQ when this fiscal position is "
+"active *(e.g., mapped to `Verkopen - Export goederen binnen EU (Sales)` "
+"or `Inkopen - Import binnen EU hoog (21%) (Purchases)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:185
+#: c6d2ee92c047412b8e3dba04813d6ae0
+msgid "4.3 Account Mapping Tab"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:186
+#: 1149b57c764c452da959f642c1e56edc
+msgid ""
+"Redirects income and expense accounts to specialized foreign or export "
+"general ledger accounts."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 196106c5c8ff44f7b295b23a74c8c9a2
+msgid "**Account on Product**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: e9b2b288a8f7467184c7355eab6bf41f
+msgid ""
+"The standard general ledger account assigned to product categories "
+"*(e.g., domestic sales `8001010 Netto-omzet uit leveringen geproduceerde "
+"goederen`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: b308b976fa86485e9b9cd324a1ac89f9
+msgid "**Account to Use Instead**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: 6d35bfe5ce6846b9a3a3bf2a497fb323
+msgid ""
+"The destination replacement account where revenue or expenses are "
+"redirected *(e.g., intra-EU export sales `8001020 Netto-omzet EU`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:193
+#: 2a762d83053945b4b1cb012a0b54b397
+msgid "4.4 Common Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md
+#: fdb7b3792e3946de8156b222112a9916
+msgid ""
+"Multi-line text field at the bottom of the form for statutory "
+"disclaimers, VAT directive exemptions, or reverse-charge clauses printed "
+"on customer invoices."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:200
+#: 4e8dd4565e704ef080a016d0877f6512
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:202
+#: edcb8aa7a672456ba1333347bf62713a
+msgid ""
+"[Statutory Tax Statement and ICP Field Definitions](./03-statutory-tax-"
+"statement-and-icp-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:203
+#: b69f7925103b4c37b666c087b8b79d85
+msgid ""
+"[File Statutory VAT Returns and ICP Declaration](../task-guides/08-file-"
+"statutory-vat-returns-and-icp-declaration.md)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:204
+#: 8da2e2b07ec941e38745ef55f741f1eb
+msgid ""
+"[Generate Financial Reports and Trial Balance](../task-guides/07"
+"-generate-financial-reports-and-trial-balance.md)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:205
+#: d34e9f08b0474ee2832e03d6ccfc93cd
+msgid ""
+"[Understanding Double-Entry Bookkeeping and Journals](../core-concepts/01"
+"-understanding-double-entry-bookkeeping-and-journals.md)"
+msgstr ""
+

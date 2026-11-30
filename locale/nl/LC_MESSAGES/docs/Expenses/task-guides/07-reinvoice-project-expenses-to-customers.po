@@ -1,0 +1,575 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:1
+#: b30a18a5e47c4939a1679b63fae5b5d4
+msgid "Reinvoice Project Expenses to Customers"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:3
+#: 6909afbdc0c34a6fbb785fd21931b98d
+msgid ""
+"The Expenses module allows organizations to charge eligible employee "
+"expenditures back to customers. This capability is essential when staff "
+"incur travel, dining, lodging, or operational costs while delivering "
+"customer projects or on-site client services."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:5
+#: 4616d0092f994559a033a18d8e2acc12
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:6
+#: e351912b4b30486facb88ab21450ee49
+msgid "CURQ **Sales** and **Accounting** applications installed and active."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:7
+#: 4656beb572034e8587652cbf7bf8ce66
+msgid ""
+"An active, confirmed customer **Sales Order** *(e.g., `S00051 - Acme "
+"Technologies`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:8
+#: c7dbf9f4434742b0bdc7ffacdbe18fae
+msgid "User access rights: **Expenses / User** and **Sales / User**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:12
+#: b75e755602bf461fbf0cc9a51f0759ce
+msgid "1. Configure and Log Client Billable Expenses"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:14
+#: ba83805d8e474318abb433f064620e85
+msgid "1.1 Configure Expense Categories for Reinvoicing"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:16
+#: a117bce543954fe5ae0976d58f9e995f
+msgid ""
+"Before an expense can be charged to a client, its underlying category "
+"must have reinvoicing activated:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:18
+#: aef020d7cae64b5bb8f29a0efd3fa533
+msgid "Navigate to **Expenses → Configuration → Expense Categories**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:19
+#: 9f5a08744ec146caad2e6eb032b8eaa4
+msgid ""
+"Open the desired expense category *(e.g., `Repair`, `Meals`, or `Travel &"
+" Accommodation`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:20
+#: 7f622d39bb50458ca698036ec4d7f540
+msgid "Locate the **INVOICING** section."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:21
+#: 83210d207a884adcb5f9a71b9e6620eb
+msgid "Set the **Re-Invoice Costs** policy:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:22
+#: 42ad3ede7108437ea20034c1e27d7a22
+msgid ""
+"**No**: The expenditure remains an internal operating cost and cannot be "
+"reinvoiced."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:23
+#: 938357adcfcc4f7c9a9b45de59171ecc
+msgid ""
+"**At cost**: Expenses are reinvoiced to the customer at the exact "
+"purchase cost recorded on the expense."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:24
+#: de77bd86cdb040998fc802bf45113669
+msgid ""
+"**Sales price**: Expenses are reinvoiced at a pre-configured commercial "
+"catalog price. When selected, input the unit rate in the **Sales Price** "
+"field *(e.g., `1.00`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:26
+#: 207c2fe7d45646f086f54716b2e3abad
+msgid ""
+"![CURQ Expense Category form view showing Sales price reinvoicing policy,"
+" dynamic Sales Price field 1.00, and Sales Taxes](../media/009.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:26
+#: 18663a1e29cf414e9d7d91e90303eed7
+msgid ""
+"CURQ Expense Category form view showing Sales price reinvoicing policy, "
+"dynamic Sales Price field 1.00, and Sales Taxes"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:28
+#: 17372e11da9944a1a9b40b630067babd
+msgid ""
+"Configure applicable **Purchase Taxes** and **Sales Taxes** for proper "
+"tax accounting on both vendor purchases and customer invoices."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:29
+#: 675bc337beb041398e6345ab5579a355
+msgid "Click the cloud icon or navigate away to save the category."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:31
+#: d4e46dd01708451a9911eee4130aed76
+msgid ""
+"For complete field definitions of reinvoicing policies, pricing formulas,"
+" and tax mappings, see [**Financial and Tax Mapping Fields"
+"**](../settings-and-fields/01-expense-category-and-configuration-field-"
+"definitions.md#22-financial-and-tax-mapping-fields) and [**Reinvoicing & "
+"Commercial Recovery Fields**](../settings-and-fields/01-expense-category-"
+"and-configuration-field-definitions.md#23-reinvoicing--commercial-"
+"recovery-fields)."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:35
+#: 0ada2c3fc13744b6bb9efbe598c8bf75
+msgid "1.2 Create an Expense Linked to a Customer Sales Order"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:37
+#: d536520270544fab8ae65aa13e63e95c
+msgid "Open **Expenses → My Expenses → My Expenses** and click **New**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:38
+#: a102ad98ead642acb168962609545dc0
+msgid ""
+"In the **Category** field, select the configured expense category *(e.g.,"
+" `[Hc] Repair`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:39
+#: 1a4c4847acc94b43b2e2c28576eeb108
+msgid ""
+"Enter the **Description** *(e.g., `Gas`)*, **Unit Price** *(e.g., `€ "
+"1.00`)*, and **Quantity** *(e.g., `1.00 Units`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:40
+#: 5128938824a64486a02335acdeba97d5
+msgid ""
+"Specify the **Employee** *(e.g., `George Watson`)* and payment party "
+"*(e.g., `Paid By: Employee (to reimburse)`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:41
+#: 0262cb171b2c4791a720f4f62e8d8a2b
+msgid ""
+"In the **Customer to Reinvoice** field, select the confirmed customer "
+"**Sales Order** *(e.g., `S00051 - Acme Technologies`)*:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:43
+#: 749c63be0b1448cf94d0f555bd5ba40e
+msgid ""
+"![CURQ Expense form view for Gas showing Customer to Reinvoice field set "
+"to S00051 - Acme Technologies](../media/035.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:43
+#: 53195ecb26fb4a539894100ce83a6fc6
+msgid ""
+"CURQ Expense form view for Gas showing Customer to Reinvoice field set to"
+" S00051 - Acme Technologies"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:45
+#: bf3583c9473149ed96995bd59916ac08
+msgid ""
+"If required, assign an **Analytic Distribution** to allocate the expense "
+"to specific project tags or department cost centers."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:46
+#: aa2b5e081a47424d8c97cc2a2bb139df
+msgid ""
+"Click **Attach Receipt** in the upper toolbar to attach supporting "
+"supplier invoices or payment slips."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:47
+#: 72a00596519e4377b93b5a263da4613e
+msgid ""
+"Click **Create Report** in the upper action bar to group the line into a "
+"formal expense report."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:49
+#: 4dcae2740ade436799f4755da7f5e0b1
+msgid ""
+"For field specifications and action button behavior on the individual "
+"expense form, see [**Individual Expense Form Fields Data Dictionary"
+"**](../settings-and-fields/02-expense-record-and-report-field-"
+"definitions.md#2-individual-expense-form-fields-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:53
+#: 8044dcbd00764e8bbea63ced834774d6
+msgid "1.3 Submit and Approve the Expense Report"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:55
+#: 0d500c36b65344de8b3891e059ba7bdb
+msgid ""
+"When creating a report from an individual expense, CURQ generates an "
+"**Expense Report** summary *(e.g., `Gas`)* in the **To Submit** stage."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:56
+#: 56351246a6eb410eaac42f6f8f58c3d8
+msgid "Review the linked line items under the **Expense** tab:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:57
+#: ab17f595870349c8906352b2406cc520
+msgid "**Expense Date**: Date incurred *(e.g., `11/10/2026`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:58
+#: 959ba0bd64874a73b3fbbeac420cd49e
+msgid "**Category**: Configured category *(e.g., `[Hc] Repair`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:59
+#: 66316469d41243268514b0361096d756
+msgid "**Description**: Detailed note *(e.g., `Gas`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:60
+#: 1fbf174f9fe046279cf3c0765583e258
+msgid ""
+"**Customer to Reinvoice**: Linked sales order *(e.g., `S00051 - Acme "
+"Technologies`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:61
+#: e81155aed487437eb4d36c330b2b75d4
+msgid ""
+"**Subtotal**: Purchase subtotal before and after taxes *(e.g., Untaxed "
+"Amount `€ 0.92`, Taxes `€ 0.08`, Total `€ 1.00`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:62
+#: f09ea1de7c6744f1ba5cfbb46e158ff8
+msgid ""
+"Note the upper stat bar: CURQ displays **Expenses 1** and **Sales Orders "
+"1** smart buttons, confirming direct traceability to the customer sales "
+"order."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:63
+#: a86663d25dd1451ba5fd1550d38cbbd7
+msgid "In the upper action bar, click **Submit to Manager**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:65
+#: 34afdf0b1a364660b3629b482a7059ac
+msgid ""
+"![CURQ Expense Report form view for Gas in To Submit stage highlighting "
+"the Submit to Manager action button and Sales Orders smart "
+"button](../media/036.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:65
+#: eefd8251dc2642b998afcbed1b135e2e
+msgid ""
+"CURQ Expense Report form view for Gas in To Submit stage highlighting the"
+" Submit to Manager action button and Sales Orders smart button"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:67
+#: 7bff179ac1a343abb22c8ff46471186d
+msgid ""
+"The assigned manager *(e.g., `Siddharth Sathyan`)* reviews the report, "
+"verifies customer contractual authorization, and clicks **Approve**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:68
+#: dc0fd992fc874b5293c800dc0370cd39
+msgid "Once approved, the report transitions to the **Approved** status:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:70
+#: c37f32e24d334b9ea192d9b1d949088b
+msgid ""
+"![CURQ Expense Report form in Approved stage showing the Sales Orders "
+"smart button, Analytic Distribution, and Post Journal Entries "
+"action](../media/037.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:70
+#: a176097303a64f8b88255b0ab9f4f1e2
+msgid ""
+"CURQ Expense Report form in Approved stage showing the Sales Orders smart"
+" button, Analytic Distribution, and Post Journal Entries action"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:72
+#: efdefd86a2fb47b8ab85cd04efafb8ab
+msgid "**Verify Approved Report State**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:73
+#: c7c5d3fbe42f4a07a81ad06931527f71
+msgid "The status bar advances to **Approved**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:74
+#: e2f11422c32140328fe4bead3ce68a6a
+msgid ""
+"The **Analytic Distribution** column automatically inherits the project "
+"tag *(e.g., `S00051 - Acme Technologies`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:75
+#: ff94e6a0ca224c96b8c806c9690f1a34
+msgid ""
+"The action bar unlocks the **Post Journal Entries** button for the "
+"finance team."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:77
+#: e86d9bc915294f279529b47d45814453
+msgid ""
+"For details on report header fields, journal assignment rules, and report"
+" sheet statuses, see [**Expense Report (Sheet) Fields Data Dictionary"
+"**](../settings-and-fields/02-expense-record-and-report-field-"
+"definitions.md#3-expense-report-sheet-fields-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:81
+#: a3a52a952ba444e99165a8be74451064
+msgid "2. Post Expenses and Invoice the Customer"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:83
+#: 86924a4fe4364d45b17eaee149f901b2
+msgid "2.1 Post Expenses and Update Sales Order Lines"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:85
+#: 03b3d55cd0e24807b0c1c40257ec8dc6
+msgid "Open the approved expense report."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:86
+#: dda02d16591445789459dbb42f50e586
+msgid "In the upper action bar, click **Post Journal Entries**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:87
+#: ed501c18ce1f4be0a14f594499147a8d
+msgid ""
+"CURQ generates and commits the corresponding vendor bill or journal entry"
+" in the specified journal *(e.g., `Vendor Bills`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:88
+#: 9c4ef4e90f5f43e5b9fc7372494af8f5
+msgid ""
+"The system automatically updates the customer sales order *(e.g., `S00051"
+" - Acme Technologies`)* with a new billable expense line under the "
+"**Order Lines** tab."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:89
+#: 4e576c0753334badb59e1cf162a6f0c6
+msgid ""
+"The expense items become immediately available on the customer sales "
+"order for final invoicing."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:93
+#: 5e87043693ba46c3905f30e7eb82ec44
+msgid "2.2 Create and Validate Customer Invoices"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:95
+#: 7f106b3bee134047872c7c0b4020db68
+msgid ""
+"In the posted expense report, click the **Sales Orders** smart button "
+"*(or navigate directly to **Sales → Orders → Orders** and open `S00051 - "
+"Acme Technologies`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:96
+#: c196ad3add9c478e80ee3b8f8380f7df
+msgid ""
+"Under the **Order Lines** tab, verify the injected expense line *(e.g., "
+"`[Hc] Repair - Gas`)* and confirmed delivered quantity."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:97
+#: 19df9018a8424613b3b9ec1656da8e11
+msgid "In the upper action bar, click **Create Invoice**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:98
+#: 49a11de1d1274e5c8f1ca7eb074b3b3c
+msgid "Select the desired invoice type:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:99
+#: 2a792fcba0d6491a99a436fb3ddcd38e
+msgid "**Regular Invoice**"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:100
+#: 40940ed2ffe14261a030016eb417c83b
+msgid "**Down Payment (Percentage)**"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:101
+#: 4d90088ac3094e74b3f71fa208ab5326
+msgid "**Down Payment (Fixed Amount)**"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:102
+#: f7170004f84e41dc839b9b0a42972b5d
+msgid "Click **Create Draft Invoice**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:103
+#: ad75b37f366e49269a7f2814ead060a7
+msgid ""
+"Review draft descriptions, unit prices, and applicable customer sales "
+"taxes."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:104
+#: 8b879459da194e4ea1ea4a278bfca73d
+msgid "Click **Confirm** to post the invoice to Accounts Receivable."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:105
+#: b7e1f89e4a3f427dafcf3ab1b7b1aaea
+msgid ""
+"Click **Send** to review the email message and deliver the official PDF "
+"invoice to the client."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:109
+#: a2e2ea4c80724a919951c2d4110ae7b9
+msgid "2.3 Verify and Reconcile Customer Payments"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:111
+#: d51f94e0455649aabbdcfb4a0b224868
+msgid ""
+"Once the client receives the invoice, payment can be completed through "
+"corporate settlement channels:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:113
+#: d4cbff17f1174967995822be0f96a0eb
+msgid ""
+"For online customer payments, enable the **Invoice Online Payment** "
+"feature in **Accounting** and verify active payment provider methods."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:114
+#: 045a82611e974a5f86c75835f25f40fb
+msgid "After the customer remits payment:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:115
+#: 4e46ffed059a49e5818e983850857740
+msgid "Open the customer invoice."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:116
+#: ff18a678978e452b9133e6cc3bd1e274
+msgid "Verify the **In Payment** status badge."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:117
+#: 628f4b69e82b457ab252dc11f16fe849
+msgid "Click the **Payments** smart button in the upper stat bar."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:118
+#: 677d7a7ec04e4bf5abfd27e00e8c4e4e
+msgid ""
+"Open the payment record and click **Validate** to confirm receipt of "
+"funds."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:119
+#: 0e6cc203305148698bf3da79ad9ad80f
+msgid "The invoice status permanently updates to **Paid**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:123
+#: 073bd79831704d0da90b05bd3dc6da48
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:125
+#: 23544d645e084b0ab92b58ef3e17ece3
+msgid ""
+"[Understanding Expense Reinvoicing and Analytic Costing](../core-"
+"concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:126
+#: a64ad7ef515d4c3db7f393a1cd83a343
+msgid ""
+"[Create and Manage Expense Categories](./01-create-and-manage-expense-"
+"categories.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:127
+#: 4f66a25c70614c60a10df49ef66bfa61
+msgid ""
+"[Post Expenses to Accounting Journals](./05-post-expenses-to-accounting-"
+"journals.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:128
+#: 69d2646494bf44129fc7ac3dc1425dd9
+msgid ""
+"[Log Expenses and Attach Receipts](./02-log-expenses-and-attach-"
+"receipts.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:129
+#: b81c3937dd7a40f4bfffa5a509e545e7
+msgid ""
+"[Expense Category and Configuration Field Definitions](../settings-and-"
+"fields/01-expense-category-and-configuration-field-definitions.md)"
+msgstr ""
+

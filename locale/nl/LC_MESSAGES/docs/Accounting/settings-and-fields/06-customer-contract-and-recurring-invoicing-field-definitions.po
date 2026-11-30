@@ -1,0 +1,1311 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:1
+#: 26c2b18b9bed4c5bb8bb83c88649e5f3
+msgid "Contract and Recurring Invoicing Field Definitions (Customer and Supplier)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:3
+#: 15b45482d7fd4a6bb10fa8e15ab73a97
+msgid ""
+"This reference document provides comprehensive field definitions, data "
+"requirements, recurrence options, and operational rules for all fields "
+"and controls across both Customer Contracts and Supplier Contracts in "
+"CURQ."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:7
+#: 155786a91f4049db9b79be5c1c1a5dc8
+msgid "1. Contract Header Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:9
+#: 7bbd6f0f77e24a4ba8739b7d387bd786
+msgid ""
+"The header block captures core contract identification, counterparty "
+"details, responsible staff, commercial terms, and master start and end "
+"dates."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:11
+#: bbc9144e7f494b1fa00b0274a4d7494a
+msgid "1.1 General Information"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 13be37932e794c70aab33e4a193ff342 2601a95dbb7f45b98e5f73bb2af043c3
+#: 2670b7df17a844b8b59d424c8ed09ea4 2ffa9f40c20544758da37f2a3d7b52d2
+#: 4e65d66c39014bcd877c43fd4b827aeb 561b0d0b429b4a1e8e2a5be951e1e1d1
+#: 63da43b4270947d491db4d6245800bf7 6cb0f6bb803a4665b7d0af0280536d0f
+#: 806fa39406e64c9c80de54c73db6a15e 9f27f9305e6043479b8515a1ee25c642
+#: bf89310cd1a74c09a913caf106653734 cb2707addda04e08a87d9cf0258bf1f9
+#: d20bfbf0d21c4e7e9b183bc530677f56 d44f6d4e717e49ae92f07890983d7669
+#: f2107bddbaac41158ab7195c164a9736 f212e182e70b44dca183593593671872
+#: f8b36e394bc24cf585e255bd934e47a1
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 00f7859b4f4c4544a75919a47f361ee7 1141bfc81b8e4e40bc8ca690fd83cefc
+#: 45a1e063a7b14ad5a5abc0f7ce666b80 4781b20e30ac418c99fee3c6b554e0a1
+#: 55447f2bbe824666bd740392e00280b2 5c6d92160dd242689436a47333192906
+#: 61ee04a31ad44654b24212a681ab73e5 76453dde3db24ba8b677fa531a810694
+#: 8b30c35025724b5e84d02b5deee13578 8fb2dc5e12b5453bb8d6bf1ebf655420
+#: 90a018b6e24f45a1afc39e07b358a2ea 90df94c463f44f3b835ba3e6be69aa1e
+#: bfa0259fc510475b9c4d2dec54e3a26b c00735b2602942f3ade65a70fe324e05
+#: c34697cfb3e3479880f890aa9de865d4 cf60a5e8738b4bfab7b0cc8456822ea3
+#: e28e4594deed468598105205d0d1998c
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 7c04e3459e6c4a6685f4a06b6ae0e663
+msgid "**Contract Name**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 21b0cfeb9c9e4e73adb722cd7f64bce1
+msgid ""
+"Descriptive title identifying the agreement *(e.g., `Cloud Hosting & "
+"Maintenance` or `Datacenter Colocation Lease 2026`)*. Displayed on "
+"contract overviews and counterparty documents."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 9d7d5c6cb2434b3c879c47abd9a5d3ea
+msgid "**Customer / Supplier**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 255913ee2f4a482480e2af1d9b3db890
+msgid ""
+"Partner entity legally and financially bound to the contract. On sales "
+"contracts, this is the debtor customer; on purchase contracts, this is "
+"the creditor supplier."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: a2af2c3b867345199e7f64511461641b
+msgid "**Payment Mode**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 286095eb7d1d4d69b02989e20d151704
+msgid ""
+"Payment collection or settlement method *(e.g., `Direct debit` for "
+"customer collections or `SEPA Credit Transfer` for vendor "
+"disbursements)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 2b85c93d08f04663825b9a4f7541558f
+msgid "**Responsible**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 42f17feff7324fa3aebdd7fdf3e62189
+msgid ""
+"Internal commercial representative, buyer, or accountant overseeing the "
+"contract account."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 8abf6bfba3374099a3b84ce9a95a8a0f
+msgid "**Recurrence at line level?**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 93a9147aef8f4b8caec1cff64f1e1932
+msgid ""
+"Checkbox toggle. When unchecked, all contract lines share the global "
+"schedule defined under the **Invoicing** tab. When checked, each contract"
+" line can define its own recurrence cadence."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 112e6edee0ab48d8b85bac8821a27b7c 5b4aa2de8b074caa94f6cd479b006fc9
+#: 6f87ffeac0e04a808b7cda30d53d0c7f 8be3d21b2f13438689fcead9d1853a4f
+#: d6ee17b32f80416aada6e25008c07810
+msgid "**Date Start**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 66e622647e134febb92127bac9b58a4a
+msgid ""
+"Official commencement date of the subscription agreement *(defaults to "
+"current date, e.g., `10/30/2026`)*. Invoicing periods calculate from this"
+" date."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:21
+#: d4d1a3dbc1904e4fa497e465eda7c487
+msgid "1.2 Commercial and Scheduling Settings"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 07c13d365e6145e9aea0f133645d7b2a
+msgid "**Contract Template**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 77eada3a5fb245af9352e4bfa776df24
+msgid ""
+"Standardized configuration blueprint that automatically populates default"
+" journals, line items, and invoicing intervals *(e.g., `Standard SaaS "
+"Monthly`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 1eb75aa9433c4258aa2747e9d0d6356d
+msgid "**Pricelist**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 546d45779cca47f096b4ee00c482e937
+msgid ""
+"Commercial pricing catalog applied to determine unit prices and currency "
+"rates for billed items *(e.g., `Default (EUR)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: bacf144851464b95a2c0ab964097f18d
+msgid "**Tags**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 5f42cf64e54f411bab26bcf4f4370fa4
+msgid ""
+"Categorization labels used for filtering, commercial grouping, and "
+"managerial reporting."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 020cbf1482b9483eb58fcbec8b726edd 0af16544aa854407aa620d3de57e3957
+#: 380212d4f001468cadad5c011d10cfaa 416c0543560e4d73a1a5da1e7ecb8de9
+#: 5832fbe5ff88442698473302feee3eea 5e3d9f598a2c45479f866bdd6d409f6b
+msgid "**Date End**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 8c9ed62032144cb1997273ab1dc972a3
+msgid ""
+"Optional final termination date for the contract. When reached, automated"
+" recurring invoicing permanently ceases."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 5e53eb9c1405486381d1747518c30d9b 83189990012543d4baad535944ed9927
+#: 8a64e11218b84562bc473a17e016d01f b2b42e4032404b7bba6d46f15b6648d8
+#: e76d358f92fb4b2884181670f131a31b
+msgid "**Date of Next Invoice**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: bf6b767243b24dbaa07fe241b13362a0
+msgid ""
+"Calendar date on which the upcoming recurring invoice or vendor bill will"
+" be generated *(e.g., `10/30/2026`)*. Calculated automatically by CURQ "
+"and advanced after each billing run."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:32
+#: 85ec287b630f4cf4b8a2547a49ec30fc
+msgid "2. Recurring Invoices Tab Columns"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:34
+#: e4fb5f2989834ecba6a538cad9cc3c6c
+msgid ""
+"The **Recurring Invoices** tab lists the individual merchandise, "
+"services, software licenses, or retainers billed under the contract."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 376bcbd751d74421a46944c968172199 7758d4b009b844b7aa0264e769a1a194
+#: ce4de08c60e5456489d9b929796ce053 d871d3a6d6ef48dd948b6d5d602afd04
+#: f7cbb714394e4732b0abceb05ce8da0e
+msgid "**Product**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 254f1948288049728455704e74a32552
+msgid "The specific inventory item or service billed on each recurrence cycle."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 67ece9c1a60d41baae26f7d74a462a75 8409ddc79a794f57bc1f23dfa3313f4e
+#: e93366a06eed4359b50dbd5e609f80dc f4f23b51c5134e3b803fc6aed7a56d51
+msgid "**Description**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 53b6c12ae2d142d38b7af9792c1291bb
+msgid ""
+"Text printed on the generated invoice line. Supports dynamic billing date"
+" markers."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 31bde7845a344f8d837cac3656e2f547 3f98926a508644da99571e0aa4238811
+#: 59cabd6d42ec40ffb2f176aae1b3835a 789708d013714852850de6d01ca8c9bf
+#: 96b4c47bd39a49e79e5a232baddf6366
+msgid "**Analytic Distribution**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: fc72ca811b2c49509f35e53abc1e7a7e
+msgid ""
+"Cost center allocations dividing subscription revenues across analytical "
+"projects, departments, or contracts *(labeled `Analytic Dist...` in the "
+"UI)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 5225a24ee9694f29a141351a45d74760 6dc3812252f848a7ac643d2521eb5035
+#: a493a95f7ded4f849e74f9024eee7dc2 ae6b9d4a127e4794add218c9f8c56aa5
+#: cf2d8cd383744366930bac3b6d6992a9
+msgid "**Quantity**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: f342c902362e44848c545856376eb0d8
+msgid "Number of units, hours, or subscription seats billed per period."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 0eed414d02fa4ade8eb90883f3654497 c419ecb6bde240378ad7992a3d6d023b
+#: eca0fee098b14ddc97cc8524922dd162
+msgid "**Unit of Measure**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: e8b10cf999c5445581334773b0fe9d5e
+msgid ""
+"Delivery or accounting unit of measurement *(e.g., `Units`, `Hours`, "
+"`Months`)* *(labeled `Unit of Mea...` in the UI)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 783151ccde8843eba1269cb73f96a207 90ffa04bd883488a889868275c308217
+#: b4c8c16f3a2346b2b078344f2bdb031e
+msgid "**Auto-price?**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: c2e197eda3294d63acb80f2b921f835a
+msgid ""
+"Checkbox enabling automatic price synchronization with the assigned "
+"pricelist."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 7d1988c8a63e47d6b455076ba123fe45 a7336c550f5b40c8a19b70960b0f8857
+#: b2d5c154f8b14aafa8eec1822c1aa469 c9eecf282ab94e6a96d6054ffe27d1a9
+#: d4aeb37b8fb34e14b820bb6c2eb0269e
+msgid "**Unit Price**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 9f5adcc1ec724bd49628ea180fd2dd1c
+msgid "Contractual price per unit charged before line-item discounts."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 5361a2df5a2742faa31f8fde9b5db857 7717e57d8f4547b3b1d68fd081e7f4e6
+#: 8fbbf19d80d7400b9f9eb3b2875e22f7 9f8cfb415dcc4796ab81b696b3270b92
+#: bbb31005424540db83a10140ad90b8d6
+msgid "**Discount (%)**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 1f0d9418040b478984473e1fe6fa2718
+msgid "Percentage discount applied to the gross unit price."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 25ab94623a3148f6a069a077d02ced81 a812e1c9e613487f835cd2b43e1eb4eb
+#: e9b22c31c55a4ab4aeab43c5d1513bf4
+msgid "**Sub Total**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: b8612704c2cd4f38a91a647937cf46d7
+msgid ""
+"Computed net line amount for the periodic invoice after quantity and "
+"discount calculations."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 38457adf2cee407985779521522107fc
+msgid ""
+"Specific date on which recurring billing stops for this individual line "
+"item."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 2b3559a36c2f4a83a073daadd4491f5d 457fef81c7ef401a9facc606d7ef1a2c
+#: 85cfa036da094caaa945c6b3f88593df 872d9d08ed334a39910b4b1da7dbbf16
+#: d77683541241417b880c6ecdf16c7809
+msgid "**Last Date Invoiced**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 9a02e3fc079a4e4f83fe4a02297b8328
+msgid ""
+"System timestamp recording the last time this specific line was converted"
+" into a customer invoice *(labeled `Last Date...` in the UI)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:50
+#: bb3b3fa33f0d42fb9efb9ee15a1ae146
+msgid "2.1 Tab Actions and Notes"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 8b9a33cd12d54c7bb8e026647a5a7090 ff31a5b9bccd48208c60e1021574fa85
+msgid "**Add a line**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: c36c88619a2f481298bc3934ecf5495d
+msgid "Appends a new subscription product or service line to the contract."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: ee1f12791f814c31b6c522766d6f3b75
+msgid "**Add a section**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 41f1c3adfb6e40f9a8cdfc99a1163362
+msgid ""
+"Inserts a visual header separator to organize related products into "
+"distinct groups."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 19c7676be4234c81a5dc1d1ae8913db8
+msgid "**Add a note**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 0eb04bf1cc0b449a9f0120c0f5f3b09b
+msgid ""
+"Inserts an explanatory text line that appears on contract printouts and "
+"invoices."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: ac544f754124414c9c8067ddd14bd360
+msgid "**Internal Notes Field**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: ff4c5ed468774d8fa9d922961266f328
+msgid ""
+"Free-text area *(labeled `Put some note here...`)* for entering customer-"
+"facing instructions, payment stipulations, or internal administrative "
+"notes."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:60
+#: 8c314e9101e3474593c2d2b4aa70e424
+msgid "3. Invoicing Tab Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:62
+#: 2366dfc45de0487e98961ae268da3549
+msgid ""
+"The **Invoicing** tab configures the billing mechanics, financial sub-"
+"ledgers, tax mapping rules, and document generation types."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:64
+#: e4a552dee102489b8fff429ffbec5cbd
+msgid "3.1 Invoicing Schedule Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 1c392d4187a940808ff508b7f8b7c09a 2756178a920342089f94231bd20b0ec7
+#: f121a1de678e49fe98dc721670c814b0
+msgid "**Invoicing type**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 12f5534a00c14616b569742e036951b3
+msgid ""
+"Determines when invoices generate relative to the subscription service "
+"period: `Pre-paid` *(invoices at the beginning of the service window)* or"
+" `Post-paid` *(invoices in arrears at the end of the service window)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 09cf26cde43844da8399520aa729e7c9 119e286652bb40b083e6c66738e9ca12
+#: 4acdedb42174407f893828312643fd2d 68eafebd2b984f5baa6069755593aff7
+#: a60b393f24ae43ffa7527c72f93cc44a
+msgid "**Invoice Every**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 4d9cb16a4666426093d847d18791d087
+msgid ""
+"Numeric frequency value combined with the interval unit dictating "
+"recurrence frequency *(e.g., `1 Month(s)`, `3 Month(s)`, `1 Year(s)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 5a8c0d79833f469a89710b7b3853751e
+msgid "**Interval Unit**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 397fbbd651704ef99aade136b94ac955
+msgid ""
+"Recurrence time scale: `Days`, `Weeks`, `Months`, `Last Day of Month`, or"
+" `Years`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:71
+#: 62b15df814e149b8bd69d0973f1ba1cd
+msgid "3.2 Accounting and Partner Rules"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 5afc4d51ff124dca9745b6776f0ebe8b
+msgid "**Invoicing contact**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 66210ccbf94f4347b08e7a133688e9d0
+msgid ""
+"Designated individual or department at the customer or supplier "
+"organization receiving billing notices *(e.g., `Acme Technologies`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 255152a631374fd29eead96f41a9d247
+msgid "**Fiscal Position**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: a4abc6883bf7456a93357f7d63f32faa
+msgid ""
+"Tax mapping rule adapting domestic taxes to cross-border, intra-community"
+" EU, or tax-exempt transactions *(e.g., `Niet-EU landen` or `EU B2B "
+"Reverse Charge`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 3edb234c5cd445ae893374e939510707
+msgid "**Journal**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 6fd75f0dbd4c4e14a71165a031a47ddc
+msgid ""
+"The financial sub-ledger where recurring entries post *(defaults to "
+"`Customer Invoices` on customer contracts and `Vendor Bills` on supplier "
+"contracts)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 5aa2580e1f0e4823be1e02244c303615
+msgid "**Payment Terms**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: e836f12e063c4668a1b703b1114e2e2c
+msgid ""
+"Credit and settlement schedule applied to generated documents *(e.g., `45"
+" Days` or `30 Days`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:79
+#: 1f485378fdee47318c37da3874a87ddd
+msgid "3.3 Recurring Type"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 75a5fe7b7f794340a8f5ae347189a3c8
+msgid "**Generation Type**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 4cba56d8c2d64815b46577bffd71f668
+msgid ""
+"Document output produced by the recurring engine: `Invoice` *(generates "
+"customer billing documents or vendor bills according to contract type)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:86
+#: a17c55bb5bc94a6fabd06b8d6ac05a7c
+msgid "4. Modifications Tab Columns"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:88
+#: fc6dbd1f34e746c28247c0136e4c5a61
+msgid ""
+"The **Modifications** tab maintains an immutable audit trail of contract "
+"amendments, rate adjustments, scope changes, and legal revisions."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: ecf053cd273e4d42a2680ec07ccd690d
+msgid "**Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 8a7c2be2724344dd99fc0b81baa16eb4
+msgid ""
+"Calendar date on which the contract modification or amendment was "
+"executed."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 3b4db8b39b074334bc496142084bedc5
+msgid ""
+"Detailed summary of the contractual revision *(e.g., `Scope upgrade to 25"
+" user licenses`, `Annual rate adjustment per CPI`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 8add932975ba43f886b2a295b4af73e6
+msgid "**Sent**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 994a414542d74151b3205aecdd788479
+msgid ""
+"Audit checkbox recording whether the formal amendment notice was "
+"dispatched to the customer or supplier."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 1a2650c616da4b3bba106171b3fca32d
+msgid "Adds a new modification entry to the contract history log."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:99
+#: af956cbfd13447a091202bcddd9fa168
+msgid "5. Other Information Tab Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:101
+#: 9887355fc1984543bd71b08b6b67d7d7
+msgid ""
+"The **Other Information** tab captures administrative references, "
+"reporting groups, transaction currencies, and reference guides for "
+"dynamic text markers."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:103
+#: 3bb28e252b564d2fa3e5c34021687eb5
+msgid "5.1 Contract Identification and Grouping"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 705e271cee2440319ae7e51e02ac8c85
+msgid "**Reference**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: c0571498cc5a471ea6741c27812a13df
+msgid ""
+"External customer purchase order (PO) number, supplier agreement code, "
+"tender identifier, or internal tracking code."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: da55f295a750460a9cc0de5ff00280d1
+msgid "**Group**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: a43226b219a44bbaa9eab0314d77667e
+msgid ""
+"Commercial or operational classification grouping related contracts for "
+"reporting."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 3a034a9dcc11405ab4ec2e247efab8dc
+msgid "**Currency**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: f2a1c0bc794e4bddb0d28d2fa11c16d4
+msgid ""
+"Currency in which the contract lines and generated invoices calculate "
+"*(e.g., `EUR`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:110
+#: 35bf0f0619834a8fb191c28b6946b874
+msgid "5.2 Dynamic Description Markers"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:111
+#: ab334c27efaa496699d017d33ff6ef69
+msgid ""
+"Text placeholders entered in line descriptions that CURQ replaces with "
+"computed billing period dates:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 9f4338f61d4740eeb9a17500cdce2f29
+msgid "**`#START#`**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: ef4e013c48784e208651e47fdaa17d65
+msgid ""
+"The calendar start date of the invoiced subscription period *(e.g., "
+"`01/01/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 124f70233ddf4ca9bfef793ec9938d60
+msgid "**`#END#`**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: c788459dedda418c83a69c3888659efc
+msgid ""
+"The calendar end date of the invoiced subscription period *(e.g., "
+"`31/01/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 16ac32fdfb6b418cb15b0e790543b65b
+msgid "**`#INVOICEMONTHNAME#`**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: b1c45313288747ffa59d9183276d6644
+msgid ""
+"The text month name of the invoiced subscription period *(e.g., "
+"`January`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:121
+#: 71ebf7fcf12f4897bf122d46003d623b
+msgid "6. Header Action Controls and Stat Buttons"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: d6ed5ecb7be542719b8f4ce2fa7349c3
+msgid "**Send by Email**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: a9b1f1438d3343539e2733e4bf5f59c0
+msgid ""
+"Opens the email composer with the contract terms and summary attached to "
+"transmit to the customer or supplier."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: e1908dd8941741169a63d6025848c5ac
+msgid "**Create invoices**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 5c10f616c8bb40ed8a0459ccf4d31af4
+msgid ""
+"Immediately triggers invoice or vendor bill creation for the current "
+"billing cycle and advances **Date of Next Invoice**."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 7450d60dcabe4909b620ed88fc4376ea
+msgid "**Preview**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 31ba11c407344b21896b77c84f72d6e8
+msgid ""
+"Opens the Counterparty Portal view displaying how the subscription "
+"agreement appears to the customer online."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 5ce5787f2a264ce488b886c242cbf20b
+msgid "**Invoices**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 057ce460b3c842e78d3259e9bf8e2425
+msgid ""
+"Stat button displaying the count of customer invoices or vendor bills "
+"generated from this contract *(e.g., `Invoices 1`)* and opening the "
+"filtered document list view."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:132
+#: 759b0f9cab8a42b7b245a6ced07893c9
+msgid "7. Supplier Contract Specific Variations and Operational Rules"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:134
+#: 92dbc4c832ad42fcad68627419f86c2f
+msgid ""
+"While Customer Contracts and Supplier Contracts share the underlying "
+"contract framework, key operational variations apply when managing "
+"recurring vendor agreements:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: edb0295ca6224e25b2250f7e3093e049
+msgid "**Counterparty Header**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: ecfa3966aa054f67ae81d0b2049427d9
+msgid ""
+"On Customer Contracts, labeled **Customer** (debtor partner). On Supplier"
+" Contracts, labeled **Supplier** (creditor vendor with validated banking "
+"details)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: dc1fd3ea4ec848a1adcecdaa7b143ff5
+msgid "**Default Journal**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 0305dfaa1c6440838c8a70f1af057fdf
+msgid ""
+"Customer contracts default to `Customer Invoices` (sales sub-ledger); "
+"supplier contracts default to `Vendor Bills` (purchase sub-ledger)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: c0432214712344048bf4e099a777d90e
+msgid "**Output Document**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 9124f1c0a68e4062931bb72845e17292
+msgid ""
+"Customer contracts generate draft Customer Invoices (`INV/...`) debiting "
+"accounts receivable and crediting revenue; supplier contracts generate "
+"draft Vendor Bills (`BILL/...`) debiting operating expenses and crediting"
+" accounts payable."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: dd2bdf9b05c0461c8fb8fcb6f630fa15
+msgid "**Batch Invoicing Menu**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 64ab5701ea8c488189f71b23a7c86880
+msgid ""
+"Customer contracts are processed in bulk via **Accounting > Customers > "
+"Manually Invoice Sale Contracts**; supplier contracts are processed via "
+"**Accounting > Vendors > Manually Invoice Purchase Contracts**."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 476bbd7a6aff47be8765060fc4a9d858
+msgid "**Settlement Flow**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 80b0c053679449d6b6e841be48fb8c83
+msgid ""
+"Customer contracts settle via customer payments, bank reconciliation, or "
+"SEPA Direct Debit collections; supplier contracts settle via vendor "
+"payments or electronic SEPA Credit Transfer payment batches."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:144
+#: 35fd635a75a4472f92c39442c0d46f60
+msgid "7.1 Batch Contract Invoicing Wizard Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:146
+#: 8d165bbf4962477caafa6ed3778c2f80
+msgid ""
+"Used when generating customer invoices or vendor bills in bulk via "
+"**Accounting > Customers > Manually Invoice Sale Contracts** or "
+"**Accounting > Vendors > Manually Invoice Purchase Contracts**:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 3b72b2f3ca0b4ba7812ccc691f689b4a
+msgid "**Invoice Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: b5de1e8d62614229b05567be5450319e
+msgid ""
+"Cutoff calendar date. CURQ evaluates all active contracts whose `Date of "
+"Next Invoice` falls on or before this date and compiles their recurring "
+"draft documents."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 1f24b998ac794c0db24058e34f2a911b
+msgid "**Cancel**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: b800980d252342ed8d4c23c11e3a98ce
+msgid "Closes the batch invoicing dialog without generating recurring invoices."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:155
+#: 2ed61c13b41642d6bed875906d9390dc
+msgid "8. Customer Contract Lines Reporting Columns"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:157
+#: 3030e7708ba34f35b7d616d7d0535834
+msgid ""
+"Accessed via **Accounting > Reporting > Contracts > Customer Contract "
+"lines** to audit recurring customer line items across all contracts:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 2278f425689a47288261e7b7f3c65416 9e0502e9b8a14fee98270289c68b7a22
+msgid "**Contract**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 267b1fa34f42424ea46fb1d355bd3ea3
+msgid ""
+"Parent subscription agreement and descriptive title *(e.g., `Cloud "
+"Hosting & Maintenance - Acme Technologies`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 8fc7c99f152b43c6b399fbb82df1e113 9e564a1ab4ee4c15b14fb201f5adcdc8
+msgid "**Partner**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 8ff78a504e534b55b1310221224118e1
+msgid "Billed customer debtor account *(e.g., `Acme Technologies`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 978a8833a8f940058e68bea0209833f8
+msgid ""
+"Recurring service, license, or maintenance item *(e.g., `Cloud Hosting "
+"Standard`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 18bfcc45157040ee97b10d8053a69a4c
+msgid "Cost center allocations and project tracking parameters."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 7f74a8678c6741e88b3304950fe566d5
+msgid "Recurring volume delivered and invoiced per cycle *(e.g., `1.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 84eca55412c24f1dabcfdcc9c6bcf45f f21e31770f2043b388707059de004b65
+msgid "Commercial measurement unit *(e.g., `Units`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 571ec7cb204b4309b3ebd2c8ab4c261d
+msgid "Contracted unit rate billed before tax *(e.g., `99.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 13770b95489e40dd85b67b8ce78274cb
+msgid "Percentage reduction deducted from line gross rate *(e.g., `0.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 2ed4791f4d3745c1b08753dd580ab27f
+msgid "Net cycle line turnover recognized before VAT *(e.g., `99.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 24fcc0b30814441d9781714b8605c0fd
+msgid ""
+"Commencement calendar date of the subscription line *(e.g., "
+"`10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 02e0a07eff6e4a1a9be221232dad81f2
+msgid "Expiration or termination calendar date of the subscription line."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 5e63149959654e179c877d3fff685908 718578b034974389abb68361e9f1d5d7
+msgid "Recurrence frequency numeric value *(e.g., `1`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 9a1b5e746efd4c099c2a6409711ddc3d d2fc7f5c1b2b4077816dca53b68b01ea
+msgid "**Recurrence**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 11f8144703cf4b6d95adcb2576e6cb0a d413c5b883334460a13afa68965186c8
+msgid "Recurrence frequency interval *(e.g., `Month(s)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 738a7e2f764b44a59a85c7fdccbac7e6
+msgid ""
+"Scheduled calendar date of the next automated billing run *(e.g., "
+"`11/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 486d8fa33d30437a99e46c88dcca60c8
+msgid ""
+"Ending calendar date of the most recently invoiced billing period *(e.g.,"
+" `11/29/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:179
+#: b33904605801404dbfa1fb8fc595140b
+msgid "9. Customer Contract Line Recurrence Parameters"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:181
+#: 0850443453414697847a3abace693a3a
+msgid "Detail form view opened when selecting an individual contract line:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 222bd29fb1c64314ae33efeea14f2d1d
+msgid "The recurring product or service item billed to the client."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 9b77bd3676a64280a921c32f807dd2d4
+msgid ""
+"Checkbox dynamically re-evaluating price from client pricelist on each "
+"generation run."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 7fd871f02037443598e71ee6af12dff2
+msgid ""
+"Fixed agreed unit price applied when Auto-price is disabled *(e.g., "
+"`0.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 8ecc928147a044568db32703f1777d2c
+msgid "Analytic accounts and percentage splits applied to line journal items."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 6bc496ea920641ba94f3c14a42011175
+msgid "Unit volume billed per recurrence cycle *(e.g., `1.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: f2038c930a57455aa89953ef4e2d2a3c
+msgid "Commercial concession percentage deducted from invoice unit price."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: e09635e01c7646f49b6ee2a1a74e39be
+msgid ""
+"Custom narrative or dynamic placeholder description printed on invoice "
+"lines."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: f2105992b5fd48f4a0fc7a877eaafa3a f5d0b220b3d3406a8149ac507eb6bc33
+msgid "Numerical recurrence multiplier *(e.g., `1`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 0108a6890bb74f698ce04a07f14e83c8 977403efc3214cb9bf68c39dd4c00271
+msgid "**Recurrence (Interval Unit)**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 321e60f8bb4344d2b5f5049e9ef8d2b9 f04c819394ed4f3da399cef5e8909a3f
+msgid "Recurrence time unit *(e.g., `Month(s)`, `Day(s)`, `Week(s)`, `Year(s)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 3221180b10ba4b0d926dc95d17b4823d c031a38fe04f4931aeeda6a251388585
+msgid ""
+"Timing rule: `Pre-paid` *(billed in advance)* or `Post-paid` *(billed in "
+"arrears)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 20116383bc054d7ba0a5cd3336abb224
+msgid "Commencement date of line billing eligibility *(e.g., `10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 52b5d97743d848d1bbd97b9daba726ec
+msgid "Final date of line billing eligibility."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 90daca54e55c469bb6a60e957130f4f4 996ead95b4c54d7d89c8b2e936e98983
+msgid "**Next Period Start**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 0d5c268f7fc6443286d0ed80ad4b30d7
+msgid ""
+"Beginning calendar date of the upcoming invoice cycle *(e.g., "
+"`10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: de5ea7987cf14bf48e13e666f76894fa e42831f5b1634c0fa61dc1b3e462492f
+msgid "**Next Period End**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 037413fe30eb4ce8afcf3535c6b68563
+msgid "Ending calendar date of the upcoming invoice cycle *(e.g., `11/29/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: c660f0be99a1492a9384baf16d6fc11d
+msgid "Calendar date through which services were previously invoiced."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 95d4dcbe0c904c5c951dccffe497e828
+msgid "Scheduled execution date for next customer invoice generation."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:204
+#: eab60dfe5a244b5fa31b3a145003fc1b
+msgid "10. Supplier Contract Lines Reporting Columns"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:206
+#: 127d3bab11234795be6329c0c3d35e07
+msgid ""
+"Accessed via **Accounting > Reporting > Contracts > Supplier Contract "
+"lines** to audit recurring vendor expense commitments across all purchase"
+" contracts:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 1d5be50937914c3bbc49498130c6ce49
+msgid ""
+"Parent supplier agreement and descriptive title *(e.g., `Hardware "
+"Equipment Lease 2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 1631941ef0214fb78fd1164b6fd6a16e
+msgid "Creditor supplier vendor account *(e.g., `Acme Technologies`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: a460820799af4636aafceac23d37e504
+msgid ""
+"Leased equipment, recurring subscription, or maintenance service *(e.g., "
+"`Fair Phone 5 (Orange)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 0bda7f43965641e58d6533ceff2a6e61
+msgid "Cost center allocations and project expense tagging."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 05b5aec1512e45cf84ddf4974a099f13
+msgid "Recurring procurement volume delivered per cycle *(e.g., `10.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: efef32392df046a3bf8a9ce103374c6f
+msgid "Contracted procurement unit rate *(e.g., `99.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: d7138501901d48efbe1823b1364035a0
+msgid ""
+"Supplier concession percentage applied to line gross rate *(e.g., "
+"`0.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: bd174b1b6ffb4ccebf8f0ca634e60571
+msgid "Net recurring procurement liability per cycle *(e.g., `990.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: c842a88dc2e94511ac11e3c3ed550954
+msgid ""
+"Commencement calendar date of the supplier contract line *(e.g., "
+"`10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 2dd231f94236488b86bf31b75a86f311
+msgid "Expiration or termination calendar date of the lease or subscription."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 88ded619a67a47ac8c7b63f671b63c92
+msgid ""
+"Scheduled calendar date for next automated vendor bill generation *(e.g.,"
+" `11/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 3fbea1db6c3645edb806e1263be73be9
+msgid ""
+"Ending calendar date of the most recently processed billing period "
+"*(e.g., `11/29/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:228
+#: f041867b14e44879aabb630d242e6439
+msgid "11. Supplier Contract Line Recurrence Parameters"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:230
+#: 78a5bfa1e1674d9489272742011faca6
+msgid ""
+"Detail form view opened when inspecting an individual supplier contract "
+"line:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: d8e1b69b1f8b41448d0f018bdf785d48
+msgid "The leased equipment or recurring service item billed by the supplier."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 30e5770e453a4625946c196e2a0f0016
+msgid ""
+"Checkbox dynamically re-evaluating price from supplier catalog rules on "
+"generation."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 6c509bd485df4d8ebdddcd8e1d66cada
+msgid ""
+"Fixed agreed procurement rate applied when Auto-price is disabled *(e.g.,"
+" `0.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: bbefdbfef3a948a8b6d0d5e7d94771f3
+msgid "Cost center allocations and department cost tagging."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 8f84dc6bfb524dba992d563a107ce452
+msgid "Procurement volume billed per cycle *(e.g., `1.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 1eaca005f33048fc9a970e2a0a2cfdc9
+msgid "Supplier concession percentage deducted from bill unit price."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 92fc88f8fce64128b3fa6562dbb328a5
+msgid ""
+"Custom narrative or dynamic placeholder description printed on vendor "
+"bill lines."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 2718c28fc9254af58c78078d49d313bf
+msgid ""
+"Commencement date of lease or service billing eligibility *(e.g., "
+"`10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 9c1e418fcd0b455f8ed8c5440c8a920a
+msgid "Final termination date of supplier recurring line."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 18b69d8eeee144c7b5a40c20b4764fb0
+msgid ""
+"Beginning calendar date of the upcoming billing window *(e.g., "
+"`10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: eaa6537450864da991bc31e5b1e43a82
+msgid ""
+"Ending calendar date of the upcoming billing window *(e.g., "
+"`11/29/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 89641ba2357543958cb84d8153a35114
+msgid "Calendar date through which vendor bills were previously booked."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md
+#: 05ecba9ea8064d29888ea7f4eb1f3dc9
+msgid "Scheduled execution date for next vendor bill draft generation."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:253
+#: a121eefc285c45f8aa3b0982c738fe23
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:255
+#: b46a9951442f41019f8be360509dbce6
+msgid ""
+"[Manage Customer Contracts and Recurring Invoicing](../task-guides/11"
+"-manage-customer-contracts-and-recurring-invoicing.md)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:256
+#: 37c2272a72614cc988f1b7e2ac9df49d
+msgid ""
+"[Manage Supplier Contracts and Recurring Purchase Invoicing](../task-"
+"guides/15-manage-supplier-contracts-and-purchase-invoicing.md)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:257
+#: e2348089309d402188b16840efcdc5ab
+msgid ""
+"[Customer Invoice and Vendor Bill Field Definitions](./01-customer-"
+"invoice-and-vendor-bill-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:258
+#: a64b37189d054b4b9253d19f4a0b4f6c
+msgid ""
+"[Create and Validate Customer Invoices](../task-guides/01-create-and-"
+"validate-customer-invoices.md)"
+msgstr ""
+

@@ -1,0 +1,502 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:1
+#: 48294dd1040f4e178cea9314d7008a4e
+msgid "Understanding Channels, Collaboration, and WebRTC Architecture"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:3
+#: 8ca4e5ac887e4cd19c2285c776b83697
+msgid ""
+"This document explains the information topology of team channels, the "
+"dynamics of cross-departmental alignment, and the architectural "
+"principles behind browser-native WebRTC media streaming in CURQ Discuss."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:7
+#: 76855df32b894be3a36693276260cbf8
+msgid "1. Organizational Channel Topology and Information Flow"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:9
+#: b3d1f6273b754a59b3fe6f25168ffee2
+msgid ""
+"Effective enterprise communication requires balancing open transparency "
+"with confidential security. CURQ structures group communications into "
+"distinct architectural spaces to support varying levels of organizational"
+" scope."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:11
+#: b0701af5f91f4d94b82f73d994c0279a
+msgid "2. Public Channels: Cross-Functional Transparency"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:12
+#: 16b07398c8664249b1f86339fcf6e863
+msgid ""
+"Public channels provide transparent, self-subscribing information hubs "
+"accessible to every authenticated employee in the company."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:13
+#: a0478bef9e7548848c5e4d725f04e2b5
+msgid ""
+"**Knowledge Democratization**: Important updates, product announcements, "
+"and company milestones are shared in spaces where any team member can "
+"discover and learn from ongoing discussions."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:14
+#: 738bcdc0c6f04900bd700759bb3aea9c
+msgid ""
+"**Reduction of Information Silos**: Cross-functional topics (such as "
+"`#product-updates` or `#general-discussion`) break down traditional "
+"departmental walls, allowing marketing, sales, and engineering to "
+"maintain mutual awareness without scheduled status meetings."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:16
+#: afe9fa23777c47289e4c5ef6da61eafe
+msgid "3. Private Channels: Governance and Sensitive Scopes"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:17
+#: 4c6e7239c6204062a94f3138be749332
+msgid ""
+"Private channels restrict visibility strictly to explicitly invited "
+"participants."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:18
+#: 267c80e7ffbb416eac9ee607620072fc
+msgid ""
+"**Security Isolation**: Channels reserved for executive leadership, "
+"financial audits, human resources evaluations, or proprietary research "
+"remain invisible in general directory searches."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:19
+#: e9f8023aea374b948000eb5856e0a437
+msgid ""
+"**Role-Based Membership**: Administrators can map private channels to "
+"specific security groups (e.g., automatically enrolling all users with "
+"the `Accounting / Accountant` credential into `#finance-restricted`), "
+"ensuring that staffing changes automatically update channel rosters "
+"without manual maintenance."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:21
+#: b6ef3fe2d27c4aababa3dd79a8de6e3e
+msgid "4. Ephemeral Ad-Hoc Chats: Eliminating Channel Sprawl"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:22
+#: a99d02c051734f1aa2fd6b8256f6edd8
+msgid ""
+"Traditional chat platforms suffer from \"channel sprawl\"—hundreds of "
+"dead, abandoned rooms created for short-lived conversations. CURQ "
+"addresses this by distinguishing permanent channels from multi-user "
+"direct chats. Team members can spin up transient group chats for 2-3 "
+"coworkers to resolve a temporary inquiry, preserving permanent channel "
+"directories for authentic long-term topics."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:26
+#: 03db3d8eba934715b4175899bd7ff801
+msgid "5. Cross-Departmental Collaboration and Operational Velocity"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:28
+#: 6f6bca997dee4a4fbe9defc57ed2e082
+msgid ""
+"Operational friction in enterprise workflows rarely occurs *within* "
+"departments; it occurs at the *handoff points between* departments. "
+"Consider an urgent commercial event: a key enterprise customer confirms a"
+" substantial sales order that requires expedited same-day dispatch, "
+"custom packaging, and special payment terms:"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:48
+#: 3907f74818b64ec4ac7d3b36dee80c08
+msgid "6. Breaking the Inter-Departmental Delay Loop"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:49
+#: ae3ab4dc24684d32b86dc3cc9667b297
+msgid ""
+"In fragmented operations, coordinating this urgent request requires a "
+"chain of phone calls, disjointed emails, and unsynchronized spreadsheets:"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:50
+#: 2f70ce64cce748568265f8f522e8cc64
+msgid ""
+"The salesperson emails the warehouse manager. The email sits unread in an"
+" overloaded inbox."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:51
+#: b2a2353a31794f9898303df788cce575
+msgid ""
+"The warehouse manager calls the packing lead, who cannot confirm stock "
+"without looking up the order number in a separate system."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:52
+#: 09292fe88e5745b89661c881510f8354
+msgid ""
+"When minor product scuffs or packing variances are identified, work halts"
+" completely while teams wait for a scheduled meeting or email reply."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:54
+#: e2ae0760c98d4d59b48e4909cae19a4c
+msgid "7. Frictionless Resolution via CURQ's Unified Stack"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:55
+#: cd9015da31c34603ac8158c02c1452b6
+msgid ""
+"In CURQ, the entire coordination process takes place within minutes "
+"through interconnected communication mechanisms:"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:56
+#: 3387171fde684cd8823312fa4e00d768
+msgid ""
+"**Context-Rich Tagging**: The salesperson logs an internal note on the "
+"Sales Order tagging the warehouse lead. The lead receives an instant "
+"alert that links directly to the specific picking list."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:57
+#: bce88ed3ec014ec981e3e8e5a6e27c98
+msgid ""
+"**Channel Broadcast**: The warehouse lead alerts dispatch drivers in the "
+"`#operations` channel, where coworkers acknowledge readiness using "
+"instant emoji reactions."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:58
+#: 7cc28fbda66340c2b0c55627f85334f4
+msgid ""
+"**Ad-Hoc Video Verification**: When packaging conditions require rapid "
+"visual confirmation, an instant 2-minute video conference launched via "
+"the **Start a meeting** tool allows the salesperson to inspect the item "
+"via webcam and grant immediate approval."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:59
+#: a2b08c30d6464f80860a1d6968fbbd21
+msgid ""
+"**Standardized Customer Updates**: The commercial representative utilizes"
+" pre-approved canned responses to send professional tracking links to the"
+" client within seconds of courier handoff."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:61
+#: 0ec2288c60a84ff3bdadda7ce5368145
+msgid ""
+"Every decision, approval, and visual confirmation remains permanently "
+"attached to the underlying sales transaction, ensuring comprehensive "
+"accountability with zero administrative delay."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:65
+#: 3e679849285146199a78f8e7bbb65719
+msgid "8. Synchronous vs. Asynchronous Communication Matrix"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:67
+#: b888783f342b4f40b440c95698a4b892
+msgid ""
+"Choosing the right communication medium determines whether an "
+"organization maintains high productivity or suffers from continuous "
+"interruption:"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:30
+#: 8278d56c6b1b4191991ba74b4a6c4bf2
+msgid "Mode"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:30
+#: 669c06d1fa55455f8e98bd6c66d28084
+msgid "Communication Channel"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:30
+#: 26a784b2a849452ea3567138a94d1c81
+msgid "Characteristics & Latency"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:30
+#: aa28269e10234e60941390420dfa9c36
+msgid "Best Operational Use Case"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:30
+#: bd4c84650b6f4a5a9f9c3d7a0b82ee39
+msgid "**Asynchronous Record-Bound**"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:30
+#: 089ec19f719e4c4d9dc26b7c8585d3a1
+msgid "Document Chatter (`Log note`, `Send message`)"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:30
+#: 835a536134ca4005a2079b61df58f521
+msgid "Low interruption; permanent transactional audit trail; searchable context."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:30
+#: ad0e0d0c109e478cbe0f12511ac5f467
+msgid ""
+"Approvals, quote reviews, customer correspondence, specifications, "
+"warehouse notes."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:30
+#: 8c294b17a50b4bc8bdf0da146e36601d
+msgid "**Asynchronous Group Discussion**"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:30
+#: e79b712dc8cc4ca0b9120e985811e9b2
+msgid "Topic Channels (`#operations`, `#sales`)"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:30
+#: cd2f0858c2fb44ff8f220b49353e771f
+msgid "Medium interruption; visible to whole team; searchable history."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:30
+#: aaa11e0448324c8181be215c440c4811
+msgid ""
+"General announcements, department updates, non-urgent inquiries, policy "
+"discussions."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:30
+#: 8776684ef0ff498c9c13d7d9e8f9832f
+msgid "**Semi-Synchronous Peer Chat**"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:30
+#: bfa14fa1431d474990b5a69268fd5568
+msgid "Direct Messages & Group Chats"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:30
+#: 192fde7c38ad4140b47399f8f73961a6
+msgid "Targeted interruption; real-time conversational exchange."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:30
+#: 49b8e966b3574e4fbf6ea4d5672b5458
+msgid ""
+"Time-sensitive peer questions, quick clarifications, confidential one-on-"
+"one checks."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:30
+#: 21dfb42119cc447d9341f0273ef8f498
+msgid "**High-Bandwidth Synchronous**"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:30
+#: 346cceae1b4e40ef937cad5856b2f673
+msgid "WebRTC Video Calls & Screen Sharing"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:30
+#: ad9580369fff4c789141b5eade71b668
+msgid ""
+"Immediate interruption; complete visual and verbal bandwidth; temporary "
+"session."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:30
+#: cae7026bdf9d4d05ae379484d2ba9aab
+msgid ""
+"Complex debugging, design reviews, urgent visual inspections, high-stakes"
+" negotiations."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:78
+#: 1c27edaf54f7459aac2923d5974c1141
+msgid "9. Native WebRTC Architecture and Media Streaming"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:80
+#: e067600fb2b04c459524e5ec2671d147
+msgid ""
+"CURQ incorporates modern WebRTC (Web Real-Time Communication) protocols "
+"directly into the browser client, eliminating the requirement for third-"
+"party meeting licenses, desktop client installations, or proprietary "
+"conferencing servers:"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:93
+#: 837e2868c5d94a51afe8d4f914cd0201
+msgid "10. Browser-Native Execution Without Third-Party Plugins"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:94
+#: a5448170d3f447c7bc2c2a793e72098f
+msgid ""
+"Traditional enterprise conferencing tools require users to install heavy "
+"desktop agents or browser extensions that consume memory and present "
+"enterprise IT compliance risks."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:95
+#: c0d3f1061f9448ef8a16ad42017ec9d5
+msgid ""
+"CURQ uses the native WebRTC engine integrated directly into modern web "
+"browsers."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:96
+#: 72ed889f5cc34684a9048d3a2b1f2932
+msgid ""
+"Calling is instantaneous: clicking the meeting button immediately "
+"initiates secure media streaming without software launch delays or "
+"operating system permission conflicts."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:98
+#: 7bf2d3e50b284facad6200fcc0ab13ce
+msgid "11. Peer-to-Peer and Mesh Media Streaming"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:99
+#: cb9c024941b44982ae8f3b3a03787392
+msgid ""
+"For one-on-one and small group calls, CURQ establishes direct peer "
+"connections using standard ICE (Interactive Connectivity Establishment) "
+"frameworks:"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:100
+#: 5cd6e87386974f3a8486080cc8527397
+msgid ""
+"**Direct Audio/Video Transport**: Media streams flow directly between "
+"participating user browsers over secure SRTP (Secure Real-time Transport "
+"Protocol)."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:101
+#: e3af873a92fc45b988ce11237d438b3f
+msgid ""
+"**Minimal Latency**: By bypassing intermediary media encoding servers, "
+"audio delay and packet latency are minimized."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:102
+#: f286eac0e2174ce8948d286026f20762
+msgid ""
+"**Corporate Privacy**: Call content is encrypted end-to-end between "
+"participants via DTLS-SRTP, ensuring corporate discussions cannot be "
+"intercepted on transit networks."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:104
+#: dd0b458852624d5f86d6859674c5d825
+msgid "12. Client-Side Canvas Video Processing"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:105
+#: 51650f73b2724627a7f9a776e7eb4bbb
+msgid ""
+"Features such as real-time background blur are executed entirely on the "
+"local user's graphics hardware through HTML5 Canvas and WebGL shaders:"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:106
+#: 2e8c9dd088a3403495c5c0620d3ceac0
+msgid ""
+"The user's device segments the video silhouette locally before video "
+"frames are packetized and transmitted."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:107
+#: e694ea4f7d62463781101db60f6cc890
+msgid ""
+"Raw unblurred camera frames never leave the user's computer, guaranteeing"
+" privacy in personal home offices or sensitive physical environments."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:109
+#: 2a91af54c5aa487dbd2ec3c71eec772b
+msgid "13. Diagnostic Telemetry and Connection Transparency"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:110
+#: 9997a66cd66b40f3a0663dbe320a1d46
+msgid ""
+"WebRTC operates across unpredictable corporate local networks, firewalls,"
+" and VPN connections. To assist network administrators in diagnosing "
+"connectivity issues, CURQ exposes complete raw session telemetry through "
+"structured RTC logs. IT personnel can analyze ICE candidate states, "
+"round-trip times, and jitter buffer metrics without deploying intrusive "
+"network sniffing utilities."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:114
+#: ebee3b98533e4b7086cd7cb7727f9fd4
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:115
+#: 12c6f3c5e80d41c9b9d3aa1297f5fd20
+msgid ""
+"[Understanding Unified Business Communication and Chatter "
+"Architecture](01-understanding-unified-business-communication-and-"
+"chatter-architecture.md)"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:116
+#: 0ef123bbc8ce47e0b227087ae1966db8
+msgid ""
+"[Start and Manage Voice and Video Calls](../task-guides/04-start-and-"
+"manage-voice-and-video-calls.md)"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:117
+#: 847323f4324543fab30d5c945feecf82
+msgid ""
+"[Configure Voice and Video Hardware and Backgrounds](../task-guides/08"
+"-configure-voice-and-video-hardware-and-backgrounds.md)"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:118
+#: 2acc720a835840508be7a0efa60a5e6e
+msgid ""
+"[Voice, Video, and Canned Responses Specifications](../settings-and-"
+"fields/03-voice-video-and-canned-responses-specifications.md)"
+msgstr ""
+

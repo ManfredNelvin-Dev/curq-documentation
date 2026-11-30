@@ -1,0 +1,1071 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:1
+#: 84f9ee98b7504d77ae2b820b3df678fd
+msgid "Manage Supplier Contracts and Recurring Purchase Invoicing"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:3
+#: 74d976be3ce64c8e8de8c9c6d1b893dc
+msgid ""
+"Recurring supplier contracts automate the receipt and booking of "
+"recurring vendor expenses, such as commercial leases, software "
+"subscriptions, maintenance service contracts, and periodic utility "
+"charges. In CURQ, the Supplier Contracts module links vendor agreements "
+"directly to automated accounting entries, issuing draft vendor bills on "
+"fixed recurring cycles without manual re-entry."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:6
+#: fd3e0cce406e4a37acee5f9f6204c9a0
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:7
+#: 1553929f1bdb4062b21e0cbd17fe78f4
+msgid ""
+"Ensure the vendor partner record is configured with designated payment "
+"terms, billing addresses, and supplier bank account details under "
+"**Accounting > Vendors > Vendors**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:8
+#: 90b82aee349c49bf9dffc09f11544bde
+msgid ""
+"If settling recurring vendor commitments electronically through SEPA "
+"credit transfers, verify that the vendor IBAN and BIC are validated."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:9
+#: f03572522267476985d32c4a60c570a8
+msgid ""
+"Configure expense products or recurring service items under **Purchase > "
+"Products** (or **Sales > Products**) with the appropriate expense "
+"accounts and input VAT rates."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:10
+#: 85286c2d03bf4c159ecef5e5532d8fa8
+msgid ""
+"Verify user permissions in CURQ with Accountant or Financial Adviser "
+"access rights."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:14
+#: b5299f2031c0448ca5bbf8b90f9fb1be
+msgid "1. Supplier Contract and Invoicing Lifecycle"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:16
+#: b6bfb170087c4c33a8e8deee786a26d1
+msgid "1.1 Create a Supplier Contract"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:18
+#: 19e2834aa0244137a0fd0d3a3c5b381f
+msgid ""
+"A supplier contract establishes the legal, commercial, and operational "
+"framework for recurring vendor commitments."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:20
+#: afbb9c46be304c94bb098bdc20981a67
+msgid "Navigate to **Accounting > Vendors > Supplier Contracts**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:22
+#: 20c5b8b8ee1b4f8b877a8d1c7a98da37
+msgid "![Supplier Contracts overview list view](../media/160.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:22
+#: 818d4c85492443bea27b1decfda65c4a
+msgid "Supplier Contracts overview list view"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:24
+#: 920d4b86eace4e78825ff8e2858efbff
+msgid "Click **+ New** in the top action bar to open the contract creation form:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:26
+#: cb6633e673694f4591080bc92f4207cb
+msgid ""
+"![Supplier Contract creation form showing header fields and Recurring "
+"Invoices tab](../media/161.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:26
+#: 71bfb80c871f48e4a73e0371101e9335
+msgid ""
+"Supplier Contract creation form showing header fields and Recurring "
+"Invoices tab"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:28
+#: d62fc55afd42467e8e54e3673877d68a
+msgid "Complete the contract header details:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:29
+#: 13b441a16e254cbcb59825d5973f18ef
+msgid ""
+"**Contract Name**: Enter a descriptive identification label *(e.g., "
+"`Datacenter Colocation Lease 2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:30
+#: 1ac2ae2fe9c442d2ad263052ffdb8891
+msgid ""
+"**Supplier**: Select the creditor vendor entity *(e.g., `Equinix "
+"Netherlands B.V.`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:31
+#: 0dae2bba0218437aba8a98198523e162
+msgid ""
+"**Payment Mode**: Choose the payment vehicle or settlement method *(e.g.,"
+" `Manual bank transfer` or `SEPA Credit Transfer`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:32
+#: 7584430c007f4acabf497b9e484d1b6e
+msgid ""
+"**Responsible**: Select the internal manager or procurement officer "
+"overseeing the contract *(defaults to the current user)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:33
+#: 3771f9b951e04a65ad8a1ce459edbb03
+msgid ""
+"**Recurrence at line level?**: Leave unchecked if all recurring contract "
+"items share the exact same billing cycle. Enable this checkbox if "
+"distinct line items require separate recurring intervals."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:34
+#: f6e41816cf1d408ca7a63658e909ce12
+msgid ""
+"**Date Start**: Select the effective commencement date of the vendor "
+"contract *(defaults to the current date, e.g., `10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:35
+#: 74bbb55a48cd4aa28b83d20d696bb702
+msgid ""
+"**Contract Template**: *(Optional)* Select a predefined purchase contract"
+" template to pre-fill billing rules, line items, and accounts."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:36
+#: 186ee406418a4c488008585e45eae6a4
+msgid ""
+"**Pricelist**: Select the commercial pricing catalog governing vendor "
+"rates *(defaults to company default, e.g., `Default (EUR)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:37
+#: 5bc1361b19c54b4f892c1c425612087c
+msgid ""
+"**Tags**: Add optional classification tags for financial reporting and "
+"budget grouping."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:38
+#: 53cfb7db93ec4a0a8bd0001b533e65df
+msgid ""
+"**Date End**: Specify an optional contract expiration date. Leave blank "
+"for ongoing, evergreen agreements."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:39
+#: 540fceea2af94b0fa2aa47498f3041cb
+msgid ""
+"**Date of Next Invoice**: Set the calendar date on which the initial "
+"recurring vendor bill must be created *(defaults to `Date Start`, e.g., "
+"`10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:40
+#: 544968e09c6847b4a4d316eb2a61253f
+msgid "Click the save icon to store the draft contract."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:44
+#: 0ba70e3ab5b64ca595b6a4c396181a60
+msgid "1.2 Configure Recurring Expense Lines and Purchase Billing Schedule"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:46
+#: 02516ae8a5194693b35f86b4d0ea78b5
+msgid ""
+"Configure the recurring expense items, pricing, and recurrence timing "
+"that govern automated vendor bill generation."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:48
+#: 1c0a588f6acc45cfa7bf8b04dca68219
+msgid ""
+"Under the **Recurring Invoices** tab, click **Add a line** to specify the"
+" billed items:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:50
+#: 74edfdc888a5413c91637cf4875d2e47
+msgid ""
+"![Supplier Contract with recurring expense line "
+"configured](../media/165.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:50
+#: 9fdd2d705e0f47599da14fd567eff51f
+msgid "Supplier Contract with recurring expense line configured"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:52
+#: db74da765ccd4c4580ca4f67cd84c338
+msgid ""
+"**Product**: Select the recurring expense item or service *(e.g., `Fair "
+"Phone 5 (Orange)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:53
+#: 9bf4625c733b43c881b9373cdad8d34a
+msgid ""
+"**Description**: Enter the bill line label. Dynamic date placeholders are"
+" supported:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:54
+#: 41d96ea253dc4a4cbcfcbe0ff45360fa
+msgid ""
+"`#START#`: Substituted with the service period opening date *(e.g., "
+"`01/01/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:55
+#: 66c0506d3373459b8cf10016a95f1194
+msgid ""
+"`#END#`: Substituted with the service period closing date *(e.g., "
+"`31/01/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:56
+#: 94d368e912dd4bfa9fa8add99786cf24
+msgid ""
+"`#INVOICEMONTHNAME#`: Substituted with the name of the billed month "
+"*(e.g., `January`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:57
+#: c84d2617ef5040a9a1354e46c9b45e34
+msgid ""
+"*Example*: `Colocation Services (#START# - #END#)` generates on the bill "
+"as `Colocation Services (01/01/2026 - 31/01/2026)`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:58
+#: ca9d30eab0f74fbb896fb4e9ffcc99b8
+msgid ""
+"**Analytic Distribution**: Assign analytic accounts or cost centers to "
+"attribute recurring expenses to specific projects, departments, or cost "
+"centers."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:59
+#: 049ac96fda8e46a885145b3b6d778135
+msgid ""
+"**Quantity**: Number of units, bandwidth tiers, or service seats billed "
+"per period."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:60
+#: 7f3c06f7e0b64e938bbb9d8c4f24d2da
+msgid "**Unit Price**: Enter the agreed periodic fee per unit."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:61
+#: 7d8b5eae329d4f0e8a3ad359179b7c1c
+msgid ""
+"**Discount (%)**: Enter any contractual discount percentage granted by "
+"the supplier."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:62
+#: 7d411e54791f43c8af2cfad66f403deb
+msgid ""
+"**Date End**: *(Optional)* Set an individual termination date for this "
+"specific line item if it terminates prior to the overall contract."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:63
+#: e54fc4c3ed4a4c348f82db424482be68
+msgid ""
+"Structure complex contracts using **Add a section** to divide items into "
+"groups or **Add a note** to insert terms."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:64
+#: dcf9c2f452c241bbafc36dc4dc2f52fe
+msgid ""
+"In the free-text area at the bottom *(labeled `Put some note here...`)*, "
+"add internal operational guidelines or supplier reference notes."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:65
+#: efda43f2a01646bfafc5926143eb571e
+msgid ""
+"Navigate to the **Invoicing** tab to configure scheduling and accounting "
+"mechanics:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:67
+#: f993afaee2de40e29bcbf2ece1c252c3
+msgid ""
+"![Supplier Contract Invoicing tab showing recurrence and purchase "
+"journal](../media/162.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:67
+#: 86c4cf3d22b44931a2f27eb80846b485
+msgid "Supplier Contract Invoicing tab showing recurrence and purchase journal"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:69
+#: ad77734f3f9f466899c5818e4ba2a01c
+msgid ""
+"**Invoicing type**: Select `Pre-paid` *(bills generated at the start of "
+"the service period)* or `Post-paid` *(bills generated in arrears at the "
+"end of the service period)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:70
+#: 8b7e9015ccd149a2b404ce23e7149e7c
+msgid ""
+"**Invoice Every**: Enter the recurrence frequency *(e.g., `1`)* and "
+"interval unit *(e.g., `Month(s)`, `Day(s)`, `Week(s)`, `Last Day of "
+"Month`, or `Year(s)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:71
+#: a625b0de66ff4f4db0c2e19169ab6578
+msgid ""
+"**Invoicing contact**: Select the specific vendor contact or billing "
+"address receiving payment remittance advice."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:72
+#: e7b588ce85d245289c0373010dd10a75
+msgid ""
+"**Fiscal Position**: Select tax mapping rules for international or EU "
+"suppliers *(e.g., `EU B2B Reverse Charge`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:73
+#: da8afd17632742c6bbf31282584ff4e7
+msgid ""
+"**Journal**: Confirm the purchase sub-ledger where generated vendor bills"
+" post *(defaults to `Vendor Bills`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:74
+#: e00400c0c62348028c5a9dd6d64e581f
+msgid ""
+"**Payment Terms**: Select contractual vendor payment terms *(e.g., `30 "
+"Days`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:75
+#: a5ddbde61ad2488796b5d4611b23e52e
+msgid ""
+"**Generation Type**: Confirm the output type is set to `Invoice` "
+"*(generates vendor bill accounting entries)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:76
+#: f46e5be858164e798ea6e26d7478845f
+msgid "Under the **Other Information** tab, record administrative references:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:78
+#: c0a807206e85493b8f41c3ccf6bed357
+msgid ""
+"![Supplier Contract Other Information tab showing dynamic description "
+"markers and currency](../media/164.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:78
+#: abd84931ccae4e6699826953689c9a29
+msgid ""
+"Supplier Contract Other Information tab showing dynamic description "
+"markers and currency"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:80
+#: 2efcc8446a7c44a3b97b97310c59f536
+msgid ""
+"**Reference**: Enter the supplier's external master service agreement "
+"(MSA) number or quote reference."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:81
+#: 2ab17228ad784b3fac746ceae2cb9665
+msgid ""
+"**Group**: Assign an optional contract classification group for "
+"departmental reporting."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:82
+#: 5ff08274f49c405e82a1a23b30883c2d
+msgid "**Currency**: Confirm the transaction currency *(e.g., `EUR`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:86
+#: 3dbff873c5ae405381139811efa19883
+msgid "1.3 Generate Recurring Vendor Bills"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:88
+#: 8941055d3c144200bebb4f4106ba87e2
+msgid ""
+"CURQ supports automated scheduled generation as well as on-demand batch "
+"or individual bill generation."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:90
+#: 49fc109b9dc347178ae7d4fe68a9c0c1
+msgid "1.3.1 Method A: Automated Daily Generation via System Scheduler"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:91
+#: 2fa19c7405c24d3aa945fd71d097193c
+msgid ""
+"CURQ runs an automated background scheduled action titled **Generate "
+"Recurring Invoices from Contracts**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:92
+#: aa195856983c4186989ac34ec0bb0ad5
+msgid "The scheduler executes automatically once per day."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:93
+#: 53ce9d558e404ec0a2ee1a816e1997a4
+msgid ""
+"The system evaluates all active supplier contracts where `Date of Next "
+"Invoice` is less than or equal to the current system date."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:94
+#: 6a12e23ae844453b828523d20e9e07fd
+msgid ""
+"Qualifying contracts automatically generate draft vendor bills matching "
+"the configured lines, assign the purchase journal, and advance `Date of "
+"Next Invoice` forward by one interval."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:96
+#: 701e5609572748649313c924a4667ffb
+msgid "1.3.2 Method B: Immediate Generation via Create Invoices Button"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:97
+#: c253b005f09948ef91ef69708e219b6e
+msgid ""
+"When a new contract is agreed upon and the first vendor bill must be "
+"entered immediately:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:98
+#: a1472c13c7b34de5a9b50f1f78e55e7c
+msgid "Open the contract under **Accounting > Vendors > Supplier Contracts**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:99
+#: 0561d5e3b24e44fd9239d2cdec30003d
+msgid "Click **Create invoices** in the top action bar:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:100
+#: 06a47f38716f418b97a50797f8631ab9
+msgid ""
+"CURQ evaluates the contract lines, creates a new draft vendor bill for "
+"the current period, logs the creation in Chatter *(e.g., `Contract "
+"manually invoiced: Draft Bill`)*, and advances `Date of Next Invoice` "
+"forward to the subsequent billing cycle *(e.g., `11/30/2026`)*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:102
+#: 82f92c4014894f4fbd540b45e39c3062
+msgid ""
+"![Supplier contract form after manual invoice generation showing Invoices"
+" 1 stat button and updated next invoice date](../media/166.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:102
+#: 8e357e34595c4a299ea70b81352c867d
+msgid ""
+"Supplier contract form after manual invoice generation showing Invoices 1"
+" stat button and updated next invoice date"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:104
+#: 0a5416ddbc864bc089f4bbb92c75a346
+msgid ""
+"Notice the stat button in the top-right corner increments to **`Invoices "
+"1`**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:106
+#: d5adf1d720734647973c7077d4cd3f1d
+msgid "1.3.3 Method C: Batch Generation via Manual Invoicing"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:107
+#: b9b05ff03fcc4255aeb78ec763abba30
+msgid ""
+"To generate pending bills across multiple supplier contracts "
+"simultaneously:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:108
+#: a7213675b07b4f2584a490e154f6425c
+msgid ""
+"Navigate to **Accounting > Vendors > Manually Invoice Purchase "
+"Contracts**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:110
+#: 10f08b3e3a944cc7a5c14caca49f74d4
+msgid ""
+"![Manually Invoice Purchase Contracts modal dialog showing Invoice Date "
+"field](../media/171.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:110
+#: 327dde29418a47a28ef9cb2fe700e5ec
+msgid ""
+"Manually Invoice Purchase Contracts modal dialog showing Invoice Date "
+"field"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:112
+#: 34df9498c6ee41d998c9ce77eeb0f12e
+msgid ""
+"In the modal dialog, enter the target **Invoice Date** *(e.g., "
+"`10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:113
+#: 1718f3120bb248f0a25b58a552784ce9
+msgid "Confirm the batch creation:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:114
+#: aadba5221e714c22bd579e8bccf70052
+msgid ""
+"CURQ evaluates all active supplier contracts across the company that are "
+"due for billing up to the selected date."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:115
+#: 63e02c5d4e8547c786c8fbe2c3115db5
+msgid ""
+"Draft vendor bills are created in bulk, ready for finance verification "
+"and invoice matching."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:119
+#: 313f6ba412da4931af2a0c183c69c0fa
+msgid "1.4 Validate, Match, and Settle Generated Vendor Bills"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:121
+#: a7a1baa408c848b2b7db1761e3686245
+msgid ""
+"Open the supplier contract under **Accounting > Vendors > Supplier "
+"Contracts**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:122
+#: 9455f68bcb494e938583e698572278cc
+msgid ""
+"Click the **Invoices** stat button *(e.g., `Invoices 1`)* in the top-"
+"right corner to open the filtered list of generated vendor bills:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:124
+#: 7c9db9a434774d27b97268b64bb24730
+msgid "![Vendor bills list view filtered by supplier contract](../media/167.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:124
+#: 63b1a3ff943846ab800eb050c1065772
+msgid "Vendor bills list view filtered by supplier contract"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:126
+#: dd58b88d67fb4ea08a373dea8a2777d7
+msgid ""
+"Review the generated draft bill record *(e.g., vendor `Acme "
+"Technologies`, status `Draft`, total `€ -990.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:127
+#: 0fa71c1d0dfa4fe182e7d0b96919f846
+msgid "Open the draft vendor bill to review allocations:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:129
+#: ead8b22b8ef24aab89cc1168101cf23a
+msgid "![Draft vendor bill generated by recurring contract](../media/168.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:129
+#: e34dd211dac449469b110a0a5a9667dc
+msgid "Draft vendor bill generated by recurring contract"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:131
+#: ded2c70bfd7e4c6fb5aa10824f772022
+msgid ""
+"**Bill Reference**: When the physical or digital PDF invoice arrives from"
+" the vendor, enter their official invoice number in the **Bill "
+"Reference** field *(e.g., `INV-2026-9812`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:132
+#: 12a2b8171f7043689bf01963cc38ba37
+msgid ""
+"**Accounting Date & Bill Date**: Verify the bill date against the vendor "
+"document *(e.g., `10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:133
+#: a1773e83f4134020853ace646272f554
+msgid ""
+"**Expense Allocations**: Verify that expense lines, general ledger "
+"accounts *(e.g., `7001010`)*, and VAT codes match the incoming document."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:134
+#: 91f886aa1ea843da93f6d5fcecccb1b4
+msgid ""
+"**Chatter Traceability**: Confirm the automated link logging the origin "
+"contract *(e.g., `Vendor Bill Created by contract Hardware Equipment "
+"Lease 2026.`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:135
+#: f115a2dab3af4bef98deb4f1127212e0
+msgid ""
+"Click **Confirm** in the top action bar to post the vendor bill to the "
+"General Ledger:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:136
+#: be54a47a74094b17bea6fd8d82ee6635
+msgid ""
+"CURQ assigns a permanent legal bill number *(e.g., `BILL/2026/10/0004`)* "
+"and transitions the status to `Posted`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:137
+#: 93af29c1252f46cba0a6aa3a78310409
+msgid "Settle the bill according to your normal payment process:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:138
+#: 51aea99e80c045afa3eade1be8c7996f
+msgid "Click **Register Payment** for direct bank settlement."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:139
+#: 8412e354c72f43c682de1e95a0ee7b58
+msgid ""
+"Or queue the bill into an electronic SEPA vendor payment batch under "
+"**Accounting > Vendors > Payments > SEPA Payment Orders**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:141
+#: 395b52a4833048a4b4ee20a0e906e7d0
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Contract and Recurring Invoicing Field "
+"Definitions (Customer and Supplier)](../settings-and-fields/06-customer-"
+"contract-and-recurring-invoicing-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:145
+#: 1c0dd7059e9e492cb23a1ff20649bdb3
+msgid "2. Log Contract Modifications and Terminate Lines"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:147
+#: 4af4a915d0e44b62ab7a31476834b61b
+msgid ""
+"When subscription tiers change, supplier pricing updates, or contracts "
+"end:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:149
+#: 5aab3fcf211f4e16b2ceea1451bb7414
+msgid "2.1 Logging a Contract Modification"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:150
+#: 8dd7a5c90ac8462c99e5b0068675af64
+msgid "Navigate to the **Modifications** tab on the supplier contract:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:152
+#: 03bac86c2ad04797988a0f619515075a
+msgid ""
+"![Supplier Contract Modifications tab showing amendment "
+"log](../media/163.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:152
+#: f74e5a8168eb44038a00ea9f38bf8353
+msgid "Supplier Contract Modifications tab showing amendment log"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:154
+#: 88c01a75041f49cebd13945f8905e3ed
+msgid "Click **Add a line**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:155
+#: 26588ee16a15410e99b07b7b42002952
+msgid "**Date**: Record the calendar date of the amendment."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:156
+#: 3bea6648ab924a7a94365cf1394ec2fc
+msgid ""
+"**Description**: Enter details of the contractual change *(e.g., "
+"`Indexation adjustment: 3.5% annual rate increase`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:157
+#: 1162faa345964f1d9f535fc816008faa
+msgid ""
+"**Sent**: Audit checkbox recording whether the adjustment notice has been"
+" processed."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:159
+#: 819e7899fab942ea9c85aa47a30704a0
+msgid "2.2 Terminating an Individual Line Item"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:160
+#: b50436cbd2ee4c09b151cf0324ea8d99
+msgid ""
+"Open the supplier contract and locate the target line under **Recurring "
+"Invoices**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:161
+#: 9623cffb19444651a67615bcf897f683
+msgid ""
+"Set the **Date End** column on that specific line to the final effective "
+"service date."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:162
+#: 43412560cbf346cba3dac165427cd5a8
+msgid ""
+"CURQ excludes that line from future billing runs while continuing to "
+"generate recurring bills for remaining active lines."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:164
+#: fb86d7ecfd124d578e19028e43629f09
+msgid "2.3 Ending or Cancelling the Contract"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:165
+#: 1c1baeea203c47a8b3e0e656a5372296
+msgid "In the contract header, enter the final termination date in **Date End**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:166
+#: 938df6b3bee54b85941a75ed68bcb0af
+msgid ""
+"Once `Date of Next Invoice` surpasses `Date End`, automated recurring "
+"bill generation permanently ceases."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:167
+#: a68510839c9e40d0b796baaebfd72568
+msgid ""
+"To stop billing immediately, advance `Date End` to today or set the "
+"contract status to closed."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:171
+#: 53b935bd8af74f6e854a19813671bab2
+msgid "3. Audit Supplier Contract Lines Across Contracts (Reporting)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:173
+#: dcf69849cdca493da9dca6ccfd6ee469
+msgid ""
+"To monitor recurring vendor subscription expenses, equipment leases, and "
+"scheduled next billing dates across all supplier contracts:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:175
+#: f10fbd3bd696478399da84b76e817231
+msgid ""
+"Navigate to **Accounting > Reporting > Contracts > Supplier Contract "
+"lines**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:176
+#: 5980ab98983e4c899b1dcf1665971e13
+msgid "Review the cross-contract overview grouped by parent supplier contract:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:178
+#: a4f455b7f2574d948700a7a5cf112ca4
+msgid ""
+"![Supplier Contract Lines list view showing contracts, quantities, unit "
+"prices, dates, and recurring frequencies](../media/192.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:178
+#: d484368348d14bc4a9ad2bcbf17e1414
+msgid ""
+"Supplier Contract Lines list view showing contracts, quantities, unit "
+"prices, dates, and recurring frequencies"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:180
+#: 7c810dc13ed74c128932c5f5af8af447
+msgid ""
+"**Contract Grouping**: Groups recurring procurement commitments by parent"
+" agreement *(e.g., `Hardware Equipment Lease 2026 (1)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:181
+#: cd3ebf541b2241ddb02fb2660971a689
+msgid "**Contract**: Direct link to the parent supplier agreement."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:182
+#: 8545cf33942a4cde8aaa4e45f859f3f8
+msgid "**Partner**: The vendor supplier *(e.g., `Acme Technologies`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:183
+#: e161d3f1e87a4a3c910e8de136edfcf1
+msgid ""
+"**Product**: The leased asset, recurring maintenance, or service product "
+"*(e.g., `Fair Phone 5 (Orange)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:184
+#: 053dff0476ff466fbcae5f0777d3bb96
+msgid ""
+"**Analytic Distribution**: Cost center and operational department "
+"allocation."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:185
+#: c5c6732459ef476ea3fbcb16f8d3ca6d
+msgid ""
+"**Quantity & UoM**: Invoiced volume per recurrence cycle *(e.g., `10.00 "
+"Units`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:186
+#: 740289ccc7d344ee949e97d459bdc708
+msgid ""
+"**Unit Price & Discount**: Contracted unit procurement cost *(e.g., `€ "
+"99.00`)* and discount *(e.g., `0.00%`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:187
+#: 6e9adf184cb9448fb61b6067eea37dae
+msgid ""
+"**Sub Total**: Periodic net payable expense commitment *(e.g., `€ "
+"990.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:188
+#: 74bec67009f9469ca6cfd02760e4cee2
+msgid ""
+"**Date Start & Date End**: Effective contract line duration *(e.g., "
+"`10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:189
+#: bdee40501bef4d2184b2ff5e54003eb7
+msgid "**Recurrence & Interval**: Frequency cadence *(e.g., `1 Month(s)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:190
+#: 61505df1ba9f4bda9edcfbca159ec707
+msgid ""
+"**Date of Next Invoice**: Next projected vendor bill generation run "
+"*(e.g., `11/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:191
+#: 7a3107b4b87d46a2a22911f2949e70d1
+msgid ""
+"**Last Date Invoiced**: Cutoff date of the most recently processed "
+"billing period *(e.g., `11/29/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:193
+#: 35dac715a322417c87196bf71ba59037
+msgid "Click on any line to open the detailed line configuration form:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:195
+#: c0cb43fceb1645a4a4a5c00c0c6d8150
+msgid ""
+"![Supplier Contract Line detail form showing product, unit price, and "
+"recurrence schedule](../media/193.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:195
+#: 393df1c3ece6486ab908a30612760649
+msgid ""
+"Supplier Contract Line detail form showing product, unit price, and "
+"recurrence schedule"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:197
+#: adf862f7d77e4288a82b6e075c760653
+msgid ""
+"**Auto-price?**: When enabled, dynamically pulls purchase catalog pricing"
+" on generation runs."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:198
+#: 91e2575dbcf644e5b8c64ab75939bd43
+msgid "**Recurrence Tab**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:199
+#: 0f70bf281e764d1baaeb66a06f4b3def
+msgid "**Invoice Every**: Billing cycle length *(e.g., `1 Month(s)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:200
+#: 156896faffc848f6bf0fe61fe2439d10
+msgid "**Invoicing type**: Billing timing, set to `Pre-paid` or `Post-paid`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:201
+#: 9d92cf3c4fad4640a9a22177ceb80eab
+msgid "**Contract Start & End Dates**: Active validity boundaries."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:202
+#: dd86e83e6d564ac393c834c99ab34303
+msgid ""
+"**Next Period to Invoice**: Exact calendar span covered by the next "
+"incoming bill run *(e.g., `10/30/2026` to `11/29/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:206
+#: 9cf69020f6da4d5b8779b0a46e8f8923
+msgid "4. Edge Cases and Recovery Steps"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:208
+#: bde698192d9c4d7a96a213947f165afa
+msgid ""
+"**Vendor Invoice Amount Differs from Contract Rate**: If a supplier sends"
+" a bill with variable charges *(such as electricity overage or additional"
+" bandwidth)*, open the generated draft bill and adjust the line quantity "
+"or unit price to match the physical invoice before clicking **Confirm**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:209
+#: 86eb79058385449aa07c7cbaa585f14f
+msgid ""
+"**Duplicate Bill Generated**: If a vendor bill was already created "
+"manually before the recurring contract generated its draft, delete or "
+"cancel the surplus draft bill. Do not confirm both. If the recurring "
+"contract date was already advanced, manually adjust `Date of Next "
+"Invoice` on the contract back to the correct billing cycle."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:210
+#: 523b444a47fc41ed9fc6474da3f290e9
+msgid ""
+"**Supplier Indexation or Price Increase**: When a supplier exercises an "
+"annual price increase clause, update the **Unit Price** on the contract "
+"line under **Recurring Invoices** and log the justification in the "
+"**Modifications** tab. All subsequent bills will generate at the new "
+"rate."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:211
+#: 74c96ff36666492985cad1891e560aa0
+msgid ""
+"**Contract Paid in Full Upfront**: If an annual contract was invoiced and"
+" paid as a single lump sum, do not use recurring monthly supplier "
+"contracts. Instead, book the single vendor bill and use **Accounting > "
+"Spread Costs/Revenues** to amortize the prepaid expense monthly across "
+"the fiscal year."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:215
+#: e8de5d6472e1473aa04d2e1d34904793
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:217
+#: 9b792d1598614e7d8ec646f3c80f9bab
+msgid ""
+"[Contract and Recurring Invoicing Field Definitions (Customer and "
+"Supplier)](../settings-and-fields/06-customer-contract-and-recurring-"
+"invoicing-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:218
+#: 8be2fc2db8de442e9d849b1b15d1ca7e
+msgid "[Create and Process Vendor Bills](./02-create-and-process-vendor-bills.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:219
+#: 71d2cf03b7dd4be79ec9cdadabf19fa8
+msgid ""
+"[Manage SEPA Vendor Payment Orders](./13-manage-sepa-vendor-payment-"
+"orders.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:220
+#: d0a50b75df1d414997570f61373accff
+msgid ""
+"[Manage Customer Contracts and Recurring Invoicing](./11-manage-customer-"
+"contracts-and-recurring-invoicing.md)"
+msgstr ""
+

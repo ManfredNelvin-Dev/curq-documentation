@@ -1,0 +1,814 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:1
+#: 46e8046760f349bfad8f03f7ef793bc5
+msgid "Process and Reimburse Employee Expenses"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:3
+#: fbaf2c3eeaee45e6b1bdcf057935ce38
+msgid ""
+"Employee expense management in CURQ integrates employee out-of-pocket "
+"spending, travel claims, and corporate card transactions directly into "
+"the accounting system. When employees incur business expenses on behalf "
+"of the company, expense reports group individual receipts into formal "
+"reimbursement vouchers that route through manager approval, post to "
+"general ledger expense accounts, and generate accounts payable "
+"obligations to reimburse staff."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:6
+#: 91b3415a7ab44d77ac2a050fa8e0f85c
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:7
+#: 90e10482dc414e378882afa11bba0c78
+msgid ""
+"Ensure that employee profiles exist with designated private addresses, "
+"linked user accounts, and home bank accounts (IBAN) for reimbursement "
+"under **Employees** (or **Contacts**)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:8
+#: 5073b92ea4ad4fd4894ae2b08a10e50b
+msgid ""
+"Configure expense categories and products under **Expenses > "
+"Configuration > Expense Categories** (or **Accounting > Configuration > "
+"Products**) with appropriate general ledger expense accounts and "
+"deductible input VAT rates."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:9
+#: abf2a574365141d7a2667d2cd4835fe2
+msgid ""
+"Set up an internal expense journal *(typically `Miscellaneous Operations`"
+" or a dedicated `Expenses` purchase journal)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:10
+#: 03b6a5c9d81a45bc898f4e938b81dbf9
+msgid ""
+"Verify user permissions granting Employee Expense Officer, Accountant, or"
+" Financial Adviser rights."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:14
+#: c4bedddbe56c4ac7944d33880da735bf
+msgid "1. Employee Expense Processing and Settlement"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:16
+#: 16976907dd0c459da1e1e211b83ebb54
+msgid "1.1 Access the Employee Expenses Registry"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:18
+#: 8f0b9e6189284477af4327dc98fa21f5
+msgid ""
+"In the top navigation bar, select **Accounting > Vendors > Employee "
+"Expenses**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:19
+#: c7f898e81fcd4a45a3820284af79c4b0
+msgid "Review the central expense report registry:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:21
+#: 5ae5ef98f83f40e6b50c955f88fcf869
+msgid ""
+"![Employee Expenses registry list view showing Employee, Expense Report, "
+"Total, Status, and Payment Status](../media/172.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:21
+#: b84a19106d5446b7aabb72c0710d2418
+msgid ""
+"Employee Expenses registry list view showing Employee, Expense Report, "
+"Total, Status, and Payment Status"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:23
+#: 5a0746fd00934eafaae87003e5c17923
+msgid "Understand the expense registry columns:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:24
+#: 9aeb7408b6a94479b3c3d54f629bbe0a
+msgid ""
+"**Employee**: Staff member who incurred the expenditure and is owed "
+"reimbursement."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:25
+#: fe7be3f5d4e543d9ab13e2cb0198c79b
+msgid ""
+"**Expense Report**: Unique report code or summary title *(e.g., `Trip to "
+"NY`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:26
+#: 6a285c0caf9d4b518706309de7da9f23
+msgid "**Activities**: Scheduled follow-up tasks, approvals, or review reminders."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:27
+#: e1711cad946142e2915209d88142688e
+msgid "**Total**: Gross monetary amount claimed across all attached receipts."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:28
+#: ad120767ee7c48aba95d3a31f96cbeac
+msgid ""
+"**Status**: Operational approval state (`To Submit`, `Submitted`, "
+"`Approved`, `Posted`, `Done`, or `Refused`)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:29
+#: 0c1123b0284a4f47b28629b1f9b7ebd5
+msgid ""
+"**Payment Status**: Settlement state (`Not Paid`, `In Payment`, `Paid`, "
+"or `Reversed`)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:33
+#: b0ff30e85753437780ff2725115f29c3
+msgid "1.2 Create a New Expense Report"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:35
+#: 3303d6ce71c54588b71b672bcac75b1f
+msgid ""
+"In the top-left action bar of the Employee Expenses registry, click **+ "
+"New**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:37
+#: a7fcc83009a64cdfa691a9d1dd03d711
+msgid ""
+"![New Expense Report form showing header summary, employee, and expense "
+"line table](../media/173.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:37
+#: c38bfe0835f742c3b348641f68a18e60
+msgid ""
+"New Expense Report form showing header summary, employee, and expense "
+"line table"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:39
+#: 53c44ebf219f44ee9c85268c05a30c9d
+msgid "Complete the report header details:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:40
+#: 43a347467f884a25b34665c2dc5358e7
+msgid ""
+"**Expense Report Summary**: Enter a concise business purpose for the "
+"claim *(e.g., `Client Workshop Travel and Lodging Oct 2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:41
+#: e4d4b676dcc8472181bc1d0bce869097
+msgid ""
+"**Employee**: Select the employee submitting the claim *(defaults to the "
+"current user)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:42
+#: 8f05a2ff602644238bf77b8a7268630c
+msgid ""
+"**Manager**: Select the designated supervisor responsible for initial "
+"commercial approval."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:43
+#: 4d5023b3385a421fa3becb39c13930a3
+msgid "**Paid By**: Select the funding source:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:44
+#: c07dcd5039534643b32095b4a6888b65
+msgid ""
+"`Employee (to reimburse)`: Used when the employee paid out-of-pocket and "
+"the company must disburse payment to their personal bank account."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:45
+#: e03248927f9c42f19dffc807e7ae11f2
+msgid ""
+"`Company`: Used when the transaction was charged directly to a corporate "
+"debit or credit card, requiring an offset against company liquidity "
+"accounts rather than an employee payable."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:49
+#: 4c98f5d1ddb24353b13529a3c4be017b
+msgid "1.3 Add Individual Expense Lines and Receipts"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:51
+#: aa8c42f656324e17b2edfc4d19fcda13
+msgid ""
+"Under the **Expense** tab, click **Add a line** to open the **Create "
+"Expense Lines** dialog:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:53
+#: 266f7c5ee1bc468ba355610a62e5fbd7
+msgid ""
+"![Create Expense Lines popup modal with category, total, taxes, and "
+"accounting allocations](../media/174.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:53
+#: c1405a97c731495a9c7cdb75031d133a
+msgid ""
+"Create Expense Lines popup modal with category, total, taxes, and "
+"accounting allocations"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:55
+#: df20b6e90ad34572acfdbf52bc9b60b3
+msgid ""
+"**Description**: Enter the specific commercial item or service *(e.g., "
+"`Train ticket to client headquarters`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:56
+#: a1f7b298b5a640209c49174b51a40af1
+msgid ""
+"**Category**: Select the expense classification product *(e.g., `Travel "
+"Expenses`)*. CURQ automatically populates the assigned general ledger "
+"expense account."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:57
+#: eb21521eb5ca44379fb89a7569416a16
+msgid ""
+"**Total**: Enter the gross expenditure amount *(e.g., `€ 75.00`)*. CURQ "
+"displays the calculated tax amount inline *(e.g., `incl € 13.02 tax`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:58
+#: ca4f982b2d9147d2a3c7a748982913cb
+msgid ""
+"**Expense Date**: Date printed on the merchant receipt *(defaults to "
+"current date, e.g., `10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:59
+#: 73411399b2a1433ab37803a2bd2058a1
+msgid ""
+"**Account**: Verify the expense general ledger account populated "
+"automatically from the category *(e.g., `7001010 Kosten van grond- en "
+"hulpstoffen`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:60
+#: 7c41870b19584cc79e49e2d15dc2e0e0
+msgid ""
+"**Included taxes**: Select or verify the input VAT rate applied to the "
+"expenditure *(e.g., `Inkopen - BTW hoog`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:61
+#: d0055a716dfc4d9f963c6cb34d1f7100
+msgid ""
+"**Analytic Distribution**: Assign project codes, cost centers, or "
+"departmental units to track internal project costs."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:62
+#: f109f0c9ff2d4fdc8dbb7e6d695f21f5
+msgid "**Employee**: Confirm the employee who incurred the expenditure."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:63
+#: 7608e571b07a4f12acfedbc6d2f62ac0
+msgid "**Paid By**: Choose `Employee (to reimburse)` or `Company`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:64
+#: 152e763bcbf8419ca3ace007cf3b174d
+msgid "**Notes**: Optional internal notes or remarks regarding the claim."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:65
+#: 68b888213ddf4579a69576c3b26b1166
+msgid ""
+"Click **Save & Close** (or **Save & New** to immediately record another "
+"receipt)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:66
+#: 8c1a8f048ccd40c28acc07569bda4d7d
+msgid "Reviewing an individual expense line:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:67
+#: b9b54267be4647b79cb405b0e3a1cb42
+msgid ""
+"Clicking on a recorded expense line opens its full individual detail "
+"record:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:69
+#: 403efe0901284292988eb029e6edc3dd
+msgid ""
+"![Individual expense record detail form showing Attach Receipt and View "
+"Report buttons](../media/178.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:69
+#: e855576dd68e41b9a4f0d8ddfd552948
+msgid ""
+"Individual expense record detail form showing Attach Receipt and View "
+"Report buttons"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:71
+#: 524bb27544aa403ea1b70da0a81911f9
+msgid ""
+"**Attach Receipt**: Action button to directly upload merchant receipts or"
+" invoice PDFs to this specific expenditure."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:72
+#: fab2c1956cd3401683d98c68863206ec
+msgid ""
+"**View Report**: Action button navigating directly back to the parent "
+"Expense Report voucher."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:73
+#: 46ae5bd6a27d4a559572186826ad0d8a
+msgid ""
+"**Accounting Date**: Confirms the posting date assigned to the general "
+"ledger voucher *(e.g., `10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:74
+#: 3e3487947e504e0f8f26b7298d9921d4
+msgid "Attach supporting documents:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:75
+#: 3c51403a32b0448d9803113e932a1bcd
+msgid ""
+"Click the paperclip icon in the chatter panel to upload scans, PDF "
+"invoices, or photo receipts of physical vouchers for audit compliance."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:76
+#: 7e09c50f141141b38b571596df98d070
+msgid "Click the save icon to store the expense report draft."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:80
+#: 54e27003ab8f46ffb3fca876b8b4bd5c
+msgid "1.4 Submit, Approve, and Post Expense Reports"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:82
+#: 228204ce8f8544a59057f0ecfe3938b7
+msgid ""
+"The expense report workflow advances through a sequential four-stage "
+"verification cycle:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:84
+#: 72da47381fba43b5aa07e9987a9e9b31
+msgid "1.4.1 Stage 1: Submission"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:85
+#: 0f6788eb5901411183b66cfcf83991e9
+msgid "Review all lines, attached receipts, and computed tax totals."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:86
+#: 337289bba88f45fc8eaee5758e29e4a5
+msgid "Click **Submit to Manager** in the top action bar:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:87
+#: e298dcd57dc24ecab0bcea067ad1856f
+msgid "The status pipeline advances from `To Submit` to `Submitted`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:88
+#: 94b5afc16fb74c188473860f89a42cfe
+msgid ""
+"A financial **Journal** field appears on the header *(defaults to `Vendor"
+" Bills`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:89
+#: 11d320cd726b4f40816be5d90afde534
+msgid ""
+"An automated planned activity schedules for managerial review *(e.g., "
+"`Today: Expense Approval` in Chatter)*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:91
+#: 627719dcae9d40f6a2497c26c8b54d4d
+msgid ""
+"![Submitted expense report awaiting managerial approval showing status "
+"bar and chatter activity](../media/175.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:91
+#: b8c836bb3ea84993af6a353f005ace9f
+msgid ""
+"Submitted expense report awaiting managerial approval showing status bar "
+"and chatter activity"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:93
+#: 4715fda4669b42028b798f8e867a6dbc
+msgid "1.4.2 Stage 2: Managerial Approval"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:94
+#: 334ea9d618e446f79ee39f5262ca1ba9
+msgid "The approving manager opens the submitted report."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:95
+#: d564a201e68f46e28435e2f15a2f9aa4
+msgid "Verify business justification, receipt attachments, and line items."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:96
+#: f55426d3a35e46ecb9b2ad6dc948164f
+msgid "Click **Approve**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:97
+#: 7c27ea1920834bcb84cc2619363fdae9
+msgid "The status pipeline advances to `Approved`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:98
+#: 64692b1d2b0048949814e4c3fc9a482a
+msgid ""
+"If rejected, the manager clicks **Refuse**, entering an explanation "
+"reason in the dialog. The report returns to draft status for employee "
+"revision."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:100
+#: cad122e7012b4726a250877298b537f1
+msgid "1.4.3 Stage 3: Accounting Posting"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:101
+#: 698a82a70cbd45e5a674a61141e24bcc
+msgid ""
+"Once approved, an accountant reviews tax codes and general ledger "
+"distributions."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:102
+#: 82f207fe4f78432faedc2a10c54d1e83
+msgid "Click **Post Journal Entries**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:103
+#: 1db41300c0aa42cb863b2feeea855926
+msgid "CURQ generates a balanced journal voucher in the general ledger:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:104
+#: 9cdc2a8982fa469f9bba413a3954561a
+msgid ""
+"**Debit**: Expense accounts assigned to categories *(e.g., `7001010` for "
+"`€ 61.98`)* and input tax accounts *(e.g., `€ 13.02`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:105
+#: 0d33e9e4b35f4c7a92bcba8a295a48e3
+msgid ""
+"**Credit**: Employee payable clearing account *(e.g., `1203010 "
+"Crediteuren` or `2101010 Schulden aan personeel`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:106
+#: b30fd4d2f57f46bfbfb2bc4c1a418fa6
+msgid "The status pipeline transitions to **`Posted`**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:107
+#: f4642fc2204341cdbd9eca6e603b74b5
+msgid "The **`Journal Entry 1`** stat button appears in the top header."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:108
+#: 5c95f76eed764573be67de366c36f90e
+msgid "The primary header action button updates to **`Pay`**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:110
+#: 134a661c91694f429437f5b4c4a688d8
+msgid ""
+"![Posted expense report showing Journal Entry stat button, Posted status,"
+" and Pay button](../media/176.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:110
+#: b8dcc78153ee4fbe8994f98c3c7aab44
+msgid ""
+"Posted expense report showing Journal Entry stat button, Posted status, "
+"and Pay button"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:112
+#: 749d07fc002a49cf847d04689164b981
+msgid ""
+"Click the **Journal Entry** stat button *(e.g., `Journal Entry 1`)* in "
+"the top header:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:113
+#: 5ef50451dfe04e61bd3555527084ce32
+msgid ""
+"CURQ displays the generated posted vendor bill *(e.g., "
+"`BILL/2026/10/0003`)*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:115
+#: 7362854a1d9f40feb89699d7eae5173f
+msgid ""
+"![Generated vendor bill from employee expense report showing employee as "
+"vendor and expense lines](../media/177.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:115
+#: f0c036c3faec4d5686c3f1a0c1cf6886
+msgid ""
+"Generated vendor bill from employee expense report showing employee as "
+"vendor and expense lines"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:117
+#: 721377ea81ea41e297dbd4f5146f0e79
+msgid "**Vendor**: Automatically assigned to the employee partner record."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:118
+#: c8c4a00eb7cc476cb5ba7c48da1cfb42
+msgid ""
+"**Bill Reference**: Populated with the expense report summary *(e.g., "
+"`Client Meeting Travel and Subsistence Oct 2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:119
+#: 8516e6d1b51449d9b1ef6f1b6bd49704
+msgid "**Journal**: Posted directly to the `Vendor Bills` purchase sub-ledger."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:120
+#: 29f8b825b09249c38377273dfb1f78d2
+msgid ""
+"**Chatter Traceability**: Confirms the origin link *(e.g., `Expense entry"
+" created from: Client Meeting Travel and Subsistence Oct 2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:124
+#: 8cd7da4bebcf4e6aa1358ded1852fc74
+msgid "1.5 Settle Employee Reimbursement"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:126
+#: a7240a4aa3a042b4806c4f0160eb7cc9
+msgid ""
+"Open the posted expense report under **Accounting > Vendors > Employee "
+"Expenses**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:127
+#: dd2c89f5e4ab4dfe96fb8e384efbe96f
+msgid ""
+"Click **Pay** in the upper-left action bar to open the payment settlement"
+" dialog:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:129
+#: b3833be8050e4187969612ed11739a32
+msgid ""
+"![Pay dialog modal showing Journal, Payment Method, Amount, Date, and "
+"Memo](../media/180.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:129
+#: b52ef6855987447f8c5e3b0191b2d712
+msgid "Pay dialog modal showing Journal, Payment Method, Amount, Date, and Memo"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:131
+#: 219b5fa31a2d46d18aca939aad33ef29
+msgid ""
+"**Journal**: Select the company liquidity journal from which "
+"reimbursement funds are disbursed *(e.g., `Bank`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:132
+#: eab3602842014019b3b6be0dc573e517
+msgid ""
+"**Payment Method**: Select the disbursement channel *(defaults to `Manual"
+" Payment`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:133
+#: 3d0dfa288d164b3c9c6e35fef6e5a8c2
+msgid "**Recipient Bank Account**: Verified bank account / IBAN of the employee."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:134
+#: 49a7b329103246e599da2e09b70d5986
+msgid "**Amount**: Reimbursable balance *(e.g., `€ 75.00 EUR`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:135
+#: c52b8946a38d4066a04a950fa7d17e87
+msgid ""
+"**Payment Date**: Calendar date of the disbursement transaction "
+"*(defaults to current date, e.g., `10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:136
+#: 5399b46d7bab424c988a81bb620bb053
+msgid ""
+"**Memo**: Payment description passed to the bank sub-ledger *(defaults to"
+" the Expense Report Summary)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:137
+#: d1ef33891b6f4346ab5da9a99ade25a7
+msgid "Click **Create Payment**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:138
+#: a72b221cc4d543d2a5c167593b12857d
+msgid ""
+"CURQ posts the reimbursement payment move, clearing the employee payable "
+"balance against the bank clearing account."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:139
+#: adef8bb7f49d4ffcbf2ed8765faa9730
+msgid "The status pipeline advances from `Posted` to **`Done`**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:140
+#: c4e52941b3c4438596e9c9ada14aab72
+msgid ""
+"A green **`IN PAYMENT`** banner appears across the upper-right corner of "
+"the voucher:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:142
+#: 6550b933094349f9857d9aeb51e20976
+msgid ""
+"![Paid employee expense report in Done status with In Payment green "
+"ribbon and chatter log](../media/181.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:142
+#: eafda7b7a4ce4dd1b3a3e263fc6e560d
+msgid ""
+"Paid employee expense report in Done status with In Payment green ribbon "
+"and chatter log"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:144
+#: 4a07d9b635b248bdbd10b05ecc848301
+msgid "The chatter logs the lifecycle progression:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:145
+#: e2feb93085d84b1c8b7c9b6827246c93
+msgid "`Expense report paid`"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:146
+#: 9598ac8e890d4e258d4aa15b9126ee45
+msgid "`Not Paid -> In Payment (Payment Status)`"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:147
+#: d641be99a7434859af755d30411601ec
+msgid "`Posted -> Done (Status)`"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:148
+#: 8bd5c0cae1be41738d09a519659ad34c
+msgid ""
+"When the matching bank statement line is imported and reconciled in "
+"**Accounting > Bank Statements**, the payment moves from `In Payment` to "
+"fully reconciled `Paid`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:152
+#: f2916c3d61154ee68af6de5da91f7a01
+msgid "2. Edge Cases and Recovery Steps"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:154
+#: ee2b96c5a52f44acb93734c96ee65d0d
+msgid ""
+"**Personal Purchase Mixed with Business Expense**: If an employee receipt"
+" contains both business and personal items, edit the **Subtotal** on the "
+"expense line to reflect only the deductible business portion. Do not "
+"claim the personal fraction."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:155
+#: a13090f5f7fe454992a4b2b3e0bf8f56
+msgid ""
+"**Refused Expense Resubmission**: When an expense is refused due to "
+"missing documentation, open the report, upload the requested receipt in "
+"Chatter, adjust line amounts if required, and click **Reset to Draft** "
+"followed by **Submit to Manager**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:156
+#: 0ffdbf99dc77481fb59daff97f3a99f8
+msgid ""
+"**Corporate Credit Card Expenses**: For lines marked **Paid By: "
+"Company**, do not click **Register Payment** to reimburse the employee. "
+"Instead, reconcile the posted expense move against the corresponding "
+"corporate credit card statement line in **Accounting > Accounting > Bank "
+"Statements**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:157
+#: 731e88803a6c4e20ae4576568e436eb1
+msgid ""
+"**Reinvoicing Expenses to Clients**: When **Customer to Reinvoice** is "
+"selected, open the linked sales order or navigate to **Sales > To Invoice"
+" > Orders to Invoice**. The approved expense automatically appears as an "
+"invoiceable line item ready to bill the client."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:161
+#: cb5dd08b22b5492dae3f078658b72c8e
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Customer Invoice, Vendor Bill, and Credit Note "
+"Field Definitions](../settings-and-fields/01-customer-invoice-and-vendor-"
+"bill-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:165
+#: 4de0fb12f4f94d0d929a70995b7ecd95
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:167
+#: b27cf38874e6420c98899f66d77a46d6
+msgid "[Create and Process Vendor Bills](./02-create-and-process-vendor-bills.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:168
+#: 93c90e763c6540cda3003b41e9038f5c
+msgid "[Register and Reconcile Payments](./03-register-and-reconcile-payments.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:169
+#: e1230b511bda486a9562fd057b07d650
+msgid ""
+"[Manage SEPA Vendor Payment Orders](./13-manage-sepa-vendor-payment-"
+"orders.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:170
+#: 61a9b1e86ffe4a978452443bcd2148cb
+msgid ""
+"[Customer Invoice and Vendor Bill Field Definitions](../settings-and-"
+"fields/01-customer-invoice-and-vendor-bill-field-definitions.md)"
+msgstr ""
+

@@ -1,0 +1,396 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:1
+#: 2844fcbf7b1642ecb244d14f96fc8c15
+msgid "Configure Activity Types"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:3
+#: b6413ecd60814dc3a20a6270f716fe9a
+msgid ""
+"Activity Types allow human resources teams to standardize follow-up "
+"actions, schedule approval deadlines, set default reminder templates, and"
+" suggest next steps. Within the Time Off application, activity types "
+"support automated leave workflows—such as requesting medical "
+"certificates, scheduling manager review calls, or prompting HR allocation"
+" approvals."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:5
+#: e07e5d10e7af4f09b71318c2cf146908
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:6
+#: f3075a9817ed455baaaef115b10ad9a8
+msgid "Active user account with **Time Off / Administrator** rights."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:7
+#: 9da260f99b5f48979a1d8dba57d1a9cb
+msgid "Configured base system records and access permissions."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:9
+#: 7e25bbf7609446f58501946b94463570
+msgid ""
+"**Warning (Configuration Advisory):** Modifying activity types requires "
+"administrative privileges. Because misconfiguration can lead to "
+"operational disruptions or workflow errors, configuration by a user "
+"administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:14
+#: 5a91e143ed93430e987c4db439cef78f
+msgid "1. Create and Configure Activity Types"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:16
+#: 5475d75456f54d8fa24cc2820b9f1283
+msgid "1.1 Access the Activity Types Catalog"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:18
+#: f7c4db4819b84edfb78a7cd903f6af0e
+msgid "Open the **Time Off** application."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:19
+#: 8904d6758f0c4f4d9878996f1c0860d8
+msgid ""
+"In the top navigation bar, click **Configuration** and select **Activity "
+"Types**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:21
+#: fd549d01b9b44a21bbff04c7d89d99f1
+msgid ""
+"![Navigating to Activity Types from the Configuration "
+"menu](../media/055.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:21
+#: 9a1fdaa866b540389b970382d54dac7b
+msgid "Navigating to Activity Types from the Configuration menu"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:23
+#: 3a7d2c3e05b34dee9df17be42563133b
+msgid ""
+"The **Activity Types** list view displays all configured activities "
+"across the enterprise:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:25
+#: a529d526cd564b0b90e66659c885b00d
+msgid ""
+"![Activity Types list view displaying existing activity "
+"configurations](../media/056.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:25
+#: 025c66e30bf940138512b00b95d8ebe5
+msgid "Activity Types list view displaying existing activity configurations"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:27
+#: 3e0ccf6283264601a2a07fb15c6c1cc5
+msgid ""
+"The catalog displays the activity name, default summary, scheduled "
+"planned deadline offset, trigger type, bound model, and associated icon."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:31
+#: c5564370bc9a43b3be06ded2a8966192
+msgid "1.2 Create a New Activity Type"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:33
+#: 0ec712ba3eb247a59ef059b6c6e4fcd0
+msgid ""
+"In the top-left action bar, click **+ New** (highlighted in red) to open "
+"a blank activity configuration form:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:35
+#: e5153ab967d948e6922d3f7418467526
+msgid "![Click New to create a new activity type](../media/057.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:35
+#: b45da9bd5c944addbbfdec9324d69045
+msgid "Click New to create a new activity type"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:37
+#: 493e82fd6ced4952a662d1aadc3789d8
+msgid "The activity type configuration form opens:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:39
+#: aaeb42cedca54967a6382faa2f20dcd5
+msgid ""
+"![Activity type form view showing Activity Settings and Next Activity "
+"sections](../media/058.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:39
+#: 8f82f1626eb6496383d829b1845b18c6
+msgid ""
+"Activity type form view showing Activity Settings and Next Activity "
+"sections"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:41
+#: 72a03f1a346a440797b7f2541d6320fc
+msgid ""
+"In the **Name** field, enter a descriptive title *(such as `Time Off "
+"Approval`, `Medical Document Verification`, or `Return to Work "
+"Interview`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:45
+#: 6b4d74c110984bafb03109843a5cafb6
+msgid "1.3 Configure Activity Settings and Behavior"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:47
+#: 05ccc9e036dc49c8a1b5433370640103
+msgid ""
+"Under the **Activity Settings** section on the left, establish behavior "
+"and assignments:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:49
+#: dd022241ec4a40259662ba0a7c9686f1
+msgid "**Action**: Select the action category:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:50
+#: 7977863cb50e44d69c7f49993a291b2d
+msgid "**None**: Standard generic activity."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:51
+#: 6f36d7060a0341859d8ae9f553fe8160
+msgid ""
+"**Upload Document**: Prompts the assigned user to attach a file *(such as"
+" a physician's note or medical certificate)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:52
+#: 6492870bb0204151977011524b48a74f
+msgid "**Phonecall**: Schedules a telephone follow-up."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:53
+#: 5d811601000a49008649e4957c8875b6
+msgid "**Meeting**: Adds an event to the calendar."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:54
+#: bac856f9f33a4dbbaa769a41001100aa
+msgid "**Reminder / To-Do**: Standard checklist task."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:55
+#: b48612820f7f4e879bf2791ccf29b2da
+msgid ""
+"**Default User**: Assign a default responsible user or leave blank to "
+"assign the record creator."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:56
+#: d4d97a7a200643bd9082b29aeb9deab0
+msgid "**Model**: Specify the bound model:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:57
+#: b2c1628386844289bb3aa844ede2d99b
+msgid "**Time Off**: Restricts this activity to employee leave requests."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:58
+#: 1b8a25d4bcaa42e280f86759284aac49
+msgid "**Time Off Allocation**: Restricts this activity to entitlement grants."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:59
+#: 74d27ca2f84d4117b148f242ac13aa1c
+msgid ""
+"**Default Summary**: Pre-populate the subject line *(e.g., `Verify "
+"doctor's note for sick leave request`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:60
+#: 5436088f267b4914bc3807768c324a25
+msgid ""
+"**Icon**: Specify a FontAwesome icon *(such as `fa-sun-o`, `fa-upload`, "
+"or `fa-envelope`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:61
+#: e060596da4714593b5d23ffd670183ca
+msgid ""
+"**Decoration Type**: Choose a visual badge color (*Warning*, *Danger*, "
+"*Success*, or *Info*) for dashboard alerts."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:62
+#: 4d35283000624f77b3ff816388b308bf
+msgid ""
+"**Keep Done**: Toggle whether completed activities remain visible in the "
+"record chatter feed."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:63
+#: 4aa79b62a3214b0398702a4c2e6e0781
+msgid ""
+"**Default Note**: Add standard operating instructions or procedures into "
+"the rich-text note box."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:65
+#: d6c1b2433cef4e4fb65faefb4d587407
+msgid ""
+"For complete activity settings, decoration types, and chaining options, "
+"see [**Activity Type Configuration Attributes**](../settings-and-"
+"fields/03-holidays-mandatory-days-and-activity-specifications.md#3"
+"-activity-type-configuration-attributes)."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:69
+#: ae8f57f8a35a442fb5f4d636a2ff5305
+msgid "2. Configure Next Activity Automation and Chaining"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:71
+#: ea18b57e74044d9d96276e3444e299d1
+msgid ""
+"Under the **Next Activity** section on the right, automate workflow "
+"progression:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:73
+#: e2785c505a404cdc9a75596c4f3f542f
+msgid "**Chaining Type**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:74
+#: 9b356a30bfa64ee380bcbb607302f748
+msgid ""
+"**Suggest Next Activity**: Recommends a logical subsequent activity when "
+"this task is marked done."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:75
+#: 9073e192d71b4cd18529611d758f19ee
+msgid ""
+"**Trigger Next Activity**: Automatically schedules the subsequent "
+"activity immediately upon completion."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:76
+#: 571f4971197f4d4dada3ed932ce12c27
+msgid ""
+"**Suggest**: Select the follow-up activity to schedule next *(e.g., after"
+" `Upload Document` is marked done, suggest `Time Off Approval`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:77
+#: 1c90c1c53a2c4dba87757fbac029d796
+msgid ""
+"**Email templates**: Select an automated email notification template to "
+"send when the activity is triggered."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:78
+#: 0090ae975c8642cdb9577e4c3fba68d0
+msgid ""
+"**Schedule**: Set an automatic deadline offset relative to the trigger "
+"date *(e.g., `0 days` or `5 days` after previous activity deadline)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:80
+#: 39a95e4648b84b879842863afcf5ddf7
+msgid ""
+"Click the cloud save icon in the upper-left form header (or navigate "
+"away) to save the activity type."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:84
+#: d53d6507e30a414097cab1072bc1fe86
+msgid "3. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:86
+#: d1a26c31e279430c9f7489e6fe25e798
+msgid ""
+"**Activity Restricted to Wrong Model**: If an activity type does not "
+"appear in the Time Off request chatter, verify that the **Model** field "
+"is set to **Time Off** rather than an unrelated model."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:87
+#: 8f1866bff9694d7788aa35e1360076e2
+msgid ""
+"**Chained Activity Did Not Auto-Schedule**: If a follow-up activity was "
+"expected to schedule automatically upon completion, check that **Chaining"
+" Type** is set to **Trigger Next Activity** instead of **Suggest Next "
+"Activity**."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:91
+#: 8b7bc2953c3349e2963e328784b49dcf
+msgid ""
+"**Tip (Advised Settings):** Set automated reminder activities with 3 "
+"business days lead time for pending allocation and leave approval "
+"reviews."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:95
+#: b461bd5b4423421bb80738d28e1272b1
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:97
+#: b4b3f0d13c044870b7bf93fe589f50b4
+msgid ""
+"[Review, Approve, and Manage Team Time Off](./04-review-approve-and-"
+"manage-team-time-off.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:98
+#: b100193c4bbd46ea9064b83b3932c8c4
+msgid "[Configure Time Off Types](./07-configure-time-off-types.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:99
+#: ../../docs/Timeoff/task-guides/11-configure-activity-types.md:100
+#: 54977a3e27934aaf856ea1458774a0d4 8349738bd7bd4e1599e003abb1d6fc93
+msgid ""
+"[Holidays, Mandatory Days, and Activity Specifications](../settings-and-"
+"fields/03-holidays-mandatory-days-and-activity-specifications.md)"
+msgstr ""
+

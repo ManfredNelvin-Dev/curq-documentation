@@ -1,0 +1,358 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md:1
+#: cb7caf72de07424ea105326546b07dc9
+msgid "Notifications and User Preferences Specifications"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md:3
+#: 8bf20c2778644209925d8f38852cb409
+msgid ""
+"This document provides factual specifications and configuration "
+"parameters for notification delivery, focus timers, and channel alert "
+"sensitivity in CURQ."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md:7
+#: 748ab5345ed84e609d272c9a29a70830
+msgid "1. Global Notification Configuration Parameters"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md:9
+#: 80476b45404949908cd03a0cad451568
+msgid "Parameters configured under **Discuss > Configuration > Notifications**:"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 886b5e893b084113b79b4a1c6bdcf640
+msgid "Setting"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 376ed81d35e04675a36ee4ec41bc4413
+msgid "Values / Defaults"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 0af99f42f71a453dbdb2d95b309e159c d1e72a54973c4b19982c12d1ace47472
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 6affb1f6c265417f93f1a34ac828b778
+msgid "**Mute all conversations**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 358ebc72cef949ce8481d78a16adfb0c
+msgid "Enabled / Disabled (Default: Disabled)"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 72932a9bb1ba49dfba8b46104a3be99b
+msgid ""
+"Master focus switch that silences desktop notifications, sound chimes, "
+"and unread counters across all channels."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: eb05ab9c07a2409786f5e6cebefefdaa
+msgid "**Mute duration**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 49250897f3c84c6f8d84760a34cb3868
+msgid ""
+"• 15 minutes<br>• 1 hour<br>• 3 hours<br>• 8 hours<br>• 24 hours<br>• "
+"Until I turn it back on"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: e6ff4491199942ea88cde60a11589d8f
+msgid ""
+"Defines the active timeframe for the master Do-Not-Disturb focus block "
+"before standard notifications resume."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: fd13c9c7172143b39631e9f9fd5ec168
+msgid "**Channel Notifications**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: e57a71e9092848939231fcd5ebc7e856
+msgid "• All Messages<br>• Mentions Only (Default)<br>• Nothing"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: e5ac43101f8a4d33b4ebf95d9431405d
+msgid ""
+"Establishes the system-wide baseline alert rule applied to newly joined "
+"channels."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md:19
+#: f9a867ce4a0a4562845097e159a1bf83
+msgid "2. Channel Notification Level Options"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md:21
+#: 619a4375795746b696528db18a4e4d1f
+msgid "Rules selectable per-channel via the header **Bell** icon:"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 108527146c3746498b2bc35801485e50
+msgid "Notification Level"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: b8cdb9002808438c87272255a186e4e4
+msgid "Visual Bell State"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 62a4f5d60c4d4c5b9e8164a8a2a1fd67
+msgid "Alert Criteria"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: dafdcee417c347759694e1232dc7a01c
+msgid "Operational Use Case"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 033bed66068648fbb52d8d0e855066a0
+msgid "**Use Default**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 81985dd5ba684978a4a4ce6675034fd0
+msgid "Standard Gray Bell"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: fe43912306cc453aa00757de35140834
+msgid "Inherits baseline from global configuration."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 771fe6bd5358433b95b0e7ecf38db120
+msgid "Standard channels."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 4633421f8ff44eacbc7be97d3d1f8250
+msgid "**All Messages**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 55da7882861244ce92fd257387dcd811
+msgid "Solid Blue Bell"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: dd93cea4801d41a1b27c05d4c0631c1b
+msgid "Alerts on every single post sent to the channel."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: a0847b4a27bc45879e05051d1a4da596
+msgid "Critical operations or incident monitoring rooms."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: c81e9dd608c3449a8be8c56621f74a16
+msgid "**Mentions Only**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 2d148f3282e6411984c6c66aaab2b658
+msgid "Bell with Badge"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 592e8996e7ec447a8f3ecb4363f6fc60
+msgid "Alerts only on `@username`, `@channel`, or `@everyone`."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 0ae62e4697324c5e8f772406a599dfdf
+msgid "High-traffic team channels (recommended baseline)."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: f1f6a91b22784506b7238635c2909f0b
+msgid "**Nothing**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 7375931f4dd8430d981cc1db5bc73157
+msgid "Gray Bell with Cross"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: ae62d76415fd4f1993b57f9503e2fa83
+msgid "Completely silences all posts, including general tags."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 567fa737945844178e35498e78fab1c4
+msgid "Background or secondary reference channels."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: d00c237e734e487288beae759eed6918
+msgid "**Muted**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: f77ae23bdf174b19ac68c1ac0bc745a1
+msgid "Red Slashed Bell"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: dbd82c1aa8764756b98fd1ed40e2dda1
+msgid "Temporarily silences alerts for a defined duration."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: b3609c77c354458a82bc5d59fb1f9fb3
+msgid "Temporary focus blocks on specific noisy threads."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md:33
+#: 801522f0f47748778aa28ac7371bc737
+msgid "3. Document Chatter Subscription Event Types"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md:35
+#: 36723b13490643609a710b7f33ffed6e
+msgid ""
+"Subtype triggers available when following business records (Sales Orders,"
+" Invoices, CRM Deals):"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: d0135d7e095c4f4fa6dbb0fdb7aabcd8
+msgid "Event Subtype"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: be8a66377cb848569018454f402460ad
+msgid "Alert Routing"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 1034d66b7d3a4d159c3e073b56359dcd
+msgid "**Discussions**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: a70a7883f80f4e5a80031d10a98df3dd
+msgid "Messages sent directly to followers via the **Send message** tab."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 972f0cfef43b41fdb568626bcc3882da
+msgid "Dispatched to external customer and internal followers."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 71177c64a1524e8abbc0efe90b4f5560
+msgid "**Notes**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 14c00ab3412d4f9bac66ac63f7eee3a6
+msgid "Private internal collaboration logged via the **Log note** tab."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: e682b96c3264410aa7d5c688ad4032f9
+msgid "Dispatched strictly to internal followers with platform access."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 01797126451b431d9875630753ff2b88
+msgid "**Activities**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 350530623db44f20834b2f2e6063fe28
+msgid "Scheduling, updating, or completing planned activities on the record."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: e70a9efd0bf845b4bc985afa6461a5ba
+msgid "Dispatched to the activity creator and assigned owner."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 388fe456c51c4563b55b81b9a85ede6a
+msgid "**Stage Changes**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 451904c041a845ca91d73d2593f7469e
+msgid "Pipeline progression (e.g., Quotation Sent -> Sales Order Confirmed)."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md
+#: 1d68ca007f124a9fbc9d8695624b2b0e
+msgid "Dispatched to all subscribed record followers."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md:46
+#: c0d8c9a4d4cb479b95715677b70d51b5
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md:47
+#: 0abb0baf10fa48f79d649722c1212f58
+msgid ""
+"[Configure Notification Preferences and Do-Not-Disturb](../task-guides/05"
+"-configure-notification-preferences-and-dnd.md)"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md:48
+#: 85479dc85e7d4254b2cdcfc41f7cb541
+msgid ""
+"[Collaborate Using Record Chatter](../task-guides/09-collaborate-using-"
+"record-chatter.md)"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md:49
+#: dbef49e5ca954bb1a45949616c223d83
+msgid ""
+"[Channel and Chat Settings Definitions](01-channel-and-chat-settings-"
+"definitions.md)"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md:50
+#: 7927bf5d3a004d82b97782b443194c7f
+msgid ""
+"[Voice, Video, and Canned Responses Specifications](03-voice-video-and-"
+"canned-responses-specifications.md)"
+msgstr ""
+

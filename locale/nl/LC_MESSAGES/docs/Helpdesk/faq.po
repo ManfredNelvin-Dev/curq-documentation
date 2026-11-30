@@ -1,0 +1,181 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Helpdesk/faq.md:1 975cac9eada14df4b7562522b67ef444
+msgid "Helpdesk FAQ"
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:3 78c08cde80f445e19335e90b9886b3a1
+msgid ""
+"Frequently asked technical, operational, and architectural questions "
+"regarding CURQ Helpdesk, ticket routing, stage workflows, customer "
+"satisfaction ratings, and project task coordination."
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:7 c0516e7aa66449cd9a7cc84465b00ab0
+msgid "1. How do I assign a ticket to an external development project?"
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:8 a13b5d7385c24149a59842ae4775a9c9
+msgid "On the ticket form:"
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:9 72774ae5065c4abc83d7a8fb497d6bd8
+msgid "Locate the **Project** field in the right column."
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:10 a56076d8ea414bbc8005e35738162b83
+msgid "Select the target project workspace *(e.g., `Development`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:11 ede6251424f54c538e611b6542bb28f1
+msgid ""
+"In the **Task** field, select the specific development task *(e.g., "
+"`Frontend development`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:12 817cd46323e8427f8f50bea2c5d24c96
+msgid ""
+"Updates made in the project task cross-link back to the support ticket "
+"chatter."
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:16 bc1cb97b4ce640e2963a1ae4cbef54e6
+msgid ""
+"2. What is the difference between \"Rating when changing stage\" and \"No"
+" rating\"?"
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:17 ec86cf1f3f7a4b6f82b0c3c8e7cd03cf
+msgid ""
+"**Rating when changing stage**: Automatically sends a customer "
+"satisfaction survey via email whenever the ticket transitions into "
+"designated milestone stages *(e.g., Solved or Closed)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:18 42c799b3af2040ae8b49e575884060d5
+msgid ""
+"**No rating**: Disables automated survey dispatches for internal "
+"inquiries, administrative tickets, or non-commercial requests."
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:22 707a0b5bca8244efa9b939b3d7e7f6d6
+msgid "3. How do I group duplicate tickets submitted by the same client?"
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:23 0a9808246f8c4b4bba95d43050b5dcab
+msgid ""
+"Open the primary parent ticket, select the **Related tickets** tab, click"
+" **Add a line**, and select the duplicate ticket number. The chatter "
+"audit trail automatically links both records together."
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:27 904898d3754945fc82462e3318a52590
+msgid "4. Why are tickets in the register showing priority stars?"
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:28 053ef09c5a2a44f5b248503f60acec11
+msgid "The **Priority** field provides rapid visual triage:"
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:29 931f19b0c4e742f39cffc196cc2f4eef
+msgid "0 Stars: Normal priority"
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:30 0855c4cb43ff48b58022c835615ea698
+msgid "1 Star: Low priority"
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:31 d233df91dcd741a79e28b6f010d30cdc
+msgid "2 Stars: Medium priority"
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:32 df9f3842d1c748b9b9b8fb4d928702d0
+msgid "3 Stars: Urgent / critical priority"
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:34 27a94eb240824d9ca8abd8896f68ca8c
+msgid ""
+"Agents can click star icons directly in list or kanban views to escalate "
+"ticket urgency without opening the full edit form."
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:38 36f69077b0244c6b93dcb83276ec063c
+msgid "5. What does the \"Assign to me\" button do on an unassigned ticket?"
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:39 7b6f22a503bd48fe81534e92c5b2176a
+msgid ""
+"When a ticket is routed to a functional department *(such as `Development"
+" Team`)* without an individual specialist assigned, CURQ displays an "
+"**Assign to me** button in the top action bar. Clicking it immediately "
+"assigns the logged-in user to the ticket, updates the team card counters,"
+" logs the claim in the audit chatter, and removes the button."
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:43 66cf19af85994d338b19b8af57075787
+msgid "6. How do I export Helpdesk volume metrics for management reporting?"
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:44 db981fe5bbdc4f12967b576997cb5d25
+msgid ""
+"Navigate to **Helpdesk > Reporting**, confirm you are in the **Pivot "
+"View**, expand the desired row and column dimensions *(e.g., Month "
+"cohorts and Department teams)*, and click the **Download / Export** icon "
+"in the upper-left toolbar. CURQ generates an XLSX spreadsheet reflecting "
+"the on-screen aggregation matrix."
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:48 9ad16075b22240389c5e6beaa0198fd9
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:50 4035613a1958468f9345aeee1b2269f1
+msgid ""
+"[Log and Resolve Your First Helpdesk Ticket](./getting-started/01-log-"
+"and-resolve-your-first-helpdesk-ticket.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:51 23a53951d3c447ff86d7aadd797c4f42
+msgid ""
+"[Configure a Support Team and Automate Ticket Intake](./getting-"
+"started/02-configure-a-support-team-and-automate-ticket-intake.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:52 3ba326c1f1c047b79803cc11e940043c
+msgid ""
+"[Create and Manage Helpdesk Tickets](./task-guides/01-create-and-manage-"
+"helpdesk-tickets.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:53 cdc12723499646c79278a5585158a925
+msgid ""
+"[Understanding Ticket Lifecycle and Routing](./core-concepts/01"
+"-understanding-ticket-lifecycle-and-routing.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/faq.md:54 e356f308cfd34156a6e090f91b804a94
+msgid ""
+"[Helpdesk Ticket and Register Field Definitions](./settings-and-fields/01"
+"-helpdesk-ticket-field-definitions.md)"
+msgstr ""
+

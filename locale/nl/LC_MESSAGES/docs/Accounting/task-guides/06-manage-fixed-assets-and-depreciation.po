@@ -1,0 +1,1271 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:1
+#: 9255dfc9c47144e49411a86c68fd2aa9
+msgid "Manage Fixed Assets and Depreciation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:3
+#: 925eed2fc49540be8be5259b7a227133
+msgid ""
+"Configure asset profiles, register capital assets manually or "
+"automatically from vendor bills, calculate depreciation schedules, post "
+"periodic depreciation journal entries, and process asset disposals in "
+"CURQ Accounting."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:7
+#: 868521362a4244668728eafc6d201855
+msgid "1. Overview"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:9
+#: 3046571f890a4992991d8c555dea59ec
+msgid ""
+"Fixed assets *(such as machinery, vehicles, office furniture, and IT "
+"equipment)* represent long-term capital investments that provide economic"
+" value across multiple accounting years. Under standard accounting "
+"principles, the cost of these assets is not expensed entirely on the "
+"purchase date; instead, it is allocated across the asset's useful "
+"operational life through periodic **depreciation**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:11
+#: 0118e31964b04e2aba65d9506f80a8a7
+msgid ""
+"In CURQ Accounting, the asset management workflow automates this "
+"accounting cycle:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:12
+#: a1b09a081c7540358f54231386d9a5fd
+msgid ""
+"**Asset Profiles**: Define preconfigured depreciation rules, useful life "
+"terms, and general ledger accounts."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:13
+#: c8e1c6f36d2a4eee838715ff73fbc09d
+msgid ""
+"**Depreciation Boards**: Calculate exact periodic depreciation amounts, "
+"residual book values, and posting schedules."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:14
+#: ffbd5db253334aa0b474af6613d70b7d
+msgid ""
+"**Automated Accounting**: Generate and post periodic journal entries "
+"debiting depreciation expense and crediting accumulated depreciation."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:15
+#: 2dfbc0260620470bbeeb28b2385c4941
+msgid ""
+"**Disposal & Sales**: Process retirement, write-offs, or sales of assets "
+"with automated capital gain or loss recognition."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:18
+#: e6e049b1d93547518a1ec3a811ecdb22
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:19
+#: 0abdd8c03e8c4c66bd30baca381f6daa
+msgid "User permissions for **Accounting / Adviser** or **Accounting / Billing**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:20
+#: c3631870cd694e8b86be92807e08a15c
+msgid ""
+"Capital asset balance sheet accounts and depreciation expense accounts "
+"established in your Chart of Accounts."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:21
+#: 3c8b4c9d04cd4815ac7f8a1ea237fb9b
+msgid ""
+"A designated journal for asset depreciation *(typically `Miscellaneous "
+"Operations` or a dedicated `Depreciation Journal`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:25
+#: 1993032c53a2476da82d68420158ea65
+msgid "2. Fixed Asset Registration and Depreciation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:27
+#: 70dea76c72ee408ea851c307800aea5c
+msgid "2.1 Configure an Asset Profile"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:29
+#: 641a28365e2f40a98a665dbe5e92c1bb
+msgid ""
+"Asset profiles serve as templates that standardize depreciation "
+"parameters and general ledger accounts across asset categories."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:31
+#: 56963f46162044cb915065640af1d24f
+msgid ""
+"In the top navigation bar, select **Accounting > Configuration > Asset "
+"Profiles** *(under the **Assets** section of the configuration menu)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:33
+#: 73e00bc6065c49489d20d0e00dcd2e84
+msgid ""
+"![Configuration menu dropdown highlighting Asset Profiles menu "
+"item](../media/043.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:33
+#: de27da029fe74cd6b580fec155bed166
+msgid "Configuration menu dropdown highlighting Asset Profiles menu item"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:35
+#: 58dc1abd612143fda79f4d400422dec7
+msgid ""
+"Review the list of preconfigured profiles *(such as `Inventaris`, "
+"`Machines en installaties`, or `Transportmiddelen`)*, or click **+ New** "
+"to create a custom profile."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:37
+#: 058fabb55da14467b4e09aaa5ff5e724
+msgid ""
+"![Asset Profiles list view displaying preconfigured linear depreciation "
+"profiles](../media/044.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:37
+#: 34d6fd08266d484dbc647374918b4ef4
+msgid ""
+"Asset Profiles list view displaying preconfigured linear depreciation "
+"profiles"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:39
+#: 689e89c82ccb4747a60bff8d2f5380b2
+msgid ""
+"Open an existing profile *(such as `Inventaris`)* or click **+ New** to "
+"configure profile parameters:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:40
+#: 081d352679df496a814b12d9fa2fe15a
+msgid "**Name**: Descriptive asset category *(e.g., `Inventaris`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:41
+#: 12c5a434fc5244f6b20cf6b021deaa64
+msgid ""
+"**Asset Groups**: Link to an asset classification group *(e.g., `02 "
+"Materiële vaste activa`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:42
+#: 4220922293d84c66b297f268faa68a6f
+msgid "**Journal**: Dedicated depreciation journal *(e.g., `Depreciations`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:43
+#: 8e0f9fb75fe9422d89fdaebe274e83c1
+msgid "**Accounting Accounts**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:44
+#: 0d6ce3522dac4915a795f8ff14634b8f
+msgid ""
+"**Asset Account**: Capital acquisition account *(e.g., `0215010 "
+"Verkrijgings- of vervaardigingsprijs inventaris`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:45
+#: fdc1cff6f1784644b71b8f799afa65f0
+msgid ""
+"**Depreciation Account**: Accumulated depreciation balance sheet contra-"
+"account *(e.g., `0215020 Cumulatieve afschrijvingen en "
+"waardeverminderingen inventaris`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:46
+#: 8d2dbbae41f5477989037c72bf39dab2
+msgid ""
+"**Depr. Expense Account**: P&L depreciation expense account *(e.g., "
+"`4102090 Afschrijvingen inventaris`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:47
+#: 31c88d11eacc4687909bf5d27b1e6f04
+msgid "**Depreciation Dates**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:48
+#: 8b791211c87c473ea306417a164f97ec
+msgid "**Time Method**: Select **Number of Years or end date**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:49
+#: dec9512973f848a48a32a9c32f6666f7
+msgid "**Number of Years**: Useful life span *(e.g., `5` years)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:50
+#: 94fe8978a4474921a622da6cda870b6f
+msgid "**Period Length**: Select calculation interval *(e.g., `Month`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:51
+#: 21f94162dc234b7391f0dc0bb19e9f46
+msgid "**Depreciation Method**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:52
+#: 51d22347a52e4c0fb84d3ee444a3b068
+msgid "**Computation Method**: Select **Linear** *(or Declining Balance)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:53
+#: 8e8069a736444af3ae25a4ffeb03a138
+msgid ""
+"**Prorata Temporis**: Enable this checkbox so that the first month's "
+"depreciation is calculated proportionally from the asset's in-service "
+"start date."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:55
+#: 26b365c81ab9407992f93c1ada3bccf6
+msgid ""
+"![Asset Profile form view for Inventaris showing general ledger account "
+"mappings, 5-year monthly linear method, and prorata "
+"temporis](../media/045.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:55
+#: ec1c7492430346c98fc0b03d45e63e07
+msgid ""
+"Asset Profile form view for Inventaris showing general ledger account "
+"mappings, 5-year monthly linear method, and prorata temporis"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:57
+#: e50c0d85d14849f4979db1ac20bc19d4
+msgid "Click **Save** *(or return to the profile list)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:61
+#: 8c45c470fa684322b68b52cb135fe362
+msgid "2.2 Register a Capital Asset Manually"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:63
+#: 152baa8069a1409ba53380acdefe3637
+msgid ""
+"When entering existing assets during migration or recording capital "
+"investments not created directly from invoices:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:65
+#: 58c64b725c1c4f1a88134f10e62471e3
+msgid "In the top navigation bar, select **Accounting > Assets > Assets**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:66
+#: 17dff76571d64f1e81c04b8e35ce5682
+msgid "Click **+ New**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:67
+#: e9b10126d8ca40b6a9f2d9727169454e
+msgid "In the asset header:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:68
+#: d9f5a5940d7541039f26d38f8a5452d3
+msgid ""
+"**Asset Name**: Enter the legal title or identifier *(e.g., `Fairphone 5 "
+"Test Devices - QA Lab`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:69
+#: 5a51bf7ebbf34198a40fd633e47a49b9
+msgid ""
+"**Reference**: Enter an internal inventory tag, serial number, or barcode"
+" *(e.g., `AST-FP5-2026-01`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:70
+#: 204c7008a42a408f8842635e4f14b56d
+msgid "Under the **General** tab:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:71
+#: 4fcdddb458ab4c8fa87697a0b61d7ef8
+msgid ""
+"**Asset Profile**: Select your preconfigured profile *(e.g., "
+"`Inventaris`)*. CURQ automatically imports account mappings, depreciation"
+" methods, and period lengths."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:72
+#: 6439bd6142714825b033fbecb1fdcf65
+msgid ""
+"**Purchase Value**: Enter the net purchase price excluding deductible VAT"
+" *(e.g., `€ 2,400.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:73
+#: 8cfba34b69d84da38c066212f7f60ccd
+msgid ""
+"**Asset Start Date**: Select the date the asset is placed into service "
+"*(e.g., `10/01/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:74
+#: ce247d69b11e43dc8ef0eb76f4ef516b
+msgid ""
+"**Partner**: Select the vendor who supplied the asset *(e.g., `Fairphone "
+"B.V.`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:76
+#: a68f87f1b326482e8b05d1fd71480a7e
+msgid ""
+"![Asset form in Draft status showing Fairphone 5 test devices configured "
+"with Inventaris profile](../media/046.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:76
+#: 96eae63e5e44482fa0b52453d7b11fbb
+msgid ""
+"Asset form in Draft status showing Fairphone 5 test devices configured "
+"with Inventaris profile"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:78
+#: 9c6cd93b279c4d5e9642d33981e151eb
+msgid ""
+"Review the imported calculation parameters under **Depreciation Dates** "
+"and **Depreciation Method**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:79
+#: f0f46149ea04404aa767a109c55955cc
+msgid ""
+"Confirm **Period Length** is set to `Month` and **Number of Years** is "
+"set to `5`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:80
+#: a979e07d152b471eae59601a41491399
+msgid "Confirm **Prorata Temporis** is active."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:81
+#: 7d989926474248a9a971f37120e0b4f2
+msgid "Click the **Depreciation Board** tab and click **% Compute**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:82
+#: f602874a66fa4d40bb2cfe274e4cd978
+msgid ""
+"CURQ calculates the complete 5-year amortization schedule *(61 total "
+"rows: 1 initial base row and 60 monthly instalments)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:83
+#: 746a870588474ee199985828ee3c32ba
+msgid ""
+"Notice that the first month's depreciation on `10/31/2026` is computed as"
+" `€ 40.99` due to prorata day weighting (31 days in October), followed by"
+" standard `€ 40.00` monthly instalments."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:84
+#: 87c93f10c8b94e5eab01075246ebdc02
+msgid ""
+"Verify the schedule columns: **Type**, **Date**, **Days**, **Amount "
+"Already Depreciated**, **Amount**, and **Next Period Depreciation**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:86
+#: bd94f539033a4b0ea263c5ba69ae233f
+msgid ""
+"![Depreciation Board table displaying computed 5-year monthly linear "
+"depreciation schedule](../media/047.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:86
+#: fdea37d2bf5549d99eaddbe1e64601f3
+msgid ""
+"Depreciation Board table displaying computed 5-year monthly linear "
+"depreciation schedule"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:90
+#: 3ea900a48f964951ab72911ed6eae4a7
+msgid "2.3 Confirm and Activate the Asset"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:92
+#: 3dc84d5658d14f0e936b3e6ddfc16be6
+msgid ""
+"Generating the depreciation board keeps the asset in **Draft** status, "
+"allowing adjustments prior to general ledger posting."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:94
+#: 1d75a82558fc4aa2abb61da23668350f
+msgid "Review the generated lines on the **Depreciation Board**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:95
+#: b3572969a9194bf4b3f219e93662c274
+msgid ""
+"If necessary, manually adjust individual line dates or amounts to reflect"
+" historical depreciation already recorded in a prior accounting system."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:96
+#: a2ad01fe48a6409a81e6bcee427de237
+msgid "In the top action bar, click **Confirm Asset**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:97
+#: b0c4d096281b48028e2e225818f30532
+msgid "The status changes from **Draft** to **Running**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:98
+#: b4453c82103740d585b78e9556671fb9
+msgid ""
+"The draft deletion icons disappear, and a **Create Move** action button "
+"appears on each unposted scheduled line."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:99
+#: 29b2c1631a5a485b9ed1db48383193d8
+msgid ""
+"New header controls appear: **Set to Draft** *(to revert and recalculate "
+"if needed)* and **Remove** *(to dispose of or sell the asset)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:101
+#: d8b6bba01f1d4eb6b9ae835981ffff0b
+msgid ""
+"![Active asset in Running status showing Create Move action buttons for "
+"monthly depreciation lines](../media/048.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:101
+#: 531d5d89083747758edc87f1bff8a8b9
+msgid ""
+"Active asset in Running status showing Create Move action buttons for "
+"monthly depreciation lines"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:105
+#: 1a54f56fa6a045fb928802603d60dd65
+msgid "2.4 Post Periodic Depreciation Journal Entries"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:107
+#: e059585dad8f4de4922f08b165ab8d01
+msgid ""
+"Depreciation amounts on active assets must be posted to the General "
+"Ledger at the end of each accounting period *(month-end or year-end)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:109
+#: 6f667003fe7346ae81cc18856d8b7d80
+msgid "2.4.1 Method A: Batch Posting Across All Active Assets"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:110
+#: 1227822085fa4069a4f8e1a03ae73a7e
+msgid "In the top navigation bar, select **Assets > Compute Assets**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:112
+#: d206fb5712cb4690a8be8a4a8970d36c
+msgid ""
+"![Assets menu dropdown highlighting Compute Assets menu "
+"item](../media/051.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:112
+#: 635206815f1f4e4eb8381613a11d1940
+msgid "Assets menu dropdown highlighting Compute Assets menu item"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:114
+#: 3ed6c021b17e4160b594a49aaa50dced
+msgid "In the **Compute Assets** pop-up dialog:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:115
+#: 52c2bf646c9c4940b7ce49fc79696d2e
+msgid ""
+"**Date**: Set the cutoff date *(e.g., `10/31/2026` for October month-"
+"end)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:117
+#: d6d657877de84b1994a3ecb2cbb41915
+msgid ""
+"![Compute Assets pop-up dialog showing cutoff Date "
+"field](../media/052.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:117
+#: 4d1b8c37bcf043c58eeb653e824d2563
+msgid "Compute Assets pop-up dialog showing cutoff Date field"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:119
+#: 7df0f8306f324cf8a4b1b9b78a5e7e8f
+msgid "Click **Compute**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:120
+#: 67bc212e33b24d5c966fe5d9193d2ea7
+msgid "CURQ evaluates all assets in **Running** status."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:121
+#: e301d47920c04d4c8eac1329a5b4e1d3
+msgid ""
+"Generates and posts general ledger journal vouchers for all unposted "
+"depreciation lines falling on or before the selected cutoff date."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:122
+#: 1ad27a8ae0894abda43f16d251cc183e
+msgid "Posts:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:123
+#: 695b84b5ff244cd5bd36139190046ff8
+msgid ""
+"**Debit**: `4102090 Afschrijvingen inventaris` *(P&L Depreciation "
+"Expense)*"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:124
+#: 4bf629b9957f4f348453b335373121df
+msgid ""
+"**Credit**: `0215020 Cumulatieve afschrijvingen en waardeverminderingen "
+"inventaris` *(Balance Sheet Contra-Asset)*"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:126
+#: 0e882b8c3f2641ab90c2564299af2023
+msgid ""
+"![Created Asset Moves dashboard view showing batch depreciation "
+"execution](../media/053.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:126
+#: f4c8b5556ca94894a4d58b9e149cfc5f
+msgid "Created Asset Moves dashboard view showing batch depreciation execution"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:128
+#: 0507de7a8d7a4ee39e2b74817c8a2ca3
+msgid "2.4.2 Method B: Posting Individual Asset Lines Directly"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:129
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:213
+#: 997f8fc6be5a45688ee99241e41f755c f3d5b892a3a146449e838f3d312e40dd
+msgid "Open the active asset in **Accounting > Assets > Assets**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:130
+#: 494e3fc49fb9488ab82a6ec0ce9bc035
+msgid ""
+"On the **Depreciation Board** tab, locate the target period row *(e.g., "
+"the first line dated `10/31/2026` for `€ 40.99`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:131
+#: 48b22032f3984447b1bae0da53c8718e
+msgid "Click the **Create Move** button on that row:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:132
+#: 0e13d35bb44841729849322f38b6d8a1
+msgid "CURQ generates and posts the journal voucher immediately."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:133
+#: 931f02e158314e95aa7ff61426082a8e
+msgid "The **Posted** checkbox for that line becomes checked."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:134
+#: a2be99f3dd9443ef91b7e36904f3413c
+msgid ""
+"The header financial figures update automatically: **Depreciated Value** "
+"increases to `€ 40.99` and **Residual Value** decreases to `€ 2,359.01`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:135
+#: 70b076b169ac4cae94cc6647d1fcd68c
+msgid ""
+"The line actions update to provide **View Move** *(to inspect the general"
+" ledger voucher)* and **Delete/Reverse Move** *(to unwind the entry if "
+"posted in error)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:137
+#: ab3077ddc3d94448bdaeb1738189b68e
+msgid ""
+"![Depreciation board with first monthly instalment posted showing updated"
+" residual value and View Move link](../media/049.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:137
+#: 7f9016af0ea04491a7cd02866c715c65
+msgid ""
+"Depreciation board with first monthly instalment posted showing updated "
+"residual value and View Move link"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:139
+#: 3a7854fb791b437caf8c87ce08c82ac5
+msgid ""
+"Click **View Move** on the posted row *(or click the **Journal Entries** "
+"stat button in the header)* to review the balanced debit/credit voucher "
+"in the general ledger:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:140
+#: ae3aadf30d554cd9ac36997c733d672e
+msgid ""
+"**Sequence Number**: Officially assigned as `DEPR/2026/10/0001` under the"
+" `Depreciations` journal."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:141
+#: 6a320d5a151e4156a3bf2eba2b10d984
+msgid "**Accounting Date**: `10/31/2026`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:142
+#: 7744a676ac384e2992c6c67845341bec
+msgid "**Lines**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:143
+#: 9906aa8038c24327a83c6b7e441d13cb
+msgid ""
+"**Debit**: `4102090 Afschrijvingen inventaris` for `€ 40.99` "
+"*(operational P&L expense)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:144
+#: c57c09cc47534874a2f129ad2d5bc0b9
+msgid ""
+"**Credit**: `0215020 Cumulatieve afschrijvingen en waardeverminderingen "
+"inventaris` for `€ 40.99` *(balance sheet contra-asset reducing asset "
+"book value)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:145
+#: 3f8373c650a749698ed4dd3d46b88f6b
+msgid ""
+"**Audit Link**: A stat button **Asset(s): 1** links directly back to the "
+"parent asset record."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:147
+#: ef54b95ec77e46ecb5a04286255b59de
+msgid ""
+"![Posted depreciation journal entry DEPR/2026/10/0001 showing balanced "
+"debit and credit lines](../media/050.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:147
+#: a5128fa7223b4a08a59cb844fc557002
+msgid ""
+"Posted depreciation journal entry DEPR/2026/10/0001 showing balanced "
+"debit and credit lines"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:149
+#: 0200e9fdfbbd47e5a4ea4d431da97973
+msgid ""
+"Return to **Assets > Assets** to confirm that the asset register displays"
+" the updated amortized figures:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:150
+#: fccd3e6ae0ed4b03afffcd3b0d411ed3
+msgid "**Depreciation Base**: `€ 2,400.00`"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:151
+#: 12d2aa766e8043b6b1846b68326727f7
+msgid "**Depreciated Value**: `€ 40.99`"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:152
+#: 264280bc0cf74bc7a24d7dcfd1521d18
+msgid "**Residual Value**: `€ 2,359.01`"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:154
+#: 49c1bddc18874c3f8ba38f5d7e900407
+msgid ""
+"![Assets list view showing updated depreciated and residual "
+"values](../media/054.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:154
+#: 27663059e97e46c2a581bd3512fec2ba
+msgid "Assets list view showing updated depreciated and residual values"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:156
+#: 0ef2bef2c64c4f9b97626b0abe66d2b9
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Fixed Assets and Financial Reports Field "
+"Definitions](../settings-and-fields/05-fixed-assets-and-financial-"
+"reports-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:160
+#: a231e4666b864914a092dce8820b621f
+msgid "3. Automatically Generate Assets from Vendor Bills"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:162
+#: 0af3007f09f9499fa04e192949f3cb55
+msgid ""
+"CURQ can eliminate manual data entry by automatically generating capital "
+"asset draft records when vendor bills are confirmed."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:164
+#: c516dcc743f1493a8393fd76e9805a97
+msgid "Configure your Chart of Accounts:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:165
+#: c76cf8641ee84646a0f9a57061b4caf9
+msgid "Navigate to **Accounting > Configuration > Chart of Accounts**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:166
+#: 746c403319af45209b8c0460ac94b7c1
+msgid ""
+"Open your asset balance sheet account *(e.g., `0215010 Verkrijgings- of "
+"vervaardigingsprijs inventaris`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:167
+#: 04ab96fa5dc7430485cc85af51841c80
+msgid "Verify that **Asset Profile** is set to `Inventaris`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:168
+#: 9ecc64c2f0f94aa1b44be2add62ec5f6
+msgid "Create and validate a vendor bill:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:169
+#: afaae660b1b1476bb1313cd5993f71a5
+msgid "Navigate to **Accounting > Vendors > Bills > + New**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:170
+#: 445b22a1e1b64c67a486183b06991b07
+msgid "Select the **Vendor** *(e.g., `Acme Technologies`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:171
+#: 953b793e00cf465a901393cb11efe3d3
+msgid ""
+"Enter the **Bill Reference** *(e.g., `INV-ACME-001`)* and set the **Bill "
+"Date** *(e.g., `10/29/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:172
+#: 7ee999e1244047cd8716a0b421853e13
+msgid ""
+"Under the **Invoice Lines** tab, select the **Product** *(e.g., `Fair "
+"Phone 5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:173
+#: fcd7fcd6eac841c0aab036ddf405042a
+msgid ""
+"Verify the balance sheet **Account** is set to `0215010 Verkrijgings- of "
+"vervaardigingsprijs inventaris`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:174
+#: 30fdfb15bdde427c9ba41556ecea265e
+msgid ""
+"CURQ automatically populates the **Asset Profile** (`Asset Pro...`) "
+"column with `Inventaris`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:175
+#: e06ccb4cacbc4f93a3fe7930a846cbbd
+msgid "Set the purchase **Price** *(e.g., `1,200.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:177
+#: 27a23a6a3851431880ae4d6d1ec6cb61
+msgid ""
+"![Draft vendor bill with asset balance sheet account and Inventaris asset"
+" profile](../media/056.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:177
+#: 6b8908aa500540a48280e44b01e9352f
+msgid ""
+"Draft vendor bill with asset balance sheet account and Inventaris asset "
+"profile"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:179
+#: 7cb083b1a96445f0a3fd6ebe2515c7d4
+msgid "Click **Confirm**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:180
+#: e382a62c5c0742fc88f332334c7cd214
+msgid ""
+"The bill transitions to **Posted** and is assigned a sequence number "
+"*(e.g., `BILL/2026/10/0002`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:181
+#: 675b83de4cba4b0dbccf07da98c9114f
+msgid ""
+"CURQ automatically creates a linked capital asset record and logs the "
+"creation in the chatter *(e.g., `This invoice created the asset(s): "
+"BILL/2026/10/0002 - Fair Phone 5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:182
+#: ecec572dde634b8ea309808f39b35292
+msgid "A smart button **Asset(s): 1** appears in the top-right header."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:184
+#: 9cbc5f31a4464f689af0edca2d6636c1
+msgid ""
+"![Confirmed vendor bill showing Posted status and Asset smart button in "
+"header](../media/057.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:184
+#: 4b4f1d9d101e4e17a6b6ed0e66cf960e
+msgid ""
+"Confirmed vendor bill showing Posted status and Asset smart button in "
+"header"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:186
+#: e5c3126cc6ea4dbc804d5d176a338b55
+msgid "View and activate the generated asset:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:187
+#: 91058e2dd3ce4bbda6354cc0bbca8c5e
+msgid ""
+"In the top-right stat button row of the vendor bill, click **Asset(s)** "
+"*(or navigate to **Accounting > Assets > Assets**)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:188
+#: 6613113511854714a97eb5465950a2e0
+msgid "Open the newly created asset record *(e.g., `Fair Phone 5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:189
+#: 51c63b66e91e45318548f14c0b3befbd
+msgid ""
+"Review the pre-populated asset properties inherited from the bill line "
+"and asset profile:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:190
+#: da033a54851b41e2bd2230f1cf57e9a7
+msgid "**Asset Name**: `Fair Phone 5 (Black)`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:191
+#: c97d69792989449996c5fbf1f026b37a
+msgid "**Reference**: `BILL/2026/10/0002`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:192
+#: ebecfb3143be4eef89810ae6491dc03e
+msgid "**Depreciation Base / Purchase Value**: `€ 1,200.00`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:193
+#: 13e93a3c8bff49408912115cd346fc5a
+msgid "**Asset Start Date**: `10/29/2026`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:194
+#: 7814161e64884817a7450a1af81a76cd
+msgid "**Asset Profile**: `Inventaris`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:195
+#: b0e99d1615a046abb1bdd603bf63797c
+msgid "**Partner**: `Acme Technologies`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:196
+#: b3d9d20150fe4f8cb737cec3946acc25
+msgid ""
+"**Depreciation Method**: `5` Years, `Linear`, with `Prorata Temporis` "
+"enabled."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:198
+#: 3cf3e03b197a474386006b07c8810b76
+msgid ""
+"![Generated draft fixed asset record with pre-populated values from the "
+"vendor bill](../media/058.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:198
+#: 8c8d0557a8974a238076a669d6d4b0f1
+msgid ""
+"Generated draft fixed asset record with pre-populated values from the "
+"vendor bill"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:200
+#: 38deaf1be7774bc99bf6d89105df753c
+msgid ""
+"*(Optional)* Click the **Depreciation Board** tab to review the pre-"
+"computed monthly amortization schedule."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:201
+#: ae29fd3caaad485db1dca68c1cb4f8f3
+msgid "Click **Confirm Asset** in the top action bar:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:202
+#: 3971465956e44ca5bc7d63881f5825fd
+msgid "The asset transitions from **Draft** to **Running**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:203
+#: ee6165516b6945fda1160e7e6d14de69
+msgid ""
+"The record is officially entered into the asset register, enabling "
+"periodic depreciation runs and activating the **Set to Draft** and "
+"**Remove** management actions."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:205
+#: 757048b41c8e4f3694d97d97a7b7f9d1
+msgid ""
+"![Confirmed fixed asset record in Running status with active management "
+"buttons](../media/059.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:205
+#: fd7d66e758aa4bcca5ee815a54527d57
+msgid ""
+"Confirmed fixed asset record in Running status with active management "
+"buttons"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:209
+#: 05955b4490db4e47bd540f887c0a13f8
+msgid "4. Sell or Dispose of an Asset"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:211
+#: 924dd9059ce442b4afac97edb0071492
+msgid "When an asset is retired due to obsolescence, theft, damage, or sale:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:214
+#: 2de3174c7d244caa8f2dce3b779ff276
+msgid "Click **Remove** in the top action bar."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:215
+#: 0cce9e4f9e1841b1b633aea414d13f05
+msgid "In the **Generate Asset Removal entries** dialog:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:216
+#: 98006633e97a41d28abd37ee0a5e47ea
+msgid ""
+"**Asset Removal Date**: Enter the date the asset left service *(defaults "
+"to current date, e.g., `10/29/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:217
+#: 80e8c8a65f714a8f86cda873a338ef4e
+msgid ""
+"**Force accounting date**: Specify an explicit general ledger date if "
+"overriding the removal date *(optional)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:218
+#: e612b2b41ce94e5db30e7ef1915cffbf
+msgid "**Sale Value**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:219
+#: c401ee4844994236a55daea6ac976e5b
+msgid "For scrap, write-offs, or retirements with zero recovery: leave `0.00`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:220
+#: bc00da0380e243e6ae13cc454bf482e2
+msgid ""
+"For asset sales: enter the negotiated gross selling amount *(e.g., `€ "
+"500.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:221
+#: b78c40ee27a04d76aca7b909fa2a4d35
+msgid ""
+"**Removal Entry Policy**: Select **Gain/Loss on Sale** *(or Residual "
+"Value)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:222
+#: dfe3fbc04f2b4d7784681c7094efebde
+msgid ""
+"**Plus-Value Account / Min-Value Account**: Select the general ledger "
+"accounts for capital gain or loss on disposal *(if not pre-set on the "
+"asset profile)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:224
+#: d4bf6500ee724b94b6b4e795e9497ba6
+msgid ""
+"![Generate Asset Removal entries pop-up dialog showing removal date, sale"
+" value, and gain/loss policy](../media/055.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:224
+#: 00ae69652f37414489f69707db0bc077
+msgid ""
+"Generate Asset Removal entries pop-up dialog showing removal date, sale "
+"value, and gain/loss policy"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:226
+#: c113c8423dfd449bad6c33490207ead4
+msgid "Click **Generate Removal entries**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:227
+#: c151dda05d5347c4be89aef92b11db44
+msgid "CURQ creates a closing journal voucher:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:228
+#: aa0ae40d0cea459fa3de13a2d054faae
+msgid "Removes the original purchase cost from the asset account."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:229
+#: 1da91814c66e4b97a9458b060fa19e51
+msgid "Reverses the cumulative balance in accumulated depreciation."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:230
+#: 4e18cf11e2af40cd9b362cf9d2db6e1b
+msgid ""
+"Posts net difference to **Loss on Disposal** *(Expense)* or **Gain on "
+"Disposal** *(Income)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:231
+#: 7fe6a642b8134168ace7c88604d8d783
+msgid "The asset status transitions from **Running** to **Removed**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:235
+#: 660a2b36929641008929c93548be8fe5
+msgid "5. Generate and Audit the Financial Assets Report"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:237
+#: 06cd9d8005ef41598d4bf6eccb6b15c8
+msgid ""
+"To produce an audit-ready financial statement of capital assets, "
+"acquisition costs, and accumulated depreciation:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:239
+#: 5e950aefe2bd4eda8e7d614d302bad83
+msgid "Navigate to **Accounting > Reporting > Financial Assets report**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:240
+#: 8c6373e9ea7e45f98c0a73b603a74fc1
+msgid "In the **Financial Assets report** dialog:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:241
+#: c4aad88c3290432dbbcaf913853b191d
+msgid ""
+"**Asset Group**: Select the target asset profile or leave default *(e.g.,"
+" `01 Immateriële vaste activa` or `Inventaris`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:242
+#: e2c2dcd6a9754cd0be5b65808df2ee06
+msgid ""
+"**Start Date**: Enter the beginning date of the fiscal audit period "
+"*(e.g., `10/01/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:243
+#: 012eb8284e8c4ab48d5e9afa7a7cc869
+msgid ""
+"**End Date**: Enter the closing date of the fiscal audit period *(e.g., "
+"`10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:244
+#: 0c7e58b07f7d403cb81c7e469125370c
+msgid ""
+"**Include draft assets**: Leave unchecked to report only officially "
+"confirmed, active capital assets *(enable only if projecting future "
+"depreciation for unconfirmed assets)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:246
+#: d35114ae194b43949356ed563b1559d7
+msgid ""
+"![Financial Assets report modal showing Asset Group, Start Date, End "
+"Date, and Include draft assets](../media/188.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:246
+#: b0b68aebf4c148fcb6d740a4e1c73e88
+msgid ""
+"Financial Assets report modal showing Asset Group, Start Date, End Date, "
+"and Include draft assets"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:248
+#: 68cc3461b7e4481f8c84bf423af413de
+msgid "Click **Generate Report**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:249
+#: c52d7a7c21434624a38f26b2168666d7
+msgid ""
+"CURQ compiles the capital asset register, detailing initial acquisition "
+"costs, depreciation posted during the period, accumulated depreciation to"
+" date, and net book residual value."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:253
+#: 3e994cf8fcf2424ea608370bc98201e7
+msgid "6. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:255
+#: 81b6c51735e84a9baa59609b0ef0a5d4
+msgid ""
+"**Modifying an Active Asset**: Once an asset is in **Running** status, "
+"core purchase value and start date fields are locked. To modify "
+"depreciation terms, click **Modify Depreciation** *(or **Reset to Draft**"
+" if permitted by fiscal lock date rules)*, adjust calculation variables, "
+"and re-compute the schedule."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:256
+#: 0e7dc93c48a34784b36c2e2c28ef08b5
+msgid ""
+"**Fiscal Lock Date Prevents Depreciation Posting**: If a periodic batch "
+"compute falls inside a locked fiscal period, CURQ will reject posting. "
+"You must either advance the compute date to an open period or have an "
+"authorized accounting administrator temporarily adjust the fiscal lock "
+"date."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:257
+#: 2e24cad8ee3e449da93bc2628ad3656e
+msgid ""
+"**Negative or Discrepant Residual Values**: If an asset's salvage value "
+"exceeds its net acquisition value, the calculation engine will fail. "
+"Ensure salvage values are set equal to or lower than purchase costs."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:258
+#: defd9d0dca5f41a39b690c1345857c4d
+msgid ""
+"**Reversing Erroneous Asset Disposals**: If an asset was removed by "
+"mistake, locate the disposal journal entry in **Accounting > Accounting >"
+" Journal Entries**, click **Reverse Entry**, and re-open the asset "
+"record."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:262
+#: cbcb76e4df5e45899958eea794e06a2a
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:264
+#: 9da258ebeec54864b2045f03ea47da84
+msgid "[Create and Process Vendor Bills](./02-create-and-process-vendor-bills.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:265
+#: 78a32c9ce6624ea9bbc0bbcc35edb294
+msgid "[Create Manual Journal Entries](./05-create-manual-journal-entries.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:266
+#: e3f3d46bf4b046bfbc59fb53969068d6
+msgid ""
+"[Customer Invoice and Vendor Bill Field Definitions](../settings-and-"
+"fields/01-customer-invoice-and-vendor-bill-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:267
+#: bc260959bf6e4a3c8f0b635499fca082
+msgid ""
+"[Understanding Double-Entry Bookkeeping and Journals](../core-concepts/01"
+"-understanding-double-entry-bookkeeping-and-journals.md)"
+msgstr ""
+

@@ -1,0 +1,530 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md:1
+#: 0ea92ee2ba344408ad5497b2ccf60244
+msgid "Sales Configuration and Delivery Settings"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md:3
+#: 4d561c7e9afb4c019fb0dd57c0443d6b
+msgid ""
+"This document provides factual specifications for invoicing policies, "
+"delivery provider settings, sales margin calculations, and system error "
+"recovery tables in CURQ 18 Sales."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md:7
+#: c51687b49ad44297bd9b5a7323584e6a
+msgid "1. Invoicing Policies Comparison"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md:9
+#: ff69507f2ec7468d90e25bd4ce185b6e
+msgid ""
+"**Warning - Cross-System Impact (Invoicing Policy):** Setting physical "
+"storable products to **Ordered quantities** allows invoicing customers "
+"before warehouse dispatch. If inventory is delayed, out-of-stock, or "
+"backordered, this creates premature customer disputes and premature VAT "
+"recognition in CURQ Accounting. For all physical inventory, **Delivered "
+"quantities** is strongly advised to prevent premature billing "
+"liabilities."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 8c643651bce24cefbe8673b719b26c1c
+msgid "Attribute"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: f1f8da46ba9648919d4abf3134a777ec
+msgid "Ordered Quantities"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: f7939040ae6d4816a292065cd145002f
+msgid "Delivered Quantities"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 8bde9b04e330412aba679d27694264ac
+msgid "**Trigger Mechanism**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 4227e5da1b754e528248a04e91f3345e
+msgid "Immediate upon sales order confirmation."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: c8f9301e6eb74dc79785b8a0dfe7edd3
+msgid "Warehouse delivery slip validated."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 3498e3a7105049b09d83176ec1d1bdaa
+msgid "**Quantity Invoiced**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 69a09b8330e34e8898fe18733c42ddd9
+msgid "Equals product quantity on the sales order line."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 8811343d5a0e41a584f89600edd07ac6
+msgid "Equals delivered quantity on validated warehouse moves."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: ea50e4660fc941bd8d6b723e3af709b7
+msgid "**Partial Shipments**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 95931eb13f644d27a1a4c83336dc6e8b
+msgid "Bills full order amount upfront."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 588066c1a1be4b62b149455e32d9bdf0
+msgid "Bills only physical units actually dispatched."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: fa17635447e4435aaf88dfafca5f5901
+msgid "**Recommended Use**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 5eeb9057d918448cbbe677346975d59f
+msgid "Standard services, prepayments, digital software."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 47ae4a4c518c41febe1e9aaf5d3ac877
+msgid "Physical goods, fragile shipments, B2B wholesale freight."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: f11e5ff90d17437ab2d23b3f01fed445
+msgid "**Accounting Risk**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: a6011ad02ff94861a24a7c598c53ee91
+msgid "Deferred revenue liabilities if fulfillment fails."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 13ad348e57914dd38ffc191cd90ac474
+msgid "Unbilled accounts receivable if billing runs lag delivery."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md:21
+#: 56b3bef488e4457fbe8a57f0464940bf
+msgid "2. Delivery Provider Configuration Fields"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: b02e70f1d59c4c6fa65d9ebf9413b14a
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: a2aef6bf70f344d4ae87e58ae08e69c8
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: b2b6f559feb141bdb16d0ca4a4abfa2a
+msgid "**Fixed Price**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: abf87b03045646aca2c2b16539fcc4c6
+msgid "Flat shipping rate applied to order when using Fixed Price delivery."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 8e11c76c9c424970add181d4cf4a0a11
+msgid "**Free if order amount is above**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 082b38acfeec43b699871633b2d398ff
+msgid "Subtotal threshold above which shipping fee drops to € 0.00."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: b1b59c39ca1a4b7e80c4dcdd44a253df
+msgid "**Condition Variable**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 79550e15fdbe4ce08c2cb58f25e63e8d
+msgid ""
+"Variable evaluated in rule-based shipping (`Weight`, `Volume`, `Price`, "
+"or `Quantity`)."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 65ab5d1a8324460b9d799b438a132409
+msgid "**Operator**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 526ae21cf31649148ffe7e4ddaf95cf9
+msgid "Rule-based comparison criteria: `<=`, `<`, `=`, `>`, `>=`."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 74ca5e40ea704b7f839e4adb25975419
+msgid "**Delivery Cost**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 9eca03ea7d07455990e04794375b65db
+msgid "Fixed base fee plus marginal variable rate per kg or unit."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: d64022ea015149968a4f84c3f974dc3e
+msgid "**Public Key**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: fcbd66f119464109b36a17b76a72ae12
+msgid "API authentication key from Sendcloud dashboard for carrier integration."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: fd6366dbe1f74707a815a91144f9c734
+msgid "**Secret Key**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 47f8ce5e06264bf8aae261cdc5fef211
+msgid "Cryptographic secret for live Sendcloud carrier API calls."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: de3756da6a374070ba0277054b33ce2a
+msgid "**Shipping Service**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 07aded19f9414c9299f426920156b097
+msgid "Contracted parcel service product *(e.g., DHL, PostNL, UPS)*."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md:36
+#: a31a3c726b4e4a358462b8f169017466
+msgid "3. Sales Margin Calculations"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md:38
+#: e6e49408cbe84800996db7578bdd4ce7
+msgid ""
+"**Line Margin**: Gross profit calculated as unit selling price minus unit"
+" cost, multiplied by the ordered quantity."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md:39
+#: d82c98a7ebc44e968686f21de950d5fe
+msgid ""
+"**Line Margin (%)**: The gross profit percentage of the line's untaxed "
+"subtotal."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md:40
+#: 95efee43bd39451b9a85a24e7470d010
+msgid ""
+"**Order Margin Total**: The aggregated gross profit across all order "
+"lines on the quotation."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md:41
+#: 4503b46ae96142c8893f52249a35d0d0
+msgid ""
+"**Order Margin Total (%)**: The total gross profit divided by the order's"
+" untaxed total amount."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md:42
+#: 092a4c5e402a454da4da12ebe8e756d4
+msgid ""
+"All margin calculations evaluate figures **excluding sales taxes** to "
+"prevent regional tax rate differences from distorting commercial "
+"profitability."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md:46
+#: b8ad7e0b96e54fc3889b05765c9608e0
+msgid "4. System Validation Errors & Recovery Lookup"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 908d20b90c8a4587ad8c00d10b683236
+msgid "Error Message"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 00816b03e4b34c129bdd17113d42b1ea
+msgid "Probable Cause"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 83a6358539f941229e73895e2032906b
+msgid "Corrective Action"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 39fccb0159614c39897060df8f96a093
+msgid "**\"There are no invoiceable lines\"**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 615af4b9bfbe447db7da10d8a308616b
+msgid ""
+"Product invoicing policy is set to *Delivered quantities*, but zero "
+"delivery slips have been validated."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: d7337a48c5644e35ace222f12ca5aae4
+msgid ""
+"Open the **Delivery** smart button and click **Validate** on the picking "
+"slip, or switch product policy to *Ordered quantities*."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: c4e655484f68435ca7fccc96ad037aa8
+msgid "**\"You cannot modify a locked order\"**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: f07f1bae467d4fbc90586031751e04a6
+msgid ""
+"**Lock Confirmed Sales** is active in settings and order has reached "
+"confirmed state."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: ecbc6dfb139c4b7e9c9d6fdc642b6201
+msgid ""
+"Click **Unlock** in the top action bar to enable line edits, make "
+"modifications, and re-lock."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 169913db1454449a89899ad309b92e31
+msgid "**\"No matching delivery method found\"**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 9ae198b66a5d4cea8ac0f36229f6d0e1
+msgid ""
+"Customer delivery address does not match any **Availability** territory "
+"filters."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 3a3d44358b3a4d7aaad51ef7b687f2a7
+msgid ""
+"Add the customer's country or state to the delivery method's availability"
+" tab or leave filters blank for global support."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 54d57e7373b6494684e793686e631e0a
+msgid "**\"Cannot convert between units\"**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: e61426483bcb432b9356159589ff1a3f
+msgid ""
+"Sales order line UoM belongs to a different measurement category than the"
+" product master UoM."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 69cdc722cb124ad1b34ecbd6447f9274
+msgid ""
+"Select a Unit of Measure belonging to the same measurement category "
+"*(e.g., Weight vs. Unit)*."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: a3b2d51dfa6b454d913ade5658720104
+msgid "**\"Currency mismatch\"**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 03225652201c4f4db2eaa53bfd2bfe32
+msgid ""
+"Quotation pricelist currency differs from customer or company accounting "
+"currency without exchange rates."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 11b8971a515e44d58b73f36754711ea3
+msgid ""
+"Verify that active exchange rates exist in **Accounting > Configuration >"
+" Currencies**."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md:58
+#: b321edc8b0394ea8b2e0a923e4c09ea9
+msgid "5. Operational Edge Cases and System Rules Reference"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: e9355ac84b37425284531f658ac17f78
+msgid "Operational Scenario / FAQ Query"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 8e27d400d524495381886f23eedcab31
+msgid "System Behavior"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 059ca6c0491449baa9cbdf3f8b85fbf5
+msgid "Resolution / Best Practice"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 2c564a13714540f89614c0c25258f8fd
+msgid "**Can sales staff change prices or items after a customer signs online?**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 8bf62e79bdf743719b24e835fdd30d15
+msgid ""
+"Once signed online, CURQ locks the document to protect the legal "
+"agreement."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 33e260639d35484bae47946e1f0624a4
+msgid ""
+"No. Once a customer signs online, CURQ locks the document. To change "
+"items or prices, sales staff must cancel the order or create a new "
+"revised quotation."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 1ecc1b6644004c7c979c2bcdd33a8895
+msgid "**What happens if a customer wants to pay by check or bank wire offline?**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: fe73627e5ea44e508eb51bc3fe87fd0f
+msgid ""
+"Sales staff can bypass portal gateway payment requirements from the "
+"backend."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 69e673709b90442f99b3af448912fad1
+msgid ""
+"Sales staff can open the quotation in the backend and click **Confirm** "
+"directly. This confirms the sales order right away without requiring an "
+"online payment."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 38ae66917c9a40e0af334b818f6c800b
+msgid "**Why is the Cost field hidden on some product forms?**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 41f24b3b9f8040908eb7470b0f7c044d
+msgid ""
+"When products possess multiple variants, the cost input on the master "
+"template is hidden."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 0e04e438db914e00ae005fdd87dc5293
+msgid ""
+"When a product has multiple variants *(such as colors or sizes)*, CURQ "
+"hides the cost on the main template. Open the **Variants** stat button "
+"and enter specific procurement costs on each individual variant record."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: cfd0685f7a8341bea4fd4c7a2b811f6a
+#, python-format
+msgid ""
+"**Can we ask for a partial deposit like 20% or 50% instead of full "
+"payment online?**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 25b7b229f35f4311b18076b23a1d60c5
+#, python-format
+msgid ""
+"Upfront deposit percentages rather than 100% full prepayment can be "
+"enforced."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md
+#: 02092b9506514d85a8b7cc029e727362
+msgid ""
+"Yes. In the quotation **Other Info** tab, check **Online Payment** and "
+"enter any deposit percentage you want *(e.g., `20.00 %` or `50.00 %`)*. "
+"The customer only needs to pay that deposit to confirm the order."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md:69
+#: a34d8d00f3e1482d83599bc3cf74cc81
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md:70
+#: b91a5a7ceb654528896fe82e70d21ec0
+msgid "[Invoice Sales Orders](../task-guides/04-invoice-sales-orders.md)"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md:71
+#: 6e15439ce16243539e81492f58effbaf
+msgid ""
+"[Sales Reporting and Analytics](../task-guides/13-sales-reporting-and-"
+"analytics.md)"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md:72
+#: b526c802e03e4eb59ac2e182425781ab
+msgid ""
+"[Understanding Invoicing and Fulfillment](../core-concepts/02"
+"-understanding-invoicing-and-fulfillment.md)"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md:73
+#: 0072fee715bb4759a51bfc181ca221f1
+msgid ""
+"[Quotation and Sales Order Field Definitions](01-quotation-and-sales-"
+"order-field-definitions.md)"
+msgstr ""
+

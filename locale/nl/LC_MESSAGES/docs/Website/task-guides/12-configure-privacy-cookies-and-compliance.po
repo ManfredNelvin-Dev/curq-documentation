@@ -1,0 +1,385 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:1
+#: 0e3d66aa84d249439e1c9ed2dd831976
+msgid "Configure Privacy, Cookies, and Compliance Policies"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:3
+#: d18fd6884dc54c53af87925551fe173e
+msgid ""
+"This guide details configuring GDPR cookie consent banners, privacy "
+"policies, terms of service agreements, blocked tracking domains, and "
+"customer portal registration policies in CURQ 18."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:6
+#: 79bc802682d8411e984082307b9927df
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:7
+#: 2a48dcadb408449d8f3d646d733f946f
+msgid ""
+"**Administration**: User must have **Settings** rights to access and "
+"modify system configurations."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:8
+#: 614ead967c8647eaa0d03fc5431136df
+msgid ""
+"**Website**: User must have **Editor and Designer** access rights to "
+"manage website settings."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:10
+#: 2ca01d5a71c14c578b063cacf1a2c285
+msgid ""
+"**Warning (Configuration Advisory):** Modifying privacy, cookies, and "
+"compliance requires administrative privileges. Because misconfiguration "
+"can lead to operational disruptions or workflow errors, configuration by "
+"a user administrator with the assistance of an authorized CURQ advisor or"
+" consultant is advised."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:15
+#: ac4105f2ba6c4b16b47a55c95aba0679
+msgid "1. Cookie Consent Banner and Tracking Protection"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:17
+#: 42d9b821d20446cc8ae09b7691d0a9b9
+msgid "1.1 Enable and Customize the Cookie Consent Banner"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:19
+#: 12dfe6585f334a6788d1987c93a0a0c8
+msgid "Display a legal cookie consent banner informing visitors of site cookies:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:21
+#: 739d55ab20f943b5b0079fbe91bc78a6
+msgid ""
+"For field explanations, allowed values, and privacy setting "
+"specifications, see [**Privacy, Cookie Compliance, and Account Settings"
+"**](../settings-and-fields/04-privacy-cookie-compliance-and-account-"
+"settings.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:23
+#: 27fe6aaecad04dd395169c70c78e8e79
+msgid "In the backend, open the **Website** application."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:24
+#: 8839a29093734e17ab8624568705f9f3
+msgid "Click **Configuration** > **Settings**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:25
+#: 88000713a13449e9bfc4f6850d1a56ad
+msgid ""
+"In the header bar under **Settings of Website**, select your target "
+"website *(for example, `My Website`)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:26
+#: 45a8f4139226414f904bca47fdaecd73
+msgid "Scroll down to the **Privacy** configuration block."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:28
+#: 28c78f04cc9f448080a480176695082e
+msgid ""
+"![Privacy configuration block in Website Settings showing Cookies Bar, "
+"Block tracking 3rd-party services, Shared Customer Accounts, Customer "
+"Account options, and Ecommerce Access](../media/146.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:28
+#: e55da0f6ec3c4112a703f02a6cf34473
+msgid ""
+"Privacy configuration block in Website Settings showing Cookies Bar, "
+"Block tracking 3rd-party services, Shared Customer Accounts, Customer "
+"Account options, and Ecommerce Access"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:30
+#: af8672b002b048ab84f67e7129b228bb
+msgid "Check **Cookies Bar** to activate the floating banner on the storefront."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:31
+#: db2d49589ff64ad0834b1e70ee90df19
+msgid ""
+"When active, visitors arriving on any public web page see the consent bar"
+" anchored to the bottom of the viewport:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:33
+#: 5d57c1f21d6c4ee197f082c596dbc023
+msgid ""
+"![Storefront shop page displaying the floating Cookies Bar with Cookie "
+"Policy link and consent action buttons](../media/148.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:33
+#: 555756f8f06b47c59fb9b49c94706be0
+msgid ""
+"Storefront shop page displaying the floating Cookies Bar with Cookie "
+"Policy link and consent action buttons"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:35
+#: 262d499e0554454287b21578b84b2932
+msgid "**Only essentials**: Limits cookies to required session data."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:36
+#: ff95643df2eb4244864942d57a996986
+msgid "**I agree**: Grants full consent for analytics and third-party media."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:37
+#: a4bd73b0ef34471d99b27bb1c18ef964
+msgid "**Cookie Policy Link**: Automatically links to `/cookie-policy`."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:41
+#: 4c43f679487c4c86ac70388578ed0011
+msgid "1.2 Block Third-Party Tracking and Add Blocked Domains"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:43
+#: a096674a89264e58bc9ac5767a9f6b05
+msgid ""
+"Prevent external platforms and embeds from loading until user consent is "
+"recorded:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:45
+#: 1dd1dfd7e2794514b1f461a8366abc05
+msgid ""
+"For default blocked platform lists, domain formatting syntax, and script "
+"behavior, see [**Third-Party Tracking and Blocked Domains**](../settings-"
+"and-fields/04-privacy-cookie-compliance-and-account-settings.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:47
+#: d55479eabd954d1893f87bc67a145085
+msgid ""
+"In **Website** > **Configuration** > **Settings** > **Privacy**, check "
+"**Block tracking 3rd-party services**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:48
+#: 37c2aafbd1ca4cce897037fe6cdfcfcf
+msgid ""
+"CURQ automatically suppresses embeds from YouTube, Vimeo, Facebook, "
+"Twitter, and Google services until the visitor clicks **I agree**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:49
+#: 35d2ca0c02394fce9c73e5dd6af3e802
+msgid ""
+"Click the **Add domains to the block list** button to launch the domain "
+"editor:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:51
+#: 00fd0e541b1c405eb0208840a4225193
+msgid ""
+"![Add external websites modal dialog for configuring custom third-party "
+"tracking domain blocks](../media/147.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:51
+#: dc495c43b060474288c798810ccd42ba
+msgid ""
+"Add external websites modal dialog for configuring custom third-party "
+"tracking domain blocks"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:53
+#: 2a177a70c92c45599322d90bcec87622
+msgid ""
+"In the text area, enter any custom external service domains *(such as "
+"`www.example.com`)*, one per line."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:54
+#: 80c03210a79847e4863a66eb4b78b7f6
+msgid "Click **Save** to enforce domain blocks immediately."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:58
+#: a9c6d2ff568e4f6ebfef4cd6fd621423
+msgid "2. Customer Account Governance and Catalog Access Rules"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:60
+#: fa283e938499490fb3c3e4f2ea9ae357
+msgid ""
+"2.1 Configure Customer Account Registration and Multi-Website Shared "
+"Logins"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:62
+#: add2bf4039414a4fa643284dbdc04798
+msgid ""
+"Regulate how customers onboard and authenticate across your web "
+"properties:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:64
+#: fb2e617c45ee4c6e881d03c8152375fe
+msgid ""
+"For self-registration policies, default access rights, and cross-website "
+"credential rules, see [**Customer Account Authentication Policies"
+"**](../settings-and-fields/04-privacy-cookie-compliance-and-account-"
+"settings.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:66
+#: db08f685d39d48a1a52587e074109bad
+msgid ""
+"Under **Shared Customer Accounts**, check **Accounts are usable across "
+"all your multiple websites** if you operate multiple brand storefronts "
+"and want customers to authenticate globally with one set of credentials."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:67
+#: bda4b0cbc44e483a926ffac9cd824569
+msgid "Under **Customer Account**, choose your onboarding policy:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:68
+#: d1d0c725a493451787db6f106ac948eb
+msgid ""
+"**On invitation** *(B2B mode)*: Restricts registration. New portal users "
+"can only access their documents after staff dispatches an email "
+"invitation via **Contacts** > **Action** > **Portal Access Management**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:69
+#: 3f87ba1db6194edb98efc556c955bef3
+msgid ""
+"**Free sign up** *(B2C mode)*: Displays a **Sign up** link on the login "
+"page for public self-registration."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:70
+#: 06b75b0541924797aab94b356f58db80
+msgid ""
+"If Free sign up is enabled, click **Default Access Rights** to verify the"
+" permission groups assigned to newly registered customer accounts."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:74
+#: de24abf2a39a488d8b75b175c5583bf1
+msgid "2.2 Restrict eCommerce Catalog Access to Logged-In Customers"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:76
+#: b26d9e54f6bd4732b102f7afeda3ad2b
+msgid ""
+"Protect wholesale pricing or member catalogs behind account "
+"authentication:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:78
+#: 8b4b23df26314fd481672edc5b29fcd8
+msgid ""
+"For public vs authenticated catalog visibility rules and redirect "
+"behaviors, see [**eCommerce Access Restriction Policies**](../settings-"
+"and-fields/04-privacy-cookie-compliance-and-account-settings.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:80
+#: fadb596b0c164a538edad968b60b0ff3
+msgid "Under the **Ecommerce Access** setting, choose storefront visibility:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:81
+#: c315c326f16d4d73893668b5fb3395e2
+msgid ""
+"**All users**: Entire storefront (`/shop`) and prices are open to "
+"anonymous guests."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:82
+#: d3400d823ee44e6e9a9e6d42d333446c
+msgid ""
+"**Logged in users**: Locks catalog browsing, product prices, and shopping"
+" carts behind portal login. Anonymous guests are automatically redirected"
+" to the login form."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:83
+#: 8ca8e7380a744aec872dc420747c286e
+msgid ""
+"Click **Save** in the top-left corner of the settings view to apply "
+"changes."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:87
+#: 68ba787960e94a98bf82b400b1033e69
+msgid ""
+"**Tip (Advised Settings):** Enable GDPR-compliant cookie consent banners "
+"with explicit opt-in for marketing cookies and published privacy policy "
+"links."
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:91
+#: aa1030b00c09431eb13b9a26dbdf1eaa
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:93
+#: dc03b0173d584f8bab49329c9f6e7e51
+msgid ""
+"[Privacy, Cookie Compliance, and Account Settings](../settings-and-"
+"fields/04-privacy-cookie-compliance-and-account-settings.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:94
+#: c698642eb7294ddfa43f826ecd0b87d1
+msgid ""
+"[Website Configuration and Domain Settings](../settings-and-fields/01"
+"-website-configuration-and-domain-settings.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:95
+#: 2420332f0cb64031b2693264355355a7
+msgid ""
+"[Manage Webpages and Redirections](./03-manage-webpages-and-"
+"redirections.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:96
+#: f56bb64cd6fd4a3da8e1cfcfa6bed3c7
+msgid ""
+"[eCommerce Shop and Checkout Settings](../settings-and-fields/02"
+"-ecommerce-shop-and-checkout-settings.md)"
+msgstr ""
+

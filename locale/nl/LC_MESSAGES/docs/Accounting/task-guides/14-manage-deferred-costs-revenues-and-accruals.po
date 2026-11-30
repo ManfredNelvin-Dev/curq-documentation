@@ -1,0 +1,908 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:1
+#: 119054abdd054064bf1c063e36029f70
+msgid "Manage Deferred Costs, Revenues, and Accruals"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:3
+#: 7581e257cff0418da53096a940c3e76a
+msgid ""
+"In accrual accounting, revenues and expenses must be recognized in the "
+"accounting period in which they are earned or incurred, rather than when "
+"cash is received or paid. CURQ provides automated **Cost and Revenue "
+"Spreading** to distribute multi-period transactions *(such as annual "
+"software subscriptions, prepaid insurance, annual rent, or maintenance "
+"retainers)* evenly across months, quarters, or custom intervals."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:5
+#: 2f168a21768d4c4e99a9c0da33ba03c6
+msgid ""
+"This guide explains how to set up spread templates, link spread schedules"
+" directly to customer invoice and vendor bill lines, manage spread "
+"tables, and generate periodic recognition journal entries."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:8
+#: 08dac91a2ee1498ba5e5837e18f9e267
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:9
+#: eecf2bdcd24c4b3fb7b619e105588f42
+msgid ""
+"Ensure that appropriate balance sheet accrual and deferral accounts are "
+"configured in your Chart of Accounts:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:10
+#: 91108f5ed01c47dba3b948281dfc1635
+msgid ""
+"**Deferred Revenue / Accrued Liability**: Account for unearned customer "
+"income *(e.g., `2101010 Vooruitontvangen bedragen` or `Overlopende "
+"passiva`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:11
+#: b3a704e33f904986a4b4df94d14d61d8
+msgid ""
+"**Deferred Expense / Prepaid Asset**: Account for prepaid supplier "
+"expenses *(e.g., `1301010 Vooruitbetaalde kosten` or `Overlopende "
+"activa`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:12
+#: 7c74a2085cbc400096b2b14bd0ee7679
+msgid ""
+"**Revenue Account**: Operating income account receiving monthly "
+"recognition entries *(e.g., `8001010 Omzet`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:13
+#: ded3b49f1ece47f0a582c0d7f8edceae
+msgid ""
+"**Expense Account**: Operating expense account receiving monthly cost "
+"entries *(e.g., `4301010 Huurkosten` or `4401010 Softwarelicenties`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:14
+#: ebe5974e7041497c815abb63c9cb1dfe
+msgid ""
+"Confirm that an appropriate **Miscellaneous Operations** journal exists "
+"to record periodic spreading adjustments without mixing them into "
+"customer sales or vendor purchase journals."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:18
+#: f74c757cb6394ffdbb416eb877cb6d9f
+msgid "1. Revenue and Expense Spread Scheduling"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:20
+#: f6f522eeb0aa4030a457a870f7fc1dbf
+msgid "1.1 Access Spread Tables in Accounting"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:22
+#: a2dec8b7b41c4a479be72ca5f56950c0
+msgid "In the top navigation bar, select **Accounting > Spread Costs/Revenues**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:24
+#: 4566f4d1410040fbbe59a820adc9ad85
+msgid ""
+"![Accounting dropdown menu highlighting Spread "
+"Costs/Revenues](../media/136.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:24
+#: 07a3600f12a74a5084eebbcd81bc338f
+msgid "Accounting dropdown menu highlighting Spread Costs/Revenues"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:26
+#: 2f1503491ca34ed4a2a2b8ac349a162c
+msgid "CURQ opens the **Cost / Revenue Spread** overview dashboard:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:28
+#: d8794b76d164421faf8e4bda373cb201
+msgid "![Cost and Revenue Spread list view](../media/149.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:28
+#: d69d6dfd09324109811938e4131cf89a
+msgid "Cost and Revenue Spread list view"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:30
+#: dc6a9be27d794e7785e0d9ccf5981a25
+msgid "To create a standalone schedule manually, click **+ New**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:32
+#: 764baf1caa1f4883b2ed2c4e980062b8
+msgid "![Spread Board creation form](../media/150.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:32
+#: b11ba417d3f943e6a902f607a592e313
+msgid "Spread Board creation form"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:34
+#: 583a00114e354857a199fc0b6193383f
+msgid "Select the **Details** tab to review currency and analytic assignments:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:36
+#: 3fac8ad9236445f997973395f4e5be70
+msgid ""
+"![Spread Board Details tab showing Currency and Analytic "
+"Distribution](../media/151.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:36
+#: 3fc4d81fe0584f928c2a325fc20fb11f
+msgid "Spread Board Details tab showing Currency and Analytic Distribution"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:38
+#: 622b02a762b64764b57eef85402e519e
+msgid "Return to the main form and configure the amortization parameters:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:39
+#: b4346ad623e74e118311832b11a4e566
+msgid ""
+"**Spread Board Name**: Enter a contract identifier *(e.g., `Annual Cloud "
+"Subscription 2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:40
+#: 9f1989dca7784cc8b6a41c57ab4ba971
+msgid ""
+"**Invoice Type**: Select `Customer Invoice` *(for customer revenue)* or "
+"`Vendor Bill` *(for supplier expenses)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:41
+#: 11b06caa5caf44e0bb7421b7e2ae4464
+msgid ""
+"**Debit Account**: Select the Balance Sheet deferral liability account "
+"(`1210240 Vooruitontvangen huren`)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:42
+#: 97a1505a884440eabf1e5129f23883ea
+msgid ""
+"**Credit Account**: Select the P&L operating revenue account (`8010100 "
+"Huuropbrengsten`)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:43
+#: e24912fda80a48bc94b0acb9ada8a861
+msgid ""
+"**Estimated Amount**: Enter the total principal to be amortized *(e.g., "
+"`1,200.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:44
+#: ad287f00d8b94d51bae6bf2aa7fe2a5c
+msgid "**Number of Repetitions**: Set to `12` monthly installments."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:45
+#: ae0b42b91560493d9afb3d8785aa39ca
+msgid "**Period Type**: Set to `Month`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:46
+#: 75df27132406448892d3e74f2c48b23d
+msgid "**Start Date**: Enter the inception date *(e.g., `10/01/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:48
+#: ff272538db874e65986d54abe57bc796
+msgid ""
+"For chart of accounts configurations, allowed journals, and account "
+"classifications, see [**Chart of Accounts Field Definitions"
+"**](../settings-and-fields/02-chart-of-accounts-and-taxes-field-"
+"definitions.md#1-chart-of-accounts-field-definitions)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:50
+#: d44edc4ca4214203992430a2607b217e
+msgid "Click the Save icon:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:51
+#: a4c03d13c3ad4ec080bef1d2fcd361e3
+msgid ""
+"CURQ saves the spread board record and displays the pending unposted "
+"balances:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:53
+#: c93cf56e7c5048afa24e616fea5586d3
+msgid ""
+"![Populated Spread Board for Annual Cloud Subscription "
+"2026](../media/152.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:53
+#: bb332a72e224402389bb16b7ace8090d
+msgid "Populated Spread Board for Annual Cloud Subscription 2026"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:55
+#: 147503c0c6b14daa808b6309830fc155
+msgid ""
+"In the top action bar, click **Recalculate unposted lines** *(or "
+"**Recalculate entire spread**)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:56
+#: e6016b24b56c406c83ac939b080e594a
+msgid ""
+"CURQ immediately computes and populates the multi-period installment "
+"schedule:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:58
+#: 5053225bbc024a08965f182cacc4e476
+msgid ""
+"![Spread Board with computed monthly recognition schedule "
+"lines](../media/153.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:58
+#: 080288f82f794207818c40349bf4b8b1
+msgid "Spread Board with computed monthly recognition schedule lines"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:60
+#: 56b56cb912e541b2b23273a6a06b157e
+msgid "Observe the generated elements:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:61
+#: b4934250c320407b9f32af8c3a179b82
+msgid ""
+"**Spread Lines Table**: 12 rows are scheduled from `10/31/2026` through "
+"`09/30/2027`, each recognized at `€ 100.00`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:62
+#: 1bdf65f07ba74d1e904651bf164a6a6a
+msgid ""
+"**Create Move Action**: Each individual installment line features a **▶ "
+"Create Move** button to post the monthly recognition voucher."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:63
+#: 6044141fda3e4957b4b7d96de10bd056
+msgid ""
+"**Undo Spread Action**: An **Undo spread** button appears in the top "
+"header, allowing you to discard calculated lines and return to draft "
+"parameters if modifications are needed."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:67
+#: 2cfae7c25d8d410d84b4ca82d70d74a1
+msgid "1.2 Spread Revenue from a Customer Invoice Line"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:69
+#: 290e8c3da9c2407b8d2fbec5052b65ab
+msgid ""
+"Revenue spreading can be linked directly to an invoice line while a "
+"customer sales invoice is in **Draft** status:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:71
+#: 9ad8d8ebc3e64e0f8c22486afc3584be
+msgid ""
+"Navigate to **Customers > Invoices** and click **+ New** (or open an "
+"existing invoice in **Draft** state)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:72
+#: 06000360697543eb919da0d3ed813bb5
+msgid ""
+"Enter the **Customer** *(e.g., `Acme Technologies`)*, **Invoice Date**, "
+"and **Payment Terms**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:73
+#: 6d5dbdea8c654fb0b7524b0e8e7cd7be
+msgid ""
+"In the **Invoice Lines** tab, click **Add a line** and enter the billable"
+" product and price *(e.g., Product: `Cloud Hosting Standard`, Price: "
+"`1,200.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:74
+#: e0762c683bac4cca9b17cb03ed5ef459
+msgid ""
+"On the far right of the invoice line, click the circular arrow icon "
+"(**Spread Revenue icon**):"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:76
+#: 6de4df954b694d8f8c81f964779bbb94
+msgid "![Draft customer invoice with spread icon highlighted](../media/156.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:76
+#: 96ac970c20114309ac4ac9cb7e40b003
+msgid "Draft customer invoice with spread icon highlighted"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:78
+#: d04fd1ee2b854829ac9a8b3e0d94826c
+msgid "The **Link Invoice Line with Spread Board** configuration modal appears:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:80
+#: e3824340fa304f99821e74061a1d2f90
+msgid "![Link Invoice Line with Spread Board modal](../media/157.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:80
+#: 2463a1cadad74fe18db9d83bc4f16111
+msgid "Link Invoice Line with Spread Board modal"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:82
+#: a98d0bb1a57e43e7866081ecf3c10fdc
+msgid "Select your linking method:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:83
+#: 2ac5491576fb4a4abba683431f5a4b51
+msgid ""
+"**Link to Existing Spread Board**: Under **Spread Board**, select an "
+"active pre-created schedule *(e.g., `Annual Cloud Subscription 2026`)*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:85
+#: 8c03f1573a3a4e9c98a7ff273c2986fe
+msgid "![Spread Board selected in linking modal](../media/158.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:85
+#: 8689c140330140adb667cbe9b0c2ae97
+msgid "Spread Board selected in linking modal"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:87
+#: 0eec519f7a564aaf96bff50a7fe9186d
+msgid ""
+"**Create from spread template**: Select a pre-configured template to "
+"inherit amortization intervals and accounts automatically."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:88
+#: f3d4c2e0517d4cfc819d0bb3cb9c455d
+msgid ""
+"**Create new spread board**: Opens a blank spread board form to configure"
+" custom period repetitions and accounts directly."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:89
+#: 43e0383c40e4434081905fa1083c9ddb
+msgid "Click **Confirm**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:90
+#: bc051367bbe443ffb1ded8a9ec1264c1
+msgid ""
+"CURQ binds the spread schedule to the invoice line and opens the linked "
+"spread board:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:92
+#: 8d1094fb926641eba0c094f3d400d9b7
+msgid ""
+"![Spread Board linked to Invoice Line with Unlink Invoice Line "
+"button](../media/159.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:92
+#: 1a55ce58a2be4dd7b3dbfa0f9b15880d
+msgid "Spread Board linked to Invoice Line with Unlink Invoice Line button"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:94
+#: d9c6ea4dcaf64420a568f17b2d0979a5
+msgid "Observe the linked document properties:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:95
+#: 4a808b901de74e7b9977e1803a96f4e1
+msgid ""
+"**Journal Entry**: Automatically displays the source document *(e.g., "
+"`Draft Invoice`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:96
+#: 83aceeb833734f948932fb6434a24bd6
+msgid ""
+"**Invoice Line**: Displays the specific product line item *(e.g., `Cloud "
+"Hosting Standard`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:97
+#: 516819151fad45b58ce53d4b953c5859
+msgid ""
+"**Unlink Invoice Line**: An action button appears in the header, allowing"
+" you to disconnect the schedule if an incorrect board was linked."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:98
+#: 140b0f7385174ffc9117cd558162a7b5
+msgid ""
+"Return to the invoice and click **Confirm** in the header to validate and"
+" post the invoice to the sales ledger."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:103
+#: 9c8a0bd1db814723b0b435e9ba8130ad
+msgid "1.3 Spread Expenses from a Vendor Bill Line"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:105
+#: 994cdc0cd85e4f21bb0227550961fbd8
+msgid ""
+"Prepaid supplier expenses *(such as annual commercial insurance, upfront "
+"building rent, or software licenses)* are amortized using the identical "
+"mechanism on the purchase ledger:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:107
+#: 0739e5f2757b4094bb77b6112e4e719f
+msgid ""
+"Navigate to **Vendors > Bills** and click **+ New** (or open a draft "
+"vendor bill)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:108
+#: 60e83fcb41604a86876eda7ebe2ed937
+msgid "Enter the **Vendor**, **Bill Date**, and **Accounting Date**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:109
+#: 430027ea8bc94c79bcf984c9bdff3745
+msgid ""
+"In the **Invoice Lines** tab, record the expense item *(e.g., Product: "
+"`Annual Commercial Property Insurance`, Amount: `€ 2,400.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:110
+#: 7f3be39d59974af29d7e16b0b60a61cf
+msgid "Click the circular **Spread Cost icon** on the bill line."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:111
+#: 7a44b87e4b2842f985cb67028c0412a5
+msgid ""
+"In the configuration modal, select **Create from Spread Template** and "
+"choose `Annual Prepaid Expense (12 Months)`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:112
+#: 9ac80aaa258643fcb05a4731e6d6cd72
+msgid ""
+"Confirm that the **Balance Sheet Account** points to prepaid assets "
+"(`1301010 Vooruitbetaalde kosten`) and the target **Expense Account** "
+"points to operating insurance expenses (`4301010`)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:113
+#: a1f6b40b8d8742b5bc42a8373aeac0e8
+msgid "Set the amortization **Start Date** and click **Confirm**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:114
+#: 1b9ecaf283a74503bc488b269f04bde7
+msgid "Confirm and post the vendor bill:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:115
+#: 4b3c416494214886b3149503a9720ffe
+msgid ""
+"The bill credits Accounts Payable (`1600000`) for `€ 2,400.00` and debits"
+" Prepaid Assets (`1301010`) for `€ 2,400.00`. No immediate expense hits "
+"the Profit and Loss statement upon billing."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:119
+#: 34ad5b85d5ee4201b95aaf87dded2e1c
+msgid "1.4 Review and Manage the Spread Schedule"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:121
+#: bd0b7aaccb6d457c8963fbd6bc0e16c8
+msgid ""
+"Once linked from an invoice or bill, the schedule can be reviewed under "
+"**Accounting > Spread Costs/Revenues**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:123
+#: 604e31141fe646b0aa6f6505f3362f5c
+msgid "Open the generated spread table record."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:124
+#: c994f64109554d9fb58bd42e51295e69
+msgid "Review the header configuration:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:125
+#: 099660936d564554b6840683a99755a7
+msgid "**Total Amount**: Gross amount to distribute *(e.g., `€ 1,200.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:126
+#: 6a3264a1329c417d9424fbb6c0d6397d
+msgid ""
+"**Auto-Post Lines**: When checked, CURQ automatically generates and "
+"confirms accounting entries as each recognition date arrives. When "
+"unchecked, entries remain in `Draft` status for manual accountant review."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:127
+#: 3c1e0ca22b6c432d8808009e5d9ea8ec
+msgid "Select the **Spread Lines** tab to inspect the installment breakdown:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:128
+#: 07da026258b346a081409953cbe52a1a
+msgid "Each row displays a scheduled installment:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:129
+#: 7829d61da5944a0db0f029a626c6c6fa
+msgid ""
+"**Recognition Date**: The monthly date on which the expense or revenue "
+"will be booked *(e.g., `10/31/2026`, `11/30/2026`, etc.)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:130
+#: f9ae1d8ec76c4647af3e06f671de94db
+msgid ""
+"**Amount**: The calculated portion for that period *(e.g., `€ 100.00` per"
+" month)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:131
+#: f6ed1b6283f64d9ba04e34bf40adae7a
+msgid ""
+"**Target Account**: The operating income or expense account receiving the"
+" debit or credit."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:132
+#: 160ce1b059624014b8a4c8b70261284b
+msgid ""
+"**Status**: Displays `Draft` (future unposted line) or `Posted` "
+"(committed general ledger voucher)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:133
+#: 84f37c9d46624690a831cc977f97771d
+msgid "**Journal Entry**: Link to the generated accounting voucher once posted."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:137
+#: e8e06ac6982647c2a7b6a129818cda52
+msgid "1.5 Post Periodic Accrual Journal Entries"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:139
+#: 39284210a8d742b8aeadc25a82bd70fd
+msgid "To commit spread installments to the General Ledger:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:141
+#: 888260cb2b274279a12b83dfb4bd6569
+msgid "1.5.1 Option A: Manual Recognition Voucher Creation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:142
+#: 34baa7cb26ec4bef8a6cbbca6e95abbe
+msgid "Open the spread table and navigate to the **Spread Lines** tab."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:143
+#: 7ad3ba84f00442519260dc582b6eb100
+msgid ""
+"Locate the line due for recognition *(e.g., installment 1 dated "
+"`10/31/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:144
+#: 53999aca60574a038d0d1bdb78db971d
+msgid "Click **▶ Create Move** on that specific line:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:146
+#: 0df5166ae7324e2fb2206095367dbea6
+msgid ""
+"![Spread Board with posted recognition move "
+"MISC/2026/10/0003](../media/154.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:146
+#: cdfb6534b68e4fe28d3f19cac13fdb55
+msgid "Spread Board with posted recognition move MISC/2026/10/0003"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:148
+#: 7f4babbee2c44fadadd9562ab54e4150
+msgid "Observe the accounting updates:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:149
+#: a3e79c10b8514a169815cdef0884cdfe
+msgid ""
+"CURQ generates and commits the recognition voucher to the general ledger "
+"*(e.g., `MISC/2026/10/0003`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:150
+#: 2421b0df2776444cafbf4f4bd13155e5
+msgid ""
+"Debits Deferred Revenue (`1210240 Vooruitontvangen huren`) for `€ 100.00`"
+" and Credits Operating Revenue (`8010100 Huuropbrengsten`) for `€ "
+"100.00`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:151
+#: 6fed0071ecb64ae398a3ec48ad487feb
+msgid "The **Journal Entry** column records the permanent voucher reference."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:152
+#: 83aaf1e4b4e74d539593b73f80e24547
+msgid ""
+"Line action buttons update to **View Move** *(to open the generated "
+"journal entry)* and **Delete Move** *(to cancel and unpost the entry if "
+"adjustments are required)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:153
+#: 94aabb37e0604fdb8438a8b312aceb36
+msgid ""
+"Click **View Move** on the posted installment row to inspect the "
+"accounting voucher:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:155
+#: 58881282d2e74642838cb66aec75c7f2
+msgid "![Generated recognition Journal Entry MISC/2026/10/0003](../media/155.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:155
+#: 3b04a39f67df42a398bb6787b13aab84
+msgid "Generated recognition Journal Entry MISC/2026/10/0003"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:157
+#: dd0551e9253b4cc3a130df8173a8dfe4
+msgid "Confirm the voucher details:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:158
+#: b4499a44d6624e46a5ab3b049cacdac0
+msgid ""
+"**Status**: Reaches **Posted** status with **Reverse Entry** and **Reset "
+"to Draft** actions."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:159
+#: f52264a8dd274bf58d2b70e12f18deef
+msgid "**Journal**: Automatically assigned to **Miscellaneous Operations**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:160
+#: cd599507f387403bae9d233190c1e325
+msgid ""
+"**Journal Items**: Perfectly balanced debit and credit entries totaling "
+"`€ 100.00`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:164
+#: 0a309fad2f714c6ab279dd0289d9cdcc
+msgid "1.5.2 Option B: Batch Generation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:165
+#: 983dd11afa73433dbf8b0a7c7543c73f
+msgid "In the spread table header action bar, click **Create All Moves**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:166
+#: bd12ab3f90094d7e817717a13ddedbbc
+msgid ""
+"CURQ processes all unposted spread lines across the entire schedule "
+"simultaneously."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:168
+#: d395db976d2f4cacb6888c8128e2007d
+msgid "1.5.3 Option C: Automated System Accrual Run"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:169
+#: b60de34314c1455db5cd051ce0a0c328
+msgid ""
+"If **Auto-Post Lines** is enabled on the spread table, CURQ executes an "
+"automated background cron job on the recognition date, creating and "
+"posting the installment entry automatically without manual intervention."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:173
+#: 4180d70b43fd446a9448e60531ff5d13
+msgid "2. Adjusting, Recalculating, or Cancelling a Schedule"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:175
+#: 9b3fab87e4d84c21b33068b275f60690
+msgid ""
+"If commercial contract terms change or an invoice is amended mid-"
+"contract, CURQ provides dynamic recalculation tools:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:177
+#: a2542afc2ce74fc784c510c6733149cc
+msgid ""
+"**Recalculate Unbooked Lines**: Updates amounts and remaining dates for "
+"future lines only, preserving all installments that have already been "
+"posted to the General Ledger. Use this when price adjustments or "
+"extensions apply only prospectively."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:178
+#: 4d9f4094472e4a009cff9d87f0f37a46
+msgid ""
+"**Recalculate Full Spread**: Completely rebuilds the entire schedule from"
+" the beginning date. Any existing unposted moves are purged and "
+"recalculated."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:179
+#: 0dceacc52cb448a1bbdf5a5b5cbc21bd
+msgid ""
+"**Undo Spread**: Clears all calculated spread lines and resets the spread"
+" table back to an empty draft state."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:180
+#: fd2b3eaf6eca47b789e86d098d9f52e7
+msgid ""
+"**Unlink Invoice Line**: Detaches the spread table from the source "
+"customer invoice or vendor bill line if an incorrect schedule was "
+"assigned."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:184
+#: 8f00950e80e64b458891c886bee7ee94
+msgid "3. Edge Cases & Troubleshooting"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:186
+#: 1cc2f398b6b14519888351bd883058f9
+msgid ""
+"**Invoice Already Validated**: Revenue or cost spreading can only be "
+"linked directly from an invoice line while the document is in **Draft** "
+"status. If an invoice or bill is already posted, you must either:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:187
+#: 0d7d3ec988c14e42a415417657162cf4
+msgid ""
+"Reset the document to draft (if period lock dates permit), add the "
+"spread, and re-post."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:188
+#: 245e6f84243047e8950e84c46cd21d97
+msgid ""
+"Navigate directly to **Accounting > Spread Costs/Revenues**, click **+ "
+"New**, and create a standalone spread table manually linked to the "
+"relevant general ledger accounts."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:189
+#: 7ac02ce18c4c4443993461b7d2ac9a07
+msgid ""
+"**Allowed Journals Restriction Error**: If clicking **Create Move** fails"
+" with `You cannot use this account in this journal, check the field "
+"'Allowed Journals' on the related account`, the target revenue or expense"
+" account is restricted to sales or purchase journals only. To resolve "
+"this, open **Accounting > Configuration > Chart of Accounts**, select the"
+" account *(e.g., `8001010`)*, and add `Miscellaneous Operations` to the "
+"**Allowed Journals** field (or clear the field entirely so it can be used"
+" across all journals)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:190
+#: 5772ed293eeb42e499fce53635cd3eec
+msgid ""
+"**Impact of Lock Dates on Accruals**: If an installment recognition date "
+"falls on or before an active **Tax Return Lock Date** or **Global Lock "
+"Date** *(see [**Manage Lock Dates and Fiscal Year-End Closing**](./12"
+"-manage-lock-dates-and-fiscal-year-end-closing.md))*, CURQ blocks move "
+"creation with an error. The recognition date must be updated to an open "
+"period or the lock date must be temporarily adjusted by an authorized "
+"financial adviser."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:191
+#: 40275391efa046149fc11682df60094f
+msgid ""
+"**Contract Cancellation / Early Termination**: If a customer terminates a"
+" subscription early, issue a credit note for the remaining unearned "
+"balance and click **Undo Spread** on the spread table to prevent future "
+"unearned revenue recognition entries from posting."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:195
+#: 3874080ad3f74562abe6089330516ceb
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:197
+#: f70c8c3be57e4a4cbace6b4528e07bc1
+msgid "[Create Manual Journal Entries](./05-create-manual-journal-entries.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:198
+#: bbba49b4191040f889bd2b37c75ac7e4
+msgid ""
+"[Manage Lock Dates and Fiscal Year-End Closing](./12-manage-lock-dates-"
+"and-fiscal-year-end-closing.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:199
+#: 22187dc282c94c159e3bb2db22e0942d
+msgid ""
+"[Create and Validate Customer Invoices](./01-create-and-validate-"
+"customer-invoices.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:200
+#: f137b02d0d054bb281e2a315fe8c9034
+msgid "[Create and Process Vendor Bills](./02-create-and-process-vendor-bills.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:201
+#: 3a735b8ad93644e4a565d2b2b2e78a46
+msgid ""
+"[Chart of Accounts and Taxes Field Definitions](../settings-and-fields/02"
+"-chart-of-accounts-and-taxes-field-definitions.md)"
+msgstr ""
+

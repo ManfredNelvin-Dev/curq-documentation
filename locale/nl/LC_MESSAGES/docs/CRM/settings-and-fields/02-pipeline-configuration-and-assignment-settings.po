@@ -1,0 +1,409 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md:1
+#: b74332678ea44b27b4fd7a29cfcaf255
+msgid "Pipeline Configuration and Assignment Settings"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md:3
+#: bc1edc2cfb0a40128e657de584fc73f5
+msgid ""
+"This document provides factual specifications and data tables for "
+"pipeline stages, sales teams, rule-based routing, and predictive scoring "
+"parameters in CURQ."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md:7
+#: 732ed8029f4741549c4a363f3af7977b
+msgid "1. Pipeline Stage Properties"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 377d34963ded4c4d9d4b5be61938726d
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 80245824ca0e46278983bb954bde42b9 9b2738dc1b5e49429c16d5c0f86305f2
+#: a32874263a874a0fb2c0ee7898d780b9 dd1f9baecb0546d38529046825437777
+msgid "Description"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: fd65fc20eba04f85bfea5c648e49eff6
+msgid "**Stage Name**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 5f33e1baae0e427c9c5fa3671382b010
+msgid ""
+"The title rendered at the head of the Kanban column and in stage "
+"breadcrumbs (e.g., `Technical Evaluation`)."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 789e0d7be6b64a6d82ea93e0e1fa9ef4
+msgid "**Is Won Stage?**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 0e202f09cc7f4f51a3b468068e6732e4
+msgid ""
+"When enabled, moving an opportunity into this stage automatically marks "
+"it as won and sets probability to 100%."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: af08f60ee40f4d4b9aa6155495c50279
+msgid "**Folded in Pipeline**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 8f6d8f99a0fc43fbad47163b085f1235
+msgid ""
+"When enabled, collapses the Kanban column vertically to save screen space"
+" when empty."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: c7df1da28d6243939ad481f245b8e20a
+msgid "**Requirements**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 7529f1bb66d64e17a84ae3cd84f7ee20
+msgid ""
+"Guidance displayed to salespeople outlining milestone prerequisites for "
+"moving deals into this stage."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md:18
+#: a900cc5c5ab143a5aa097d888434b375
+msgid "2. Sales Team Parameters"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 31651da668f54e989a563ada551f9970 7b89b437a000443c98ed463e3b1fae33
+msgid "Parameter"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 705ae4484cfe464d887f094d9544af3a
+msgid "**Sales Team**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: fa518647e5134d699e570e420b49f711
+msgid ""
+"The official organizational title of the sales group (e.g., `EU`, "
+"`Enterprise Sales US`)."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 24b9559632f442ec817face61b3ee040
+msgid "**Pipeline**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: f4d2c6139d2f47f1a727e338988693e3
+msgid ""
+"Checkbox that enables the Kanban pipeline board and stage tracking for "
+"this team."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 0b8cf11bac9b434ebacb4e9d9a59bd5a
+msgid "**Leads**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 0d1e62c073c041c4a177335117c1a120
+msgid ""
+"Checkbox enabling this sales team to receive and process unassigned "
+"incoming leads."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 4902b811bc0f4f4ba542700dfa04b75d
+msgid "**Team Leader**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 5a73b768c1d646779a0c57fa10ab8823
+msgid ""
+"The manager supervising the unit with administrative oversight across "
+"team opportunities."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 9ac1b70168af46419ebdf17cd574a227
+msgid "**Email Alias**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: d3fa4f585d45432490f1aea1d4a48e2c
+msgid ""
+"Inbound email address prefix that automatically generates new "
+"opportunities assigned to this team."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 05fc7412c3a7407d8b436d9a74614e9d
+msgid "**Accept Emails From**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 405b0859a0f64f96aadfddf0f868e0be
+msgid ""
+"Controls sender authorization policy for incoming email aliases (e.g., "
+"`Everyone`, `Authenticated Partners`)."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 411d67eba4724cd48ae6dd248a85c909
+msgid "**Company**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 46f5efe5f56442a3b46f74d79d11fe1b
+msgid ""
+"Multi-company entity association defining operational currency and data "
+"access rights."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 17a570260ab0496a8e07d3033bc9659e
+msgid "**Invoicing Target**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 6d70b6a45338486985ca76be30be91d0
+msgid ""
+"The monthly revenue quota used in CRM reporting dashboards and monthly "
+"forecast evaluations."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: aa250002f479479ca601e94ceed760f5
+msgid "**Team Members**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 66d6d274b05d444da27903e6522259c6
+msgid ""
+"The commercial representatives belonging to the team who receive lead "
+"allocations."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: ec948e8206ec4e839ad53a4815f2a66e
+msgid "**Skip auto assignment**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 5a76dec8ea6648eb8b60a23f3c0d1690
+msgid ""
+"Checkbox on individual team members to exempt them from automated lead "
+"routing."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 3682be696257429786a1a5a2ea2bcd97
+msgid "**Leads (30 days)**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: e00b701f470644fc9d8b3033d8fc56e8
+msgid ""
+"Caps the maximum volume of unassigned leads routed to an individual "
+"representative within a rolling 30-day window."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 52874eea16b744c5b269a8ffb8af4189
+msgid "**Member Domain**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 79b534e6bb384a67b925d5859de5416a
+msgid ""
+"Optional user-specific filter criteria specifying which subgroup of team "
+"leads route to this representative."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md:37
+#: b0a94f4f9a40457d8575b3772ef8b24a
+msgid "3. Rule-Based Assignment Parameters"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md:39
+#: 3b491c0ca80c4501ad6bd1c9c0f95e70
+msgid ""
+"**Warning (Domain Filter Syntax & Lead Routing Risk):** An invalid domain"
+" expression or conflicting logical condition in the **Assignment Domain**"
+" will cause the automated background lead routing job to fail silently. "
+"Inbound leads will remain unassigned and orphaned, disrupting the sales "
+"pipeline. Non-technical users should test criteria by clicking the record"
+" counter next to the domain builder to ensure expected records match "
+"before activating automated routing."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: e26a9a31709b40bc8eead0f47c08ce07
+msgid "Setting"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 35d5265d2d49469595e5be42bb6b4b72
+msgid "**Rule-Based Assignment**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 12c1298a33304963b8eccb4bebc0f19b
+msgid ""
+"Enables automated lead routing based on assignment domains, team "
+"membership, and capacity limits."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 7ac3b20c76f447f082ace21ec64abefd
+msgid "**Running**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 4df0274b4f9b46ee9f30d1c1c3fbb9a8
+msgid ""
+"Determines execution trigger: **Manually** (triggers only when clicking "
+"*Assign Leads*) or **Repeatedly** (enables background cron automation)."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 04f3b012e86b4cc6965569b8eecde37d
+msgid "**Repeat Every**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: fca360944f2d4d98ba505e775f74b964
+msgid ""
+"Defines the background execution frequency for automated lead "
+"distribution (e.g., Every `1` `Hours`)."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: ec22f39722df4c918c02e1a093d427e2
+msgid "**Assignment Domain**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 99f36e4ba6a7479691fe78d41a9333f9
+msgid ""
+"Logical search filter (e.g., `Country is in ...` AND `Expected Revenue >="
+" 50,000`) defining which leads route to this specific team."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md:50
+#: b4224cb66b7a45edbbf177f6202d2dba
+msgid "4. Predictive Lead Scoring Parameters"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 63378237ae004eb1b54225c5d1651807
+msgid "**Predictive Lead Scoring**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: ffdb8a12291c47d3923c6b504991fe78
+msgid ""
+"Built-in Bayesian statistical engine that computes real-time win "
+"probabilities for pipeline opportunities."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 9f1b53d9f35b40b794599e6702d20ae5
+msgid "**Consider leads created as of the**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: 490d0708448f4d72a64ff4f610b390b2
+msgid ""
+"Historical cutoff threshold date. Records created prior to this date are "
+"excluded from algorithm training sets."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: c3cfa66d480d4c2f9b21b619fd2aa06c
+msgid "**Statistical Analysis Fields**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: d293d4e753d34c37b011969ce3f9f14f
+msgid ""
+"Additional attributes evaluated alongside Stage (`Phone Quality`, `Email "
+"Quality`, `Country`, `State`, `Source`) to calculate probability."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: dd34e00cdb314a0887d8fe46387cc9d0
+msgid "**Update Probabilities**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md
+#: ca18dd9dd9ca481f9d0617e8261c2309
+msgid ""
+"Action button that triggers retraining of probability weights across all "
+"active qualified leads."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md:61
+#: 2a3c3a55e0a04236b8af06372f92922e
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md:62
+#: b96a73e29f6247c39c9c3b34b6822b6c
+msgid ""
+"[Configure Custom Pipeline Stages](../task-guides/05-configure-pipeline-"
+"stages.md)"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md:63
+#: eae51d7288244d25843eaf36850041a4
+msgid ""
+"[Configure Sales Teams and Rule-Based Lead Assignment](../task-guides/06"
+"-configure-sales-teams-and-assignment.md)"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md:64
+#: 40f24ac2cd764821bb5d6d55083542ff
+msgid ""
+"[Configure Predictive Lead Scoring](../task-guides/11-configure-"
+"predictive-lead-scoring.md)"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md:65
+#: 5c97aeb34a7d4b70b517ee16cf8b7454
+msgid ""
+"[Understanding Lead Assignment and Predictive Scoring](../core-"
+"concepts/02-understanding-lead-assignment-and-predictive-scoring.md)"
+msgstr ""
+

@@ -1,0 +1,727 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:1
+#: 835b8e90964248c1bd9a020b48c47636
+msgid "Helpdesk Ticket and Register Field Definitions"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:3
+#: 311367cbcc724db3b1f44728e07d4dac
+msgid ""
+"This document provides a comprehensive data dictionary for all header "
+"fields, categorization attributes, tracking timestamps, and related "
+"records on the CURQ Helpdesk Ticket form and Ticket Register list view."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:7
+#: eea033b04342459282d7b8e930f8472b
+msgid "1. Ticket Register List View Columns"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:9
+#: efb7102bb2ff4db6863d9faf9719117b
+msgid ""
+"The primary register at **Helpdesk > Tickets** displays incoming and "
+"active customer inquiries across ten default columns:"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 8bc92ee5563d48c7bcd48c562cdac7d5 b1fea933073941079b4994964f8a549d
+msgid "Column Name"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 17d4877a4b0644539518e44fa22e58f2 260831cda74843c7a4149e96dad59fb5
+#: 30755031b5b046e3b516e634d0b60760 5d2d21296f8d4b29808139c5c8cef571
+#: 78ecd9b7d0e1411aa44bd0025923dee0 b15846c6bd464692a9a13986d1b7f5a0
+#: b26e85a9ba6046b6997af8752c839872
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 7e7306f2c3c0480795d33f6a64b10cc6 eb608c2419ec4480881da4a70646b804
+msgid "**Priority**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: dcb4138d30bd4a64a5d7e2d9401c7624
+msgid ""
+"Star-based urgency indicator *(0 to 3 stars)* signifying resolution "
+"criticality: Normal *(0 stars)*, Low *(1 star)*, Medium *(2 stars)*, or "
+"High / Urgent *(3 stars)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 3d9558a0186a45e69050080112e41e1c aa657f92c37442e5a0a964fa4a36492b
+msgid "**Ticket number**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: bfc793921524484f81363521691091a3
+msgid ""
+"Unique sequential identifier governed by prefix rules *(e.g., "
+"`HT00065`)*, automatically assigned upon saving a new ticket."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: af66a479c55045dea9d7485ba1083493 bc781c98ef254b95be68ae1f93f2f069
+msgid "**Title**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 538d5182e8ef4eaf96b7b21d34ab1758
+msgid ""
+"Concise summary describing the client issue or support request *(e.g., "
+"`Unable to access cloud hosting dashboard`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 6ac728e7ed1d4b75a3618a59b1e15925 c69113b35733476eac4b7e769e83ad26
+msgid "**Partner Name**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 8c135d6148f94e56930a979b0db55ee4
+msgid ""
+"The customer company or individual contact associated with the support "
+"request *(e.g., `Acme Technologies`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 31fcd53d0f88435f958b1b4c5e871eab 3f3b0a5d8a624bdd9edc939c7f1d6c07
+msgid "**Assigned user**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 8e452353eee54dc48dc2364cbbcf1afc
+msgid ""
+"Internal support specialist or account engineer responsible for handling "
+"and resolving the ticket."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: e4954067e89345fb848b31a25e127e61 e9b5e21924534bd3aa7303b190da11a4
+msgid "**Project**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 8408ea1891394498bcaccb556cb0a317
+msgid ""
+"Associated operational project when the support ticket relates to custom "
+"software, professional services, or implementation deliverables *(e.g., "
+"`Development`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 649280f2064a4379a10cfc0411e525da 8de05944c8314e728c55c863fc08e639
+msgid "**Tags**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 7965a9080561472c92e11e61d539cf0a
+msgid ""
+"Custom organizational labels applied for fast categorization, filtering, "
+"and cross-team routing."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 16afb53ccf244eb68608960feb2d76c5 34d8a1ed56474098881029fa395d2b66
+#: d44a1e62495c4e21aacef1ae1f60c921
+msgid "**Created on**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 9aea07c4b01d4fd5805a5173fe5e9952
+msgid "Exact system timestamp when the support ticket was logged into CURQ."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 09e2deda561b45cc9b32b99fc9986aa5 abed94a753df463eb521d2c8d92391b0
+msgid "**Last Stage Update**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 4743e5f6d728410e8746c4864134ed00
+msgid ""
+"Date and time when the ticket most recently transitioned between "
+"lifecycle stages."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 5c6fa864b92a46e4a3c9ebd70bf95cb2
+msgid "**Stage**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 88ff21be4ca14939a12cc5940cfa9070
+msgid ""
+"Current operational lifecycle stage *(e.g., `New`, `In Progress`, "
+"`Awaiting`, or `Closed`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:26
+#: ce4a305646eb4a70a144823f920f5266
+msgid "2. Ticket Form Header and Classification Field Definitions"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:28
+#: b0911b08636f423fb6f70cedd3853460
+msgid ""
+"The main ticket editing form captures core technical, customer, and "
+"internal routing parameters:"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:30
+#: 0727a71deef24d75a815ae117a56cfbc
+msgid "2.1 Identification and General Routing Fields"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 509353ceb78a423cb1819790cb97a668 9555ead8bbf34c86b977843189304b45
+#: 95da27cf90104a85a11569f18bece5a6 b2be3e723a6b4687a1c400ceccb3ea28
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 6ea109b82fc14e03b93145e00f8ecf96
+msgid "**Ticket Title**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: b37eee189ea741ca8d08df2d025d44d9
+msgid "Primary operational subject line identifying the problem or inquiry."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: bda013ca0e044641bb64c381e782685c
+msgid "**Team**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 9870556ca69d4e6d805bb1bad7ba0d90
+msgid ""
+"Designated functional support unit handling the ticket *(e.g., `Customer "
+"Care`, `Technical Support`, or `Billing Support`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 1a6c69d2646d43878272b0b6507136c8
+msgid ""
+"Support agent actively investigating, diagnosing, or escalating the "
+"ticket."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: e66ddc2b8b444c3885ab78bd31026763
+msgid "Visual star rating determining queue ranking and SLA response targets."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 007018155c4742058a8c98f74a090bdc
+msgid "Automatic audit timestamp marking ticket intake."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 47728787983a4d4886ec43918e1a4a99
+msgid "**Channel**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 9f26291c881b4413bce9022fef643089
+msgid ""
+"Communication medium through which the inquiry arrived *(e.g., `Email`, "
+"`Website Form`, `Phone`, or `Direct Entry`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 302bfdae923f472bb1b80fb6b1499a92
+msgid "**Customer Rating**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 241f6242e2824fd2b8b69e0072b14416
+msgid ""
+"Customer satisfaction tracking rule: `Rating when changing stage` "
+"(dispatches automatic satisfaction survey on target stage moves) or `No "
+"rating`."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:42
+#: a516931b006b4ae18e64c9f7a876a8e7
+msgid "2.2 Counterparty and Project Linkage Fields"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 6473b1995ae9426a99629b533178ddd9 aaf505c55f464adb87b470ab69495aaa
+msgid "**Contact**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 6ec61a2d4a5147328d217b11fafffa9c
+msgid ""
+"Specific individual contact person submitting the request from the "
+"partner organization."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: f0f9798ac9424806b3e5bd3432087dcc
+msgid ""
+"Formal customer account or corporate debtor profile *(e.g., `Acme "
+"Technologies`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: df4be29c2dbf4bf588686f5ee5bacd3c
+msgid "**Email**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: f5b8b6246aad45bcbc08dff42a633588
+msgid ""
+"Validated email address used for automated email correspondence and "
+"notifications *(e.g., `info@acmetech.com`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 22d7fc0cc6a94cd2b4ce912851bff41a
+msgid ""
+"Linked project workspace in CURQ Projects for coordinating development or"
+" professional service tasks."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 64ed9911a0a0444b81dc5d0952cdcb7f
+msgid "**Task**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 307c30bfe65547f8b80aab2999de16fe
+msgid ""
+"Specific project task tied to this ticket when remediation requires code "
+"changes or project deliverables."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 9123067a30004b719511122e22b8fa86
+msgid "**Milestone**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 800fddaa1e724c83bb3cc197796af4bf
+msgid ""
+"Contractual project phase or scheduled sprint milestone tied to the "
+"remediation effort."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: c793a53fe7954e7e892802ec5687b744
+msgid "**Category**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 7761485ce42e4e44b1951a78e38c10aa
+msgid ""
+"Technical classification classifying the nature of the issue *(e.g., "
+"`Bug`, `Feature Request`, `Billing`, `Hardware`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 4b89110c7fe24793803dc78817bb8a23
+msgid "Keyword labels used for search filtering and multi-team reporting."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: f50fa90d3df2481daeaeb990a68ed235
+msgid "**Sequence**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: c66fe48182614d4ea636e818ef16d520
+msgid ""
+"Numerical priority ordering value used to rank tickets within the same "
+"operational stage *(defaults to `10`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:58
+#: 386749080bd641e5ab53d2e136fef2b7
+msgid "3. Tab Section Field Definitions"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:60
+#: e1b1ba86265c42bebf4ac098dbb97265
+msgid "3.1 Description Tab"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:62
+#: 0ec2a66309394e60bc95c5b3936f80ff
+msgid ""
+"The **Description** tab contains the rich-text incident log, customer "
+"transcript, or diagnostic reproduction steps."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: c067ea413c8e4cc0a009153993fed4ba
+msgid "**Description**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: e676332a31054a3582db5a2419645c85
+msgid ""
+"Detailed body text documenting the full technical context, error "
+"messages, user environment, and reproduction steps."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:68
+#: 3c52ef0b61b7489dac36c973d92bd809
+msgid "3.2 Other Information Tab"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:70
+#: 84c7a627012541258085a24bb5048fb8
+msgid ""
+"The **Other Information** tab maintains immutable SLA and lifecycle audit"
+" markers:"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 153ccb09c1ce464fb0919e502137c3b7
+msgid "Immutable timestamp recording when the ticket most recently changed stage."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 96879bc3e4c2491dafe56780edb94a9a
+msgid "**Assigned Date**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 5368460c45704f6e8a2f50ee91f12cd9
+msgid ""
+"Timestamp recording when the ticket was first allocated to an internal "
+"agent."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 35449f286d7e42ec9c47dfb1d867b5d2
+msgid "**Closed Date**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 49fb608d67f24afd9890f16873af1a09
+msgid ""
+"Final audit timestamp recorded when the ticket reaches a terminal solved "
+"or closed stage."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:78
+#: b0eb31711edf4c0796ab9923c996eb9a
+msgid "3.3 Related Tickets Tab"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:80
+#: da44952d89c24f53b7bd2edf497b3f8b
+msgid ""
+"The **Related Tickets** tab cross-links duplicate issues, child "
+"inquiries, or related incidents:"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: f5299070702e4366b91a29c0ba527fa7
+msgid "Intake timestamp of the linked reference ticket."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 1b4c7b0f4cc94341972e46dc111c414d
+msgid "Sequential ticket identifier of the associated ticket."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 48c1b3a70cfa4208adb3203b5d60987c
+msgid "Summary title of the associated support record."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 43f50f1209cd40859eaf6f985e4730ff
+msgid "Customer contact person associated with the linked ticket."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:91
+#: f8a37b289b0048cfbb39e19f6fadc3a3
+msgid "4. Helpdesk Dashboard Metrics Data Dictionary"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:93
+#: 0cfed3b88fde43c69ef79c44f43eb9a5
+msgid ""
+"Located at **Helpdesk > Dashboard**, the dashboard visualizes operational"
+" queue metrics and team workload cards:"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: d925c7195b4c4482a13dbf0e40e64393
+msgid "Metric / Control"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 5600ce43e1364f8297a4916ee106de85
+msgid "**Open Tickets without team**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: df67ba69fe964289b4cb8243c393d397
+msgid ""
+"Triage warning counter displaying the volume of open tickets lacking an "
+"assigned support team."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 1b9af17d4b444eebb6778e2bb88b1bd8
+msgid "**Open Tickets**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 073da2c803f84d4d8d30e75fd10c5eec
+msgid ""
+"Operational workload counter displaying all active, unresolved tickets "
+"across the organization *(e.g., `1`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: ad893d8b921c45d7a9bbe6da40fb7d05
+msgid "**Team Title**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 266559730f73448baa552f06350d89b5
+msgid ""
+"Header identifier of the functional support department *(e.g., "
+"`Development Team`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: fb593bf982924dc7b30acb462d7bab4b
+msgid "**To Do Action Button**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 1c8fa51828f94a3884986ae7d06fed97
+msgid ""
+"Primary quick-access action button *(e.g., `1 To Do`)* opening the "
+"filtered queue for the department."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 71dd0370b4334604b959abd9b329c84d
+msgid "**Unassigned**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 4a3320348f6e483ab060c15e9d982327
+msgid ""
+"Department workload counter tracking tickets without an individual "
+"assigned user."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: f7f920e15e3545ae8116a2e7a0a927c6
+msgid "**Unattended**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 56bbfbea4edf4d3f948c06b18c3397a6
+msgid ""
+"Department backlog metric indicating tickets awaiting first response or "
+"internal activity."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: c15b9904ce8448ccad6983d80c654a8c
+msgid "**High Priority**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 3e03102bc3654a069432ec61381be393
+msgid "Criticality metric tracking urgent tickets requiring priority handling."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 39cb2a835fd243a1b9d1c140076b46bb
+msgid "**Kanban View**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 658e3e53c9e4428ca43456fe26ba5817
+msgid "Stage-based board layout grouping tickets into visual columns."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 2438aa336a82417d9ab1e3d271cc0194
+msgid "**List View**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 8b9bf6b4bfc2424cb9b37921f6d143b8
+msgid "Tabular register view sorted by priority, date, or customer partner."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 65d1588efbc5436fb92428abc68caa3e
+msgid "**Pivot View**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 57f09665d7f7468d9d15d6f3fb73444f
+msgid "Multidimensional cross-table for workload and volume analysis."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:110
+#: 9761830408f84de697824b34a8cdc79c
+msgid "5. Ticket Lifecycle Stages Data Dictionary"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:112
+#: 3729325e59be4101b254687beef37ed9
+msgid ""
+"Tickets progress through visible header stage buttons and a terminal "
+"action dropdown:"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 6c609f4e0c1248a4abe6cb15661a2c24
+msgid "Stage Name"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: ad6c5e966df5444080817822601e461b
+msgid "Operational Definition and Workflow Trigger"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: c00603e6cc8b4a04a6da7bef2ad506b5
+msgid "**New**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 25650853859347c389242ad3343e522f
+msgid ""
+"Initial triage state upon ticket intake. Displays elapsed hours spent in "
+"queue *(e.g., `New 18h`)* to guide response SLAs."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: e17d931e444845d9856e4a64322b8388
+msgid "**In Progress**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 39e3e5194650404388467cd5607b9fb5
+msgid ""
+"Active troubleshooting state. Support agent is actively investigating, "
+"replicating, or working with developers on linked tasks."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: d098abbf1bc94b27a12ab07d55c02348
+msgid "**Awaiting**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: a9503b44d51340ccbd851a28cb445054
+msgid ""
+"Paused state. The ticket is held waiting for customer feedback, system "
+"logs, or third-party vendor action."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 10cf812edd534cbd88993cdcf6d6eb8c
+msgid "**Done**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 6986fa67d2184fc9b8c3aad8a77d1425
+msgid ""
+"Remediated and verified state. Resolves the issue and triggers automated "
+"customer satisfaction surveys when configured."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 8a1df0f510584261aac751af4577acf3
+msgid "**Cancelled**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: b994728cca67433b9312fc64fc00a6c9
+msgid ""
+"Voided state. Used when the customer withdraws the request or the problem"
+" resolves itself before investigation."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 834890ec95d04bf59c3912369f260cdd
+msgid "**Rejected**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md
+#: 20abbb96502747ac8bee8de6d7c12858
+msgid ""
+"Declined state. Used when an inquiry is deemed duplicate, invalid, spam, "
+"or outside contractual support agreements."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:125
+#: cda177943865409d98db7deb0ad0f321
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:127
+#: 9fa964b546ce42efb2e7acfa9c76ed2d
+msgid ""
+"[Log and Resolve Your First Helpdesk Ticket](../getting-started/01-log-"
+"and-resolve-your-first-helpdesk-ticket.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:128
+#: 9ed9b99dd7a84d6aafd2e4b1f7901c96
+msgid ""
+"[Navigate and Use the Helpdesk Dashboard](../task-guides/02-navigate-and-"
+"use-the-helpdesk-dashboard.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:129
+#: 7206a58d8bbf4bf19c4c36cb20f06f0c
+msgid ""
+"[Create and Manage Helpdesk Tickets](../task-guides/01-create-and-manage-"
+"helpdesk-tickets.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:130
+#: ed36f6050acf435da52f1979aab05960
+msgid ""
+"[Understanding Ticket Lifecycle and Routing](../core-concepts/01"
+"-understanding-ticket-lifecycle-and-routing.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:131
+#: 6737547d232d4a47968ef70e54937f70
+msgid "[Helpdesk Team Field Definitions](./02-helpdesk-team-field-definitions.md)"
+msgstr ""
+

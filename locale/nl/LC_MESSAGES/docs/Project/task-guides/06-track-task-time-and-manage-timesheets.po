@@ -1,0 +1,293 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:1
+#: 1a43ab02bc0b44f999ddeb4f1aac24e3
+msgid "Track Task Time and Manage Timesheets"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:3
+#: 20c0bad721e44ea7aa65e6b2d4ad5f6d
+msgid ""
+"This guide outlines operational procedures for recording live labor "
+"hours, entering manual timesheets, and auditing project capacity in CURQ "
+"Project."
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:6
+#: 74a0b1060ea8494f993e842a73e92cc8
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:7
+#: 4e3c6cff4d3140098e37a354d72ef9b6
+msgid "An active task within a timesheet-enabled project workspace."
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:8
+#: 084fd4b5729b4600bcc2d3e7bc4176b2
+msgid ""
+"Employee profile configured with operational access to log timesheet "
+"entries."
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:12
+#: 53bf787567904c0eb097e86c6c61cbae
+msgid "1. Track Task Time and Manage Timesheets"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:14
+#: d7b531c790b34b6f90c6aeda62733ccf
+msgid "1.1 Start and Stop the Real-Time Work Timer"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:16
+#: 25bb2570b5a34c659817e2c1c8c7ad4a
+msgid ""
+"Real-time timer tracking records precise labor duration without manual "
+"calculation:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:18
+#: f2f32a3e80354b98896a5d3a2fc80706
+msgid "Open the deliverable task card in form view."
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:19
+#: a2a11ab2047f4129a8bb1bb061bfc212
+msgid "In the top action bar, click **Start work**:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:20
+#: 3c2ee33659fe4a29a16d1814c2e5dd42
+msgid "CURQ displays the **Start work** dialog over the Timesheets tab:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:22
+#: 75fa4218897f41a793bee9fda0f1f68a
+msgid ""
+"![CURQ task form Start work modal dialog displaying Description, Start "
+"Time, End Time, Project, Task, and Start new timer "
+"controls](../media/012.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:22
+#: b2592f0496814d32bb2e434cb7473784
+msgid ""
+"CURQ task form Start work modal dialog displaying Description, Start "
+"Time, End Time, Project, Task, and Start new timer controls"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:24
+#: 295fdf5945d6439fbda9c01729d6ed78
+msgid "Review pre-filled parameters:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:25
+#: 635d0199e7e94d0888e22e03c0e80632
+msgid "**Project**: Confirms project routing."
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:26
+#: 1b4e74116273495bace2ae284ccad150
+msgid "**Task**: Confirms the specific work item."
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:27
+#: 5c65a62a210d4160a47c59fcbe574c35
+msgid "**Start Time**: Captures the exact initial timestamp."
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:28
+#: 232f9a3e5f14435291381e09fb60b739
+msgid ""
+"In **Description**, specify the technical focus of the work block *(e.g.,"
+" `Drafting wireframe layouts for mobile breakpoint`)*:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:30
+#: 2a13e145bc924199b59a5357a01303e5
+msgid ""
+"![CURQ Start work modal with session description entered and Start new "
+"timer control](../media/013.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:30
+#: fcd99644a0474df3804d5d38b4ba7fe5
+msgid ""
+"CURQ Start work modal with session description entered and Start new "
+"timer control"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:32
+#: 16f21e89fc9045da9219e4f133f15333
+msgid "Click **Start new timer**:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:33
+#: cc4658ecd9884336b690e2943b3e6806
+msgid "The active work clock starts immediately."
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:34
+#: 0b35be31cac048c5a0091ec84b2d0872
+msgid ""
+"CURQ updates the task header to display **Stop work** and highlights the "
+"active recording session:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:36
+#: ffb6a3e4f12f4479875733ad4fa2405c
+msgid ""
+"![CURQ task form showing active time tracking with Stop work button and "
+"running timesheet duration](../media/014.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:36
+#: 741cfb36de094d78945d93f8720b7eef
+msgid ""
+"CURQ task form showing active time tracking with Stop work button and "
+"running timesheet duration"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:38
+#: 1fab31bbe3954123ae6a824a4053f091
+msgid ""
+"When pausing or completing the activity, click **Stop work** in the "
+"header action bar to stop the timer and post recorded minutes to the "
+"timesheet ledger."
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:40
+#: b33ad45b02d147d09ce1a029260966ca
+msgid ""
+"For a detailed explanation of timer dialog controls, timesheet tab "
+"columns, and active tracking indicators, see [**Start Work Modal and "
+"Timesheets Tab Data Dictionary**](../settings-and-fields/03-project-task-"
+"field-definitions.md#4-start-work-modal-and-timesheets-tab-data-"
+"dictionary) and [**Active Work Tracking Controls**](../settings-and-"
+"fields/03-project-task-field-definitions.md#5-active-work-tracking-"
+"controls)."
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:44
+#: 9a7e62b044b446c6b52272a4102cbe1e
+msgid "1.2 Manually Log Retrospective Timesheet Lines"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:46
+#: 0f8ada95333e490ab823bd6d2ff7e34c
+msgid "When specialists complete work offline or outside browser sessions:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:48
+#: 32d6bd7b7f7748409ff3c9b12277f21e
+msgid "Navigate to the task form and select the **Timesheets** tab."
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:49
+#: 062545f20c0c4220a6d90a2dc0574865
+msgid "Click **Add a line** in the timesheets table:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:50
+#: 590b64e31c4c4ba0b77c30cb2f5ad65d
+msgid "**Date**: Defaults to today; adjust if logging historical work."
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:51
+#: 1cffcde2124f4fb886a30afdc154210b
+msgid "**Employee**: Select the contributing specialist."
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:52
+#: f3cf26e52efe4bbca4bb0b558f8b4ca3
+msgid "**Description**: Record delivered functionality or bug fixes."
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:53
+#: 71f3cd8b5061416c99d6c687d9637f58
+msgid "**Hours Spent**: Enter duration in hours and minutes."
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:54
+#: 0d11b270d8664773bc6d7593c43d9579
+msgid "CURQ saves the line and recalculates the **Time Spent** total immediately."
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:58
+#: 94648f6330cc47eab766579a524654e7
+msgid "1.3 Audit Labor Capacity and Overruns"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:60
+#: 2ad94fa9249d4711bf82ae39bad0dd66
+msgid ""
+"Compare **Allocated Time** against cumulative **Time Spent** on the task "
+"header."
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:61
+#: fb8e753625984a0ebeccbcbe621fc26d
+msgid ""
+"If **Time Spent** exceeds budgeted hours, the percentage display flags "
+"the overrun for project manager review."
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:62
+#: c41de849b06a43cca98ae319b17ba7e2
+msgid ""
+"Review team timesheet summaries across projects in the global reporting "
+"dashboards."
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:66
+#: 649d392812b742a4a507163301a21c43
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:68
+#: 20e20def448d4aed9eacb9ee847bd0d7
+msgid ""
+"[Track Work Hours and Manage Timesheets](../getting-started/02-track-"
+"work-hours-and-manage-timesheets.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:69
+#: 7b774fd9064c4961b37e06209bdf8b10
+msgid ""
+"[Project Task Field Definitions](../settings-and-fields/03-project-task-"
+"field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:70
+#: 7b91a5fa0e3446e58f2ac67e8919e453
+msgid ""
+"[Understanding Timesheet Costing and Project Profitability](../core-"
+"concepts/02-understanding-timesheet-costing-and-project-profitability.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:71
+#: 29fb6d09d96b4abc8a203acc0101c032
+msgid "[Create and Manage Project Tasks](./04-create-and-manage-project-tasks.md)"
+msgstr ""
+

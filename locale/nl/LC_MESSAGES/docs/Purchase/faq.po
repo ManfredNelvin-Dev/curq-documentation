@@ -1,0 +1,155 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Purchase/faq.md:1 988ef973bddc41269b50233b08bd38b5
+msgid "Purchase FAQ"
+msgstr ""
+
+#: ../../docs/Purchase/faq.md:3 e12471f58a1d448680a469b4da98edbd
+msgid ""
+"Frequently asked questions about procurement lifecycles, RFQs, purchase "
+"order approvals, warehouse receiving, bill control policies, and vendor "
+"blanket agreements in CURQ 18."
+msgstr ""
+
+#: ../../docs/Purchase/faq.md:7 800aa9a5572147369c817bb99090401c
+msgid ""
+"1. What is the difference between \"Ordered quantities\" and \"Received "
+"quantities\" bill control?"
+msgstr ""
+
+#: ../../docs/Purchase/faq.md:9 9c48a3f58b974b3ca3e41a8f3c6dc0d8
+msgid ""
+"**Ordered quantities** allows accounts payable to generate and validate "
+"vendor bills immediately after purchase order confirmation, regardless of"
+" whether goods have arrived at the warehouse dock. This policy is ideal "
+"for recurring service contracts, software licenses, or prepaid retainers."
+" **Received quantities** enforces strict physical verification, "
+"preventing vendor bill creation until warehouse staff validates incoming "
+"delivery receipts (`WH/IN/` in *Done* status). This protects your cash "
+"flow against billing errors or short shipments on physical goods."
+msgstr ""
+
+#: ../../docs/Purchase/faq.md:13 98fd6595f74642d1b52148999bb9a832
+msgid "2. When should I use a Blanket Order versus a Purchase Template?"
+msgstr ""
+
+#: ../../docs/Purchase/faq.md:15 9c74559714bb494f8e110d8842682e3a
+msgid ""
+"Use a **Blanket Order** when you have a binding long-term commercial "
+"agreement with a single supplier for a committed volume of goods at "
+"locked, pre-negotiated unit prices over a defined validity period. "
+"Blanket orders track cumulative call-off releases in real time via the "
+"*Ordered* column. Use a **Purchase Template** for routine, non-"
+"contractual purchasing lists (such as monthly office supplies or standard"
+" packaging components) where items are frequently ordered together, "
+"potentially from different vendors, without tracking commitment "
+"fulfillment."
+msgstr ""
+
+#: ../../docs/Purchase/faq.md:19 1028afca7ba542dfa914d2ed49674dfa
+msgid ""
+"3. How does the Purchase Order Approval limit threshold work for high-"
+"value purchases?"
+msgstr ""
+
+#: ../../docs/Purchase/faq.md:21 d93eefe40d9a452cb11d146929a732de
+msgid ""
+"When **Purchase Order Approval** is enabled under Purchase Settings, any "
+"order whose total amount exceeds the configured threshold (e.g., `$ "
+"5,000.00`) cannot be confirmed directly by standard buyers. Upon clicking"
+" **Confirm Order**, the status advances to **To Approve**. A user with "
+"*Purchase Manager* access rights must review the commercial terms and "
+"click **Approve Order** to authorize the purchase and trigger downstream "
+"warehouse receipts."
+msgstr ""
+
+#: ../../docs/Purchase/faq.md:25 57fdf682f2634e95a1c03d74c606c2e6
+msgid ""
+"4. Can I cancel a confirmed Purchase Order and reset it back to a draft "
+"quotation?"
+msgstr ""
+
+#: ../../docs/Purchase/faq.md:27 18ccb173f7aa40c3a7a75e135c469918
+msgid ""
+"Yes, provided no incoming warehouse receipts have been validated or "
+"vendor bills posted. Open the purchase order and click **Cancel** in the "
+"action bar. The status advances to *Cancelled*. To reopen and edit terms "
+"or quantities, click **Set to Draft**, which restores the document to an "
+"editable *RFQ* state. If warehouse receipts or vendor bills have already "
+"been validated, you must return the received goods or cancel the vendor "
+"credit notes before the purchase order can be cancelled."
+msgstr ""
+
+#: ../../docs/Purchase/faq.md:31 6ce499b7eb9c41958d77b31bbfb841da
+msgid ""
+"5. How do I handle partial incoming shipments, backorders, and vendor "
+"returns?"
+msgstr ""
+
+#: ../../docs/Purchase/faq.md:33 2beb7330abfb485da14e144986b740c2
+msgid ""
+"When a supplier delivers fewer items than requested, enter the actual "
+"count verified at the receiving dock in the **Quantity** column and click"
+" **Validate**. CURQ prompts you to **Create Backorder**, which "
+"automatically generates a new incoming receipt for the remaining balance."
+" If delivered goods are damaged or incorrect, open the validated receipt "
+"in *Done* status, click **Return**, confirm the return quantity, and "
+"validate the outgoing return picking (`WH/OUT/`). The originating "
+"purchase order automatically reduces its received quantity count to keep "
+"billing lines accurate."
+msgstr ""
+
+#: ../../docs/Purchase/faq.md:37 275a2ed02a07407da890109aa49627af
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Purchase/faq.md:39 c6035eb0d76046e8b450163045439457
+msgid ""
+"[Create and Process Your First Purchase Order](./getting-started/01"
+"-create-and-process-your-first-purchase-order.md)"
+msgstr ""
+
+#: ../../docs/Purchase/faq.md:40 a0f9d462054e4d948a1eecc3d64984aa
+msgid ""
+"[Understanding the Procurement Lifecycle and Order States](./core-"
+"concepts/01-understanding-the-procurement-lifecycle-and-order-states.md)"
+msgstr ""
+
+#: ../../docs/Purchase/faq.md:41 9effbb173d4b4371b44f6ab83620d76f
+msgid ""
+"[Understanding Bill Control and 3-Way Matching](./core-concepts/02"
+"-understanding-bill-control-and-3-way-matching.md)"
+msgstr ""
+
+#: ../../docs/Purchase/faq.md:42 80b04761f899427e94adc8d271958065
+msgid ""
+"[RFQ, Purchase Order, and Blanket Order Field Definitions](./settings-"
+"and-fields/01-rfq-and-purchase-order-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Purchase/faq.md:43 95ba6e52cff74e8ea87b37e970597183
+msgid ""
+"[Warehouse Receipt and Vendor Bill Field Definitions](./settings-and-"
+"fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md)"
+msgstr ""
+

@@ -1,0 +1,620 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:1
+#: 26b666b387d146f48d0b4deae55b8e57
+msgid "Warehouse Receipt and Vendor Bill Field Definitions"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:3
+#: c58774b28fca40e4aaab0da23e6da6ea
+msgid ""
+"This document details the logistics attributes, stock move columns, "
+"billing parameters, and matching fields across incoming receipts and "
+"vendor bills in CURQ 18 Purchase."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:7
+#: 7a861631e3da40e7a0adc3c9f072c8b2
+msgid "1. Warehouse Receipt Header Fields"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:9
+#: bffc80af7d9240e88643fff795bb96fc
+msgid ""
+"Defines logistics tracking and warehouse transfer parameters on incoming "
+"receipts:"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 4a3310e978fa4642ab0e9dd278b387e4 7218ba94c52142c2978222b9480f884b
+#: 832b7fd3ed6e4a3bb566c4815e03bb9d aa95927e3ba94333b3aae87452530dda
+#: b0af090ecd9c47b5b1c99293648f0c69
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 0f8f727f6039473a8a6c20cc7df8d719 313aa342e7064ee5adb540f4a3a65206
+#: 7801392aa1734156b19cd1249ec7000f 89292efc5e684905963f30c506287e12
+#: 8a232dffe54148e9acec2b1956533f4f b90429b3e1574d559b8d6cb45f78c309
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 72fd8b1a849649a6a45b4fcd481863ed
+msgid "**Receive From**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 4473606072a94193ab70b66b341085d1
+msgid "The vendor delivering the products, linked from the purchase order."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 32b8989d227944038c659b0ae938e89f
+msgid "**Operation Type**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 4024de97f29243248b6bc5971fbab61e
+msgid ""
+"Warehouse operational route processing the delivery (e.g., *YourCompany: "
+"Receipts*)."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: a1870bf930c44507aaa539709c6eed8b
+msgid "**Destination Location**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 8e53774c040041e2bccc0e2544c77952
+msgid ""
+"Physical stock location where products will be placed upon validation "
+"(e.g., `WH/Stock`)."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 5652354d1969418a9294d54d848fe11d
+msgid "**Scheduled Date**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: b0aa2267dd9d4d519bad686384fa0b9e
+msgid "Planned delivery date and time scheduled with the supplier."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: dc970e17b5b24aa49f1bcf7c72bc7292
+msgid "**Deadline**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 5333a65023fe4fc8b434990b291718af
+msgid ""
+"Final date by which delivery must be validated to avoid operational "
+"delays."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 653d1540dbf3453c8508fe9dd03a947c
+msgid "**Source Document**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: cbab22b5fe5c497aa5030bcd4d70bce5
+msgid "Originating purchase order sequence number (e.g., `P00019`)."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:22
+#: 2ba282c22cd246d6af91ea04827f9c58
+msgid "2. Receipt Operations Line Columns"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:24
+#: 6db107e1b22943c8823718cdd595cf04
+msgid "Defines physical product verification during dock receiving:"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: b84d2f7c660041a495afb838607f49e3
+msgid "**Product**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 74edd99b56eb40f99e9466b88e42de00
+msgid "The physical item being transferred into warehouse stock."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 632198146db741e99fd016c3277a4408
+msgid "**Demand**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 1088daf51d84465e9d4366e05bd9000d
+msgid "Exact quantity ordered on the purchase order line."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 4e19484ed24f4a6c80b1ac43913224f4
+msgid "**Quantity**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: f3413758e7f8438ebd6057f62b215709
+msgid "Actual physical count verified upon delivery and received into inventory."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 0e4a7cde92b04279bb3b595bd15771b7
+msgid "**Unit**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 7811415672dc452ea08e85db7fa0f163
+msgid "Measurement unit used for stock valuation and warehouse counting."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:35
+#: 69235901ed8142ad9e56c425c1f2aa5a
+msgid "3. Receipt Additional Info Fields"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:37
+#: 838348867cae4a259fee076652327685
+msgid "Defines freight carriers, parcel tracking, and weight attributes:"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 4bbc101e41cf4ff2b4317c8862d1b82a
+msgid "**Carrier**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: b15fa1e8f78b43d4829dd741598c6bc5
+msgid "Logistics provider or delivery service transporting the goods."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 286b0700198c4bcbb9467ad67012fa51
+msgid "**Tracking Reference**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: d3f1e68d50994bcf995ddd740226a384
+msgid "Parcel tracking number or bill of lading provided by the carrier."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 4d5c77504b864adeb4a6e6d3ff47ee26
+msgid "**Weight**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 5f665edc6d5d4957b02b930d635f772f
+msgid "Net product weight calculated from product master records."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 401ec6b226204a1087f15378c21b47b2
+msgid "**Weight for shipping**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: ea4328e716be461e961da837439f16da
+msgid "Gross shipping weight including pallets, crates, and containers."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 22fca9ae780c441a80a375b1f9f493f5
+msgid "**Company**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: e9f07ac0460441489b61d39ecf20a361
+msgid "Warehouse legal entity receiving the shipment."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:49
+#: 91b5208be083462781e603356b2c7293
+msgid "4. Vendor Bill Form Fields"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:51
+#: c14ecb85327143b890e00384da409d92
+msgid ""
+"Defines financial, operational, and accounting attributes for supplier "
+"invoices as displayed on the Vendor Bill form:"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:53
+#: b3a961ab48e24164919e964de50a343f
+msgid "4.1 Header Form Fields"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: afbbc948f67d402894e7f36de385f674
+msgid "**Bill Number**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: e6ef4d6a86ab40628a350239186292a8
+msgid ""
+"Sequential accounting identifier (displays `Draft` during creation, and "
+"system sequence code e.g., `BILL/2026/10/0004` once confirmed)."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 1d43487688a546e292783ca83821177f 947d0aebd97c412e89d8985901822386
+msgid "**Vendor**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: a653141925934b9bbb00390c977d91a3
+msgid ""
+"The supplier issuing the bill, displaying their name, registered business"
+" address, and billing contact details."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: b800b0317fb5419487da24e1cb072077
+msgid "**Bill Reference**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 48cd751c23414b1b91e0116d78d6087f
+msgid ""
+"Supplier's formal invoice number, receipt reference, or external billing "
+"code."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: e5148e55e60d44c993118c9aeddf4124
+msgid "**Auto-Complete**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: dfec22d4090349a49acfb30a8c53d6d8
+msgid ""
+"Lookup selector *(placeholder: `Select a purchase order or an old bill`)*"
+" allowing users to auto-populate invoice lines and terms from linked "
+"purchase orders or previous bills."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: ddfe6f41dc8048af8135013b4f40353d
+msgid "**Bill Date**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 0dd5ba3bcf454cc69949c353d59904e4
+msgid "Official issue date printed on the supplier's invoice document."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 69e2d982824d49ef8a90d14555de2201
+msgid "**Accounting Date**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 34f663d3c81948aabd94e105e50d3cbd
+msgid ""
+"The effective date on which journal entries are posted to the General "
+"Ledger."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 31f0d3347f014d37945cb102f0552cf6
+msgid "**Payment Reference**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 8143150a4e024fa9ad87a57a8c5b312f
+msgid ""
+"Remittance identification reference *(placeholder: `Use Bill Reference`)*"
+" included in outgoing bank payment communications."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 2fde44cca39545368001f4b0b86b7fea
+msgid "**Payment Mode**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 8716d5f677fb403998d9404e55b27743
+msgid ""
+"Commercial payment execution method used to settle the liability *(e.g., "
+"Bank Transfer, SEPA)*."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 12499b2ef0f64a1c806ebeab1f89c49e
+msgid "**Recipient Bank**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: da360862f5254f74a8bf1f28936cdf39
+msgid ""
+"Supplier's registered bank account and IBAN destination for payment "
+"disbursements."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 3c4d0d1a1bd44c0c86eecc7e8041fd04
+msgid "**Due Date / Payment Terms**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 27c940ad48504642a2b72a5ae31c9ee2
+msgid ""
+"Calculated payment deadline date *(e.g., `10/30/2026`)* or pre-configured"
+" credit schedule *(e.g., `Immediate Payment`, `30 Days`)*."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 6cc81e8d9a204d5bb6428dadb8da96c1
+msgid "**Journal**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: a585a3d463cc4231bdd60a9efb870757
+msgid ""
+"Accounts payable journal recording the liability transaction *(typically "
+"`Vendor Bills`)*."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 0f89e2763d974dd2ad7ba50ff651c1b0
+msgid "**Currency**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: a8276542ab39462bab907d95c081ab6a
+msgid ""
+"Transaction currency selector *(e.g., `EUR`)* displayed alongside the "
+"journal."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: b6afc4bdb51540e285b8c5430cc8e579
+msgid "**Operating Unit**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 39350d84ac7c453ba6b690c02c167c4b
+msgid ""
+"Internal department, operational division, or project branch responsible "
+"for the expense."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:71
+#: b420b009d5d54be7982cd1ea3a299b6d
+msgid "4.2 Header Action Buttons"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: b84b72b8755a496c979887f54a103a10
+msgid "Button"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: e37bd36f2e604f64a13afd01debdcd7d
+msgid "**Confirm**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 538f6257ef6c48b5b2c34235f1c8749e
+msgid ""
+"Validates the draft vendor bill, assigns an official sequence number, "
+"posts double-entry vouchers to the General Ledger, and sets status to "
+"**Posted**."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 74a7b70f0c16416691aaa3b45516ceef
+msgid "**Cancel**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 64bd73b58fa147b4ba3e1de8a60b75e8
+msgid "Voids the draft vendor bill and cancels any linked accounting reminders."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 699db9d34e954456ac3f7f091ca51c62
+msgid "**Pay**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: fff49b4e31924b489438ac91d8f7e55a
+msgid ""
+"Available once posted; opens the payment registration modal to execute "
+"bank disbursements and advance the bill to **In Payment** / **Paid**."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 711c28bf232241dc935bdd22675e103b
+msgid "**Print**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: ae4f002e0b8c4c70aa9cc5f34c38e351
+msgid "Generates and downloads a printable PDF voucher of the vendor bill."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: f860661a3dbc46fea11a312336afdcec
+msgid "**Credit Note**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 10f910aed50c48f3a9a1cd01c8bcb62a
+msgid ""
+"Creates a reverse vendor refund or credit note linked to this bill in "
+"case of product returns or billing variances."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 46583dd3d79d48ada7b5ad1f6cd40b86
+msgid "**Reset to Draft**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 0d41a4fab6ad4d5d9942d5a4093f45dd
+msgid ""
+"Reopens a posted bill back to draft status for modifications *(only "
+"available if un-reconciled)*."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:84
+#: 9c6b00641a0d4c32b4f6687f908367e3
+msgid "5. Bill Matching Workspace Columns"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:86
+#: af4458d80b26495ca5e986e79c49de17
+msgid ""
+"Defines fields used during automated 3-way matching between purchase "
+"orders, warehouse receipts, and vendor bills:"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 306eb1da31f1449a907824b64845851c
+msgid "**Purchase Order**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 610c17c814ca4084a3718dfd9d3a6b4c
+msgid "Originating purchase order reference number."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: d4136d635f2443cead2ce6e87b2e3fbe
+msgid "Supplier name associated with the transaction."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 3b63a6106f1a4a96be53ac36215e7ebc
+msgid "**Ordered Quantity**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 9f38495e5e924930a161545ea5720a29
+msgid "Total product units ordered on the confirmed purchase order."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 470d94fb9e434398b1cc55d583fad219
+msgid "**Received Quantity**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: a843f9950c3d4563aae7513e58f85928
+msgid "Actual product units verified and received on warehouse receipts."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 214e1997387f467fa5a8fbfc5454a7f6
+msgid "**Billed Quantity**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: ae14685b52964985b321ddc80f2e0ac5
+msgid "Quantity currently invoiced on supplier bills."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 3c899d200e844df7afa145c1a50614b9
+msgid "**Unit Price (PO)**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: b1393b861f1c4999a1257db750bae6c3
+msgid "Unit price agreed on the purchase order."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 5577ace83a834107806357b57589d6f0
+msgid "**Unit Price (Bill)**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: ad103bf80b7a43f0ae9e1b42c85e5a8c
+msgid "Unit price charged on the supplier's vendor bill."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: ac9b91987d684980b12139294a888e2c
+msgid "**Price Difference**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: fe55f75a13f141dfb9b026de30021c72
+msgid "Financial variance between the purchase order price and the billed price."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: 6a15c134747642d3821e12e65676326e
+msgid "**Matching Status**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md
+#: b2f460161a66408d8db4d54e633059f6
+msgid ""
+"Automated verification state (*Matched*, *Quantity Discrepancy*, or "
+"*Price Variance*)."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:102
+#: 52e48f122a9449559f222b3ea55f5f42
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:104
+#: 65dd68b712eb448088954bed9ad924ec
+msgid ""
+"[Receive Products and Manage Backorders](../task-guides/05-receive-"
+"products-and-manage-backorders.md)"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:105
+#: 613454cf75644cfdb8ba378f720729fe
+msgid ""
+"[Generate and Validate Vendor Bills](../task-guides/06-generate-and-"
+"validate-vendor-bills.md)"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:106
+#: 98d5ba72c5c64a21ada57e3d6456a74a
+msgid ""
+"[Reconcile Vendor Bills with Bill Matching](../task-guides/07-reconcile-"
+"vendor-bills-with-bill-matching.md)"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:107
+#: decf79642dc64be5961d530554d904fb
+msgid ""
+"[Understanding Bill Control and 3-Way Matching](../core-concepts/02"
+"-understanding-bill-control-and-3-way-matching.md)"
+msgstr ""
+

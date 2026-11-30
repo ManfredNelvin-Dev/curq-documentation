@@ -1,0 +1,739 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:1
+#: e8280609859f4ec88c26d89507fe78ec
+msgid "Understanding Double-Entry Bookkeeping and Journal Architecture"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:3
+#: 5ba90e5e57d5483b97b0caec86b57ccb
+msgid ""
+"This document explains the foundational accounting mechanics, data "
+"models, and ledger integrity principles governing CURQ Accounting."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:7
+#: aa1e512d159148aea9cd07042d7c45f0
+msgid "1. The Fundamental Law: Double-Entry Equilibrium"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:9
+#: d08cf6dbf8e5447e9848e18b8a55d63b
+msgid ""
+"CURQ Accounting is built strictly on the centuries-old standard of "
+"**double-entry bookkeeping**. Every single financial event recorded in "
+"the system must affect at least two accounts, and the total value debited"
+" must exactly equal the total value credited:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:11
+#: ed8a496a543d40f0accc958643b09d53
+#, python-brace-format
+msgid "\\sum \\text{Debits} = \\sum \\text{Credits}"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:13
+#: 0d87b4afc55844859ce957043eff7801
+msgid ""
+"This equilibrium ensures the fundamental accounting equation is "
+"continuously preserved in real time:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:15
+#: 0526321446ac404f9887e320f62fe7ab
+#, python-brace-format
+msgid "\\text{Assets} = \\text{Liabilities} + \\text{Equity}"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:36
+#: 6860c28f4a32485bb9fdbf68ac780324
+msgid "1.1 Understanding Debits and Credits in CURQ"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:37
+#: d22299a6bfb8460586496c4f9f85e07e
+msgid ""
+"In common language, \"debit\" and \"credit\" are often confused with bank"
+" card terminology. In double-entry accounting and inside CURQ:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:17
+#: 0bef4863600e41cbbf26acd8bff7d5e0
+msgid "Account Type"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:17
+#: 2f0e89ba4ae043ef8937f822f61b7fda
+#, python-brace-format
+msgid "Debit ($\\text{Dr}$) Impact"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:17
+#: 64da2549876c4e30869b1bf56d62c9cb
+#, python-brace-format
+msgid "Credit ($\\text{Cr}$) Impact"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:17
+#: a2103032403f439b807e1ccdb5079b59
+msgid "Normal Balance"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:17
+#: f5950c0124b14e83bcfdf00bc00240dc
+msgid "**Asset** *(e.g., Bank, Accounts Receivable, Inventory)*"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:17
+#: 1af0f02e5e254049a29965db9d504d7d 3bb5eebb5f054e83b9f103a5640ccf22
+#: a218f15044cd45e7a6aafcb4febae2a7 ac82264d56fc4b5f80f8bb3117a1eed2
+#: d89856e50c514f4ba548e4deb8d4e761
+msgid "**Increases** $(+)$"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:17
+#: 3f04324c600240a9ae8acdff6171fd8e 5ddb7fc5a4c44393959bfa837e98171f
+#: 7333c2916c3c474fa26b959950a4f1b5 faf7aadc17a94147b0a3e8f77dfcf393
+#: fecf7cc79cf54bb08bf66342eb90e8b7
+msgid "**Decreases** $(-)$"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:17
+#: 3189285d4c264b29a86276024f729c06 c597f68814464ea4998e238c85aee2f4
+msgid "Debit"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:17
+#: 4b85ea5f15594f65bd5d852ab8b1be7b
+msgid "**Expense** *(e.g., Rent, Utilities, Cost of Goods Sold)*"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:17
+#: f4f4c496bd15456db2ed9ce73f580934
+msgid "**Liability** *(e.g., Accounts Payable, VAT Payable)*"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:17
+#: 2439f2f9312c4aa0a2a2b55946dcc82d 2cd6971995db4f8f9f7a2d2b4bc8e595
+#: 9e80785b453144a9b0f5e5e69dce01f2
+msgid "Credit"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:17
+#: 394e5e4e56c546daa181f071e3df7ae5
+msgid "**Equity** *(e.g., Capital, Retained Earnings)*"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:17
+#: 21ddc99fc28b4b6e9d0e47eea37bce23
+msgid "**Income / Revenue** *(e.g., Product Sales, Service Income)*"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:47
+#: 3481d3b26cba4789bfb6bc921ddc03db
+msgid ""
+"**Important:** A transaction cannot be saved or validated in CURQ if its "
+"debits do not equal its credits. If an unbalanced transaction is "
+"attempted, the system rejects the entry with a validation error (`The "
+"journal entry must be balanced`)."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:51
+#: 1a8dab9b761146d88b55108f75742623
+msgid "2. The CURQ Ledger Structure"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:53
+#: 55c5c982362843a28edf6bde454bf5b3
+msgid ""
+"In CURQ, financial records are organized in a two-tier hierarchy: "
+"**Journal Entries** (transaction headers) and **Journal Items** "
+"(individual debit and credit lines)."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:75
+#: b7281711a2fd4408a5580a8800de9f97
+msgid "2.1 The Journal Entry (Transaction Header)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:76
+#: a247808c35e540aeafe15b9aa028a640
+msgid ""
+"The Journal Entry is the parent record. It stores the commercial and "
+"operational header details:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:77
+#: 45fc23a46f554cd89d695f837f171a55
+msgid ""
+"**Identification**: The unique sequence number *(e.g., `INV/2026/00005` "
+"or `BNK1/2026/00012`)*."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:78
+#: aeaf119284794fe8996be72546146437
+msgid ""
+"**Context**: Document date, accounting period, partner (customer/vendor),"
+" and currency."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:79
+#: 4481fb0b1979473bb032e50de9ce428f
+msgid ""
+"**Journal**: The specific operational ledger where this entry belongs "
+"*(e.g., `Customer Invoices`, `Bank`)*."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:80
+#: bb9b2c952c814025ac984530e1090a0e
+msgid ""
+"**Status**: Controls whether the entry is an exploratory `Draft`, an "
+"official `Posted` record, or `Cancelled`."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:82
+#: dfbff6da832c492091c5ab88a5bbd981
+msgid ""
+"Every customer invoice, supplier bill, manual adjustment, or bank "
+"transaction exists as a Journal Entry."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:84
+#: a37aaf6279964a0b823f4c83e5ec28a6
+msgid "2.2 The Journal Items (Ledger Lines)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:85
+#: a78d78e0a77d41d3bd1c4a13932bd218
+msgid ""
+"Journal Items are the individual debit and credit lines within the entry."
+" They represent the actual financial entries written into the General "
+"Ledger. Each line specifies:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:86
+#: 59f7c5efdccf4bd6ae3e2641fdf98b9c
+msgid ""
+"**Account**: The specific general ledger account *(e.g., `1101010 "
+"Handelsdebiteuren nominaal` or `8001010 Netto-omzet`)*."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:87
+#: 0e45ce9790044d2f874e81b26aeeeb94
+msgid ""
+"**Debit / Credit**: The numerical monetary value in company currency and "
+"foreign transaction currency."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:88
+#: 76f1c920bad34b08afe8fbb63de2658d
+msgid ""
+"**Partner**: The contact associated with the specific balance (used for "
+"accounts receivable and payable tracking)."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:89
+#: 0d9d16dd9bd34fbca1c22727af706c08
+msgid ""
+"**Reconciliation Link**: Links corresponding debit and credit items "
+"together when an open invoice is settled by a payment."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:93
+#: ac0511907d2c4405bc36b8675a1a462b
+msgid "3. Transaction Flow: From Invoicing to Payment"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:95
+#: b026c910c5584c09b9fbeca6d4ede601
+msgid ""
+"To observe this model in practice, consider the standard sales cycle "
+"completed in [**Process Your First Customer Invoice and Payment"
+"**](../getting-started/01-process-your-first-customer-invoice-and-"
+"payment.md). A client purchases `€ 199.00` worth of goods and "
+"subsequently settles via bank transfer:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:116
+#: dcdc3b7dfd1d44ac9a40e939da7c1fb2
+msgid "3.1 Stage 1: Invoice Validation"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:117
+#: 5132fac8fe2d4c1bafe1e3533c7c4634
+msgid "When the invoice is confirmed, CURQ generates the first balanced entry:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: b6d55b2d2cff404db433f8d171e6964f ee30b89370ab4d5a85037ef45f07da93
+msgid "Line #"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: 7fada1d9892146efaf7d97350052f5c1 fa8031fedea241009f68811c6802ae5d
+msgid "Account"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: 83f65122ae1b4b94b8baa948ffa1b13b cde3bc64380e41438e5b1ffbf2f4c8b7
+msgid "Partner"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: a6183821b2d34695841c04ac60fa338a de68757f28d742888373bdce3ae852bd
+#, python-brace-format
+msgid "Debit ($\\text{Dr}$)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: 80df653b863c431e86c9e48cff451eb8 e1aa9eab66154c16a5cc7e39d893af04
+#, python-brace-format
+msgid "Credit ($\\text{Cr}$)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: 6a08b664ad0245c8ac29701977b484cd b43faebcf20e41f1bd8a8b0276b2a21b
+msgid "Net Impact"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: 2540cb36003f4a208b47ffc44414f21f fc26d12a73524351892a31d3d941bad3
+msgid "1"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: 1b5d92e779084ddd9743eedb440f0c96 ff32ddae417844119c1b3cc6236d2aa5
+msgid "`1101010 Handelsdebiteuren nominaal`"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: 1e9e6e1030b040c68a68678445af5e07 49eff85264d64a16823a5d4e1391ed60
+#: b95db04f8fad4d46be82b1e7d226c0f4 d30ae7a4416542dda511d2023a56b0b0
+msgid "Acme Technologies"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: a32b5cd7292a4660ae125e17c1b31c43 bb8a004a4c444cfb9bac41b5f1a61c65
+#: bf7a2e220dd54df4937198a1df4643f6 c4cb9590c0564a458c062530ebfc2252
+msgid "`€ 199.00`"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: 0cf0abd7dfd148feb463e7f0a834d233 3d986fba6d3343f9a9012e935adcc8e6
+#: 7e2316fbbdd647cf8f66ef85b6093003 a9231be1cdad49c1a408dc08bdd2cf22
+msgid "`€ 0.00`"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: 607cc122af824c9da0887e8c4d17d6aa
+msgid "Asset increase (Receivable owed)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: 0a0fb5b44d904b3babccd2a153a1a343 4655968261394cb4a71e4d3bc26a5d12
+msgid "2"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: 1e6d00bae57e4c47895d452b4ac45a0c
+msgid "`8001010 Netto-omzet uit leveringen...`"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: 1e99fbfb6c8d42e8aadaf683d85d0d15
+msgid "Revenue increase (Earned income)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: 4971def42b41419fb351ea3e2e44c8ca a8557a0ff3fb485c8c643ba469478cd7
+msgid "**Total**"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: 3d3fea02a450468b8818c5afa350b550 567a762b2d8d40d2b711d8ec1c5cacd6
+#: 7b014896c19340d9b5027c4684a18b87 b7d20e44b915493989b4dfff66b0fcaa
+msgid "**`€ 199.00`**"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: 0b2eabb7b1de4cc6b452c8d8f55c5bd9 6f7258f860bc4499b1e63bb3f48f1038
+msgid "**Balanced**"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:125
+#: 7ea9ae6563d448fd959b62517b3f376e
+msgid "3.2 Stage 2: Payment Registration"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:126
+#: 4ff13d7163d542dc897d731d292cec52
+msgid ""
+"When payment is received in the bank, the receivable must be cleared and "
+"replaced with cash/bank liquidity:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: a329ac4285a840efa9453a45a293c108
+msgid "`1003010 Stortingen onderweg (Kruisposten)`"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: 963cf0a874684c13a6854df90c923055
+msgid "Temporary liquidity transit clearing"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:97
+#: 72a0a624685a402992f3f96092d49bb5
+msgid "Asset decrease (Debt cleared)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:134
+#: ce55a6d2ba7049ab9aa3098e26e73c3b
+msgid "3.3 Stage 3: Automatic Reconciliation"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:135
+#: 90099a536b7c433092a766667c53c1db
+msgid ""
+"Notice line 1 from the Invoice (`Debit € 199.00` to `1101010 "
+"Handelsdebiteuren`) and line 2 from the Payment (`Credit € 199.00` to "
+"`1101010 Handelsdebiteuren`)."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:137
+#: f21c6425c97746d6aea45c11326b6a30
+msgid ""
+"CURQ's reconciliation engine links these two opposing journal items "
+"together. Because the open receivable balance for the customer reaches `€"
+" 0.00`, the invoice automatically updates its status badge to **In "
+"Payment**."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:141
+#: f284402d6d2a4cfab63c398c910bfec2
+msgid "4. Journal Architecture: Purpose-Driven Segregation"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:143
+#: b2d14a9663a8415bac5a2c241f9273a4
+msgid ""
+"Rather than dumping every transaction into a single, chaotic ledger, CURQ"
+" segregates financial activity across distinct **Journals**. Each journal"
+" represents a specific operational source of transactions:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:173
+#: bd94d5d5c05a4b22930d20822d38192c
+msgid "4.1 The 5 Journal Types in CURQ"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:175
+#: cb3edaeae89d45748a279423d9d1c325
+msgid "**Customer Invoices (`Sale`)**:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:176
+#: 08c4bc70457c4f51ace9d16e1ce09c7a
+msgid "Exclusively records sales invoices and customer credit notes."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:177
+#: 322a1290e0904a5f8709a965becb2466
+msgid "Automatically debits the default debtor/receivable account."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:178
+#: b159b7aee2fd4717a84766e9ba16bddf
+msgid "**Vendor Bills (`Purchase`)**:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:179
+#: 789e9c24a4254870840904288c61d84c
+msgid "Exclusively records supplier invoices and vendor refunds."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:180
+#: f8d347049d8b4954bc65edfb93cfa8ef
+msgid "Automatically credits the default creditor/payable account."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:181
+#: f1060c02352748a887b233e717666ab2
+msgid "**Bank (`Bank`)**:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:182
+#: 6e643c4fe67347129d972e135cc9b086
+msgid ""
+"Dedicated to electronic bank accounts, credit cards, or payment acquirers"
+" (e.g., Stripe, Mollie, PayPal)."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:183
+#: 8f4c159e89794336bf91e09383e7dfe4
+msgid ""
+"Paired with a dedicated GL asset account and suspense accounts for "
+"automated statement matching."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:184
+#: 500edf0cd9c84e06a0c690d3deb621f8
+msgid "**Cash (`Cash`)**:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:185
+#: 50728ee2dd654a5c87c14da640db810c
+msgid ""
+"Handles physical currency transactions, point-of-sale cash registers, and"
+" petty cash boxes."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:186
+#: 4e82af0383984bb9bd4a6e891a3ab9b5
+msgid "**Miscellaneous & Specialized General Journals (`General`)**:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:187
+#: 731244ddf6e948bab413f65e9a83fd9f
+msgid ""
+"Used for non-commercial adjustments, periodic provisions, and statutory "
+"settlements. In CURQ, the general journal is segregated into dedicated "
+"operational sub-ledgers with distinct sequence numbering to prevent co-"
+"mingling of audit trails:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:188
+#: bb2feccafcfe4d5e9006b34da02b37da
+msgid ""
+"**Miscellaneous Operations** (`MISC/`): General year-end closing entries "
+"and opening balance imports."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:189
+#: 13a0ddbe249042d98785b83a643ee833
+msgid ""
+"**Accruals** (`ACCR/`): Period-end revenue and expense matching accruals "
+"and deferred spreading provisions."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:190
+#: 4ff5a4d3edd64410819053b0c4abc69c
+msgid ""
+"**Depreciations** (`DEPR/`): Automated monthly fixed asset amortization "
+"write-downs."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:191
+#: e65c09932d7e41d2be2bce6edf31a9ee
+msgid ""
+"**Exchange Difference** (`EXCH/`): Realized multi-currency gains and "
+"losses from payment matching."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:192
+#: 51a3bbd01562468b89d78c5fd1bc141e
+msgid ""
+"**Foreign Currency Revaluation** (`FCR/`): Month-end unrealized exchange "
+"rate adjustments for foreign currency accounts."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:193
+#: 6bd40d9ebbe84f0bbd1bcd28e7a9a6a7
+msgid ""
+"**Wages** (`WAG/`): Monthly payroll summary entries isolating employee "
+"remuneration from general ledgers."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:194
+#: 3b30e4a0556e408bb6367b1de5da3ee7
+msgid ""
+"**Inventory Valuation** (`STJ/`): Perpetual inventory receipts, delivery "
+"adjustments, and periodic shrinkage write-offs."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:195
+#: 2f0c1ed231884c20b939881e28555fe4
+msgid ""
+"**Taxes** (`TAX/`): Quarterly VAT clearing vouchers, small business "
+"scheme (KOR) settlements, and statutory payments."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:197
+#: 8b1b44ec54fc43a6ba6f30602d92e710
+msgid "4.2 Why Segregate by Journal?"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:198
+#: ef53473694e04daab8ce802902c3acb2
+msgid ""
+"**Gapless Sequential Numbering**: Legal compliance in jurisdictions "
+"worldwide requires separate, strictly gapless, chronological prefixes for"
+" sales invoices (`INV/2026/00001`) versus vendor bills "
+"(`BILL/2026/00001`)."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:199
+#: a13289e9ec6b44eabf3af7b8d6b51de1
+msgid ""
+"**Granular Access Control**: Operational teams (e.g., Sales or "
+"Purchasing) can enter source documents in their respective journals "
+"without gaining access to payroll, bank statements, or miscellaneous "
+"ledger adjustments."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:200
+#: 4d7fd25a2d9842e49dc3044b97182848
+msgid ""
+"**Targeted Reporting**: Enables rapid filtering of journals during audits"
+" without scanning millions of unrelated general ledger lines."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:204
+#: 929bede1e1a34785a204e732296196be
+msgid "5. State Progression & Ledger Immutability"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:206
+#: 6b0e2b1e2bdc4c3e868a1e76d3938af9
+msgid ""
+"CURQ protects audit trails and statutory records by enforcing strict "
+"state progression on journal entries:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:222
+#: 4c7324bd00944d3c983abea92c8dfcc8
+msgid "5.1 Draft State (`Draft`)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:223
+#: 12e8514358dd4800ba5233250d99f722
+msgid ""
+"The document is editable. Lines, quantities, taxes, and accounts can be "
+"freely modified or deleted."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:224
+#: 75d02bc7e0024ab391017b90eb2c76a3
+msgid ""
+"A draft entry has **zero impact** on general ledger reports, trial "
+"balances, or tax declarations."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:225
+#: 9179f529a49041049b2600e9a8342f99
+msgid "The sequence identifier is provisional *(e.g., `Draft Invoice *0005`)*."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:227
+#: e629a2a16faf4ef1a79ca069c555df50
+msgid "5.2 Posted State (`Posted`)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:228
+#: 43b77a66bb6942b19ce7a5795a39bae6
+msgid "The entry is formally confirmed and legally recognized."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:229
+#: 81d55b031c0e4ce69eeabde015f93cc9
+msgid ""
+"CURQ assigns a permanent, sequential reference number according to the "
+"journal's configuration sequence."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:230
+#: e388c24c22554a88821ebf9775603505
+msgid ""
+"Balanced debit and credit journal items immediately reflect in balance "
+"sheets, P&L reports, and tax grids."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:231
+#: 617b585f8ae348dda3f9410e3c6f579e
+msgid ""
+"**Audit Locking**: By default, posted entries cannot be altered. In "
+"regulated accounting environments, modifying a posted entry is strictly "
+"forbidden."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:233
+#: 956e1aca1db6426e9ad91ac8af5fd983
+msgid "5.3 Correcting Errors on Posted Entries: Reversal vs. Editing"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:234
+#: def343f76eaf46559788b39425c4b241
+msgid "To fix an error on a posted entry:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:235
+#: cc64f50da6a04d8296fc7e1db49caf39
+msgid ""
+"**Reversal (Best Practice / Statutory Requirement)**: Instead of "
+"modifying or deleting historical data, CURQ generates a **Reversal "
+"Entry** or Credit Note that mirrors the original debits and credits in "
+"reverse. This preserves a complete, unalterable audit trail for auditors "
+"and tax authorities."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:236
+#: a2a29a2d147147d7a6bfa2819b843351
+msgid ""
+"**Reset to Draft**: In development or unconstrained environments where "
+"journal settings permit canceling entries, a posted record can be "
+"unposted, corrected, and re-validated."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:240
+#: b7429028177641f2a1719de8b7cf09b1
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:242
+#: 1703557385a94444a01a519a2cd01902
+msgid ""
+"[Process Your First Customer Invoice and Payment](../getting-started/01"
+"-process-your-first-customer-invoice-and-payment.md)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:243
+#: 1960a7d9091d4d93a27e12081f7f2ca4
+msgid ""
+"[Create Manual Journal Entries](../task-guides/05-create-manual-journal-"
+"entries.md)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:244
+#: a6b94329f8f64b63bc68dfe60292d0ff
+msgid ""
+"[Customer Invoice and Vendor Bill Field Definitions](../settings-and-"
+"fields/01-customer-invoice-and-vendor-bill-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:245
+#: 951565bd18344959876adba67e76c0b9
+msgid ""
+"[Understanding the Invoice and Bill Lifecycle](./02-understanding-the-"
+"invoice-and-bill-lifecycle.md)"
+msgstr ""
+

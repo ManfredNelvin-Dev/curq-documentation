@@ -1,0 +1,476 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:1
+#: 4ddfb0acc98041ed95f7eeef227b9682
+msgid "Set Up an eCommerce Storefront and Checkout"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:3
+#: eda9930b1c6f4dbeb41ccda983836db2
+msgid ""
+"CURQ 18 integrates a complete online retail and B2B wholesale store "
+"directly into your website. With zero third-party connectors, your online"
+" storefront shares live inventory, real-time customer pricelists, "
+"automated tax rules, payment processing, and fulfillment workflows "
+"directly with backend Sales and Accounting."
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:5
+#: 33a3e0f28485428cb5a0577edeb47e74
+msgid ""
+"In this tutorial, you will publish products to the web catalog, organize "
+"store categories, configure payment acquirers and delivery options, and "
+"test a customer purchase in 5 steps."
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:20
+#: 4fa4eecce5ca4bd2bdeb49879f969368
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:21
+#: cd8d349993904d77a742cce37d1613e9
+msgid ""
+"Access to CURQ with the **Website** and **eCommerce** applications "
+"installed."
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:22
+#: aaca9aedbc684b37ace25d4cdac02497
+msgid ""
+"Inventory items configured in the catalog with sales prices and stock "
+"tracking."
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:23
+#: 50e37cc61fd14d5f9e98badb8a1bbdb8
+msgid ""
+"Administrative permissions to configure payment providers and shipping "
+"methods."
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:27
+#: fc3f25f064094bf8b31f410f32a11eaa
+msgid "1. eCommerce Storefront and Checkout Setup"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:29
+#: 43fafe027248444e8d5ab4d94673b993
+msgid "1.1 Publish Products to the Online Store"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:31
+#: 32882745a05d411d8f246463302ad21e
+msgid "Make your catalog items visible on the public `/shop` page:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:33
+#: 824e6639701e448d948ccc9202322fd7
+msgid ""
+"For product catalog field explanations and publication indicators, see "
+"[**Website Page, Product, and Reporting Field Definitions**](../settings-"
+"and-fields/05-website-page-product-and-reporting-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:35
+#: d5039095259e41ff9047f6f1c9848854
+msgid ""
+"In the top administrative bar of the website, click **Site** and select "
+"**Products**:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:37
+#: aede11223e554dbd83d261a2056c93c6
+msgid ""
+"![CURQ Website top control bar with Site menu open highlighting Products "
+"option](../media/057.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:37
+#: c672ba1259a046e1a3cffd86e81a7006
+msgid ""
+"CURQ Website top control bar with Site menu open highlighting Products "
+"option"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:39
+#: 18977f82dfb54ae19dcb6cac5db647a9
+msgid ""
+"The **Product Pages** manager opens, displaying catalog items and "
+"publication indicators:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:41
+#: 17c7a38d33dd44b3b88a45038a7c7b22
+msgid ""
+"![Product Pages manager in list view showing Product Name, Website, and "
+"Is Published status](../media/058.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:41
+#: a49c8d5138bd4330926eb6be715cd1cb
+msgid ""
+"Product Pages manager in list view showing Product Name, Website, and Is "
+"Published status"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:43
+#: c3518931a084478d8b0acc971fa2762b
+msgid "Click **+ New** in the top action bar to open the creation dialog:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:45
+#: 7751f4be7b444e468dedc1823f4e6dce
+msgid ""
+"![New Product creation modal displaying Product Name, photo upload, Sales"
+" Price, and Category](../media/060.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:45
+#: 995c777504784183a468698b9a1eb7d9
+msgid ""
+"New Product creation modal displaying Product Name, photo upload, Sales "
+"Price, and Category"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:47
+#: 94fad910edb6486eaad7a0f4e32a7bb6
+msgid ""
+"Enter the **Product Name**, set the **Sales Price**, assign an "
+"**eCommerce Category**, and upload high-resolution product imagery."
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:48
+#: 30c5d8b83efd438d94c1e77fc2a8b963
+msgid ""
+"Click **Save & Publish** (or open the product page on the frontend and "
+"toggle the **Unpublished** switch to **Published**)."
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:52
+#: 03d867d13af549dcbe2ef9fd864f2ab5
+msgid "1.2 Categorize Products and Apply Promotional Badges"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:54
+#: cf609cb792bc4576b889b738df794319
+msgid ""
+"Help shoppers browse your catalog efficiently with structured categories "
+"and badges:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:56
+#: 5123e65fcd1c42f293eacc56241a86ec
+msgid "On the product configuration form, navigate to the **Sales** tab."
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:57
+#: 3d2ce5f4123a4161a8bccd8e16c7da38
+msgid ""
+"Under **eCommerce Shop**, assign relevant categories and apply a "
+"**Ribbon** badge *(e.g., `Sale`, `New Arrival`, or `Featured`)*:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:59
+#: 8706be1ae90b44919e34b738495f2ca0
+msgid ""
+"![Product configuration form displaying ribbon "
+"assignment](../media/102.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:59
+#: dc7561b500b641dbb5f29ca8866d8d77
+msgid "Product configuration form displaying ribbon assignment"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:61
+#: eff7005a7988494a9f869d74406fdf00
+msgid ""
+"Review the `/shop` storefront to verify that category filters appear in "
+"the sidebar and ribbons highlight promotional items on product cards:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:63
+#: a39dc058939b41dbbce23ac2e8c6106d
+msgid ""
+"![Shop catalog view showing product cards with promotional "
+"ribbons](../media/103.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:63
+#: 063797de30194f84bfb68bc43906c018
+msgid "Shop catalog view showing product cards with promotional ribbons"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:67
+#: cdf39e06ce3545a5954c265c82d8b213
+msgid "1.3 Configure Online Payment Providers"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:69
+#: b33ffb76efa84ee4a059f05f61076345
+msgid ""
+"Enable shoppers to settle purchases digitally or via offline commercial "
+"terms:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:71
+#: 3c1f12a76f79420ba199062a2499f2bb
+msgid ""
+"For payment provider field explanations, states, and currency "
+"constraints, see [**eCommerce Shop and Checkout Settings**](../settings-"
+"and-fields/02-ecommerce-shop-and-checkout-settings.md)."
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:73
+#: 995b7eccac5f43db9e91365ee70657fa
+msgid "Open **Website > Configuration > Settings**."
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:74
+#: 9a116eafffcd41179d2ed90ac5b2ab62
+msgid "Scroll to the **Shop - Payment** section and click **Payment Providers**:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:76
+#: 120668428ac74f7dab132630ead4cab9
+msgid ""
+"![Shop Payment configuration block showing Activate Payments setting and "
+"Payment Providers link](../media/126.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:76
+#: be5ff60bce114d5caf7c5d9af27aa127
+msgid ""
+"Shop Payment configuration block showing Activate Payments setting and "
+"Payment Providers link"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:78
+#: bf69d75db5744d87baedc088c75b77cd
+msgid ""
+"Review the available payment gateways *(e.g., Stripe, PayPal, "
+"Authorize.net, Wire Transfer, Demo)*:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:80
+#: 0eba816a69f54389b7987d82dab8042a
+msgid ""
+"![Payment providers kanban view displaying available payment "
+"gateways](../media/127.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:80
+#: 0431e09971e44ce48d391755786339f2
+msgid "Payment providers kanban view displaying available payment gateways"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:82
+#: f11d6d6e858d425d83308c92b3004fe2
+msgid ""
+"Open the desired provider *(such as **Wire Transfer**)*, set the state to"
+" **Enabled**, and enter the required operational instructions:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:84
+#: 8652125d641d495babd14ea8e08460f7
+msgid "![Payment provider configuration form for Wire Transfer](../media/128.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:84
+#: 176e445a5c1d4c8b81bf5a796662fa99
+msgid "Payment provider configuration form for Wire Transfer"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:86
+#: 5cd7bd9375ca41e6a955447758ae53ec
+msgid "Click the cloud icon to save the provider configuration."
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:90
+#: e4778088b9a24cfb80fec1337e7d8bfd
+msgid "1.4 Configure Shipping and Delivery Methods"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:92
+#: 3ee05416e08f412c89fa6c1fd01c3a62
+msgid "Define how physical goods are dispatched to online shoppers:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:94
+#: 02b6bdf8659a4e2da88bb30369cc81cf
+msgid ""
+"For delivery method field explanations, carrier options, and store pickup"
+" parameters, see [**Delivery, Shipping, and Store Pickup Settings"
+"**](../settings-and-fields/03-delivery-shipping-and-store-pickup-"
+"settings.md)."
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:96
+#: 3e2774d5a82a441eb91f678790115658
+msgid ""
+"In **Website > Configuration > Settings**, scroll to **Shipping** and "
+"click **Shipping Methods**:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:98
+#: 2963a15ccf224ae1b2c03a35ed713d6d
+msgid "![Shipping Methods link in configuration settings](../media/132.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:98
+#: 461e7ccaa47141dca7cd6f81be8967ab
+msgid "Shipping Methods link in configuration settings"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:100
+#: ee03ab7cfac64b28b9b940a105a61fdb
+msgid ""
+"Review active shipping carriers *(e.g., `Standard Delivery`, `In-Store "
+"Pickup`, `Express Carrier`)*:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:102
+#: c662c0d7ac41432389cbb5c6eb6e24ee
+msgid ""
+"![Website delivery methods list view showing active providers and fixed "
+"prices](../media/133.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:102
+#: 474d9bcba8c544d083b154c204d70635
+msgid ""
+"Website delivery methods list view showing active providers and fixed "
+"prices"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:104
+#: 203abcd5419f4de6813ef5ca6b93d93d
+msgid ""
+"Ensure at least one delivery option is set to **Published** and available"
+" for the customer's geographic zone."
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:108
+#: 96ac4d0d9fb040a78513470fd51b6687
+msgid "1.5 Test Customer Checkout and Validate Orders"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:110
+#: 7cc4d2159eab433f8f476b53fb8da71d
+msgid "Verify the checkout experience from a visitor's perspective:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:112
+#: e8170b318a4544258c7c558c737e950b
+msgid ""
+"Open an incognito browser window and navigate to your website's `/shop` "
+"page."
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:113
+#: 4d7d6f6d65454648b8938bdc66c2efde
+msgid "Select an item, choose variant attributes, and click **Add to Cart**."
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:114
+#: 0ebba14a82ed49f9945fc2e7ef6f7bac
+msgid "Proceed to the checkout flow:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:115
+#: 85a72a8043024eb7852f23ca4ac00957
+msgid "**Address**: Enter test billing and shipping coordinates."
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:116
+#: 948734074d604d769dea1743d2d53347
+msgid "**Delivery**: Select your configured shipping method."
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:117
+#: d8eb63202eff44a7a5e497ce03168c8f
+msgid ""
+"**Payment**: Choose **Wire Transfer** or the test payment gateway and "
+"click **Pay Now**."
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:118
+#: cb1ceea2f8c2459394283e47bf9f779f
+msgid ""
+"Return to your administrator backend and navigate to **eCommerce > "
+"Orders**:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:120
+#: c2bed8cd0f7b469d87ee1bf16d62b5b7
+msgid ""
+"![Orders manager in list view showing confirmed online "
+"orders](../media/066.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:120
+#: 6cba1e0084ed465787c7c2674ddfc386
+msgid "Orders manager in list view showing confirmed online orders"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:122
+#: 0a405e04bf0948bda295b461265d4bc6
+msgid ""
+"The newly placed transaction appears with confirmed sales status, ready "
+"for inventory picking, packing, and automated customer invoicing."
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:126
+#: f63f74f08dfb4079bcd0b378493679c9
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:128
+#: 6bdd97649a824ef9ac8e6c80f913fc90
+msgid ""
+"[Manage Online Orders and Abandoned Carts](../task-guides/07-manage-"
+"online-orders-and-abandoned-carts.md)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:129
+#: 990dc6e5112f4c5089959f3e55685c62
+msgid ""
+"[Configure Delivery Methods and Shipping Zones](../task-guides/11"
+"-configure-delivery-methods-and-shipping-zones.md)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:130
+#: 9edbdd99fcea45da9b2534f689285215
+msgid ""
+"[eCommerce Shop and Checkout Specifications](../settings-and-fields/02"
+"-ecommerce-shop-and-checkout-settings.md)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:131
+#: 6de75a7cca004921b01b5c83b6baf048
+msgid ""
+"[Understanding eCommerce Checkout and Customer Portals](../core-"
+"concepts/02-understanding-ecommerce-checkout-and-customer-portals.md)"
+msgstr ""
+

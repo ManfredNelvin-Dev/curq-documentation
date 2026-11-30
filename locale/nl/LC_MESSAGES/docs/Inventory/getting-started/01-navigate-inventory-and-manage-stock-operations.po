@@ -1,0 +1,517 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:1
+#: 9dd8276ed0764bcc8d73619d46be7e25
+msgid "Navigate Inventory and Manage Stock Operations"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:3
+#: 42e685e97d5d4cb7a544cdc801f3a265
+msgid ""
+"This tutorial introduces the foundational workflows of CURQ Inventory, "
+"guiding logistics coordinators and warehouse managers through the central"
+" Inventory Overview dashboard, operation type cards, and warehouse "
+"fulfillment pipelines."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:5
+#: e0c2677798844ea596cef6ed774d6588
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:6
+#: 0c7b71a1b36c40ae9bad5b979933dd15
+msgid ""
+"Ensure your user account has access permissions to the **Inventory** "
+"application in CURQ."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:7
+#: a63f17fda0d84dfba8c094fdce544237
+msgid ""
+"Verify that warehouse operations *(such as Receipts, Delivery Orders, and"
+" Dropship)* are initialized in your system."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:11
+#: fa992a0aef45499cbd898b2808db8dca
+msgid "1. Navigate the Dashboard and Inbound Receipts"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:13
+#: b5663d034601403fbda7b5d14e148d22
+msgid "1.1 Access the Inventory Application"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:15
+#: 85a8c80369a74cf6b90366f39d8d2cb4
+msgid ""
+"From the primary CURQ application switcher in the upper-left corner, "
+"click **Inventory**."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:16
+#: bea46f2963614cfcbcbf179576db657c
+msgid "CURQ opens the centralized **Inventory Overview** dashboard:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:18
+#: c303fa7bbe4e43e2b0043b5cfb7596f7
+msgid ""
+"![CURQ Inventory Overview dashboard displaying Receipts, Delivery Orders,"
+" and Dropship operation type cards with context flyout](../media/001.png)"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:18
+#: c28c1ff65fc442fa839c2cf955e4b0f3
+msgid ""
+"CURQ Inventory Overview dashboard displaying Receipts, Delivery Orders, "
+"and Dropship operation type cards with context flyout"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:20
+#: f7f226d5782b4c579b0e1451fa2d2449
+msgid "Review the top navigation structure:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:21
+#: 74693167dc94483d9809607d940c953a
+msgid ""
+"**Overview**: Real-time warehouse operational board showing all active "
+"picking and shipping queues."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:22
+#: 70cc794bc4e7474289c5fb1c9808bde3
+msgid ""
+"**Operations**: Detailed registers for transfers, batch transfers, "
+"physical inventory adjustments, scrap orders, and land costs."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:23
+#: 61d0c566b2e3417c83545ef527c9f810
+msgid ""
+"**Products**: Product catalog management, product variants, price lists, "
+"lots, and serial numbers."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:24
+#: a9683d3921744218a175841ee358b7eb
+msgid ""
+"**Reporting**: Stock valuation, stock moves analysis, moves history, and "
+"warehouse performance reports."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:25
+#: ead022fce1794dd5a1cf391ad74249fe
+msgid ""
+"**Configuration**: Warehouse settings, location hierarchies, operation "
+"types, route rules, and putaway strategies."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:29
+#: 3b5af28c1f354146b818f3e771942e83
+msgid "1.2 Open and Review the Inbound Receipts Register"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:31
+#: 25ddc996e5744417a97e6b19dd3b846f
+msgid "On the **Receipts** operational card, locate the primary execution button:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:33
+#: b76d02479a6d4a398776eee4e3108c53
+msgid ""
+"![CURQ Inventory Overview dashboard highlighting the Receipts card with 3"
+" To Receive action button](../media/014.png)"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:33
+#: cddc345f0ada48319914a24ce22faf3d
+msgid ""
+"CURQ Inventory Overview dashboard highlighting the Receipts card with 3 "
+"To Receive action button"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:35
+#: 91f2174e95e94c418eeb7c1cf3afb911
+msgid "Review the card metrics:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:36
+#: 519980ee057744acaa357ea14ce8092d
+msgid ""
+"**3 To Receive**: Dark blue action button displaying the count of "
+"actionable inbound shipments."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:37
+#: 60f1392c85b143708dfb710490e2778b
+msgid ""
+"**Late (3)**: Critical counter showing supplier deliveries that have "
+"passed their expected arrival date."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:38
+#: 5ced53bb70b747578026b17c3a6a3d01
+msgid ""
+"**Back Orders (1)**: Pending split shipments awaiting residual vendor "
+"fulfillment."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:39
+#: 5039ac4e78654f46943b25af6e9bae22
+msgid "**Operations (4)**: Total active receiving transfers in the pipeline."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:41
+#: f180237bc6be40678a5fdcffef870f60
+msgid "Click the **3 To Receive** button to open the receipts register:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:42
+#: 63ff6a2dd5704e5a971e542b8b9f167f
+msgid "CURQ displays the inbound transfers register:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:44
+#: 6d63c082b8524b32bea6a4c301bba7e2
+msgid ""
+"![CURQ Receipts list register showing Reference, Contact, Scheduled Date,"
+" Source Document, and Status](../media/002.png)"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:44
+#: ff426f2e05f04d2685f2de61468b244e
+msgid ""
+"CURQ Receipts list register showing Reference, Contact, Scheduled Date, "
+"Source Document, and Status"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:46
+#: a7779438d9564298bbe1ce5ce01b35de
+msgid "Review the register columns:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:47
+#: 1598ad66c7a3408eb2fb29a85c4af739
+msgid "**Reference**: Unique transaction identifier *(e.g., `WH/IN/00070`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:48
+#: f94008e32cf84935b1875476b0f5113b
+msgid ""
+"**Contact**: Vendor or supplier entity delivering the goods *(e.g., `Acme"
+" Technologies`, `Global Logistics Corp`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:49
+#: d60fe11a623d4eaa938a4aa0318a67ed
+msgid ""
+"**Scheduled Date**: Target dock arrival date, highlighted in red if "
+"overdue *(e.g., `6 days ago`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:50
+#: bc97e502a9d74d4faffd2366215cea0a
+msgid "**Source Document**: Originating Purchase Order number *(e.g., `P00093`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:51
+#: cc55b9daebc04e1ba3f3d6d9c9da1a7c
+msgid "**Status**: Operational lifecycle badge (*Ready*, *Done*, *Cancelled*)."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:53
+#: c740f7b5502743bbb0dfb327f56d69b5
+msgid ""
+"For more details about the fields and columns on the receipts register, "
+"see [**Receipts List Register Data Dictionary**](../settings-and-"
+"fields/01-warehouse-operations-and-transfer-field-definitions.md#1"
+"-receipts-list-register-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:57
+#: b9e597a93a034e67b7f2662caa596d4f
+msgid "1.3 Inspect Inbound Transfer Lines in Form View"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:59
+#: 077f03cadf5548a59ee9f24aedc25a77
+msgid "Click **+ New** in the upper-left corner or open an existing receipt:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:60
+#: e76fef3460a54c98ad2beaa33db50c1a
+msgid "CURQ renders the comprehensive stock transfer form:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:62
+#: ee99d1f433af4109b391dd8097af2825
+msgid ""
+"![CURQ New Receipt form view displaying header fields, status chevron "
+"bar, and Operations tab](../media/003.png)"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:62
+#: f706df5da3c0410b8d48167512427f85
+msgid ""
+"CURQ New Receipt form view displaying header fields, status chevron bar, "
+"and Operations tab"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:64
+#: 81863960c9a641b4bc38762ed9a7daf7
+msgid "Review primary receipt parameters:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:65
+#: 4b0916d2fb0047cab28169f8e870449b
+msgid ""
+"**Receive From**: Supplier company supplying the items *(e.g., `Lumber "
+"Inc`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:66
+#: 0c1f0bc2f260412397d4e5875b69c15f
+msgid ""
+"**Operation Type**: Destination warehouse intake route *(e.g., `My "
+"Company: Receipts`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:67
+#: 13a1a42741eb4ea3b4829282ff7216f9
+msgid "**Scheduled Date**: Target intake timestamp."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:68
+#: e7baaaffb59e430eaf23374ff1deb147
+msgid "**Source Document**: Linked procurement reference."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:69
+#: 2ab1c98213184457a5fd0cbaac6a3b03
+msgid ""
+"**Operations Tab**: Product lines detailing demand quantities and units "
+"of measure."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:71
+#: b329c592968f45ecb3645fe243d6aaa3
+msgid ""
+"For more details about the fields and line item controls on the receipt "
+"form, see [**Ready Inbound Receipt Form and Operations Tab Definitions"
+"**](../settings-and-fields/01-warehouse-operations-and-transfer-field-"
+"definitions.md#3-ready-inbound-receipt-form-and-operations-tab-"
+"definitions)."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:75
+#: c1a6069065284f77ac3aef56eaa48c44
+msgid "2. Monitor Outbound Pipelines and Card Actions"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:77
+#: cca5a5563f1d4b2eab74552fbcf4074c
+msgid "2.1 Interpret Delivery Orders and Dropship Pipelines"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:79
+#: 93a859ae087743fca74023978749097d
+msgid ""
+"Return to **Inventory > Overview** to monitor outbound and partner "
+"operations:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:81
+#: b7de4c75d7d14e0a88c99840491d7226
+msgid "**Delivery Orders Card**:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:82
+#: 90ab921547044aa99d4bb140817efec9
+msgid "Tracks outgoing fulfillment shipments to customers and partners."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:83
+#: 24803c6810ac4a9a87424d01d3928432
+msgid "Displays the primary action button **6 To Deliver**."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:84
+#: 038157584e224f449fbd27805f8805bd
+msgid "Highlights urgent execution bottlenecks:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:85
+#: 4fe32b6ae0a943e29e2b7a36917a08fa
+msgid ""
+"**Late (6)**: Direct alert indicating transfers that have passed "
+"scheduled delivery deadlines."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:86
+#: 9ca5b65722b3420b8f087fb2b21f3719
+msgid ""
+"**Operations (6)**: Total quantity of scheduled fulfillment orders in the"
+" active pipeline."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:88
+#: aa58b5bd31924e209d182e410682984c
+msgid "**Dropship Card**:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:89
+#: 6b9734d7081048449368a6494a6fd976
+msgid ""
+"Coordinates direct vendor-to-customer deliveries bypassing physical "
+"warehouse handling."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:90
+#: 115a7fe24c2841489e2427270c8e0046
+msgid "Click **Open** to review active dropship orders."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:94
+#: fbfb236423e04923923c46a8ad27e370
+msgid "2.2 Access Card Context Menus and Fast Actions"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:96
+#: 6f81befcbb7542d8809b4c689b2545cf
+msgid ""
+"Click the three vertical dots icon in the upper-right corner of any "
+"operation card *(e.g., `Receipts`)* to open the context flyout:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:98
+#: 629aa48e4ec343b3a732e5ee32d61c1e
+msgid "**Filtered Views**:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:99
+#: 71acd685f6d344b1beb52760df07a3d9
+msgid ""
+"**All**: Displays all historical, active, and completed operations of "
+"this type."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:100
+#: 6fb3a88fa6e444bead5cc1dd8ea1258b
+msgid ""
+"**Ready**: Filters specifically for transfers where reserved products are"
+" available in stock for immediate picking."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:101
+#: 69bed06a10f34a998f96719d619a2e3d
+msgid ""
+"**Waiting**: Isolates transfers blocked awaiting stock arrival or "
+"component availability."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:102
+#: e4c680cc63e24a5a8eabfde65e4d1233
+msgid "**Operational Shortcuts**:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:103
+#: d1cda3bad5b6456cbe3b0ec798da5a20
+msgid ""
+"**New**: Opens a blank transfer form to record an ad-hoc receipt or "
+"delivery order."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:104
+#: 2f6c037cb0304f6c9f2b2fccb521dc5f
+msgid ""
+"**Reporting**: Launches analytical reports focused exclusively on this "
+"operation type."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:105
+#: 0169482f64ce445ea523b654fe8856b2
+msgid "**Card Personalization**:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:106
+#: 8cd91b4825504c8bba8e6c9fc6c999ae
+msgid ""
+"**Color Palette**: Select from 12 color swatches to tint the card border "
+"for rapid visual categorization."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:107
+#: b9625e307541473db3b97ac09822316b
+msgid "**Add to Favorites**: Pins the operation card to the top priority section."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:108
+#: 6dcd8f897a4e4219966be8f9f817ce85
+msgid ""
+"**Configuration**: Opens the underlying Operation Type configuration "
+"settings."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:112
+#: 843832c0815445c1a013d4841b0401d2
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:114
+#: ba8976c89f444cfd891c3f890652db5a
+msgid ""
+"[Navigate Inventory Overview and Operation Types](../task-guides/01"
+"-navigate-inventory-overview-and-operation-types.md)"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:115
+#: acdd94495da04d21bfbcc3f6440e6276
+msgid ""
+"[Manage Product Catalog and Inventory Levels](../task-guides/05-manage-"
+"product-catalog-and-inventory-levels.md)"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:116
+#: 7d86dc0522ad428aa3efa39eb4c91397
+msgid ""
+"[Manage Replenishment and Automated Reordering Rules](../task-guides/09"
+"-manage-replenishment-and-automated-reordering-rules.md)"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:117
+#: df72e443cf6d4e5eb910a0e6f4597fb0
+msgid ""
+"[Warehouse Operations and Transfer Field Definitions](../settings-and-"
+"fields/01-warehouse-operations-and-transfer-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:118
+#: f9ef832f833e422896f9260b4b15a0c8
+msgid ""
+"[Replenishment and Reordering Rules Field Definitions](../settings-and-"
+"fields/04-replenishment-and-reordering-rules-field-definitions.md)"
+msgstr ""
+

@@ -1,0 +1,594 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:1
+#: fe0c525f84ed4e2bad7647090e3e0ed7
+msgid "Understanding the Expense Lifecycle and Accounting Flow"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:3
+#: b539086ce3224874b793ef3160ed1860
+msgid ""
+"The Expenses module helps organizations manage employee expenditures from"
+" initial receipt capture to managerial verification, general ledger "
+"posting, customer reinvoicing, and reimbursement settlement."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:5
+#: 0861b8d8f1bb4e029ac2719db44acbfb
+msgid ""
+"Employees can record expenses manually, upload digital receipts, drag and"
+" drop documents for optical character recognition (OCR), or submit "
+"receipts via email aliases. Managers review submitted expense reports, "
+"approving or refusing them with audit justifications. Once approved, the "
+"finance team posts expenses to the general ledger and settles employee "
+"reimbursements through direct bank transfers, cash, or checks."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:9
+#: 5a47071ab1124c9490bb99be1be2ac38
+msgid "1. Key Capabilities of CURQ Expenses"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:11
+#: 44213d428f3145e3a50401ca884a0772
+msgid "1.1 Multi-Channel Expense Capture"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:12
+#: f560f3df42124455b597c6af42ec6d58
+msgid ""
+"**Expense Recording**: Capture expenditures manually or automatically "
+"through OCR document scanning and inbound email forwarding."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:13
+#: 27460f22c68e400aa9832c6974133e5b
+msgid ""
+"**Expense Categories**: Configure expense types, fixed or variable "
+"reimbursement rates, general ledger accounts, purchase/sales taxes, and "
+"reinvoicing policies."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:14
+#: e1204fd3c76745b6bce1e20d50379f95
+msgid ""
+"**Expense Reports**: Group individual line items into consolidated "
+"expense report sheets for streamlined managerial review."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:16
+#: 8a525688c5ee487988c7b3ee493b4190
+msgid "1.2 Governance, Accounting, and Analytics"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:17
+#: 15ea67cf831e4713b00b07e478b89855
+msgid ""
+"**Expense Approval**: Review, approve, or refuse submitted reports with "
+"mandatory justification logging in the record chatter."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:18
+#: 481df83425804f60983a94a0993db31d
+msgid ""
+"**Accounting Integration**: Post approved expenses to dedicated "
+"accounting journals, automatically generating balanced double-entry "
+"vouchers."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:19
+#: 6319d185ff544cfabe9ce644aef1ab99
+msgid ""
+"**Employee Reimbursement**: Reimburse staff via bank transfers, cash, or "
+"checks individually or in batch."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:20
+#: 1d16d5cd36424114af2ec2413d0536b0
+msgid ""
+"**Customer Reinvoicing**: Recharge project-related expenditures to client"
+" sales orders at cost or at standardized sales prices."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:21
+#: 0663013bfb2c4e30b4178845089f35d8
+msgid ""
+"**Expense Analysis**: Monitor spending patterns, evaluate departmental "
+"budgets, and identify high spenders using dynamic bar charts and pivot "
+"tables."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:25
+#: 696736f767af4e1aaa27f49a09182ff0
+msgid "2. End-to-End Operational Lifecycle and State Machine"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:27
+#: e0679afd4617494bb9845a0a9a7797df
+msgid "2.1 Sequential Processing Stages"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:29
+#: c384bd14e5fa4b278e2f56e22d06f49f
+msgid ""
+"CURQ Expenses structures employee expense management into four clear, "
+"sequential stages:"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:46
+#: f10f4604c4234a92a69bc892b8590573
+msgid ""
+"**Record & Submit**: Employees log expenditures via manual web entry, OCR"
+" receipt scanning, drag-and-drop, or email forwarding, and bundle them "
+"into an official expense report sheet."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:47
+#: 66d3398f56b2437bb87d41e8dc893e51
+msgid ""
+"**Review & Approve**: Supervisors verify receipts, policy limits, and "
+"project allocations, approving valid claims or refusing non-compliant "
+"reports with mandatory recorded explanations."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:48
+#: 5ef0c3d1372240968d392d1a40f56288
+msgid ""
+"**Post to Accounting**: Finance posts approved claims to accounting "
+"journals *(e.g., `Vendor Bills`)*, recognizing the operating expense and "
+"deductible input VAT in the general ledger."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:49
+#: 61a4b127c43d4f5f8ef2f2c0946b45a1
+msgid ""
+"**Disburse Reimbursement**: Accounts payable registers direct bank or "
+"cash disbursements, settling the employee payable liability to **Done** /"
+" **In Payment**."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:53
+#: 7ab9ab93156d45e5b7fddc3af761e72e
+msgid "2.2 Lifecycle State Transitions"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:55
+#: db96d4f5e9f34c8aa6b34bb2f5a884ca
+msgid ""
+"Every expense report transitions through a strict sequence of operational"
+" states:"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 04f39a0c669948158c165302d4d960b7
+msgid "Lifecycle Status"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 43bf5941071044bea2c5042e70124329
+msgid "Operational Description"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 7a1d046a3a6441158812a5727bebb98c
+msgid "Allowed Actions"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 8154380217b246819d6c17cf07ffb542
+msgid "**To Submit**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: c7285cc5a7f84e7d939d60f26b5fae27
+msgid ""
+"Initial creation state. Expenses are logged and bundled into a report "
+"sheet."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: bbda7e385882416cac0051fb03786c6f
+msgid "Edit lines, attach files, delete lines, **Submit to Manager**."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 72a9d48689c24ebfaced744731c55bdb
+msgid "**Submitted**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 5fcab4047c60449c8ddc89710805375d
+msgid "Report is dispatched and awaiting managerial review. Lines are locked."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 1876cb47590646dbb3a8bfcbddbdaa40
+msgid "**Approve**, **Refuse**, Chatter collaboration."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: f8e79a6c87124e449a86e388ef5b5bfa
+msgid "**Approved**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 42c60fa25bb14295b8b0dc0bfdaad5d8
+msgid "Manager has authorized the claim. Ready for accounting commitment."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: e954f8a138374a669bb50100bbccefa3
+msgid "**Post Journal Entries**."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 5a5e27e5de8041e4b567083eadcb66fc
+msgid "**Posted**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: bdcb5b625bf143e48f3b4212ee43a6fd
+msgid "Journal entries are committed to the General Ledger."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: d63189f4788b472ea37261865d4ed61a
+msgid "**Pay** *(register payment)*, inspect **Journal Entry** stat button."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: e231373d152942f8b0addc977e802b53
+msgid "**Done**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 291156ac647041a6bc35a2386611512e
+msgid "Expense reimbursement process has been completed."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: fefb5ca65c9549c8907c2c8c667c3e75
+msgid "Audit history, view reconciliation vouchers."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 4d28beaf17f8496087a4a7299255e3f6
+msgid "**Refused**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 1c574228970f48859fb82897259cbdef
+msgid "Approver rejected the report with a mandatory explanation."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: ddcd440c9f404508bb5cad8880458f9e
+msgid "Review refusal reason in chatter, **Reset to Draft**."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:84
+#: 63dcdf4f7256491ea7a707edb36481be
+msgid "3. Payment Models and Accounting Mechanics"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:86
+#: d98c6cecc10245f2abd6f1e19775979f
+msgid "3.1 Employee-Paid vs. Company-Paid Models"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:88
+#: 27f51966c3f844359ff1573baccd576f
+msgid ""
+"CURQ Expenses fundamentally distinguishes between expenditures funded "
+"personally by staff and purchases settled using company funds:"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: ba9026b8a97944beb604d1d12e1e0799
+msgid "Dimension"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 9f48a60978f24af7808cf96d65450cc3
+msgid "Employee Paid *(Out-of-Pocket)*"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 2bae644fa7d54e3a95fc6e435ec7568f
+msgid "Company Paid *(Corporate Account)*"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: ce298c4f5856462f958596cac6fd6509
+msgid "**Payer**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 86212852fc984a4cb6b7ffc6acff44b4
+msgid "Employee personal cash or personal card."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 6fa0733c25c04a0aa6432e86ba516edf
+msgid "Corporate payment method or company funds."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: ce460cd6034d4f7fa66647226621d0c5
+msgid "**Reimbursement Required**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: dc0c13050ef049169e064993ae1b131f
+msgid "Yes. Funds must be returned to the employee."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 65865fac49c94a2f969f365bb8185e9b
+msgid "No. Company funds were already settled at purchase."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 6e7bc369ee84429697c6cdebef905e04
+msgid "**General Ledger Credit**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: fdf79deaf2b94e57ae4a2c385d9c8204
+msgid "Employee Payable account *(Liability)*."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 77bb8ecaac824606976118028961938e
+msgid "Company Bank or Cash clearing account *(Asset)*."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 0704181ec3c44743be5130bffd9e2c71
+msgid "**Disbursement Channels**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: e71b0fb5fb6a43c28b50bb710025a4e1
+msgid "Direct bank transfer, check, or cash."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: d0a465c85b204843b5eea2d90e7c23b9
+msgid "Internal bank statement reconciliation."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:99
+#: 64ca8ea4a0044b068e0cf2abbaa92a6a
+msgid "3.2 Standard Employee Reimbursement Journal Entry"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:101
+#: c7b791dff066457fb4c338cc66c5e3e3
+#, python-format
+msgid ""
+"When an approved expense report is posted via **Post Journal Entries**, "
+"CURQ executes balanced double-entry accounting transactions. When an "
+"employee incurs a `€ 1,200.00` client dining expense with 9% included tax"
+" (`€ 99.08` VAT, `€ 1,100.92` net):"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 40e3dda8b37940abb7107eae4015d13d 76f4ccad374f403bac0b9a2bb047ae7d
+msgid "Line #"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 3db374319dc4462fa1eb41cdd3c878de b698f3c8f017455d9e7bb1e1aefa9f9c
+msgid "Account"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: b955038126ce41df9c12a1d78093ad94 f72b4c5ab7ea4385ba38918ca40956a7
+msgid "Partner"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 725d77d407b04a3bbbbfdf3da237c9c8 7f354806621945f490d59f75ff1aff94
+msgid "Debit (Dr)"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 550c90b993f94a948ed78dd919196333 6a3d3e008b854074977bbac40aef91ec
+msgid "Credit (Cr)"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 8ab804950b71467bae836f8c5ead6aa6 d27de0e82d394242915c338630cffc1d
+msgid "Financial Impact"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 1f3461f983e34044bbfe0c2ede6395b2 edbcfd593a6f449eb448910e35e06ac8
+msgid "1"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 05eddbcfae674f6ba89f596b6183398e
+msgid "`Meals Operating Expense Account`"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 9277516148014cccba7e7db69ccf8a2e
+msgid "Employee"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: c30447621aa14659827e07b185578314
+msgid "`€ 1,100.92`"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 5160d77bb2ca4fa8b534cd7f968a0e63 6f6a27a2ccbe4315a50c9e611ea0901c
+#: 76a516130f454072907bf5190116433d a03cdacfd7aa468c8dec488b40f8aa84
+#: d1bf35dd1d784038b86089f7d76a994a
+msgid "`€ 0.00`"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: ad85ed2b80824e7cb83a0c99313a412e
+msgid "Expense increase (P&L)"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 0fc2f769ddcd4825b66e2d18fdc37f86 94b0b2eb2e20476ab23bb691123ad86f
+msgid "2"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: a1a49f1383d347a0a544c3db16e816b1
+msgid "`Input VAT / Tax Deductible Account`"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 4a979597e0e74e17ad327fd5d73da931
+msgid "Tax Authority"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 7ef1e11815eb41c388d06721e7a822a1
+msgid "`€ 99.08`"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: f328b7e3df0845eda91a7fc90d6e2297
+msgid "Tax asset increase (VAT)"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 4cf749670d3346d49e4deb8c68969c1a
+msgid "3"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 3d17b3420aac4e228e71e30b163b2cd7 bddfcdda7e5744e4a5658c2bd93d5862
+msgid "`Employee Payable Account`"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 7dc664866114428bacd6125af9b9c422 98b250a16a2e4e51a3e6cc9718456bc3
+msgid "Siddharth Sathyan"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 6f9d419fad384d7a890a247a27e50bb3 741d05d4998a461cbce847ad81eb8601
+#: 786f12563fc54b389984914e155033dd
+msgid "`€ 1,200.00`"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 7e064527e32c4fd5bce86b7fa8d8f794
+msgid "Liability increase (Payable owed)"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 0715681c322949bda10a2f2a0d49d152 75c7fe9bb6e7481f9ca61eefd0842d79
+msgid "**Total**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 0702aede39a44f35a16ca0de86d1fa83 0efd73dbd92b46c8a2e9e62d051ea717
+#: a5552c34eb434dc1856f8701a337f997 d4d7b557d4014e6b86816ab46f22201a
+msgid "**`€ 1,200.00`**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: e3b18981227940fb819001290209feae e8aae5ef6c7b4760b11146701d31ed7e
+msgid "**Balanced**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:112
+#: 5fafaf3d891248c29ea41cbdc79925fd
+msgid "3.3 Settlement and Payment Journal Entry"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:114
+#: 0df6bdab15a148c58f023d18bf4e1678
+msgid "Upon reimbursement payment execution:"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: bba2b67810c94c56815f6256dbf4730b
+msgid "Liability cleared"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: fc6c3ad5f2b04c56b77067bf087cd29f
+msgid "`Bank / Cash Account`"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 5aa2182f9e05499f83ffa38b469c165d
+msgid "Corporate Bank"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:57
+#: 4c7ea7fe53024eefb28ce2799946d8d3
+msgid "Asset decrease (Cash paid out)"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:124
+#: 6da89e33cf4445c4b77cc48781ec10f7
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:126
+#: 6694224f8eb34d65897837dc3bbc4522
+msgid ""
+"[Create and Manage Expense Categories](../task-guides/01-create-and-"
+"manage-expense-categories.md)"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:127
+#: d34083da60b7400d8a34a8106325a709
+msgid ""
+"[Log Expenses and Attach Receipts](../task-guides/02-log-expenses-and-"
+"attach-receipts.md)"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:128
+#: d8b53560b50d43ebbc2d141817855d91
+msgid ""
+"[Submit and Track Expense Reports](../task-guides/03-submit-and-track-"
+"expense-reports.md)"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:129
+#: 2c7421212be74e26974e276a4e1dcbe2
+msgid ""
+"[Review, Approve, and Refuse Expenses](../task-guides/04-review-approve-"
+"and-refuse-expenses.md)"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:130
+#: 32ee3e40ac0f46228b3b27b4a9515507
+msgid ""
+"[Post Expenses to Accounting Journals](../task-guides/05-post-expenses-"
+"to-accounting-journals.md)"
+msgstr ""
+

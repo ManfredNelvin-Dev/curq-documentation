@@ -1,0 +1,478 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:1
+#: 73b165f1c27842fbb6d5eae9fdc21844
+msgid "Invoice Sales Orders"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:3
+#: 6805d497744d4bd6933b60d1ccf876f7
+msgid ""
+"Generate customer invoices from confirmed sales orders, bill down "
+"payments and retainers, and batch-process pending orders to invoice in "
+"CURQ 18 Sales."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:6
+#: 8a808e60067e4f0697e9882916bcb917
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:7
+#: 25292408efc84780af128dd0fe879709
+msgid "A confirmed sales order in **Sales Order** status (e.g., `S00045`)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:8
+#: c632c828d0b944ce8be6943940dafd9a
+msgid ""
+"If products use the **Invoice what is delivered** policy, warehouse "
+"delivery slips (e.g., `WH/OUT/00072`) must be validated before "
+"invoiceable lines appear:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:10
+#: 309a79a17c85439a8d04fefb98714ed7
+msgid ""
+"![Validate warehouse delivery slip to unlock invoicing for delivered "
+"products](../media/031.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:10
+#: b73c9a408ff641e4ad4b138337f23b4b
+msgid ""
+"Validate warehouse delivery slip to unlock invoicing for delivered "
+"products"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:12
+#: 189cf09dc0f44e5fa0bcdfe41e4f68b5
+msgid ""
+"Sales invoicing settings configured in **Sales > Configuration > "
+"Settings**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:14
+#: 501878f232b94c41812ef9c7a7079823
+msgid ""
+"![Default invoicing policy setting in Sales "
+"configuration](../media/032.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:14
+#: 34504e8ef9dd4aa7aeb4414d747eea5e
+msgid "Default invoicing policy setting in Sales configuration"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:18
+#: 7f55610ce7344f0890cdde4ab19e0a65
+msgid "1. Sales Order Invoicing Methods"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:20
+#: 30b3131a6d0e4b448b1c73760c32cd01
+msgid "1.1 Create a Standard Invoice from a Sales Order"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:22
+#: 62f87cbc57334661adc84a4f5cb1531e
+msgid ""
+"Open the confirmed sales order (e.g., `S00045`) from **Sales > Orders > "
+"Orders** (or **Quotations**)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:23
+#: 598f2037ffb74aabafcd7bb64b7d5ee6
+msgid "In the top action bar, click **Create Invoice**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:25
+#: 5f36fb360bf140f495452b4a2c0b53d6
+msgid ""
+"![Create invoice action button in top action bar of confirmed sales "
+"order](../media/033.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:25
+#: 371d81c466a54c6aa372d892591ab1e0
+msgid "Create invoice action button in top action bar of confirmed sales order"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:27
+#: 59c9313c17ee44e8a991a5f537cde977
+msgid ""
+"In the **Create invoice(s)** modal dialog, ensure **Regular invoice** is "
+"selected."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:29
+#: 1252646ec23448f0b1fcb81fd4070beb
+msgid "![Create invoice modal](../media/034.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:29
+#: f38635edd83b4ccaad1ed833be9b9e23
+msgid "Create invoice modal"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:31
+#: 1e0c4403949749a196ec3f991fa68f05
+msgid "Click **Create Draft** to generate and open the draft customer invoice."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:32
+#: 25ee76e9efae475a88f920a13e2fa610
+msgid "On the draft invoice (e.g., `INV/2026/00001`):"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:33
+#: 58724e55b8ff4a73887f97b779032e6b
+msgid "Verify line items, quantities, prices, taxes, and accounting journals."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:34
+#: 0221068077924de2a7597eda476db9a9
+msgid ""
+"Notice the linked source document reference (`S00045`) in the chatter and"
+" the **Sale Orders** smart button."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:36
+#: 9a5b4dbb88c24299b4d1e67c234df46f
+msgid "![Draft customer invoice generated from sales order](../media/035.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:36
+#: b8cae5b42ae247a383f2ed75e255889d
+msgid "Draft customer invoice generated from sales order"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:38
+#: 14b56f0ecf8b4008b452692107f475ba
+msgid ""
+"Click **Confirm** to post the invoice and assign an official invoice "
+"sequence number."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:39
+#: 052e196bd90d4254a6f5a19a41948aa5
+msgid "Click **Send & Print** to email the invoice to the customer."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:40
+#: 766f852201b54865868a655ebb41b488
+msgid ""
+"Track invoicing progress directly from the confirmed sales order via the "
+"stat buttons and line item columns:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:41
+#: 399e172c1cd04fcfaf702e04483bf533
+msgid ""
+"Observe the **Invoices 1** smart button appearing alongside **Delivery "
+"1**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:42
+#: 60f34f8986564a8d950ea934cac57b15
+msgid ""
+"Note the **Invoiced** column updating to `1.00`, and **Amount To "
+"Invoice** reducing to `€ 0.00`."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:44
+#: d6a6de1fc20a4fa7bf35ddaf02979492
+msgid ""
+"![Track invoicing progress with Delivery and Invoices smart buttons and "
+"order line columns](../media/036.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:44
+#: 885676430052406db94c94b643864bed
+msgid ""
+"Track invoicing progress with Delivery and Invoices smart buttons and "
+"order line columns"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:48
+#: d2d2af89f1ff4c58bd064874fe532fec
+msgid "1.2 Bill Down Payments and Retainers"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:50
+#: 3624e1185436419eb1a57e015a6bdb90
+msgid ""
+"For custom manufacturing, large enterprise contracts, or service "
+"agreements requiring upfront deposits:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:52
+#: 7278d5f3c1cc433e8311064850420051
+msgid "On the confirmed sales order (e.g., `S00044`), click **Create Invoice**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:53
+#: 487bb633dcf74171982767bba48dee6a
+msgid "Select your down payment method:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:54
+#: f5ba4006ba9142099e825fdec4488fcc
+msgid ""
+"**Down payment (percentage)**: Enter a percentage of the total order "
+"*(e.g., `30.00 %`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:55
+#: 4a344059cdb14d73a47495ff1401200b
+msgid ""
+"**Down payment (fixed amount)**: Enter a precise monetary deposit value "
+"*(e.g., `$ 500.00`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:57
+#: e84803b837cc4bbfbcd9512136ba9856
+msgid "![Create invoice modal showing down payment options](../media/037.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:57
+#: eff25368750f43e0b26bb3b5507ab0d4
+msgid "Create invoice modal showing down payment options"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:59
+#: cd76dfda8fc74af9870a9a09a7a83562
+msgid ""
+"In the **Income Account** field, verify the unearned revenue balance "
+"account if prompted."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:60
+#: 78b8299f66d5497b8b07b83c933465d1
+msgid "Click **Create Draft** and confirm the deposit invoice in Accounting."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:61
+#: e7557ad6edd74cd7a0e0a250a8ed5d56
+msgid "**Deducting Down Payments on Final Invoicing**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:62
+#: 49cc7e994d144c5e8143e04cc73bd035
+msgid ""
+"When final delivery occurs, return to the sales order and click **Create "
+"Invoice**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:63
+#: f4f20feacecc4f9bbdd5c38c74b116a7
+msgid "Select **Regular invoice** and ensure **Deduct down payments** is checked."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:64
+#: 2a40b468b74349b080c39897932698d4
+msgid ""
+"CURQ adds the delivered products and automatically inserts negative line "
+"items corresponding to the previously billed down payments, ensuring the "
+"customer is billed only for the remaining balance."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:66
+#: ce6456056a7a4824b851fd43164850f9
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Quotation and Sales Order Field Definitions"
+"](../settings-and-fields/01-quotation-and-sales-order-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:70
+#: 01a6e73abfe3462fb75b58ee216e6ce3
+msgid "2. Batch Process Orders Ready to Invoice"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:72
+#: 0d452aba5ed9499f8c787aeca5703494
+msgid ""
+"To process billing efficiently across multiple completed deliveries at "
+"the end of a week or month:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:74
+#: 79fb606e631f4ba4872587215a326f65
+msgid "In the top navigation bar, click **To Invoice > Orders to Invoice**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:76
+#: d522ea85367b45118eefc00dadce85bc
+msgid "![Orders to invoice menu](../media/038.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:76
+#: 77daf0fe496045059632085e2d4726c5
+msgid "Orders to invoice menu"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:78
+#: 49ef84b51d83491ca9e83e68841df4a1
+msgid ""
+"Review the list of all sales orders where delivered or ordered quantities"
+" exceed invoiced quantities (e.g., `S00044`, `S00043`, `S00042` "
+"displaying **To Invoice** status):"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:80
+#: ee7b0c9bb210483c8c548ec020b5e126
+msgid ""
+"![Orders to Invoice list view showing order number, customer, total, and "
+"To Invoice status](../media/039.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:80
+#: 57f3cb022c644099b6e39e9adb96dac5
+msgid ""
+"Orders to Invoice list view showing order number, customer, total, and To"
+" Invoice status"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:82
+#: e833921d094b4d61a44ed6aa88bc735c
+msgid ""
+"Use search filters such as **To Invoice** and group by **Salesperson** to"
+" organize orders ready for billing:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:84
+#: 1fb2072c7d564574aaf00b64bba7c312
+msgid "![Orders to invoice filter dropdown](../media/040.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:84
+#: 7065003306494aa1a8843e6abb8e169f
+msgid "Orders to invoice filter dropdown"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:86
+#: 791264baffc445a3aa61a9fe64551057
+msgid "The filtered list displays all unbilled orders matching your criteria:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:88
+#: 31125f2c1a3645e8acaf478a8df1cc5b
+msgid "![Filtered list of sales orders ready for billing](../media/041.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:88
+#: 4a4b18563eef499bb4c0948cdd7c8804
+msgid "Filtered list of sales orders ready for billing"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:90
+#: a93328cc798c467a8722f373e5cec9a5
+msgid ""
+"Select the checkboxes on the left for all orders you wish to bill (e.g., "
+"`S00044` and `S00043`), or click the master checkbox at the top left to "
+"select all."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:91
+#: 4c31b814c80d46ff919660dff6e24695
+msgid "Click **Create Invoices** in the top action bar."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:93
+#: 2c4abbe69a9a49ab8e274a3319c67bc7
+msgid "![Batch create invoices button](../media/042.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:93
+#: 4e6bc1920d2942659bbc11b33b815ab5
+msgid "Batch create invoices button"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:95
+#: e907bdf34a514b9ea3298ad125256975
+msgid ""
+"In the confirmation modal, select **Regular invoice** and click **Create "
+"Draft**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:96
+#: 9c89c768b5e24668947541acacc99369
+msgid ""
+"CURQ generates distinct draft invoices grouped by customer and fiscal "
+"policy."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:100
+#: b1ae13e22d054c119f425efec0f32820
+msgid "3. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:102
+#: 52798ad866574cb69e7cd2e588df2d8d
+msgid ""
+"**\"There are no invoiceable lines\" Error**: If clicking *Create "
+"Invoice* triggers this warning, verify your product invoicing policy "
+"under **Product > General Information > Invoicing Policy**. If set to "
+"*Delivered quantities*, the warehouse must validate delivery first "
+"(`Delivered` column must be greater than `0`)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:103
+#: edfc7e327a8346fa9958acf3dddaa9ae
+msgid ""
+"**Correcting an Incorrectly Invoiced Amount**: If an invoice is confirmed"
+" with incorrect amounts, open the invoice from the **Invoices** smart "
+"button, click **Credit Note**, enter the credit reason, and post the "
+"refund. The sales order lines automatically recalculate their un-invoiced"
+" balances."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:107
+#: e3083bf15fd544669a7da05d9d7f63d2
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:108
+#: 0a757fbd43524703af90fffdf182e3d4
+msgid ""
+"[Process Your First Sale from Quote to Invoice](../getting-started/01"
+"-process-your-first-sale.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:109
+#: 3050d5a967ef44b7a24f9b960d065c4b
+msgid ""
+"[Understanding Invoicing and Fulfillment](../core-concepts/02"
+"-understanding-invoicing-and-fulfillment.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:110
+#: ../../docs/Sales/task-guides/04-invoice-sales-orders.md:111
+#: 91bdf58a56c647b9adc54710fc3acf03 dc62f88283e54aeabfa694b02f332382
+msgid ""
+"[Sales Configuration and Delivery Settings](../settings-and-fields/03"
+"-sales-configuration-and-delivery-settings.md)"
+msgstr ""
+

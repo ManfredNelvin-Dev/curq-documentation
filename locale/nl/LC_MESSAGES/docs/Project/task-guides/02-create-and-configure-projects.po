@@ -1,0 +1,564 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-30 12:50+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:1
+#: 88ce0c5b8d7b41b193fa22ab62065e0f
+msgid "Create and Configure Projects"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:3
+#: 8497a089098b4f6d9a46e2443c3a0ce9
+msgid ""
+"This task guide provides step-by-step procedures for provisioning project"
+" workspaces, establishing time-tracking parameters, configuring customer "
+"billing options, and automating task creation via inbound email aliases "
+"in CURQ Project."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:6
+#: 5356ecaedb2941249ae381052657fc7f
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:7
+#: ac3ba29c2e6f462c8d94ddae8d4bd035
+msgid "Project Administrator or Manager privileges in CURQ."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:8
+#: aca901a9143647f0b7f0976d26450158
+msgid "Basic knowledge of organizational project hierarchy and team workflows."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:10
+#: 83eab23cd3d8418382250d44edd7b465
+msgid ""
+"**Warning (Configuration Advisory):** Modifying project parameters "
+"requires administrative privileges. Because misconfiguration can lead to "
+"operational disruptions or workflow errors, configuration by a user "
+"administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:15
+#: 55da11ce3e8f4bc78a3f73fd452d2a13
+msgid "1. Provision and Configure Project Workspaces"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:17
+#: 1236fe5183ea4b9786f6c53e3469b3ac
+msgid "1.1 Provision a Project Workspace"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:19
+#: b014e06b75c542b4a44339736ffeed89
+msgid "In the top navigation bar, select **Projects**."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:20
+#: 2bb268a64904401c8a6063e056af2b68
+msgid "Click **+ New** in the upper-left action bar:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:22
+#: 9525182d07bb4803a072000c5831f539
+msgid ""
+"![CURQ Projects overview highlighting the New action button in the upper "
+"toolbar](../media/002.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:22
+#: e925ac085d604b28899c16ef65def7f0
+msgid ""
+"CURQ Projects overview highlighting the New action button in the upper "
+"toolbar"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:24
+#: f84055179c74408ba829b6bf723c8db3
+msgid "CURQ launches the **Create a Project** modal dialog:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:25
+#: c3c7f8f154984f59beacb60f57348de1
+msgid ""
+"In the **Name** field, enter the formal project title *(e.g., `Website "
+"Redesign`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:26
+#: ce34ae6ac23b4759b4738e9c16d2e7fd
+msgid "Configure tracking and communication options:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:27
+#: 58e0fd7e869e47d4be96bfc0b8a3bc5e
+msgid "Keep **Timesheets** checked to enable task time logs."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:28
+#: 2709b0401b8f41f9a2daacec81d1c84c
+msgid "Click **Create project** to commit the workspace:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:30
+#: fab20437a62d4feeb86e86ca8001be36
+msgid ""
+"![Configured Create a Project modal with Website Redesign and Create "
+"project button highlighted](../media/003.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:30
+#: 9089875b3d0e44f7a9ee9e5e8bd6a67f
+msgid ""
+"Configured Create a Project modal with Website Redesign and Create "
+"project button highlighted"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:32
+#: c948233f3e4a42cf8246170d64d2741b
+msgid ""
+"For a detailed explanation of project creation parameters and timesheet "
+"toggles, see [**Project Creation Modal Field Definitions**](../settings-"
+"and-fields/01-project-dashboard-and-kanban-card-definitions.md#3-project-"
+"creation-modal-field-definitions)."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:36
+#: be1a80bc62c64038b056eb16daaf4bf8
+msgid "1.2 Access Project Context Menu and Administrative Settings"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:38
+#: 7f198facbe5542d48629ee7ff878ee82
+msgid ""
+"From the primary **Projects** overview dashboard, locate the target "
+"project card *(e.g., `Website Redesign`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:39
+#: 3caf2982ae21425c901058bc56a9a420
+msgid "Click the three vertical dots icon in the upper-right corner of the card:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:40
+#: 7a213cf9c0e44f5d91982dae59bcd281
+msgid "CURQ opens the project context flyout:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:42
+#: 1150aab95bd146c1bad31000adb750b6
+msgid ""
+"![CURQ Project card context flyout showing View links, Reporting links, "
+"color palette, and Settings option](../media/020.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:42
+#: 62ddfe7117084b05acb44c4f521405ed
+msgid ""
+"CURQ Project card context flyout showing View links, Reporting links, "
+"color palette, and Settings option"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:44
+#: e1a9fb90feeb4a9890913e368a89b83b
+msgid "Review the available context controls:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:45
+#: 472f89a099784984abafec3b4d8908f5
+msgid ""
+"**View Links**: Quick access to **Tasks**, **Milestones**, **Sprints**, "
+"**Backlog**, and **Timesheets**."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:46
+#: 92f0340b09ec4441b12a5230025c5dca
+msgid ""
+"**Reporting Links**: Direct navigation to project-specific **Dashboard**,"
+" **Tasks Analysis**, **Burndown Chart**, and **Sprints Timeline**."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:47
+#: e7d3f2a071584d2e9590a55033aac3cd
+msgid ""
+"**Color Palette**: Click any of the 12 color swatches to tint the card "
+"for rapid visual identification."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:48
+#: e8eb0b1e16a5460eb72f1f5f221e2080
+msgid ""
+"**Actions**: Select **Share Project** to invite external collaborators, "
+"**Duplicate** to clone the workspace template, or **Settings** to open "
+"the full project configuration form."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:50
+#: ed1c9429908a4f93b2b757ea95d9375a
+msgid ""
+"For a detailed explanation of all context menu navigation links, color "
+"swatches, and actions, see [**Project Card Context Menu Data Dictionary"
+"**](../settings-and-fields/01-project-dashboard-and-kanban-card-"
+"definitions.md#4-project-card-context-menu-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:54
+#: 6f40866c26ee45daaa77eafb90f84466
+msgid "1.3 Configure Project Master Settings and Visibility"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:56
+#: 2367f749f8144855a561e83a41192a35
+msgid ""
+"Click **Settings** from the context flyout to enter the comprehensive "
+"project administration view:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:58
+#: 3c8bdbc753d84499a90fbf97404870ea
+msgid ""
+"![CURQ Project settings form showing smart buttons, primary fields, and "
+"notebook tabs](../media/021.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:58
+#: eb9bd0ca5688429eba920eb73fb4617b
+msgid ""
+"CURQ Project settings form showing smart buttons, primary fields, and "
+"notebook tabs"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:60
+#: c6c4f3d8c9ef45d9924b46d9f84fd0cb
+msgid "Review header attributes:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:61
+#: 54c991924fec4842991123797f990473
+msgid ""
+"**Project Title**: Formal workspace designation *(e.g., `Website "
+"Redesign`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:62
+#: 5e4f935d7aa4440da3e9ef1d6e609ec3
+msgid ""
+"**Name of the Tasks**: Customizable terminology used for deliverables "
+"*(default `Tasks`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:63
+#: 3c50250e1d264752b77a0ae3a13e2018
+msgid ""
+"**Use Tickets as**: Label for cross-module Helpdesk items *(default "
+"`Tickets`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:64
+#: ca7ca3743ebb458996c7b231e96e5522
+msgid ""
+"**Project Manager**: Assign the primary administrative lead responsible "
+"for execution."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:65
+#: c0f55c98ed74459b8306da884dc52d0e
+msgid "**Planned Date**: Set baseline target start and completion calendar dates."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:66
+#: 192ed13f8d1e4a28b845902de2eb3953
+msgid ""
+"**Allocated Time**: Define total planned labor hours budgeted across all "
+"deliverables."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:67
+#: 548d1d93e8a84a6796b21374b30ca7e5
+msgid "Select the **Settings** notebook tab:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:69
+#: 7d869a8aa29542cdb0bd9367fe3945f5
+msgid ""
+"![CURQ Project settings form Settings tab displaying Visibility options, "
+"email alias, Milestones, Timesheets, and Billable "
+"toggles](../media/022.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:69
+#: 71a8fc349f9e4b1393d9a6557950a1ec
+msgid ""
+"CURQ Project settings form Settings tab displaying Visibility options, "
+"email alias, Milestones, Timesheets, and Billable toggles"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:71
+#: d1b9188349034ba1b60253025152fe84
+msgid "Configure governance and visibility:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:72
+#: d1b9261b34854d2da8fb0ad6ac574547
+msgid ""
+"**Visibility**: Select access boundaries between `Invited internal users "
+"(private)`, `All internal users`, or `Invited portal users and all "
+"internal users (public)`."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:73
+#: 24660713a4054708a5d0c4c3513ff8c1
+msgid ""
+"**Inbound Email Alias**: Configure or update the prefix *(e.g., `web`)* "
+"for automated task generation."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:74
+#: b301ab31589044d182431e17fb808bc3
+msgid ""
+"**Tasks Management**: Check **Milestones** to track major contractual or "
+"operational progress gates."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:75
+#: 31c73420f139427aa3bb0ba0fe58f29a
+msgid ""
+"**Time Management**: Verify **Timesheets** remains enabled for task hour "
+"tracking."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:76
+#: fdef9ab953fa40de95b1d2350da7c7c1
+msgid ""
+"**Sales & Invoicing**: Check **Billable** if client billing "
+"reconciliation is required."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:80
+#: 3fe7c22386674ef09d3f2e79bf4e8d54
+msgid "2. Advanced Project Integrations and Pipelines"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:82
+#: c1584810680f46ac8227e940d08fea20
+msgid "2.1 Link Analytic Accounts for Financial Accounting"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:84
+#: e75fb9f351624ac0ac12d0c59d55e8e2
+msgid ""
+"Click the **Analytic** notebook tab to connect project operations with "
+"corporate cost ledgers:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:86
+#: 35c8079ada6d4f3781098df09d1e135d
+msgid ""
+"![CURQ Project settings form Analytic tab showing Project analytical "
+"account linkage](../media/023.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:86
+#: b22d8867d6694ff386adc9d01c7d276a
+msgid ""
+"CURQ Project settings form Analytic tab showing Project analytical "
+"account linkage"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:88
+#: a58901b050794efebeae8cddf4d0bfd7
+msgid ""
+"Verify the designated **Project** analytic account *(e.g., `Website "
+"Redesign`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:89
+#: c4b406953d534b9fa708ad6382f0e598
+msgid ""
+"Linking an analytic account guarantees that timesheet costs, vendor "
+"purchases, and sales revenues automatically post to project financial "
+"ledgers in CURQ Accounting."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:93
+#: cfbfdce904474f248220042dc0d2601b
+msgid "2.2 Configure Stage Pipelines and Email Templates"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:95
+#: 3b1ff4ba04d1478e93c97e283797d4cf
+msgid ""
+"Click the **Project Stages** notebook tab to manage the sequential "
+"delivery pipeline:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:97
+#: 3471552388984e41a664c893170bc0ce
+msgid ""
+"![CURQ Project settings form Project Stages tab showing stage names, "
+"Folded in Kanban toggles, and Email Template bindings](../media/024.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:97
+#: c6ebe2b6d5a542e6a66ad8dc9b66185c
+msgid ""
+"CURQ Project settings form Project Stages tab showing stage names, Folded"
+" in Kanban toggles, and Email Template bindings"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:99
+#: 1c26e52c623c49f3828da23c38c64ad0
+msgid "Review active stages: `To Do`, `Started`, `Doing`, `Pending`, and `Done`."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:100
+#: 79cf42900eb64a4db4141134e13184d0
+msgid ""
+"**Reorder Stages**: Click and hold the drag handle on the far left to "
+"resequence workflow progression."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:101
+#: 01e3078f721945dcb58786fb18e57b14
+msgid ""
+"**Folded in Kanban**: Check this box for terminal stages *(e.g., `Done`)*"
+" to collapse the column on the board by default and reduce visual "
+"clutter."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:102
+#: 2b48f4dbfc5242f1a3ce83948882da06
+msgid ""
+"**Email Template**: Bind automated email notifications to specific stage "
+"transitions *(such as sending client updates when deliverables enter "
+"`Done`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:103
+#: b53600f9037047228998b24cd79b04e7
+msgid ""
+"Click **Add a line** to introduce new custom stages directly into the "
+"project master configuration."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:105
+#: e526a74344684219a1c0cd3fb9685be2
+msgid ""
+"For a detailed explanation of workspace settings, analytic account "
+"linkages, and pipeline stage options, see [**Project Settings Header and "
+"Smart Buttons**](../settings-and-fields/06-project-configuration-and-"
+"workspace-settings-field-definitions.md#1-project-settings-header-and-"
+"smart-buttons), [**Settings Tab Data Dictionary**](../settings-and-"
+"fields/06-project-configuration-and-workspace-settings-field-"
+"definitions.md#2-settings-tab-data-dictionary), [**Analytic Tab Data "
+"Dictionary**](../settings-and-fields/06-project-configuration-and-"
+"workspace-settings-field-definitions.md#3-analytic-tab-data-dictionary), "
+"and [**Project Stages Tab Data Dictionary**](../settings-and-fields/06"
+"-project-configuration-and-workspace-settings-field-definitions.md#4"
+"-project-stages-tab-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:109
+#: 58fc678825264d39ae3038c57ac79fb0
+msgid ""
+"**Tip (Advised Settings):** Enable Timesheets and Milestones only on "
+"billable client projects; retain standard visibility (Invited Employees "
+"Only or All Employees)."
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:113
+#: bbb749763f1645149ee7c16099fe1ed7
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:115
+#: 424394eb9d7c4d29a9088294777a6334
+msgid ""
+"[Create and Manage Your First Project](../getting-started/01-create-and-"
+"manage-your-first-project.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:116
+#: 3c9c740248364aceb6eeb7cbd5f690f0
+msgid ""
+"[Configure Project Stages and Task Pipelines](./03-configure-project-"
+"stages-and-task-pipelines.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:117
+#: 5f7810f69dd14bc9a895c80bdc404573
+msgid "[Create and Manage Project Tasks](./04-create-and-manage-project-tasks.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:118
+#: 1cc39958c9cf4d729693c941889cd469
+msgid ""
+"[Project Dashboard and Kanban Card Definitions](../settings-and-fields/01"
+"-project-dashboard-and-kanban-card-definitions.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/02-create-and-configure-projects.md:119
+#: 5436e571bc51434b812b1bcd89f491b1
+msgid ""
+"[Project Configuration and Workspace Settings Field Definitions"
+"](../settings-and-fields/06-project-configuration-and-workspace-settings-"
+"field-definitions.md)"
+msgstr ""
+
+#~ msgid "Click **+ New** in the upper-left action bar."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![CURQ Create a Project modal showing"
+#~ " project name, timesheets toggle, billable"
+#~ " toggle, and email task "
+#~ "creation](../media/002.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "CURQ Create a Project modal showing "
+#~ "project name, timesheets toggle, billable "
+#~ "toggle, and email task creation"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Enter the inbound email prefix *(e.g.,"
+#~ " `web`)* to enable email task "
+#~ "creation:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Configured Create a Project modal with"
+#~ " Website Redesign, timesheets active, and"
+#~ " web email alias](../media/003.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Configured Create a Project modal with"
+#~ " Website Redesign, timesheets active, and"
+#~ " web email alias"
+#~ msgstr ""
+
+#~ msgid "Click **Create project** to commit the workspace."
+#~ msgstr ""
+

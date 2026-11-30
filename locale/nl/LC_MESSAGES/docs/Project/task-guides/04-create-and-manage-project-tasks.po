@@ -1,0 +1,397 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-30 12:50+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:1
+#: 2e3ea4f7bab947d685d2c062357f5f35
+msgid "Create and Manage Project Tasks"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:3
+#: d3b186f8d9ff49c4bd3333443faaffde
+msgid ""
+"This guide walks through creating, assigning, configuring, and advancing "
+"project tasks across lifecycle stages within CURQ Project."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:6
+#: 694dd3d16fd04008b622d146bab823fb
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:7
+#: 644d63c27b4d4a08857ec49d754fc698
+msgid ""
+"An active project workspace *(e.g., `Website Redesign`)* with established"
+" stage columns."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:8
+#: 23a201b011714e0e821f431429bc1398
+msgid ""
+"Appropriate user permissions within the Project application to author and"
+" update tasks."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:12
+#: 890811c81eb64b619648e96e15fd4e62
+msgid "1. Create and Configure Project Tasks"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:14
+#: 899c002f2aee4b6c85f7463bc93606b5
+msgid "1.1 Create a Task Using Inline Quick-Add"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:16
+#: 25d86079c2dc48d2accd91be9cd8deb2
+msgid ""
+"Inline quick-add provides high-velocity backlog intake without navigating"
+" away from the Kanban board:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:18
+#: b1f8839140c548338e6875aa147f8233
+msgid ""
+"Navigate to **Project > Projects** and select your project card *(e.g., "
+"`Website Redesign`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:19
+#: 06286b7c07f249d19cabf89fb854b13f
+msgid ""
+"In the target pipeline column *(typically `To Do`)*, click the **`+`** "
+"icon on the column header:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:21
+#: b95ea61bf5a54a0e90e6a5efc8722a87
+msgid ""
+"![CURQ Project task board for Website Redesign highlighting the quick-add"
+" button in the To Do column](../media/006.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:21
+#: d4c817423e134d868544407b11727a07
+msgid ""
+"CURQ Project task board for Website Redesign highlighting the quick-add "
+"button in the To Do column"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:23
+#: e9c73a5be38e451cb72407c24c28b7e0
+msgid ""
+"In **Task Title**, enter a concise, actionable summary of the work item "
+"*(e.g., `Design Responsive Homepage Layout`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:24
+#: fe2d2b8ecb4041f8a09ec05f0d9e5dbe
+msgid ""
+"*(Optional)* In **Sprint**, assign the task to an active or planned agile"
+" sprint iteration."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:25
+#: 388377742dd1492398dc280ada619296
+msgid "In **Assignees**, select the designated project specialist:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:27
+#: e0870ef404db41be9a6fafc6289883c5
+msgid ""
+"![CURQ populated inline task creation card with title and assignee "
+"configured](../media/007.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:27
+#: b21ad09963534ba8a3aa95bfdf57ba7c
+msgid ""
+"CURQ populated inline task creation card with title and assignee "
+"configured"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:29
+#: 34ca0b0e75424caab8d7b07e0c62a108
+msgid "Finalize card creation:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:30
+#: dfcec0e7801847e09ba5d9ff8b7182b3
+msgid "Click **Add** to instantly commit the task card to the column."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:31
+#: 53cad9b1af324096b49106f735d882fe
+msgid "Click **Edit** to transition immediately into the full task form view."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:32
+#: 3171979e3aea40969d88f2db4b140f9e
+msgid "Click the trash icon to discard the draft card without saving."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:34
+#: ba9d3641c15c4bc28b570379126450d4
+msgid ""
+"For a detailed explanation of inline task quick-add controls and card "
+"elements, see [**Inline Quick-Add Task Card Controls**](../settings-and-"
+"fields/02-project-task-board-and-stage-field-definitions.md#4-inline-"
+"quick-add-task-card-controls)."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:38
+#: 9baf40ea2f6e46e2b8c862ae6dc328c4
+msgid "1.2 Review and Manage Cards on the Kanban Board"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:40
+#: af6f3dd4be59414cb20c74bb95bef35a
+msgid "Once added, CURQ places the task card into the active column:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:42
+#: f37e3b8ed31346c6809cdd5bcd15cfdb
+msgid ""
+"![CURQ Project task board showing the newly created task card in the To "
+"Do column with priority stars and start work button](../media/008.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:42
+#: ba86737cab52490db262647c50696b17
+msgid ""
+"CURQ Project task board showing the newly created task card in the To Do "
+"column with priority stars and start work button"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:44
+#: ed87854456134d149f26e6ab523f3a19
+msgid ""
+"**Prioritize Deliverables**: Click the star rating icons on the card "
+"footer to designate high or urgent priority."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:45
+#: 88fdf7a806bb441da3feefaae071a9e9
+msgid ""
+"**Track Timesheet Status**: Inspect the clock icon to verify logged hours"
+" against allocated capacity."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:46
+#: a4e0f3c674394376bd95a569ba7efe79
+msgid ""
+"**Trigger Real-Time Execution**: Click the green **Start work** play "
+"button on the card to start the active work clock immediately."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:50
+#: bf3341cbaf8a4fa99f55949d26ef5ea8
+msgid "1.3 Configure Comprehensive Task Details in Form View"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:52
+#: a72abe0be66a4b0fad4bdf3e953efe09
+msgid ""
+"Click the title of any task card to transition into the complete task "
+"form:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:54
+#: fb27a7a3a46947e2b5a7fcb296404c5e
+msgid ""
+"![CURQ comprehensive task form view showing header metrics, planned "
+"dates, allocated time, and notebook tabs](../media/009.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:54
+#: bdea9254cb7e40a5a25793e9d78fd606
+msgid ""
+"CURQ comprehensive task form view showing header metrics, planned dates, "
+"allocated time, and notebook tabs"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:56
+#: 1dae421441fc4acf86cfe4c70e020d77
+msgid ""
+"**Verify Lifecycle Stage**: The status bar in the upper right reflects "
+"current placement *(e.g., `To Do`, `Started`, `Doing`, `Pending`, "
+"`Done`)* with stage duration tracking *(e.g., `1m`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:57
+#: 06779a795b5d4f269c45af537686d7bf
+msgid ""
+"**Assign Project Milestones**: Link the task to broader project "
+"milestones in **Milestone**."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:58
+#: 8fc4df55bd524135aa61c2c8afd482b1
+msgid ""
+"**Plan Dates and Deadlines**: Review the automated **Planned Dates** "
+"timestamp and set a target completion in **Deadline**."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:59
+#: cf65b611ccfb441cb9ac556febdc5664
+msgid ""
+"**Allocate Team Hours**: Enter planned hours in **Allocated Time** to "
+"establish baseline estimates for timesheet tracking."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:60
+#: fbf050dc1e294963a5a27e9e08015f95
+msgid ""
+"**Author Specifications**: Use the **Description** rich text editor to "
+"document user stories, technical criteria, and mockups."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:62
+#: 938c40944bfd4a78b9da9543d98aa147
+msgid ""
+"For a detailed explanation of all task header fields, deadlines, and "
+"priority indicators, see [**Task Header and Primary Information Fields"
+"**](../settings-and-fields/03-project-task-field-definitions.md#1-task-"
+"header-and-primary-information-fields)."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:66
+#: 3d25053bac8e472284b30939d19b6010
+msgid "2. Advance Lifecycle Stages and Track Progress"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:68
+#: 0e633df0c3ea430cbf02e9343eec61e0
+msgid "2.1 Transition Tasks Across Lifecycle Stages"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:70
+#: 57ac913ef0714e038521766157b18b08
+msgid ""
+"Once tasks populate the Kanban board, team members update status by "
+"moving cards through operational stages:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:72
+#: adbeb433ea5d42ae9916a2a466485f77
+msgid ""
+"**Drag and Drop**: Click and hold a task card, then drag it across stage "
+"columns *(e.g., from `To Do` to `Started` or `Doing`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:73
+#: e90991286fb24a8698fe51a4d429a8ca
+msgid ""
+"**Column Counters**: As cards move, CURQ automatically updates the active"
+" task count at the top of each column."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:74
+#: b7744e6bf2f34581aa29b51fbba808a0
+msgid ""
+"**Stage Automation**: Moving a task into terminal stages *(e.g., `Done`)*"
+" automatically logs completion dates and closes active timers."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:78
+#: 35893e9788f943ac924dc9d93523e65c
+msgid "3. Best Practices for Task Hygiene"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:80
+#: 3643d9b1fda14399b54252575206c0f0
+msgid ""
+"**Atomic Scope**: Keep tasks scoped to deliverables achievable within a "
+"single sprint iteration or 1 to 3 working days."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:81
+#: 21fecacd937047ba8594748ccb0eb6fb
+msgid ""
+"**Explicit Ownership**: Always assign a designated owner in **Assignees**"
+" before moving a task to `Doing`."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:82
+#: 7dc8ac179d2045378d4939850076b35a
+msgid ""
+"**Stage Discipline**: Never skip workflow stages without documented "
+"rationale to preserve historical audit trails and velocity metrics."
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:86
+#: 32afea7ff8fe4ab8b9c8bbb454b56de3
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:88
+#: 314d3283b2f343ceb6c70d923ea24237
+msgid ""
+"[Create and Manage Your First Project](../getting-started/01-create-and-"
+"manage-your-first-project.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:89
+#: bb878572e2c9432f8ff74a7889a0da36
+msgid ""
+"[Project Task Board and Stage Field Definitions](../settings-and-"
+"fields/02-project-task-board-and-stage-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:90
+#: e8461357d8684136bb8f8b7ec30b6785
+msgid ""
+"[Project Task Field Definitions](../settings-and-fields/03-project-task-"
+"field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:91
+#: 6490c3b117364770bcb26487e47c18ac
+msgid ""
+"[Configure Sub-Tasks and Task Hierarchies](./05-configure-sub-tasks-and-"
+"task-hierarchies.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/04-create-and-manage-project-tasks.md:92
+#: 67b1b4cbf2a14df1ae9e18d48a91c896
+msgid ""
+"[Configure Project Stages and Task Pipelines](./03-configure-project-"
+"stages-and-task-pipelines.md)"
+msgstr ""
+
+#~ msgid "CURQ renders the inline task creation card:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![CURQ inline task creation card in "
+#~ "the To Do column showing Task "
+#~ "Title, Sprint, Assignees, Add, and Edit"
+#~ " controls](../media/006.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "CURQ inline task creation card in "
+#~ "the To Do column showing Task "
+#~ "Title, Sprint, Assignees, Add, and Edit"
+#~ " controls"
+#~ msgstr ""
+

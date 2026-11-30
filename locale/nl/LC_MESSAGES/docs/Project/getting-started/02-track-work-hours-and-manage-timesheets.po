@@ -1,0 +1,353 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:1
+#: 41004db663184b2d8e19ef7359e095fa
+msgid "Track Work Hours and Manage Timesheets"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:3
+#: b420719e78b641f9ab640b473972b5ff
+msgid ""
+"This tutorial walks through the end-to-end workflow of logging, tracking,"
+" and auditing labor hours on project tasks using the integrated CURQ "
+"Timesheets engine."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:6
+#: 4b22f23b6afe42e8b03b1d45eae5c11b
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:7
+#: 77f086ae3eda44159cf6619072055370
+msgid ""
+"The target project workspace *(e.g., `Website Redesign`)* has "
+"**Timesheets** enabled in project configuration."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:8
+#: cc55823c3a3c4f5f9c0a77bb86b59b82
+msgid ""
+"At least one deliverable task *(e.g., `Design Responsive Homepage "
+"Layout`)* configured with an allocated time budget."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:12
+#: 78fece1a82a5445591e60c0e7d274742
+msgid "1. Track Work Hours and Manage Task Timesheets"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:14
+#: 1574adc5772c4a6cad827d138c3ef40d
+msgid "1.1 Open the Target Task"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:16
+#: 19c84e520f154d4889f9f82ef5baee4a
+msgid ""
+"Navigate to **Project > Projects** and click the card for **Website "
+"Redesign**."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:17
+#: a0d363fc8a0c4e89881d619ea970e1a9
+msgid ""
+"From the Kanban board or list view, click the title of your task *(e.g., "
+"`Design Responsive Homepage Layout`)* to enter the comprehensive form "
+"view."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:18
+#: ddb964c6260647bbb1d2de53bd6d5bee
+msgid "Review the current time tracking header indicators:"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:19
+#: e75d0ba4500b4cce82a304c71af5c901
+msgid "**Allocated Time**: Displays planned hours *(e.g., `00:00 (0%)`)*."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:20
+#: a81b30cdbf7b48339daa936834e1b451
+msgid "**Start work**: Green play icon button in the action bar."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:24
+#: add5bb69a106476495f647719f6cbb70
+msgid "1.2 Launch Real-Time Time Tracking"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:26
+#: 50db9f3c7b13489f92b9455eec0a3bf4
+msgid "In the top action bar, click **Start work**:"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:27
+#: 210241c2ccf74da98f5facf1266e6910
+msgid ""
+"CURQ shifts the underlying notebook to the **Timesheets** tab and opens "
+"the modal timer dialog:"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:29
+#: 79d9166a4da64e7da28d9a3a981fffa8
+msgid ""
+"![CURQ task form Start work modal dialog displaying Description, Start "
+"Time, End Time, Project, Task, and Start new timer "
+"controls](../media/012.png)"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:29
+#: b01530b7580042aa881c039f9f3b770b
+msgid ""
+"CURQ task form Start work modal dialog displaying Description, Start "
+"Time, End Time, Project, Task, and Start new timer controls"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:31
+#: bc07d333fdcc432b97fa680ba3dc5e61
+msgid "Review the session parameters pre-loaded by the system:"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:32
+#: a6e669bc6e394663871770c70df277e4
+msgid "**Start Time**: Automatically captures the current system timestamp."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:33
+#: ac2e12b4b6864ec2a437e1b5f3f58080
+msgid "**Project**: Confirms the workspace context *(e.g., `Website Redesign`)*."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:34
+#: 57147c105fa34ce9b4be0d85a89c0c08
+msgid "**Task**: Confirms the target deliverable."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:38
+#: 1ca05f523f9847a89d2533e4eb180aa8
+msgid "1.3 Configure Work Session Details"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:40
+#: 1c1c848420a34d5e952f0a7535bffcf1
+msgid ""
+"In **Description**, type the active development focus *(e.g., `Drafting "
+"wireframe layouts for mobile breakpoint`)*:"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:42
+#: 1241fbe0fae84e21846ab6ad1ff53eaf
+msgid ""
+"![CURQ Start work modal with session description entered and Start new "
+"timer control](../media/013.png)"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:42
+#: 185472ea181d4570922b109d2dc9eac1
+msgid ""
+"CURQ Start work modal with session description entered and Start new "
+"timer control"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:44
+#: 8c6c5dbb34cc42d8a96b209f0a3281cc
+msgid "Click **Start new timer**:"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:45
+#: 4173d0897bf54d98a5f779bb7986f3e3
+msgid ""
+"CURQ commits the session start time and shifts the task form into active "
+"recording mode."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:49
+#: 2529b91f3caf4f0a81a9bb79b66c723c
+msgid "1.4 Monitor the Active Work Session and Stop Timer"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:51
+#: 724dc618fa214e5f9a3e2e3db487af3e
+msgid "Once the timer is initiated, CURQ provides real-time visual feedback:"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:53
+#: 1a2e89566bf04d668719f9460b160327
+msgid ""
+"![CURQ task form showing active time tracking with Stop work button and "
+"running timesheet duration](../media/014.png)"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:53
+#: 70913c78e8884997852aaa681d45729b
+msgid ""
+"CURQ task form showing active time tracking with Stop work button and "
+"running timesheet duration"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:55
+#: cacb5f0138904b72b7b897cae35ed37d
+msgid ""
+"**Stop Work Action Button**: The primary header button transforms into a "
+"brown **Stop work** button with a square stop icon."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:56
+#: 5a8072d32f2d4df79cae74335f074a54
+msgid ""
+"**Stage Duration**: The active stage chevron displays elapsed stage time "
+"*(e.g., `To Do 8m`)*."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:57
+#: ca5159cb0adc47dbb7b09cced66ad9d4
+msgid "**Live Timesheet Entry**: The **Timesheets** tab records a new row with:"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:58
+#: ccc38d01fcd94f4da125ccc1b23b71a9
+msgid "**Date**: Automated timestamp matching session commencement."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:59
+#: 1394424ed71c483fa7082ac7b55c948b
+msgid "**Employee**: Name or role of the active contributor."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:60
+#: 6a9da7c49a104848a8f57826727ccaab
+msgid "**Description**: The notes recorded in the initialization dialog."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:61
+#: 3acfcab9c87f4c03bda9f3f8db413abf
+msgid ""
+"**Time Spent**: Active running counter with animated golden recording "
+"ring."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:62
+#: 88cb866cf61f41fea60c06c2ee734d14
+msgid "Conclude the work block:"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:63
+#: 2520e3e260fb43339664d85f92b1e2cd
+msgid ""
+"Click **Stop work** in the upper action bar to stop the timer and post "
+"completed hours to the timesheet ledger."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:65
+#: e43ea63a0693479a8c1c01775d6dd61b
+msgid ""
+"For a detailed explanation of live work timer modal parameters, timesheet"
+" row attributes, and running clock indicators, see [**Start Work Modal "
+"and Timesheets Tab Data Dictionary**](../settings-and-fields/03-project-"
+"task-field-definitions.md#4-start-work-modal-and-timesheets-tab-data-"
+"dictionary) and [**Active Work Tracking Controls**](../settings-and-"
+"fields/03-project-task-field-definitions.md#5-active-work-tracking-"
+"controls)."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:69
+#: f4e2dd5bf99649e0ac7f6464d0bd8a70
+msgid "1.5 Manually Log Retrospective Hours"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:71
+#: 68c0cedc4d204078a5a29511d539cd60
+msgid "For work completed offline or outside the real-time timer:"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:73
+#: e1eb041714524a72996b342faf04c393
+msgid "Click the **Timesheets** tab on the lower notebook."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:74
+#: 13df95ff7b0c493da6c7fd7f6d3f3a8e
+msgid "In the timesheet table, click **Add a line**:"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:75
+#: 2324a387928c4340bb6dd21b4c49c954
+msgid "**Date**: Select the date work was performed."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:76
+#: 77deba429cd24578a1f9e2ef62c4b718
+msgid "**Employee**: Confirm the specialist who performed the labor."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:77
+#: 821881797744454abe711722bfb5072f
+msgid "**Description**: Enter details of the completed deliverable."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:78
+#: cd844e51132841aabcc6672e3be5fc47
+msgid "**Hours Spent**: Input the duration in decimal format *(e.g., `02:30`)*."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:79
+#: 1df544f64857421caed4676f31609ce0
+msgid ""
+"CURQ automatically updates the **Time Spent** metric and recalculates the"
+" task completion percentage against **Allocated Time**."
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:83
+#: 2ae664edeeb1430795c5f6e81fb78ca9
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:85
+#: 713f2d7e7bc24b0c9e9e565f4258abf8
+msgid ""
+"[Create and Manage Your First Project](./01-create-and-manage-your-first-"
+"project.md)"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:86
+#: cabb5ea91eaf4c4085c8a7ce22ef19fb
+msgid ""
+"[Project Task Field Definitions](../settings-and-fields/03-project-task-"
+"field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:87
+#: 2684d2505e2c4497a318a2e02f0a6502
+msgid ""
+"[Track Task Time and Manage Timesheets](../task-guides/06-track-task-"
+"time-and-manage-timesheets.md)"
+msgstr ""
+
+#: ../../docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:88
+#: 2bc63a96b99d423e918f613221a3e26f
+msgid ""
+"[Understanding Timesheet Costing and Project Profitability](../core-"
+"concepts/02-understanding-timesheet-costing-and-project-profitability.md)"
+msgstr ""
+

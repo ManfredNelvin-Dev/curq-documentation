@@ -1,0 +1,714 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:1
+#: c94bb950754449f9bb757bf13b28447f
+msgid "Channel and Chat Settings Definitions"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:3
+#: 8f3b68862cab415e9613654adeb71d5b
+msgid ""
+"This document provides a factual, scannable catalog of properties, "
+"parameters, presence indicators, and action options across the CURQ "
+"Discuss workspace."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:7
+#: 1ab4ebc0b5494d179f6f2891d7751438
+msgid "1. Channel Configuration Properties"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:9
+#: 5850b8b6de4c4f6eba735e2a144e5358
+msgid ""
+"**Warning (Channel Visibility & Privacy Risk):** Expanding the "
+"**Authorized Group** setting *(for example, switching from a restricted "
+"managerial group to `User types / Internal User`)* immediately exposes "
+"all historical message archives, attached files, and internal discussions"
+" in that room to every user in the expanded group. Never widen access on "
+"sensitive HR or executive channels; create a separate general channel "
+"instead."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:11
+#: cf81b20d1601477a807e5cb08aa45dca
+msgid ""
+"The following fields and tabs are accessible on the channel settings form"
+" (**Discuss > Channel Gear Icon**):"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:13
+#: d09ce980a90b42edb7c697129dda1068
+msgid "1.1 General and Technical Channel Fields"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 609a2db962b6487ca679fc44e54b7469 b477e84ff0664ef2b66eee4e8470bec5
+#: c52a3045fbd846c7aca2b3cad1c52317
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 1bf75f0eaa4444d3ab0df37e4400fe0f 463d7f6fcb8a45e3984fd28a56684059
+#: ed9f74e0a25f45fda4bd0a413009e70f
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: f484a2dd4b5440348a77daebcfd745a1
+msgid "**Group Name**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: bd98601ec5f247a19ba76de77cc7b446
+msgid ""
+"The primary title of the channel displayed in the sidebar and header "
+"*(formatted automatically with a `#` prefix, e.g., `# operations`)*."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 91cb9d50550b4237b24300350751f46f
+msgid "**Channel Image / Avatar**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: c1e9fbdeb3e14871a5f62257b5b593cb
+msgid ""
+"Camera upload box (`📷 +`) in the top-right corner for attaching a custom "
+"channel icon or department badge."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: cf2e5da897864fbeb73650a6f9bef519
+msgid "**Channel Type**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 8909b24756d64e46af02b57162b6a007
+msgid ""
+"Classification of the room *(e.g., `Channel`)* determining conversation "
+"behavior and visibility rules. Includes a help tooltip (`?`)."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: e1ca7edc57bd403699e21cc3133c90ca
+msgid "**Description**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: a80b1421de324016a42e5d15d13ae5d3
+msgid ""
+"Brief explanation of the channel's purpose, operational scope, and usage "
+"guidelines *(placeholder: `Topics discussed in this group...`)*."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 0a54334b79e24b5d92b90985af17b99e
+msgid "**Parent Channel**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: d3377f61427e4b81ac115084a5e8bbb4
+msgid ""
+"Optional parent channel linking this room beneath a higher-level topic "
+"hierarchy. Includes a help tooltip (`?`)."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 6349085bbd7d4a56a24b473ff250f1c9
+msgid "**Sub Channels (`Name`)**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 3ca1c1625ae849f9b9fd3a8722935b11
+msgid ""
+"Inline sub-table listing nested child channels created under this parent "
+"channel."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: f560933d7acf440e92ecdf2d87d5d0a3
+msgid "**From Message**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 58c46b895fe94fabbeb748e10df89f19
+msgid ""
+"Reference to the originating message when a channel or thread is created "
+"directly from an existing discussion post. Includes a help tooltip (`?`)."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 9bcf8e133cc846fe9582455fafce3478
+msgid "**Sfu Channel Uuid**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: c14657106fa14765a084299eb95a84f5
+msgid ""
+"Unique Selective Forwarding Unit (SFU) identifier governing WebRTC "
+"audio/video conference routing for this channel."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 6323b4e68f35482ea2db46e0ecbd35e7
+msgid "**Sfu Server Url**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: b1dad566db0a49de8c390f402162af94
+msgid ""
+"Endpoint URL of the SFU media server handling real-time multi-party video"
+" and voice streams."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:27
+#: fb3e4d3e63f946e48b3beb9d933a0346
+msgid "1.2 Privacy Tab"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:29
+#: bf861e2b197c44539d4d41e05b568e0e
+msgid ""
+"Parameters under the **Privacy** tab govern who can discover, access, and"
+" automatically join the channel:"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 8def2392b3c646429f3c320d64849a87
+msgid "**Authorized Group**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: a0705e31784e471395501b961329e5dd
+msgid ""
+"Security user group permitted to access and participate in the channel "
+"*(e.g., `User types / Internal User`)*. Restrict to a specific department"
+" or admin group to limit access, or manage membership explicitly via the "
+"**Members** tab."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 7450eda0e4494e97b85459a8647d3bcd
+msgid "**Auto Subscribe Groups**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: e8fa0260fe074608911b787ee28df3df
+msgid ""
+"Relational user groups *(e.g., `Sales / User`, `Accounting / "
+"Accountant`)*. Existing and newly added users in these groups are "
+"automatically subscribed to the channel without manual invitations."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 2af275c5049f430a9b30282f7e69bd0f
+msgid "**Auto Subscribe Departments**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: a5b671e182b54645acbabb28abeff8bf
+msgid ""
+"HR departments whose employees are automatically enrolled into the "
+"channel upon creation or department assignment."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:37
+#: 314daecb6c5e4a2096e8adc5210aa37a
+msgid "1.3 Members Tab"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:39
+#: af0e61c40cb24f70ae143ca6f132c0bf
+msgid ""
+"The **Members** tab lists all active participants enrolled in the channel"
+" and provides inline controls to add or remove access:"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 53a7fc98d13f4631888b6e30ffd097da
+msgid "**Partner**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: c18d24a77b6d4af183860f1108c8cc74
+msgid ""
+"Relational link to each enrolled internal user or partner profile *(e.g.,"
+" `Siddharth Sathyan`)*. Click **Add a line** at the bottom of the table "
+"to enroll additional users."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: e7eaccec1f0148779622f827eec22452
+msgid "**Guest**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 629de24523d746c5be7b376e5f8b07ff
+msgid ""
+"Identifies external guest or portal participants granted temporary or "
+"invited access to the channel."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: d2e02218f3e34a2aa7314922c910774d
+msgid "**Remove Action (`🗑`)**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 2a370e2686154404b22e79e0add0b194
+msgid ""
+"Trash can icon on the far right end of each member row used to "
+"immediately remove the participant and revoke their access to the "
+"channel."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:49
+#: 018b7a338b024720888d3638f30e753a
+msgid "2. Workspace Navigation Elements"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 60d836d117af4b4a827fa78fb3dee80a
+msgid "Folder / View"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: e5be1aa653234bfdbfd28a02f874765a
+msgid "Purpose & Operational Behavior"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: f6664a3f705043058f591b6164c46877
+msgid "**Inbox**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: f9d48f36b54146caaf37b855480190a9
+msgid ""
+"Central repository collecting unread `@mentions`, broadcast alerts, and "
+"updates on followed business documents."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 05148576fe234ff2bab2eb7a8172803e
+msgid "**Starred**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 6270037eaad54949873c7ddd31836e24
+msgid ""
+"Bookmarked messages flagged by the user across any channel, direct chat, "
+"or document chatter for future reference."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 0e68094e62c04ee694ae6554c41ec038
+msgid "**History**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 9c30d045032147468475bfdc2c81f46c
+msgid ""
+"Archive containing read and cleared notifications previously processed "
+"from the Inbox."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 8615a10d47454ff589b2606e6cdd74e3
+msgid "**Channels**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 4069b4e301414d51a03140bbcc911532
+msgid ""
+"Group discussion rooms categorized by topic, department, or operational "
+"project."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 61233ee3ef9d43fcaacac2109b11e069
+msgid "**Direct Messages**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 7e4b1c366d98472fb8f1b3ca119127ea
+msgid ""
+"One-on-one and private ad-hoc group conversations restricted to "
+"explicitly invited participants."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:61
+#: 2c9ed9dcffdb4a079e75f58854721682
+msgid "3. Real-Time User Presence Status Specifications"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: a098c5fe9e4049f89408e14ada9aeca6
+msgid "Status Indicator"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 95ca8d86d0bd41ff8918ade1ed4b630d
+msgid "System Trigger & Operational Meaning"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 1dde3f348a584f91a7fb5cc635856934
+msgid "**Online**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: ee28901cb7fb40ddbf55e269a1e0787c
+msgid ""
+"Active. The user has CURQ open in an active browser tab with recent "
+"mouse, keyboard, or navigation activity."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: df0bd8fb89c54ec6b0d6a1dde3b05dff
+msgid "**Away / Idle**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 8a410096854646adaac6fa121a14623d
+msgid ""
+"Inactive. The user's browser session has remained open with zero user "
+"interaction for 30 consecutive minutes."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 029412cfc364417f85c7a7392cc25cb8
+msgid "**Offline**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: c2487beb32d44e91bec383b1ca95bbd4
+msgid ""
+"Disconnected. The user has logged out, closed their browser tab, or "
+"experienced network loss."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 9bfad360e2344e5ab47f079aa6ca543f
+msgid "**System Bot**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 3909c3509bd945c8a710ce603b93cb13
+msgid ""
+"Automated platform assistant (e.g., CURQBot) executing background "
+"automations and onboarding guidance."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:72
+#: 044c29c4f1984e0991431924f2b490af
+msgid "4. Message Action Menu Definitions"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:74
+#: 80e4314283534c408a1376f11b5c12cd
+msgid ""
+"Options available via message hover actions and the three vertical dots "
+"menu:"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 9c2add51e86a4a6aa3e7ca76f5c1af23
+msgid "Action"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 3ece31253f4b436eb0793a53d14a2071
+msgid "Function"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 2ca46b7a59164aeca77b818be76d7599
+msgid "Scope & Permissions"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: fd57f834434248a09f60bb84b36b269d
+msgid "**Emoji Reaction**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 4dd7738e4c72422a9764119b3bce970b
+msgid "Attaches a visual emoji icon badge directly beneath the message bubble."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 07c09a471b1d42d98393a19888c2a1e7 52e590d20b85441f9fc5205a99a5babf
+#: aea3f3d43a4143998b1f84cc0179f95e
+msgid "Available to all conversation participants."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 13e282c293aa4eed88b232b32035ede8
+msgid "**Quote**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: c2e15853a74d401bb9d92b5ee624182a
+msgid "Embeds the referenced message text into the composer with attribution."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: c3a3499b70e04ca4bf5a5b5c080c67fc
+msgid "**Star**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: acedd8f05b39468b92daa9d616192741
+msgid "Flags the message into the user's personal **Starred** folder."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: ad6366391d9e4b40b90825b3e8420e3b
+msgid "Personal to the user; does not alter message state for others."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: a7796dffcc8a430d9894fa2479f12e42
+msgid "**Pin**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 31612eaae5ee4ab78dca61cf85b9a5ab
+msgid "Attaches the message to the conversation's header Pinned Messages drawer."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 9425be1d91b54c2ab8433a1e065267da
+msgid "Channel-wide; visible to all members."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 386c1df4ecff443eb4db155546903dfc
+msgid "**Edit**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: ecf6584009ec463fac28d3d8b7bb108e
+msgid ""
+"Opens an inline text editor to modify previously submitted message "
+"content."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 85ab2a00ee854686a023aa9890931b3b
+msgid "Available exclusively to the message author."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: ad691e8f14134612aa8a18d2811ccfdc
+msgid "**Delete**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: e244574c1f214932a2605641ff4f2f86
+msgid "Permanently purges the message from the conversation database."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 7338a110ce2a4ac58d2d931259ea3c9e
+msgid "Available to the message author and system administrators."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: f2074ebe6a374dd99302ad7d3bfe01e1
+msgid "**Mark as Unread**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 69490867f0e84f9d8478153f017df15a
+msgid "Resets the conversation read marker to this specific message timestamp."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: aede40be964f4da09f2b05ce9521c819
+msgid "Personal to the user."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: e70e4a40aa9e482aa6080cdf2818b3d7
+msgid "**Copy Link**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 13104608aae24810a2bcd5bfdf294e30
+msgid "Generates a persistent permalink URL linking directly to the message."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:89
+#: b96e952aa0f74263bbf4d0a320075f21
+msgid "5. Header Toolbar Tools and Security Settings"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 2f2bdefd3a074746b67ab55925c371d0
+msgid "Tool / Icon"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 1f18730a71a64d9086e23275d4c69cc9
+msgid "Parameter"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: ca4f77eca6694637b08e11b6ff760926
+msgid "Technical Specification"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: ff70956469be42fb9c74141d66634fba
+msgid "**Bell Icon**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 6f05ba7289f147d09b21b2c71613be56
+msgid "Notification Controls"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 8720622fb42546be94a51647107280e1
+msgid "Sets conversation mute timers and channel alert sensitivities."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: da06883f72174c728f8fc10df20b7162
+msgid "**Magnifying Glass**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: bab8119c33044ceab1950d32ffedca28
+msgid "Conversation Search"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 03c3aa341081495db182c9bef7bcaa9c
+msgid ""
+"Searches text content across the channel history with author and "
+"timestamp indices."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 9ba5c2cbfe6b46e8aaffd19b6303996e
+msgid "**Paperclip**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 4a3643cff7054025be449a762ab2862b
+msgid "Attachments Drawer"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: d1d0fcaf3ea945759cc59ef855819be9
+msgid "Displays chronologically indexed file uploads, images, and documents."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 6fb61e1077574860b2b1e35e2ca6be48
+msgid "**Attachments Drawer**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: aea80d3d4255430e8e16b3fda068d6dc
+msgid "**External User Upload Security**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: e0a7511a174545d7a8c6c5e653521301
+msgid ""
+"Toggle switch controlling whether portal users and external guests are "
+"permitted to upload binary files into the thread."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: c6234689b1394366b1353ce3c284362e
+msgid "**Push Pin**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 82245ec89cdc4f558ae6e6d78bf13d24
+msgid "Pinned Messages Drawer"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 9eba1a8b1e974297a412296f1dc10a89
+msgid ""
+"Displays permanent announcements and reference guidelines pinned by "
+"members."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: ce1dac75d3324197a643da787d24eb0a
+msgid "**People Icon**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 4084f4ec25104ba3ac3def2278343455
+msgid "Members Drawer"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md
+#: 1edca00c007d4b82bdf69270a8e90efd
+msgid ""
+"Displays active member rosters, presence circles, and the user invitation"
+" popover."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:102
+#: b7bf78f5922b4a86a97568623ad08212
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:103
+#: 4526622912ff4bc2b3db6fe42c3eea13
+msgid ""
+"[Create and Manage Channels](../task-guides/01-create-and-manage-"
+"channels.md)"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:104
+#: 1dafa1618a29468789c1d5c4c5d0f4d3
+msgid ""
+"[Manage Conversation Header Tools and Search](../task-guides/07-manage-"
+"conversation-header-tools-and-search.md)"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:105
+#: ce18006017454a5aa0667bcdd28876c6
+msgid ""
+"[Notifications and User Preferences Specifications](02-notifications-and-"
+"user-preferences-specifications.md)"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:106
+#: 2e84f6af6a3d4f18ac0b7215d12cd90e
+msgid ""
+"[Voice, Video, and Canned Responses Specifications](03-voice-video-and-"
+"canned-responses-specifications.md)"
+msgstr ""
+

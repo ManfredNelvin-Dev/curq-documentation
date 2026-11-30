@@ -1,0 +1,430 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:1
+#: 28cac08bc4bc44ca9d43af53be9d8db4
+msgid "Configure Delivery Methods and Shipping Zones"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:3
+#: 6fd4b64447074b9985bf858ad1c11d4c
+msgid ""
+"This guide covers setting up fixed and rule-based shipping methods, "
+"defining delivery zones, and enabling free shipping thresholds and in-"
+"store pickup in CURQ 18."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:6
+#: e3b7b31a93c24d65bfe1b4a983843679
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:7
+#: 4f8264461e05447b9043e65fd4c4dd13
+msgid ""
+"**Administration**: User must have **Settings** rights to access and "
+"modify system configurations."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:8
+#: 04cf7f160d0b44ea87d0648c36ea16dd
+msgid ""
+"**Website**: User must have **Editor and Designer** access rights to "
+"manage eCommerce settings."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:9
+#: 428e9afa1124483396fa72a210b2bb74
+msgid ""
+"**eCommerce Application**: The **eCommerce** app must be installed in the"
+" database to display the Delivery settings block."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:11
+#: cd2e6abecf254c209a521bc459db9ead
+msgid ""
+"**Warning (Configuration Advisory):** Modifying delivery methods and "
+"shipping zones requires administrative privileges. Because "
+"misconfiguration can lead to operational disruptions or workflow errors, "
+"configuration by a user administrator with the assistance of an "
+"authorized CURQ advisor or consultant is advised."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:16
+#: 37bafb8915b645a3af6fd14c8cb8b63f
+msgid "1. Configure Delivery Addresses and Shipping Methods"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:18
+#: 535d021b7a1e45d5adc2829633556cfe
+msgid "1.1 Enable Delivery Addresses and Shipping Fee Calculation"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:20
+#: 9ba84d5d0e7d47a2874371b68f625d77
+msgid "Configure customer address handling and dynamic shipping cost computation:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:22
+#: 5f8e7d9d498b40909122d060fff6c0d4
+msgid ""
+"For field explanations, allowed values, and delivery setting definitions,"
+" see [**Delivery, Shipping, and Store Pickup Settings**](../settings-and-"
+"fields/03-delivery-shipping-and-store-pickup-settings.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:24
+#: a2afe4391efd4cc39afa3ffe122254c3
+msgid "In the backend, open the **Website** application."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:25
+#: 1c3ad95ecaba465d9750a4339c1d3023
+msgid "Click **Configuration** > **Settings**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:26
+#: 658d01afeaa740a8844f16d06a664c2c
+msgid ""
+"In the header bar under **Settings of Website**, select your target "
+"website *(for example, `My Website`)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:27
+#: 1e1ea4f13afe448cb8576168b7f96fac
+msgid "Scroll down to the **Delivery** configuration block."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:28
+#: e9c57e835f654422a30cbae447578fee
+msgid ""
+"Check **Shipping Address** to allow customers to specify an independent "
+"delivery destination when different from their billing address."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:29
+#: c78b98c5f5dc48568db30f2fd5cfbc4b
+msgid ""
+"Check **Shipping Costs** to calculate automated shipping fees on customer"
+" shopping carts."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:33
+#: cc3dccac4e8f45a59858a669867034b1
+msgid "1.2 Configure Delivery Methods and Free Shipping Thresholds"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:35
+#: adc91d3d31c541658bfe9894344814f9
+msgid ""
+"Define shipping providers, flat-rate options, tiered rules, and free "
+"delivery thresholds:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:37
+#: 2bf8b43f6b4f4402ac178d58b37f2d6d
+msgid ""
+"For carrier column definitions, provider calculation modes, and weight "
+"limits, see [**Delivery Methods Specification**](../settings-and-"
+"fields/03-delivery-shipping-and-store-pickup-settings.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:39
+#: 643a8fd7d92c418da8e4ed9733fd254e
+msgid ""
+"Under the **Shipping Costs** setting, click the **Delivery Methods** link"
+" button *(or navigate to `Website` > `Configuration` > `eCommerce` > "
+"`Delivery Methods`)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:41
+#: e7fa7648a6684d12813d39dc17d3b7ae
+msgid ""
+"![Delivery Methods list view displaying configured shipping carriers "
+"including Standard delivery, The Poste, Local Delivery, and Pick up in "
+"store](../media/132.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:41
+#: 7616227cb32448ffa10e6caf2adfdefa
+msgid ""
+"Delivery Methods list view displaying configured shipping carriers "
+"including Standard delivery, The Poste, Local Delivery, and Pick up in "
+"store"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:43
+#: 98a4f6184f51488091331836d6f7976c
+msgid ""
+"Click **New** to create a delivery carrier, or click an existing carrier "
+"*(such as `Standard delivery`)* to edit its parameters."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:44
+#: 6c28b0eec91a40ddbd0d06798bcdec97
+msgid "Configure the provider options:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:45
+#: 2a23d93391214fcfb2d61d65c4ac098c
+msgid "**Delivery Method**: Enter the customer-facing name displayed at checkout."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:46
+#: 4534be4912d6476b80bb832981281a38
+msgid ""
+"**Provider**: Select **Fixed Price** for flat-rate shipping, **Based on "
+"Rules** for tiered pricing by weight/volume/price, or **Sendcloud** for "
+"automated parcel rate integration."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:47
+#: fce4cfef75d84d82a6836d2d704a1b57
+msgid ""
+"**Free Shipping**: Check **Free if order amount is above** and enter the "
+"qualifying threshold *(e.g., `$ 100.00`)* to offer promotional free "
+"delivery."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:48
+#: a234b5a0fb5a490b81697f05e6dfe182
+msgid ""
+"**Website**: Restrict carrier availability to a specific website domain "
+"or leave blank for all sites."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:49
+#: 35738449653e46e7bdcb8aa31659adf9
+msgid "**Max Weight**: Set optional weight ceilings for freight carriers."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:50
+#: 60eef3920b5d498db9e65fbee2638b52
+msgid ""
+"Click the **Publish** button to toggle the method to published so online "
+"shoppers can select it during checkout."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:54
+#: edcf9c83072a45a0b1afc843ad73bd8d
+msgid "2. Set Up Click & Collect In-Store Pickup"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:56
+#: fbf3e09fc5844b68a7b4d7d44c6fc703
+msgid ""
+"Allow local customers to collect their orders at physical retail stores "
+"and pay on-site:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:58
+#: 182af5cc6d71435f9d0a6661aee17aa7
+msgid ""
+"For warehouse address fields, opening hours, geographic destination "
+"rules, and package dimension limits, see [**Click & Collect and Store "
+"Pickup Parameters**](../settings-and-fields/03-delivery-shipping-and-"
+"store-pickup-settings.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:60
+#: 5bf49da9a4e94a7aa9cf93a5a5467a6b
+msgid ""
+"In **Website** > **Configuration** > **Settings** > **Delivery**, check "
+"the **Click & Collect** setting."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:61
+#: 6c6343ca5ed7488c9cc9b0352f6c682a
+msgid ""
+"Navigate to **Website** > **Configuration** > **eCommerce** > **Delivery "
+"Methods** and open the **Pick up in store** method."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:63
+#: f1a16b2ae44c4c9cb248cf4810362e89
+msgid ""
+"![Pick up in store delivery method form view displaying Stores "
+"configuration tab](../media/133.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:63
+#: 26d4cf1997b041399b265ae9cdd1401e
+msgid ""
+"Pick up in store delivery method form view displaying Stores "
+"configuration tab"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:65
+#: 27f0cf6508d5400685380bd746c0f2bb
+msgid "Under the **Stores** tab:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:66
+#: 689f560af7314eb19a6c437107ff3db0
+msgid "Click **Add a line** to add fulfillment warehouses."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:67
+#: e0c42331338448f18848e1337100db53
+msgid ""
+"Specify the physical fulfillment **Warehouse**, customer **Opening "
+"Hours**, location **Address**, and operating **Company**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:69
+#: 241553bc8fbd47b5aeb719cd0695fc29
+msgid ""
+"![Pick up in store delivery method form view displaying Availability tab "
+"parameters](../media/134.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:69
+#: 71f7ed2e3859491ba3fb164b96921085
+msgid ""
+"Pick up in store delivery method form view displaying Availability tab "
+"parameters"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:71
+#: ffee912810054f31834a32dd53be7223
+msgid "Under the **Availability** tab:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:72
+#: c741f3988d0d480fa388d2a3ef8974ab
+msgid ""
+"Set geographic restrictions by selecting allowed **Countries**, "
+"**States**, or entering **Zip Prefixes**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:73
+#: dae0f755fbed4885889a9e2c0b832b92
+msgid "Define parcel constraints with **Max Weight** and **Max Volume**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:74
+#: 3ea4951968854685b92d7c1af92fd4ff
+msgid ""
+"Enforce product constraints with **Must Have Tags** or **Excluded Tags** "
+"*(e.g., exclude oversized merchandise from store collection)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:75
+#: 34140073754e4916bc1af18b3408c5d3
+msgid "Save the record and ensure the delivery method is published."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:79
+#: df1711fd726b47d59b015baa8b851076
+msgid "3. Save Settings and Test Checkout Fulfillment"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:81
+#: 13e5ee1668c34e229c3ae42de9420f10
+msgid "Validate delivery method calculations in the live shopping cart:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:83
+#: 2c25c6c73cf9466aa2311d5ff753994a
+msgid ""
+"Return to **Website** > **Configuration** > **Settings** and click "
+"**Save** in the top-left corner."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:84
+#: 996c5149ea274b839e6e334609bcfb83
+msgid ""
+"Open your website storefront (`/shop`) in live preview or private "
+"browsing."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:85
+#: 46e31082809b466eaea7daa125711811
+msgid "Add a product to the cart and proceed to checkout."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:86
+#: e58355f945ca4bba8372249b6cbb86d9
+msgid "In the checkout pipeline, enter a shipping address to confirm:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:87
+#: d159ba036928470e8b5ff9374dd50456
+msgid "Independent delivery addresses save correctly."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:88
+#: 4d6f363f1b5544079fdb52f6da46e6d3
+msgid "Configured delivery methods calculate fees dynamically."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:89
+#: f337284e1cf84715ab9f1f420f5cfa59
+msgid "Free shipping thresholds trigger when cart values exceed the limit."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:90
+#: 011d2459e9204388b04ac9cb4374d920
+msgid "Click & Collect options display valid pickup stores."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:94
+#: 22d1e44c31fd481683d457fdc5d404ed
+msgid ""
+"**Tip (Advised Settings):** Define geographical shipping destinations by "
+"postal code or country and configure free-delivery thresholds for orders "
+"over standard amounts."
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:98
+#: 970792dd41ba4a88a5d3fcad1fd00ef9
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:100
+#: 0b64dc22800349dea6ebcadaf6ff5bba
+msgid ""
+"[Delivery, Shipping, and Store Pickup Settings](../settings-and-fields/03"
+"-delivery-shipping-and-store-pickup-settings.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:101
+#: 12d19dd026eb423c9e8a4433375548c0
+msgid ""
+"[Set Up an eCommerce Storefront and Checkout](../getting-started/02-set-"
+"up-an-ecommerce-storefront-and-checkout.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:102
+#: e132f7ea807b469c960686b02ba6d875
+msgid ""
+"[Manage Online Orders and Abandoned Carts](./07-manage-online-orders-and-"
+"abandoned-carts.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:103
+#: 88c4f5e8cb37456480a62e295db09d29
+msgid ""
+"[eCommerce Shop and Checkout Settings](../settings-and-fields/02"
+"-ecommerce-shop-and-checkout-settings.md)"
+msgstr ""
+

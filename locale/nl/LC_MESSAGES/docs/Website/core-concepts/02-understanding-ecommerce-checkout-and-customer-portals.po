@@ -1,0 +1,319 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:1
+#: 4747b98ffdaa49d09451bae8809ffef5
+msgid "Understanding eCommerce Checkout and Customer Portals"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:3
+#: 0733656e8293414484417194ccb21609
+msgid ""
+"CURQ 18 integrates an end-to-end electronic commerce engine directly with"
+" inventory, sales orders, automated invoicing, customer relationship "
+"management, and self-service customer portals. This eliminates the "
+"latency and data synchronization errors common with external e-commerce "
+"integrations."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:7
+#: 7863c87764de4647a81258ffa0047ce7
+msgid "1. The eCommerce Transaction Lifecycle"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:9
+#: 7d8857edeb164aeabd6e49545a449e3d
+msgid ""
+"When a shopper visits your CURQ storefront, their session progresses "
+"through an automated transaction lifecycle:"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:24
+#: 5c3b8a4e350a4167bf4b6e1ef0d83799
+msgid "1.1 Catalog Browsing & Variant Resolution"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:25
+#: 9be06cc0d7d74675abe028f0bc2eedc8
+msgid ""
+"Products displayed on `/shop` dynamically inherit customer-specific "
+"pricelists, attribute matrix selections (such as size, color, or "
+"material), and promotional badges (ribbons). Inventory levels determine "
+"whether items show live stock indicators or backorder warnings."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:27
+#: d1d16b107ee74d6c8a264511db203751
+msgid "1.2 Shopping Cart Management"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:28
+#: 251d61da96404ec599b68eefcb1fe9d8
+msgid ""
+"Adding an item creates a temporary quotation in the backend. As the "
+"customer adds items or applies promotional discount codes, CURQ "
+"calculates line totals, taxes, and discounts in real time."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:30
+#: cb82e8cdebbe4e3c8323af75d25e8ed6
+msgid "1.3 Checkout Address and Fiscal Position"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:31
+#: 78b4697a281743a199165ffbe45e89ad
+msgid ""
+"During checkout, the customer specifies shipping and billing coordinates."
+" CURQ automatically resolves the customer's **Fiscal Position** to apply "
+"correct regional VAT, domestic tax rates, or zero-rated export "
+"exemptions."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:33
+#: 79093d032bed4393881a3bc9f56e5968
+msgid "1.4 Shipping Carrier and Delivery Method"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:34
+#: 42c356f9e3b94de7aa11ac7d7edd3d47
+msgid "Shoppers select from active shipping methods:"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:35
+#: ee90a9fc904e44eebb3d86fad5975f54
+msgid "**Fixed Price**: Flat-rate or free shipping over a spending threshold."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:36
+#: 95e36bfd07564c379a30cb239e854b91
+msgid ""
+"**Rule-based Carrier**: Dynamic rate calculation based on weight, volume,"
+" or delivery zone."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:37
+#: 8dd8651938544adda9be73317c07e4c2
+msgid ""
+"**In-Store Collection**: Customer pickup at local warehouse outlets with "
+"zero delivery surcharge."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:39
+#: c4d1976a2d8845bfb3438aed66074c70
+msgid "1.5 Payment Acquirer and Order Confirmation"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:40
+#: d02f6cf704074b5da6d261ee9fb570b5
+msgid ""
+"Customers execute payment via integrated payment providers (such as "
+"Stripe, PayPal, Authorize.net) or choose manual terms (Wire Transfer). "
+"Upon payment validation, CURQ:"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:41
+#: ad92bf07ee4045d3bf19ce6e2d8a1564
+msgid "Converts the quotation into a confirmed **Sales Order**."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:42
+#: 69d3985a38074495bcbe6d8a69122757
+msgid "Generates inventory reservation pickings in the warehouse."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:43
+#: e252fd994a0f417ea333d0963ff4dfb6
+msgid "Triggers an automated email receipt with an order tracking link."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:47
+#: cdfa95a877b64389862cd6c8570d33b3
+msgid "2. Abandoned Cart Detection and Recovery"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:49
+#: 0e19acb7ed9c4540aa597d7754024d37
+msgid ""
+"Not every cart completes checkout. CURQ tracks incomplete orders and "
+"powers automated recovery workflows:"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:61
+#: be4ef5e593064b839a05f74aa3df6c19
+msgid ""
+"**Inactivity Detection**: If a customer inputs their email address during"
+" checkout but abandons the transaction, CURQ tags the record as an "
+"**Abandoned Cart** once the inactivity threshold expires."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:62
+#: 751c97d2ce284179be9dc747348692b0
+msgid ""
+"**Automated Recovery Emails**: Marketing automation dispatches follow-up "
+"emails featuring the cart contents and a direct one-click link to resume "
+"checkout."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:63
+#: 488f26f6d1924c5a8c5fe152d8ec89ea
+msgid ""
+"**Analytics**: E-commerce reporting tracks recovery rates, lost revenue, "
+"and drop-off steps across the checkout funnel."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:67
+#: 3d3b496cb907489db25048ea9bcc1d63
+msgid "3. Customer Portal and B2B Access"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:69
+#: 1b2219638a1a45ccbf9fb92751042a95
+msgid ""
+"CURQ provides a dedicated, authenticated **Customer Portal** accessible "
+"at `/my`:"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:51
+#: d4e6e5cbdf1f4f6cb52e4b1e43b6a60d
+msgid "Portal Feature"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:51
+#: e114c7c0925b42e290ba100cda2d8fb6
+msgid "B2C Consumer Capabilities"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:51
+#: 1520d283cb0c48acb19a6a32e7010635
+msgid "B2B Commercial Customer Capabilities"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:51
+#: 8604988ef23a4371a2ca27fbb8128b00
+msgid "**Order History**"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:51
+#: 4a569cd3995a4f648c481d8958c8a3a2
+msgid "View confirmed orders, delivery tracking numbers, and order receipts."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:51
+#: a5758b2bf53e45aeadd84473f057704c
+msgid "Download official purchase order confirmations and shipping packing slips."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:51
+#: f27cdd27863d494b8059ea165cd83083
+msgid "**Invoices & Receipts**"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:51
+#: fd7a01c67d8a4d89a36bee18cf088e25
+msgid "Download PDF sales invoices and review payment status."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:51
+#: 3f2d13d5281a4908bf37d9b6ac168206
+msgid ""
+"Access outstanding account statements, credit notes, and pay past "
+"invoices online."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:51
+#: 32a9851e72294fa189d34e25e589952f
+msgid "**Pricelists & Terms**"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:51
+#: 888a8f1f9af148079f7eea93e3dac112
+msgid "Standard retail pricing and public promotions."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:51
+#: 119802437e514edcb665ab238c89f593
+msgid "Contract-specific volume pricelists and commercial credit payment terms."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:51
+#: 1da12fe2c50e4a7499c2e9133a62341a
+msgid "**Account Management**"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:51
+#: f9d991fee7204bcc8327313786580456
+msgid "Update billing/delivery addresses and password credentials."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:51
+#: 1426589077724f4f8db36a126d0aeac9
+msgid "Manage corporate branch addresses and assign subsidiary billing contacts."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:51
+#: 2bcbdde9c8eb4a11b795a2122824f507
+msgid "**Helpdesk & Communication**"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:51
+#: 3f1fe2d090c943159fa2f1d9f97f5016
+msgid "Submit support tickets and view ticket resolution status."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:51
+#: 762547853e874286945816d420dc3059
+msgid "Open priority service tickets and communicate directly on project records."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:81
+#: 83bf2ddf5cb749b4bd84f1c60d0ee078
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:83
+#: 95941033477c4c7e8ea72a1440f5ec3b
+msgid ""
+"[Set Up an eCommerce Storefront and Checkout](../getting-started/02-set-"
+"up-an-ecommerce-storefront-and-checkout.md)"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:84
+#: e366693a92bc44ecb472032e1f8117d1
+msgid ""
+"[Manage Online Orders and Abandoned Carts](../task-guides/07-manage-"
+"online-orders-and-abandoned-carts.md)"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:85
+#: b6191589ea4246629eda3ce2afeea7c9
+msgid ""
+"[eCommerce Shop and Checkout Specifications](../settings-and-fields/02"
+"-ecommerce-shop-and-checkout-settings.md)"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:86
+#: cadca014629e42ec9106be4bfd58eca2
+msgid ""
+"[Privacy, Cookie Compliance, and Account Settings](../settings-and-"
+"fields/04-privacy-cookie-compliance-and-account-settings.md)"
+msgstr ""
+

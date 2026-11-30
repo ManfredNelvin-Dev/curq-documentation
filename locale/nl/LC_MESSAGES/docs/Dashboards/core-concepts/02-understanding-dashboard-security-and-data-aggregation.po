@@ -1,0 +1,319 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:1
+#: d92bd593e5ca4a7989061af370eda502
+msgid "Understanding Dashboard Security and Data Aggregation"
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:3
+#: 1b35ae6d1d194b18a09207fbe04f3a03
+msgid ""
+"This document explores the technical security architecture, multi-company"
+" isolation boundaries, data aggregation pipelines, and caching mechanisms"
+" that govern CURQ Dashboards. Understanding these systems ensures "
+"administrators can design high-performance reporting suites while "
+"maintaining rigorous data privacy and compliance."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:7
+#: 97143c3e6a5745c685b404dacf63c492
+msgid "1. The Security Paradigm: Multi-Tiered Access Enforcement"
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:9
+#: a41f4369688644a182d0e885f0eecd55
+msgid ""
+"When a user opens a dashboard in CURQ, the system does not simply grant "
+"blanket access to the underlying metrics. Instead, access control is "
+"enforced across three sequential architectural layers:"
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:11
+#: 00d1266c8c6d4c678fc3cef7c59614ed
+msgid ""
+"**Layer 1: Interface & Category Visibility** – Evaluates group "
+"memberships to show or hide dashboard titles and entire category folders "
+"in the left navigation sidebar."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:12
+#: c6ed76efc1c745b28568142f6b8394d2
+msgid ""
+"**Layer 2: Multi-Company Isolation Boundaries** – Verifies whether the "
+"dashboard is assigned to the user's active company branch or marked "
+"globally accessible."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:13
+#: 517174bf21384ba0b7b88941b674eab2
+msgid ""
+"**Layer 3: Row-Level Security & Record Rules** – Executes individual "
+"record rules and domain filters during SQL metric aggregation so users "
+"only see aggregates of records they are authorized to read."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:26
+#: 7fdd12ea718b478ebb46abcf3a5eda45
+msgid "2. Interface & Category Visibility (Layer 1)"
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:28
+#: fdc08ddc66a64397bc7d45e764830208
+msgid "The first line of defense operates at the menu and navigation level:"
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:30
+#: fa982b644c5e46068318987e795971b1
+msgid ""
+"**Dashboard Group Restrictions**: Each spreadsheet dashboard registered "
+"in **Configuration > Dashboards** can be assigned to a specific security "
+"user group (such as `Sales / Administrator` or `Accounting / Officer`)."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:31
+#: dd9a18c63c634f46b05bcaa0667ba00d
+msgid ""
+"**Sidebar Pruning**: When the left navigation drawer renders, CURQ "
+"evaluates the current user's group memberships. If a user lacks the "
+"required group for a dashboard, that dashboard is excluded from the DOM."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:32
+#: f271f448286f4a8c80e000523bd076ae
+msgid ""
+"**Empty Category Auto-Hiding**: If all dashboards inside a parent "
+"category group (e.g., `Finance`) are restricted, the entire parent "
+"category folder is hidden automatically, preventing visual clutter for "
+"unauthorized staff."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:36
+#: bf75654636c549238b010357a460adde
+msgid "3. Multi-Company Data Isolation (Layer 2)"
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:38
+#: 09d9fa1b82cb40f1b548c7499bf4f322
+msgid ""
+"In multi-company enterprise environments, corporate governance requires "
+"strict data segregation between separate legal operating entities:"
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:40
+#: f32178ba3e54490a89fc8b0df23dafce
+msgid ""
+"**Explicit Dashboard Binding**: When creating a dashboard, administrators"
+" can link it to a specific company via the **Company** field."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:41
+#: 67ffb29c66574c1fb6520e6ff6be2897
+msgid ""
+"**Active Company Context**: The dashboard only appears in the navigation "
+"sidebar when the user has selected that specific company in the top-right"
+" company switcher."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:42
+#: 7757dc4d5a9440339970df9e4d3a014b
+msgid ""
+"**Global Dashboards**: If the Company field is left empty, the dashboard "
+"is globally available across all entities. However, the data queries "
+"inside the dashboard will dynamically filter records based on the user's "
+"currently active company selection."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:46
+#: 69072fbd5cfd4b949725fdef55e6539a
+msgid "4. Row-Level Security and Record Rules (Layer 3)"
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:48
+#: dca22001fd7648a8901a4dd89c277dc1
+msgid ""
+"The most critical aspect of CURQ's reporting security is **Record Rule "
+"Inheritance**. Unlike external business intelligence tools that connect "
+"via service accounts with broad database read access, CURQ's spreadsheet "
+"and board engines execute queries through the active user's ORM session:"
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:50
+#: d8248e8653344e1f955fd9db12e2be33
+msgid ""
+"**Automatic Security Inheritance**: All data formulas (such as pivot "
+"tables and record counts) pass through CURQ's core access control and "
+"security rule framework."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:51
+#: 21725f516ca642b9af50ac09c2aaadc5
+msgid ""
+"**Zero Data Leakage**: If a regional salesperson is restricted by record "
+"rules to seeing only their personal sales orders, a standard dashboard "
+"displaying will automatically evaluate only their permitted records. They"
+" will not see colleagues' revenues or confidential enterprise accounts."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:52
+#: 6b86503d7dd344209cdae6f4cac86303
+msgid ""
+"**Drill-Down Consistency**: When a user clicks a KPI score or chart "
+"segment to drill down into transactional lists, the opened list view "
+"enforces identical security domains. The user cannot access records "
+"during drill-down that were hidden in the aggregate calculation."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:56
+#: baa892d7d9c54a3db757d1dd2e00ab2d
+msgid "5. Data Aggregation and Performance Optimization"
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:58
+#: 53ee19e0fd744bbf840afefdc1ccce3b
+msgid ""
+"High-volume enterprise databases process hundreds of thousands of "
+"transactions daily. Generating real-time analytical reports directly from"
+" raw transactional tables can introduce severe database contention if not"
+" properly architected."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:60
+#: 2059168444684077a0da306fa965ae69
+msgid "5.1 Read-Optimized SQL Aggregation"
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:61
+#: c503e6014ffa44498a734c47395138e6
+msgid ""
+"CURQ's reporting framework bypasses row-by-row object loading in favor of"
+" database-native SQL grouping:"
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:62
+#: d6ad08a906264dedbc998787cc774a23
+msgid ""
+"Queries leverage PostgreSQL `GROUP BY`, `SUM`, and `COUNT` operations "
+"directly at the database layer."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:63
+#: b551a9089c5f4b4682a58aaf00889609
+msgid ""
+"Filter selections (such as Date Ranges or Country codes) are translated "
+"into indexed SQL `WHERE` clauses prior to execution, ensuring queries "
+"scan only relevant index partitions."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:65
+#: 66c85c001413418e95f13a6a13b79859
+msgid "5.2 Server-Side Calculation Caching"
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:66
+#: f258d11631a04463af1f9b889722d1cd
+msgid "To maintain sub-second page loads across frequent dashboard visits:"
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:67
+#: c1dddd828f7b4f398ef716d4e2adb56b
+msgid ""
+"The spreadsheet dashboard engine maintains a server-side JSON cache of "
+"evaluated spreadsheet models."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:68
+#: 6b27c0e3d20c4f88a015dbff1183a4a9
+msgid ""
+"When multiple users with identical access privileges view a department "
+"dashboard, the pre-computed cell grid is delivered from cache rather than"
+" re-executing dozens of raw SQL queries."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:69
+#: 91767c691de5408799efdce6c93ff3fb
+msgid ""
+"Cache invalidation occurs automatically when underlying transactions are "
+"confirmed or when a user applies non-default global filter parameters."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:71
+#: c295100dc11e416ab12e6720b267927a
+msgid "5.3 Drill-Down Action Domain Construction"
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:72
+#: 80b62d0db7794f96b83bd63f3f42fdc7
+msgid ""
+"Rather than storing static record links, CURQ dynamically compiles search"
+" domains:"
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:73
+#: 6ef916cc59144e98a676264a104fb38d
+msgid ""
+"The system merges the dashboard's base domain, the global filter "
+"parameters, and the clicked chart series' specific categorical values "
+"into an optimized domain tuple."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:74
+#: 681d1d9c879b419cba5a72a09c313861
+#, python-format
+msgid ""
+"This ensures that drill-downs are always 100% synchronized with the live "
+"database state at the precise second of interaction."
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:78
+#: 5ef0d7f19f284f489a091e45411f432f
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:80
+#: 6850de37a7d34f8399890516c15bf287
+msgid ""
+"[Configure Dashboard Groups and Access Rights](../task-guides/03"
+"-configure-dashboard-groups-and-access-rights.md)"
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:81
+#: f80f5bbde0954c64bbf5f2630c5065d5
+msgid ""
+"[Dashboard Configuration and Group Specifications](../settings-and-"
+"fields/01-dashboard-configuration-and-group-specifications.md)"
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:82
+#: e527d42c68454d269b1be672ecbc62d3
+msgid ""
+"[Dashboard Chart and Filter Definitions](../settings-and-fields/02"
+"-dashboard-chart-and-filter-definitions.md)"
+msgstr ""
+
+#: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:83
+#: 21faccff7da94d97be65b23512eacf85
+msgid ""
+"[Understanding Spreadsheet Dashboards vs. My Dashboard](./01"
+"-understanding-spreadsheet-dashboards-vs-my-dashboard.md)"
+msgstr ""
+

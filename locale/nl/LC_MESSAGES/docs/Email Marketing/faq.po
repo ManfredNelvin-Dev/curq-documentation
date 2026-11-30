@@ -1,0 +1,167 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Email Marketing/faq.md:1 a95341f4503c488890d277ebf56e8dcb
+msgid "Email Marketing FAQ"
+msgstr ""
+
+#: ../../docs/Email Marketing/faq.md:3 d39c67c660ab498a8eebe068d6ec18e8
+msgid ""
+"Frequently asked questions about outgoing mail server configuration, "
+"mailing lists, campaign scheduling, deliverability, bounce management, "
+"and recipient tracking in CURQ 18."
+msgstr ""
+
+#: ../../docs/Email 3d96ddaf9fc54a6da070294a0a6ea439 Marketing/faq.md:7
+msgid ""
+"1. How do I configure Email Marketing to send emails through a dedicated "
+"server?"
+msgstr ""
+
+#: ../../docs/Email 9027d8c4dd7c400e901b32165274acce Marketing/faq.md:8
+msgid ""
+"To isolate bulk marketing broadcasts from transactional business emails, "
+"navigate to **Email Marketing > Configuration > Settings**, check the "
+"**Dedicated Server** option, and select your configured outgoing SMTP "
+"mail server. Always test the server connection under **Settings > "
+"Technical > Outgoing Mail Servers** before dispatching a campaign."
+msgstr ""
+
+#: ../../docs/Email 37ec8b6492154ddc85d558593133ce6a Marketing/faq.md:10
+msgid ""
+"2. What is the difference between a Mailing List and an individual "
+"Mailing?"
+msgstr ""
+
+#: ../../docs/Email 273f59230f9c4b758b5ba7fa23e76e61 Marketing/faq.md:11
+msgid ""
+"A **Mailing List** is a reusable subscriber group containing contact "
+"email addresses. A **Mailing** is an individual email broadcast created "
+"with specific subject lines, design blocks, and recipient criteria. You "
+"can send multiple distinct mailings to the same mailing list over time."
+msgstr ""
+
+#: ../../docs/Email 9f7006ad3f97444c908a599dff20288a Marketing/faq.md:13
+msgid "3. How does A/B testing work in CURQ Email Marketing?"
+msgstr ""
+
+#: ../../docs/Email Marketing/faq.md:14 dabe73346d164c32a0a56f49f1ee55da
+#, python-format
+msgid ""
+"Enable **Allow A/B Testing** on a draft mailing to split an initial "
+"sample percentage *(e.g., 20%)* between two content or subject line "
+"variants. After a designated testing window, CURQ evaluates performance "
+"based on your chosen metric *(highest open rate or highest click rate)* "
+"and automatically sends the winning version to the remaining 80% of your "
+"audience."
+msgstr ""
+
+#: ../../docs/Email 1cbac94390ea41d2a7dc323ae9f45532 Marketing/faq.md:16
+msgid "4. How do I schedule an email marketing campaign for future delivery?"
+msgstr ""
+
+#: ../../docs/Email Marketing/faq.md:17 fcd9de73a15f4f9483a86be454b1a4a1
+msgid ""
+"Open your composed mailing, verify recipient criteria and content, and "
+"click **Schedule** in the top action bar. Select the desired calendar "
+"date and time, then confirm. CURQ places the mailing into the **In "
+"Queue** stage and automatically transmits it when the scheduled time "
+"arrives via the background cron worker."
+msgstr ""
+
+#: ../../docs/Email Marketing/faq.md:19 d95e775000fd4a109ca77e5aa9469870
+msgid "5. How can I track open rates, clicks, and bounce performance?"
+msgstr ""
+
+#: ../../docs/Email 519961bfaf8e45ecb52b3e08e59e9a3b Marketing/faq.md:20
+msgid ""
+"Navigate to **Email Marketing > Reporting > Mass Mailings** to review "
+"aggregate performance across graphical, pivot, and list views. Use the "
+"**Measures** selector to analyze delivered count, open percentage, link "
+"clickthroughs, and bounce statistics. To evaluate click performance on "
+"specific URLs, open **Configuration > Link Tracker**."
+msgstr ""
+
+#: ../../docs/Email 3073356789f14e8ab9851a0cde02bcc2 Marketing/faq.md:22
+msgid "6. How does CURQ prevent emails from being sent to unsubscribed contacts?"
+msgstr ""
+
+#: ../../docs/Email 8eb86be80f914e45abc6ccb326a8bd7f Marketing/faq.md:23
+msgid ""
+"When a recipient clicks unsubscribe, CURQ marks their subscription as "
+"opted out for that specific list. If **Blacklist Option when "
+"Unsubscribing** is enabled in settings, the email address is added to the"
+" global **Blacklisted Email Addresses** database, unconditionally "
+"suppressing all future marketing dispatches across every module."
+msgstr ""
+
+#: ../../docs/Email 24c170ad789244198e00dc11a1fb525b Marketing/faq.md:25
+msgid ""
+"7. Can I send email marketing broadcasts directly to CRM Leads or Sales "
+"Orders without creating a mailing list?"
+msgstr ""
+
+#: ../../docs/Email 33460e79ec22477981b488139f000b25 Marketing/faq.md:26
+msgid ""
+"Yes. On the mailing creation form, change the **Recipients** selector "
+"from `Mailing List` to your desired business model, such as "
+"`Lead/Opportunity` or `Sales Order`. You can then define granular domain "
+"filter rules *(such as country, stage, or tags)* to dynamically target "
+"those records."
+msgstr ""
+
+#: ../../docs/Email 39f21da0f194454ba2dc51a24cceea46 Marketing/faq.md:30
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Email Marketing/faq.md:32 e1adb8296fc84cb69453b2be04b03dfd
+msgid ""
+"[Create and Send Your First Email Marketing Campaign](./getting-"
+"started/01-create-and-send-your-first-email-marketing-campaign.md)"
+msgstr ""
+
+#: ../../docs/Email 2e245fa533e84755ae2c9b0f8f2121cb Marketing/faq.md:33
+msgid ""
+"[Manage Subscriber Lists and Track Campaign Engagement](./getting-"
+"started/02-manage-subscriber-lists-and-track-campaign-engagement.md)"
+msgstr ""
+
+#: ../../docs/Email 9c81ebbc14664b7b96a4f3ca8525ce2d Marketing/faq.md:34
+msgid ""
+"[Understanding Email Marketing Architecture and Delivery Mechanisms"
+"](./core-concepts/01-understanding-email-marketing-architecture-and-"
+"delivery-mechanisms.md)"
+msgstr ""
+
+#: ../../docs/Email 9c0d37175032473aa4af1aa03a506177 Marketing/faq.md:35
+msgid ""
+"[Understanding Campaign Lifecycles and Subscriber Governance](./core-"
+"concepts/02-understanding-campaign-lifecycles-and-subscriber-"
+"governance.md)"
+msgstr ""
+
+#: ../../docs/Email 3214920d83b84d6997197fb80240ecc0 Marketing/faq.md:36
+msgid ""
+"[Mailing and Campaign Field Definitions](./settings-and-fields/01"
+"-mailing-and-campaign-field-definitions.md)"
+msgstr ""
+

@@ -1,0 +1,403 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:1
+#: 27a0d68d01a9491abdb49de7e7c39263
+msgid "Configure Helpdesk Teams and Routing"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:3
+#: 7f646c412f004b31a0b6d39f165791aa
+msgid ""
+"This task guide provides step-by-step procedures for setting up "
+"functional support teams, configuring inbound email aliases, managing "
+"customer portal exposure, and establishing automated stage transitions in"
+" CURQ Helpdesk."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:6
+#: 632fe7e36f4f4deca660b30a4b89d4e6
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:7
+#: d10eac633ce843afaf195f83036ab936
+msgid "Helpdesk Administrator or Manager access permissions in CURQ."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:8
+#: 237a3344843b48dfbc2c00a512435077
+msgid "Internal user accounts configured for assigned support specialists."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:9
+#: f17023a9ae764a5eb4c78734c58c3bbb
+msgid "Inbound mail server configuration active if configuring email aliases."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:11
+#: 612b9544fbe0471f9dd6d00eda19e35e
+msgid ""
+"**Warning (Configuration Advisory):** Modifying helpdesk teams and "
+"routing requires administrative privileges. Because misconfiguration can "
+"lead to operational disruptions or workflow errors, configuration by a "
+"user administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:16
+#: 8ef009bc5c414178817acad3bb7893be
+msgid "1. Create and Configure Support Teams"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:18
+#: 4270e5b207534a5e9f777864eef1ef25
+msgid "1.1 Create a Helpdesk Support Team"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:20
+#: 84f074d643d94ed982587169b894c78d
+msgid "In the top navigation bar, select **Configuration > Teams**."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:21
+#: 10117f5afe644fb9bf652625af4fccde
+msgid "Click **+ New** in the upper-left action bar."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:22
+#: faeeb4b20fb14c0987a8615ddc1ad409
+msgid "Configure the team header:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:23
+#: 55f9bc9bc7564c7e8ef94d7a2cdf3052
+msgid ""
+"**Helpdesk Team**: Enter the department designation *(e.g., `Development "
+"Team`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:24
+#: 26ca60e80dcb4ceaba65ae1d9d13c4c3
+msgid ""
+"**Parent Team**: Select a parent department if organizing a tiered "
+"escalation hierarchy."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:25
+#: cf13b3b19a6842b0ab455520a87b0467
+msgid ""
+"**Team Leader**: Assign the supervisory user responsible for team "
+"throughput."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:27
+#: fb42d88e1f0544a1b23c13e81534e6d0
+msgid ""
+"![Helpdesk Team creation form showing header fields and Team Members "
+"tab](../media/009.png)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:27
+#: 5fd286df31794282926461808b1a4025
+msgid "Helpdesk Team creation form showing header fields and Team Members tab"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:29
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:65
+#: 053def20364a45bfb29826142fc9616d f15549ea50a548758bc9ed3e29b6594d
+msgid "Click Save."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:33
+#: 47e86ff512eb4144b4477f8e7cba4385
+msgid "1.2 Configure Inbound Email Aliases and Security"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:35
+#: 86af092963634b7aa1641a58ae122eac
+msgid ""
+"To automatically convert incoming customer emails into support tickets "
+"assigned to this team:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:37
+#: 4c9f3eec99ba4688b2d6e7375dc62011
+msgid "On the team form, locate the **Email Alias** field."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:38
+#: 7cc362a4da754ef1beb17b0360b98ffa
+msgid ""
+"Enter the local email prefix *(e.g., `dev`)* to establish "
+"`dev@yourcompany.com`."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:39
+#: bd7d80b4309d4586b24edc227658fddc
+msgid "In the **Accept Emails From** dropdown, set sender authorization:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:40
+#: 86e6a3aed5314d7591beafa555ffcd0f
+msgid "**Everyone**: Ingests inquiries from all external clients."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:41
+#: b212f804ff724ac7b7a86491349b6a56
+msgid ""
+"**Authenticated Partners**: Restricts intake to registered customer "
+"records."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:42
+#: ea603c940d554fcea5b5c400bad8c2f5
+msgid "Set the **Email** field to verify the outbound correspondence address."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:44
+#: d5d5de9c0727439f860829efddf98429
+msgid ""
+"For a detailed explanation of team configuration fields, email alias "
+"parameters, and member roster controls, see [**Helpdesk Team "
+"Configuration Header Fields**](../settings-and-fields/02-helpdesk-team-"
+"field-definitions.md#1-helpdesk-team-configuration-header-fields) and "
+"[**Team Members Tab**](../settings-and-fields/02-helpdesk-team-field-"
+"definitions.md#21-team-members-tab)."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:48
+#: 84c43f83cabb4077a2731984980c6514
+msgid "1.3 Synchronize Projects and Enable Web Portal Forms"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:50
+#: 631233e8e2e34abf95bbf76071d87e10
+msgid "**Default Project Linkage**:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:51
+#: e63a4ec93bd44ebcb55162db632dc30c
+msgid ""
+"In the **Project** field, select the default project workspace *(e.g., "
+"`Development`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:52
+#: 48fa72cfe7f34cb68bca6179df878c9e
+msgid ""
+"All tickets routed to this team automatically gain access to task "
+"backlogs and agile tracking."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:53
+#: 7a2542506ebc4a7aa5b5b2e06a85aefb
+msgid "**Customer Web Portal Form**:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:54
+#: dbd32895d7ce4c64870a9358049c7b0f
+msgid "Enable the **Show in portal form** checkbox."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:55
+#: f7dcd28ba580402ab34b30a4b9a95851
+msgid ""
+"Customers submitting tickets through your website client portal can now "
+"select this department directly from the service dropdown."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:59
+#: 85cd1973aeaf457ea754a144384362ee
+msgid "1.4 Enroll Support Team Members"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:61
+#: 4b91719f93a74e06848c7e25cb298894
+msgid "Select the **Team Members** tab."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:62
+#: c3654a0e3abb45e6bc5b28c380342b55
+msgid "Click **Add** to open the user directory."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:63
+#: c67c6f46e1fc4679a745acf9c38b3c42
+msgid ""
+"Select the support specialists, technical leads, or field engineers "
+"allocated to this team."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:64
+#: ee8ce627ca414ed2a775dcaa8772def8
+msgid ""
+"Click Select. The member profiles appear as visual cards in the team "
+"roster."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:69
+#: a4df5eae25c74b0b829ae815279e3df9
+msgid "2. Configure Automated Stage Transitions"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:71
+#: ac4ef6507577431f89145c60fd9aa213
+msgid "2.1 Configure Automated Stage Reactivation Rules"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:73
+#: 682940461264482ebca6e8df2ce9df8f
+msgid ""
+"When support staff place a ticket into an awaiting state, receiving a "
+"customer reply should automatically reactivate the ticket:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:75
+#: 3b1d6a5dd48b49ed95ef3e5d98c34b96
+msgid "On the team form, verify that **Auto Update Ticket Stage** is checked."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:76
+#: cdb5b2c3e613409abff729d6f3b9b096
+msgid "Select the **Auto Update Ticket Stage** tab:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:78
+#: a367182f91454440b9627f7a67eb0aef
+msgid ""
+"![Helpdesk Team Auto Update Ticket Stage configuration "
+"tab](../media/010.png)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:78
+#: 1ed5528861f34a65bee18d1e41dab1af
+msgid "Helpdesk Team Auto Update Ticket Stage configuration tab"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:80
+#: de35660d98cd4ae3b816709960f02da2
+msgid "Configure the automated rules:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:81
+#: 363aec3f16054c4caf3bac23848be3bf
+msgid ""
+"**Autoupdate Source Stages**: Select the dormant or waiting stages *(such"
+" as `Awaiting`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:82
+#: 7ce9ca5acc3048568c6b92a993a91d3f
+msgid ""
+"**Autoupdate Destination Stage**: Select the reactive target stage *(such"
+" as `In Progress`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:83
+#: 893110c0b462416bb7395e5f41d4c0cf
+msgid ""
+"When a client replies to an awaiting ticket via email or portal, CURQ "
+"automatically moves the ticket to the destination stage and alerts the "
+"assigned user."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:85
+#: 365e73d6cbaf4e3d9ab71b49d9453f8a
+msgid ""
+"For a detailed explanation of automated source and destination stage "
+"transitions, see [**Auto Update Ticket Stage Tab Field Definitions"
+"**](../settings-and-fields/02-helpdesk-team-field-definitions.md#22-auto-"
+"update-ticket-stage-tab)."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:89
+#: 5007a7500cc24f2b89fd96469fcf79da
+msgid "3. Edge Cases & Configuration Troubleshooting"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:91
+#: 4648461f37e8437ca532ae453968cf40
+msgid ""
+"**Inbound Emails Not Generating Tickets**: Verify that the domain "
+"configured on the email alias matches an active mail server domain in "
+"CURQ settings, and verify that **Accept Emails From** is set to "
+"`Everyone`."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:92
+#: 19aa7b26649f410691bd9713f87d6c41
+msgid ""
+"**Tickets Flagged Without Team**: If dashboard metrics display an alert "
+"on **Open Tickets without team** *(as documented in [Navigate and Use the"
+" Helpdesk Dashboard](./02-navigate-and-use-the-helpdesk-dashboard.md))*, "
+"manually open the ticket and select the newly created team."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:96
+#: 4814014d03eb4d68824c1981348c7abb
+msgid ""
+"**Tip (Advised Settings):** Assign balanced or random dispatch methods "
+"only after defining team member capacity limits; keep default visibility "
+"to internal team members."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:100
+#: e7b39a9fbae54a8bb031b56a7c7e843b
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:102
+#: 43d4eb04cab7426da8ee21fd6b157532
+msgid ""
+"[Configure a Support Team and Automate Ticket Intake](../getting-"
+"started/02-configure-a-support-team-and-automate-ticket-intake.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:103
+#: 18224413b2214b88aab90112fc91e1d6
+msgid ""
+"[Helpdesk Team Field Definitions](../settings-and-fields/02-helpdesk-"
+"team-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:104
+#: 946bf39ba73747fb802dcecb9cf65576
+msgid ""
+"[Navigate and Use the Helpdesk Dashboard](./02-navigate-and-use-the-"
+"helpdesk-dashboard.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:105
+#: e10d72f4bb7d4bd7b895e46cf082cc89
+msgid ""
+"[Create and Manage Helpdesk Tickets](./01-create-and-manage-helpdesk-"
+"tickets.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:106
+#: e82375e13cc148ca8a024ebc0951043f
+msgid ""
+"[Understanding Ticket Lifecycle and Routing](../core-concepts/01"
+"-understanding-ticket-lifecycle-and-routing.md)"
+msgstr ""
+

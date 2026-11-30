@@ -1,0 +1,172 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/faq.md:1 c0fa9eeed8684f8cb4971b3bbd2bad68
+msgid "Inventory FAQ"
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:3 d09d0ff61c574d7fa2dfbf663f6553b0
+msgid ""
+"Frequently asked technical, operational, and architectural questions "
+"regarding CURQ Inventory, warehouse operation types, stock picking "
+"lifecycles, outbound delivery validation, and replenishment rules."
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:7 338ea521024f4ef5b6b6bf3803d6bf0c
+msgid ""
+"1. What is the difference between \"Demand\" and \"Quantity\" on a "
+"transfer?"
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:8 d581ce4fd84548cfa236f6cef4394759
+msgid ""
+"**Demand**: The baseline quantity of products requested by the "
+"originating document *(such as a Customer Sales Order or Vendor Purchase "
+"Order)*."
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:9 6b9e659a98d94a498f323ea360997b39
+msgid ""
+"**Quantity**: The actual physical count of units picked, counted, and "
+"staged at the dock by warehouse operators. When Quantity is lower than "
+"Demand upon validation, CURQ automatically prompts operators to create a "
+"Backorder for remaining units or proceed without backorder."
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:13 efad388297864ae1981a77d4e83ed9d5
+msgid "2. How does the double-entry inventory model work in CURQ?"
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:14 b24da9104d284fe2a86820065e587b8c
+msgid ""
+"CURQ Inventory treats all stock handling as balanced double-entry moves "
+"between source and destination locations. Products are never generated or"
+" deleted arbitrarily. Inbound receipts move stock from `Partner "
+"Locations/Vendors` to `WH/Stock`, internal transfers move stock between "
+"shelves, and outbound deliveries move stock from `WH/Stock` to `Partner "
+"Locations/Customers`."
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:18 0bea0f4138104f3799418ce04905ecab
+msgid ""
+"3. What is the difference between \"On Hand\", \"Forecasted\", and \"Free"
+" to Use\" quantities?"
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:19 53abbfb411e14986bf3500a2a8f5b62f
+msgid ""
+"**On Hand**: The physical count of units currently stored within internal"
+" warehouse bins *(e.g., `WH/Stock`)*."
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:20 fa3bc267318d4018812c04cd9a14fec8
+#, python-brace-format
+msgid ""
+"**Forecasted**: The projected future stock availability calculated by "
+"adding incoming purchase receipts and subtracting outbound delivery "
+"commitments from on-hand stock: $$\\text{Forecasted Stock} = \\text{On "
+"Hand} + \\text{Incoming} - \\text{Outgoing}$$"
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:22 5042767434674c68ab505e587f247259
+msgid ""
+"**Free to Use**: Physical units currently available to promise for new "
+"sales orders without causing immediate fulfillment shortages, calculated "
+"as On Hand minus Outgoing reservations."
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:26 fc86ea636ee14960ba83aecae984d841
+msgid "4. How do automated reordering rules prevent warehouse stockouts?"
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:27 9af743cbf0c244849fefae73a9370ee6
+msgid ""
+"Reordering rules track forecasted inventory balances. When forecasted "
+"stock dips below the configured **Minimum Quantity** (safety stock "
+"floor), CURQ automatically generates a draft Purchase Order or Request "
+"for Quotation (RFQ) to replenish inventory up to the **Maximum Quantity**"
+" (target capacity ceiling), taking supplier packaging batch multiples "
+"into account."
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:31 12167b6cc1a045c2bada42a097b698c1
+msgid "5. How do I perform a physical inventory count and stock adjustment?"
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:32 bec404b960154da9a07a295387a7cf42
+msgid "Navigate to **Inventory > Operations > Physical Inventory**:"
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:33 f4436c56b67248978b74b9eef4ad23e4
+msgid "In the adjustments register, review the theoretical **On Hand Quantity**."
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:34 1f34fc113b2e42c58260b5b5d1cddf56
+msgid "Enter the verified shelf count into the **Counted Quantity** column."
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:35 5a58f25bda6c446981c818f741254b8b
+msgid "Review the calculated **Difference**."
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:36 312423fdb8424878ad2c1822d581a95b
+msgid ""
+"Click the row-level **Apply** button to commit an individual adjustment, "
+"or click **Apply All** in the top action bar to commit all counts across "
+"the warehouse. CURQ automatically posts balanced double-entry moves "
+"against `Virtual Locations/Inventory adjustment`."
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:40 b47d9947cdf147eca926aaa62836468d
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:42 546d17d9e0b24bce899d2b8fc31a3110
+msgid ""
+"[Navigate Inventory and Manage Stock Operations](./getting-started/01"
+"-navigate-inventory-and-manage-stock-operations.md)"
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:43 5a3968d217d1446093fa635af288e036
+msgid ""
+"[Fulfill Sales Orders and Process Deliveries](./getting-started/02"
+"-fulfill-sales-orders-and-process-deliveries.md)"
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:44 893814c93434414f989b73fe02017245
+msgid ""
+"[Understanding Double-Entry Inventory and Stock Flows](./core-concepts/01"
+"-understanding-double-entry-inventory-and-stock-flows.md)"
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:45 05d97c26f21846da820b4fa88293d01e
+msgid ""
+"[Understanding Reordering Rules and Lead Times](./core-concepts/02"
+"-understanding-reordering-rules-and-lead-times.md)"
+msgstr ""
+
+#: ../../docs/Inventory/faq.md:46 e7c684313c444734b9cf378fff2603d6
+msgid ""
+"[Navigate Inventory Overview and Operation Types](./task-guides/01"
+"-navigate-inventory-overview-and-operation-types.md)"
+msgstr ""
+

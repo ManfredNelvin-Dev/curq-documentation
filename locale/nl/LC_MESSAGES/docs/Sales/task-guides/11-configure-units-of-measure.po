@@ -1,0 +1,363 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:1
+#: 01b5b2881a4747798fed1647989b06d8
+msgid "Configure Units of Measure"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:3
+#: 13ae702bf70b4f2ab4734ff8ee3c66b1
+msgid ""
+"Enable multiple units of measure, establish measurement categories, "
+"define conversion ratios, and sell products in diverse packaging units in"
+" CURQ 18 Sales."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:6
+#: af55c7199d05422da021fdeb16679cbc
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:7
+#: d929947035c14303b4336117c3870bb4
+msgid "Enable **Units of Measure** in **Sales > Configuration > Settings**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:9
+#: cb88cf12a6864523bdb73a90e48a2385
+msgid ""
+"**Warning (Configuration Advisory):** Modifying units of measure requires"
+" administrative privileges. Because misconfiguration can lead to "
+"operational disruptions or workflow errors, configuration by a user "
+"administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:14
+#: 171f3f118d444d29bfe4f44978e97b83
+msgid "1. Configure UoM Categories and Conversion Units"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:16
+#: ccc1d56d1f444478b3244fa389569bea
+msgid "1.1 Access and Create UoM Categories"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:18
+#: 9c71a5120f634d0bab145bc20e87fd01
+msgid ""
+"Units of measure must belong to a shared measurement category *(e.g., "
+"Weight, Volume, Length, or Unit)* to enable mathematical conversions:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:20
+#: 0f7f5a174c1e43bf9568d819afdb5ad5
+msgid "Navigate to **Sales > Configuration > Units of Measure Categories**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:22
+#: b51519793588476197ae80b1cddd59cd
+msgid "![Access units of measure categories menu](../media/112.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:22
+#: 0ff3a348c7da4c82aea877ad3d95543d
+msgid "Access units of measure categories menu"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:24
+#: b55f70cfd85b4f8c9cc1d14146a8c1df
+msgid "Review the standard system categories:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:26
+#: 0d84f109b9b249779347b9d8ac085f64
+msgid "![Units of measure categories list view](../media/113.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:26
+#: 4764b687ab284aac88aafa1d9d40a988
+msgid "Units of measure categories list view"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:28
+#: 2c7f436ca77b435e82c5ae832b86e3dd
+msgid "Click **+ New** (or open an existing category to append new units)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:29
+#: e5ca23dc340b4ea6bef2099bce6eaedd
+msgid ""
+"Enter the category name *(e.g., `Packaging Units` or `Specialty "
+"Volumes`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:33
+#: 72868a73f69048fb92da33065b7e6e12
+msgid "1.2 Configure Units of Measure and Conversion Ratios"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:35
+#: 5bc1baa1fb1a409c85baec0d96e8d016
+msgid ""
+"Within your selected category, click **Add a line** under the **Units of "
+"Measure** table:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:37
+#: 30cdc876effe4deca1e96cfa1b07f9e6
+msgid ""
+"![Unit of Measure Category form view for Volume showing reference unit "
+"and larger and smaller conversion ratios](../media/114.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:37
+#: 451b744f33ac4b4891ffc69a5d9fe73e
+msgid ""
+"Unit of Measure Category form view for Volume showing reference unit and "
+"larger and smaller conversion ratios"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:39
+#: 2fd69b36016c4492aa68d555b7c0b31f
+msgid ""
+"**Unit of Measure Name**: Enter a descriptive label *(e.g., `Dozen`, `Box"
+" of 24`, or `Pallet`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:40
+#: 5409b7548bc241bda8b905a60b462f00
+msgid "**Type**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:41
+#: ccddd25239e74679b96ee8d571c58a35
+msgid ""
+"**Reference Unit of Measure for this category**: The baseline standard "
+"*(such as `Units` for quantity or `kg` for weight)*. Every category must "
+"have exactly one reference unit."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:42
+#: e5a7c467732d474b93bd24d340bf0be4
+msgid ""
+"**Bigger than the reference Unit of Measure**: Enter a **Ratio** greater "
+"than 1 *(e.g., enter `12.00` for a Dozen, indicating 1 Dozen = 12 "
+"Reference Units)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:43
+#: 4890c87cd557412cbfa91add94e90087
+msgid ""
+"**Smaller than the reference Unit of Measure**: Enter a **Ratio** "
+"indicating how many subunits make 1 reference unit *(e.g., `0.001` for "
+"grams in a kilogram category)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:44
+#: 9f5e4f74b2e64a768a957ce060b82d0d
+msgid ""
+"**Rounding Precision**: Specify decimal tolerance *(e.g., `0.01` or "
+"`1.000`)* to avoid fractional conversion artifacts."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:45
+#: 9c8022c79620440dafacdb62da6ff9fb
+msgid "Click **Save**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:47
+#: 91624c9678fc40db8e0f04131e578197
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Quotation and Sales Order Field Definitions"
+"](../settings-and-fields/01-quotation-and-sales-order-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:51
+#: 5ac9a243605a49acabb7e3b5699a1814
+msgid "2. Apply Units of Measure to Products and Quotes"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:53
+#: 6d2a7a9f471f49fbb400a022e8ae6b92
+msgid "**Assign Default UoM on Master Product**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:54
+#: 49c1198b113d4248a251f51cc611b69c
+msgid ""
+"Open the product form in **Sales > Products > Products** *(e.g., `Fair "
+"Phone 5`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:55
+#: fdcfe95c28d546b683af937b4e760b92
+msgid ""
+"Under **General Information**, verify or set the base **Unit of Measure**"
+" *(displayed inline next to **Sales Price**, e.g., `per Units`)*:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:57
+#: 76c5ad96c70042d08e776321556da2dd
+msgid ""
+"![Product template form showing General Information tab with inline Unit "
+"of Measure highlighted next to Sales Price](../media/115.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:57
+#: 868c8316ec5749c19e816e7953b275d9
+msgid ""
+"Product template form showing General Information tab with inline Unit of"
+" Measure highlighted next to Sales Price"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:59
+#: fc4573e42c4940a6821c36e185844eb0
+msgid "**Select Alternative UoM on Quotation Lines**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:60
+#: 34b2155e7cf44075af980efcec78525c
+msgid "Create or open a sales quotation *(e.g., `S00043`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:61
+#: 69efe2b437ed40c0972eb70b9e5b38a3
+msgid "In the **Order Lines** table, click into the **UoM** column:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:63
+#: a719590b09c447a3a280341b84e0b692
+msgid "![Quotation order line UoM column](../media/116.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:63
+#: 014869822a2643a0837bc6ac57bccb79
+msgid "Quotation order line UoM column"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:65
+#: d42324a2b0f1408294ce32084d2dda84
+msgid ""
+"Click into the dropdown or click **Search More...** to open the **Search:"
+" UoM** modal, then select an alternative unit *(e.g., `Dozens`)*:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:67
+#: ca1ecab6035145d394804a93b14b4236
+msgid "![Quotation search UoM modal](../media/117.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:67
+#: b95a15db45434c348b752878d2c3eb5a
+msgid "Quotation search UoM modal"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:69
+#: cc08e6dc29d9481cae2c9141f05df173
+msgid ""
+"CURQ automatically recalculates the converted unit price based on the "
+"ratio *(e.g., 1 `Dozens` of Fair Phone 5 recomputes to 12 times the unit "
+"price at `€ 2,508.00`)*:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:71
+#: 95971e67d1f04e9eaf91c44c99045b15
+msgid ""
+"![Quotation order line showing Unit Price recalculated for 1 Dozen of "
+"Fair Phone 5 with Dozens highlighted](../media/118.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:71
+#: 673431ceea5a4b389e9b0feb2aa25f74
+msgid ""
+"Quotation order line showing Unit Price recalculated for 1 Dozen of Fair "
+"Phone 5 with Dozens highlighted"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:75
+#: 3f593c63b0ca407ba4879ce7da62ce88
+msgid "3. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:77
+#: f3eb76b595a649ec8039585cb33dc873
+msgid ""
+"**\"Cannot Convert Between Different Categories\" Error**: You cannot "
+"convert between units belonging to different categories *(e.g., "
+"converting Kilograms directly to Liters or Hours)* without specific "
+"density attributes. Ensure both units share the same UoM Category."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:78
+#: cc5add6644954150b2b273ca6ac49051
+msgid ""
+"**Changing the Reference Unit on an Active Category**: Never change the "
+"reference unit on an existing category that contains historical sales or "
+"inventory transactions, as this will recalculate historical stock "
+"balances incorrectly. Instead, create a new UoM Category."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:82
+#: ac85e5c933514995b746a628a1b54583
+msgid ""
+"**Tip (Advised Settings):** Always set conversion ratios relative to the "
+"reference unit within the same UoM category; never alter base units after"
+" recording inventory transactions."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:86
+#: caaa48284a8e4c2189ff74bddf7ec6ef
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:87
+#: 79a0f50d257d4ec883956b7540abaf06
+msgid ""
+"[Configure Products and Product Variants](./06-configure-products-and-"
+"variants.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:88
+#: 55a8907fdcfe41748f8765a8e312e85b
+msgid ""
+"[Pricing, Pricelists, and Discount Specifications](../settings-and-"
+"fields/02-pricing-pricelists-and-discount-specifications.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:89
+#: 6f0efb7f21794a00ac492e2d50081841
+msgid ""
+"[Sales Configuration and Delivery Settings](../settings-and-fields/03"
+"-sales-configuration-and-delivery-settings.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/11-configure-units-of-measure.md:90
+#: 6fad8e3050a94d81b1aac9d3190d02b1
+msgid ""
+"[Quotation and Sales Order Field Definitions](../settings-and-fields/01"
+"-quotation-and-sales-order-field-definitions.md)"
+msgstr ""
+

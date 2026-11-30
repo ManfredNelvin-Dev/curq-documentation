@@ -1,0 +1,2316 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:1
+#: a39b4abcb6f348f7b40ab9307d74ba4b
+msgid "Fixed Assets and Financial Reports Field Definitions"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:3
+#: c40e894b16f74869983168306993ad28
+msgid ""
+"This document provides technical data dictionaries and field "
+"specifications for asset models, fixed asset records, the depreciation "
+"board, asset disposal wizards, MIS report configurations, and standard "
+"financial reporting filters in CURQ Accounting."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:7
+#: 920cb9905a6b466ea4ad9fc5bf8d6147
+msgid "1. Fixed Asset and Asset Model Form Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:9
+#: 36a8c7fa2e8a4b47a8c269302d593a93
+msgid ""
+"Fixed asset records and reusable asset models are managed in **Accounting"
+" > Assets** or generated automatically from capitalized vendor bills."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 0d7f8833288747c498418d1369f209b8 1198f6bba90f4e799c420ba08c6f9c17
+#: 22989136102b4e5499cf5fe1ee1ebc05 29be451003784e56af4f796f652dffa0
+#: 43d9c09e051640e48ba70f2320c7ad72 47b16b8ec5c14fee8d17c7e54065b940
+#: 4e784337c0714847b86dd70b8b52bdda 5f9ba33aa3314a92a7b6e6f9a50f593e
+#: 7fa88c5b1ab94e73a3a03e936183b662 885d095e49f14147845ab15d2fdf2563
+#: 8a148518744d40c9a0c468baa2711e91 8d45d0beeac64c54be6ca5e7a52ac94f
+#: 95eb30fde098491695208ffebacb8493 994cf18bef8d4f6a9c43fa59e5f81802
+#: 9b04ab1bc3ec4c708d1e51152e3d77d6 9ea85f941eb54fafaf14d58e2db1173a
+#: a142c9fde94b4843b7981ea1dafb5ee9 a6648f3794af4dd9bdd5308ddde4d530
+#: b90303a3d3bb423b9f7bf95b98dcef60 f806dafad17e4a6e84003fb797bad84b
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 0d647ab24bba428182365f972db93e41 1fe217c44fef4eefa18ce9ed79cc02be
+#: 2bbaf0037bfe4d7490a460e7d0770d30 2ff805896452423091056026321d50b8
+#: 3d8a57a3ce5e46a1898da16dc3265cc7 3ea250b3253045e8a993114c5623f44d
+#: 4d9703851b184301855e1b651d6f6f08 5590034b76ae401c8023331991979d41
+#: 6d44585f00a946af823c35e9e970bcac 6e4618a48ec6432b89fd304d1e57e3bd
+#: 82f3ceb53b344a43921408aa72a2a69d 832076f92cdf477499ddcca257449352
+#: 958a6e5b8f4842e8895cee36e9a87260 9bd1abd5fec54b6ca8c9269065062822
+#: aa2a0a15fa9e46f1af718fdc0734b18f b541c820077740d4925e9b282d96cd8a
+#: e01b7f24b6854f86a2bf4edf4b760ef5 e4ea6ba56ca847e491f3bc116f70161f
+#: f4d08f3a4ec2459fbfe456be0d2103c0 fecc8e06ca89457ab748fe94d3cd4d27
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 132854db49b8467d8b0223a75fc84b56
+msgid "**Asset Name**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 7a9b2907e13247c7bf61d74956aa81b4
+msgid ""
+"Descriptive identification of the capital asset *(e.g., `Office Furniture"
+" Suite - Desk and Chairs`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 40dc52afe351475789291a15ddd69b05
+msgid "**Original Value**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 9cbbddfd286a45cd906a4aec6589be62
+msgid "Total gross acquisition cost of the asset excluding deductible VAT."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 83d63eb3d3ca4ddfa036b4c986d842a2
+msgid "**Acquisition Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: fafd7b4600e24afeae3c0e6614e7d112
+msgid ""
+"The date the asset was purchased or placed into operational service. "
+"Determines depreciation commencement."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 25ff612112df4029883ea367b1bd5d9d
+msgid "**Non-depreciable Value**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: bce7fd967b5542ccb1b25e6297004eb5
+msgid ""
+"The estimated residual or scrap value remaining at the end of the useful "
+"lifespan that is excluded from amortization."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 695e092a356348fc891da90b003f4dfe
+msgid "**Depreciation Method**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: e366bfd24c794bf58115f5bcee20165c
+msgid ""
+"Mathematical method governing periodic amortization: `Straight Line` "
+"(uniform depreciation per period), `Declining` (accelerated depreciation "
+"applied to net book value), or `Declining then Straight` (accelerated "
+"declining method switching to straight line when more favorable)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 6040de69ea8043be9872eaa8d0047d82
+msgid "**Duration / Number of Depreciations**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 725392fbd1e1423aa2e6c2966d836c0e
+msgid ""
+"Total number of depreciation installments scheduled over the asset "
+"lifecycle *(e.g., `60` months for a 5-year asset)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 82a28e0f2bdd4fc68e14cc0de21e9082
+msgid "**Computation Method**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 020ec50936594b22bb5f60cd7edd9863
+msgid "The periodicity of depreciation calculations: `Months` or `Years`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: b8dd04214e4c481f9b40017f3dc39a33
+msgid "**Prorata Temporis**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 6944c98603924910bcf81aaf62b1a92f
+msgid ""
+"When enabled, calculates depreciation for the first fractional month "
+"based on the exact number of days remaining from the acquisition date."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: a346210d14d74007b825dd12ae756433
+msgid "**Fixed Asset Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: a57c310ade1b4c44b9d5ce47353fe373
+msgid ""
+"Balance sheet non-current asset account recording the gross capitalized "
+"purchase cost *(e.g., `0102010 Inventaris`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 9659c2372cbf474da20e3197e833b9ba
+msgid "**Depreciation Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 0d3a8ae15cc940639d828d26639d5014
+msgid ""
+"Balance sheet contra-asset account accumulating total historical "
+"depreciation write-downs *(e.g., `0102090 Cumulatieve afschrijving "
+"inventaris`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 1dc50b1005bf4166b2e79491e9e5fafa
+msgid "**Expense Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: f0652d08457d4451a4b7654143695681
+msgid ""
+"Profit and Loss operating expense account absorbing the periodic "
+"depreciation write-off *(e.g., `4102090 Afschrijvingen inventaris`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: ac2007cedae44c74ac250bff8a74aae1 e393a4e022314881aa1b0ca5ae8ee197
+msgid "**Journal**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 6f2562e866424e2186c174852bd85241
+msgid ""
+"Accounting sub-ledger where monthly depreciation entries are generated "
+"*(e.g., `Depreciation` or `Miscellaneous Operations`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:28
+#: 0c199857008a41e1a3f68e638bd9f2b3
+msgid "2. Depreciation Board Table Columns"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:30
+#: 152ca2159f634e3eb5e02b835fea8e4b
+msgid ""
+"The depreciation board displays the multi-year amortization schedule, "
+"projecting future book values and recording posted write-offs."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: c82e32246f454b799001193549a73158
+msgid "**# / Number**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 3c3f007c41be454d81f24e23288d7732
+msgid ""
+"Sequential installment index *(e.g., `1`, `2`, `3` up to total scheduled "
+"periods)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: b927ac3fd23c4355a5b07a6a7bd0d7ad
+msgid "**Depreciation Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: e1cb316c77c742eda4b1cc54da8dbecd
+msgid ""
+"The calendar accounting date on which the periodic depreciation entry is "
+"scheduled to post."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: d59f7160e5f542bf878fc5f439fa8ad8
+msgid "**Depreciation**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 586ef5fc54bb4f62b88df78cd20881a1
+msgid ""
+"The periodic amortization amount recognized as an expense in that "
+"specific installment."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: de4006fd1f9a4cafbbef6793d9708ef3
+msgid "**Cumulative Depreciation**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 3ddba49e643a4669b16f64126ac7f8d9
+msgid ""
+"The total aggregate depreciation recognized from asset acquisition up to "
+"the current installment."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: a68d886c3b8a4de595fbc77e0c3fe837
+msgid "**Residual Value**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: f6f79bb5417147c4962bd7e27dcf0ee6
+msgid ""
+"The remaining Net Book Value (NBV) of the asset: `Original Value` minus "
+"`Cumulative Depreciation`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 97dbdc1d3ad14e41b18f8832c1e26ade
+msgid "**Linked Entry**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 56774ef9bbc74282a91fac9d2d9206f2
+msgid ""
+"Direct link to the generated accounting voucher *(e.g., "
+"`DEPR/2026/10/0001`)* once the installment is posted."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: c872cbdcf02e467a9f5d9c06c7880fc7
+msgid "**Status**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 594e202f298244be91d8406faaa0e1f1
+msgid ""
+"State of the line: `Draft` (future projected installment) or `Posted` "
+"(committed general ledger transaction)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:44
+#: 9188db8a286f4a41b67059245685f70c
+msgid "3. Asset Disposal and Action Wizard Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:46
+#: 30770109cdc34a56997fbbdf21e2e6b0
+msgid ""
+"Clicking **Modify Depreciation** or **Dispose / Sell** on an active asset"
+" opens the disposal wizard to retire assets or recognize capital gains "
+"and losses."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 98d603a1098d45b4b12ccf5ab5168b4b
+msgid "**Action**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: a306db4e68e2478bbbe8ecad8d7a33ba
+msgid ""
+"Specifies the retirement procedure: `Dispose` (write off residual book "
+"value as scrap loss) or `Sell` (record asset disposal linked to a "
+"customer sales invoice)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 84b2ad56138243fc98f75482ffa48edc c69d1aa9229c4ae1812b5e647237582c
+msgid "**Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 661d873d02ad4b8d9ed820965e06df36
+msgid ""
+"The effective accounting date of the asset retirement or terms "
+"modification."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: bfb6a954506049239917b11606387855
+msgid "**Loss Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 7d29843af3b448a8a25c9e313267b987
+msgid ""
+"P&L account absorbing any remaining unamortized net book value written "
+"off upon disposal *(e.g., `8501010 Boekwinst/-verlies op materiële vaste "
+"activa`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 2f111ff2be6b49d891ff355845a26d33
+msgid "**Customer Invoice**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 0dda5b1c9f1949f9b99c031404243711
+msgid ""
+"Linked sales invoice when the asset is sold to a third party, allowing "
+"automatic clearing of capital proceeds against asset cost."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: d35ede9d77df44c1a12353dff17a28cf
+msgid "**Note**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 47717b9e514f4855b8f40f125cae101d
+msgid ""
+"Audit rationale explaining why the asset was retired, sold, or "
+"restructured before full amortization."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:58
+#: 9af15ec0eb984a88b444afc006d2ed54
+msgid "4. Last Reports Generated Archive Table Columns"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:60
+#: a2e5179ba2df4cb9b36d34214dfc44a8
+msgid ""
+"Historical and saved report instances are audited under **Reporting > MIS"
+" Reporting > Last Reports Generated**:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 3861b6e6bb3641b4a9be7fe1b5b1c63a c3e0733490724691be124f182f635355
+#: ef4730d39a4c4356a70ff08e8f53ae40
+msgid "**Name**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 5fe5e2b548a442c2b72afed42cbc68b5
+msgid ""
+"User-defined descriptive title identifying the specific report generation"
+" instance *(e.g., `P&L October 2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: b55cfd2c58064db68bd8e5a69c17cc08 e8c5552c2b7e4115b744a81072887c80
+msgid "**Template**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 039ec1ddb95e4db5924d01af444e777d
+msgid ""
+"Architectural MIS template defining the financial statement structure "
+"*(e.g., `NL RGS Profit Loss`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: c30a012493d04d2083a3ce4739651150 d236257a16594e048d045e9a4b9d9ec5
+msgid "**Currency**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 1d3bab14bf29468497757303888475ae
+msgid ""
+"Currency denomination used to compute and present monetary amounts "
+"*(defaults to `EUR`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 23c9a602323f47b6b2b4623a3d45ddce 61ec72ad4b534d36ae60e4643d88eb9f
+#: 87aae285258b47a7ab98d2b9863dcbdb c5ab80df5ac04a50adcc255673ff8945
+#: f9b87d9e818a4af6a555b51554f40732
+msgid "**Target Moves**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: b7620697840145fa9fb1f11a93009caa
+msgid ""
+"Transaction eligibility filter recorded at run time: `All Posted Entries`"
+" or `All Entries`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 0682c7e9e0624bc59fe0a8904e457b3e
+msgid "**Pivot Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 5bd1d4e205d34efa937070b79003bf0f
+msgid ""
+"Anchor calendar date utilized for comparative time horizons and reporting"
+" calculations."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:72
+#: fb4d449a5a9247a8aa732c30cd8c0103
+msgid "5. MIS Report Form and Filters Configuration Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:74
+#: 72f95bb50b464a8c93c55095f07bb71f
+msgid ""
+"Configured when clicking **+ New** under **Reporting > MIS Reports** or "
+"**Reporting > MIS Reporting > Last Reports Generated**:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: e1bb5546b114421fa07c7eac6f710696
+msgid ""
+"Identifying title for the financial statement run *(e.g., `P&L October "
+"2026`)*. Mandatory."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 6cba74656891472c8a0b014a0105d536
+msgid ""
+"Underlying reporting template governing KPI calculations and account "
+"hierarchies *(e.g., `NL RGS Profit Loss`, `NL RGS Balance Sheet`)*. "
+"Mandatory."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 9dd742295f9442a09f52b3bf04419a7a
+msgid ""
+"Currency denomination used for statement calculations *(defaults to "
+"company base currency `EUR`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 59a311e9fcb1499185669ecb6ec43d03
+msgid "**Comparison Mode**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 1f749c5bb23f490cb80c2a0bf82beba4
+msgid ""
+"Checkbox activating side-by-side comparative financial columns against "
+"prior periods or operating budgets."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: f218b082542f41069c2e5ae56ed5f4c5
+msgid "**Date Range: From / To**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 7c640d298dca4df698ea59a07e4a079c
+msgid ""
+"Start date and end date establishing the financial calculation window "
+"*(e.g., `10/01/2026` to `10/31/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 0f3eaf7da9d149e9b651e05b80419fb1
+msgid ""
+"Transaction eligibility filter: `All Posted Entries` *(recommended "
+"standard evaluating only validated, legally binding transactions)* or "
+"`All Entries` *(includes unposted draft vouchers for provisional "
+"budgeting)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: e4506ee175694cf68d7c158496b70eb2
+msgid "**Analytic Domain**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 088c2aee022749a4913d4d44a37252d4
+msgid ""
+"Optional domain filter restricting data aggregation to specific analytic "
+"accounts, cost centers, or project dimensions."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: f68fa56446b848a8ab084118b0f285a1
+msgid "**Preview**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 6556d631160b4babb00b875b687b0116
+msgid ""
+"Action button in the top-right toolbar rendering the statement "
+"interactively on screen with collapsible account hierarchies."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: b6f9899a80b343e5ba0b94e19f54a5b1
+msgid "**Print**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 8a5d551546ee4268a086f1f02b59f6a1 c7b52f7429a5444f8aa17850cfaa6a5b
+#: e1f9d55a79b341f4bef7e3a19979a7f0
+msgid "Compiles and downloads an audit-ready official PDF document."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 7d825fd4ced94d1d898d405454637c75
+msgid "**Export**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 561baf20dd824d1593a80a030f37074c
+msgid ""
+"Generates an Excel spreadsheet (`.xlsx`) preserving raw formulas, line "
+"codes, and values."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 881e384eeee04e1fb3ab5680bc763382
+msgid "**+ Add to dashboard**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 2e8d2f9163dc45ac9f91451ed5fc312f
+msgid ""
+"Action button pinning the live report instance as a real-time card on the"
+" main Accounting dashboard."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:92
+#: bedd00b5419c4b8abab0037c6d6f7d73
+msgid "6. MIS Report Layout and Widget Configuration Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:94
+#: ef62de3bd09f43e5bfe43fca79df5218
+msgid ""
+"The **Layout** and **Widget** tabs allow customizing exported document "
+"formats and dashboard behaviors:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 957cb7e163844fcca5ea914babbda734
+msgid "**Landscape PDF**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 4575ed4b47d34e1e9de7b566db82c68d
+msgid ""
+"Formats exported PDF documents into horizontal orientation, ensuring "
+"broad multi-column statements fit without wrapping or truncation."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: bde00a465ac047788f65dd0decc7b36b
+msgid "**Disable account details expansion**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 4669fc4a9985430ba3c1e0c55596acc1
+msgid ""
+"Suppresses hierarchical account breakdown on screen and in exports, "
+"presenting only summary KPI lines without individual general ledger "
+"accounts."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 22fa9bbc9a0e418190a3efc54fd52207
+msgid "**Display Columns Description**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 36575a9cf3624100a04b35ca0a6d6af6
+msgid ""
+"Prints descriptive sub-titles beneath header columns for enhanced reader "
+"clarity."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 6c5d0938015248e89ca76dad5587c985
+msgid "**Show filters box**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: f3e5af5742c34b75840cf89255911fe6
+msgid ""
+"Displays interactive search and filter controls directly above the pinned"
+" report card on the Accounting dashboard *(enabled by default)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 271edb9dd446447090a5c71f1a093ae5
+msgid "**Filter box search view**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 4e925fe626034288a3a585136dc3fe11
+msgid ""
+"Links a specific search view definition to provide custom dimensional "
+"filters on the dashboard card."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: ded681d2ea9840abab103a0cbec7a671
+msgid "**Show settings button**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: b0aa818036314ea4b8b3a40a0cf84c08
+msgid ""
+"Exposes a configuration gear icon on the dashboard widget card for rapid "
+"parameter adjustments."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 3c8b7202c6274d8190a02040db332be7
+msgid "**Show Pivot Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 30c0656ed23e4f92a6b616ea3fa518ab
+msgid ""
+"Displays the base pivot evaluation date control directly on the dashboard"
+" card interface."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:111
+#: 52bc411713f74dda96d520404d59d1e4
+msgid "7. Rendered MIS Report Preview Financial Lines"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:113
+#: 3ea3ab1cfdbc4d3ab72cf500638a580d
+msgid ""
+"The interactive Profit and Loss statement rendered after clicking "
+"**Preview**:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 163be55c592d4e1cafa06864d04c954f
+msgid "**Profit and Loss**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 8c73d88e4d5748199103704964178182
+msgid "Master report category header and evaluation table container."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 93f098bdb93a4a29ad902a7b320a3a7e
+msgid "**Netto-omzet**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: da6e11294c874c63861f7f2e79fa99be
+msgid "Cumulative net turnover from commercial activities *(e.g., `630.20`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: d4d4f0f813684e1f803f54525faf9151
+msgid "**Netto-omzet uit leveringen geproduceerde goederen**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 91e8f7ddc2f541deac3f3c9db6a20853
+msgid ""
+"Gross turnover from product shipments booked to income account `8001010` "
+"*(e.g., `730.20`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 1a41a5d55b094959beb61590b310d6e4
+msgid "**Huuropbrengsten**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: ad0a244766da4b5ea52a21601f723e9f
+msgid ""
+"Property and rental revenue adjustments booked to account `8010100` "
+"*(e.g., `-100.00` from monthly spreading schedules)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 1dac2f59a94f4bdc924eb2565090f9d8
+msgid "**Kostprijs van de Omzet**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: f4b5688134c2465392f96e2697e763e8
+msgid ""
+"Direct cost of sales and raw material procurement expenses booked to "
+"account `7001010` *(e.g., `-620.98`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: f55792f9f2c6480a9a08483f2f56c607
+msgid "**Totaal Bruto-bedrijfsresultaat**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: e696a4e5eeb145a8b87972f8609366f1
+msgid ""
+"Gross operational margin: Total Netto-omzet plus Kostprijs van de Omzet "
+"*(calculated at `9.22`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 6a00602110324553aaaa33486497e3c6
+msgid "**Afschrijvingen op materiële vaste activa**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 065959fe9cf6477bbca45ea91c086033
+msgid ""
+"Periodic capital depreciation expense booked to account `4102090 "
+"Afschrijvingen inventaris` *(e.g., `-40.99`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 7bca4536cb554643877e7a3b2f865c55
+msgid "**Administratieve lasten**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 99ca951cd96f4824bccdb602b118ae13
+msgid ""
+"Overhead banking and office fees booked to account `4210040 Bankkosten` "
+"*(e.g., `-15.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 807752feca3d40b4b10fc80e816057eb
+msgid "**Totaal Overige bedrijfskosten**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 0124931ed01743478d601dac1a0b7626
+msgid ""
+"Aggregate summary of all other operating expenses *(calculated at "
+"`-15.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 5a9ec57731c04fff8b70d7d824903f39
+msgid "**Bedrijfsresultaat**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: eddac5da3fb24fcaaa44a8a83f46ca4d
+msgid ""
+"Net operating profit or loss before financing charges and taxation "
+"*(highlighted orange bar, computed at `-46.77`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 1f275875e6484c7d9c39dfbdf7e2bd08
+msgid "**Resultaat voor belastingen**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: cb9b0a42be6f4690b28685830c4658b7
+msgid "Pre-tax corporate profit or loss *(computed at `-46.77`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 94deb32a294e4370b3a73e3fb357be96
+msgid "**Resultaat na belastingen**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: b3d54feeb7854a2496e349aff2622ed2
+msgid ""
+"Final net period earnings carried to the balance sheet *(highlighted "
+"orange bar, computed at `-46.77`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:132
+#: 92c8da58589140a2a355b90d0cbb224f
+msgid "8. General Ledger and Trial Balance Filter Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:134
+#: 8d7e9c8c01fc4a04b62e19333381db6b
+msgid ""
+"Standard accounting ledger reports in **Reporting > General Ledger** and "
+"**Reporting > Trial Balance** provide analytic filtering across "
+"accounting dimensions."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 74600dbf6f4644198ff08bb151e6e5ea
+msgid "**Date Boundaries**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 35b25c5105b24791845bae06e3053027
+msgid ""
+"Filters transactions by accounting date, including predefined shortcuts "
+"*(This Month, This Quarter, Financial Year)* or custom dates."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 494b369c8f534231a30ca12d66fb5ee8 e77d131f39344945a6d4c8104670fd33
+msgid "**Journals**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: b41ea747d87c41798e0d994a707e2ea7
+msgid ""
+"Multi-select dropdown filtering ledger results to specific sub-ledgers "
+"*(e.g., reviewing only `Bank` and `Cash` movements)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: aedbd5cdbcf54c4abbe3e550f6464ef7
+msgid "**Accounts**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 46c803eca50440cfa35f0c9f5af23646
+msgid ""
+"Multi-select selector restricting outputs to specific general ledger "
+"account codes or account ranges."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 81d4156c68b848118123bd1efe8a1b12
+msgid "**Partners**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 05ab98df7a6042b1ac68e638d82e65eb
+msgid ""
+"Restricts ledger transactions to moves associated with a designated "
+"customer, vendor, or employee."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: fc4b9b06245a4530922d31ba10e5de08
+msgid "**Display Accounts**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: a897d23910e444af860853dce63534ea
+msgid ""
+"Criteria for row visibility: `With movements` (excludes dormant accounts "
+"with zero activity), `All` (displays complete Chart of Accounts "
+"regardless of balance), or `With non-zero balance` (displays only "
+"accounts carrying an active ending balance)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 860080b3127749ffa1b7a6b7c6d72aa3
+msgid "**Sort By**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: fd2918e1700246fd9bb179c8f854b8ac
+msgid "Ordering parameter for ledger line items: `Date` or `Journal & Partner`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:147
+#: c041edd0b2ce4a6a9cfb2926ac98b9ad
+msgid "9. Aged Partner Balance Filter Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:149
+#: 558a5712a0704cc2b7ac75a77fe04aa5
+msgid ""
+"The Aged Partner Balance report in **Reporting > Partner Reports > Aged "
+"Receivable / Aged Payable** segments open debts into aging time horizons."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: e145a467be604948b3ec209608a939ad
+msgid "**As of Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 9e2d72790c134553b9199dfbbe887178
+msgid ""
+"The evaluation date against which document due dates or invoice dates are"
+" compared to compute days overdue."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 8899d72121c049e08d000f774df1e37e
+msgid "**Partner Type**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: e339b24b30b6479a9b2036347c3bd026
+msgid ""
+"Toggles analysis between `Customer` (Aged Receivables) and `Supplier / "
+"Vendor` (Aged Payables)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 617dddf82f7641c6ac60a3abca084128
+msgid "**Period Length (Days)**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 67b1d97530e149e1acaf238341b125dc
+msgid ""
+"The numerical duration in days of each aging interval *(defaults to `30` "
+"days, producing intervals `1-30`, `31-60`, `61-90`, `91-120`, and `120+` "
+"days)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: f8216cce9f8f4f4ca24f38dd66f78ea4
+msgid ""
+"Filters open balances based on transaction status: `All Posted Entries` "
+"or `All Entries`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: a2cf13dd36c64e34b8bdc67185c4f4fa
+msgid "**Trust Rank / Partner Tags**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: aae6b52b1a7745a384b9de68240b9372
+msgid ""
+"Optional filters narrowing aging results to specific partner commercial "
+"classifications."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:161
+#: e5335c59e0dc4981b4790ec35037d2cf
+msgid "10. Invoices Analysis Reporting Controls and Measures"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:163
+#: d50a120b9a2f4cd09455498b351eca6a
+msgid ""
+"The Invoice Analysis reporting engine under **Reporting > Management > "
+"Invoice Analysis** provides multidimensional charting and OLAP data "
+"cubes."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 2a10cd8b8a2c43d79b35b4e5a61d31af
+msgid "**Measures**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 1e2fad6c27914a25870a6647e51d33d4
+msgid ""
+"Dropdown selector choosing the quantitative financial metric evaluated "
+"across dimensions."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 3d9a9bc289f6443698de0b759953e387
+msgid "**Untaxed Amount**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: a93d8d9dc2b04c808232a4363aa7ba82
+msgid ""
+"Net commercial invoice turnover excluding value-added tax *(e.g., `€ "
+"725.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: ffd3d2afb2524b4f959803039aff3d66
+msgid "**Total**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: e3555c42119e4b009b87b57f0f7e9f6d
+msgid "Gross customer invoice amount inclusive of statutory VAT."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 30c42a48b1514716999e67b4c0ebd02d
+msgid "**Margin**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: c023ecd42b4248aca0eeb53b1f36df2a
+msgid ""
+"Gross profit contribution calculated as `Untaxed Amount - Cost of Goods "
+"Sold`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 47d1156411be468081ffabd98c6bbeb0
+msgid "**Quantity**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 306a763e8a994e159c2934b2253abd6f
+msgid "Total physical or service item volume invoiced."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: fb1ffaf76bf14e11ac74f80bd6fcaf90
+msgid "**Average Price**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 3cb7c8971ab84ef6b0268f032041c7f0
+msgid "Computed arithmetic mean unit price across sales lines."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: c471d5cfab81417c8c4a2a6ae74f8d37
+msgid "**Bar Chart**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 547d23ed65cb45428cd7d77c6983d9fa
+msgid ""
+"Renders discrete comparative columns grouped by selected time bucket or "
+"partner."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 780e113188ff4c229ea8198ac76b44ca
+msgid "**Line Chart**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 2dd7beb62f924931b9cd1fad4ca78f68
+msgid ""
+"Renders continuous line plots to identify seasonal trends and "
+"trajectories."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 27220ebaf4cd4c44a8af7953c8da5462
+msgid "**Pie Chart**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 6d863b088b044f1c94bf2290445b3379
+msgid ""
+"Renders proportional circular shares of total revenue across commercial "
+"categories."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 0416589714264796bf2904b7671e9a08
+msgid "**Stacked**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 1f86f491aaea44ba9ea9f77b1e9e46d6
+msgid ""
+"Merges multi-category values inside a single bar to compare category "
+"composition."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 3afe125ccebc4aafb579680d2206abe5
+msgid "**Cumulative**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: a8a81a5e16344d57b0ca5addde0980a8
+msgid "Accumulates successive periods into a running total trajectory."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 8be5a6a64ed740d2b54bcd2ead13452f
+msgid "**Pivot View**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: c3191740b9dd485b8b051782af1bb022
+msgid "Table icon switching to the multidimensional cross-tabulation matrix."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 3e4f11edccf147a0b80b41fa0272de5c
+msgid "**Graph View**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 120e7080fc054fb780c2d2465067fbb2
+msgid "Chart icon displaying interactive visual diagrams and trend plots."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:183
+#: 2bf8b13b21aa455999a3a838522288e2
+msgid "11. Invoices Analysis Pivot Matrix Controls"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:185
+#: a9acafd61e214898bf0bcc33634e3e58
+msgid "The pivot view provides interactive multidimensional data aggregation:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 97abcf2135874b79acf8be944cc82306
+msgid "**Flip axis**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 0b829aed65cf4a928cf406a8ac4a442f
+msgid ""
+"Action button swapping horizontal columns and vertical rows to reorient "
+"the cross-tabulation matrix."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: aacd58b5bb354854beca50ec94d65546
+msgid "**Expand all**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: a2be1c52eab64e7f82a78598ddb94a6d
+msgid ""
+"Action button expanding all nested dimensional levels across all active "
+"rows."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: def7409eef764187a7bdc090eb3400bf
+msgid "**Download xlsx**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: d12ca2de2d5841a5a61ae054c2a953e7
+msgid ""
+"Action button generating and exporting the rendered pivot grid directly "
+"to Microsoft Excel."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: f05545705fb84513ae36b5e2cc2e27b7
+msgid "**Insert in spreadsheet**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 519dccf9428e48fe96469e42e5ffbb0c
+msgid ""
+"Action button saving the current dynamic analytical query into an "
+"editable spreadsheet."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:196
+#: 09c358619e21438896bf5410c9624555
+msgid "12. Product Margins Selection Parameters"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:198
+#: 82699cb37b2747bdbb3763647549fc01
+msgid ""
+"Launched under **Reporting > Management > Product Margins** to configure "
+"date windows and document statuses:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 7f42163613ab405186de42f8c307c979
+msgid "**From**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: c2e4f760447d4a91a56a168695ce16f3
+msgid ""
+"Earliest transaction date evaluated for product sales revenue and costs "
+"*(e.g., `01/01/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 317cc6243a5445358a523e58b46de9fe
+msgid "**To**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: b19d05202d5c47b99c10e17ec32efc73
+msgid ""
+"Latest transaction date evaluated for product sales revenue and costs "
+"*(e.g., `12/31/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 711021616a1c4be7866d55b409dbce3b
+msgid "**Invoice State**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 2d252d17e8424231a2a04bda8d865ae6
+msgid ""
+"Filter criteria determining invoice maturity: `Paid`, `Open and Paid` "
+"*(recommended standard)*, or `Draft, Open and Paid`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: e3e7e6fe0a56402e90c454bf0025eb6d
+msgid "**Open Margins**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: e1d44984286843a1a4396f5b955bbbfc
+msgid ""
+"Primary action button computing turnover, cost of sales, and gross "
+"margins across all products."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 4f223e0230e249ccb4eefb4070218ffe c2b584448bf4453e9152efb20679129b
+#: ec398a51bb3e4f8a83f243c00360d208 f01bbb32f93a45eb9bac35e32c0e31ce
+#: f5197f3204c248348496393fea9149fa
+msgid "**Cancel**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 265daa5c572e4b2c974dbe2ef42a1fd3
+msgid "Closes the parameters dialog without generating the margins report."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:210
+#: ec738248400a46f5970dac8147246849
+msgid "13. Product Margins Report Table Columns"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:212
+#: e8eb31d0f2c649e0b9d19e07404c7b58
+msgid ""
+"The calculated profitability matrix displayed after clicking **Open "
+"Margins**:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: d2cdfd74e8fc48bb8be58b2a48104fde
+msgid ""
+"Product commercial description or title *(e.g., `Cloud Hosting Standard`,"
+" `Fair Phone 5`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 45d36d10134d4985bbf91cdbb4f42f55
+msgid "**Internal Reference**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: b3a2bb3533294e24bd3b5b03e164fffc
+msgid ""
+"Product SKU or internal part identifier code *(e.g., `COMM`, "
+"`Delivery_007`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 1154edea7d6e4417851ffa44c02a923d
+msgid "**Avg. Sale Unit Price**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 1185804ab0924d3cbbdd7e0242733eef
+msgid ""
+"Computed mean commercial selling price per unit billed to customers "
+"*(e.g., `€ 99.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 76734d0d8348407c9a163c09249c9375
+msgid "**# Invoiced in Sale**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 0ffad9c92978402abbae067eef6cf944
+msgid ""
+"Total unit volume of product billed to customers within the evaluation "
+"window *(e.g., `1.00`, `2.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: d4269e9324e14ea3a907020fef762cb2
+msgid "**Turnover**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 5083fef912c2416985e283eab92e1294
+msgid ""
+"Cumulative net sales revenue recognized on customer invoices *(e.g., `€ "
+"418.00`, `€ 716.00 total`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: f9f78a91272c47b1a0d6fd2d5c389afa
+msgid "**Sales Gap**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: c1e092830c2144099f2a773c3e5030eb
+msgid ""
+"Difference between base catalog price and negotiated invoiced selling "
+"price *(e.g., `-€ 20.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 8bd41c624e344dfab327b7c3bfda4d65
+msgid "**Total Cost**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 9415efbd5c6b46d784448afcdcaa9916
+msgid ""
+"Total procurement or production cost attributed to sold units *(e.g., `€ "
+"99.00`, `€ 1,360.98 total`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 968491cbe9c64ebe9aa6bcb26397dd3d
+msgid "**# Purchased**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 33d0b1aa74b04948abee5c7786f0a06a
+msgid ""
+"Quantity of physical units acquired from suppliers on vendor bills within"
+" the window."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 9ac852c1bfb945fca218bc3f92fffbdf
+msgid "**Total Margin**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: e0187838c88640e58a1587cb5b6dc9f5
+msgid ""
+"Absolute profit contribution calculated as `Turnover - Total Cost` "
+"*(e.g., `€ 99.00`, `€ 418.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 0c3d900c8494491bb4ffd2de5364fe1d
+msgid "**Expected Margin**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: eaa03ee5b152455aa260b6027d25dc6c
+msgid ""
+"Projected gross margin calculated from standard list price vs standard "
+"product cost *(e.g., `€ 398.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 6bb2297416ca47039b40b3b32ba3260d
+msgid "**Total Margin Rate(%)**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 2464d6ffcc7f41ccb4ce09a299405fd6
+msgid ""
+"Visual progress bar and percentage of gross profit realized: `(Total "
+"Margin / Turnover) * 100`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 08c4f3f8c87f47f0bb99c69d04962043
+msgid "**Expected Margin (%)**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 101f242c3a98478aaf0da646559df317
+msgid ""
+"Target list-price profit margin percentage calculated from master data "
+"pricing."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:231
+#: ea3b184580d2412480e7dbe096404ff2
+msgid "14. Analytic Reporting Ledger Columns"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:233
+#: cc281b9ad0fa43c29115bd8d05003258
+msgid ""
+"Accessed under **Reporting > Management > Analytic Report** to audit "
+"employee timesheets, project cost tracking, and billable operational "
+"labor:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 2902c9f3649f4e4991b773f70a3d35a1
+msgid "**Start Time**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 95390cb7d17d44fd986c473c04cbb0a8
+msgid ""
+"Calendar date and timestamp recording when the work unit or operational "
+"task commenced *(e.g., `10/28/2026 07:41:51`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: ef6ca318f4444d2e93c7aa37b320df15
+msgid "**Employee**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 961ff23f22a04148898b362322daefe9
+msgid ""
+"Personnel or internal resource who executed the recorded task *(e.g., "
+"`George Watson`, `Siddharth Sathyan`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: b2bc051f46464829b66ce73d2d9ef62c
+msgid "**Project**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 9abfe1030e6b40d0b15efaf523d41962
+msgid ""
+"Analytical project dimension or internal operational department receiving"
+" the labor cost allocation *(e.g., `Development`, `Internal`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: fa3aa5d683bf4dd8b31598ffd1684823
+msgid "**Task**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 83eb4d1a1a274cb0a46fd105f023d041
+msgid ""
+"Granular work package or operational assignment *(e.g., `Server setup`, "
+"`Frontend development`, `Time Off`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: a0ce491d1b4b4fed88a9b7d8caee54b9
+msgid "**Description**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 05e4e0981ddd46da8db55874c675d540
+msgid ""
+"Contextual memorandum describing specific activities executed during the "
+"session."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 6d3c7a8bedf944e5ad93a500f3029a62
+msgid "**Sales Order Item**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: e392524288b740eb88db5ead939eac8a
+msgid ""
+"Commercial sales order line linked to the timesheet for billing and "
+"recharging labor to clients."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: b693862b33724d139b1dad2013a87344
+msgid "**Time Spent**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 058357cda1494c039d50798de6d7ef0b
+msgid ""
+"Duration allocated to the task, formatted in hours and minutes *(e.g., "
+"`03:00`, `04:00`, `08:00`)*, with inline timer play controls on active "
+"sessions."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: bcad5f398aec450299fb25c4e583e64b
+msgid "**Time Spent Total**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 0d471866530e4fb2921d9b795deef2de
+msgid ""
+"Cumulative aggregate duration calculated in the table footer across all "
+"filtered timesheets *(e.g., `521:30` hours)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 7bde9407af704365becae1001ee7d9bb
+msgid "**From last fiscal year**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 5c0ab394b43f4e069c013765c33265fc
+msgid ""
+"Default search filter tag restricting timesheet visibility to ongoing and"
+" preceding fiscal periods."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:249
+#: e0ef124cfb7948a8aa92380391216d73
+msgid "15. Financial Assets Report Selection Parameters"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:251
+#: ae1e5706b7ab442bb066b89cc344ec9d
+msgid ""
+"Launched under **Reporting > Financial Assets report** to configure the "
+"statutory fixed asset register and accumulated depreciation parameters:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: e0fa353a247d4b2a8bad412ed9a071e6
+msgid "**Asset Group**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 9b79df6041b44f578cb1cb3e7cf17aeb
+msgid ""
+"Category classification filter restricting the report to a specific asset"
+" category *(e.g., `01 Immateriële vaste activa`, `Inventaris`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: cb75cffc91854e7399b65fbb65a41c8d
+msgid "**Start Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 9e057c340dcf44dfa9694e414796eb1e
+msgid ""
+"Earliest accounting date evaluated for asset acquisitions and "
+"depreciation accruals *(e.g., `10/01/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 8bb208a52d2b49829e0dda54e0b65cfa
+msgid "**End Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 83f4fecb040c46dc95b7ea2430f6ad79
+msgid ""
+"Cutoff accounting date evaluated for asset book values and cumulative "
+"depreciation *(e.g., `10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: f7d49107af4944efaa9564e254f33e7d
+msgid "**Include draft assets**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 5f1308b4723f47248b624434525f438f
+msgid ""
+"Checkbox toggle enabling unconfirmed draft asset schedules to be included"
+" in projected asset valuations."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: ce68137c7dbe428a86333de556660b4e
+msgid "**Generate Report**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: b97a2a67a36b43ba927cc4eec2ba1fdf
+msgid ""
+"Primary action button compiling and rendering the statutory asset "
+"register report."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 6ef9f533b83146d6b88e5c052801afce
+msgid "Discards parameter selection and closes the report dialog."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:264
+#: f807e562f27347ccba2abb6f6b2aff22
+msgid "16. OCA General Ledger Report Setup Wizard Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:266
+#: 0615d13bcdab46ea99eec7022b8888d2
+msgid ""
+"Configured under **Reporting > General Ledger** (or **Reporting > OCA "
+"accounting reports > General Ledger**) to define the accounting "
+"extraction scope and audit filters:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 4bf71aefc503431db205f6daccf88d75 5ba334becd4f4e308ed6300f92da1952
+msgid "**Date range**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 7d3724fd8392430a97d3dfc9b889ddac
+msgid ""
+"Dropdown menu providing predefined fiscal intervals *(e.g., Financial "
+"Year, Current Quarter)* that auto-populate date boundaries."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 38e9628d11ef47b1a9abf4c3c943122c e2b810af34634b8da5846f175385400c
+msgid "**Date From**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 85a696eb659a4431a62fb8ea4be5b26e
+msgid "Beginning calendar date of the reporting window *(e.g., `01/01/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: d359c0097b7e4ce3875f7db7429b5598
+msgid "**Date To**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: d0387738f88d470d828bf89a97b1fc88
+msgid "Ending calendar date of the reporting window *(e.g., `10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: b2d7d72f932c4c04bdfe59ec3db1b7b9 e4e5ef68b86b479fb40fa78fe327f194
+msgid "**Grouped By**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: b0bbcf2457c74f259deb9dff5a1070c3
+msgid ""
+"Primary grouping hierarchy, organizing transactions by `Partners` or "
+"standard general ledger account code order."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: ae950777e9434659858265483057f42c
+msgid "**Activate centralization**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 8f6941f74635494c8fa059bf96ec7d5d
+msgid ""
+"When enabled, aggregates high-volume transactions into centralized "
+"monthly journal summary lines."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 4ccb8247c54b4799854e37a55c42fdc8 a1df154e26714262827127f1b2ceb611
+msgid "**Hide account ending balance at 0**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: fa289b093371434d9993b76aa4512c73
+msgid ""
+"Checkbox omitting accounts whose cumulative debits equal credits to focus"
+" exclusively on active balances."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: fba4b959eeb24455bfb051d7afbed4ab
+msgid ""
+"Radio selection restricting transaction status: `All Posted Entries` "
+"*(recommended for audited reporting)* or `All Entries`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 5180e332297c4839afc334236e4cd4eb 86971a6d2fa34d769fe46338482c4ed7
+msgid "**Show foreign currency**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 5d66e71c9c83459c90b448ec2c242705
+msgid ""
+"Checkbox displaying original foreign currency denominations alongside "
+"base currency figures."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: bddf7ac89d5f4d04a58342f3e2c213a9
+msgid "**Show Analytic Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 170e79dcd9954d9393c461ae63648bcb
+msgid ""
+"Checkbox rendering analytic distribution tags and cost-center allocations"
+" for each transaction line."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 6541223a3a2c4621a456f33f1eff78d0
+msgid "**Filter accounts Tab**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 9da22851e1144240a33475f76b7f9421
+msgid ""
+"Provides targeted sub-ledger filters including `Receivable Accounts "
+"Only`, `Payable Accounts Only`, or custom `From Code` / `To` account "
+"ranges."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 260e8ef20b36498295d4cb010049ff0d
+msgid "**Filter partners Tab**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: dcc0327d70b0403cb0c0a00afc46036c
+msgid ""
+"Allows isolating transactions to designated customer, vendor, or employee"
+" partners."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 161b7d3b797446019d5b04a6534c0e87
+msgid "**Filter analytic accounts Tab**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 25d6a8e4059c47169b6d1ea6dcbde2f4
+msgid "Restricts ledger outputs to selected project or operational cost centers."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: b32ebcd615ef4ba9a1c8855aa7906bcb
+msgid "**Additional Filtering Tab**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: afcddb5970984bb3a78c675b93fe6c8f
+msgid "Provides advanced journal exclusions and posting source criteria."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: da38b0ea240d4e3ebf544f6a7a755f84
+msgid "**Format Tab**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 1fc34ee838c14d7f809f044c96dd2f2f
+msgid ""
+"Controls presentation layout options, indentation levels, and page break "
+"behavior."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 11657627763f4e71be11ba2c1159d215 4807f8d2caa04e82985fd6b17e7d1c9c
+#: b5379216a1164c07902076cd0aca113e
+msgid "**View**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: d3336c2949774be886e91e77580255d0
+msgid ""
+"Primary action button rendering the interactive on-screen General Ledger "
+"statement."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 27e19fac42f0456d84506e4d8935d2b5 45995281b3734214b478b1035394c09d
+#: 72b36912292c4076aa1ffacbf2c7739b
+msgid "**Export PDF**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 65752eaf668540aab26a1d2f4784e699 7a232dbc63c14ae8b2263f0dd7b74ace
+#: b57aa2b105fb469b9b12a2fe0f5b783f
+msgid "**Export XLSX**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 19c4ecf9ec0547ed8308f512b5dd08de
+msgid ""
+"Generates an Excel spreadsheet containing detailed ledger move lines and "
+"balances."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 0bd8396f3fac4958afb9a215e5a1a901 7c3ceeb053374d7ea47baa7ca838ede1
+#: 8526730eb1be4a54bd0b35d425a13c63
+msgid "Closes the setup wizard dialog without executing the report."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:291
+#: ab52b5bb90634dc49ac527535c58cee9
+msgid "17. OCA Journal Ledger Setup Wizard Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:293
+#: 57e3295e9f8a4ae2b505a29767571819
+msgid ""
+"Configured under **Reporting > OCA accounting reports > Journal Ledger** "
+"(or **Reporting > Journal Ledger**) to audit individual accounting "
+"journals:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 0653d41a181646279c2d8b6adc62ee39
+msgid ""
+"Dropdown menu providing predefined fiscal intervals *(e.g., Financial "
+"Year, This Month)* that auto-populate Start date and End date."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 798b32c5fe5a4121a6394fd1da0d3983
+msgid "**Start date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 8a1fc6600f1143b989571e90ab148134
+msgid ""
+"Earliest calendar date of the journal audit interval *(e.g., "
+"`01/01/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 4669d3952add4047beb9e2cf4c2ca97e
+msgid "**End date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: ff853c5ea328449391ef30245d443989
+msgid ""
+"Closing calendar date of the journal audit interval *(e.g., "
+"`10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 54b8602cf8234b63ae6ba08660e1ed35
+msgid "**Move Target**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 82c27c6dbda8489aa812a6271405a4dc
+msgid ""
+"Radio selection restricting transaction status: `Posted` *(default for "
+"audited legal reporting)*, `All`, or `Not Posted` *(provisional drafts)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: bd060b5bc6c94e91ba97620f044c25ed
+msgid "**Sort entries by**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 72f886b237ca42c4854ff7beff166c5b
+msgid ""
+"Sequencing rule for journal vouchers: `Entry number` *(chronological "
+"sequential voucher numbering)* or transaction date."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: d580c2930cf9426691e680ae23f54fd3
+msgid "**Group entries by**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 933a935fc5a64620bc27a19e87d46f29
+msgid ""
+"Primary organization dimension: `Journal` *(groups items by sub-ledger "
+"book)* or accounting period."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: a9caf741a01f433fb6117bd49aff355d
+msgid "**Foreign Currency**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 3d6d87ca55ea4a359343dcc0bc9a6f4d
+msgid ""
+"Checkbox displaying original foreign currency denominations alongside "
+"local currency debits and credits."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 044496b07e894d7f9ac0dd85b6bf0f95
+msgid "**With Account Name**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 94e1a3e0dd37497790fbbc1bd3fc442e
+msgid ""
+"Checkbox printing the full descriptive account title alongside the "
+"general ledger account code."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: c5dfc16066c14eea82aab171c5478b09
+msgid "**Show Auto Sequence**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: b637867b499f489a8050124656be7008
+msgid ""
+"Checkbox revealing system-assigned internal automated sequence "
+"identifiers."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 6acc59f929fa4499b89dcffea854d7da 855042e5cdb44862ac04b97bc4fcd3dc
+msgid "**Label Text Limit**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: a90bb240b80f439483542af2a9c38fef d412d4a313b64d4fb08de09478a7529e
+msgid ""
+"Maximum character threshold before memo text is truncated in report "
+"columns *(defaults to `40`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: b19670105d9a4e40b4e0a6b58c453ec0
+msgid ""
+"Multi-select selector restricting outputs to specific accounting journals"
+" *(e.g., `Customer Invoices`, `Vendor Bills`, `Bank`)* or blank for all "
+"journals."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 0283dc15246842b8840447deb1d850dc
+msgid ""
+"Primary action button generating and rendering the on-screen Journal "
+"Ledger report."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 97f6f44c60b442ca98ad5aba24bc7e0f
+msgid "Compiles and downloads an audit-ready official PDF journal book."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: f57f2267aebb462bb26f1511750b8aa8
+msgid ""
+"Generates an Excel spreadsheet containing detailed journal move lines and"
+" period totals."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:315
+#: 704e96cc41094c9993e77b5c904dae81
+msgid "18. OCA Open Items Setup Wizard Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:317
+#: c57dedf509a44aa0adeba6ad0ccaebb3
+msgid ""
+"Configured under **Reporting > OCA accounting reports > Open Items** to "
+"extract unreconciled entries across accounts receivable and accounts "
+"payable:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: f84a0f2fdec6470ba5dfe8d60b61a676
+msgid "**Date At**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: eb0c035a6e6d46e2bd0bf683af34557c
+msgid ""
+"Evaluation cutoff calendar date *(e.g., `11/01/2026`)*. The report "
+"evaluates all moves remaining unreconciled as of this date."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 7f27a3dadeda4eb1a2422125455c335b
+msgid ""
+"Optional earliest calendar date. When left blank, all historical open "
+"entries from company inception are included."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 16c11b461154442d9f3ee3a8101b9642
+msgid ""
+"Radio selection restricting transaction status: `All Posted Entries` "
+"*(standard for official audit reporting)* or `All Entries`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 683624b307c2448a9dc046fc3078c770
+msgid "**Show Partner Details**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: b2afcf81958f4e68b42502b73a9b3dd9
+msgid ""
+"Checkbox revealing debtor or creditor company name and contact details on"
+" each open line."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 3612286050f149d7a69b3fe8fa43efbb
+msgid ""
+"Primary grouping dimension, organizing open items by `Partners` or "
+"standard account code order."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: d8b6f5ae9221478e99a2804081216e62
+msgid ""
+"Checkbox suppressing accounts whose cumulative balance is zero to focus "
+"on active debt exposure."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 349a383f6fc64e609720e7151d752393
+msgid ""
+"Checkbox displaying original transaction amounts in foreign currencies "
+"alongside base EUR values."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 74e09218601b4e99ab413abb2e55e03b
+msgid "**Filter partners**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: c9ce9e92a1c7469ebcb114d045bd2a12
+msgid ""
+"Selector restricting results to a designated customer, vendor, or "
+"employee partner."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: e23aa9b0b8974a1e8985b3b6ba9d0e5a
+msgid "**Receivable Accounts Only**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 23d2079461eb4bf0864edb1431ba20a8
+msgid ""
+"Checkbox filtering ledger outputs exclusively to debtor receivable "
+"accounts *(e.g., `1101010`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 8fabb3aa4ce64b6995056e9ef514da5b
+msgid "**Payable Accounts Only**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 595ac10fce2249abb81573f5d1a8177c
+msgid ""
+"Checkbox filtering ledger outputs exclusively to creditor payable "
+"accounts *(e.g., `1203010`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 708c28ac821842df876762f03064614c
+msgid "**From Code / To**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 6ded7be041dc4fb5a5f011f0eb35f579
+msgid ""
+"Account range boundary selectors filtering by specific Chart of Accounts "
+"code brackets."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 677cec0049094b5bb782e88a20f50d3f
+msgid ""
+"Primary action button generating and displaying the interactive on-screen"
+" Open Items statement."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: ca984ea86ebd4ec8992c98858fb59b50
+msgid ""
+"Generates an Excel spreadsheet containing itemized open moves and aging "
+"brackets."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:340
+#: a28525b9aeca4b5ba38f73b2a234ac18
+msgid "19. OCA Open Items Report Table Columns"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:342
+#: 9a3fd8ed9c22484b954b7e6a037af78c
+msgid "Displayed after clicking **View** in the Open Items wizard:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 4ef4c142886d484a8d30b2b044e48d6e
+msgid ""
+"Accounting execution date of the underlying transaction move line *(e.g.,"
+" `30/10/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 2b3e09a74cbb497b9c2ece59d082f2cf
+msgid "**Entry**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: b720f56a049e4851bacb9016042c94cb
+msgid ""
+"Legal sequence voucher number of the originating document *(e.g., "
+"`INV/2026/00007` or `RINV/2026/00003`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: d27b789029f7492eaf0bab14396124ab
+msgid "Journal identifier code of the posting sub-ledger *(e.g., `INV`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: f36e7710be104f49bf81910c2663de3f
+msgid "**Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: c7854f1a19584e9abff2a0a57c225444
+msgid ""
+"General ledger account code *(e.g., `1101010 Handelsdebiteuren "
+"nominaal`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 77eddd4d0d504bf29eaa5a18ae6ce752
+msgid "**Partner**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: eae0c85c69984f6fa762a5eda92918a0
+msgid ""
+"Debtor customer or creditor vendor bound to the open balance *(e.g., "
+"`Acme Technologies`, `John Doe`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: e23f60bc349949398cf0de66c9eeec57
+msgid "**Ref - Label**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 5d61acb20b444a9890dc3ceb8b105717
+msgid "Operational memo, payment reference, or document reference label."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 01151bd4cda645ed99fc9bc64c4bb486
+msgid "**Due date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 3f5cfa896b90428ba856636625af3dd1
+msgid ""
+"Maturity calendar date when the invoice or bill is legally due *(e.g., "
+"`14/12/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 0bd2d40ad0d64b2a8a24b9a2b3549d32
+msgid "**Original**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 0bda5bc88f084bcaa541985368be7ac2
+msgid ""
+"Initial gross transaction amount booked to the balance sheet account "
+"*(e.g., `€ 99.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 637e2eacc94c48a99d9576f0e0bdb84d
+msgid "**Residual**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 8e45ebd33ca14be0beb86ca22f057036
+msgid ""
+"Remaining unpaid or unreconciled amount awaiting settlement *(e.g., `€ "
+"99.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 0c5ad9e22a4841df9a8928a76f91887c
+msgid "**Cur.**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 978c7a78dbc44cf7bb33323e78fe6884
+msgid "Currency denomination code *(e.g., `EUR`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: dbf6dcd4207244c289c2af12abacf2ff
+msgid "**Cur. Original**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 1aa4a6852cce42da9ff03aabe3786f91
+msgid "Initial gross transaction value in the original currency denomination."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: eb49753d4f074624a265bc3a74946fb4
+msgid "**Cur. Residual**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: ba759c52e51d4ac6aedce0b60c0b3ae8
+msgid "Remaining unsettled balance in the original currency denomination."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 053d883af3a24465ad0a6b005ade0891
+msgid "**Partner ending balance**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 28b2a6c56efa4b219543157d168c1ac9
+msgid ""
+"Subtotal line summarizing net outstanding debt or credit for each "
+"counterparty *(e.g., `-€ 110.00` for Acme Technologies, `€ 280.57` for "
+"John Doe)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 02b62d48456c4dea9af5bb092080fde3
+msgid "**Ending balance**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md
+#: 7f3325bad41f45e3a7e352843a88725f
+msgid ""
+"Grand total line summarizing the net position across all open items for "
+"the control account *(e.g., `€ 170.57`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:362
+#: 58244ea15c664cec9bdf1228825b6e1e
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:364
+#: 0919dcd732c84f2681c1f4ed505793a3
+msgid ""
+"[Manage Fixed Assets and Depreciation](../task-guides/06-manage-fixed-"
+"assets-and-depreciation.md)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:365
+#: 46a0757edce04959acbe549f7cc772d1
+msgid ""
+"[Generate Financial Reports and Trial Balance](../task-guides/07"
+"-generate-financial-reports-and-trial-balance.md)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:366
+#: 97b5dddfa04b476baf2a82cbf589ab69
+msgid ""
+"[Payment, Bank, and Journal Entry Field Definitions](./04-payment-bank-"
+"and-journal-entry-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:367
+#: 6a6d869636964559b22cf02e3ec0bf82
+msgid ""
+"[Understanding Double-Entry Bookkeeping and Journals](../core-concepts/01"
+"-understanding-double-entry-bookkeeping-and-journals.md)"
+msgstr ""
+

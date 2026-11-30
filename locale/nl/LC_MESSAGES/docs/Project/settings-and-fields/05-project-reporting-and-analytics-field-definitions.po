@@ -1,0 +1,573 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:1
+#: 77736b4a69d44bdab70bfcb6aaedd517
+msgid "Project Reporting and Analytics Field Definitions"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:3
+#: 1c8bc2b77fcd460ea74a0b08567b41f9
+msgid ""
+"This document provides a comprehensive data dictionary for all analytical"
+" measures, graph visualizers, pivot matrix controls, timeline scales, and"
+" cross-project list columns within the **Reporting** and **Tasks** "
+"registers of CURQ Project."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:7
+#: 7807df2a0fb743e8b2e02999a529f8df
+msgid "1. All Tasks List Register Data Dictionary"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:9
+#: 361ed2c4c5c64dc4b12529b17b84fd18
+msgid ""
+"The global list view at **Project > Tasks** aggregates task records "
+"across all organizational workspaces:"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:11
+#: 90f6f28f87d44ab49006e3b9e3f0cfe4
+msgid "List Columns and Indicators"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 0a57a84d74394a4095d3a8ba6b60bdc2
+msgid "Column / Field"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 23002a410dc84ef49bee0709c1bdfd6f 97a659009e634d6c8c645836090ede7e
+#: ee74bb90ad5846b9932b9b9cd21b320b ff6283591dae4c3092606717cba56528
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 4005c75fea88442f82aa6cbf776de8ac
+msgid "**Title**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: dd93580e680b4b2b989c742547bf384e
+msgid ""
+"Operational name of the deliverable with direct link to the comprehensive"
+" task form."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: b17368768e354ee9918568f5dc4b4fa3
+msgid "**Project**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 2b0a1c2aa332437691b71fb3fd38ff1d
+msgid ""
+"Reference link to the parent project workspace *(e.g., `Development`, "
+"`Internal`, `Website Redesign`, or `Private`)*."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 42f8b1eab347482bafe3785a02e9639a
+msgid "**Sprint**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: e72c0eab21494e6e905ef694aea32b0b
+msgid "Designated agile iteration associated with the deliverable."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 0e586ecfb6dc46da9baa435306ae338c
+msgid "**Assignees**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 0bf324a1910840c2a19278eac23ce9d3
+msgid "Primary specialists and technical leads responsible for delivery."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: e0e074cf4e3a43e0800076a5b80a3f1f
+msgid "**Time Spent**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 41179c2834b843e5baa4cd94be52d58f
+msgid ""
+"Cumulative duration of logged timesheet hours for each individual task "
+"row and portfolio total *(e.g., `521:34`)*."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 32895637faf44719ba877468d52009e8
+msgid "**Progress**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: a82dfb60a45b4900ada2b18f1b31dd9c
+msgid ""
+"Real-time percentage indicator measuring completed sub-tasks and "
+"milestones."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: b288d85aff6d491e9fa808ac376f3994
+msgid "**Next Activity**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 34815d5024ab4c03a9b363679cea8a5c
+msgid "Scheduled follow-up meeting, call, or deadline icon with hover details."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 15648f531f0740349b5ae4d9d14e05ca
+msgid "**Tags**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 8f2026a155634dc4a61f7ec42fa54d45
+msgid ""
+"Operational and categorical labels *(e.g., `Internal`)* applied for "
+"cross-cutting filtering."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 62af0659f60143a5beb7cb4a5d03539f
+msgid "**Stage**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: eb0cd87b76f4493e8455142d63f00020
+msgid "Current workflow status chevron *(e.g., `To Do`)*."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:25
+#: 7b1df229b13341c8878d6183799b1511
+msgid "Row Selection and Action Buttons"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 37b01ee13f25410fa8bdb7cc3082d47a 4bf5907efdac443ea82f72d732cd90ac
+#: 6e22d70f06a545c4b102e3a21479a226
+msgid "Button / Control"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 0b2dd3e25a464e65aa28575b83238bef 2276d4b263174d6992282fedc737bb93
+#: b47fa512ebe2422c8d54ebd9083f7954 b55dc9085eda44ab98505a4d0607d667
+msgid "Behavior"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 9d8748db2c6f4106bd1934e78cb02de5
+msgid "**Selection Checkbox**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 50f27b590a2c4c95883e0d3360f6475f
+msgid ""
+"Selects one or more task rows to unlock batch actions such as stage "
+"transitions, reassignments, or exports."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 60b272b092c0454baad5377f12261633
+msgid "**Start Work Button**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: ba38df7576e446e98a6e2a1e524f6885
+msgid ""
+"Clicking the green play icon on a task row immediately initiates real-"
+"time work timer recording for that task."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:34
+#: bc98250a81bf405f94991d8ac8beaa56
+msgid "2. Tasks Analysis Graph View Data Dictionary"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:36
+#: 95a82f3d53394128b7f189db467ed553
+msgid ""
+"The primary reporting dashboard at **Project > Reporting** renders "
+"graphical distributions of project metrics:"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:38
+#: d3dfaa4a4f554038ad6465d850d5c12b
+msgid "Graph Header and Visual Indicators"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 7bdbb2ea76cb4718b70fa49ed1a895c6 ee59c4b26f1546d59f4b976745a6ef31
+msgid "Element"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 85ddf3f1402e4fa3b80ac727f74786af
+msgid "**Reporting Top Menu**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 7aefeff9c1a54ff8abb4bdc9e147eebf
+msgid ""
+"Primary navigation tab in the upper header opening the centralized "
+"analytical suite."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 79dd7be6d5694c0dbf7bc4b1d66eb1f1
+msgid "**Tasks Analysis Header**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 92c5bc0fafad488983aa319be666d934
+msgid ""
+"Dashboard identifier with configuration gear icon for saving custom "
+"analytical filters."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 9997a9aad60843ba803d05a78ba7af1f
+msgid "**Trendline Indicator**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 5b0e2a21725746e5a630b71c45072c5e
+msgid ""
+"Connected vector line illustrating volume changes and total sum across "
+"plotted categories."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:46
+#: 3c73714772934621b93ed00c9904fd74
+msgid "Graph Toolbar Buttons and Controls"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: fa1d7e2a09d743c2aebcfb2a8a3d57a3
+msgid "**Measures Selector**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 98fda235aa6346ef8c7358be5deadc41
+msgid ""
+"Opens a dropdown menu to change the numerical metric charted *(e.g., "
+"Count, Allocated Time, Time Remaining, Overtime)*."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 0ca208e9b316486a9aa463dd28abcdf9
+msgid "**Bar Chart Selector**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 423ff7acc1e549fe975b8e5fec3885af
+msgid "Switches the chart to vertical comparative columns across projects."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: fcd1ef7847ca46eda259f2b2e672a33d
+msgid "**Line Chart Selector**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: c24f0f974b684c2997766c08015d9d1c
+msgid "Switches the chart to continuous velocity trends and burn-down lines."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: ae22632e457c45ce961bb46700c6d6fe
+msgid "**Pie Chart Selector**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 402a1f8f59a34e16bb96646abda25568
+msgid ""
+"Switches the chart to proportional slices representing share of project "
+"workload."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 37ce531d74c041c8ab900e8b90c9fdc4
+msgid "**Stacked Chart Toggle**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 901b1d1268bc4a858f2689be5d9b8d2e
+msgid ""
+"Layers stage or tag segments vertically within individual project bars "
+"instead of grouping them side-by-side."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 5ab3a9b2c3894949a6dff28818abf64e
+msgid "**Sort Ascending / Descending**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: ef3d5b56da114327923f21989866324a
+msgid ""
+"Reorders project bars from smallest to largest volume, or largest to "
+"smallest."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:59
+#: d1a79434057a45f38b5ad5dc0645137e
+msgid "3. Tasks Analysis Pivot Matrix Data Dictionary"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:61
+#: 74617388c3964d93ad8205c351919b39
+msgid ""
+"The pivot view at **Project > Reporting** delivers multi-dimensional "
+"cross-tabulation across projects and metrics:"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:63
+#: cdea8918a85d4baa8c040e26636edd4e
+msgid "Pivot Matrix Measures"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: e9b0c5eb21e44ec8aef5291285d6708e
+msgid "Measure"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 094145747bb543038a8e2e3fea78b9fa
+msgid "**Count Metric**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: d2b0a4f2a69c4758a1934f485c0baf51
+msgid "Total quantity of active and completed tasks within each project grouping."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 94964c66832f4942b6a73601bfdf44b0
+msgid "**Allocated Time Metric**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: fdec8c1da85742f280a75ba8604f1756
+msgid "Cumulative sum of budgeted baseline hours configured across task records."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 1c6603fd88b14248b98aef5668e787f0
+msgid "**Time Remaining Metric**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 45a4e8a044104c6bb84e1b34ff25af37
+msgid ""
+"Calculation of outstanding unspent hours remaining against allocated "
+"budgets."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 72d540bf44fb43159ceff7b66b1d0fe1
+msgid "**Overtime Metric**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: e3de9a7dbc274df897906d828d44ca74
+msgid ""
+"Quantitative metric logging timesheet hours recorded beyond budgeted "
+"baselines."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:72
+#: a49080dfcfec42b080a28ffc2d559f15
+msgid "Pivot Toolbar Buttons and Behavior"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: bc7791795d244435b588c88ae0b4b49c
+msgid "Button"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 36dad5d09e5c48f1886f731391dccba0
+msgid "**Flip Axis Button**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: f4677969763249448e5c7a5a15148301
+msgid ""
+"Swaps row dimensions with column dimensions instantly for alternative "
+"cross-tabulation."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: efeacdcc0db64eee9990211178cfdf0e
+msgid "**Expand All Button**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: bd4a55ca8b9d4a3ab40df532c88114db
+msgid ""
+"Expands all nested sub-categories across every project row and column "
+"simultaneously."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 6c5f2ea2910d4d328c886b14b0387c37
+msgid "**Download XLSX Button**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 53945c4c0d454e408ea661f147a150f7
+msgid ""
+"Generates and downloads an Excel spreadsheet matching the current on-"
+"screen matrix structure."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 676da020e5494dd39d382d7a58316c0b
+msgid "**Insert in Spreadsheet Button**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: ea175925f0b44937b84205613927054e
+msgid "Inserts the live pivot table directly into an internal CURQ spreadsheet."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:83
+#: 3a1de607b8774272a7c6f531d1aecef8
+msgid "4. Tasks Analysis Gantt Timeline Data Dictionary"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:85
+#: 3434ac21d76a494d8431a773a0c7fd72
+msgid ""
+"The timeline view at **Project > Reporting** plots deliverables against "
+"scheduled operational dates:"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:87
+#: d3a3e4d2a4df4b30bbf0cc61349e070d
+msgid "Timeline Grid Elements"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: fef8ea3860a849339f31f91b223c5cb0
+msgid "**Project Grouping Rows**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 1c3b71f187114453b997424785040ddd
+msgid ""
+"Horizontal swimlanes categorizing deliverables by workspace *(e.g., "
+"`Development`, `Internal`, `Website Redesign`, `UNASSIGNED`)*."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: f29676b888b34354bee20a60fa703704
+msgid "**Current Day Indicator Line**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 6b45cd519746431187ff6b18fc2b51bc
+msgid ""
+"Vertical red guideline marking today's operational date for rapid "
+"schedule alignment."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 1708c91d4bcc432388c436ee2299c6e0
+msgid "**Task Delivery Block**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: d9f2573d5afa4f98b8b99371b6236178
+msgid ""
+"Interactive horizontal bar representing the scheduled start date, "
+"duration, and deadline of each deliverable."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:95
+#: 8d6e1a87c16b44a69b7ecb6177c0ed7e
+msgid "Timeline Controls and Buttons"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 56c7478e9585497a8b1fe01cbb0d8e81
+msgid "**Gantt View Switcher**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 7a0270fa402944618d60fdb2c6c4a6c8
+msgid ""
+"Far-right layout toggle switching the reporting screen to the horizontal "
+"schedule planning grid."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 22ab0a688f35468dbbc2948b973a104c
+msgid "**Temporal Scale Controls**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md
+#: 5d5d738e064e425094f3fb46595a4e3e
+msgid ""
+"Navigation buttons adjusting timeline zoom and focus across **Today**, "
+"**Day**, **Week**, **Month**, and **Year**."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:104
+#: 2522de4ab36b409b81540294a22dfe8f
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:106
+#: 80c0354b98104a9d937ab55c040d91f3
+msgid ""
+"[Analyze Project Performance and Reporting](../task-guides/09-analyze-"
+"project-performance-and-reporting.md)"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:107
+#: 526440cf614b45d39435592592e830e0
+msgid ""
+"[Filter and Export Cross-Project Tasks](../task-guides/08-filter-and-"
+"export-cross-project-tasks.md)"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:108
+#: a94e6431a1614f34ad35d30d116d2d40
+msgid ""
+"[Track Task Time and Manage Timesheets](../task-guides/06-track-task-"
+"time-and-manage-timesheets.md)"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:109
+#: 9a2ff77bedd4406fb6f173fdc19581f0
+msgid ""
+"[Understanding Timesheet Costing and Project Profitability](../core-"
+"concepts/02-understanding-timesheet-costing-and-project-profitability.md)"
+msgstr ""
+

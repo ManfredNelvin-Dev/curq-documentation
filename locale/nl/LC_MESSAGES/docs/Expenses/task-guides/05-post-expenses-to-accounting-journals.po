@@ -1,0 +1,448 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-30 12:50+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:1
+#: a78596b15c9d4f0bae96bf564c10f207
+msgid "Post Expenses to Accounting Journals"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:3
+#: 87fcc143c957456a93b60a8599135ee5
+msgid ""
+"After an expense report has been approved by management, the finance team"
+" must post the expenses to the appropriate general ledger accounting "
+"journal. Posting commits the expenditure to financial ledgers, debits "
+"operational expense accounts, and recognizes the liability owed to the "
+"employee or corporate credit provider."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:5
+#: aa38f601e9df418a8c9c8610e1a5ed4a
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:6
+#: f80d91aaad364a82af73c47bc471a2fa
+msgid ""
+"User access rights: **Accounting / Accountant** (or **Adviser**) and "
+"**Expenses / Manager**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:7
+#: a0808beceff540aab9ce922999c05724
+msgid "One or more expense reports in **Approved** status."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:11
+#: 9ec8332d322d4d8292baa6cdd1afa8b0
+msgid "1. Post Approved Expenses to Financial Journals"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:13
+#: 56d5372453d54624a678f16dba5bddf7
+msgid "1.1 Filter and Locate Approved Expense Reports"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:15
+#: 21b5cfff07184b88bf8a5e3e85b7912b
+msgid ""
+"Accounting personnel identify validated claims ready for ledger posting "
+"through the management queue:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:17
+#: 84cbae14da434205b3673b26f8dc92b4
+msgid "In the top navigation bar, navigate to **Expenses → Expense Reports**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:18
+#: 6f0c21896d8d4b98a94be1d5cabf9373
+msgid ""
+"In the left-hand sidebar under **STATUS**, select the **Approved** "
+"checkbox:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:20
+#: 274e09c7ae5341ac89caeba20dcb624e
+msgid ""
+"![CURQ Expense Reports All Reports dashboard filtering by Approved status"
+" showing approved claim awaiting journal posting](../media/025.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:20
+#: 7b151a137d6c4e679acf7e6fff9ec0d9
+msgid ""
+"CURQ Expense Reports All Reports dashboard filtering by Approved status "
+"showing approved claim awaiting journal posting"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:22
+#: 89a3e813e68949a886b5907d39994a73
+msgid ""
+"CURQ filters the **All Reports** register to display approved claims "
+"awaiting general ledger commitment:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:23
+#: 748f995dfab34c9cb8b206e9183f2611
+msgid "**Employee**: Identifies the claimant *(e.g., `John Doe`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:24
+#: 79a6a46a0b1740dabc0be0289c252743
+msgid ""
+"**Expense Report**: Title of the claim *(e.g., `Restaurant Bill "
+"[freeforonline_com]`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:25
+#: fc61ec250d0c4527901fdfca837073a6
+msgid "**Total**: Gross approved claim figure *(e.g., `€ 1,200.00`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:26
+#: b7c66d4d49c645689ec39e9d8d320ff6
+msgid ""
+"**Status & Payment Badges**: Reflects green **Approved** operational "
+"status alongside red **Not Paid** settlement status."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:30
+#: 3977ba768fa94dd48cf21665a1d95dee
+msgid "1.2 Post an Individual Expense Report to the General Ledger"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:32
+#: 6852112031d94444aef8fbd3652f9a89
+msgid "From the filtered list, click to open the target approved expense report:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:34
+#: 2893f3e52ac14e358f0581b28abf1c02
+msgid ""
+"![CURQ Expense Report form view for Client Lunch in Approved stage "
+"highlighting the Post Journal Entries button in the action "
+"toolbar](../media/026.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:34
+#: 4ed0460c841043059b1839d346ed1a3a
+msgid ""
+"CURQ Expense Report form view for Client Lunch in Approved stage "
+"highlighting the Post Journal Entries button in the action toolbar"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:36
+#: 9dcd4601ae1d4997b435553c13e1f316
+msgid "**Audit Report Header and Accounting Parameters**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:37
+#: e6ece6ba08444e7cb73ff179b84aeb75
+msgid "**Employee**: Confirms claimant profile *(e.g., `John Doe`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:38
+#: 6bd208a53b3f41dc8848802fee1a359b
+msgid ""
+"**Paid By**: Confirms payment classification *(e.g., `Employee (to "
+"reimburse)`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:39
+#: fea48f5cd572426aa9b0d80937400976
+msgid ""
+"**Journal**: Target accounting journal where vouchers will be committed "
+"*(e.g., `Vendor Bills`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:40
+#: 90f07f64494b45d59d3cc3931804f5e1
+msgid ""
+"**Manager**: Confirms the supervisor who authorized the claim *(e.g., "
+"`George Watson`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:41
+#: d2b7ecdaa2bd4b9d826690e3b0163770
+msgid ""
+"**Expense Report Date**: Records the effective accounting recognition "
+"date *(e.g., `11/29/2026`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:42
+#: 32f28c626da642eb9d5b2fe914e26abe
+msgid ""
+"**Line Items & Taxes**: Review line items, categories, cost allocations, "
+"and VAT amounts."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:43
+#: d750432a9bf64f75ac9fb405a581e1b9
+msgid ""
+"In the upper-left action bar, click the dark blue **Post Journal "
+"Entries** button."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:44
+#: 987c9c856eb043c0b91ad2024c808fb2
+msgid "**Confirm Ledger Posting & Stage Transition**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:46
+#: b8c22921a8e5491b8b464fa0ba259999
+msgid ""
+"![CURQ Expense Report form view displaying Posted pipeline stage, Pay "
+"action button, Amount Due, and chatter audit trail](../media/027.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:46
+#: f165717f2305448fabff24b5a2d6e4c0
+msgid ""
+"CURQ Expense Report form view displaying Posted pipeline stage, Pay "
+"action button, Amount Due, and chatter audit trail"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:48
+#: 7cb5a8cbd86148d58cbfcb26f0568872
+msgid ""
+"**Status Progression**: The pipeline chevron ribbon advances to "
+"**Posted**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:49
+#: f9ddc165cd864fd78e05a37f7719a85d
+msgid ""
+"**Payment Readiness**: CURQ reveals the dark blue **Pay** button in the "
+"action bar and displays the outstanding **Amount Due: € 1,200.00**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:50
+#: d4aa521720734daa83b923dbcaea4b6d
+msgid ""
+"**Stat Navigation**: The **Journal Entry** smart button is active; click "
+"it to inspect the balanced debit/credit lines in the **Accounting** "
+"module."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:51
+#: f4f95f994a0e4f928c52730fa6691a5d
+msgid "**Chatter Audit Confirmation**: The audit feed records the status change:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:52
+#: b96133454dd9466184363051a428b7c8
+msgid "`George Watson Approved -> Posted (Status)`"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:54
+#: 63f2f02ddf8d4e9191646003a3bb147d
+msgid ""
+"For complete definitions of journal posting fields, accounting dates, and"
+" smart button linkages, see [**Accounting Journal Posting Fields Data "
+"Dictionary**](../settings-and-fields/03-expense-reimbursement-and-"
+"posting-field-definitions.md#3-accounting-journal-posting-fields)."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:58
+#: f05fa511bfff474fa2873cba00b79f88
+msgid "1.3 Post Multiple Expense Reports in Batch"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:60
+#: 0c1ab0376d6543af99c55aa756100fea
+msgid ""
+"Finance teams managing high transaction volumes can post approved reports"
+" simultaneously:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:62
+#: edca3d7ba2224513bf66b6049cc513ae
+msgid "Navigate to **Expenses → Expense Reports**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:63
+#: aa6136d33a5949eebf26c4c332a6e14a
+msgid "Filter the reports using the **Approved** status filter."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:64
+#: 722b82814383419283b3ad6f658ec0a1
+msgid "Select the checkboxes next to the expense reports to be posted."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:65
+#: 271d68282e7349858e2c603dc7ac1a39
+msgid "In the upper toolbar, click the dark blue **Post Entries** button:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:66
+#: d6582b2bcba34e889acd1741c8a9d824
+msgid ""
+"CURQ processes the batch, generating separate accounting vouchers for "
+"each report in its designated journal."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:67
+#: 00bb9774b1fc4e9e894516b81d55e0aa
+msgid "All selected reports advance to **Posted** status."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:69
+#: 130727da47694f18bfc5b8fc0586b3f5
+msgid ""
+"**Important:** Only approved reports can be posted. Reports that are "
+"already posted or have not yet been approved by a manager cannot be "
+"processed through this batch action."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:73
+#: 942906f39b2840818967a0b2444958bf
+msgid "2. Audit and Validate Accounting Entries"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:75
+#: 85a7f533e90b45069df66c55773f12fe
+msgid "2.1 Audit the Generated Journal Entry"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:77
+#: 6cf7bee5c87044d29c1bbd0119157909
+msgid "To verify the financial integrity of the posted transaction:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:79
+#: 8b0a3db6404e44a89b105f3fc4f2aafb
+msgid "Open the posted expense report."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:80
+#: 96ea02e787f644458cc87a60aa7877d7
+msgid "In the upper stat button panel, click **Journal Entry**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:81
+#: 2cbdaf2677dd4a7da4ff64d40ae98a16
+msgid ""
+"CURQ opens the corresponding accounting document in the **Accounting** "
+"module."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:85
+#: 9c0f01542fdf4b93bdb7557603af1e4f
+msgid "2.2 Verify Debit, Tax, and Credit Balancing"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:87
+#: 440825b69b264a0e933daf15cc47b6d5
+msgid "Inspect the journal items generated by the system:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:88
+#: 9b52ed8e6ded4e21804106fce8e6b9f1
+msgid ""
+"**Debit Line(s)**: Confirms the operational expense account *(e.g., "
+"`7001010 Kosten van grond- en hulpstoffen`)* and analytic tags."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:89
+#: 867aa6ed6b2749a090141e4b9cddd996
+msgid "**Tax Line(s)**: Reflects deductible input VAT/GST."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:90
+#: d32b2188df5747d5b5188cfb33c0fb81
+msgid ""
+"**Credit Line**: Reflects the liability payable to the employee profile "
+"*(for out-of-pocket expenses)* or the corporate bank journal *(for "
+"company-paid purchases)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:94
+#: 9a94954c6b9c4af3ac34afdcdd4169f6
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:96
+#: 121b3e1122c2405093ca22ecafc20c38
+msgid ""
+"[Review, Approve, and Refuse Expenses](./04-review-approve-and-refuse-"
+"expenses.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:97
+#: c7c8ceef8aa942829fb0c34a97ebe652
+msgid "[Reimburse Employee Expenses](./06-reimburse-employee-expenses.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:98
+#: dc223ed9eddf4d969b1020173f9874b8
+msgid ""
+"[Approve, Post, and Reimburse Expenses](../getting-started/02-approve-"
+"post-and-reimburse-expenses.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:99
+#: 6d325cc5ee704e059644b3c7ac50a16b
+msgid ""
+"[Understanding the Expense Lifecycle and Accounting Flow](../core-"
+"concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:100
+#: 2b24fb41d982473ab0abeb5c55a2f505
+msgid ""
+"[Expense Reimbursement and Posting Field Definitions](../settings-and-"
+"fields/03-expense-reimbursement-and-posting-field-definitions.md)"
+msgstr ""
+
+#~ msgid "**Employee**: Identifies the claimant *(e.g., `Siddharth Sathyan`)*."
+#~ msgstr ""
+
+#~ msgid "**Total**: Gross approved claim figure *(e.g., `€ 1,300.00`)*."
+#~ msgstr ""
+
+#~ msgid "**Employee**: Confirms claimant profile *(e.g., `Siddharth Sathyan`)*."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Manager**: Confirms the supervisor who "
+#~ "authorized the claim *(e.g., `Siddharth "
+#~ "Sathyan`)*."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Expense Report Date**: Records the "
+#~ "effective accounting recognition date *(e.g.,"
+#~ " `11/10/2026`)*."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Payment Readiness**: CURQ reveals the "
+#~ "dark blue **Pay** button in the "
+#~ "action bar and displays the outstanding"
+#~ " **Amount Due: € 1,300.00**."
+#~ msgstr ""
+
+#~ msgid "`Siddharth Sathyan Approved -> Posted (Status)`"
+#~ msgstr ""
+

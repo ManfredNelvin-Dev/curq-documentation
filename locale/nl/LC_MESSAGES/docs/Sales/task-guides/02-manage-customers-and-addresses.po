@@ -1,0 +1,573 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:1
+#: 0b996735a98e4f8ea05f7c764a919ec6
+msgid "Manage Customers and Commercial Addresses"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:3
+#: 264bab58d2414e6fae85d75dc4687a97
+msgid ""
+"Create customer records, configure multiple delivery and invoicing "
+"addresses, set commercial pricing terms, and establish sales order "
+"warning rules in CURQ 18 Sales."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:6
+#: 3952f5a29cae49fda5d67da7ef8d5713
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:7
+#: 27dd2a4b58ec4459ac3a10843a3dfb25
+msgid "Sales User or Administrator access in CURQ 18."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:8
+#: 65a30d47583b4113bf05a13e441b020a
+msgid ""
+"*(Optional)* To enable warning pop-ups, check **Sale Warnings** in "
+"**Sales > Configuration > Settings**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:12
+#: 90b523e1ed0a422a87403d952d8ee79f
+msgid "1. Create and Structure Customer Records"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:14
+#: e6bdd2c33dc941f5a9a61bd892793e9f
+msgid "1.1 Create a Customer Record (Individual vs. Company)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:16
+#: bc8dacb67e3447bea08741991f2608d8
+msgid ""
+"Every quotation and sales order requires a customer account. To create a "
+"new customer:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:18
+#: aaf0f28c34bf4f2bac0112aecb2656be
+msgid "In the top navigation bar, click **Orders > Customers**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:19
+#: b3251bb36ade4f968b8568998ec3e096
+msgid "Click **+ New** at the top left of the screen:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:21
+#: 584cf28dbbdb4e3f9c6c531b7fe2e047
+msgid ""
+"![Customers list view showing existing customer cards and the New "
+"button](../media/022.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:21
+#: 9cd584b21dfd431a9013a5b0b7b8463a
+msgid "Customers list view showing existing customer cards and the New button"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:23
+#: f2751d5efbfd48009968b42b3e98af7c
+msgid "Select whether the contact is an **Individual** or a **Company**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:25
+#: 63b6d150e4a04386b411bbc9d2b49dd5
+msgid ""
+"![Customer form configured for an individual contact with contact "
+"details](../media/023.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:25
+#: 7a631fd22cc44c8db35f912a7fdf79fa
+msgid "Customer form configured for an individual contact with contact details"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:27
+#: ff86ff4d5d884716bf1c3456a95eaadf
+msgid "Configure primary contact fields:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:28
+#: f3d3de69ef824aea834d27f8e8a7f9fb
+msgid ""
+"**First Name & Last Name**: For individuals, specify personal names "
+"*(e.g., `John Doe`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:29
+#: e6ea473ba7fc462ea82e594e2a9ba6cb
+msgid ""
+"**Company Name**: When creating an individual, link them to an existing "
+"parent corporate account *(e.g., `Acme Technologies`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:30
+#: abca35a9dee9480583941b947c7e201e
+msgid ""
+"**Contact Address**: Enter Street, Municipality, ZIP, City, and Country "
+"*(e.g., `Netherlands`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:31
+#: 0b64e19f243c4b0d834da074a92b9ad7
+msgid ""
+"**Job Position & Department**: Specify the contact's professional role "
+"*(e.g., `Sales Director`)* and department."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:32
+#: f450ebac8f5544c0b1f6cd3c6c9416d3
+msgid ""
+"**Email & Website**: Primary electronic mailbox and web domain used for "
+"customer portal access and quotation delivery."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:33
+#: 9655822cc14b44d0bfb40d558e36702a
+msgid ""
+"**Phone & Mobile**: Direct telephone coordinates printed on quotations, "
+"delivery slips, and invoices."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:34
+#: 7b08a39f30234077b5a2b1c548ac056b
+msgid ""
+"**Language**: Select the client's preferred language *(e.g., `Dutch / "
+"Nederlands`)*. Quotation PDFs, portal pages, and invoice emails render in"
+" this language automatically."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:35
+#: 259fdc733e7b4533bafd0afc11a4a0c0
+msgid ""
+"**Tags**: Assign categorization badges *(such as `B2B`, `VIP`, or "
+"`Consulting`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:36
+#: 1c86b622cf0f4eb1be5b2ce4aec56ce7
+msgid "CURQ auto-saves updates as you enter information."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:40
+#: c550c33b335349c7861f3da71ca60303
+msgid "1.2 Manage Multiple Delivery and Invoicing Addresses"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:42
+#: 84cff2fa67394a0588f0df10c17ffad2
+msgid ""
+"Large corporate customers often centralize accounting at headquarters "
+"while receiving goods at regional warehouses or branch offices:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:44
+#: 1d5755bb60c2440cac2cbac746979e28
+msgid "On the customer record, locate the **Contacts & Addresses** tab."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:45
+#: 31471139b3b342548f90675f784da326
+msgid "Click **Add**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:46
+#: 2524d4bb185e4297b23e01296986146f
+msgid "In the **Create Contact** modal, choose the address type:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:47
+#: b316b14ab32542e083681c6bac5d480e
+msgid ""
+"**Contact**: An individual employee, buyer, or site manager linked to "
+"this company."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:48
+#: 13a67bbec22840d28be8d63788806238
+msgid ""
+"**Invoice Address**: The dedicated billing office where invoices and "
+"statements are routed."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:49
+#: 3726cab5906c48038d4571a572bc4db0
+msgid ""
+"**Delivery Address**: Physical shipping warehouse or receiving dock "
+"printed on warehouse picking and delivery slips."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:50
+#: 816ae1256ea64aa8b980c094d227e1aa
+msgid "**Other Address**: Secondary office, showroom, or subsidiary branch."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:52
+#: 40a88967c10e48778729e05054141f0c
+msgid ""
+"![Create Contact modal configuring contact and address "
+"types](../media/024.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:52
+#: 8b8cb7aa3d1d4d338f6e962205471393
+msgid "Create Contact modal configuring contact and address types"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:54
+#: b25a880abb3345538a44b008ebef36d0
+msgid ""
+"Enter the contact name, street address, and direct phone/email "
+"coordinates for this location."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:55
+#: 913ffd41356149b3ab1e16b392317606
+msgid ""
+"Click **Save & Close** (or **Save & New** to add additional branch "
+"addresses)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:56
+#: cc8f26d92414473cbc79c97a8589a480
+msgid ""
+"When drafting a quotation for this client, selecting their company "
+"automatically populates the default invoice and delivery addresses while "
+"allowing sales reps to select branch alternatives."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:58
+#: a9149024626343ecb7998cb510e03e12
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Pricing, Pricelists, and Unit of Measure "
+"Specifications](../settings-and-fields/02-pricing-pricelists-and-"
+"discount-specifications.md)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:62
+#: 59e275e956b24e8db8d3e694c025d79b
+msgid "2. Configure Commercial and Fiscal Terms"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:64
+#: 1d914a10941d43d3b077180a843af2a7
+msgid "Open the customer record and click the **Sales & Purchase** tab:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:66
+#: 368be83626b44179a23ae86f4dc11253
+msgid ""
+"![Customer form showing Sales and Purchase tab highlighted in red "
+"box](../media/025.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:66
+#: 13ba38e89d9a474481cf604982368666
+msgid "Customer form showing Sales and Purchase tab highlighted in red box"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:68
+#: 008d256ff8b44036a383bf86d8f9e494
+msgid "Under the **Sales** section:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:69
+#: 0fbd80b45b494153942882316ede07da
+msgid ""
+"**Is a Customer**: Check to mark this contact as an active commercial "
+"buyer."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:70
+#: bc4eaed8cd70486a85119558fe8b0664
+msgid ""
+"**Salesperson**: Assign a dedicated internal account executive. New "
+"quotations prefill this salesperson automatically."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:71
+#: 21f80fcd3a504520bd7ac1ba9736d6e8
+msgid ""
+"**Payment Terms**: Select the default payment schedule *(e.g., `30 Days` "
+"or `Immediate Payment`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:72
+#: cf8a333f09ae4926940c0223d06932dd
+msgid "**Customer Payment Mode**: Designate the preferred inbound payment method."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:73
+#: f271f96921084095a94ae4b5214351b4
+msgid ""
+"**Pricelist**: Assign customer-specific negotiated pricing tiers, "
+"wholesale schedules, or currency pricelists *(e.g., `Default (EUR)`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:74
+#: 6327558a47034c518c28ceb5c2eedf00
+msgid ""
+"**Delivery Method**: Assign a default shipping carrier *(e.g., `Standard "
+"Ground Shipping`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:75
+#: b7740102792c4effa9ecae1da08c32c4
+msgid "Under the **Fiscal Information** section:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:76
+#: 55076f81cebc4d4e9d3a114716a486bd
+msgid ""
+"**Fiscal Position**: Assign tax mapping rules for tax-exempt, domestic, "
+"or international B2B clients."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:77
+#: e398f55796544101a34624a448260233
+msgid "Under the **Miscellaneous** section:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:78
+#: c1200f62a1514377bfb5cd6949655832
+msgid ""
+"**Reference**: Enter an internal client account code or legacy customer "
+"ID."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:79
+#: 978496d12f104401b68931e31f482f01
+msgid "**Company ID**: Official government business registration number."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:83
+#: 02b7f8e9fd1d41a1a2f32df058e46673
+msgid "3. Configure Electronic Invoicing and Banking"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:85
+#: 2dd44dc7fa3b41fc926940422fb54de7
+msgid ""
+"Under the **Invoicing** tab, establish banking coordinates and "
+"e-invoicing exchange parameters:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:87
+#: 1930b20dddb84f0ea7e75070b07d8dd8
+msgid ""
+"![Customer form showing Invoicing tab highlighted in red "
+"box](../media/026.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:87
+#: 480ca9d596714ed78f9a921b137b12c0
+msgid "Customer form showing Invoicing tab highlighted in red box"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:89
+#: c144ac8d55414ba69fbfdd08ff40bce5
+msgid ""
+"**Bank Accounts**: Click **Add a line** to register the partner's bank "
+"account number (`IBAN`), bank name, and check **Send Money** if issuing "
+"refunds."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:90
+#: 4eeec2fcd8524b38bc427b351a321c60
+msgid "**Customer Invoices Settings**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:91
+#: 23d47b2153be49afa85d6145ea2c6b68
+msgid "**Invoice sending**: Choose delivery method for customer invoices."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:92
+#: 2723f718bf034bd79253c5a9222f134a
+msgid ""
+"**eInvoice format**: Select applicable XML e-invoicing standards *(such "
+"as `XML format`, `France Factur-X`, or `EU Peppol BIS 3.0`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:93
+#: fcfcb0d13197475d824eaf08df5a778b
+msgid ""
+"**Netherlands KvK**: Enter local Chamber of Commerce (KvK) identification"
+" number."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:94
+#: 733f5e43dc834076a15dde20b6ec0f26
+msgid ""
+"**Disable Overdue Invoice Reminder**: Check to exclude this customer from"
+" automated payment reminder runs."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:95
+#: 44fff8f6c8844df78aeeb9bf0a106c27
+msgid "**Accounting Entries & Automation**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:96
+#: 5542032b73e04f308f44f02610e5d1ab
+msgid ""
+"**Account Receivable / Payable**: View or adjust standard general ledger "
+"reconciliation accounts *(e.g., `1101010 Handelsdebiteuren nominaal`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:97
+#: 862f56fae0b54f199b52d3863adb9e37
+msgid ""
+"**Auto-post bills**: Choose **Ask after 3 validations without edits** "
+"(default), **Always**, or **Never**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:98
+#: 9a0728bd79c84198a79e765ffa3dd6bd
+msgid ""
+"**Ignore Abnormal Invoice Amount & Date**: Check to bypass anomaly "
+"verification warning alerts for trusted partners."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:102
+#: 8d495ff51c7b495bac8cfd555d51b9d6
+msgid "4. Set Customer Sales Order Warnings and Credit Holds"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:104
+#: 70f47d00d80b479594102b9b33f9efde
+msgid ""
+"If a customer has a credit hold, pending lawsuit, or strict packaging "
+"requirement, configure automatic alerts:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:106
+#: 7097fa0c01a84dc38a5760c92f2bc94f
+msgid "Open the customer record and click the **Internal Notes** tab:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:108
+#: 85926cfcaf1e4f90acb7b338416999f6
+msgid "![Customer record form showing Internal Notes tab](../media/027.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:108
+#: 7235af38779744efb3e618fda56ce484
+msgid "Customer record form showing Internal Notes tab"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:110
+#: 83ddb9703ced4134a8d11d7415a0ab34
+msgid "In the **Warning on the Sales Order** section, select an alert level:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:111
+#: 8a2c805ec2ba47b7886a573fb5f1e7c1
+msgid "**No Message**: Standard operation with no alerts."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:112
+#: 28aa8e28604e45b882bd154762e61c4c
+msgid ""
+"**Warning**: Displays an informative pop-up alert on screen when sales "
+"reps select this customer, but allows them to proceed."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:113
+#: c4668858c9ba469dbbe9c989ecfff3b1
+msgid ""
+"**Blocking Message**: Displays an error modal and completely blocks sales"
+" staff from saving or confirming quotations for this customer."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:114
+#: e89fdef05c0042edbbd598ff338c132d
+msgid ""
+"Type the message text in the prompt box *(e.g., `Account on credit hold: "
+"Contact finance before issuing new quotes`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:115
+#: 0c5d145c7bd8468aa6760ad454d1139f
+msgid "Click the cloud icon to save."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:119
+#: 9c229cf2c4234df68293629af8a2dc9d
+msgid "5. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:121
+#: a33d5546265d4ab69dce76d1343b8d3e
+msgid ""
+"**Overriding a Blocking Message**: If an executive authorizes an "
+"exception for a customer with a blocking message, open the customer "
+"record, temporarily set **Warning on the Sales Order** to **Warning** or "
+"**No Message**, confirm the quote, and restore the block."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:122
+#: 64c4746935314e7cb07c93b78c7a259a
+msgid ""
+"**Customer Address Conflict on Existing Quotations**: Changing a "
+"customer's address on their master contact card does not alter already-"
+"confirmed historical sales orders, protecting historical delivery slips "
+"and tax audits."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:126
+#: a2bbad175c2048b8bf8a342f52c09dea
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:127
+#: 3b954e526e3e4cc2971adfe3e14a296a
+msgid "[Create and Send Quotations](./01-create-and-send-quotations.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:128
+#: 9a23cfd4bd3a4da295e8a7038364e925
+msgid ""
+"[Configure Pricelists and Pricing Rules](./08-configure-pricelists-and-"
+"pricing-rules.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:129
+#: 64c3e0f0ff994a72a9166ac6d8f67612
+msgid ""
+"[Quotation and Sales Order Field Definitions](../settings-and-fields/01"
+"-quotation-and-sales-order-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/02-manage-customers-and-addresses.md:130
+#: c7d4f695aa9f4aa2bd17bc7fc8cc27f5
+msgid ""
+"[Sales Configuration and Delivery Settings](../settings-and-fields/03"
+"-sales-configuration-and-delivery-settings.md)"
+msgstr ""
+

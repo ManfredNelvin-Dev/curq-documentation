@@ -1,0 +1,1159 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:1
+#: dd78d5375e104a74ad67735d2b47b6db
+msgid "Manage SEPA Direct Debit Orders and Mandates"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:3
+#: 7f4800b373604c48b3d2763e0c32ed61
+msgid ""
+"Configure customer bank mandates, prepare invoices for automatic direct "
+"debit collection, generate ISO 20022 SEPA XML collection files "
+"(`pain.008`), and reconcile batch collections in CURQ Accounting."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:6
+#: d0c7e2f5aca844529e34769415fcf894
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:7
+#: a381de56dc904360b84c3264a734b433
+msgid ""
+"Ensure SEPA Direct Debit is activated in **Accounting > Configuration > "
+"Settings** and your organization's official **Creditor Identifier** "
+"(*Incassant ID*) is configured."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:8
+#: fa9356d0a3a0453a97bca0871740a9b6
+msgid ""
+"Ensure the customer's bank account (IBAN and BIC) is verified on their "
+"partner contact card."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:9
+#: e9e2ba5d7cb04d4eb1b2ea7ba6db2cb9
+msgid ""
+"Ensure your bank current account is configured with an incoming payment "
+"method supporting `[sepa_direct_debit] SEPA Direct Debit for customers "
+"(inbound)` as defined in [**Chart of Accounts, Taxes, and Journals Field "
+"Definitions**](../settings-and-fields/02-chart-of-accounts-and-taxes-"
+"field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:13
+#: b420fd39ee44469e8584c7f316cd5804
+msgid "1. SEPA Direct Debit Collection Workflow"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:15
+#: 069b3acc17824cbca9165e7a9fc326f7
+msgid "1.1 Create and Validate a Customer Banking Mandate"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:17
+#: 22a84f84810e4eb699bf91459dbff678
+msgid ""
+"A signed SEPA mandate gives your business legal authorization to debit "
+"funds directly from a customer's bank account. Under European banking "
+"regulations, collections without a valid mandate are prohibited."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:19
+#: cb15cd43302b4261b84092e913a31824
+msgid "In the top navigation bar, select **Customers > Banking Mandates**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:21
+#: 5dda6cf57ac146bd977432d8f9e2702f
+msgid "![Customers menu showing Banking Mandates selection](../media/102.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:21
+#: 18f29705c22141a9bbc51a22be05db5d
+msgid "Customers menu showing Banking Mandates selection"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:23
+#: 2b1f79903df34c4eb23c6d32c409da1e
+msgid "CURQ opens the Banking Mandates list view:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:25
+#: 7b5038e0650248efb4a3dc1173292fbe
+msgid ""
+"![Banking Mandates list view with reference partner format and status "
+"columns](../media/103.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:25
+#: 6c07d6328c31465c8aa842f78b6ce436
+msgid ""
+"Banking Mandates list view with reference partner format and status "
+"columns"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:27
+#: 5719576dc2c84e1981ff8063d01e36eb
+msgid ""
+"The list view displays all configured customer authorizations, including "
+"**Reference**, **Partner**, **Format**, **Type**, **Scheme**, **Sequence "
+"Type**, **Signature Date**, **Date of the Last Debit**, and **Status**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:28
+#: 04a5668cc86741c983391051d7ae745f
+msgid "In the upper action bar, click the dark blue **+ New** button."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:29
+#: d3b6b70bbd8d4350a829af237ef6f0de
+msgid "CURQ opens the blank banking mandate form in **Draft** state:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:31
+#: d3ae31a59e514901b3ea4b15b8fb78f5
+msgid ""
+"![Draft Banking Mandate creation form with partner bank account format "
+"and scheme](../media/104.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:31
+#: 3f9ed3b07cb2499caa0040c8c9c57960
+msgid ""
+"Draft Banking Mandate creation form with partner bank account format and "
+"scheme"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:33
+#: 5053e6d259e54b8587b4473832d9d67b
+msgid "Complete the mandate parameters:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:34
+#: fbf0b08a723f4903b647026ef9a279c3
+msgid ""
+"**Reference / Title line** *(top line with `/`)*: Leave blank or enter a "
+"custom identifier *(e.g., `MANDATE/ACME/001`)*. If left blank, CURQ auto-"
+"assigns a sequential reference upon validation."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:35
+#: 7fe17fea4a0d488f8afbc922af9ebd45
+msgid ""
+"**Partner**: Select the customer partner record *(e.g., `Acme "
+"Technologies`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:36
+#: bdeff1874c9342009da9b6a64df0a802
+msgid ""
+"**Bank Account**: Select the customer's verified bank account IBAN. If "
+"the dropdown is empty, click **Create and Edit...** to add the customer's"
+" IBAN."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:37
+#: b98b69d9c7d74068a98d2e074397edf4
+msgid "**Format**: Defaults to **`Sepa Mandate`**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:38
+#: 2a2272a07a7a4f9c9822684206cd5174
+msgid ""
+"**Type**: Defaults to **`Recurrent`** for ongoing retainer or "
+"subscription collections. Select `One-Off` for a single non-repeating "
+"collection."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:39
+#: a9729b0df1c844d0b627f8e0fae48eaf
+msgid ""
+"**Scheme**: Defaults to **`Basic (CORE)`** (standard consumer and "
+"corporate direct debit). Select `B2B` only if collecting under a "
+"business-to-business agreement where the debtor has registered the "
+"mandate with their bank."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:40
+#: 6c489200a425431292ec957333b5d244
+msgid ""
+"**Sequence Type for Next Debit**: Defaults to **`First`** for the initial"
+" collection in a recurring sequence. CURQ automatically advances this to "
+"`Recurring` after the first debit order runs."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:41
+#: 9b8f0b8b25024b0c8f97c1df46ca6fc0
+msgid ""
+"**Date of Signature of the Mandate**: Select the calendar date when the "
+"authorization was signed *(e.g., `10/29/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:42
+#: 8de6e12c913c4b7e99bc71eb4af0aff4
+msgid ""
+"**Scan of the Mandate**: Click **Upload your file** to attach the signed "
+"authorization PDF scan for statutory audit records."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:44
+#: d2bc4416540f40b6a051f0c51f0ddff9
+msgid ""
+"![Configured Banking Mandate for John Doe with Adyen IBAN and signature "
+"date](../media/105.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:44
+#: 340958c14f3a4260afffb311b3ad9d11
+msgid "Configured Banking Mandate for John Doe with Adyen IBAN and signature date"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:46
+#: 2fcc2a233e71427f95fa5e19d69c59ad
+msgid "In the top action bar, click the dark blue **Validate** button."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:47
+#: 62d8b559353547f784692035c03641c0
+msgid ""
+"CURQ activates the mandate, advancing the status from **Draft** to "
+"**Valid**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:49
+#: 72c8d0b6272941a99f0224be7619af71
+msgid ""
+"![Validated Banking Mandate BM0000009 in Valid state with Print and "
+"Cancel buttons](../media/106.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:49
+#: bece4b790bd14e22aa1c64c2f8e0f418
+msgid ""
+"Validated Banking Mandate BM0000009 in Valid state with Print and Cancel "
+"buttons"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:51
+#: b4da6a95e0e14fd896eacab31f297ce1
+msgid ""
+"**Permanent Mandate Reference**: CURQ assigns a sequential identifier "
+"*(e.g., `BM0000009`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:52
+#: 9991d0dddc374567b6c4cdae1c4fe25f
+msgid ""
+"**Active Status**: The status bar advances to **Valid**, and the document"
+" chatter records: `Draft -> Valid (Status)`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:53
+#: 2f96e6f631f84c3b84ce9812ed7e7162
+msgid ""
+"**Available Actions**: The header updates with **Print** (to generate the"
+" signed authorization slip) and **Cancel** (to revoke authorization if "
+"the debtor terminates the agreement)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:57
+#: 0e98c910af854c859a4b0748128835a4
+msgid "1.2 Configure Customer Invoices for Direct Debit Collection"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:59
+#: 531f3ebd65c14da0b561700057a1625b
+msgid ""
+"When invoicing a customer who has an active direct debit mandate, CURQ "
+"routes the transaction into the electronic collection pipeline:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:61
+#: cd8b639f16b942549dd02e8b15d9ae3e
+msgid ""
+"Navigate to **Customers > Invoices** and click **+ New** (or open an "
+"existing draft invoice)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:62
+#: 1cf6323cddd74ac59925ab738b67198a
+msgid ""
+"In the **Customer** field, select the client who holds the active mandate"
+" *(e.g., `John Doe`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:63
+#: 8d3f423db6904232908023edcad36086
+msgid "Switch to the **Other Info** tab:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:64
+#: 607deb7300f14c1a829efebdd1928fd1
+msgid ""
+"**Payment Method**: Verify that the settlement vehicle is set to **`SEPA "
+"Direct Debit for customers (Bank)`**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:66
+#: b0a4c4aaa7344e078bc40ef3f9e8048d
+msgid ""
+"![Other Info tab with Payment Method set to SEPA Direct Debit for "
+"customers (Bank)](../media/107.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:66
+#: 0c3b70d9baa44d4b9c52feea9e0faa12
+msgid ""
+"Other Info tab with Payment Method set to SEPA Direct Debit for customers"
+" (Bank)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:68
+#: 90c7ee583e1f4be4921550148167d467
+msgid ""
+"Setting this payment method flags the invoice for automatic batch "
+"retrieval by the debit order collection engine."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:69
+#: 785ee69e528d433a8349f8062fe5e019
+msgid "Return to the **Invoice Lines** tab:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:70
+#: 1410ec80a76f48418d456497a24eb578
+msgid ""
+"Click **Add a line**, select the billable product *(e.g., `Fair Phone 5 "
+"(Black)`)*, and verify the unit price and tax calculation *(e.g., `€ "
+"209.00` untaxed, `€ 43.89` BTW Hoog, totaling `€ 252.89`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:72
+#: 4825b9f7fadc458ab467821570bf7a9d
+msgid ""
+"![Invoice Lines tab showing product pricing and tax calculation for "
+"direct debit invoice](../media/108.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:72
+#: 72700a4372bf4d1891dece681cdb5742
+msgid ""
+"Invoice Lines tab showing product pricing and tax calculation for direct "
+"debit invoice"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:74
+#: c6080799fee443c7830e1d42f39556e1
+msgid "In the top action bar, click the dark blue **Confirm** button."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:75
+#: bb5af9e4e9de440a915a3fdfe6fa87ef
+msgid "Upon validation:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:76
+#: 9ea988131e3646ae96af7a2da0beb43d
+msgid ""
+"CURQ commits the invoice to the general ledger, assigning sequential "
+"identifier `INV/2026/00006` in **Posted** status:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:78
+#: 85b3e24f2a0541298f171b1e941109a1
+msgid ""
+"![Posted customer invoice INV/2026/00006 in Posted state awaiting debit "
+"order collection](../media/109.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:78
+#: 06f792d1570f4f0fb60484e7440bb13c
+msgid ""
+"Posted customer invoice INV/2026/00006 in Posted state awaiting debit "
+"order collection"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:80
+#: 5c16717fd35e4d4fb2ae4ac2be13ced7
+msgid ""
+"**Do not click Pay**: The invoice must remain open in **Posted** status "
+"with its full **Amount Due** *(e.g., `€ 252.89`)*. If you manually "
+"register a payment via **Pay**, the open residual balance is cleared, "
+"which prevents the batch collection engine from pulling this invoice into"
+" a SEPA debit order."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:84
+#: 7360641a3f374a70af43bf73548c8ffc
+msgid "1.3 Create, Generate, and Export a SEPA Direct Debit Order"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:86
+#: cedca5ffaf4c48dd9285e0ad00135006
+msgid ""
+"Rather than executing individual collections, CURQ bundles all eligible "
+"open direct debit invoices into an ISO 20022 XML batch file "
+"(`pain.008.001.02`) for electronic banking submission:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:88
+#: 4f18fe586308472db91ef1c9ae79755e
+msgid "In the top navigation bar, select **Customers > Debit Orders**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:89
+#: 8e0f5cef4fe0467395d099155d6a6806
+msgid "In the upper-left action bar, click **+ New**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:91
+#: 7398f6dc1aa3455a912a135402f2d005
+msgid "![New SEPA Debit Order creation form](../media/110.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:91
+#: 79dc134f37f84561a22f0d2fbb3c80bc
+msgid "New SEPA Debit Order creation form"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:93
+#: d2317b7914fe41fc8a49ab26f9775257
+msgid "In the debit order header:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:94
+#: 2c5e5f4404574b73a14efae2b3c1e53c
+msgid ""
+"**Payment Mode**: Select the direct debit mode linked to your primary "
+"bank current account *(named **`Direct debit`**, linked to "
+"`[sepa_direct_debit] SEPA Direct Debit for customers (inbound)`)*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:96
+#: f6feb5b1549e4723a2e4808ce4eb8c17
+msgid ""
+"![Search Payment Mode selection modal showing Direct "
+"debit](../media/111.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:96
+#: efeda5c857ff4ffabab14849e0a4c9f3
+msgid "Search Payment Mode selection modal showing Direct debit"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:98
+#: b1700ff68fe54bd99fa5f9ff85946680
+msgid ""
+"**Bank Journal**: Select **`Bank`** (or your designated liquidity "
+"journal)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:99
+#: 665d848fe26543fab5b1fb9665d40384
+msgid ""
+"**Company Bank Account**: Automatically displays your organization's IBAN"
+" once the Bank Journal is selected."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:100
+#: 8154cbc016c94f31b08ab4d81df953ae
+msgid ""
+"**SEPA Payment**: Automatically checked by CURQ for SEPA direct debit "
+"processing."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:101
+#: b63797d5596444bba4af69c9661a0aa3
+msgid ""
+"**Payment Execution Date Type**: Retain `Due Date` to execute debit "
+"collections according to invoice maturity dates."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:103
+#: d811a413004943e791693945cfe87a0d
+msgid ""
+"![Debit order header with Direct debit mode selected awaiting Bank "
+"Journal assignment](../media/112.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:103
+#: 23979104fb7942eaa3c822acc6b59940
+msgid ""
+"Debit order header with Direct debit mode selected awaiting Bank Journal "
+"assignment"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:104
+#: 36815d62f13a49f888d871536f45a0fc
+msgid "Populate collection transactions into the debit order:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:105
+#: ba23978e03eb4375825b8f2bd4869c22
+msgid ""
+"Under the **Transactions** tab, click **Add a line** to open the **Create"
+" Transactions** modal:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:107
+#: ba8c5ef390f047418de1d4277758d0bd
+msgid "![Create Transactions modal in a Debit Order](../media/113.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:107
+#: 3fb967eb59604e62bb6fec29b6d11d92
+msgid "Create Transactions modal in a Debit Order"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:109
+#: bd8d08f43e7a41349c49903d98f7dfa9
+msgid ""
+"In the **Journal Item** field, select the open receivable item for "
+"customer invoice **`INV/2026/00006`**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:111
+#: 4617c100e2154127aaef83a0221a7acb
+msgid ""
+"![Populating direct debit transaction line from journal item "
+"INV/2026/00006](../media/114.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:111
+#: 4b68c17b882947b6bb9693eea54f9dbe
+msgid "Populating direct debit transaction line from journal item INV/2026/00006"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:113
+#: 71bb40c014f84695a73488e48cbda616
+msgid ""
+"CURQ automatically populates the counterparty (**Partner**: `John Doe`), "
+"the open balance (**Amount**: `€ 252.89`), the maturity date (**Due "
+"Date**: `10/29/2026`), and communication memo."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:114
+#: 9778acef58574e279386bdceee3bcb1a
+msgid ""
+"Verify that **Partner Bank Account** displays the customer's authorized "
+"IBAN *(e.g., `BE39 1031 2345 6719 - Adyen`)* and **Direct Debit Mandate**"
+" displays the active authorization *(e.g., `BM0000009 (first)`)*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:116
+#: e07a4a3569974eea8a19575600d84c6b
+msgid ""
+"![Fully populated Create Transactions modal with customer bank account "
+"and mandate BM0000009](../media/115.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:116
+#: 74917ac78e2e4cd09fa97b83165737b8
+msgid ""
+"Fully populated Create Transactions modal with customer bank account and "
+"mandate BM0000009"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:118
+#: 9f04a07ac3ed4b5d812a67bd1cf97f67
+msgid ""
+"Click **Save & Close** in the lower-left corner to attach the collection "
+"line to the debit order:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:120
+#: 742c24d6324a44399652070bc3d8e476
+msgid ""
+"![Debit order transactions table populated with customer collection "
+"line](../media/116.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:120
+#: e72aaec88cee4671b89b50af53f78e43
+msgid "Debit order transactions table populated with customer collection line"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:122
+#: a48c2cb958ab41719c246db48e7bfa06
+msgid ""
+"*(Batch Retrieval Alternative)*: You can also use the top action button "
+"**Create Payment Lines from Journal Items** to filter and pull multiple "
+"customer invoices across defined due-date windows simultaneously."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:123
+#: 2c70299551f043979b1aba5b9e22af74
+msgid ""
+"In the debit order header, select **`Bank`** in the **Bank Journal** "
+"field."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:125
+#: 1c8d0bc0e1044f0c83b0a0fe3fe67b2c
+msgid ""
+"**Warning:** You must assign the destination **Bank Journal** before "
+"confirming the batch. Attempting to click **Confirm Payments** with a "
+"blank bank journal triggers an `Invalid Operation` error:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:127
+#: 7b9d22c262e6423ca9a3ff2ecb279755
+msgid ""
+"![Missing Bank Journal validation error on payment "
+"order](../media/117.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:127
+#: d24eb5805d4d47e4b235731720a8729e
+msgid "Missing Bank Journal validation error on payment order"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:129
+#: c968cfc74ebd468092b6529c1f1dd9eb
+msgid "In the top action bar, click the dark blue **Confirm Payments** button:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:130
+#: e504863388254701b3533fe3849a4f0f
+msgid "The status pipeline advances from **Draft** to **Confirmed**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:131
+#: 95895d94eaf24db0bc8216226a4c1116
+msgid ""
+"CURQ assigns sequential batch identifier **`PAY0002`**, updates the "
+"chatter audit trail, and displays the **Generate Payment File** action "
+"button:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:133
+#: 6e800b6682fc4a2aba836013723dd347
+msgid ""
+"![Confirmed debit order PAY0002 in Confirmed state with Generate Payment "
+"File button](../media/118.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:133
+#: f17e273096f340fd8c624587b48a211e
+msgid ""
+"Confirmed debit order PAY0002 in Confirmed state with Generate Payment "
+"File button"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:135
+#: e3b98166ef9f488dadd3650a89ed7dc8
+msgid ""
+"In the top action bar, click the dark blue **Generate Payment File** "
+"button:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:136
+#: 735262a3a498469ca3eb8101f0fd0b9c
+msgid ""
+"CURQ compiles the batch into a standardized SEPA ISO 20022 XML direct "
+"debit file (`pain.008`) and opens the generated file record:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:138
+#: 7e3bbe2f912f4437b5bfe91a6623335a
+msgid ""
+"![Generated SEPA direct debit XML file attachment card "
+"sdd_PAY0002.xml](../media/119.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:138
+#: 69f274e12db44902b44f04ab26ced423
+msgid "Generated SEPA direct debit XML file attachment card sdd_PAY0002.xml"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:140
+#: ab26f5271e7c4e03a397d0e31643517d
+msgid ""
+"Click the **`sdd_PAY0002.xml`** file attachment link to download the XML "
+"file to your local computer."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:141
+#: 7931ba596ff94ab5a9d7d441533c119e
+msgid ""
+"Log in to your commercial banking portal and upload the downloaded XML "
+"file for processing."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:142
+#: 184a0f15a54f40468d740b985cd8cfa1
+msgid ""
+"In the top breadcrumb trail, click **`PAY0002`** to return to the debit "
+"order form, then click **File Uploaded to the Bank**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:143
+#: 166d396da76c4aa5b8794f82096dbb78
+msgid "The status pipeline advances to **File Uploaded**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:144
+#: d33f83a63ef44abc8780b18b44ef2123
+msgid ""
+"CURQ records the **File Generation Date** and **File Upload Date** "
+"*(e.g., `10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:145
+#: 0c16f9951904492996d3222108049411
+msgid ""
+"In the transaction line, the mandate sequence automatically transitions "
+"from `(first)` to `(recurring)` for future collection runs."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:146
+#: 581a2c347cbe431b9249a759fb29cf1d
+msgid ""
+"Locks the debit order against accidental duplicate generation or "
+"modifications:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:148
+#: c38347845b974863ad1d25b9a74914d7
+msgid "![Debit order PAY0002 in File Uploaded state](../media/120.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:148
+#: c889772496224db69379678ef0467281
+msgid "Debit order PAY0002 in File Uploaded state"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:150
+#: fbcdfa168a4143608f3cb5639b5fbfa7
+msgid ""
+"Updates linked customer invoices *(e.g., `INV/2026/00006`)* by adding a "
+"**`Payment Lines: 1`** stat button in the invoice header linking directly"
+" to the debit order:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:152
+#: 880b7fc0e86741f1a0fd6f2c9293f1b1
+msgid ""
+"![Customer invoice INV/2026/00006 with Payment Lines stat button linked "
+"to debit order](../media/121.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:152
+#: 3b4611f490e04a388b71ca781cef88f7
+msgid ""
+"Customer invoice INV/2026/00006 with Payment Lines stat button linked to "
+"debit order"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:154
+#: 905e7107872047e696082df682b9e72f
+msgid ""
+"The invoice remains open in **Posted** status with its residual balance "
+"awaiting physical cash clearance on the bank statement. This protects "
+"accounting integrity during the 2 to 3 day SEPA inter-bank processing "
+"window."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:158
+#: 926794b92c524a199d93168765359949
+msgid "1.4 Reconcile Incoming Batch Collections Against the Bank Statement"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:160
+#: 16dab13f9bcf41eaa4701f897dd15e15
+msgid ""
+"Once the clearing bank processes the direct debit file and credits the "
+"net collected funds to your bank account:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:162
+#: 7fcc74eca363409e8a684621e0eddfe0
+msgid ""
+"Navigate to **Accounting > Accounting > Bank Statements** and click **+ "
+"New** (or open an existing bank statement)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:163
+#: f598e6c1aac648feb52ea3a62e8d2f61
+msgid "In the statement form:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:164
+#: 82e68ea601824e1a980fc9da186c09cb
+msgid "**Reference**: Enter a statement identifier *(e.g., `BNK1/2026/00005`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:165
+#: 220aeb9dc0e34fde93d45ba86eee78cb
+msgid "**Date**: Confirm the bank value date *(e.g., `10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:166
+#: 8121b8999f5d49d1b601f4a9529f28f2
+msgid "Under the **Transactions** tab, click **Add a line**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:167
+#: 5f805bb5d0114d13a14895c629a8f57e
+msgid "**Date**: `10/30/2026`"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:168
+#: f47a7de5e035492c90ddef69a0ea23ee
+msgid "**Label**: Enter `Direct debit collection PAY0002`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:169
+#: 6d7038f6826c4ff4801040afc0816fdf
+msgid "**Partner**: Select `John Doe`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:170
+#: f7b4a4c855ed49c7a31fd9417cf44c00
+msgid ""
+"**Amount**: Enter `252.89` *(positive figure for incoming customer "
+"receipt)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:171
+#: ce82137751a541e5ad82f10b05878556
+msgid ""
+"**Ending Balance**: Update the ending balance to equal `Starting Balance "
+"+ 252.89` *(e.g., `€ 252.89`)*. If left at `€ 0.00`, CURQ displays a "
+"balance discrepancy warning:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:173
+#: dd495efba42a4a109c191eef9c899059
+msgid ""
+"![Bank Statement line with running balance mismatch warning before ending"
+" balance update](../media/122.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:173
+#: b2c56b69f5b0436bb8da13caea5c4475
+msgid ""
+"Bank Statement line with running balance mismatch warning before ending "
+"balance update"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:175
+#: e8f8a39974234a9db21bddae0007529c
+msgid ""
+"Save the statement. The computed balance matches the ending balance (`€ "
+"252.89`), and the discrepancy warning clears:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:177
+#: 214c772fadac424fa9d72b0de6511ac7
+msgid ""
+"![Saved bank statement BNK1/2026/00005 with balanced starting and ending "
+"balances](../media/123.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:177
+#: d72ecb4e0f9a4185b115694b4c38aeeb
+msgid ""
+"Saved bank statement BNK1/2026/00005 with balanced starting and ending "
+"balances"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:179
+#: bb471877059042caa0b2c87825e5f2f4
+msgid ""
+"Navigate to **Accounting > Dashboard** (or click the **Transactions** "
+"stat button in the upper-right stat bar of the statement)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:180
+#: ae66e843bf464d7ebff2020be67adad8
+msgid ""
+"On the **Bank** journal card, click **Reconcile** (or **Reconcile 1 "
+"Items**) to open the reconciliation interface."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:181
+#: f17f341055f3459d862ace488453e982
+msgid ""
+"The reconciliation engine automatically matches the incoming `Direct "
+"debit collection PAY0002` debit on bank account `1002010 Rekening-courant"
+" bank` (`€ 252.89`) against the customer receivable credit on `1101010 "
+"Handelsdebiteuren nominaal` (`€ 252.89`), activating the primary "
+"**Validate** button:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:183
+#: 29025e7db8b54e3fae338000dc65a609
+msgid ""
+"![Bank reconciliation interface showing matched direct debit collection "
+"line and active Validate button](../media/124.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:183
+#: 1b3efd4ed3ff4eeead4e1ee5ffa64b20
+msgid ""
+"Bank reconciliation interface showing matched direct debit collection "
+"line and active Validate button"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:185
+#: 188e4cdcc93f4830a15b3ead9e4e6771
+msgid "Click the dark blue **Validate** button:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:186
+#: 4d7727f9cb564a508fad850b2a553db3
+msgid ""
+"Posts the reconciliation journal entry, clearing the customer receivable "
+"balance into bank liquidity account `1002010 Rekening-courant bank`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:187
+#: f723b1cc20c24dc080b5e4f5a384ed17
+msgid ""
+"Transitions customer invoice `INV/2026/00006` from **Posted** to **Paid**"
+" with **Amount Due: € 0.00**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:188
+#: e70fd1edc4ba4a7c82e6b1f861f85685
+msgid "Open customer invoice `INV/2026/00006` under **Customers > Invoices**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:189
+#: ca62382ae7ac4662ad5cfae3774bd67e
+msgid "The green **PAID** ribbon displays across the upper right."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:190
+#: 79caecea7867438aa0dfa8c88c362d9c
+msgid "**Amount Due** recalculates to **`€ 0.00`**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:191
+#: 5e9b3df400bc4c048ba6d9796994c971
+msgid ""
+"Below the totals table, the payment widget records `Paid on 10/30/2026 € "
+"252.89`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:192
+#: 996c665b40444aefa3b24353f6f3ee6f
+msgid ""
+"The chatter audit trail logs the milestone: `Invoice paid: Not Paid to "
+"Paid (Payment Status)`:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:194
+#: 881f2e0f629949d2b162179e8eb8bef5
+msgid ""
+"![Customer invoice INV/2026/00006 in Paid state with green ribbon and "
+"zero amount due](../media/126.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:194
+#: 739a903cfc5a419d9fbd4c2d8dfbd0bf
+msgid ""
+"Customer invoice INV/2026/00006 in Paid state with green ribbon and zero "
+"amount due"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:196
+#: e6044f8a9b5d4d18863c95143ed47dd6
+msgid ""
+"*(Alternative Journal Items Reconciliation)*: If the bank statement line "
+"was validated as an unallocated customer receipt on account `1101010 "
+"Handelsdebiteuren nominaal` rather than matched during widget "
+"reconciliation:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:197
+#: 30cdcb35e25846d9ba334e5964a6562e
+msgid "Navigate to **Accounting > Accounting > Journal Items**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:198
+#: 70be3412d47a4d80bd341a30311116aa
+msgid ""
+"Filter by Account `1101010` and check the box for both the invoice debit "
+"line (`INV/2026/00006`, `€ 252.89`) and the bank collection credit line "
+"(`BNK1/2026/00005`, `€ 252.89`):"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:200
+#: 58e5c6f8e1ad4bde8464c3943263222f
+msgid ""
+"![Selecting matching customer invoice debit line and direct debit bank "
+"collection credit line in Journal Items](../media/125.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:200
+#: 4f5180d2bb434bbcb94f77078abe7ab6
+msgid ""
+"Selecting matching customer invoice debit line and direct debit bank "
+"collection credit line in Journal Items"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:202
+#: efe51570e0fd495c80bb27fcea2acb9b
+msgid ""
+"Click **Actions > Reconcile** to link both lines with a reconciliation "
+"identifier and mark the invoice as Paid."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:206
+#: fe0595cacc2043699eec3ac0c2bbbd4f
+msgid "2. Edge Cases and Compliance Guidelines"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:208
+#: 8833e40f819d49efbd369ce6d1410a7d
+msgid "**Debtor Reversals and Chargebacks (*Storno*)**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:209
+#: 23da2e9c4ef74a55b5e50d75cba97b9f
+msgid ""
+"If a customer disputes a collection or their bank rejects the debit due "
+"to insufficient funds (*Storno*):"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:210
+#: b7bfa625874645a7b6d179f89b5b1c75
+msgid ""
+"The bank statement will reflect a negative chargeback transaction line "
+"including bank rejection fees."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:211
+#: f1d5c13e04ef4ff4a90fa6fba49a34b7
+msgid "Open the reconciliation widget for the chargeback statement line."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:212
+#: 490399e0848f4083a19d80b4c0dcf9d8
+msgid ""
+"In the **Manual Operations** tab, debit the customer receivable account "
+"`1101010` for the principal amount to reopen the debt on the customer's "
+"balance."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:213
+#: afedb44a4b17416383776dd3264b6b28
+msgid ""
+"Allocate the bank chargeback penalty fee to expense account `4210040 "
+"Bankkosten`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:214
+#: 6d2cc661a7cc4d0b81680b0686b6e991
+msgid ""
+"Validate the reconciliation. The original invoice or customer debt is "
+"restored to open status for follow-up."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:215
+#: f19cbdad732043e7bd2232eec118fa23
+msgid "**CORE vs B2B Mandate Rules**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:216
+#: 608ba223f748498b80ff67ce52e5dfd0
+msgid ""
+"Ensure consumers are never registered under the B2B direct debit scheme. "
+"European banking directives mandate that CORE schemes be used for "
+"individual consumers and non-corporate entities."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:217
+#: 3680a00593eb4885a4ac71eecceb3a22
+msgid "**Mandate Cancellation**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:218
+#: 3c9d8b6c67214227b65408bee69466c2
+msgid ""
+"If a customer terminates their agreement or revokes authorization, open "
+"their record in **Customers > Banking Mandates** and click **Cancel**. "
+"Deactivated mandates are immediately excluded from future debit orders."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:219
+#: 75df31afd24c4418803f093ed75299a8
+msgid "**Duplicate Customer Contacts**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:220
+#: 192c5e6ed4244c6e86605ac910417f5f
+msgid ""
+"If multiple contact records exist with identical partner names, ensure "
+"the customer chosen on the invoice matches the partner record tied to the"
+" active banking mandate. Invoices billed to a twin partner record without"
+" registered bank details will fail validation during debit order "
+"generation."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:221
+#: 83dfea3be3f54241bdf4b24a0814ddc4
+msgid ""
+"During bank statement reconciliation, if the statement line Counterparty "
+"is assigned to twin Contact A while the invoice was billed to twin "
+"Contact B, the default partner filter will hide the open invoice. To "
+"resolve, remove the partner search filter in the reconciliation widget or"
+" merge the twin contact records under **Contacts > Action > Merge**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:225
+#: 1d702a61ae57460f94958273fd78ba87
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:227
+#: 43db190948c740efb9177e9a9eb14d82
+msgid "[Register and Reconcile Payments](./03-register-and-reconcile-payments.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:228
+#: 45d9b04c242442759fa28e7e86a0e2ac
+msgid ""
+"[Create and Validate Customer Invoices](./01-create-and-validate-"
+"customer-invoices.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:229
+#: 7589163643084d56ae50393149d41b4a
+msgid ""
+"[Import and Reconcile Bank Statements](./04-import-and-reconcile-bank-"
+"statements.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:230
+#: 33118197fc48490a9b428ff5b69d05d5
+msgid ""
+"[Payment, Bank, and Journal Entry Field Definitions](../settings-and-"
+"fields/04-payment-bank-and-journal-entry-field-definitions.md)"
+msgstr ""
+

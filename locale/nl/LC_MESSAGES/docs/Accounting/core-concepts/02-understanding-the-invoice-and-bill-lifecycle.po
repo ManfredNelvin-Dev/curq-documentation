@@ -1,0 +1,593 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:1
+#: fdafc5e63bc949ca8f4579610becc6f1
+msgid "Understanding the Invoice and Bill Lifecycle"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:3
+#: 17bda2234cc24ad9b6a74a30c52d8032
+msgid ""
+"This document explains the underlying accounting state machine, "
+"transaction locking rules, two-step payment clearing mechanics, and "
+"corrective adjustment lifecycles for customer invoices and vendor bills "
+"in CURQ Accounting."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:7
+#: deb699290cf946c7aa8efcfdd7e13735
+msgid "1. Core State Machine Architecture"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:9
+#: c529024ea2af465d849368ca6368037b
+msgid ""
+"Customer invoices and vendor bills move through an immutable finite state"
+" machine designed to enforce legal compliance, gapless audit sequencing, "
+"and double-entry general ledger integrity."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:37
+#: 58951d7a75654dd5b6466396fbb52b3a
+msgid "2. Lifecycle State Definitions"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:39
+#: 861c8a2b0cc84be1bdc29b5dfeace1d2
+msgid "2.1 Draft"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:40
+#: 58375106a3a1414c8bd94b1e08ecea36
+msgid ""
+"**Accounting Status**: Provisional document. No debits or credits are "
+"posted to the general ledger, and no account balances are affected."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:41
+#: 02c3cb9ccc434c6e9bb2c8fe0fec8cb5
+msgid ""
+"**Sequence Identifier**: The document holds a temporary internal "
+"identifier *(e.g., `Draft Bill` or `Draft Invoice`)*. No official "
+"statutory sequence number *(such as `INV/2026/0001` or "
+"`BILL/2026/10/0002`)* is consumed."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:42
+#: e9f4be1415234aea8036c9b7d2c35b96
+msgid ""
+"**Permissions**: Complete editability. Users can modify line items, "
+"quantities, pricing, tax classifications, analytic tags, or delete the "
+"record entirely without leaving an audit gap."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:44
+#: f9da5702bcdb41428751a7e625032eb1
+msgid "2.2 Posted"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:45
+#: ab2634034ad34363afce1daeee211dde
+msgid ""
+"**Accounting Status**: Legally validated transaction. CURQ automatically "
+"generates and locks balanced journal items in the general ledger:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:46
+#: 066d7c850a86486c9101977ee8248d07
+msgid ""
+"**Customer Invoice**: Debits Accounts Receivable (`1101010 "
+"Handelsdebiteuren nominaal`) and credits Revenue (`8001010`) plus VAT "
+"Payable (`1205010`)."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:47
+#: 49d46cdcbea54ab8b2cc038af7358d7a
+msgid ""
+"**Vendor Bill**: Debits Asset/Expense accounts (`0215010` or `7001010`) "
+"plus Reclaimable VAT (`1102010`) and credits Accounts Payable (`1203010 "
+"Handelscrediteuren nominaal`)."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:48
+#: bed34544f9f14e6fb1142b09cb6ea3f5
+msgid ""
+"**Sequence Identifier**: A permanent, gapless sequence number is assigned"
+" according to the journal's configured prefix and year *(e.g., "
+"`INV/2026/10/0001`)*."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:49
+#: cc952430e79a40eabba04ffe711315ca
+msgid ""
+"**Immutability**: Core accounting fields *(amounts, accounts, partner, "
+"taxes, and accounting dates)* are permanently locked to preserve legal "
+"compliance with tax authority audit standards."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:51
+#: 82960af090be4508af8dcada8c50c6d8
+msgid "2.3 In Payment"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:52
+#: 1ec6599799c44860a3f515a4aea6168c
+msgid ""
+"**Accounting Status**: Staged payment execution. The invoice or bill is "
+"linked to a registered payment voucher, but the transaction has not yet "
+"been reconciled against an official bank statement."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:53
+#: 4a13e48f9816458384d68eb64fe52aaa
+msgid ""
+"**Receivable / Payable Offset**: The trade balance (`1101010` or "
+"`1203010`) is marked as provisionally settled and offset against a **Bank"
+" Suspense / Clearing Account** *(e.g., `1003010 Stortingen onderweg`)*."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:54
+#: 4cea9a5e17934b9fa29b9dd6ee6c8ba9
+msgid ""
+"**Operational Purpose**: Prevents duplicate payments by alerting accounts"
+" payable/receivable clerks that a bank transfer, check, or SEPA order has"
+" already been issued for this document."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:56
+#: f062eca1420946b3bc99a7b547cd1482
+msgid "2.4 Paid"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:57
+#: b149ec11635a438985ce1889a457d46a
+msgid ""
+"**Accounting Status**: Fully settled and closed. The transaction has "
+"completed the full accounting cycle:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:58
+#: 7f78e62eeaf9470d83542a994331017c
+msgid "The legal invoice/bill was posted."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:59
+#: 2c50070069b546caa66e25743e5663dd
+msgid ""
+"The registered payment voucher was cleared against an imported bank "
+"statement line *(CAMT.053, OFX, or manual bank statement)*."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:60
+#: 7023f80fc4664a11bbc31fdecf8e5e06
+msgid "The `Residual Amount` on the trade account reaches exactly `€ 0.00`."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:61
+#: 39ac7a4a7db34aef8e2fb0f06e8f6119
+msgid ""
+"**Locking**: The invoice is archived in closed status and cannot be "
+"cancelled or altered unless the bank reconciliation is explicitly broken."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:63
+#: dfc165063a1d477fa9b6f90b17ac7250
+msgid "2.5 Cancelled"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:64
+#: a5f644a79500448e957af1d49782bb8c
+msgid ""
+"**Accounting Status**: Voided transaction. The journal entry lines are "
+"reversed or suppressed, ensuring zero balance sheet and P&L impact."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:65
+#: 69fd9c2606334475815189522775c210
+msgid ""
+"**Audit Trail**: Unlike a deleted draft, a cancelled posted record "
+"retains its assigned sequence number in the database with a `Cancelled` "
+"status marker to satisfy auditors that no invoices were erased from the "
+"numbering sequence."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:69
+#: 68d8614c78ac4e8da19531755ce3f621
+msgid "3. Two-Step Payment Clearing Mechanics"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:71
+#: e688457be06c4067a03bd611e319739b
+msgid ""
+"One of the most frequent points of confusion in double-entry bookkeeping "
+"is the distinction between **`In Payment`** and **`Paid`**. CURQ uses a "
+"rigorous **two-step clearing mechanism** to separate operational payment "
+"initiation from legal banking settlement."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:99
+#: 391628b1dd084df58146e497be259df7
+msgid "3.1 Step 1: Payment Registration (Operational Clearance)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:100
+#: 7a78b8ae560e4dcca49414bdf8b622df
+msgid "When you click **Register Payment** on a posted invoice or bill:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:101
+#: b28367f669b74f6fb204ffff5bc072e9
+msgid "CURQ creates an operational payment record."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:102
+#: e701aa98307a49e6aa76087a9db9e056
+msgid ""
+"The payment debits Accounts Payable (clearing the supplier debt) and "
+"credits the transit account:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:103
+#: 360f79a27e0645abb48ac17e6d19c1f1
+msgid "**Debit**: `1203010 Handelscrediteuren nominaal` (`€ 1,452.00`)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:104
+#: ac23c9f5ff02451bb82bb486361e186d
+msgid ""
+"**Credit**: `1003010 Stortingen onderweg` *(Bank Suspense / Clearing "
+"Account)* (`€ 1,452.00`)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:105
+#: c4f2ccb7eaad446f9de0a1600492522c
+msgid "The invoice status updates to **`In Payment`**."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:106
+#: 3002e681a4834258849bdcafdc1a7fa2
+msgid ""
+"The general bank ledger (`1002010 Rekening-courant bank`) is **not "
+"touched yet** because funds have not officially cleared the financial "
+"institution."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:108
+#: f125e45c5f4f4f1385204c8a232dbbb0
+msgid "3.2 Step 2: Bank Statement Reconciliation (Financial Clearance)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:109
+#: e73ccf15c95a45fda7067e9ecf4846dc
+msgid "When your company imports its official electronic bank statement:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:110
+#: 22bc3421d1ef43539d182f5ba5fb0c1b
+msgid ""
+"The bank statement line records the definitive withdrawal of funds from "
+"the financial institution:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:111
+#: d44a728e987e4ccc8431e34cd0d2cbfd
+msgid "**Credit**: `1002010 Rekening-courant bank` (`€ 1,452.00`)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:112
+#: 71b1c5b56afb4fe0b750cbb6c48b2eb2
+msgid ""
+"Using the **Bank Reconciliation Widget**, the accountant matches the bank"
+" statement line against the staged transit payment."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:113
+#: 67fde433b4164491ab0062f5ba425ea5
+msgid "CURQ posts the offsetting clearing entry:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:114
+#: 2f0668c9c52b48029828cc9955855410
+msgid "**Debit**: `1003010 Stortingen onderweg` (`€ 1,452.00`)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:115
+#: f6f7884e01864630abbbb29e4947ba4d
+msgid "The transit balance on `1003010` returns cleanly to **`€ 0.00`**."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:116
+#: da7fcd4c51744cc0b9c4e75d208aa87a
+msgid ""
+"CURQ updates the invoice status banner from **`In Payment`** to "
+"**`Paid`**."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:120
+#: 10d172b46f44457bb08d5dfd05880edd
+msgid "4. Partial Payments and Residual Balances"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:122
+#: 522fd575ff034679805ad2bf8bea68e0
+msgid ""
+"Business transactions often involve installments, split payments, or "
+"partial disputes. CURQ maintains continuous mathematical tracking through"
+" the **Residual Balance** metric:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:124
+#: 684aefb6b9034c8abe081cb07d1648d6
+#, python-brace-format
+msgid ""
+"\\textbf{Residual Balance} = \\textbf{Total Invoiced Amount} - \\sum "
+"\\textbf{Reconciled Payments}"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:126
+#: c1fec0c33d864c9eab3dde8c75951fd7
+msgid "**Execution Flow**:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:127
+#: b08cd5dd75d14b5ebd7aa309e8cacc2f
+msgid "An invoice is issued for `€ 1,000.00`. Residual balance is `€ 1,000.00`."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:128
+#: 7c9256a22c9e4cfca906b65d7ed06cd4
+msgid "The customer transfers an initial installment of `€ 400.00`."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:129
+#: 7b6e3116ec2e41d687950e9fef748873
+msgid "The payment is reconciled against the invoice:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:130
+#: 85f1c26990a04fc3a6dbd14a1c93ddcb
+msgid "`€ 400.00` of the Accounts Receivable line is matched."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:131
+#: 5c443c480ab94bdf8c3426be968bf22f
+msgid "The `Residual Balance` is recalculated to **`€ 600.00`**."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:132
+#: d0fa19ba15374b2f9eaf65ac1aae681e
+msgid ""
+"The invoice displays a prominent blue **Partial Payment** banner "
+"detailing:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:133
+#: be4d35d2aa3b4fbbb5bdd711bb21b87b
+msgid "Amount Paid: `€ 400.00` on date."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:134
+#: 72972681e73a4f27a98f74eb48140a8f
+msgid "Amount Due: `€ 600.00`."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:135
+#: cd6bcb08f858415d9410d55054530d24
+msgid ""
+"In the **Aged Partner Balance** report, only the remaining `€ 600.00` is "
+"aged into overdue buckets."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:136
+#: dbd1128c12324503a85810d2ab7077e5
+msgid ""
+"When the final `€ 600.00` payment clears, the residual balance reaches `€"
+" 0.00`, and CURQ marks the document as **`Paid`**."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:140
+#: 2533a153eefc472f904e6c8d2bd69432
+msgid "5. Corrective Lifecycles: Reversals, Credit Notes, and Refunds"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:142
+#: d8525edb83534f5dba408f6138082eb0
+msgid ""
+"Tax legislation strictly prohibits modifying or erasing posted invoices. "
+"To adjust or cancel a posted document, you must execute a formal "
+"accounting correction."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:164
+#: 9d405abca20143ea9bd60a2f943c8580
+msgid "5.1 Policy 1: Full Refund (Cancel and Close)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:165
+#: df933a3658a74729811e3fa8de666e3d
+msgid ""
+"Used when an invoice was issued in error or the transaction was cancelled"
+" entirely."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:166
+#: 9eedb8275e164661ab8914cac469ffdc
+#, python-format
+msgid ""
+"CURQ generates a credit note for 100% of the invoice amount, posts it to "
+"the general ledger, and automatically reconciles it against the parent "
+"invoice."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:167
+#: 336a2e2c766f4681b170c339fad6c014
+msgid ""
+"Both documents achieve a residual balance of `€ 0.00` and are archived in"
+" **`Paid`** status."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:169
+#: 9f94facc372a409f88adbc210469540a
+msgid "5.2 Policy 2: Reverse and Create Draft"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:170
+#: 5e7ee37e84e848229a6848156f054871
+msgid ""
+"Used when an invoice contains typos, incorrect tax codes, or wrong unit "
+"rates that require correction."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:171
+#: 159777ec2c0046f883ae435e8ae32f91
+msgid ""
+"CURQ generates and posts a full credit note to neutralize the original "
+"invoice, then immediately creates a new duplicate **Draft Invoice** pre-"
+"populated with the original lines."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:172
+#: 4f01222e698f4a229301397e9a2a3d8a
+msgid ""
+"The accountant fixes the error on the draft and posts the new invoice "
+"under the next sequence number."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:174
+#: fc55f77cf23b4da8a5d47fcf630a3bef
+msgid "5.3 Policy 3: Partial Credit Note (Price Concession / Return)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:175
+#: 44d2966396c2464283c801bf2eb7f17c
+msgid ""
+"Used when goods are damaged, items are returned, or a post-sale rebate is"
+" granted."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:176
+#: 338e51dde41849b6afb89cd616a278e9
+msgid ""
+"The accountant creates a partial credit note *(e.g., `€ 150.00` against a"
+" `€ 1,000.00` invoice)*."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:177
+#: 845b0cf4607c41d18dfa6ec1bbd473c1
+msgid ""
+"Reconciling the credit note against the invoice reduces the open customer"
+" debt to `€ 850.00`."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:181
+#: acd959cbdd214a5188651cbd55622d2c
+msgid "6. Fiscal Lock Dates & Immutability Rules"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:183
+#: 35d12858066b488d9343f32f91d18a9f
+msgid ""
+"To safeguard financial reports from retroactive tampering after tax "
+"returns (*BTW-aangifte*) and annual audits have been filed, CURQ "
+"implements **Fiscal Lock Dates**:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:185
+#: a2ab6983a0924228aba7a98ba21fce71
+msgid "**Tax Lock Date (*Blokkeerdatum voor btw-aangifte*)**:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:186
+#: b97086dfa2084aaf904e6881a5618e8f
+msgid ""
+"Set after submitting the monthly or quarterly VAT return to the Dutch tax"
+" office (*Belastingdienst*)."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:187
+#: 5c4402ac15c9404aafb2ed73cf9884dd
+msgid ""
+"Prevents any user from posting, editing, or cancelling invoices or bills "
+"with an accounting date falling on or before the tax lock date."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:188
+#: e90a8820b2db44cbad949500783821bd
+msgid "**All Users Lock Date (*Blokkeerdatum voor alle gebruikers*)**:"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:189
+#: 3c62fc77a08c43d6a50f6339c3a69c59
+msgid "Set after the external financial auditor signs off on the annual accounts."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:190
+#: 6ef4388fc37c49f0ab2e974c9e7382ea
+msgid ""
+"Hard-locks the entire general ledger for that fiscal year. No journal "
+"entries, adjustments, or reversals can be posted to the locked period "
+"under any circumstances."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:192
+#: fd4e4799ca2644aab673f03f5737a86b
+msgid ""
+"**Important:** If a vendor bill arrives late for a period that is already"
+" tax-locked, the **Accounting Date** must be set to the first day of the "
+"open fiscal period, while the **Bill Date** preserves the supplier's "
+"legal issuance date."
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:196
+#: 2fd25cfec2674ad4ac83f63b9054e1dd
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:198
+#: 1719c90547df4960b392fa9aeb8d38ce
+msgid ""
+"[Create and Validate Customer Invoices](../task-guides/01-create-and-"
+"validate-customer-invoices.md)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:199
+#: c4048aea89a84a279e6a0e3078801b25
+msgid ""
+"[Create and Process Vendor Bills](../task-guides/02-create-and-process-"
+"vendor-bills.md)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:200
+#: 8d4a489fd72a44e0b38d7cfc280f15d3
+msgid ""
+"[Register and Reconcile Payments](../task-guides/03-register-and-"
+"reconcile-payments.md)"
+msgstr ""
+
+#: ../../docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:201
+#: 14716008045041ea84459592954d8b0a
+msgid ""
+"[Customer Invoice and Vendor Bill Field Definitions](../settings-and-"
+"fields/01-customer-invoice-and-vendor-bill-field-definitions.md)"
+msgstr ""
+

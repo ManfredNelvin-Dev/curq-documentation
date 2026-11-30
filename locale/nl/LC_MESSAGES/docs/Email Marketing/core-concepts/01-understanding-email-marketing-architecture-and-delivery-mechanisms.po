@@ -1,0 +1,449 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:1
+#: a152fb7165a84736b01d6e0ed8ddc1ce
+msgid "Understanding Email Marketing Architecture and Delivery Mechanisms"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:3
+#: b37d411a9be0495396e83383bf74f700
+msgid ""
+"This document explains the underlying architecture, mail queue dispatch "
+"engines, deliverability mechanisms, bounce tracking protocols, and link "
+"redirection systems that power CURQ 18 Email Marketing. Understanding "
+"these architectural components enables administrators and technical "
+"marketers to optimize delivery throughput and safeguard domain sender "
+"reputation."
+msgstr ""
+
+#: ../../docs/Email 24e25fb272974f649138cf34623f19a0
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:7
+msgid "1. Architectural Overview: Transactional vs. Bulk Broadcast Pipelines"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:9
+#: e5ef2f8ed0484357ab176e272792a98a
+msgid ""
+"CURQ separates email operations into two distinct processing pipelines to"
+" isolate routine transactional notifications from mass marketing "
+"campaigns:"
+msgstr ""
+
+#: ../../docs/Email 8eb8fa783a924bfb9c42fd9d6a01f256
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:11
+msgid "**Transactional Mail Engine**:"
+msgstr ""
+
+#: ../../docs/Email 527cc8c449a143ec802247be2618e0d4
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:12
+msgid ""
+"Handles user-triggered communications, including sales order "
+"confirmations, customer invoice PDFs, password reset instructions, and "
+"internal chatter notifications."
+msgstr ""
+
+#: ../../docs/Email 2d582d74d8534036ac2d98b3ace85684
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:13
+msgid ""
+"Dispatched with highest priority through the primary corporate SMTP "
+"server."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:14
+#: cb088cce0ec7414a9d43b207a5d508b8
+msgid "Critical for real-time customer service and business continuity."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:16
+#: e583943b812b4d859a21e0b4a0b5ef7d
+msgid "**Bulk Marketing Engine**:"
+msgstr ""
+
+#: ../../docs/Email 07b512c8ab9c4376abedaf00215316ac
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:17
+msgid ""
+"Handles mass promotional campaigns, newsletters, and product updates sent"
+" to hundreds or thousands of contacts."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:18
+#: c42a941fbe554dd6ad3831f73577b39e
+msgid "Operates via asynchronous background queue workers with batch chunking."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:19
+#: d1bb47c81e2d4bf793f45ea18cd6d286
+msgid ""
+"Routes through dedicated outgoing SMTP servers to prevent bulk sending "
+"from impacting corporate email deliverability."
+msgstr ""
+
+#: ../../docs/Email 516b01e3d69d40f48ff554cf01e9c333
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:60
+msgid "2. Asynchronous Mail Queue Processing and Batch Throttling"
+msgstr ""
+
+#: ../../docs/Email 2253fac74f67477183070df278e31b09
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:62
+msgid ""
+"When a user clicks **Send** or a scheduled dispatch time is reached, CURQ"
+" does not transmit emails synchronously through the active browser "
+"session. Instead, it utilizes an asynchronous execution architecture:"
+msgstr ""
+
+#: ../../docs/Email 3595b21b10e94989b3ba768db83e5e85
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:64
+msgid ""
+"**Record Generation**: CURQ generates individual delivery trace records "
+"for each recipient, linking the target contact to the mailing document."
+msgstr ""
+
+#: ../../docs/Email 943cdc7435e142759774051a30fa3094
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:65
+msgid ""
+"**Cron Execution**: The scheduled job **Mail: Process queue** "
+"periodically inspects pending mailings in queued status."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:66
+#: e1dfc79147b1412cbdfb9144af4b31df
+msgid ""
+"**Batch Throttling**: The dispatcher slices recipient records into "
+"configurable chunks *(typically 50 to 100 messages per transaction)*. "
+"This protects server memory, prevents execution timeouts, and avoids "
+"triggering rate limits imposed by SMTP relay providers *(such as "
+"Sendgrid, Brevo, or Mailgun)*."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:67
+#: dbb6bf306a564292946850ae1227c7a6
+msgid ""
+"**Resiliency**: If a worker process fails midway through a broadcast, "
+"previously dispatched messages retain their sent status, allowing the "
+"next cron cycle to resume cleanly without duplicate deliveries."
+msgstr ""
+
+#: ../../docs/Email 1d45e157a5594edb857d570425ca4358
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:71
+msgid "3. Deliverability, Domain Authentication, and Bounce Tracking"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:73
+#: a7a913816e7b4beb933f9c51f782eb29
+msgid ""
+"To maintain high deliverability and avoid spam classification, CURQ "
+"integrates standard email authentication and feedback protocols:"
+msgstr ""
+
+#: ../../docs/Email 157b17b0fca84a29809a5697ffbce9ee
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:75
+msgid "3.1 Domain Authentication Protocols"
+msgstr ""
+
+#: ../../docs/Email 72eea53e620942859d4a24ba2e89377a
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+msgid "Protocol"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+#: e328a298d5764dd083ee193142209dfd
+msgid "Technical Mechanism"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+#: af543b70c1de4c678761ecf51cc8b676
+msgid "Deliverability Purpose"
+msgstr ""
+
+#: ../../docs/Email 8fba4ac461ab4ad1967491d4bd5873f3
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+msgid "**SPF (Sender Policy Framework)**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+#: ca608f17205d477287cd523ee8f32dd1
+msgid "DNS TXT record listing authorized sending IP addresses."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+#: d10e52bd9dbb4994b4b214d0f3f2c1bc
+msgid ""
+"Verifies that the mail server is authorized to broadcast on behalf of "
+"your sender domain."
+msgstr ""
+
+#: ../../docs/Email 71da5d10bea545b7813abb49fbce02fd
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+msgid "**DKIM (DomainKeys Identified Mail)**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+#: aad22e75bc41458a939cd3f9db6ae008
+msgid "Cryptographic signature embedded in outgoing email headers."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+#: fe7948fbf0704cafb70e2252be22e6fb
+msgid ""
+"Validates that message headers and body content were not altered during "
+"transmission."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+#: b805c4d7b953401faf9a9693f5a400bd
+msgid "**DMARC (Domain-based Message Authentication)**"
+msgstr ""
+
+#: ../../docs/Email 6c98b67f6f0d4ab49d0efb712ba0f0ba
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+msgid "DNS policy instructing receivers on handling failed SPF/DKIM."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+#: b665089f46484d0f84e1c1f38390e2c7
+msgid ""
+"Protects domain sender reputation and enforces strict inbox routing "
+"compliance."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:83
+#: ff3d5dc93c0148ffbd375eedece2a894
+msgid "3.2 Automated Bounce Handling via VERP"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:85
+#: f659876477434800860d751d60a3cd40
+msgid ""
+"CURQ employs **Variable Envelope Return Path (VERP)** to detect and "
+"process undeliverable messages automatically:"
+msgstr ""
+
+#: ../../docs/Email 5ded309a46e54cb6870f6624aa8b35a6
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:87
+msgid ""
+"Outgoing emails receive a customized `Return-Path` header formatted as:"
+"   `bounce-<mailing-id>-<contact-id>@yourdomain.com`"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:89
+#: b59d2add24504251b11a87711eee2b48
+msgid ""
+"When a remote mail transfer agent rejects the message, the bounce "
+"notification is returned to the unique VERP address."
+msgstr ""
+
+#: ../../docs/Email 7a75231644674fd4840e69a9ffeaa69f
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:90
+msgid ""
+"The CURQ mail gateway parses the incoming bounce, extracts the matching "
+"mailing ID and contact ID, and updates the recipient's trace status:"
+msgstr ""
+
+#: ../../docs/Email 64a97b9043ad4cb3a636349a8c423a0b
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:91
+msgid ""
+"**Soft Bounce**: Temporary issue *(e.g., recipient inbox full)*. Logged "
+"as bounced without immediately disabling the subscriber."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:92
+#: ee90cb1e207645a28ab35e33e5293a85
+msgid ""
+"**Hard Bounce**: Permanent delivery failure *(e.g., domain does not exist"
+" or invalid address)*. Automatically increments the contact's bounce "
+"counter and prevents future dispatches."
+msgstr ""
+
+#: ../../docs/Email 39da188dd00b40a7a8d4f6b50de0e880
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:94
+msgid ""
+"For complete field definitions and delivery tracking attributes, see "
+"[**Mailing and Campaign Field Definitions**](../settings-and-fields/01"
+"-mailing-and-campaign-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Email 67089d39260c4c6a87cf6dcc81509d65
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:98
+msgid "4. Architectural Comparison Table"
+msgstr ""
+
+#: ../../docs/Email 26ce50596d684f2ca4bff9dfc5f25207
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+msgid "Operational Dimension"
+msgstr ""
+
+#: ../../docs/Email 13c751c0fe3247089169bf7f640fce7f
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+msgid "Transactional Mail Pipeline"
+msgstr ""
+
+#: ../../docs/Email 2b96cf4cdc1f422598a54ee600dfe9a3
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+msgid "Email Marketing Broadcast Pipeline"
+msgstr ""
+
+#: ../../docs/Email 039e3e0e552e4ea1aed6da46fc713b58
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+msgid "**Core Focus**"
+msgstr ""
+
+#: ../../docs/Email 7d89310d56bc42a4993e28683e2a88b6
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+msgid "System notifications and chatter messages"
+msgstr ""
+
+#: ../../docs/Email 1c93f9cea3f34c5a95a37d3d6d034551
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+msgid "Marketing campaigns, subscriber lists, and delivery tracking"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+#: ec634dae4bf14870bb59123328cb3e8f
+msgid "**Execution Trigger**"
+msgstr ""
+
+#: ../../docs/Email 56835fb7146b4d71b4efdf1a50fbb10c
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+msgid "Real-time user or business workflow event"
+msgstr ""
+
+#: ../../docs/Email 16e59ab541e64bb097b8ad89f537e6d4
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+msgid "Asynchronous cron scheduler with batch throttling"
+msgstr ""
+
+#: ../../docs/Email 224348856df545069b6a4ea13823c6d7
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+msgid "**Server Routing**"
+msgstr ""
+
+#: ../../docs/Email 696e866135cb453aab8bc1d149d315e1
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+msgid "Primary system SMTP server"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+#: ff4f844ba92444a38073d9c48eadde4c
+msgid "Dedicated Outgoing Mail Server option"
+msgstr ""
+
+#: ../../docs/Email 446d97b319844d7cb35aa15032af3af6
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+msgid "**Bounce Handling**"
+msgstr ""
+
+#: ../../docs/Email 39312144b4714b31bb927a5453f45392
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+msgid "System administrator alert"
+msgstr ""
+
+#: ../../docs/Email 472cf661d12d4068be460a73c0472879
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+msgid "Automated VERP extraction and contact bounce counter"
+msgstr ""
+
+#: ../../docs/Email 386902776aa6412ca1b3f23f5af60f2b
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+msgid "**Unsubscribe Handling**"
+msgstr ""
+
+#: ../../docs/Email 07c20a17b950428087405dcdb899680b
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+msgid "Not applicable (transactional notices)"
+msgstr ""
+
+#: ../../docs/Email 96d5f51ad5014a5a934959f032a2d5f5
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+msgid "Automated unsubscribe handling and global blacklist enforcement"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+#: ca7ff779e315493283adbb59c6230cc4
+msgid "**Link Tracking**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+#: a9446dfaab484d059194a55b3c7c2644
+msgid "Disabled by default"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:21
+#: a208819eb8084b558cd609b02dfb5049
+msgid "Automatic click tracking with campaign analytics"
+msgstr ""
+
+#: ../../docs/Email 3baaf421e89340809c77a319ac659735
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:111
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Email 75919f428b864e45a6f3e6840d8f30a6
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:113
+msgid ""
+"[Understanding Campaign Lifecycles and Subscriber Governance](./02"
+"-understanding-campaign-lifecycles-and-subscriber-governance.md)"
+msgstr ""
+
+#: ../../docs/Email 2ee578be45f3467c8aa2c8a8bcad9077
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:114
+msgid ""
+"[Design, Schedule, and Send Email Mailings](../task-guides/04-design-"
+"schedule-and-send-email-mailings.md)"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:115
+#: Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:116
+#: c834a6066e1e4c678dc0e66d51538be4 fcca7653a28f44d794f2663d9451220e
+msgid ""
+"[Mailing and Campaign Field Definitions](../settings-and-fields/01"
+"-mailing-and-campaign-field-definitions.md)"
+msgstr ""
+

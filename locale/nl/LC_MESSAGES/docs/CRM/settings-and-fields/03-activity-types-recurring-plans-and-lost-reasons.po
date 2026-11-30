@@ -1,0 +1,577 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md:1
+#: 795459a31ce5497b88e190adbd9b7d8e
+msgid "Default Deal Tags, Lost Reasons, and Activity Specifications"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md:3
+#: 157b5c0dcaca440588c16e85c1934150
+msgid ""
+"This document details the configuration parameters, interval formulas, "
+"and status codes for activities, subscription revenues, and lost deal "
+"tracking in CURQ."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md:7
+#: ee7d68e1300149898ddf36f93f59a128
+msgid "1. Activity Type Specifications"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: d22fa752367f41f4913cb5fb64e78d43
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 3160f8c9ab3d41c993bed8780ff670b0 cd95e3e93e484274876024c7321bb7b6
+#: e11c805e89f0413085fb100189c18c6b
+msgid "Description"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 5e0c23d2c093462b9b9065b47bb4576b
+msgid "**Name**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 0abca303e398499290975e1bcbaa8894
+msgid ""
+"The action title displayed on scheduling menus and task lists (e.g., "
+"`Call`, `Meeting`)."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 642d4e3bca634ca0a8642f1937865407
+msgid "**Action**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 308c31ec45704dbc82823665f0e918a5
+msgid ""
+"Triggers specialized system behaviors (e.g., `Meeting` opens calendar "
+"booking; `Upload Document` prompts file attachment)."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: dd6d2a8c29814d16869dd24ce86086f1
+msgid "**Delay**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: fe0a78e4602a40699fba0cbb51552489
+msgid "Default number of days from creation until the activity is due."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: e2c8d3108fdc4ada852162de18dd2d82
+msgid "**Delay Unit**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 80bc46f2aeca4219971b40fa7c4728e3
+msgid ""
+"Time metric added to the current date when computing the due deadline "
+"(`Days`, `Weeks`, `Months`)."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: a840649d9ab247c293dae31e6e506e94
+msgid "**Icon**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 2dd5fc2260484399ae1de9cb0ac6cde4
+msgid "Visual glyph rendered on Chatter activity buttons."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 2fba2cb7bc7b4db89ebb4dfd2d58cb28
+msgid "**Default User**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 880d63cec96f4934b60076493808e168
+msgid "Specific user automatically assigned when this activity is scheduled."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 68b0f5642efa49acbf5cd0230796426d
+msgid "**Chaining Type**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 5e7d5c9b83ab4d10a3bf4b33a897b5e6
+msgid ""
+"Whether marking this activity done prompts a user to schedule a follow-up"
+" or automatically launches a pre-configured task."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md:21
+#: 902f49e921b5485ab15e29f80d1910f7
+msgid "2. Activity Plan Structure"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: e137cd42b851402bbf207abf9c8e4ffb
+msgid "Property"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 75a45490dabe40afbb6c187aa761cd05
+msgid "**Plan Name**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: e9597dc596a848cea3a683e840cf2f8a
+msgid ""
+"The workflow identifier (e.g., `Onboarding`, `Enterprise Discovery "
+"Sequence`)."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: d297e936e7b64115bcb7fdd708ac2465
+msgid "**Model**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 3cdb99b730094aeb85e6eb7186475b66
+msgid "Target database model (`Lead/Opportunity`)."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: f923cb4ee9134512a7da0647512901f5
+msgid "**Activities To Create**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 91bf70f1b88447fe83386e66c6126bca
+msgid "Sub-table defining the sequential activity tasks launched by the plan."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 4b27d528dc4b456f8ff906d655d1d1d1
+msgid "**Activity Type**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 44a97ad5e8124b4682d48a74c65a12c5
+msgid "The specific interaction type (e.g., `To-Do`, `Call`, `Meeting`, `Email`)."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: b1a61ef21ff4462eb30bdaf48f37637a
+msgid "**Assignment**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 22113e8e4f9d475587dda8f8057b4c67
+msgid "Role assignment policy (`Ask at launch`, `Salesperson`, or specific user)."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 36f912a94ee845afa268c4ae2f77930e
+msgid "**Interval & Unit**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 140e8175edcd4a89b4b40eac02ee6280
+msgid "Delay duration and metric relative to plan trigger (e.g., `1 days`)."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 593e10bd34a34981931e5b2b74d6d947
+msgid "**Trigger**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 97d5fa84d5314c769f1c219b123a22a3
+msgid "Execution anchor timing (e.g., `Before Plan Date`, `After Plan Date`)."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md:35
+#: fc5908e7fdce4be09f9f53c197b2d0a6
+msgid "3. Recurring Revenue Plan Intervals"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 4f3a96a689634252bb731786d17a1efd
+msgid "Plan Name"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: bfbc562733394434a86d7d3839f5c3f2
+msgid "# Months"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 0fde94697b6d49f69fb12b19a8f2277d
+msgid "Expected MRR Normalization Formula"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 13b665934dd34ff69e0dcb03f1969c73
+msgid "**Monthly**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 1a931df30b6d4d2e9dcf0a32dc72dceb
+msgid "1"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 84887a796959460b9e01f96559ab22a4
+msgid "`Total Amount / 1`"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 7b7b5e4dd3ef42de851bf2c9cb66304e
+msgid "Standard recurring monthly retainer or software subscription."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 10fea31b13e84dcbb42ad825acab55b5
+msgid "**Quarterly**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: e6493635498949cbae15756cc2706bcd
+msgid "3"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: af50f2d0833541698cfce0558445dee7
+msgid "`Total Amount / 3`"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: aaefc814486247248772611a4bb26015
+msgid "Quarterly service agreement normalized to monthly revenue."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: c0560529c1d8427e8b4267036fdb5774
+msgid "**Bi-annually**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 02502c4ea689494892ca6915cdc2d12e
+msgid "6"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 36f4647e48204fcc8eeaec15fb0ae2df
+msgid "`Total Amount / 6`"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 5930fa6f1c074587a06e520704c62090
+msgid "Six-month contract agreement normalized to monthly revenue."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 47107844ed41445b9e4c8ada89adaa40
+msgid "**Yearly**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 10a1a7ae9613424187a18f0ab93b4b49
+msgid "12"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 5c98f25dc99448a0a49e2b335ed944ab
+msgid "`Total Amount / 12`"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 25c8609cbd994832a1a03fcc3f136721
+msgid "Full-year annual subscription normalized to monthly revenue."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: dc42f9da17e34ea798f5b4f1e8b1c9fb
+msgid "**Over 3 years**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 63e827646a8a46e69abce97158e35a93
+msgid "36"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: fe53940626e74a3485ddbf1bfdfaf7de
+msgid "`Total Amount / 36`"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: be796da04cea4db5a767a69ee8ff6f77
+msgid "Three-year enterprise contract normalized to monthly revenue."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: ecc16210c61d40f7b3494a2542c9f938
+msgid "**Over 5 years**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: f4c3d2b2e6c141c38d95677e3e20e52a
+msgid "60"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 6d4422dd8c0740cf83f5164b7cd3c1b8
+msgid "`Total Amount / 60`"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 12ba634d83354b2eac2b13c591100c89
+msgid "Five-year long-term agreement normalized to monthly revenue."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md:48
+#: 6c54e12715174a1dbf322513b0f4c122
+msgid "4. Default Deal Tags"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 2b3dfa1a5e6644ec8e82c790b6166267
+msgid "Tag Name"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 45f788ec54bf4974b6753a64633dd1c1
+msgid "Display Color"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 1480a0c277a548699edf2bf62662de2b 59fba0b55d414b16abf76ad2633a8b76
+msgid "Analytical Significance"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 82a77887027049bc90b45d31abc165ae
+msgid "**Enterprise**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 61b754f938e64fed8f667fd72704654f
+msgid "Blue"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 347ff45d85ae4a86b01aa8b771237e1c
+msgid "Flags high-value corporate deals requiring multi-stakeholder management."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 8293c16383e44c729540269bc743e223
+msgid "**Consulting**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 25812c95a4da45628567e1e1f2ed549b
+msgid "Purple"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: af2220d0504441e1bafdaff3337d5ba0
+msgid "Categorizes professional services, implementation, and advisory scopes."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 7dfc8ddf02c04db88615881a47bcc954
+msgid "**Software**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 1a5a1d9e50f749cb974700f7c2b0e5a1
+msgid "Green"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 0367305f32de4907a9a4bc7c144f21f2
+msgid "Flags recurring software licensing and cloud platform contracts."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 9c9ddc86a3624fc8ae507150835d3825
+msgid "**Urgent**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 62a954276cf94c2c940f4e6193cedc59
+msgid "Red"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 02f6bcacbefb4281b1324f45f81b8f39
+msgid ""
+"Marks priority deals requiring immediate executive escalation in the "
+"active quarter."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 176e36d4987040048965a7ae4eacbc42
+msgid "**Renewal**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 2eca18cff6b14363b6bb385636cb3a70
+msgid "Orange"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 5ab1d2b7efb14c74b48b36372c60898d
+msgid ""
+"Distinguishes recurring client contract renewals from net-new business "
+"acquisitions."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md:60
+#: b9486625ad694b8fadb6d138a214c1e0
+msgid "5. Standard Lost Reasons Catalog"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 0c97e04110204b158f8ce72b1dac08bb
+msgid "Lost Reason"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 09f70e860cc74d5698abc8712ac18339
+msgid "Suggested Use Case"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 1a1c0586ee844237bd9b1d46e80918a9
+msgid "**Too Expensive**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 8f1aae6c4cbd4795a56951317a4d70a9
+msgid "Prospect cited pricing, license fees, or prohibitive implementation costs."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: c3a3969611d74f8ea10f3966d69609bb
+msgid "Flags commercial pricing pressure or budget misalignment."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 1f84f2d3e0bc4427940b10dce7476ad5
+msgid "**We Don't Have People/Skills**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: d5899e0a884546af9eacf6bee3e1f76a
+msgid "Technical scope or custom requirements exceeded current delivery capacity."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: fa0a8c9ea9084107b82ae5450b537c95
+msgid "Identifies internal staffing or technical roadmap gaps."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 77f330769d4d4b41bb51fd6ec7405d92
+msgid "**Not Enough Stock**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: ee50d9eef4634d70bdfe77c275429013
+msgid ""
+"Required product inventory or hardware units could not meet delivery "
+"timelines."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 50a687a04c8f4a869792aae77c8f1cef
+msgid "Indicates supply chain or inventory replenishment constraints."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 43d4fab983f149be90b21eebd207a223
+msgid "**Competitor Selected**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: ffc58c0730d1459b940454ae1b8e726e
+msgid "Prospect opted for an alternative vendor or competitive offering."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 83df83d50b7a434784c3a24de37af2d7
+msgid "Feeds competitor market intelligence and displacement reporting."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 895d46112e1f4b3da92cf26be946e5ce
+msgid "**Budget Cancelled**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 09afc0922cfa47d0882e10d50a0a790b
+msgid ""
+"Client executive leadership cancelled internal funding or project "
+"initiative."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md
+#: 57b60124d7974c99afc8fb909857c2e6
+msgid "Categorizes macroeconomic or client-internal project cancellations."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md:72
+#: 7e98d69906184fc6b06fbaab4d35ba8b
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md:73
+#: d82aad5c5db340189727060010db26cf
+msgid ""
+"[Schedule a Follow-Up Call and Manage Sales Activities](../task-guides/04"
+"-schedule-and-track-sales-activities.md)"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md:74
+#: bbd330fab59446a9a0fd98195248e2da
+msgid ""
+"[Configure Standardized Lost Reasons and Deal Tags](../task-guides/07"
+"-configure-lost-reasons-and-tags.md)"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md:75
+#: 53a5a4d33f12448dafd9e88671059e1a
+msgid ""
+"[Configure Recurring Revenue Plans](../task-guides/08-configure-"
+"recurring-revenue-plans.md)"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md:76
+#: 9e2a64777b5243cdb23261ff1790412d
+msgid ""
+"[Configure Activity Types and Automated Activity Plans](../task-guides/09"
+"-configure-activity-types-and-plans.md)"
+msgstr ""
+

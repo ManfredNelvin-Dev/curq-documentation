@@ -1,0 +1,373 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:1
+#: 0716264e1980492da7ac55abf005cae3
+msgid "Understanding Unified Business Communication and Chatter Architecture"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:3
+#: 8967bd5a5551451c93720c41976a091e
+msgid ""
+"This document explains the architectural principles, information "
+"topology, and business philosophy governing communication in CURQ, "
+"contrasting the common operational failures of fragmented third-party "
+"messaging tools with CURQ's unified chatter architecture."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:7
+#: ee84427c7e95493582ae4b04ddbdd585
+msgid ""
+"1. The Business Problem: Fragmented Communication and Context "
+"Disconnection"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:9
+#: 32d19fda437e4d4e80bd396de9e97a9c
+msgid ""
+"In modern business environments, employees rely heavily on digital "
+"communication to manage daily operations. However, traditional enterprise"
+" architectures almost universally separate the software where work is "
+"executed (ERP, CRM, Invoicing) from the software where work is discussed "
+"(email clients, standalone instant messaging apps like Slack or Microsoft"
+" Teams, and personal phone chats):"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:20
+#: 3779d6bd360348049ab5459dc34851e7
+msgid ""
+"This structural division introduces severe operational vulnerabilities, "
+"financial blind spots, and communication overhead:"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:22
+#: 06166a6254344b80ac758738eaea55f3
+msgid "2. Disjointed Transactional History and Lost Operational Context"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:23
+#: 34f3959dd65944138d7c802aad57211d
+msgid ""
+"When a client contacts a sales representative to request an urgent price "
+"concession or custom delivery timeline, the conversation typically "
+"unfolds in a private email thread or an ad-hoc direct chat. When the "
+"order is finally entered into the ERP system, the rationale behind the "
+"special discount or customized fulfillment terms remains trapped in the "
+"salesperson's private inbox."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:25
+#: 439c794c6b184999b86b9dc3a187ea38
+msgid ""
+"**Information Asymmetry**: Colleagues in warehousing, accounting, and "
+"order fulfillment see only raw data entries (such as a discounted line "
+"item or an unusual delivery destination) without knowing why those terms "
+"were agreed upon."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:26
+#: 110dbe4abea3489398d53c6f22f856df
+msgid ""
+"**Employee Turnover Risk**: When account managers leave an organization, "
+"their private email boxes and isolated chat histories are archived or "
+"deleted. The institutional memory of long-standing customer "
+"relationships, previous verbal commitments, and past resolutions "
+"evaporates overnight."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:28
+#: 132b101f4a9340d383f55382b47d9086
+msgid "3. Lack of Verifiable Commercial Audit Trails"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:29
+#: c6eae0577b234bc98311b51d39e657d3
+msgid ""
+"Commercial transactions frequently encounter post-sale disputes—such as "
+"disagreements over billable hours, disputed invoice line items, or "
+"unacknowledged shipping delays."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:31
+#: 5e409f2635434ebf8f94bc1bdb999b6d
+msgid ""
+"In segregated software stacks, reconstructing the timeline of events "
+"requires cross-referencing email timestamps, searching chat logs, and "
+"interviewing multiple team members."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:32
+#: e8f067f415cb4b6c86780cb33d53d3f0
+msgid ""
+"Critical internal decisions (such as a sales manager approving a risky "
+"credit extension) are often documented only as unrecorded verbal "
+"agreements or unlinked chat messages, creating substantial legal and "
+"financial exposure."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:34
+#: abb6469062d9425d959bb80367e4b801
+msgid "4. Notification Fatigue and Context Switching"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:35
+#: 396b89c12f0e4401b2dff3974a8460d3
+msgid ""
+"Operating across multiple independent messaging tools forces knowledge "
+"workers into a state of continuous context switching. Employees spend "
+"significant portions of their workday toggling between spreadsheets, "
+"email clients, and external chat windows, copying and pasting invoice "
+"numbers, lead titles, and customer references back and forth simply to "
+"establish basic conversation context."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:39
+#: bac8528240694b1f8d8a19fd9a05e740
+msgid "5. How CURQ Solves It: The Unified Communication Fabric"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:41
+#: fb33406f558640d9860b63ef667f73ee
+msgid ""
+"To eliminate information fragmentation and communication blind spots, "
+"CURQ embeds real-time messaging directly into the foundational data model"
+" of the business suite."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:52
+#: a82a598628a147058052c175393b40eb
+msgid "6. The Record Chatter Architecture"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:53
+#: 7af342faac8a4b8d9328d9c851d57c55
+msgid ""
+"Rather than treating communication as a separate, external layer, CURQ "
+"binds conversation threads directly to the specific business records they"
+" discuss:"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:55
+#: ad3d658bb4144a6fa94ba98e0550d99d
+msgid ""
+"**Living Transaction Records**: Every commercial entity—including CRM "
+"Opportunities, Customer Contacts, Sales Quotations, Delivery Orders, "
+"Vendor Bills, and Helpdesk Tickets—possesses a built-in communication "
+"ledger known as the **Chatter**."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:56
+#: 6d281cdfc6514c329a9081d3b2d58e65
+msgid ""
+"**Zero Ambiguity**: When an employee comments on a Quotation, the context"
+" is inherent and immutable. There is no need to copy customer names, "
+"paste transaction numbers, or explain background parameters. The "
+"conversation is anchored permanently to the exact record, complete with "
+"version history and timestamped audit logs."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:57
+#: 334d9321b8c64fa694a5f15df2bd4b23
+msgid ""
+"**360-Degree Operational Visibility**: Anyone with authorized access to a"
+" business record can open its Chatter pane and review the entire "
+"historical transcript of customer interactions, internal decisions, and "
+"status transitions from the day the record was created."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:61
+#: f28712a3ccf9413a86206acd36f993e8
+msgid "7. Architectural Segregation: Internal Notes vs. Customer Messages"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:63
+#: 4e10299dabd84ff5b146231fd77f5980
+msgid ""
+"A critical requirement of enterprise communication is the strict "
+"demarcation between internal collaboration and customer-facing "
+"correspondence. CURQ enforces this architectural boundary directly inside"
+" the Chatter engine:"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:81
+#: f0b461be939348dab8ee9821a225f15f
+msgid "8. Log Note: Private Operational Alignment"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:82
+#: 926ea0f9e0a246a49cad7c0b2c0af1c2
+msgid ""
+"Internal notes provide a safe space for internal teams to debate pricing "
+"margins, assess customer creditworthiness, flag warehouse shortages, or "
+"seek management approvals."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:83
+#: f52aab91c4bc470dbacd52961497b637
+msgid "Notes are visible exclusively to internal system users."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:84
+#: a5a21be53d1343848cd5352f166c9261
+msgid "External customers and portal users are completely blind to logged notes."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:85
+#: 44a7f5dea06444e699dc6fbcee049fde
+msgid ""
+"Tagging a coworker with an `@mention` inside an internal note notifies "
+"them immediately without exposing internal remarks to the customer."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:87
+#: d511e0b668d64ece8723eda2da27337d
+msgid "9. Send Message: Customer Engagement with Automated Email Gateway"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:88
+#: e575be2c085649f9b4eeac37118959e4
+msgid ""
+"When a team member sends a message from the Chatter, CURQ automatically "
+"formats the content into an outbound email delivered to all external "
+"followers linked to the transaction."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:89
+#: 142b1a2bbacb4a6bb7869c68b520bd69
+msgid ""
+"When the customer replies to that email from their standard mail client "
+"(e.g., Gmail or Outlook), the CURQ Mailgate intercepts the incoming "
+"message, matches the cryptographic message header to the origin record, "
+"and appends the reply directly into the record's Chatter stream."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:90
+#: a621fd9b141047d0a3799b8719e84edf
+msgid ""
+"The entire bilateral correspondence remains organized on the document "
+"without requiring sales reps to manage manual email filing or forwarding "
+"rules."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:94
+#: d3c0b39e065c45bb8a56d993112ea3b5
+msgid "10. The Central Inbox: Triage Without Notification Chaos"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:96
+#: 2f2e09f6f3ae42f393b50a4fed45e903
+msgid ""
+"Traditional messaging systems rely on aggressive push notifications that "
+"fragment attention and interrupt productive work. CURQ adopts an inbox-"
+"centric notification model designed to balance real-time responsiveness "
+"with deep focus:"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:98
+#: f0e2f9cc9dc4431eaf2fc5be46790c4b
+msgid "11. Pull-Oriented Workflow Triage"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:99
+#: 629aa00bd9f344c380fb778dcabbbe6c
+msgid ""
+"Notifications generated by `@mentions`, followed document changes, and "
+"direct inquiries flow into a single, prioritized **Inbox**."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:100
+#: 98f854f582ee42ce8381a0bc6d4b5157
+msgid ""
+"Users process notifications as discrete actionable items: reviewing "
+"context, replying directly from the inbox feed, and marking items as "
+"done."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:101
+#: 58dab66086fd4f91887ee11f13987d53
+msgid ""
+"Once marked as read, notifications move into **History**, preserving a "
+"zero-inbox state that eliminates anxiety while preventing critical tasks "
+"from falling through the cracks."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:103
+#: 1b3b8c3bf7ca44f8be0b34a2c7e5b8e7
+msgid "12. User-Driven Delivery Modes"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:104
+#: 79331d8fccea407eb02f7cd9812b31e3
+msgid ""
+"CURQ accommodates varying operational habits by allowing employees to "
+"select their notification delivery channel:"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:105
+#: a4395d4c10ca4ed5a69558ff7921d8ee
+msgid ""
+"**Platform-Centric Employees (Handle in Odoo)**: Keeps all communications"
+" strictly inside the web platform, eliminating internal corporate email "
+"overhead."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:106
+#: 75713e178e8f4c478da5710549fe4050
+msgid ""
+"**Mobile / Occasional Users (Handle by Emails)**: Dispatches updates to "
+"corporate inboxes for executives or field personnel who interact with the"
+" system infrequently."
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:110
+#: 45a1009b00db4eedb7c3e4c22c93587d
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:111
+#: 8bbeb1c5fff346809a55b1b2c6862466
+msgid ""
+"[Understanding Channels, Collaboration, and WebRTC Architecture](02"
+"-understanding-channels-collaboration-and-webrtc-architecture.md)"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:112
+#: c11134ac772b486aacda3da56059d792
+msgid ""
+"[Collaborate Using Record Chatter](../task-guides/09-collaborate-using-"
+"record-chatter.md)"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:113
+#: d8b51eb294c94462a717a0792f34d73a
+msgid ""
+"[Configure Notification Preferences and Do-Not-Disturb](../task-guides/05"
+"-configure-notification-preferences-and-dnd.md)"
+msgstr ""
+
+#: ../../docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:114
+#: ca81a80fccfe46dfaf212b56d844f1c5
+msgid ""
+"[Notifications and User Preferences Specifications](../settings-and-"
+"fields/02-notifications-and-user-preferences-specifications.md)"
+msgstr ""
+

@@ -1,0 +1,562 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:1
+#: 66c6ef87f8a3438f9104d1dc2a89d6a2
+msgid "Overview & Track Your First Lead from Inquiry to Won Deal"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:3
+#: fdf6a647e5dd4e598cec7999f8cab311
+msgid ""
+"Welcome to CURQ CRM. The **CRM** application serves as the pipeline "
+"intelligence and prospect engagement center. It provides end-to-end "
+"visibility into the customer acquisition journey, transforming raw "
+"inquiries into qualified pipeline opportunities, coordinating team "
+"follow-up activities, and synchronizing commercial proposals directly "
+"with Sales."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:5
+#: 98b14527ddd44ed180d855a81eb7ce15
+msgid ""
+"In this tutorial, you will build a clear mental model of how CURQ "
+"organizes the sales cycle and complete a hands-on exercise to track your "
+"first lead from initial inquiry to won deal in 4 quick steps."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:9
+#: 0f534e3fe73f492f8834d7ccb2353dd9
+msgid "1. Hands-On Exercise: Track Your First Lead from Inquiry to Won Deal"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:13
+#: eaabeb16ebba458fae659966c43099fb
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:14
+#: d8056cc92da04a949d8b4937ab75c789
+msgid "Access to a standard CURQ instance with the **CRM** app installed."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:15
+#: 030295bec126447bafe05ae595981b4f
+msgid ""
+"Standard default pipeline stages (*New*, *Qualified*, *Proposition*, "
+"*Won*). No special configuration is required."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:19
+#: eff50cb2f93948c38dd269842c03aef9
+msgid "1.1 Open the Pipeline and Create an Opportunity"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:21
+#: 8796400f3b254571a1f2d16bc19776b3
+msgid ""
+"From the main CURQ dashboard, click the **CRM** app icon to open **My "
+"Pipeline**."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:22
+#: baa69576c2ec49a3b341fb5d5f18243b
+msgid ""
+"Notice the visual columns representing pipeline stages: **New**, "
+"**Qualified**, **Proposition**, and **Won**."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:23
+#: 472cb4fe62b54a83b9c5d5078d8a3ff6
+msgid ""
+"At the top left of the pipeline view, click the **New** button (or click "
+"the **+** Quick Add button at the top of the **New** column)."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:25
+#: 0f3948858b454de997f242627c4dd224
+msgid "![CRM Pipeline Kanban creation buttons](../media/001.png)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:25
+#: 6f283411a92445c8a1c0b68aa6186acd
+msgid "CRM Pipeline Kanban creation buttons"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:27
+#: bfc72e03290c4e21bea83d3f83114544
+msgid "Enter the primary opportunity details:"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:28
+#: 63d29c89960943008b528eaf51ed95d7
+msgid "**Opportunity**: Type `Apex Industrial - Warehouse Modernization`."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:29
+#: c8342e1083144175b04dc5b58f3a8767
+msgid ""
+"**Customer**: Select or type an existing customer, or type `Apex "
+"Industrial` (e.g., `Global Logistics Corp`)."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:30
+#: a79b632a1a4c414d9932be681f5c8f2f
+msgid "**Expected Revenue**: Enter `15000`."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:31
+#: d5417d8f64f947eb86d1605f07c8118c
+msgid "**Priority**: Click the second star to set a high priority rating (`★★☆`)."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:32
+#: 4bf44a82587948b98c04f1e2a1851626
+msgid "Click **Add**."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:34
+#: df58cd939f9149dead9dd02b176aaa91
+msgid ""
+"For allowed formats, character constraints, and definitions of each "
+"field, see [**Opportunity Form Fields**](../settings-and-fields/01-lead-"
+"and-opportunity-field-definitions.md#1-opportunity-form-fields)."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:36
+#: 2b4b8ff448d04ac085e592c5ad0803b9
+msgid "Your new deal card appears immediately in the **New** stage column:"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:38
+#: 798904d2871f4de78342d75178bd0571
+msgid "![CRM new opportunity card in New stage](../media/002.png)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:38
+#: 5724f9b5864e493dad1e288f4651a576
+msgid "CRM new opportunity card in New stage"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:42
+#: 1fed9dc3274a40f5bf6c7d2b0ce0eb2c
+msgid "1.2 Schedule a Follow-Up Activity"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:44
+#: 189d707e096743e3a059621037b02119
+msgid ""
+"Now, let us schedule an initial discovery call so your team knows what "
+"step to take next."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:46
+#: 089260ef680c4a9eba71ba89c486364e
+msgid ""
+"Click on the deal card you just created to open the detailed opportunity "
+"form:"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:48
+#: 39e62b5b324a43949d87a050f97abe83
+msgid "![CRM opportunity form view](../media/003.png)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:48
+#: 984863eda3314eab9e59e0373ea1f760
+msgid "CRM opportunity form view"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:50
+#: 32a45932e8c746d59cfc03421d3c35e8
+msgid ""
+"In the Chatter area on the right side of the screen, click the "
+"**Activities** button (clock icon)."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:51
+#: fc8ed259f521468bafcf31fbbc73894f
+msgid "In the **Schedule Activity** dialog:"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:52
+#: 47c27918a5e545978fa791f43b638fa6
+msgid "**Activity Type**: Select **Call**."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:53
+#: df67fd0e21c94d038584d1413598be3a
+msgid "**Summary**: Type `Initial discovery call with procurement team`."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:54
+#: b8f09637d6dd413689d1ed8227bdf75b
+msgid "**Due Date**: Select tomorrow's date (e.g., `10/18/2026`)."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:56
+#: 53aadcedd64141cd922da9229725a820
+msgid ""
+"For default delay parameters, icon behaviors, and chaining triggers, see "
+"[**Activity Type Specifications**](../settings-and-fields/03-activity-"
+"types-recurring-plans-and-lost-reasons.md#1-activity-type-"
+"specifications)."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:58
+#: 252e6404af00495c84b4b4098929e895
+msgid "Click the dark blue **Schedule** button:"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:60
+#: 69b7c9cae99f4abaaf7d3b280f9efed2
+msgid "![CRM opportunity schedule activity modal](../media/004.png)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:60
+#: 055aca17203c4f9db652914ef37d8d63
+msgid "CRM opportunity schedule activity modal"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:62
+#: c4fcc1f2a89b429684303cd7bb2f1b2f
+msgid ""
+"The scheduled call appears directly in the Chatter pane under **Planned "
+"Activities**:"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:64
+#: c27425f9f39647698cedf042bf5f1eff
+msgid "![CRM opportunity planned activities chatter](../media/005.png)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:64
+#: ffc8876adfc54985bb98b9dd247ef028
+msgid "CRM opportunity planned activities chatter"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:68
+#: a5cea962fb75469091ecf9f59c9ec56c
+msgid "1.3 Advance the Deal Through Pipeline Stages"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:70
+#: 5da5794bdbad41c4a0ef24c3bc8b3095
+msgid ""
+"As your conversation progresses, move the deal forward along your sales "
+"cycle:"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:72
+#: ea86faef592a4368a90ede431770126c
+msgid ""
+"Click **My Pipeline** in the top breadcrumbs to return to the Kanban "
+"board."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:73
+#: c9654c7e579f4126ac2c906278e73bc5
+msgid ""
+"Click and hold the `Apex Industrial - Warehouse Modernization` card in "
+"the **New** column."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:74
+#: e41cd39adce9435295a984f5574c2e2c
+msgid "Drag the card into the **Qualified** column, and release your mouse:"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:76
+#: 8e487e20bc1d4ab18e5a5a0b2c963c38
+msgid "![CRM pipeline kanban card advanced stage](../media/006.png)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:76
+#: 6aff3e5977fa47b4a8ae0c3a2674c6d3
+msgid "CRM pipeline kanban card advanced stage"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:78
+#: 90c04d8ec51e4049b707b0b24ba71d74
+msgid ""
+"Notice how the stage totals at the top of the **Qualified** column update"
+" automatically to reflect the new pipeline distribution (`15,000`)."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:82
+#: a8131aa5bfb74e6db273cd8b1bf38163
+msgid "1.4 Mark the Opportunity as Won"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:84
+#: 6bc687927e1447ebac621b7f9495c9b4
+msgid "After the customer approves the proposal, finalize the deal:"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:86
+#: 11e99b561526476b8f93d434b62c4fb5
+msgid "Click into the `Apex Industrial` card to open the form view."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:87
+#: 998cde2ee87a4a9b875582c77b6320fc
+msgid "In the top action bar, click the green **Won** button:"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:89
+#: 019e8e17dac140079f579e695233a8ee
+msgid "![CRM opportunity form view showing action buttons](../media/003.png)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:89
+#: 203c6244c75c4b7eb702746668a85d47
+msgid "CRM opportunity form view showing action buttons"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:91
+#: 812e0838de104e2ebbee73e87905cea3
+msgid "CURQ immediately awards the deal:"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:92
+#: fb8bd47eaba846b68a8364edb6678eb6
+msgid "The probability automatically locks to **100%**."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:93
+#: 1151c53ce12042118c60b6661b8e9d95
+msgid ""
+"A vibrant green **Won** ribbon attaches to the top-right corner of the "
+"record."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:94
+#: 1716caa6f41141b5aa67208dd1d88ce5
+msgid "Rainbow celebration confetti confirms the closed sale."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:96
+#: 7334ac48e5e94841b0ee7fd192b637f9
+msgid ""
+"Congratulations! You have completed your first sales cycle in CURQ CRM. "
+"You now understand how to create deals, schedule follow-up tasks, and "
+"advance opportunities from inquiry to closed revenue."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:100
+#: cb944d7c4ec44e2ba6cc37ba63249a97
+msgid "2. Exploring Further: Key Capabilities of CURQ CRM"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:102
+#: f2168f8369ed4aa1adb0b3c526a8db57
+msgid ""
+"Now that you have completed your first sales cycle, explore the core "
+"capabilities and architectural principles that govern the CRM module:"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:104
+#: 131fd69628c74c23bbb7d17f891800e0
+msgid "2.1 Lead Intake & Qualification Funnel"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:105
+#: 21f6d7b02f064a0bb4ccb4e4dc0aaed0
+msgid ""
+"**Two-Tier Qualification Engine**: Capture raw inquiries from website "
+"forms, incoming emails, phone calls, and marketing campaigns as "
+"**Leads**. Dedicated development reps (BDRs/SDRs) qualify prospective "
+"buyers before converting them into pipeline opportunities, keeping "
+"primary revenue forecasts clean."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:106
+#: e6d094298d664effaea055801f8fb336
+msgid ""
+"**Smart Deduplication & Contact Linking**: Automatically check incoming "
+"leads against existing contacts to prevent duplicate partner records, "
+"link historical correspondence, or establish new company and individual "
+"accounts."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:108
+#: 146e12a3c5244761afe0d4c7910a79d8
+msgid "2.2 Visual Pipeline & Opportunity Governance"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:109
+#: 945231be30df45b584462343b49e56d6
+msgid ""
+"**Interactive Kanban Pipeline**: Track deals across customizable stages "
+"reflecting your sales methodology. Drag-and-drop cards to advance stages,"
+" adjust priority stars, and instantly view stage totals and weighted "
+"revenue."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:110
+#: 02ead0b6066b40239be27d7d5112bd8d
+msgid ""
+"**Expected Revenue & Probabilities**: Calculate realistic revenue "
+"projections based on deal value and closing probabilities. As deals "
+"progress through stages, probabilities update automatically to reflect "
+"higher closing confidence."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:111
+#: 1fc8d0e5a3454408928e707029a53ccc
+msgid ""
+"**Recurring Revenue & MRR**: Track monthly, quarterly, and annual "
+"subscription contracts with dedicated recurring revenue plans and "
+"contract duration metrics."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:113
+#: 728c718e29bb4814beb9856b1f26d5ce
+msgid "2.3 Activity Scheduling & Follow-Up Automation"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:114
+#: 97177deb3bd646a2b324beb9c0157b71
+msgid ""
+"**Activity-Driven Selling**: Schedule next steps (calls, meetings, "
+"emails, reminders) directly on opportunity cards. Color-coded badges "
+"indicate overdue (red), due today (orange), and future (green) "
+"activities."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:115
+#: 04a7743b5ea44f1bbc8806f04ca3f4fb
+msgid ""
+"**Automated Activity Plans**: Trigger standardized follow-up sequences "
+"(e.g., *Onboarding Follow-Up* or *Enterprise Demo Plan*) that generate "
+"multi-step tasks across team members upon stage transitions."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:116
+#: 09f33220e6bd4274bc869c23e71f2a54
+msgid ""
+"**Integrated Calendar & Communications**: Sync appointments with external"
+" calendars and log client communications directly within the Chatter feed"
+" for complete team visibility."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:118
+#: ec67dec836ac44898b4377ac71c15e52
+msgid "2.4 Predictive Scoring & Rule-Based Routing"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:119
+#: 6f4e95f19b7f451281fef23bf674fad2
+msgid ""
+"**Predictive Lead Scoring**: Leverage machine learning to evaluate "
+"historical conversion data against key attributes (stage, geography, "
+"email/phone quality, acquisition source). The algorithm assigns data-"
+"backed win probabilities, eliminating optimistic sales bias."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:120
+#: 92cdebccecfe488b9dff5516c4a24564
+msgid ""
+"**Rule-Based Lead Assignment**: Automatically route leads to regional or "
+"specialized sales teams using territory domain filters (country, state, "
+"language, tag)."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:121
+#: 1ebd7ca9b6f94df8b4de64a3339416bc
+msgid ""
+"**Capacity-Capped Round-Robin**: Distribute leads fairly among team "
+"members while enforcing individual monthly lead capacity limits to "
+"prevent team overload."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:123
+#: f644367b558a4adbbad434ec77589106
+msgid "2.5 Sales Integration & Win/Lost Analytics"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:124
+#: d0e08edbaf044729aef6eea9389a75b6
+msgid ""
+"**Seamless Quotation Integration**: Generate formal quotations directly "
+"from the opportunity card. The quotation untaxed total synchronizes with "
+"the opportunity's expected revenue."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:125
+#: 16c6834656a6465ca725d29fe93c3894
+msgid ""
+"**Automated Won Progression**: When a client accepts and confirms a "
+"quotation, the linked opportunity automatically transitions to **Won** "
+"with 100% probability."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:126
+#: 662cb9a420df426986fee9e845fe0ca8
+msgid ""
+"**Lost Reason Governance**: Prevent record deletion by requiring "
+"structured **Lost Reasons** (e.g., *Too Expensive*, *Competitor*, "
+"*Missing Feature*) when archiving lost deals. Management can analyze "
+"win/loss ratios in Pivot reports to uncover product gaps, pricing "
+"friction, and campaign quality."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:130
+#: f6a5d191ddd24a42b7028517186185a0
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:132
+#: 82ca1c8f576e4e10b4ff0f0b02c6f4f8
+msgid ""
+"[Lead and Opportunity Form Field Definitions](../settings-and-fields/01"
+"-lead-and-opportunity-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:133
+#: 081886b3f4b349bc80f2d752909f8fb2
+msgid ""
+"[Setting Up Your First Test Pipeline](./02-set-up-your-first-test-"
+"pipeline.md)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:134
+#: 1316ff8ca93f46b5b1349ab4de4d917c
+msgid ""
+"[Qualify and Convert Leads into Opportunities](../task-guides/02-convert-"
+"leads-to-opportunities.md)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:135
+#: 39867f35273d433181a6f67f2ed25f43
+msgid ""
+"[Manage Pipeline Stages and Won/Lost Status](../task-guides/03-manage-"
+"pipeline-stages-and-won-lost-status.md)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:136
+#: f28a23fc0f634b60a6412f212c96a3b7
+msgid ""
+"[Understanding Leads vs. Opportunities in CURQ](../core-concepts/01"
+"-understanding-leads-vs-opportunities.md)"
+msgstr ""
+

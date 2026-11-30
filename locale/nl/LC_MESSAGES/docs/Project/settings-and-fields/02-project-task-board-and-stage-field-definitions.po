@@ -1,0 +1,564 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:1
+#: 20e5b69021074371b5184cb6ecedb2ae
+msgid "Project Task Board and Stage Field Definitions"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:3
+#: a0bd64fcb5514e8bbfdf6f5abf719456
+msgid ""
+"This document provides a data dictionary for all header controls, stage "
+"creation inputs, and default pipeline columns within the internal project"
+" task board at **Project > Projects > [Project Name]**."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:7
+#: 2896e5367c6c417cad7ffea8f3979001
+msgid "1. Task Board Header and View Controls"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:9
+#: 572ededeacce483a8ec2f04915343d6e
+msgid ""
+"The internal task board displays tasks associated with a specific project"
+" workspace across multiple analytical perspectives:"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:11
+#: 8ee510487e8a4c39aa4f9a25e9a7bb8b
+msgid "Header Fields and Filters"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: b48fffd0785442c48513c63845463d96
+msgid "Element / Field"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 6d10a34451d6432b98bf5fbc965e5c71 7bb1bfa2a51d4ebb989036b290163bfb
+#: b01d93970b2241e496524afa3fb741c2 c5d456d75d914e729c399dc8abf8e2e8
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 0f6571368c994614b61c6eab1fd427f4
+msgid "**Project Breadcrumb**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: e5fd568dcf554ca69360543bb14e510d
+msgid ""
+"Navigation breadcrumb displaying the active path *(e.g., `Projects / "
+"Website Redesign`)* with workspace settings gear icon."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 68ba3f217a984e4cb87be5cd71b911ce
+msgid "**Open Tasks Filter**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: c8bafb5c18e6467b855d49468fe66184
+msgid ""
+"Default search filter tag restricting the active board to unresolved and "
+"active tasks."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: b0f188ff3f624fa1866f49551bc7931c
+msgid "**Search Bar**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: e7ae6c54f04e4acaad51c8e4e30db850
+msgid "Keyword search input for isolating tasks by title, assigned user, or tags."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:19
+#: ad26e3c3270a4bc0bc3f7f9a12ed6fe7
+msgid "Header Buttons and View Toggles"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: a452e54f4610462b876447ec0e143e82
+msgid "Button / Toggle"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 3f68af26a0474c01a8ce4d7274dce82d 5f88df2d3322480aaee6d830450e56f3
+#: 76b092b0abab4b45b86acfaa12bd89ee aec90854114b4851b87bcf5b07462a94
+msgid "Behavior"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 41c32b75abe54f14a5c5420bde9270b1
+msgid "**Control Panel Toggle**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: a44989223a104288b202a728461020e5
+msgid ""
+"Clicking the filter sliders icon opens or closes the advanced search, "
+"grouping, and custom filter panel."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: e4c701f5fda14f26a800884eddc87cf2
+msgid "**Kanban View Toggle**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 8658c5d9ea4d4fa09c564d3fdcda9eee
+msgid ""
+"Switches to the column-based board layout grouping tasks by operational "
+"delivery stage."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 8b4546e7334b408487587a5a7ef09fdd
+msgid "**List View Toggle**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 043f163899b44362a7f98c9e1c88eaa3
+msgid ""
+"Switches to a tabular task register sorted by title, assignee, deadline, "
+"and stage."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: ec4a593bea1f47bfad2da6758af283a1
+msgid "**Calendar View Toggle**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: b5e4cecb2b88438b9d77a2dc853bbb97
+msgid ""
+"Switches to the scheduled task matrix organized across monthly and weekly"
+" delivery calendars."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 92bfb5c8856148319978424cc513d45e
+msgid "**Pivot View Toggle**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 4668f4200b764077962457673f5f6ee2
+msgid ""
+"Switches to a multi-dimensional cross-tabulation table for analyzing task"
+" quantities and hours across users."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 98c7713273434120ababe79f373be27c
+msgid "**Graph View Toggle**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 2190e355d3654a9eb8fa088718a8a9ec
+msgid ""
+"Switches to bar and line visualizers displaying task distribution and "
+"completion velocities."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: fd97bb8f993d49f99a9b647cdec8d0bd
+msgid "**Activity View Toggle**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 73108aee4c8f47a9ad8e794db1e09d63
+msgid ""
+"Switches to a chronological tracker showing pending calls, reviews, and "
+"task deadlines."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: ecb5e46a71af43238c92fe143516ff50
+msgid "**Gantt View Toggle**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 8941cad06ff241bf9268efabffb6fd81
+msgid ""
+"Switches to a horizontal timeline bar chart illustrating task "
+"dependencies, start dates, and milestones."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:34
+#: d38f2be59a724b45829c40d234fa4811
+msgid "2. Stage Pipeline Configuration Controls"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:36
+#: d9271305135a462da7adc58fac0dfa6d
+msgid ""
+"When initializing or customizing a project task board, CURQ provides "
+"dynamic stage definition controls:"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:38
+#: 83e327f7fc494d6584380d1a860b9a5c
+msgid "Stage Fields and Default Columns"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 9abb12221eba4b85bafb017abc0631de
+msgid "Field / Stage"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 361d968a4dc046668c007fc759b13fba
+msgid "**Stage Input Field**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 243e1bcf459a4033bc2148a40061ee6e
+msgid ""
+"Text entry field *(placeholder `Stage...`)* used to type the title of a "
+"new custom pipeline stage."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 6ab460af403a47b6b9d0b513eae396da
+msgid "**New Stage**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 583587f22eb84053875372a27c14e955
+msgid "Intake and triage column holding unstarted tasks and backlog requests."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: f2596d35a8794531bb7eaceb9df6b90b
+msgid "**Assigned Stage**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: b9c77560ad3f44098740dfc0914f9fea
+msgid ""
+"Delegation column holding tasks assigned to a specialist awaiting active "
+"execution."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 10f30e93234649b79b48300529bedf5b
+msgid "**In Progress Stage**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 39a6e3e3bea24b0bb4aa5a8c4e7e067b
+msgid ""
+"Execution column holding tasks actively undergoing development, design, "
+"or implementation."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: e9d22e6160da406b8c6182756860df19
+msgid "**Done Stage**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 2642822cca0f4d8fb0162c731add0aad
+msgid ""
+"Terminal resolution column holding verified, tested, and completed task "
+"deliverables."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:48
+#: a082e57e01a3482cb092f008c14098c9
+msgid "Stage Setup Buttons and Behavior"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: a4e6f312eb924718a6101af412afe34e
+msgid "Button / Link"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 7599b238eabd4c88873205e4a7b48fc8 97446370966d4bee91435be011a00de2
+msgid "**Add Button**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 75776b6b8f3341f29fd5305af8973c02
+msgid ""
+"Commits the entered custom stage title and appends a new column to the "
+"board."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 4001c3d3ad62462ab84253d56b567811
+msgid "**See examples Link**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 414b41eb42d44ac89bc7b74b93c783a5
+msgid ""
+"Opens pre-configured stage templates for software, marketing, and "
+"operations workflows."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:57
+#: 17c45fbc04774ad19b37cbec2832e326
+msgid "3. Active Stage Pipeline Data Dictionary"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:59
+#: 3c11f45b37514ff799bd938a241281a3
+msgid ""
+"Once workflow stages are configured, the project task board displays "
+"operational columns ready for task execution:"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:61
+#: 817ca1c6f62f460b8d97fccbdb810cf3
+msgid "Active Pipeline Stages and Indicators"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 0880c061e2e84683a1cb8b3f5f90125b
+msgid "Stage / Indicator"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: d5d3306d6f9c473280f2411e085ed543
+msgid "**To Do**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 18409275708e4e64b5b1db723fcdffe3
+msgid "Intake queue for unstarted tasks awaiting prioritization or scoping."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 69b0592f907245fd949774d98ffab943
+msgid "**Started**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 5f945c941c174f269cc44663bd83b9fe
+msgid ""
+"Initial activity stage where preliminary preparation or technical setup "
+"has commenced."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 72e95e15f13b4e88b3ef58c1cacfa42d
+msgid "**Doing**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: c64ab9ca518f4ff4a321658e8db1a48a
+msgid ""
+"Active execution stage where development, design, or copywriting is "
+"actively underway."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 926cc1f8bc834de7bb59a10ee41cf4b4
+msgid "**Pending**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 709ecc1f46cc41ec924e17efdefd1866
+msgid ""
+"Paused stage where tasks wait on client feedback, external approvals, or "
+"vendor deliverables."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 34cb84c39b164954b229505697d67efd
+msgid "**Done**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: b0db05fddb7e4611a3b6cf19bad71893
+msgid ""
+"Terminal completion stage where deliverables have been tested, approved, "
+"and archived."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 9e03247352f54d3a835e423a86fb26fb
+msgid "**Empty State Notice**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 44e369658e51495ca2a7acec5fad0361
+msgid ""
+"Informational alert displayed when no tasks exist *(e.g., `No tasks "
+"found. Let's create one!`)*."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:72
+#: 80734e302a49466d86d51a4a3e7eb8d4
+msgid "Board Action Buttons and Behavior"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 53270154a93245aba7cd411a2b8acb3c 7b18654525554dadb95aa73482761dd5
+msgid "Button"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 50c6d6c02b4142da8596cc90f30572f0
+msgid "**+ Stage Button**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 7af65e88b654424b8c4cdeb4cf80679c
+msgid ""
+"Opens an inline stage creation input on the far right of the board so "
+"managers can insert additional stages."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:80
+#: 98b54843e45b4c0ab08b2ec9e51281d6
+msgid "4. Inline Quick-Add Task Card Controls"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:82
+#: 509be71c94a64902902cef357375990a
+msgid ""
+"Clicking the **`+`** icon on any Kanban stage column reveals the inline "
+"task creation card:"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:84
+#: 9404498ea09d4f6c80be2a0565348b0f
+msgid "Quick-Add Card Fields"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 680d132d7bc34f8aa0a631255a733eee
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: af06ee23b875443ba48a4b6d7c284204
+msgid "**Task Title**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: efb1baddb0304e5092609b653c9cbbe7
+msgid ""
+"Mandatory text entry field *(placeholder `e.g. Send Invitations`)* "
+"defining the work deliverable. Tooltip provides contextual guidance."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 84d2a2127a394dcb8003cc66d3eadd65
+msgid "**Sprint**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 6ff1a6b2615245a993ab55f81f1d0851
+msgid ""
+"Optional selection field associating the task with an active or planned "
+"agile sprint iteration."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 23d8330009fd4a0f9415b49bafa3d061
+msgid "**Assignees**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: e96337498e97415582287b8ea7892686
+msgid ""
+"Multi-select selector designating one or more team specialists "
+"responsible for task execution."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:92
+#: 57b9b801bf274cac9819e35366ca17b0
+msgid "Quick-Add Buttons and Behavior"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: b7f5d7657cfb46a7aae5a7ae6a38a6c8
+msgid ""
+"Immediately saves the task and inserts the new task card at the top of "
+"the current column."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 6d27e4a4361f4e2a9e1a3ab4e8ac8b32
+msgid "**Edit Button**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 0d62a237a4c94ee79e87fee159c1962b
+msgid ""
+"Saves the preliminary details and redirects to the full task form view "
+"for detailed configuration."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: dc21da7c6de04298a57e116cc3d90671
+msgid "**Delete Button**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md
+#: 9b1d96f826b747a085340c71688daea0
+msgid ""
+"Clicking the trash bin icon discards the draft card without persisting "
+"the task to the database."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:102
+#: 4b29ec9f1600490583381711cca3664f
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:104
+#: 32912f84f964488487cb6b8a87047b71
+msgid ""
+"[Create and Manage Your First Project](../getting-started/01-create-and-"
+"manage-your-first-project.md)"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:105
+#: c58d71015a214620a7e608cb6272e1f2
+msgid ""
+"[Understanding Project Task Lifecycles and Stage Workflows](../core-"
+"concepts/01-understanding-project-task-lifecycles-and-stages.md)"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:106
+#: 03edf9f8727c425bb1ee4ca77851b037
+msgid ""
+"[Project Dashboard and Kanban Card Definitions](./01-project-dashboard-"
+"and-kanban-card-definitions.md)"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:107
+#: a3f57d7103a34d489f4a8f84fa8d1c7f
+msgid ""
+"[Create and Configure Projects](../task-guides/02-create-and-configure-"
+"projects.md)"
+msgstr ""
+

@@ -1,0 +1,382 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:1
+#: a3829b11391341de8fd228e372f8f986
+msgid "Set Up Your First Leave Allocation"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:3
+#: eae5c5187e7947d99b3a51f784685b44
+msgid ""
+"While employees submit absence requests against existing balances, HR "
+"Officers and Team Managers use **Allocations** to grant leave "
+"entitlements. Allocations define how many days or hours an employee is "
+"authorized to take for a specific leave category—such as annual vacation "
+"days, compensatory leave, or special service allowances."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:5
+#: 7057518e9ba049c4904fc0c4c1b69033
+msgid ""
+"In this tutorial, you will navigate the management workspace, configure a"
+" regular employee leave allocation, execute the approval workflow, and "
+"verify the updated entitlement in 5 steps."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:18
+#: e785f460034f4c33a75bded1b8790fd5
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:19
+#: 19472041158b479696a3ff762a0add6a
+msgid ""
+"Access to a CURQ instance with **Time Off Officer** or **Administrator** "
+"privileges."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:20
+#: c739041cdc084876bd23977606c2cee8
+msgid "At least one employee profile created in **Employees**."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:21
+#: 2cc34684ad5a4fcf870d81bb1203674b
+msgid ""
+"Pre-configured time-off types requiring allocation *(such as Paid Time "
+"Off or Earned Leave)*."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:25
+#: 30be238892ea4a31b85c6d3c6302ecc5
+msgid "1. Configure and Validate Leave Allocations"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:27
+#: a0a1c2afe69a4ba2939fa7fb9ad5fc69
+msgid "1.1 Open the Allocations Management View"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:29
+#: d17ad75402f5417499383213d1c73a43
+msgid ""
+"Access the centralized administrative interface for granting and auditing"
+" leave entitlements:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:31
+#: 731c96fee23b4866b9f5cf9d8a7e44a2
+msgid "Open the **Time Off** application from the main navigation menu."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:32
+#: a020f23cf0f74ca68d1f7b13882f0346
+msgid ""
+"In the top navigation bar, click **Management** and select "
+"**Allocations**:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:34
+#: 6b5fe145df4549d3a54e3a6071df24ce
+msgid "![Navigating to Allocations from the Management menu](../media/023.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:34
+#: 7244483459334f05aaa898a3713132d5
+msgid "Navigating to Allocations from the Management menu"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:36
+#: 3b49df4b012d4c0fbb8f828fb8e38084
+msgid ""
+"The **Allocations** list view displays all team allocation records. By "
+"default, the view applies the **First Approval** and **My Team** filters "
+"to highlight requests requiring immediate administrative review:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:38
+#: dea3e41cc2d74a3091f4a56798d0baf1
+msgid ""
+"![Allocations list view with default filters and pending "
+"requests](../media/024.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:38
+#: c4410b6cd12241668a64b10a4b2d9bff
+msgid "Allocations list view with default filters and pending requests"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:42
+#: 189a7c9b8cae479b84664368d73ae66f
+msgid "1.2 Create a New Allocation Record"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:44
+#: bc8fa1ad5cb54e5e86527b29e5243246
+msgid "Initialize a blank allocation form to grant a new leave entitlement:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:46
+#: a54eff4c52fb485eaba2d4d135cfb1c4
+msgid "In the top-left action bar, click **New**:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:48
+#: 34d9b1becdb44e35aeb6961a4cf9e25a
+msgid "![Allocations list view with New button highlighted](../media/025.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:48
+#: b68df02853004894bcd6f304b251ba02
+msgid "Allocations list view with New button highlighted"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:50
+#: ff4b590aba0e4c91941fd95996f7c802
+msgid "A blank allocation form view opens in **Draft / To Approve** state."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:51
+#: 9cf37e736cbc48b38cad2f032bf98d35
+msgid ""
+"In the **Name** field, enter a clear, descriptive label for the "
+"allocation *(for example, `Annual Vacation - 2026` or `Compensatory Days "
+"- Event Support`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:55
+#: 3327d2d531cf4ccbae4508c764088ea2
+msgid "1.3 Configure Allocation Details and Validity"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:57
+#: 4989bde6401f4a8d8a80636874d5132c
+msgid ""
+"Specify the employee recipient, time-off category, entitlement quantity, "
+"and validity window:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:59
+#: c5c8bf9c9b904434838eeb3620d26735
+msgid ""
+"**Select Time Off Type**: In the **Time Off Type** dropdown, select the "
+"leave category you wish to grant *(such as **Compensatory Days** or "
+"**Paid Time Off**)*."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:60
+#: ba4256baca4148e287075a4b3baad740
+msgid ""
+"**Select Allocation Type**: Choose **Regular Allocation** to grant a "
+"fixed balance immediately *(choose Accrual Allocation if leave is earned "
+"progressively over time)*."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:61
+#: d708d0060cde469db8680eeb02e89ad6
+msgid "**Set Validity Period**:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:62
+#: fd2ce393e4e04502b40a49293da1e1ab
+msgid ""
+"Specify the start date when the entitlement becomes valid *(e.g., "
+"`10/28/2026`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:63
+#: 3d4c773ec6fb4610b573cfd2c917365d
+msgid ""
+"*(Optional)* Set an expiration date if the leave expires at the end of "
+"the calendar year or fiscal cycle, or leave as **No Limit**."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:64
+#: 0d1f2f82031241c8b17fafc24b989d76
+msgid ""
+"**Enter Allocation Quantity**: In the **Allocation** field, enter the "
+"total number of days or hours being granted *(e.g., `1.00 Days`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:65
+#: a6eafbf37f054f3b94f39a3f4126a7b5
+msgid ""
+"**Assign the Employee**: In the **Employee** field, select the target "
+"team member *(e.g., `George Watson`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:66
+#: 3ebb3d55b94a474382289f6818e79c15
+msgid ""
+"**Add an Operational Reason**: Enter explanatory context in the **Add a "
+"reason...** note area."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:68
+#: 2b69ab90778149bc80a1ba2325f0844b
+msgid ""
+"For complete field definitions and configuration options, see "
+"[**Allocation Record Attributes**](../settings-and-fields/02-accrual-"
+"plans-and-milestone-specifications.md#3-allocation-record-attributes)."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:72
+#: 4384ecc1af2a4580886196b600be6533
+msgid "1.4 Approve and Validate the Allocation"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:74
+#: 282d742f534f4361a50ba60e4b20bba1
+msgid ""
+"Submit and authorize the allocation to finalize the employee's "
+"entitlement:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:76
+#: d6b6fb48998644e59746f66f7656f5b9
+msgid ""
+"Review all form fields to ensure the entitlement quantity and recipient "
+"are correct."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:77
+#: 12f805a7f623456095b9be110664b333
+msgid "In the top-left action bar, click **Approve**:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:79
+#: fa6bacc493be45ca94e2f311e4a82254
+msgid ""
+"![Allocation form view in To Approve stage with Approve button "
+"highlighted](../media/026.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:79
+#: d7aa175286764b5f80a5e79efddcdf0d
+msgid "Allocation form view in To Approve stage with Approve button highlighted"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:81
+#: c9a4a38a83984a4fa4dfcc107350e7a9
+msgid "CURQ transitions the record status to **Approved**:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:83
+#: 54d61c353ed74f7a9cc33c2bb8368534
+msgid ""
+"![Allocation record updated to Approved status with chatter "
+"history](../media/027.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:83
+#: 38a798d7fef94a88a7afc0d8b3cce1de
+msgid "Allocation record updated to Approved status with chatter history"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:85
+#: 8d6926e6b15f468f8f452f6baed79d86
+msgid ""
+"The record chatter logs the approval timestamp, authorizer name, and "
+"allocated balance for organizational compliance."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:89
+#: ae40167aefc84d8a941f5847d1201c00
+msgid "1.5 Verify Updated Balances on Employee Profile"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:91
+#: 21bb61141939481d93dd0e711c769028
+msgid ""
+"Confirm that the newly approved allocation is immediately available for "
+"employee booking:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:93
+#: 13095382f8fa4c1dbe9d3d81caacae1a
+msgid ""
+"Navigate to **Time Off → My Time → My Allocations** (or open the "
+"employee's profile as an administrator):"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:95
+#: 9effaf3bc684422c86ec408e67e70e84
+msgid ""
+"![Employee My Allocations list view displaying approved leave "
+"entitlements](../media/028.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:95
+#: b90a2db4b2d645a4868ea97518ce938c
+msgid "Employee My Allocations list view displaying approved leave entitlements"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:97
+#: d752d2d88bf94c30b5f073aa9ba63bd0
+msgid ""
+"Verify that the new allocation appears in the list with the status "
+"**Approved** and shows the exact granted balance *(such as the "
+"`Compensatory Days` allocation of `1 days`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:98
+#: 7526f06f3c6f4bc3999114ce2229915d
+msgid ""
+"When the employee accesses their **Dashboard**, the corresponding leave "
+"balance card updates in real time, enabling immediate time-off booking."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:102
+#: 78e04efe64984ab689843380450c92cf
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:104
+#: 1af578a870e44f32a66635e50d44f2a4
+msgid ""
+"[Submit Your First Time Off Request](./01-submit-your-first-time-off-"
+"request.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:105
+#: 07989234774d4f33a01b593a66985177
+msgid ""
+"[Grant and Validate Employee Allocations](../task-guides/05-grant-and-"
+"validate-employee-allocations.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:106
+#: 1083ebf94cc34d3d9a87563d5d15548c
+msgid ""
+"[Understanding Multi-Tier Approvals and Allocation Mechanisms](../core-"
+"concepts/02-understanding-multi-tier-approvals-and-allocation-"
+"mechanisms.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:107
+#: 0565a604cac84d8fae59cf0950b0258b
+msgid ""
+"[Accrual Plans and Milestone Specifications](../settings-and-fields/02"
+"-accrual-plans-and-milestone-specifications.md)"
+msgstr ""
+

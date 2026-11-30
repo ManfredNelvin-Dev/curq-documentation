@@ -1,0 +1,259 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:1
+#: 87601c4682ab4d53b61910758a5e9b2e
+msgid "Understanding Bill Control and 3-Way Matching"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:3
+#: 4fbd16094b334add99898037d1d85fea
+msgid ""
+"This guide explains how CURQ 18 enforces billing control policies, "
+"executes 3-way matching between purchase orders, warehouse receipts, and "
+"vendor bills, and protects corporate cash flow from procurement "
+"discrepancies."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:7
+#: 8716a8072fbf41ae8f52915615a1bc31
+msgid "1. Bill Control Policies"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:9
+#: 5b5b8ee478df4915972d3d75051a298b
+msgid ""
+"A **Bill Control Policy** dictates the operational event that unlocks "
+"vendor bill creation for a purchase order. In CURQ 18, control policies "
+"are configured on product master records and enforced globally:"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:24
+#: 65705ba1cb9841fc8511f927d71898ac
+msgid "1.1 Policy 1: On Received Quantities"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:25
+#: 2b344ffe6a5f43cb9c3f698e9d6f689a
+msgid ""
+"**System Behavior**: CURQ prevents accounts payable from creating vendor "
+"bills until incoming delivery receipts are physically verified and "
+"validated by the warehouse team (`WH/IN/` in *Done* status)."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:26
+#: 8cf1b9d9b6674b0ca9db20d4037c3060
+msgid ""
+"**Billed Quantity Default**: When **Create Bill** is clicked, the bill "
+"line quantity defaults to the *Received Quantity* minus any previously "
+"billed quantities."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:27
+#: cf79ef5e969647bb85da0714cc9a6178
+msgid ""
+"**Primary Use Case**: Tangible goods, raw materials, heavy machinery, "
+"inventory components, and items prone to vendor shipping discrepancies."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:29
+#: f7cd9ef3d34243c2b2aaec166320c817
+msgid "1.2 Policy 2: On Ordered Quantities"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:30
+#: 9786bbd1b5044e77a3484e92210162c0
+msgid ""
+"**System Behavior**: Vendor bills can be created immediately upon "
+"purchase order confirmation, prior to any goods arriving at the warehouse"
+" dock."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:31
+#: 1761fe4ca43847b68cfb418a0f009df2
+msgid ""
+"**Billed Quantity Default**: When **Create Bill** is clicked, the bill "
+"line quantity defaults to the *Ordered Quantity* on the purchase order "
+"line."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:32
+#: 420bcc4543f746cebf7da37a294591ab
+msgid ""
+"**Primary Use Case**: Intangible services, prepaid consulting, software "
+"licenses, recurring utility subscriptions, or direct dropship "
+"arrangements."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:36
+#: 0dd9d9f0637445c4879660ff786c34de
+msgid "2. The 3-Way Matching Principle"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:38
+#: 60eb361811c940dda17528ad5933631a
+msgid ""
+"**3-Way Matching** is an automated internal accounting control that "
+"verifies three foundational procurement records prior to authorizing "
+"supplier payment:"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:56
+#: 7370224e12f6485d9a46afc4bcf77218
+msgid ""
+"**Purchase Order**: Establishes the contracted quantity and negotiated "
+"unit price."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:57
+#: 994c1fb09c184d58a1ef895687839bac
+msgid ""
+"**Warehouse Receipt**: Confirms the physical count and acceptable "
+"condition of products received at the warehouse."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:58
+#: 3cafbc26e13942d294aeed8198529c11
+msgid "**Vendor Bill**: Represents the monetary charge claimed by the vendor."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:60
+#: 9680f2713c3b42779652c2246c4767f9
+msgid "2.1 How CURQ Detects Discrepancies"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:61
+#: e9ce9f85bc9444bbb9385788296da06c
+msgid "When accounts payable receives a vendor invoice and registers the bill:"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:62
+#: f6d95449a7da4b6a8d75075ff3baa8e4
+msgid ""
+"**Quantity Variance**: If the vendor bills for 100 units but the "
+"warehouse receipt validates only 80 units (a short shipment), CURQ flags "
+"the difference and limits bill validation to the 80 received units unless"
+" explicitly overridden."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:63
+#: da80bbe8b0e146d6b71d00eb5a4f9c4d
+msgid ""
+"**Price Variance**: If the vendor bill states a unit cost of `$ 120.00` "
+"while the purchase order locked a price of `$ 100.00`, CURQ highlights "
+"the price discrepancy on the bill matching workspace."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:67
+#: 4cc0560557294f569ed7d45dc60d37bb
+msgid "3. Handling Short Shipments and Vendor Returns"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:69
+#: d1c37070d7b14156982f47edafcf0f11
+msgid "3.1 Backorders and Staggered Billing"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:70
+#: 10c5584090fa4b408745663b5af98887
+msgid "When a vendor fulfills an order in partial shipments:"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:71
+#: 0c459e4c4ad7408287d97eb190b9cdaf
+msgid ""
+"Validating the first receipt creates an automated **Backorder** for "
+"remaining units."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:72
+#: 827f242e00074c288d180d557f8d95ca
+msgid ""
+"The initial vendor bill invoices strictly the quantities received on the "
+"first delivery."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:73
+#: 4c5ee59274b24d1aab7b8ed91525c7ba
+msgid ""
+"When the backorder delivery arrives, a second vendor bill is generated "
+"for the remaining balance."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:75
+#: f81d16063b17431aa473f873c67c0a72
+msgid "3.2 Processing Vendor Returns"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:76
+#: 5edf2c99bd1a4d42b61025dd3de77161
+msgid ""
+"If received items are damaged or defective and returned using a warehouse"
+" return picking:"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:77
+#: 0258392a57c845e38e7c9bf39525732a
+msgid "CURQ decreases the cumulative **Received Quantity** on the purchase order."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:78
+#: 297072e84c35482fab4d93c283baf051
+msgid ""
+"If a vendor bill has already been posted, accounts payable creates a "
+"**Credit Note** (vendor refund) linked to the return picking to reconcile"
+" the payable balance."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:82
+#: 5778a90616f54509b7408366a0e373d0
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:84
+#: 8c886215171b4beb8a8224684dc0bafc
+msgid ""
+"[Generate and Validate Vendor Bills](../task-guides/06-generate-and-"
+"validate-vendor-bills.md)"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:85
+#: ce7aa4d9a63a41e1a7eff2af2a27854c
+msgid ""
+"[Reconcile Vendor Bills with Bill Matching](../task-guides/07-reconcile-"
+"vendor-bills-with-bill-matching.md)"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:86
+#: b30ce489ba704f199f9db3c239d9e4fe
+msgid ""
+"[Receive Products and Manage Backorders](../task-guides/05-receive-"
+"products-and-manage-backorders.md)"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:87
+#: 0cdc6b9f0a2246ab938c98c6af7c1b71
+msgid ""
+"[Warehouse Receipt and Vendor Bill Field Definitions](../settings-and-"
+"fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md)"
+msgstr ""
+

@@ -1,0 +1,250 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:1
+#: b92722c731344ddbadd92417069f9773
+msgid "Understanding Ticket Lifecycle and Routing"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:3
+#: 31caa93309ee4d6686e134ed4698431e
+msgid ""
+"This document explains the underlying state progression, team dispatch "
+"mechanisms, priority ranking, and audit tracking governing CURQ Helpdesk."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:7
+#: 9bcb941e7c85408fb8f1202997f92fda
+msgid "1. The Ticket Lifecycle State Machine"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:9
+#: fefe406e4890464a949d34a375fe7e2d
+msgid ""
+"Support tickets progress through a multi-stage workflow from intake to "
+"resolution:"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:29
+#: 208f62a2454d40a7a4d97e3ec8adde7e
+msgid "1.1 Lifecycle Stages"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:31
+#: 26a418055c804e5cab4024cbd8fbda2f
+msgid ""
+"**New**: The initial triage state. CURQ displays an active stage duration"
+" timer badge *(e.g., `New 18h`)* measuring elapsed time since intake to "
+"ensure response SLAs are met."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:32
+#: d02c5307616a4f00858c260a9a6bfcde
+msgid ""
+"**In Progress**: The assigned agent is actively investigating, testing, "
+"or collaborating with engineering on linked development tasks."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:33
+#: 901a0e89cebc4d80830166ed28217126
+msgid ""
+"**Awaiting**: The ticket is paused awaiting customer feedback, logs, or "
+"external third-party vendor remediation."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:34
+#: e97eb3844a704ef18889b07cc3b8ab8d
+msgid ""
+"**Done**: The inquiry or software issue has been diagnosed, resolved, and"
+" verified. Triggers customer satisfaction rating surveys when configured."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:35
+#: ee31743088a64dc0be408c6f79bcab3e
+msgid ""
+"**Cancelled**: The issue was withdrawn by the customer or rendered "
+"obsolete prior to remediation."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:36
+#: 0292820d95be416b8c1f88dd0576317e
+msgid ""
+"**Rejected**: The ticket was classified as out-of-scope, spam, duplicate,"
+" or invalid."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:40
+#: 11df25ed5e704866b06fefe3f24c0a46
+msgid "2. Priority Levels and Queue Triage"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:42
+#: 71abfc8dd5634ef1ac4558e194827146
+msgid "CURQ uses a 4-tier visual priority classification:"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:11
+#: 4f4bdf515c0249da90c691bff2ef960d
+msgid "Priority Level"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:11
+#: 45d5a11a80af4f9fb2da2919c26098e8
+msgid "Visual Icon"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:11
+#: 643a7c1cc874486bbe581c97db9a4467
+msgid "Operational Target"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:11
+#: 14ce3b05b03c489caf9cee2a0fb2f7ed
+msgid "**Normal**"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:11
+#: d7b46f446ead475fb11acb053e2547bd
+msgid "0 Stars"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:11
+#: dcc3bedf6a0e4f47acc5831db1387002
+msgid ""
+"Routine inquiries, general how-to questions, and minor documentation "
+"requests."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:11
+#: 325001e30e70404c8ea3c15c846802d8
+msgid "**Low**"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:11
+#: 271e37cf368e4c7481e1535b40f779e6
+msgid "1 Star"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:11
+#: d233db8282cf45f48b25b6385d86dd41
+msgid "Non-blocking issues with simple workarounds."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:11
+#: 6578d10686ea46a3be4737bb29b80aa8
+msgid "**Medium**"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:11
+#: 6b7d6c5d87944c6cb40b6617bd57ab7b
+msgid "2 Stars"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:11
+#: cb8d7b53d4e24be8844b446594649812
+msgid "Impaired functionality impacting individual users without global outage."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:11
+#: 32d92cf7299842f692d3842adc1fcb3e
+msgid "**Urgent**"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:11
+#: 8a7f1fe93f89420e85d1f8e8a7319d9c
+msgid "3 Stars"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:11
+#: aa8f0a7271d94319b9f38e737e8a9403
+msgid ""
+"Critical business stoppage, security vulnerabilities, or complete system "
+"unavailability."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:53
+#: c8effdd935854fc2aedc5121ef4ac4f1
+msgid "3. Multi-Channel Ingestion & Partner Integration"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:55
+#: 98faddcb09ce42869e17f88b9b65f51c
+msgid "CURQ Helpdesk is deeply integrated with the core ERP data model:"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:56
+#: c6855442263f4b97a73d7b687243def3
+msgid ""
+"**Contact & Partner Profiles**: Tickets directly link to debtor profiles "
+"in CURQ Contacts and Accounting, allowing support agents to see customer "
+"contract standing and previous tickets."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:57
+#: d5d4826b63974c8f95596afef9d22bcd
+msgid ""
+"**Project & Task Delegation**: Technical tickets can spawn or attach "
+"directly to agile development tasks in CURQ Projects, eliminating silos "
+"between support desk staff and engineering teams."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:58
+#: 80a6c41eb59c4ea4b537bd80bb9c06d4
+msgid ""
+"**Audit Trail**: Every customer interaction, internal log note, and stage"
+" change is permanently tracked in the ticket chatter for regulatory and "
+"quality assurance auditing."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:62
+#: ba115db6fa3845c39735bc25862a6d8e
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:64
+#: 5d908f0e1c1f40ee8385834f3508b76e
+msgid ""
+"[Log and Resolve Your First Helpdesk Ticket](../getting-started/01-log-"
+"and-resolve-your-first-helpdesk-ticket.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:65
+#: f001ac0ab13045ecb1820bde7fc5757c
+msgid ""
+"[Create and Manage Helpdesk Tickets](../task-guides/01-create-and-manage-"
+"helpdesk-tickets.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:66
+#: be07a5fd5aca41c496c724859b59d5f4
+msgid ""
+"[Navigate and Use the Helpdesk Dashboard](../task-guides/02-navigate-and-"
+"use-the-helpdesk-dashboard.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:67
+#: e178972d67e543358210138264d124b8
+msgid ""
+"[Helpdesk Ticket and Register Field Definitions](../settings-and-"
+"fields/01-helpdesk-ticket-field-definitions.md)"
+msgstr ""
+

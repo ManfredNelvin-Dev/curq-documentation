@@ -1,0 +1,459 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:1
+#: c41ff70fb5a44d248117461b3862e3ef
+msgid "Analyze Helpdesk Performance and Reports"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:3
+#: eef9ed9c6695437ca5e0e40c2bfe59d4
+msgid ""
+"The **Helpdesk Reporting** workspace, accessible at **Helpdesk > "
+"Reporting**, provides operational intelligence, volume distribution, and "
+"team throughput metrics across CURQ Helpdesk. It equips support managers "
+"with multi-dimensional pivot tables and graphical charts to monitor "
+"resolution efficiency and SLA adherence."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:6
+#: 97ad473c8e8d477cbe52dd51aecaf06b
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:7
+#: bffca4322d4c45898b3b3ffd3219db5f
+msgid "Helpdesk Administrator or Manager reporting access permissions in CURQ."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:8
+#: cb24d60941f042b1a650b7c4edfbdec8
+msgid ""
+"Historical or active support tickets logged across functional teams and "
+"lifecycle stages."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:12
+#: 1449d872e45b4f699eb1945ce51677f7
+msgid "1. Generate and Customize Operational Reports"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:14
+#: f9ad1b69d654449cae0857abbf06ab6d
+msgid "1.1 Generate Pivot Matrix Reports"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:16
+#: 5b24def8654148cf91409b4b8b19714f
+msgid ""
+"Pivot reporting allows managers to cross-tabulate ticket metrics across "
+"multiple operational dimensions such as intake month, department team, "
+"priority, or stage:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:18
+#: 2296a83149be4c51aa617bd738914e64
+msgid ""
+"![Helpdesk Reporting pivot view showing ticket volume grouped by month "
+"and development team](../media/013.png)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:18
+#: dc79d0ae9af74714bdb473650813961f
+msgid ""
+"Helpdesk Reporting pivot view showing ticket volume grouped by month and "
+"development team"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:20
+#: 0e4025bc8e5c493995530941f1e027bd
+msgid "In the top navigation bar, select **Reporting**."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:21
+#: a6ec15eee66a4ad89f366ee5d7e6604d
+msgid ""
+"In the upper-right view switcher, confirm that the **Pivot View** *(grid "
+"icon)* is active."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:22
+#: 8c864c10c6e7454382280088b6b04d03
+msgid "Drill into organizational dimensions:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:23
+#: 3e72f170e0f04fb2aad6fd7b800acfa2
+msgid ""
+"Click the **+** icon beside row headers *(e.g., expanding `Total` to "
+"reveal `Development Team`)* to segment ticket metrics by team or agent."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:24
+#: 2041c7b0d8e541bc9166fb670631b384
+msgid ""
+"Click the **+** icon beside column headers *(e.g., expanding `Total` to "
+"reveal `November 2026`)* to evaluate monthly intake cohorts."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:25
+#: 7d7cbc664129405782b4718d65496fd8
+msgid "Utilize the pivot action toolbar to manipulate matrix data:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:26
+#: 8ad7ae4d88844462855b1d1d3c0bab6a
+msgid ""
+"**Measures**: Click the dropdown to alter the aggregated computation "
+"*(defaults to `Count`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:27
+#: d617b64238d84cbd9d9802f3bf8f4f65
+msgid ""
+"**Flip Axis** *(two opposing horizontal arrows)*: Swaps rows and columns "
+"instantly to reverse analytical perspectives."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:28
+#: dde839246c1b476c9a6da05ed8720b77
+msgid ""
+"**Expand All** *(four outward diagonal arrows)*: Expands all nested "
+"hierarchy groupings simultaneously."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:29
+#: 57ade39f15b840879f238683638120de
+msgid ""
+"**Download / Export** *(downward arrow to tray)*: Exports the active "
+"matrix table directly into an XLSX spreadsheet for executive "
+"distribution."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:30
+#: 4b7afb60981544f0af1e9f8cecff6762
+msgid "**Table View** *(grid table icon)*: Toggles table formatting density."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:32
+#: 6b073302e4604a2fad7a5ae69e10fd72
+msgid ""
+"For a detailed explanation of pivot controls, matrix dimensions, graph "
+"modes, and customer satisfaction metrics, see [**Pivot Action Toolbar "
+"Controls**](../settings-and-fields/03-helpdesk-reporting-field-"
+"definitions.md#11-pivot-action-toolbar-controls), [**Pivot Matrix "
+"Dimensions and Cohorts**](../settings-and-fields/03-helpdesk-reporting-"
+"field-definitions.md#12-pivot-matrix-dimensions-and-cohorts), [**Graph "
+"View Mode and Chart Selectors**](../settings-and-fields/03-helpdesk-"
+"reporting-field-definitions.md#21-graph-view-mode-and-chart-selectors), "
+"[**Graph Formatting and Sorting Controls**](../settings-and-fields/03"
+"-helpdesk-reporting-field-definitions.md#22-graph-formatting-and-sorting-"
+"controls), and [**Customer Rating Controls and Metrics Data Dictionary"
+"**](../settings-and-fields/03-helpdesk-reporting-field-definitions.md#3"
+"-customer-rating-controls-and-metrics-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:36
+#: d1282d25f14d4d37b1b6e1eedfcd7242
+msgid "1.2 Generate Graphical Trend and Distribution Charts"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:38
+#: b01d4b633fab430fa8c98c4902534b42
+msgid ""
+"Graphical reporting transforms ticket intake and resolution volumes into "
+"visual charts for rapid bottleneck identification:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:40
+#: c043a9182e60450e87cc799bb37fe2aa
+msgid ""
+"![Helpdesk Reporting graph view showing ticket volume bar chart by ticket"
+" reference](../media/014.png)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:40
+#: 88ac2b7ea64e4a35819241daf394c5dc
+msgid ""
+"Helpdesk Reporting graph view showing ticket volume bar chart by ticket "
+"reference"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:42
+#: 9225f751f5644b90a5b7fcb21fe5dd1c
+msgid ""
+"In the upper-right corner of the Reporting screen, click the **Graph "
+"View** *(chart icon)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:43
+#: 36702bfc475c4bdcaa4936e1ecb97003
+msgid "Select the visual presentation format from the left toolbar:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:44
+#: 959d89f7c2d24a1fb206901f29da90b6
+msgid ""
+"**Bar Chart** *(default)*: Visualizes discrete ticket quantities across "
+"tickets, teams, or priorities."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:45
+#: 00ada3cdb92b4faba34a41428ff2432d
+msgid ""
+"**Line Chart**: Plots intake velocity and resolution trends across "
+"continuous timelines."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:46
+#: 863413d3736e4210962ae17fe1706938
+msgid ""
+"**Pie Chart**: Displays proportional workload allocation across teams or "
+"problem categories."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:47
+#: 92b52e7fb74648499263b20016f942a6
+msgid "Apply advanced chart formatting controls:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:48
+#: aebd333e7b03423f9589d500147fa997
+msgid ""
+"**Stacked Bar**: Stacks sub-dimensions vertically within each bar column "
+"for multi-variable composition."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:49
+#: d2d1e9a8c65b4c498f73b97c9db3f25b
+msgid ""
+"**Grouped Bars**: Arranges comparative categories side-by-side along the "
+"horizontal axis."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:50
+#: ae48d2f84abc45a79cfc464954bbf235
+msgid ""
+"**Ascending / Descending Sort**: Click the directional sorting icons to "
+"order bars from lowest to highest volume, or vice versa."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:51
+#: 59f3d04ded3143f28a1f9c80230576b7
+msgid ""
+"Hover the cursor over any bar or segment *(e.g., `HT00065`)* to inspect "
+"the underlying metric count *(e.g., `Count: 1.00`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:55
+#: 4bf6f1f1960245deb8173f4498d7610a
+msgid "1.3 Filter and Segment Analytical Data"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:57
+#: b126391d7c5c4501b0b6267f89259ef0
+msgid ""
+"In the top search bar, enter specific search parameters or select "
+"predefined filters."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:58
+#: 33564944214244c898cbb6ab02779f3f
+msgid "Filter by operational dimensions:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:59
+#: 38e3749ed7cf4d138641d65497c62469
+msgid "**Team**: Isolate data for specific units *(e.g., `Development Team`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:60
+#: ea0f265a1169489cb03e77e62af0ae3a
+msgid ""
+"**Priority**: Filter by high-criticality tickets to evaluate emergency "
+"support loads."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:61
+#: f437ae2dfd2e4988bd5c1a1b23fc038e
+msgid ""
+"**Stage**: Focus on open backlog stages *(e.g., `New`, `In Progress`, "
+"`Awaiting`)* versus terminal stages *(e.g., `Done`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:62
+#: 097b1dbb07f047339620081abe24e24c
+msgid ""
+"Combine filters with the **Group By** criteria to construct custom cross-"
+"sectional analyses."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:66
+#: cf3fbbcdc59c4876a9084943c0511f9c
+msgid "2. Monitor Customer Satisfaction Ratings (Customer Rating)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:68
+#: 613816c7b35849cca82dfaca15362efe
+msgid ""
+"Customer feedback collected via automated satisfaction surveys is "
+"aggregated in the dedicated **Customer Rating** dashboard:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:70
+#: c590fbbcbc2947cf8bb4016b23ca881c
+msgid ""
+"![Helpdesk Customer Rating reporting view showing customer satisfaction "
+"ratings](../media/019.png)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:70
+#: 4ec0f9b6718a431c93a5b9ca54f976e2
+msgid ""
+"Helpdesk Customer Rating reporting view showing customer satisfaction "
+"ratings"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:72
+#: c5b5906e4ed2409b8474eb1ddbc598cf
+msgid "In the top navigation bar, select **Reporting > Customer Rating**."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:73
+#: 6b77bccedd0e471db08c77e84d15719f
+msgid ""
+"Review customer satisfaction scores submitted by partners upon ticket "
+"resolution:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:74
+#: 658ab8382084435bbff46d58ccf8726d
+msgid ""
+"Displays visual rating cards indicating client satisfaction levels "
+"*(e.g., Happy, Neutral, or Unhappy)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:75
+#: f09aeab9c37f4ec5a94f09154ef8222b
+msgid ""
+"When no customer survey submissions exist for the active period, CURQ "
+"displays: `There are no rated tickets at this moment.`"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:76
+#: aecc2a3e41044ce29c23fc0caa92c94e
+msgid "Switch visualization modes using the upper-right view toggles:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:77
+#: e13f86aef30e4e50a6ff32f1491d5729
+msgid "**Kanban**: Cards grouped by rating sentiment."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:78
+#: 243909c082874e2f8188c79415b2c6ea
+msgid "**List**: Tabular log of ratings with submission dates and partner names."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:79
+#: d19a0906af0b49afb6538b6c90d0509f
+msgid ""
+"**Pivot**: Multidimensional matrix calculating satisfaction percentages "
+"across teams and months."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:80
+#: 921dab9dcc724f32a399a782e2d5d0aa
+msgid "**Graph**: Bar and pie charts displaying satisfaction proportions."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:84
+#: b83dd02e3ab04efd856288b75d8398d2
+msgid "3. Edge Cases & Reporting Troubleshooting"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:86
+#: 5ac10f801e924a22aa2c868e459230fc
+msgid ""
+"**Zero Records in Date Range**: If the pivot grid displays empty cells, "
+"verify that the top search bar does not contain restrictive date or stage"
+" filters from previous sessions. Click the filter tag removal icons to "
+"restore complete historical intake."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:87
+#: 4924cea5364748e5831c56ca51927c80
+msgid ""
+"**Missing Custom Measures**: Operational metrics calculate based on "
+"logged ticket fields. Ensure support specialists populate project tasks, "
+"stages, and teams so that multi-dimensional groupings remain complete."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:88
+#: ddbaba0243444ed69ac5648ef2f9db58
+msgid ""
+"**Exporting Formatted Spreadsheets**: When using **Download / Export**, "
+"the resulting spreadsheet retains the current expanded or collapsed "
+"structure of the on-screen pivot grid. Expand all desired sub-rows before"
+" clicking download."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:92
+#: ab1df0db1433498f9a5e3398fd8939db
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:94
+#: 940d5d351be74c188607eb55d510c940
+msgid ""
+"[Log and Resolve Your First Helpdesk Ticket](../getting-started/01-log-"
+"and-resolve-your-first-helpdesk-ticket.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:95
+#: 40456b2b96b544acaf544e9a4584e618
+msgid ""
+"[Navigate and Use the Helpdesk Dashboard](./02-navigate-and-use-the-"
+"helpdesk-dashboard.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:96
+#: 9e4e741c52c449f480bb5023d5fa5b53
+msgid ""
+"[Configure Helpdesk Teams and Routing](./03-configure-helpdesk-teams-and-"
+"routing.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:97
+#: eea5d8ffb2654287a2fac2de3a79aaba
+msgid ""
+"[Create and Manage Helpdesk Tickets](./01-create-and-manage-helpdesk-"
+"tickets.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:98
+#: 5756a50af02e4016b6f12f9ab3af6be1
+msgid ""
+"[Helpdesk Reporting Field Definitions](../settings-and-fields/03"
+"-helpdesk-reporting-field-definitions.md)"
+msgstr ""
+

@@ -1,0 +1,501 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:1
+#: bd10dc554ff64dc4bbbaf626b497c669
+msgid "Analyze Stock Moves and Warehouse Throughput"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:3
+#: 509bcd6db52f4c0a8ab3b56828345aca
+msgid ""
+"This operational guide provides procedures for warehouse managers, "
+"inventory controllers, and logistics analysts to evaluate fulfillment "
+"velocity, inspect double-entry stock movement registers, generate multi-"
+"dimensional throughput pivot tables, and visualize demand distributions "
+"across product lines in CURQ Inventory."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:5
+#: 74722283f7794a19861654a2c33fcbd2
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:6
+#: 2051bf77f0ae4af0b44a0d53d01f1703
+msgid "Operational access permissions to the CURQ Inventory application."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:7
+#: 15a79c8b5ff34b298d4685f67ce52fe2
+msgid ""
+"Historical completed stock transfers *(such as vendor receipts, customer "
+"deliveries, or scrap write-offs)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:8
+#: 40a8768287c2479685ddc72cc5cb2631
+msgid ""
+"Familiarity with CURQ double-entry stock tracking between internal and "
+"external locations."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:12
+#: 29300f77b91a4e7081a3dc66ed65e5f6
+msgid "1. Analyze Stock Moves Across Reporting Views"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:14
+#: 86cf1e94002848ed8905c204d56e6fac
+msgid "1.1 Access Moves Analysis and Evaluate Multi-Dimensional Pivot Metrics"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:16
+#: 3bed4f6c68284facb25693c648d76668
+msgid "In the top navigation bar, click the **Reporting** menu."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:17
+#: 3dea3e860d114c7cb276cd45a9c60f87
+msgid "Select **Moves Analysis**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:19
+#: 994564e9a8734951a27dbb801e2a4b87
+msgid ""
+"![CURQ Moves Analysis Pivot View displaying Receipts, Delivery Orders, "
+"and Scrap quantities across October and November 2026](../media/060.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:19
+#: c35c464d770f4b778222cdaba7b7ba3f
+msgid ""
+"CURQ Moves Analysis Pivot View displaying Receipts, Delivery Orders, and "
+"Scrap quantities across October and November 2026"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:21
+#: 8ed5052e45ff4f30aad0580f89366990
+msgid "**Navigate the Multi-Dimensional Pivot Matrix**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:22
+#: 02e727a9db0040ef9b0aadde5bd6c568
+msgid ""
+"**Default Filter**: CURQ applies the `Done` filter tag by default, "
+"restricting analytics to finalized stock transactions."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:23
+#: 9c37cdcc30c14de9a6647ac072aa9128
+msgid ""
+"**Operation Type Grouping**: Horizontal matrix headers break down moves "
+"by operation:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:24
+#: b302ed14a374498b9ff557f7ca18d3f7
+msgid ""
+"**My Company: Receipts**: Tracks inbound freight intake from suppliers "
+"*(e.g., 70.00 Units across 7 orders)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:25
+#: d670394d1cfc4ac690daf587dbd7c317
+msgid ""
+"**My Company: Delivery Orders**: Tracks outbound customer shipments "
+"*(e.g., 3.00 Units across 3 orders)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:26
+#: a533733fb92448d793c57c15f22094c9
+msgid ""
+"**None**: Identifies operational transfers not bound to standard transfer"
+" types, specifically scrap write-offs *(e.g., 2.00 Units on Scrap Order "
+"`SP/00001`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:27
+#: af24e11c99f2428ea3f6998b08b253b6
+msgid ""
+"**Temporal Grouping**: Vertical rows cluster movements by fiscal month "
+"*(e.g., `October 2026`, `November 2026`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:28
+#: 6c86c6aaa9e2427881d8ef74723a99ad
+msgid "**Metrics Analyzed**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:29
+#: 2f9b1124f4614a2e9f513adf83f74daa
+msgid "**Quantity**: Aggregate volume of physical product units moved."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:30
+#: 1f2c49a5415f4abcaed5a3a6d3c6e8d9
+msgid "**Count**: Total number of distinct transaction moves executed."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:31
+#: 7abebcff71784bca96e153e0cbe4854a
+msgid "**Pivot Control Bar Tools**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:32
+#: dda8fb8636cc45d6b51a924ee468c850
+msgid ""
+"**Measures Dropdown**: Switch calculation metrics between physical "
+"volume, demand, and transactional count."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:33
+#: f167d687ef1a448ba082bd40fe2d3863
+msgid ""
+"**Swap Axis (Flip Icon)**: Inverts rows and columns to analyze operations"
+" chronologically."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:34
+#: fb83d71eb29f439b933eead9ecf04ce9
+msgid ""
+"**Expand / Collapse Icons**: Drills down into individual product "
+"categories and SKUs."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:35
+#: d03b077b7def491e9a21391ea24b437b
+msgid ""
+"**Download (XLSX)**: Exports the pivot matrix directly into Microsoft "
+"Excel format."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:36
+#: 496c0215fddf4445be930588701068c5
+msgid ""
+"**Insert in Spreadsheet**: Embeds live pivot figures into an internal "
+"CURQ spreadsheet dashboard."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:40
+#: 2c1cf68ff4124d37baf7776c44109ba5
+msgid "1.2 Inspect Granular Double-Entry Transfers in List View"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:42
+#: f439d089227e407d94bbdf3d8c5b4878
+msgid ""
+"To examine line-by-line execution details, source bins, and fulfillment "
+"variances:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:44
+#: 3dc6d8eb8b094b4bb6575a1d1c0d09a1
+msgid ""
+"In the upper-right corner of the Moves Analysis view, click the **List** "
+"view switcher."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:45
+#: bc1cc5ca784148e4afb2ed2882bb6c75
+msgid "CURQ renders the comprehensive transactional movement register:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:47
+#: 36fcbcd57a97434595e006eb98699e47
+msgid ""
+"![CURQ Moves Analysis list register displaying Date Scheduled, Reference,"
+" Product, From, To, Demand, Quantity, Unit, and Status](../media/061.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:47
+#: 764c9aa5cd444efeb537f42f3ede4f13
+msgid ""
+"CURQ Moves Analysis list register displaying Date Scheduled, Reference, "
+"Product, From, To, Demand, Quantity, Unit, and Status"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:49
+#: 97e066c6cfe947f9b31a84424f81e76e
+msgid "**Audit Double-Entry Movement Attributes**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:50
+#: daf942df8d5e43b6b48b967cfe1f690c
+msgid ""
+"**Date Scheduled**: Planned and executed movement timestamp *(e.g., "
+"`11/06/2026 16:24:39`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:51
+#: c9ef2e4a70444950b96a309a5e60b9f8
+msgid ""
+"**Reference**: Direct alphanumeric link to the originating operational "
+"document *(e.g., Inbound Receipt `WH/IN/00110`, Scrap Order `SP/00001`, "
+"Outbound Delivery `WH/OUT/00069`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:52
+#: 373897142b0849b1991f9cee62e72b25
+msgid ""
+"**Product**: Specific inventory catalog item or variant transferred "
+"*(e.g., `Fairphone 5`, `Fair Phone 5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:53
+#: cd0b64596b444bbb834de07cca61314d
+msgid ""
+"**From**: Source location debited during execution *(e.g., "
+"`Partners/Vendors`, `WH/Stock`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:54
+#: e5614bae84a84234918b5db1712a05f3
+msgid ""
+"**To**: Destination location credited during execution *(e.g., "
+"`WH/Stock`, `Partners/Customers`, `Virtual Locations/Scrap`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:55
+#: d081b25db156415baea882c0b4a0f7b2
+msgid ""
+"**Demand**: Original requested quantity specified by the originating "
+"purchase or sales order."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:56
+#: 74e8047c254a423b9086954de406e334
+msgid ""
+"**Quantity**: Actual physical units transferred. Figures displayed in red"
+" text *(such as `-2.00 Units` for scrap or `-1.00 Units` for deliveries)*"
+" represent stock deductions from internal warehouse storage."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:57
+#: 86bb5991dac14f2a9649c43f926af1f6
+msgid "**Unit**: Applied inventory unit of measure *(e.g., `Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:58
+#: 012ef2b2f3b84be198939a1134e1f12c
+msgid ""
+"**Status**: Confirms terminal operational execution with a green **Done**"
+" badge."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:59
+#: 34d0f6bf6c654a4bba7512ee02d648ee
+msgid "**Examine Summary Throughput**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:60
+#: 2d6821c17a90464d8a203209d6a72d65
+msgid ""
+"The list footer computes aggregate totals across all visible moves "
+"*(e.g., `71.00` total demand against `75.00` total units physically "
+"executed)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:62
+#: f923de95837a467a9cce85a9981fc945
+msgid ""
+"For more details about the fields and columns on the moves analysis list "
+"register, see [**Moves Analysis List Register Data Dictionary"
+"**](../settings-and-fields/06-stock-moves-analysis-and-valuation-field-"
+"definitions.md#3-moves-analysis-list-register-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:66
+#: d81cb00b847a4001bcc4261c2f027237
+msgid "1.3 Visualize Demand Distributions in Graph View"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:68
+#: ac5cce42b19f40b7882a9f34921668f7
+msgid ""
+"To identify high-velocity products and analyze fulfillment volume "
+"visually:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:70
+#: 4c8100951d66489db580da1706b7dc22
+msgid "In the upper-right control panel, click the **Graph** view switcher."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:71
+#: 97a63770c22342f4adf752a4a7dc6964
+msgid "CURQ plots movement volume in graphical chart format:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:73
+#: 53562091791f4ffab819ad01b43d1d5c
+msgid ""
+"![CURQ Moves Analysis Graph View displaying vertical bar chart of demand "
+"quantities across Fairphone 5 product variants](../media/062.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:73
+#: 759e9cfae4d04dd1bb451a5c57a713a3
+msgid ""
+"CURQ Moves Analysis Graph View displaying vertical bar chart of demand "
+"quantities across Fairphone 5 product variants"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:75
+#: 997a2b8e672444f6b57561238e4d523f
+msgid "**Interpret Graph Analytics**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:76
+#: 9f875237b21241e0ad7d4095611604f4
+msgid ""
+"**Measures**: Displays total requested volume per product line *(e.g., "
+"`Demand`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:77
+#: 19d6c6e3e69a47a29214272ab357bdd3
+msgid "**Product Distribution**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:78
+#: 279a92fd781e4d8da1b799ed059709c3
+msgid ""
+"Highlights volume disparity between base stock intake *(e.g., `50.00` "
+"units for `Fairphone 5`)* and variant fulfillment runs *(e.g., `Fair "
+"Phone 5 (Black)`, `Fair Phone 5 (White)`, `Fair Phone 5 (Orange)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:79
+#: e488d1d605ef4045845dfa726e7b547d
+msgid ""
+"**Chart Modes**: Use the toolbar to toggle between vertical bar charts, "
+"line trends, pie proportions, or stacked volume perspectives."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:83
+#: 103b99e36a374a0f93a55e2f5b51ceab
+msgid "1.4 Review Visual Cards in Kanban Perspective"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:85
+#: 1ebe3ad44ffc495581229a95fcd96585
+msgid "To monitor stock move execution in a card-oriented layout:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:87
+#: dc6b4124b06446079b9028e155cb4b6f
+msgid "In the upper-right corner, click the **Kanban** view switcher."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:88
+#: 976d569fc1f74447b7afc2905b850f9c
+msgid "CURQ arranges transaction records into visual operational cards:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:90
+#: 5cff93315c9641e7b8f719643726e5ad
+msgid ""
+"![CURQ Moves Analysis Kanban view displaying operational cards with "
+"product titles and fulfillment ratios](../media/063.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:90
+#: a326f4351a42463eb375987441f891bd
+msgid ""
+"CURQ Moves Analysis Kanban view displaying operational cards with product"
+" titles and fulfillment ratios"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:92
+#: 57ed9500a17e4f049f9102cab74f664f
+msgid "**Inspect Card Fulfillment Ratios**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:93
+#: 756bd7b85ed349209fcdeab0c0fcf3da
+msgid ""
+"Each card displays the product title alongside the execution ratio "
+"*(e.g., `Quantity 50.00 / 50.00 Units`, `Quantity 10.00 / 6.00 Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:94
+#: 461f1c08b176439387152ece2f78c7ec
+msgid ""
+"Ratios where executed quantity matches demand indicate exact fulfillment "
+"without backorders."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:95
+#: e7b3f0f596b445abb139f893a4f03cf8
+msgid ""
+"Ratios with variances highlight over-deliveries or vendor over-shipments "
+"accepted at the dock."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:96
+#: f582c1fca337436291e0f47ceb816691
+msgid ""
+"Click any card to drill down into the underlying stock move form for "
+"detailed warehouse traceability."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:100
+#: 67c9857a8f264d6cbe6754e897e9e5a1
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:102
+#: 539e8b1672a543e1a35df609bf2be33a
+msgid ""
+"[Stock Moves Analysis and Valuation Field Definitions](../settings-and-"
+"fields/06-stock-moves-analysis-and-valuation-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:103
+#: 55ce0bb6a7b54712bf3666b32ea4da22
+msgid ""
+"[Audit Historical Stock Movements in Moves History](./11-audit-"
+"historical-stock-movements-in-moves-history.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:104
+#: 2124c692082d44e0b0e00533239d359a
+msgid ""
+"[Track Inventory by Location and Storage Bins](./12-track-inventory-by-"
+"location-and-storage-bins.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:105
+#: 37a2a662ac2c4270a627a2f2db68c66f
+msgid ""
+"[Track Enterprise Stock Balances and Inventory at Date](./13-track-"
+"enterprise-stock-balances-and-inventory-at-date.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:106
+#: 6de65eeffc4a4c5181810ba2114837ea
+msgid ""
+"[Warehouse Operations and Transfer Field Definitions](../settings-and-"
+"fields/01-warehouse-operations-and-transfer-field-definitions.md)"
+msgstr ""
+

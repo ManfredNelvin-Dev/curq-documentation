@@ -1,0 +1,433 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:1
+#: c2758022680b4da0992bad6433066f14
+msgid "Submit Your First Time Off Request"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:3
+#: b3e9f51a0926426da5f842c09d4344e5
+msgid ""
+"Welcome to CURQ Time Off. The **Time Off** application provides employees"
+" and managers with a centralized, transparent workspace to manage "
+"absences, monitor leave balances, and automate accrual entitlements. By "
+"integrating directly with company calendars, working schedules, and "
+"payroll systems, CURQ ensures accurate absence tracking without manual "
+"spreadsheet calculations."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:5
+#: f0322c86d79c4539bf28b79ac5fca877
+msgid ""
+"In this tutorial, you will explore the employee self-service dashboard, "
+"check your available leave balances, submit a time-off request with "
+"custom durations, and track its approval progress in 5 steps."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:18
+#: 08a9f3827dc14df3952aeda691302ed3
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:19
+#: 45042719aa5a453c8d50a3bd375f6433
+msgid ""
+"Access to a standard CURQ instance with the **Time Off** application "
+"installed."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:20
+#: 64797038a6e84ed4b3b5fe5f85c35d7a
+msgid "An active employee profile associated with your user login."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:24
+#: e08187d55aa3463db14306b851e5941b
+msgid "1. Submit and Track Time Off Requests"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:26
+#: 236f7e750c404c8bab7ef4297445e8d9
+msgid "1.1 Open the Time Off Dashboard"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:28
+#: 45732fd355bf465b9150dbe1323bfc93
+msgid "Begin by navigating to the centralized employee leave workspace:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:30
+#: 8e007fcc7b3c484c99a489bd7f2440e4
+msgid ""
+"Click the main application menu at the top left of CURQ and select **Time"
+" Off**."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:31
+#: 7ac879c15b864c15ba87c285f86bf2e1
+msgid "From the top navigation bar, click **My Time** and select **Dashboard**:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:33
+#: 8e6d68b721504dc0b1718b52f094310d
+msgid "![Navigating to Dashboard from the My Time menu](../media/001.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:33
+#: 93349c1b8b9048f8ac1279667462886e
+msgid "Navigating to Dashboard from the My Time menu"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:35
+#: 9d96e27e40ea44d3883926707c5c2213
+msgid ""
+"The centralized dashboard opens, displaying your leave balance cards "
+"across the top, an interactive yearly absence calendar, and upcoming "
+"public holidays:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:37
+#: 335521a0d03b4725891745f784672995
+msgid ""
+"![Time Off Dashboard displaying leave balance summary cards, yearly "
+"calendar, filter panel, and holiday listings](../media/002.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:37
+#: 09ae8ff5725a42d4b81a7831d8d532a2
+msgid ""
+"Time Off Dashboard displaying leave balance summary cards, yearly "
+"calendar, filter panel, and holiday listings"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:41
+#: ccc9c40b008f4c59981699fd8995e38b
+msgid "1.2 Check Available Leave Balances"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:43
+#: 7750cd7d68164c3891b1fb006627f5a2
+msgid ""
+"Before submitting a request, verify your remaining entitlements to "
+"prevent scheduling conflicts or negative balance restrictions:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:45
+#: df3c5522e6f144148980294bddb5fbee
+msgid ""
+"Review the headline cards at the top of the canvas *(such as **Paid Time "
+"Off**, **Compensatory Days**, and **Earned Time Off**)*."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:46
+#: 81b705dc4cf644f0b6a89b3412008ec7
+msgid ""
+"Hover over or click the question-mark icon (`?`) on any leave card to "
+"view the balance breakdown:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:48
+#: 5c1fb9f36e944c5b9e9867c3d073568a
+msgid ""
+"![Leave balance details popover displaying allocated, future accrual, "
+"approved, planned, and available hours](../media/003.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:48
+#: 39e169d9d58442c0a8e9699a21f9db35
+msgid ""
+"Leave balance details popover displaying allocated, future accrual, "
+"approved, planned, and available hours"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:50
+#: a1a4a93c16754debbdfa11640861cb16
+msgid "Note the key metric figures:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:51
+#: 2e8924fb3d914979adb32f3484db1a83
+msgid "**Allocated**: Total leave assigned to your profile."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:52
+#: 18033860c0634d7fae615170272391f9
+msgid "**Accrual (Future)**: Leave scheduled to accrue over future pay periods."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:53
+#: a303847dfa054494b9287a1841b943fc
+msgid "**Approved**: Leave previously authorized and deducted."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:54
+#: 23c7abebbe7c42eba659739f1feb1a37
+msgid "**Planned**: Draft or pending requests awaiting validation."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:55
+#: 990cf1ca76d24f60ad4dbfa78c3157d1
+msgid "**Available**: Net balance currently eligible for booking."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:59
+#: 361a22779c274134a91fe42219bcd688
+msgid "1.3 Create a New Leave Request"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:61
+#: 2cde6938c84c4fb09a72a263f40bc3ca
+msgid "When ready to book an absence, open the request dialog:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:63
+#: 5797e424c37b485aacd02a5c9f30d479
+msgid ""
+"Click the **New** button located in the top-left action bar of the "
+"dashboard:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:65
+#: ff1b295c2f2b49fe87ce3dbcfc79563d
+msgid "![Time Off Dashboard with New button highlighted](../media/004.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:65
+#: 8a1980d69f144a7caf0683cf2ff14a1d
+msgid "Time Off Dashboard with New button highlighted"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:67
+#: ff9024b9acfd44698393b15cd35a0a31
+msgid "The **New Time Off** modal dialog opens directly over the calendar canvas:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:69
+#: 69cdceebf69c4a9db0a5d2f2b722b2d2
+msgid "![New Time Off modal form view over the dashboard](../media/005.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:69
+#: b068220c3f004fcfb8a4fc51ab92c2a8
+msgid "New Time Off modal form view over the dashboard"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:71
+#: ee055714bc274ae7a7a8a5fe58d194f7
+msgid ""
+"In the **Time Off Type** dropdown, select the category for your request "
+"*(such as **Paid Time Off**, **Sick Time Off**, or **Compensatory "
+"Days**)*."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:75
+#: 86cda63e069349d89653f7b1bb89d06a
+msgid "1.4 Configure Dates, Duration, and Attachments"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:77
+#: 12a7eef657944929bc1d0526e80024f3
+msgid "CURQ supports full-day absences, partial half-days, and hourly increments:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:79
+#: 6bff16e59fb844da836cd46c79a90f6d
+msgid ""
+"**Select Dates**: Click the **Dates** field to open the calendar picker. "
+"Choose your start date and end date, then click **Apply**."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:80
+#: cadeaef4ab7e42f3be994537ff884ddb
+msgid "**Handle Partial Days** *(Optional)*:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:81
+#: 0d67934080f44fc6b89cff56702f93f4
+msgid ""
+"To take a half-day absence, check **Half Day** and choose either "
+"**Morning** or **Afternoon**."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:82
+#: 9477743baa2a4f76b6d63b68b37b6de3
+msgid ""
+"To take specific hours off, check **Custom Hours** and specify the "
+"**From** and **To** times."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:83
+#: 6ef44ac0bd5e499db6891e5c97737f95
+msgid ""
+"**Verify Duration**: Check the **Requested (Days/Hours)** field to "
+"confirm that CURQ has automatically calculated the duration against your "
+"active working schedule (excluding weekends and non-working hours)."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:84
+#: 8fa2d6c1b7f147a7a7aae9635d73a328
+msgid "**Add Description and Attachments**:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:85
+#: 10ffadd5acaf4ccda0c4360c9400dff8
+msgid ""
+"Enter a brief reason in the **Description** field *(e.g., `Personal "
+"reasons`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:86
+#: c2f7d3a4930c4a51a433ae535d88b1f0
+msgid ""
+"If requesting medical leave or mandatory documentation, click **Attach "
+"File** under **Supporting Document** to upload verification."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:88
+#: db1c4ad140bd4fed87fff375b3047368
+msgid ""
+"For complete field definitions and validation behavior, see [**Employee "
+"Leave Request Fields**](../settings-and-fields/01-time-off-types-and-"
+"request-field-definitions.md#2-employee-leave-request-fields)."
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:92
+#: e8eccd72515a4421ac00128aa8718b54
+msgid "1.5 Submit and Track Request Status"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:94
+#: 6e358398144e4bbf8b5f2fc1c7789e7e
+msgid "Once all details are verified, finalize your submission:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:96
+#: f787f76b1fdb4146aa4e00d940a63a14
+msgid "Click **Save & Close** to submit the request:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:98
+#: 91740ff789e94d37a847bf9d69bd1df0
+msgid "![Time off request form with Save and Close highlighted](../media/007.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:98
+#: acb166121de741919b1385c590f6df6e
+msgid "Time off request form with Save and Close highlighted"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:100
+#: 00455cbb52a54fa99b8aed7ac3125186
+msgid ""
+"Navigate to **My Time → My Time Off** to review your submitted absence "
+"requests:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:102
+#: 012e1161dee94482920a7af0aa211e3d
+msgid "![Navigating to My Time Off from the My Time menu](../media/006.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:102
+#: 8f1b4c851f3a4243b1456b4032cf96c7
+msgid "Navigating to My Time Off from the My Time menu"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:104
+#: be3dc09ea4d444899bb5c7180bd738aa
+msgid "Observe the request state:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:105
+#: 78e1e29653a3454f9cf2d088e076983d
+msgid ""
+"**To Approve**: The request is routed to your manager or designated HR "
+"officer:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:107
+#: e0cb473da0c94e6d98184d8746c8b04c
+msgid ""
+"![My Time Off list view showing submitted leave requests in To Approve "
+"status](../media/010.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:107
+#: 06e29e40cbf74aadb85170374f012307
+msgid ""
+"My Time Off list view showing submitted leave requests in To Approve "
+"status"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:109
+#: 6c1692cd50fb477fbe60bd9a1592610f
+msgid ""
+"**Approved**: Once authorized, the status updates to **Approved** and "
+"your dashboard balance updates immediately:"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:111
+#: e7f9963b72004e928d25b8c937fa6b5d
+msgid ""
+"![My Time Off list view showing validated leave requests in Approved "
+"status](../media/011.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:111
+#: 20c4f673b6c741388b547df671305fb4
+msgid "My Time Off list view showing validated leave requests in Approved status"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:115
+#: ee1de66399b44ba8ad4febee37474412
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:117
+#: f729150964cc45c09356e96d2e276839
+msgid ""
+"[Set Up Your First Leave Allocation](./02-set-up-your-first-leave-"
+"allocation.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:118
+#: aa4d7c4258a545868fbe6d82b832e0a3
+msgid ""
+"[Request Time Off and Manage Leave](../task-guides/01-request-time-off-"
+"and-manage-leave.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:119
+#: 60920abc916548989e9c696e0f9fe236
+msgid ""
+"[Understanding Time Off Types and Accrual Architecture](../core-"
+"concepts/01-understanding-time-off-types-and-accrual-architecture.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:120
+#: 6b7fac6cb1a14848a1b8d5af5511ab45
+msgid ""
+"[Time Off Types and Request Field Definitions](../settings-and-fields/01"
+"-time-off-types-and-request-field-definitions.md)"
+msgstr ""
+

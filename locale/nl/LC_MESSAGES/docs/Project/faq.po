@@ -1,0 +1,194 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Project/faq.md:1 2eb5f5a9b9ad4374b6c0713ff8286294
+msgid "Project FAQ"
+msgstr ""
+
+#: ../../docs/Project/faq.md:3 a49084da831c452d932d7413cc942f02
+msgid ""
+"Frequently asked technical, operational, and architectural questions "
+"regarding CURQ Project, Kanban stage pipelines, agile sprint workflows, "
+"timesheet recording, sub-task hierarchies, and cross-module Helpdesk "
+"linkages."
+msgstr ""
+
+#: ../../docs/Project/faq.md:7 1cf1230d697e42d2844aa75e60cdace5
+msgid "1. How do I enable automated task creation from client emails?"
+msgstr ""
+
+#: ../../docs/Project/faq.md:8 30fb3c5e71024f20810da65d8fbf6165
+msgid ""
+"During project initialization in the **Create a Project** modal *(or "
+"under project configuration)*:"
+msgstr ""
+
+#: ../../docs/Project/faq.md:9 2b4c3aecdfb3412089dc5de05e976fe8
+msgid ""
+"In the **Create tasks by sending an email to** field, enter a unique "
+"alias prefix *(e.g., `web`)*."
+msgstr ""
+
+#: ../../docs/Project/faq.md:10 490566188f8b438f819fc05faff9a352
+msgid "CURQ provisions an inbound address *(e.g., `web@yourcompany.com`)*."
+msgstr ""
+
+#: ../../docs/Project/faq.md:11 84af813518574ec8bb5cf667a215a06b
+msgid ""
+"Inbound emails sent to this address automatically generate new tasks in "
+"the project intake stage *(e.g., `To Do` or `New`)* with the email "
+"subject as the task title and the email body as the task description."
+msgstr ""
+
+#: ../../docs/Project/faq.md:15 999c887494234c2bb15db067fd850d26
+msgid ""
+"2. What is the difference between the \"Timesheets\" and \"Billable\" "
+"settings on a project?"
+msgstr ""
+
+#: ../../docs/Project/faq.md:16 f18587a0ac704a64b0f8d18cb314aede
+msgid ""
+"**Timesheets**: Enables the **Timesheets** tab on task forms, active "
+"timer tracking via **Start work**, and employee capacity recording. This "
+"setting can be used for both internal and commercial projects."
+msgstr ""
+
+#: ../../docs/Project/faq.md:17 a2e71ee22e4e4313b418cf2070060834
+msgid ""
+"**Billable**: Automatically routes recorded timesheet hours and project "
+"milestone achievements into CURQ Sales and Invoicing, allowing "
+"organizations to invoice clients on a Time and Materials (T&M) or fixed-"
+"milestone contract basis."
+msgstr ""
+
+#: ../../docs/Project/faq.md:21 df81ce14d47c4d5b9c14a31ad8ad0a15
+msgid "3. How do I link customer support tickets to project development tasks?"
+msgstr ""
+
+#: ../../docs/Project/faq.md:22 6e94586ad62c49f5bafe405153c3d117
+msgid "CURQ integrates Helpdesk and Project applications natively:"
+msgstr ""
+
+#: ../../docs/Project/faq.md:23 35e2096f3a374226885d544463d2fc3c
+msgid ""
+"On any Helpdesk ticket form, select the target project workspace in "
+"**Project** and the work item in **Task**."
+msgstr ""
+
+#: ../../docs/Project/faq.md:24 a2729836f3354f468a134cb8d548c914
+msgid ""
+"On the linked project task form, CURQ increments the **Tickets** smart "
+"button counter *(e.g., `1 Tickets`)*."
+msgstr ""
+
+#: ../../docs/Project/faq.md:25 31bceb30c9ec44889ee5ec1528e9dc73
+msgid ""
+"Clicking the **Tickets** smart button on the task form opens the linked "
+"support tickets directly, providing engineering teams with direct context"
+" from client communications."
+msgstr ""
+
+#: ../../docs/Project/faq.md:29 eab461267ede4db4bb14b6908317230e
+msgid ""
+"4. What is the difference between project task boards and the My Tasks "
+"board?"
+msgstr ""
+
+#: ../../docs/Project/faq.md:30 c3f39fe018144e7bb12e32cc840f8b0b
+msgid ""
+"**Project Task Boards**: Located at **Project > Projects > [Project "
+"Name]**, these boards organize deliverables by operational workflow "
+"stages *(e.g., `To Do`, `Started`, `Doing`, `Pending`, `Done`)* specific "
+"to that project."
+msgstr ""
+
+#: ../../docs/Project/faq.md:31 a53026388477435592da07d461cdb600
+msgid ""
+"**My Tasks Board**: Located at **Project > Tasks**, this dashboard "
+"consolidates all tasks assigned to the active user across every project "
+"in the enterprise, organizing them by execution timeline horizons *(e.g.,"
+" `Inbox`, `Tomorrow`, `Today`, `This Week`, `This Month`, `Later`)*. "
+"Moving a card between time horizons helps specialists structure their "
+"workday without altering the formal stage of the task on the parent "
+"project board."
+msgstr ""
+
+#: ../../docs/Project/faq.md:35 2bb82bafb41f4e7fbc8ff6e9ec203815
+msgid "5. What are the differences between Project Visibility options?"
+msgstr ""
+
+#: ../../docs/Project/faq.md:36 9c5b3c3e60cd44e496afbaf65328a303
+msgid ""
+"**Invited internal users (private)**: Restricts access strictly to "
+"employees and specialists explicitly added as followers or assignees. "
+"Tasks remain completely invisible to other corporate users."
+msgstr ""
+
+#: ../../docs/Project/faq.md:37 bc75d77371774b6b93a3d551aea46e98
+msgid ""
+"**All internal users**: Grants view, edit, and execution access to all "
+"internal company employees across the enterprise."
+msgstr ""
+
+#: ../../docs/Project/faq.md:38 9a57fcbff42b4b28832829a8776fa5e5
+msgid ""
+"**Invited portal users and all internal users (public)**: Allows internal"
+" staff full access while enabling external client portal users to follow "
+"projects. Adding a portal user as a project follower grants high-level "
+"visibility, while adding them to individual tasks allows them to "
+"collaborate on specific deliverables."
+msgstr ""
+
+#: ../../docs/Project/faq.md:42 39a441a5385941279a6b0d50b9462b74
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Project/faq.md:44 af0f89537f91474093c77d4061cf823e
+msgid ""
+"[Create and Manage Your First Project](./getting-started/01-create-and-"
+"manage-your-first-project.md)"
+msgstr ""
+
+#: ../../docs/Project/faq.md:45 8b6d16d27923484c8e6aaf36ff259d7e
+msgid ""
+"[Track Work Hours and Manage Timesheets](./getting-started/02-track-work-"
+"hours-and-manage-timesheets.md)"
+msgstr ""
+
+#: ../../docs/Project/faq.md:46 3dc83265bfa242318e27801fa1e71f8d
+msgid ""
+"[Create and Manage Project Tasks](./task-guides/04-create-and-manage-"
+"project-tasks.md)"
+msgstr ""
+
+#: ../../docs/Project/faq.md:47 853b0c8741a24e679d4d90baad3c9e3f
+msgid ""
+"[Project Dashboard and Kanban Card Definitions](./settings-and-fields/01"
+"-project-dashboard-and-kanban-card-definitions.md)"
+msgstr ""
+
+#: ../../docs/Project/faq.md:48 c0700fcd600a4803baecc519eee3e00e
+msgid ""
+"[Project Task Field Definitions](./settings-and-fields/03-project-task-"
+"field-definitions.md)"
+msgstr ""
+

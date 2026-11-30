@@ -1,0 +1,275 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:1
+#: ae0ec5b66160402ab7c1e31ccfc01342
+msgid "Understanding Double-Entry Inventory and Stock Flows"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:3
+#: 27e34663c703470c9c9043db164d8632
+msgid ""
+"Modern warehouse logistics requires continuous tracking of material "
+"quantities without numerical discrepancies. In CURQ Inventory, all "
+"physical handling is governed by a double-entry stock architecture. "
+"Products never appear or disappear arbitrarily; every movement represents"
+" a balanced transaction from a designated source location to a target "
+"destination location."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:5
+#: 2279927c6b394344ad91bbcad7cca53d
+msgid ""
+"This document explains the conceptual foundations of double-entry "
+"inventory, warehouse location hierarchies, and stock picking lifecycles."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:9
+#: c8db91736caa4028a09e40c56e12e729
+msgid "1. The Double-Entry Stock Movement Model"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:11
+#: f2a01442769c4201990d9140a7b6e66b
+msgid ""
+"Similar to financial accounting where every debit requires a "
+"corresponding credit, CURQ Inventory records all product moves as "
+"balanced pairs:"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:13
+#: ae8fe51734d148ebb0d639a37f6fdbc0
+msgid ""
+"\\text{Source Location} \\xrightarrow{\\text{Stock Move}} "
+"\\text{Destination Location}"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:34
+#: 513f62688baf443fa1b15585ade320e0
+msgid "1.1 Location Types and Boundaries"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:35
+#: 70f7ccb390f84bb885da4ebfe2ba7fd3
+msgid ""
+"**Internal Locations**: Physical zones owned and operated by your "
+"enterprise *(e.g., `WH/Stock`, `WH/Input`, `WH/Packing`)*. Products "
+"stored in internal locations contribute directly to on-hand inventory "
+"balances and corporate asset valuation."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:36
+#: 5637a6b5110548ae838ec2ce609ade3d
+msgid ""
+"**Vendor Locations**: Counterpart virtual locations representing external"
+" suppliers. Receiving goods from a vendor transfers units from `Partner "
+"Locations/Vendors` into `WH/Stock`."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:37
+#: 6eb9051f896e4cd685b43df0a5eb34ca
+msgid ""
+"**Customer Locations**: Counterpart virtual locations representing "
+"buyers. Fulfilling a sales order transfers units from `WH/Stock` into "
+"`Partner Locations/Customers`."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:38
+#: 6893beea93ad40edabd92b7a0f2720b1
+msgid ""
+"**Virtual Locations**: Statistical holding zones used for inventory "
+"write-offs, physical count adjustments, and scrap logging."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:42
+#: 53892a8de578434aa3dc673f009e6b8d
+msgid "2. The Transfer and Picking Lifecycle"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:44
+#: 99b6198fd22f47adb008b0c6de9e1ccd
+msgid ""
+"Every warehouse movement progresses through structured execution states "
+"to coordinate physical dock activities with digital inventory ledgers:"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:60
+#: 9dfb190275ff4bc395eb95321de0c699
+msgid ""
+"**Draft**: Initial transfer record generated manually, triggered by an "
+"approved Purchase Order, or created by a confirmed Sales Order."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:61
+#: 67c28c2df16e4f42b1cb460c4d1c00a0
+msgid ""
+"**Waiting**: Transfer is awaiting raw materials, vendor arrival, or "
+"upstream manufacturing operations."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:62
+#: bc0c221bc3ac41dcaef17c47634fe3a3
+msgid ""
+"**Ready**: Required quantities have been successfully reserved in "
+"`WH/Stock`. The warehouse team can physically pick and pack the items."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:63
+#: a45e38c0138e4ced8bce7cffb2c817ee
+msgid ""
+"**Done**: Barcodes scanned, quantities verified, and transfer validated. "
+"CURQ commits the stock move to the valuation ledger immediately."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:67
+#: 51b1f48bc500447a808c279b06a90efd
+msgid "3. Core Operation Types in Warehouse Flow"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:69
+#: 9b6e0bdb58294e67aa0db4f626e50855
+msgid "CURQ structures warehouse logistics around dedicated operation types:"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:46
+#: 3b2e923f9fe84107a97f7011f05962ff
+msgid "Operation Type"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:46
+#: 8479f50b21bd4138aa72529152caac31
+msgid "Default Source Location"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:46
+#: 96c578618efa4c44b6802ee8c7c2701e
+msgid "Default Destination Location"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:46
+#: 6a9885ca59314c24abf16a605b045046
+msgid "Primary Purpose"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:46
+#: 83a8aa580b834fcdba8b24d354dbf86e
+msgid "**Receipts**"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:46
+#: 7517b3c2097141d6b51d8bce6f026deb 942feeb6fae84d55b4b17b4bbc31b5db
+msgid "Partner Locations / Vendors"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:46
+#: 973639e5f47947d79022beec36acc7b7
+msgid "WH / Input or WH / Stock"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:46
+#: 50372282ba2d45838b3c6f0b65f56bf3
+msgid "Inbound dock unloading, quality checking, and vendor intake."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:46
+#: 419b783a645d427b85454078c0508931
+msgid "**Internal Transfers**"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:46
+#: cce61d5a926742a0a520d9e76d135cb3
+msgid "WH / Stock / Zone A"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:46
+#: 536787a73ac84c30b6d980b8ffc05066
+msgid "WH / Stock / Zone B"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:46
+#: e09728deb4014cb8b2f1c9e6f2f9b80f
+msgid "Stock replenishment, shelf relocation, and inter-warehouse moves."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:46
+#: 734f574a22934c8cb1ff67a3c017dd7e
+msgid "**Delivery Orders**"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:46
+#: bb9eb12391714126aac799a24bbadc49
+msgid "WH / Stock or WH / Output"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:46
+#: 59431e2a04a84b8d80a951186d49cb90 d818e8a15a44477393d2736ecfc71cf2
+msgid "Partner Locations / Customers"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:46
+#: 44a68d26524e4c32a2a9b22d17d63e55
+msgid "Outbound customer packing, palletizing, and freight shipping."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:46
+#: 74e7ba62b3fe4a20918cd4064ba5b1fc
+msgid "**Dropship**"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:46
+#: 9ce9b9ccfdb543ea8690ce4e5f8cff55
+msgid "Direct vendor delivery to buyer without entering warehouse premises."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:80
+#: cfc752a6620a4701a98a097d07d1c905
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:82
+#: fd5a4a9ec246432ca9f9dc18dfcf7afa
+msgid ""
+"[Navigate Inventory and Manage Stock Operations](../getting-started/01"
+"-navigate-inventory-and-manage-stock-operations.md)"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:83
+#: 87a0e6f0efe64d329e1dfaf269515e38
+msgid ""
+"[Navigate Inventory Overview and Operation Types](../task-guides/01"
+"-navigate-inventory-overview-and-operation-types.md)"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:84
+#: 17d54f913f36459691733f03fa123018
+msgid ""
+"[Warehouse Operations and Transfer Field Definitions](../settings-and-"
+"fields/01-warehouse-operations-and-transfer-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:85
+#: 9a248cd28f964ef1bbd9a7a7578db422
+msgid ""
+"[Fulfill Sales Orders and Process Deliveries](../getting-started/02"
+"-fulfill-sales-orders-and-process-deliveries.md)"
+msgstr ""
+

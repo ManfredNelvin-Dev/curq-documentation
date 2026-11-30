@@ -1,0 +1,309 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:1
+#: fed2e530f8fc415383993f2470002d14
+msgid "Manage Blacklisted Emails and Opt-Out Reasons"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:3
+#: dd494746cd6249c8928ee3a11d945649
+msgid ""
+"This guide covers how to access the global email blacklist, manually "
+"manage suppression records, and customize opt-out feedback reasons in "
+"CURQ 18 Email Marketing."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:5
+#: ea83b3d241cb4913a9ecdb02b6a332f7
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Email 2fe3ffe74ba44a7bbe3745b94f1e514d
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:6
+msgid "Active user account with **Email Marketing / User** rights."
+msgstr ""
+
+#: ../../docs/Email 34fcc8d602584493b8b4ade3186fa27b
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:7
+msgid "Configured base system records and access permissions."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:11
+#: b1d428024ab943a58f9452c05a924f2a
+msgid "1. Manage Blacklisted Email Addresses"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:13
+#: aa0d4a4ba4ee4648a5de25c966ee1345
+msgid "1.1 Access Blacklisted Email Addresses"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:15
+#: cc43e22667624d06867423e9300d62cf
+msgid "Open the global suppression list:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:17
+#: cc2a67ac276a4492a05a819aa87b2669
+msgid ""
+"In Email Marketing, click **Configuration** and select **Blacklisted "
+"Email Addresses** (highlighted in red):"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:19
+#: b16cdc02ab034e2684e16599a0518d69
+msgid ""
+"![Navigating to Blacklisted Email Addresses from the Configuration "
+"menu](../media/001.png)"
+msgstr ""
+
+#: ../../docs/Email 792b33660f2c4488b67852946caf20f6
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:19
+msgid "Navigating to Blacklisted Email Addresses from the Configuration menu"
+msgstr ""
+
+#: ../../docs/Email 3da38b6375ea466aa605e0cd84e50249
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:21
+msgid ""
+"The **Blacklisted Email Addresses** list view displays all currently "
+"suppressed addresses across the system:"
+msgstr ""
+
+#: ../../docs/Email 08310a25fa194b648983f8628970e892
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:23
+msgid ""
+"![Blacklisted Email Addresses list view highlighting the New "
+"button](../media/002.png)"
+msgstr ""
+
+#: ../../docs/Email 4f1a792ed65d46d9bd7c2a21fac07b38
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:23
+msgid "Blacklisted Email Addresses list view highlighting the New button"
+msgstr ""
+
+#: ../../docs/Email 90caea9333334d069367401b7185f5cb
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:27
+msgid "1.2 Manually Register or Unblacklist an Email Address"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:29
+#: e58679cf3729476ba8f52f9735311b88
+msgid "Manage individual suppression records:"
+msgstr ""
+
+#: ../../docs/Email 655f6e9bd64444ba91b7d7ea18e9df17
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:31
+msgid ""
+"To manually block an address, click **+ New** (highlighted in red) in the"
+" Blacklisted Email Addresses view."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:32
+#: a7f44860145f4d9c8823f39027f5e71b
+msgid "Enter the target email address and select an opt-out reason in the form:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:34
+#: bc13d32140f243c3b090ea1615d6bf3b
+msgid ""
+"![Entering an email address and opt-out reason in the Blacklisted Email "
+"Address form](../media/003.png)"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:34
+#: c8afaff7efc94652940bbb60657f383b
+msgid ""
+"Entering an email address and opt-out reason in the Blacklisted Email "
+"Address form"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:36
+#: fb32c2b64bb3460db1aa077732e71784
+msgid ""
+"To unblacklist an address *(e.g., if a customer requests to re-"
+"subscribe)*, open their blacklist record and click **Unblacklist** "
+"(highlighted in red) in the top action bar:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:38
+#: d00383393bac4af9bdec761422b45723
+msgid ""
+"![Clicking Unblacklist on the Blacklisted Email Addresses "
+"form](../media/040.png)"
+msgstr ""
+
+#: ../../docs/Email 976bbe8c8c3c495a8babb923cff48905
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:38
+msgid "Clicking Unblacklist on the Blacklisted Email Addresses form"
+msgstr ""
+
+#: ../../docs/Email 1cc86e94334e4d9cbcf74c636024e909
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:40
+msgid ""
+"For complete field definitions and suppression criteria, see [**Global "
+"Email Blacklist Specifications**](../settings-and-fields/01-mailing-and-"
+"campaign-field-definitions.md#6-global-email-blacklist-specifications)."
+msgstr ""
+
+#: ../../docs/Email 5a403388a09842f58a5d7837c42d80ee
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:44
+msgid "2. Configure Custom Opt-Out Feedback Reasons"
+msgstr ""
+
+#: ../../docs/Email 30419951db57482090db5cc6509aaef4
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:46
+msgid ""
+"Customize the reasons presented to recipients during the unsubscribe "
+"process:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:48
+#: cf019d1e4d43470b9e9c4b363534b1fd
+msgid "Click **Configuration** and select **Opt-Out Reasons**:"
+msgstr ""
+
+#: ../../docs/Email 08a4e590895441838c3e5dab067e036a
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:50
+msgid ""
+"![Navigating to Opt-Out Reasons from the Configuration "
+"menu](../media/031.png)"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:50
+#: d726f401ee744795a051f51e80c1193b
+msgid "Navigating to Opt-Out Reasons from the Configuration menu"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:52
+#: e99087a1dab141b097775ffec53af4d8
+msgid "The list view displays all configured feedback options:"
+msgstr ""
+
+#: ../../docs/Email 9acc7d276f13452e964cd0dddad7ec88
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:54
+msgid "![Opt-Out Reasons list view highlighting the New button](../media/030.png)"
+msgstr ""
+
+#: ../../docs/Email 4bbbabdf8a814a19a901ede36b757e5f
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:54
+msgid "Opt-Out Reasons list view highlighting the New button"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:56
+#: b8d685c919404bc4bacc0960266ae57a
+msgid ""
+"Click **New** to add a new category *(such as `Receiving too frequently` "
+"or `No longer in this industry`)*."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:57
+#: d4c6541089324b7298791f54811dc41c
+msgid ""
+"Save the record. The reason will now appear on subscriber self-service "
+"unsubscribe pages."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:59
+#: ee90d84556584c44908ce84c86825749
+msgid ""
+"For complete field definitions and configuration details, see [**Opt-Out "
+"Reasons Specifications**](../settings-and-fields/01-mailing-and-campaign-"
+"field-definitions.md#7-opt-out-reasons-specifications)."
+msgstr ""
+
+#: ../../docs/Email 8df26d2d52a64a2887c0b846b091c582
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:63
+msgid "3. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Email 431e852ee5104c019fedd3a594a12dc3
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:65
+msgid ""
+"**Strict Overrides**: Global blacklist records override all individual "
+"mailing list subscriptions. If an address is blacklisted, it will not "
+"receive emails from any list until unblacklisted."
+msgstr ""
+
+#: ../../docs/Email 7a326c1347cb4744ac4576124faaf428
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:66
+msgid ""
+"**Audit Trail**: Every unblacklisting action is permanently recorded in "
+"the record chatter with the operating user's name and timestamp."
+msgstr ""
+
+#: ../../docs/Email 1169ad99560d4449bed0303a0c142518
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:70
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:72
+#: d9c0e302c03240929eb21387cb026202
+msgid ""
+"[Manage Subscriber Lists and Track Campaign Engagement](../getting-"
+"started/02-manage-subscriber-lists-and-track-campaign-engagement.md)"
+msgstr ""
+
+#: ../../docs/Email 02d4435ba8354ac99ff277cfa8a68be0
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:73
+msgid ""
+"[Generate and Analyze Email Marketing Reports](./06-generate-and-analyze-"
+"email-marketing-reports.md)"
+msgstr ""
+
+#: ../../docs/Email 4fb7fcd843cf410884e340aacc48c343
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:74
+msgid ""
+"[Understanding Campaign Lifecycles and Subscriber Governance](../core-"
+"concepts/02-understanding-campaign-lifecycles-and-subscriber-"
+"governance.md)"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:75
+#: fe85f88269ce4748b0583971f3382db5
+msgid ""
+"[Mailing and Campaign Field Definitions](../settings-and-fields/01"
+"-mailing-and-campaign-field-definitions.md)"
+msgstr ""
+

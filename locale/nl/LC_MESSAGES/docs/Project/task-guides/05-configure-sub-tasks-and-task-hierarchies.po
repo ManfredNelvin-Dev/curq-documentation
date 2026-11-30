@@ -1,0 +1,294 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:1
+#: 5193b56b371c413881e463be603c9954
+msgid "Configure Sub-Tasks and Task Hierarchies"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:3
+#: 09ca35db67b44679a0f461a5f382813b
+msgid ""
+"This operational guide explains how to decompose complex deliverables "
+"into structured sub-tasks, establish parent-child relationships, and "
+"configure task sequencing in CURQ Project."
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:6
+#: 787621fda18b4526ab316b65d3843095
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:7
+#: df71e50122c04b2590b1aa00d77f76d2
+msgid ""
+"An existing parent task *(e.g., `Design Responsive Homepage Layout`)* "
+"within an active project."
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:8
+#: 0e61d331835e4f198e1e9b2b909805f3
+msgid "Operational permissions to create, assign, and modify project tasks."
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:10
+#: d39f76ee73e245a0ab86ea4b6a8d6551
+msgid ""
+"**Warning (Configuration Advisory):** Modifying sub-tasks and hierarchies"
+" requires administrative privileges. Because misconfiguration can lead to"
+" operational disruptions or workflow errors, configuration by a user "
+"administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:15
+#: db6019015a4c492fa5ac8f898e36bccb
+msgid "1. Deconstruct Deliverables and Configure Sub-Tasks"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:17
+#: 43121b8c6d1443dc95689402ce74218f
+msgid "1.1 Deconstruct Deliverables with Sub-Tasks"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:19
+#: 3eea28efc68e49fba1c44d39a8864390
+msgid ""
+"Complex features frequently involve multi-step execution by different "
+"specialists. Sub-tasks allow project managers to maintain high-level "
+"sprint visibility while tracking granular components:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:21
+#: c5c50002bfad44a79820df2b023f2c66
+msgid "Open the target task from the Kanban board or list view."
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:22
+#: cb1148757ca14ef1a867efdc6bdd2a25
+msgid "In the lower notebook section, click the **Sub-tasks** tab:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:23
+#: e21b1898e62e49c0aad0b858cc2ff94b
+msgid "CURQ displays the sub-task register:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:25
+#: 5e3c8c1130ad4de0b731f35b50e444af
+msgid ""
+"![CURQ task form Sub-tasks tab displaying Title and Assignees table with "
+"Add a line control](../media/010.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:25
+#: 6646be58af894ddea933929fcbda46eb
+msgid ""
+"CURQ task form Sub-tasks tab displaying Title and Assignees table with "
+"Add a line control"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:27
+#: a55fc682864044adb5d717e059e398ed
+msgid "Click **Add a line** to insert a new sub-task deliverable:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:28
+#: f3047758b5cf4f0a92edb05e67eb3df6
+msgid ""
+"**Title**: Enter the specific technical unit of work *(e.g., `Design "
+"Mobile Hamburger Menu` or `Define Typography Scale`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:29
+#: e1b46b2b242e48bba1abd462f6768e4c
+msgid ""
+"**Assignees**: Delegate the sub-task to the specialist responsible for "
+"that specific item."
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:30
+#: 33139f8ad7584fbc90a6766e55fe8d61
+msgid "Add additional lines as needed for comprehensive coverage."
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:31
+#: 69ca0c93b419409f9a5339d2d695e880
+msgid ""
+"Sub-tasks inherit project context from the parent deliverable and appear "
+"in global task registers."
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:35
+#: 8fa8d2c556904a12a27d9df1150268cd
+msgid "1.2 Configure Task Hierarchy and Metadata"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:37
+#: e4c2927e9a5a4d56b22f81c8b4a88bc6
+msgid ""
+"Click the **Extra Info** tab to manage architectural relationships, "
+"execution priority sequences, and automated tracking timestamps:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:39
+#: 4695e1419a014bf6ace81aa4989c595b
+msgid ""
+"![CURQ task form Extra Info tab showing Parent Task, Sequence, Email cc, "
+"Cover Image, and system timestamps](../media/011.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:39
+#: 21113fed71304feb8dc2ae2a9e5a03af
+msgid ""
+"CURQ task form Extra Info tab showing Parent Task, Sequence, Email cc, "
+"Cover Image, and system timestamps"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:41
+#: 2f522c65fc1b4852b4d0b570a99baf58
+msgid "Configure structural properties:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:43
+#: 2bee6e9e6b7f464789dd7f795998446b
+msgid ""
+"**Parent Task**: Designate an overarching deliverable if this task "
+"operates as part of a larger epic or work breakdown structure."
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:44
+#: 6b209322e5f9447d9634fdc050024e46
+msgid ""
+"**Sequence**: Set an integer weighting *(default `10`)*. Lower numbers "
+"float tasks to the top of stage columns and prioritized lists."
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:45
+#: 6ef37077068346ca9bad76407dcee501
+msgid ""
+"**Email cc**: Enter external collaborator or stakeholder email addresses "
+"to receive automated notifications on task updates."
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:46
+#: 075a8536fb1541929b07791c7c7cf26c
+msgid ""
+"**Cover Image**: Upload an image file to display a visual header preview "
+"on the Kanban card."
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:47
+#: 865d9faedb8a4b1fa1370f5354112f12
+msgid "**System Timestamps**:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:48
+#: 497685e4585c40c39e75235716e79890
+msgid ""
+"**Assigning Date**: Automated audit timestamp logging when the current "
+"specialist was assigned."
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:49
+#: 318cc995543741af93813fb75a48fcb5
+msgid ""
+"**Last Stage Update**: Automated audit timestamp recording when the task "
+"transitioned between workflow stages."
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:51
+#: 34f548eed94f471ba4a82a634b153ac6
+msgid ""
+"For a detailed explanation of sub-task table fields, parent task "
+"relationships, sequence numbers, and technical metadata, see [**Sub-Tasks"
+" Tab Data Dictionary**](../settings-and-fields/03-project-task-field-"
+"definitions.md#2-sub-tasks-tab-data-dictionary) and [**Extra Info Tab "
+"Data Dictionary**](../settings-and-fields/03-project-task-field-"
+"definitions.md#3-extra-info-tab-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:55
+#: 1df81252693d43d08e77b89752ba3ba6
+msgid "2. Best Practices for Sub-Task Management"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:57
+#: 63ea151fb09046d1967b321df69f0d4c
+msgid ""
+"**Independent Execution**: Ensure each sub-task has a single, clear "
+"outcome and assigned owner."
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:58
+#: 4550ef84de7845cda314670d83b09671
+msgid ""
+"**Avoid Deep Nesting**: Limit task hierarchies to two levels *(Parent "
+"Task and Sub-task)* to prevent communication fragmentation."
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:59
+#: 86ea7ba7d8b747498f59ef1d7fcea50a
+msgid ""
+"**Stage Tracking**: Verify that sub-task completions roll up to parent "
+"milestone progress."
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:63
+#: 8367eba6df17492a8f2c065cad5bec68
+msgid ""
+"**Tip (Advised Settings):** Restrict sub-task nesting depth to a maximum "
+"of 2 levels to maintain readable Gantt and Kanban views across project "
+"teams."
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:67
+#: 3bcd3dbb960e49238259c2c137546b8a
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:69
+#: f9dcc317c7c44cff924d298916afdb61
+msgid "[Create and Manage Project Tasks](./04-create-and-manage-project-tasks.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:70
+#: 3892d6dfbe6b4b71bf72074bd995b4c8
+msgid ""
+"[Project Task Field Definitions](../settings-and-fields/03-project-task-"
+"field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:71
+#: 6c1d7cdaa2724e958392f5ae658d066e
+msgid ""
+"[Understanding Project Task Lifecycles and Stage Workflows](../core-"
+"concepts/01-understanding-project-task-lifecycles-and-stages.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:72
+#: 263e747560ba44069f4bd0d246a66259
+msgid ""
+"[Create and Manage Your First Project](../getting-started/01-create-and-"
+"manage-your-first-project.md)"
+msgstr ""
+

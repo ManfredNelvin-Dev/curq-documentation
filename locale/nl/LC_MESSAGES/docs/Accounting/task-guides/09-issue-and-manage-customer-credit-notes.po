@@ -1,0 +1,795 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:1
+#: 264a22a909224117841a5f01694791b8
+msgid "Issue and Manage Customer Credit Notes"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:3
+#: 02a37cec427847cdbdcc01b7113c92a5
+msgid ""
+"Issue customer credit notes (*Creditfacturen*), execute invoice "
+"reversals, apply partial billing adjustments for merchandise returns, "
+"process customer refunds, and reconcile credit balances against open "
+"accounts receivable in CURQ Accounting."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:6
+#: 12d08508974f439e8e4debef29c56f03
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:7
+#: 94312853e9374772b4cebc1598709ad4
+msgid ""
+"Ensure the target customer invoice is confirmed in **Posted** status "
+"before initiating an invoice-linked credit note."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:8
+#: 592d3437518c4e238a0d7e2832602881
+msgid ""
+"Verify user permissions include **Billing Administrator** or "
+"**Accountant** access rights."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:9
+#: a2ba009f3a91405b9cae776fb91638b9
+msgid ""
+"If issuing a monetary cash refund to the customer, ensure your bank "
+"journal and outgoing payment methods are configured in [**Register and "
+"Reconcile Payments**](./03-register-and-reconcile-payments.md)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:13
+#: 4f697c1184814f43ada50cccac16b21b
+msgid "1. Issue and Process Customer Credit Notes"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:15
+#: c88ee08fddbf4fb09567eb0cd26cdff0
+msgid "1.1 Issue a Corrective Credit Note from an Existing Invoice"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:17
+#: a964dd5836814bd696e84ec280cb0f86
+msgid ""
+"When an existing invoice contains erroneous pricing, incorrect "
+"quantities, or wrong customer details, generating a credit note directly "
+"from the invoice creates an automatic link between the original bill and "
+"the offsetting adjustment."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:19
+#: 381d9091ca5a45ee98ec69d89f506713
+msgid "Open the **Accounting** application from your main dashboard."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:20
+#: cb2535399dda41a3a9c44f5a7910d76c
+msgid "In the top navigation bar, select **Customers > Invoices**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:21
+#: 2fe65201e892490fa2426e9279dfcb8e
+msgid "Open the validated invoice you need to correct *(e.g., `INV/2026/00005`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:22
+#: 508a9990a09145888439038817e0f460
+msgid "In the upper action bar, click the **Credit Note** button."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:24
+#: 780347fc91e242b98cee7facecc3d6ac
+msgid "![Credit Note popup dialog on a customer invoice](../media/008.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:24
+#: fbe59e9f3f7d41b68a26d20d1f2e9ad8
+msgid "Credit Note popup dialog on a customer invoice"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:26
+#: 46ae68c965504553ba517e2029ab74c2
+msgid "In the **Credit Note** dialog window, select your reversal parameters:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:27
+#: 948c9dc01fed4d748ab9931337eeec0a
+msgid "**Credit Method**: Choose how CURQ handles the accounting correction:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:28
+#: ed87fdeef1b343d0b21770655629451b
+msgid ""
+"**Reverse and Create Invoice**: Cancels the original invoice by posting "
+"an offsetting credit note, then immediately creates a new pre-populated "
+"draft invoice for you to correct and re-send."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:29
+#: 6657568136f24840af324dc509e653d1
+msgid ""
+"**Reverse**: Issues a standalone credit note that cancels the original "
+"invoice balance in full."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:30
+#: a0e63d75b4a1493eab55cd8e8c35a5e6
+msgid ""
+"**Partial Refund**: Generates a draft credit note copying invoice lines, "
+"allowing you to reduce quantities or remove lines to credit only a "
+"portion of the original invoice."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:31
+#: 9d45dcfb5e164bb58869b649534067d6
+msgid ""
+"**Reason displayed on Credit Note**: Enter the business justification "
+"*(e.g., `Defective merchandise return` or `Price adjustment per contract "
+"revision`)*. This text prints on the customer PDF and logs in the audit "
+"trail."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:32
+#: 4bb06911362c4430aef2c8fd1b949840
+msgid "**Journal**: Defaults to the **Customer Invoices** sub-ledger."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:33
+#: 89e9460da6fc4d4b9913811c57db4120
+msgid ""
+"**Reversal date**: Specify the accounting date for the credit note "
+"*(defaults to the current date)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:34
+#: c5288001936c491cab871f051e6754de
+msgid "Click **Reverse** *(or **Reverse and Create Invoice**)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:35
+#: 77839601adfc4a3e9cb3ea610836ba86
+msgid ""
+"CURQ generates the credit note document with a dedicated sequential "
+"identifier *(e.g., `RINV/2026/00001`)* in **Draft** status:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:37
+#: 1a4be1a03c4a4969bd8e6c0c63fcc59f
+msgid ""
+"![Generated Draft Customer Credit Note reversed from invoice "
+"INV/2026/00004](../media/092.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:37
+#: ad09aec890fa4e47943aed0041acf8a1
+msgid "Generated Draft Customer Credit Note reversed from invoice INV/2026/00004"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:39
+#: 20c42318ac124ecc808e4340e35bf567
+msgid ""
+"Verify the line items, credit totals, and tax codes, then click the dark "
+"blue **Confirm** button in the upper-left action bar."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:40
+#: fed00ae20c304fb18b3ff39c6500cab4
+msgid ""
+"CURQ commits the credit note to the general ledger and automatically "
+"marks it as settled:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:42
+#: 4cf4fc88e6a249f3a4cb51be3f6316e9
+msgid ""
+"![Posted and Paid Customer Credit Note showing Journal Items and tax "
+"grids](../media/093.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:42
+#: b9aa9135a2b54752ad4f4767b2b30d32
+msgid "Posted and Paid Customer Credit Note showing Journal Items and tax grids"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:44
+#: 5555ec54c01b4ae5bb6c7e1aead8e2f2
+msgid ""
+"**Status & Ribbon**: Advances from **Draft** to **Posted**, displaying "
+"the green **PAID** ribbon because it is automatically reconciled against "
+"the original invoice."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:45
+#: 60fa27b0a3284a3499664a9503e93b8c
+msgid ""
+"**Revenue Reduction**: Debits `8001010 Netto-omzet uit leveringen "
+"geproduceerde goederen` for `€ 836.00`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:46
+#: 4d3fac2c099e4ccfab80718101bcc013
+msgid ""
+"**Tax Grid Alignment**: Stamped with tax grid `-3a` to reverse reported "
+"non-EU export turnover on the statutory VAT declaration."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:47
+#: ebd65939761c46fbad55c1c8acaea4f7
+msgid ""
+"**Receivable Offset**: Credits `1101010 Handelsdebiteuren nominaal` for "
+"`€ 836.00`, extinguishing the open debt on the original invoice."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:49
+#: 5f3b473ac1514033b0253f98161a364d
+msgid "**Understanding the `PAID` Status on Credit Notes:**"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:51
+#: 9bd5562ef3954c19872cfd741f8916ba
+msgid ""
+"In CURQ and double-entry accounting, the **PAID** ribbon indicates that "
+"the document's open residual balance is strictly **`€ 0.00`**, rather "
+"than indicating cash movement."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:53
+#: 7603db3b1b974661beb4f2d75097edca
+msgid ""
+"**Invoice-Linked Reversals**: Because this credit note was generated "
+"directly from `INV/2026/00004`, CURQ automatically reconciles the credit "
+"note against the invoice. Both records reach an open balance of `€ 0.00`,"
+" causing the green **PAID** ribbon to appear immediately."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:54
+#: 2dac54412b074de581c5574d316e9471
+msgid ""
+"**When Would a Credit Note NOT Be Marked `PAID`?**: If you create a "
+"standalone credit note from **Customers > Credit Notes > + New** without "
+"linking it to an existing invoice, it remains in **Posted** status "
+"without the `PAID` ribbon. It stays open until you either:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:55
+#: ae5de5603b644c7180649616b13a75b7
+msgid ""
+"Click **Add** under the **Outstanding Credits** section of an open "
+"customer invoice to offset a debt."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:56
+#: 0b25cce7821946128cd4df2496b71dca
+msgid ""
+"Click **Pay** to process a monetary cash refund to the customer's bank "
+"account."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:60
+#: 3c576e5241bd4bcf8550d39162e4a0cd
+msgid "1.2 Create a Standalone Credit Note from the Customers Menu"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:62
+#: 499d50af9c2b4e2ba789d8055256ba43
+msgid ""
+"When providing a commercial concession, volume rebate, or financial "
+"adjustment that is not tied to a single specific invoice:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:64
+#: 6f92992d506246719e16f7bcb474bb6d
+msgid "In the top navigation bar, select **Customers > Credit Notes**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:66
+#: d5dc45cf124b469d9b020a66ebd1aa73
+msgid ""
+"![Customer Credit Notes list view showing draft and paid credit "
+"notes](../media/096.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:66
+#: 62e66ce763694d45b0d551e7b783f2a5
+msgid "Customer Credit Notes list view showing draft and paid credit notes"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:68
+#: 18d5f8e929ec48a48af68ba270b1ec25
+msgid ""
+"The list view displays all issued credit notes, customer counterparties, "
+"document dates, tax-excluded amounts, and settlement statuses (*Draft* or"
+" *Paid*)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:69
+#: 22e8789b8e2e43fea0d7406fb8294fed
+msgid "In the upper-left action bar, click the blue **+ New** button."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:71
+#: cc7c5485cb254a2d86a58630fbe28953
+msgid "![Draft Customer Credit Note creation form](../media/091.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:71
+#: ae5cdb5910214062a540c5553c885fc2
+msgid "Draft Customer Credit Note creation form"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:73
+#: 4e4b7b01ef044d72937a05871b71e1b5
+msgid "Complete the credit note header fields:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:74
+#: 6efebf18fe87469dac68cb1c52295930
+msgid ""
+"**Customer**: Select the customer receiving the credit note *(e.g., `Acme"
+" Technologies` or `John Doe`)*. CURQ auto-populates the linked **Delivery"
+" Address**, default **Payment Terms**, and fiscal tax mappings."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:75
+#: b78fe66b933d420aa7cece8900be4ed6
+msgid ""
+"**Invoice Date**: Set the legal document date for the credit note "
+"*(defaults to today's date)*. This determines the fiscal period for VAT "
+"and accounting."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:76
+#: c29f0ae397604b83878377222a66fed9
+msgid ""
+"**Payment Reference**: Enter an optional descriptive memo or reference "
+"string *(e.g., `REF-CREDIT-001` or original invoice reference)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:77
+#: 17c852e7952947a1ab5831a55809ef05
+msgid ""
+"**Due Date / Payment Terms**: Specify when settlement is due, or select "
+"contractual terms *(defaults to immediate settlement date)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:78
+#: 63e84045893640cc9904d0747c598087
+msgid ""
+"**Journal**: Keep set to **`Customer Invoices`** in **`EUR`**. The system"
+" assigns sequential sequence `RINV/2026/00001` upon confirmation."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:79
+#: d5f98f3e5ed848f5a7d782451233f773
+msgid ""
+"**Operating Unit**: *(Optional)* Select a business unit if multi-entity "
+"tracking is enabled."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:80
+#: 94a8b364f8914322a278e52d78c105fd
+msgid "Under the **Invoice Lines** tab, click **Add a line**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:81
+#: 9234b81e7ced49358c10f84420e63b9e
+msgid ""
+"**Product**: Select the product or service being credited. CURQ "
+"automatically loads the description, standard unit of measure (`UoM`), "
+"account, and default taxes."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:82
+#: 249a9a39da0e41d38ebf511ae8d18006
+msgid ""
+"**Account**: Verify the revenue account *(e.g., `8001010 Netto-omzet uit "
+"leveringen geproduceerde goederen`)*. Debiting this revenue account "
+"reduces recognized sales turnover."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:83
+#: afb81a4d283243598d1293a8ef4fe252
+msgid ""
+"**Quantity**: Enter the quantity being credited as a **positive value** "
+"*(e.g., `1.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:84
+#: 8f0f8f0757944d48abf50b82ff7af836
+msgid ""
+"**Price**: Enter the unit credit price as a **positive value** *(e.g., "
+"`199.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:85
+#: 8bba559054e248dc8db45ecf914d7f5e
+msgid ""
+"**Taxes**: Ensure the tax code matches the original rate *(e.g., `21% "
+"VAT`)* to ensure output tax is credited in the statutory tax declaration."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:86
+#: 1678cc609c9f47b9a7c3dda5946227c3
+msgid ""
+"In the upper action bar, click the dark blue **Confirm** button to post "
+"the credit note."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:88
+#: a14d2a6e174c4c4c8a132451fa105c44
+msgid ""
+"**Important:** Always enter quantities and prices as **positive values** "
+"on credit notes. CURQ inherently reverses the accounting polarity of "
+"credit note records (debiting revenue and crediting accounts receivable "
+"`1101010`). Entering negative values creates double-negatives that "
+"distort financial statements."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:92
+#: 65362854b8944957a53fd61edd759c36
+msgid "1.3 Reconcile Credit Notes against Customer Receivables"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:94
+#: e5e172a0ed7e4e2bb54b7edd0ab27a4d
+msgid ""
+"Once confirmed, an open credit note reduces the customer's overall "
+"balance. You can allocate the credit against specific open invoices:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:96
+#: 2210af52d232499da6b4e1ffee89ba10
+msgid ""
+"Navigate to **Customers > Invoices** and open the customer invoice you "
+"wish to settle using the credit note *(e.g., `INV/2026/00001` for `John "
+"Doe`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:97
+#: 28bcee2c9ba745b6957daf6ab3e3d125
+msgid "Scroll to the bottom of the invoice form beneath the monetary totals."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:98
+#: f07fb8c09fce4f88a170a8e2dd389216
+msgid ""
+"CURQ automatically detects available open credit notes and displays the "
+"**Outstanding credits** section:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:100
+#: 802d786f2e2c456998a66703f3a5609c
+msgid ""
+"![Outstanding credits banner on an open customer "
+"invoice](../media/094.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:100
+#: eca1994cfb284022a6a1eb2c9d6c6a82
+msgid "Outstanding credits banner on an open customer invoice"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:102
+#: 54e8acae386a4133b89284e197f97c7a
+msgid ""
+"Next to the appropriate credit note row *(e.g., `RINV/2026/00002` for `€ "
+"50.00`)*, click the **Add** button."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:103
+#: 8cde9b1850014c09a260ba3ed66ba189
+msgid "CURQ links the two documents:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:105
+#: d357b11ea42145beb102d1982a1862e8
+msgid ""
+"![Partially paid customer invoice showing Partial ribbon and reduced "
+"Amount Due](../media/095.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:105
+#: 1dbe93b76bf843e2bb08ba71c05a4cbe
+msgid ""
+"Partially paid customer invoice showing Partial ribbon and reduced Amount"
+" Due"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:107
+#: cd26c15d087649e3b74461e2cf8abf79
+msgid ""
+"**Partial Ribbon**: The invoice receives the green **PARTIAL** ribbon in "
+"the upper-right corner."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:108
+#: d651e4fd5a6f4942aaf805db7f846c67
+msgid ""
+"**Reversal Line**: Beneath the Total block, CURQ records: `Reversed on "
+"10/29/2026: € 50.00`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:109
+#: c4a020ef5ef84973a1a0c984d57fde5a
+msgid ""
+"**Updated Amount Due**: The customer's open obligation decreases from `€ "
+"252.89` to **`€ 202.89`**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:110
+#: 70753b159b89479fb3ea2ea8006ce7b0
+msgid ""
+"**Chatter Log**: The chatter logs: `Payment Status: Not Paid -> Partially"
+" Paid`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:111
+#: b8661f1844d24bf78b180b99e21e8679
+msgid ""
+"**Full vs Partial Settlement**: If a credit note matches or exceeds the "
+"full invoice amount, the ribbon displays **PAID** instead of **PARTIAL**,"
+" and any surplus credit remains open for subsequent invoices."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:115
+#: c0a48cb77f864478a35de8fcbe122207
+msgid "1.4 Process a Customer Cash Refund"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:117
+#: 3346ed312ef3416ca22edfc28166b60e
+msgid ""
+"If the customer requests a monetary repayment via bank transfer rather "
+"than a balance credit against future purchases:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:119
+#: 2e5cf14615ba4af083d5e4e1b913b37f
+msgid ""
+"Navigate to **Customers > Credit Notes** and open the confirmed "
+"standalone credit note *(e.g., `RINV/2026/00003` for `Acme "
+"Technologies`)*. Verify that the document is in the **Posted** state with"
+" an open balance in **Amount Due** *(e.g., `€ 209.00`)*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:121
+#: d7beab43cde841e5aef85829683df3a9
+msgid ""
+"![Posted customer credit note with open Amount Due and Pay "
+"button](../media/097.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:121
+#: 6379a2a3d4f64177a4c6b29709a1e1a7
+msgid "Posted customer credit note with open Amount Due and Pay button"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:123
+#: 7c6ff88d48c140d2b37fae28ba8cdda2
+msgid "In the top action bar, click the dark blue **Pay** button."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:124
+#: 0c41375ec4944125856edc1940eb0c90
+msgid "CURQ opens the **Pay** modal wizard:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:126
+#: 3da5b5ec22d3416a92f859495b891909
+msgid "![Pay modal wizard for customer cash refund](../media/098.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:126
+#: 7eee5adec9f447efba70688293c4c8cb
+msgid "Pay modal wizard for customer cash refund"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:128
+#: e4b47460ae21430c98815414051e057a
+msgid ""
+"**Journal**: Select the liquidity journal through which the refund will "
+"be disbursed *(e.g., `Bank`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:129
+#: fa3b8074a70f45f3be2cb4a87ed41ec2
+msgid ""
+"**Payment Method**: Select the payout mechanism *(e.g., `Manual Payment` "
+"or `SEPA Credit Transfer`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:130
+#: dfd32f19718047b5a166ef0431a70794
+msgid ""
+"**Recipient Bank Account**: Select the customer's verified bank account "
+"or enter the destination account number."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:131
+#: cb40b3ce5c604b3e9254e805304aa1de
+msgid ""
+"**Amount**: CURQ defaults to the full open credit amount *(e.g., `€ "
+"209.00 EUR`)*. You can lower this amount if processing a partial "
+"disbursement."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:132
+#: 9b5f385b5b5647b4befd7ebe847fad5e
+msgid ""
+"**Payment Date**: Select the date when the payment was executed *(e.g., "
+"`10/29/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:133
+#: 99b66d17a7454549a96a39d3442ab2c5
+msgid ""
+"**Memo**: CURQ automatically populates the credit note identifier *(e.g.,"
+" `RINV/2026/00003`)* as the payment reference."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:134
+#: f68e75bf24e14c548e0e7dace9d91004
+msgid "Click the dark blue **Create Payment** button."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:135
+#: e15d7cefafb74c82b7b7251e4c40e464
+msgid ""
+"CURQ generates the outbound payment voucher and updates the credit note "
+"document:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:137
+#: 0102989c085a420fb00a02c7b4225f7a
+msgid ""
+"![Customer credit note marked In Payment with Payments smart "
+"button](../media/099.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:137
+#: 3f8c5e2730fd4d5186b8358a22fcc959
+msgid "Customer credit note marked In Payment with Payments smart button"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:139
+#: a2fefc7da8b6472882afa9c302ca1c8c
+msgid ""
+"**In Payment Ribbon**: A prominent green **IN PAYMENT** banner appears in"
+" the upper-right corner of the credit note."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:140
+#: 68bc5299b1b4431d8554bbf55b940e21
+msgid ""
+"**Payments Smart Button**: A **Payments 1** smart button appears in the "
+"upper action bar, providing direct drill-down access to the registered "
+"bank payment record."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:141
+#: 39a3c66a798047d599a59cb10bfd44d0
+msgid ""
+"**Chatter Log**: The audit trail records: `Not Paid -> In Payment "
+"(Payment Status)`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:142
+#: 43c9d487eb14456fb7ab9636c14bb259
+msgid ""
+"**Bank Statement Clearing**: The payment sits in the liquidity clearing "
+"account `1101020` until the outbound bank statement transaction is "
+"imported and reconciled in [**Import and Reconcile Bank "
+"Statements**](./04-import-and-reconcile-bank-statements.md), at which "
+"point the ribbon transitions from **IN PAYMENT** to **PAID**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:146
+#: 43eb8717217e4948a3aadbb298d5f21b
+msgid "2. Edge Cases and Compliance Guidelines"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:148
+#: 0ca9ab6ca31d4efaba40bef6d89a4c07
+msgid "**Statutory Immutability of Posted Documents**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:149
+#: 9e8863bde217469e9e2c38203ed6a456
+msgid ""
+"Dutch accounting standards and CURQ audit rules prohibit deleting or "
+"altering posted invoices. Never attempt to cancel an invoice by resetting"
+" it to draft once submitted to a customer. Always issue a formal credit "
+"note to preserve complete audit history."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:150
+#: 56629b3b1f0744d8bf90e33eb813b551
+msgid "**Partial Returns on Multi-Line Invoices**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:151
+#: 795418c8713548af8550c0bb1fef3e39
+msgid ""
+"If a customer returns only one item from a 5-item shipment, choose the "
+"**Partial Refund** option when clicking **Credit Note**. On the resulting"
+" draft credit note, delete the 4 accepted line items and keep only the "
+"single returned item before confirming."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:152
+#: 7625255631de42b7b0048a85342ce63e
+msgid "**VAT Declaration Alignment**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:153
+#: 93ff1b089af84395b37a5ba87671a0f4
+msgid ""
+"Posted customer credit notes automatically reduce output VAT reported in "
+"Dutch Tax Box `1a` (Domestic 21%), Box `1b` (9%), or intra-community Box "
+"`3b`. Ensure the accounting date of the credit note falls into the "
+"correct statutory tax return period."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:157
+#: beff1bf45ee04ffead4da22859a3ca97
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Customer Invoice, Vendor Bill, and Credit Note "
+"Field Definitions](../settings-and-fields/01-customer-invoice-and-vendor-"
+"bill-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:161
+#: 941026ad7f2941668c9744c2cf456dd3
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:163
+#: 197af734b1b641f9b388a7b1cee3564c
+msgid ""
+"[Create and Validate Customer Invoices](./01-create-and-validate-"
+"customer-invoices.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:164
+#: 81ec6e6bb76f44eea70a56341594607c
+msgid "[Register and Reconcile Payments](./03-register-and-reconcile-payments.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:165
+#: addbb6e7e1b64e809871211267dc4c99
+msgid ""
+"[Understanding the Invoice and Bill Lifecycle](../core-concepts/02"
+"-understanding-the-invoice-and-bill-lifecycle.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:166
+#: 814dbcc9b963458c99263faa6a6a5558
+msgid ""
+"[Customer Invoice and Vendor Bill Field Definitions](../settings-and-"
+"fields/01-customer-invoice-and-vendor-bill-field-definitions.md)"
+msgstr ""
+

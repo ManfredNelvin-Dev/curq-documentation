@@ -1,0 +1,305 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md:1
+#: a2722bf34ec646a7a93e76076e46cf20
+msgid "Calendar Settings and Integrations"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md:3
+#: ce6765aa3fac43d2ad31e1dbf237786f
+msgid ""
+"This reference document details the system-wide configuration options, "
+"third-party synchronization parameters, and cross-application activity "
+"settings available in CURQ 18 Calendar."
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md:7
+#: 9f42b29f0bc54e7ba60602a06e86e0c1
+msgid "1. Calendar General Settings"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md:9
+#: 066cb578153d4fffa320471398b1c7b6
+msgid ""
+"**Warning - Cross-System Impact (Calendar Synchronization & Timezones):**"
+" Modifying third-party OAuth credentials or disconnecting calendar "
+"synchronization without clearing cached events can result in duplicate "
+"meeting entries or unexpected event deletions across connected user "
+"devices. Furthermore, altering the company global working calendar or "
+"user timezone directly recalculates delivery promises in Sales, project "
+"task deadlines in Project, and SLA target clocks in Helpdesk. Always "
+"confirm timezone settings before deploying calendar integrations."
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md:11
+#: 7cbca7250faf444f8e00b55201515c69
+msgid ""
+"System-wide administrative parameters accessible under **Settings → "
+"General Settings → Integrations**:"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 17bb01d4c5e141708a1f250f4daaeb6e
+msgid "Field Name / Configuration Option"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 7bcf8278a0a847da83cf46de497af9a2
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: a8c54f801ebb4ae89790babcc650fa9d
+msgid "**Google Calendar Synchronization**"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: db6f93788dee40fd9c92d1fca6dbcd29
+msgid ""
+"Enables bi-directional event synchronization with Google Workspace "
+"calendars. Requires authorized Google Client ID and Client Secret "
+"credentials."
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: e375066f541a434c8c3f37102e991f0f
+msgid "**Outlook Calendar Synchronization**"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: b1f511a53e974c6da847e29ac32b7c9b
+msgid ""
+"Enables bi-directional synchronization with Microsoft 365 and Outlook "
+"calendars. Requires registered Microsoft Azure App Client ID and Client "
+"Secret."
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 9d94f9d9d3c742a38fcc6339484c5786
+msgid "**Automatic Synchronization**"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 1452a7f053cc47bc8a7f1e1e1221f47a
+msgid ""
+"When enabled, runs scheduled cron jobs to update calendar events between "
+"CURQ and external providers automatically. Can be paused for maintenance."
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md:21
+#: 23234465e1b64900b25fd38bb71b30d1
+msgid "2. Cross-Module Activity Workflows"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md:23
+#: fa7db4c702de47adb89c3c3fd1d5752b
+msgid ""
+"Defines how Calendar integrates with record chatters across other "
+"business applications:"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 06e1fb9603584b6db2ae73524f4be00c
+msgid "Field Name / Application Link"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 440e90eb5d2b45d48f294285852879bd
+msgid "Integration Functionality"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 4203c762012a4a08a3f372bcc7d3eda7
+msgid "**CRM**"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 5b75f9baeef14108a664914e334c8b8e
+msgid ""
+"Schedule sales pitches, client discovery calls, and product "
+"demonstrations directly from Opportunity records into user calendars."
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 11c84f06e688421abde133c90c9966fd
+msgid "**Projects**"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 8ec25033040547f1bfbbbb10383ac58a
+msgid ""
+"Coordinate milestone reviews, sprint planning sessions, and task follow-"
+"ups linked to specific project tasks."
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 5c4e6deaaba14331bdcb2b29808da8e3
+msgid "**Helpdesk**"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 063ad28d081a4020b73d1d583622d6ea
+msgid ""
+"Schedule technical troubleshooting sessions and escalation calls with "
+"customers from support tickets."
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 139e715dd0c947599e92f54d5f744138
+msgid "**Appointments**"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: f2519e563e2f4b5c9242d7ae3d0bb6e8
+msgid ""
+"Expose public online booking links allowing external contacts to book "
+"slots directly into team members' calendars."
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md:34
+#: 311f65bde9ec4616a541bac9b208b3e6
+msgid "3. Configuration Validation Checklist"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md:36
+#: 992949dfa462401b8623bd85245cb95e
+msgid ""
+"Before releasing calendar and appointment features across your "
+"organization, verify the following parameters:"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: a38b4c02ed114088afb600d3315e77c4
+msgid "Verification Parameter"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 40434a1296734c02bbe2322eb6c1a988
+msgid "Scope & Configuration Target"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: bf1b8b8b461849209daad7629144ed9a
+msgid "Required Role"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: e8eec2b45099443fb32e61374164db35
+msgid "**Google Calendar / Outlook Sync**"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 4d4b4e8d28e44727a693937ea291d742
+msgid ""
+"Verify whether API credentials and OAuth redirect URIs are active and "
+"authorized."
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 3a0fdf5b36eb4c098051ab276be7e00f 7ca73e388a7f4b1e932bb66df9b59b4f
+#: d34146dd703049faabb28f910b8ec23f
+msgid "Administrator"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: c5c4d1b9e1c64428a8db2e9bb0203f92
+msgid "**Outgoing Email Server**"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 6a54869a71c1493d9f07e3084d8a805b
+msgid ""
+"Confirm that system mail servers can dispatch `.ics` calendar invitation "
+"attachments to external attendees."
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 66dbecf4c16549b7bccddcd158e8f2d3
+msgid "**Video Conferencing**"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 5d61050cf7e244deb7d9313cb530cdd3
+msgid ""
+"Check that default meeting URLs (CURQ Discuss, Google Meet, or Microsoft "
+"Teams) are configured."
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 88cd7b02919b4547bb7f4f2fec2c49ce 9546f3c7f8ee449398d7d26aefd75529
+msgid "User / Admin"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: cc1c12cd319e474489fc01627a826435
+msgid "**Reminder Channels**"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: 5bf575805fd64bef9df82e1fcc84af8b
+msgid ""
+"Confirm that notification channels (browser notifications, emails, and "
+"SMS gateways) are functional."
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: d14aa92be2ea4abeb129802504e7d666
+msgid "**Access Rights**"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md
+#: e5096df1e8284a9790d92ccd569b5eac
+msgid ""
+"Validate that user roles have appropriate visibility over personal and "
+"team calendars."
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md:48
+#: 054302404a6b436bb11c3e3e232e84e9
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md:50
+#: 63ccac6c276c4a85aa84fbe0620ce8a9
+msgid ""
+"[Create Meetings from Chatter](../task-guides/04-create-meetings-from-"
+"chatter.md)"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md:51
+#: ac3024556afd4e89a4db3512caeb6a03
+msgid "[Meeting Form Field Definitions](./01-meeting-form-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md:52
+#: b8b0f128b249465384a369db6f901fee
+msgid ""
+"[Calendar Views and Navigation Controls](./02-calendar-views-and-"
+"navigation-controls.md)"
+msgstr ""
+
+#: ../../docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md:53
+#: c33c149bbb1a4f76940fada8f603238e
+msgid "[Navigate the Calendar](../task-guides/01-navigate-the-calendar.md)"
+msgstr ""
+

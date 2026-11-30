@@ -1,0 +1,488 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:1
+#: 0386063eb298497db3365964712f6521
+msgid "Understanding Expense Reinvoicing and Analytic Costing"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:3
+#: 693ebaf2cec44e4ebf804a4842a05b8b
+msgid ""
+"CURQ Expenses connects employee expenditures directly to customer billing"
+" and internal project accounting. This architecture enables companies to "
+"charge eligible costs back to clients and allocate expenses across "
+"multiple analytic cost centers."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:7
+#: 54d960bb74c542ebb099334f459d43fd
+msgid "1. Principles of Customer Expense Reinvoicing"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:9
+#: d533b95fe2c64416886223edbef6b276
+msgid "1.1 Commercial Recharge Concepts"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:11
+#: 9a5e95b4fcd84ac6b42b4308174e558a
+msgid ""
+"When employees incur business expenses on behalf of a client *(such as "
+"project travel, meals, or equipment hire)*, organizations can recharge "
+"those costs directly through customer sales orders."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:15
+#: 298d11fe6b96480896e046d2ca5a9252
+msgid "1.2 Sales Order Line Generation"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:17
+#: c8749bd1e946495ca8dfb61a1baf469d
+msgid ""
+"By linking an active customer Sales Order in the **Customer to "
+"Reinvoice** field, CURQ tracks the billable expenditure through the "
+"approval lifecycle. Once approved and posted to the general ledger, the "
+"system automatically injects a corresponding billable line item into the "
+"client's Sales Order for customer invoicing."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:21
+#: e0bcb07d649d4e5daa7459d1f9f6da66
+msgid "2. Reinvoicing Policies and Price Calculations"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:23
+#: aa80bd3c6fa348dea1312ba62f49d09a
+msgid "2.1 Reinvoicing Policy Framework"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:25
+#: fc8c94be765141309ca1836f18569dc5
+msgid ""
+"Expense reinvoicing is governed by the **Re-Invoice Costs** policy "
+"configured on each expense category:"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md
+#: f7e3f90f545d4cdfa144ce4515b4c612
+msgid "Policy"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md
+#: 49903af7e75f464a94770a259d24f6c1
+msgid "Commercial Behavior"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md
+#: 662f4bf9584844fda64b43d8183222c5
+msgid "Financial Calculation"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md
+#: 31b9412c9d7f49ea9a5f8db9fe274c1a
+msgid "Ideal Use Case"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md
+#: c12b19548d114c5584bffcb9272699c7
+msgid "**No**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md
+#: 0d880384e243472984279248e1a17175
+msgid "The expense remains an internal corporate operating overhead."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md
+#: 797160c119ec4b45bf8f0887415741fa
+msgid "Not reinvoiced."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md
+#: 716aa5336cde45918757d6e5625e9967
+msgid "General office supplies, internal staff training, administrative meals."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md
+#: 88af5498788342a9a09fe0b6ab07914e
+msgid "**At cost**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md
+#: 886cf65a825340fab4e3d1a19c0f0bfc
+msgid "Re-bills the customer the exact amount incurred on the receipt."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md
+#: 016a987efe764e36829e4274a26c719d
+msgid "`Sales Order Price = Purchase Cost`"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md
+#: 39a2f3aef5d644daa4333e6f518d6bb8
+msgid ""
+"Pass-through disbursements: client hotel stays, third-party tolls, client"
+" flight tickets."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md
+#: a80d0645e8d84b53a6b927ceceb54e30
+msgid "**Sales price**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md
+#: f8b7ece561c14e998e80787653973eb0
+msgid "Re-bills the client using a fixed commercial catalog unit rate."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md
+#: 27186d7ebc2f40538553250642565117
+msgid "`Sales Order Price = Predefined Sales Price`"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md
+#: 7812f183fe8d4972a7bec7210d2bca94
+msgid ""
+"Fixed-rate client billables: travel mileage (€ 1.00/mile), daily "
+"consultant per diem rates."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:35
+#: bc0a71217a334b01a037b73ba49506e7
+msgid "2.2 Profit Margin Generation"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:37
+#: d599d971e5fd4347b18dc95aa2c05d78
+msgid ""
+"When using the **Sales price** policy, organizations can generate a "
+"direct commercial margin on reinvoiced items:"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:39
+#: c2074b57abb143b3b22730f995984e6c
+#, python-brace-format
+msgid ""
+"\\text{Expense Margin} = \\text{Customer Invoiced Sales Price} - "
+"\\text{Employee Reimbursed Cost}"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:41
+#: da6e548bfbe149179b86c22c1ba7e14f
+msgid ""
+"For instance, an employee logs a 50-mile client site visit with an "
+"internal mileage reimbursement cost of € 0.60/mile (€ 30.00 "
+"reimbursement) and a customer billing rate of € 1.00/mile (€ 50.00 "
+"customer invoice). Upon invoicing, the general ledger recognizes:"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:42
+#: b473897cf2944d94ae9f928536ea0c69
+msgid "**Operating Expense (Employee Payable)**: € 30.00"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:43
+#: 393b5a261b5f4c7cb04a926d042c83b6
+msgid "**Commercial Invoiced Revenue (Accounts Receivable)**: € 50.00"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:44
+#: f4131b5e5ff446c1b4460d4de251ac9a
+msgid "**Direct Project Gross Profit**: € 20.00"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:48
+#: b50ac21b712945019a53970f56791153
+msgid "3. Analytic Costing and Enterprise Integration"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:50
+#: a0b8fb80140d445eb8b69dfa79702c82
+msgid "3.1 Analytic Distribution and Multi-Project Allocation"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:52
+#: 75ce9ce362d14ba9a3c4ee69c03a27aa
+msgid ""
+"Every expense line in CURQ supports multi-dimensional cost tagging "
+"through the **Analytic Distribution** widget. When an expenditure serves "
+"multiple projects, departments, or cost centers, the amount can be split "
+"proportionally across multiple analytic accounts:"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: dfa68f6b890a45ff831c2998600b50a6
+msgid "Analytic Account"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 1dd17477fffb45dc8490f42278da717c
+msgid "Cost Category"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 788e0f8454a146b69a7e4f03ef9cf56b
+msgid "Allocation %"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 5455d8b1c5ab434ab07457bfce453f1c
+msgid "Allocated Amount"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 41d9b6f201034bda88f88bab262440cf
+msgid "Billing Status"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 8c6d58da4d2e4e0582ee4d9b00a217f0
+msgid "**Project Alpha**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: f885453ad30a480b9eea3da341b876ae
+msgid "Client Implementation"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: b9bbed3fa4e14948b7a202cd7ab7c19d
+msgid "60%"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 8e60a79caf824d0f93fd221c5939d211
+msgid "`€ 300.00`"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 998fab9c10b1497f9cfe48d9ce50fda4
+msgid "Re-invoiced to customer sales order"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 99fc69070afd42ddb3e6fdf2b446ceeb
+msgid "**Project Beta**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 5efc93510e2b422abb791ac34741c925
+msgid "Internal Maintenance"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: d7fbfab0e9a4414394ee0fe98f7ad706
+msgid "40%"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: ad7047ddff884a39a018a1aec8d4a2e7
+msgid "`€ 200.00`"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: ec86a20c0f024f19aa5d2eece16dbe98
+msgid "Internal operational overhead"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: b76b30218dbd45a696731e40125ed6db
+msgid "**Total Allocation**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 682483489ca04321a6e7bd4f6b5d1642
+msgid "**100%**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 160cf507478c48108f5d4c1e862fe24d
+msgid "**`€ 500.00`**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 62b86031ac9e4321ab6f4491aa4a73e2
+msgid "**Fully Allocated**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:73
+#: bc9897e939174acd97b521d5f34dde53
+msgid "3.2 Allocation Principles"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:74
+#: 109fdb6b90d64051a10e2b50b2330a14
+msgid ""
+"**Sum to 100%**: When multiple projects or cost centers share an expense "
+"*(e.g., joint travel spanning two client audits)*, the percentage "
+"allocations must total exactly 100%."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:75
+#: 037c9a88367940b8b680f478c06bf02c
+msgid ""
+"**Cost Center Real-Time Visibility**: Analytic lines post simultaneously "
+"with general ledger entries, immediately debiting project budget "
+"utilization on the CURQ Project dashboard."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:76
+#: 73114bedfcb54deeb9812e1aba91ec4e
+msgid ""
+"**Separation of Liability**: Even when expenses are split across multiple"
+" analytic accounts, the employee receives a single consolidated "
+"reimbursement payment."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:80
+#: 6bfa7982007344b39f7f61e80a204afd
+msgid "3.3 Cross-Module Enterprise Integration"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:82
+#: 850dadacaded4c46b4100dae5f0ed8b3
+msgid "CURQ Expenses interacts across the entire enterprise data architecture:"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 8ee94b47a41a40cdaa9ecebd427672ac
+msgid "Integrated Module"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 7d8b00b42735453a91a9225d3cbfe8d5
+msgid "Data Relationship"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: fd76306d98804eb9b6818c32377c7cc4
+msgid "Operational Outcome"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 71815da2f9794a929a7d89bbbbf8f48c
+msgid "**CURQ Sales**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 91a05d4d1c5f4f4caab832fea25b1721
+msgid "Sales Order foreign key linked via `Customer to Reinvoice`."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 2a83119dbf314549b38e2db9ffe6f0b6
+msgid "Automatically provisions billable service lines on customer contracts."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 632cb7d8c1844a5faaf0173f2676af57
+msgid "**CURQ Projects**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 3d6a2e76781b46b3a62fe4804534e137
+msgid "Analytic account binding on tasks and project workspaces."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 496d22592b6042b7b0e2d660c76a6061
+msgid ""
+"Refreshes project profitability dashboards with real-time labor vs "
+"expense cost ratios."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: a2bd3b8d5c174d6bb9abb8fc1a44e70d
+msgid "**CURQ Accounting**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 5bd32b3235dc48ea9b9da84287077de1
+msgid "Journal entry posting and vendor payment registration."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 2db2ef690076480f926c193ac48eb0cf
+msgid ""
+"Handles deductible VAT reconciliation and direct SEPA/wire bank "
+"disbursements."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: ef99d75f709f4c07b5cb43334c402f88
+msgid "**CURQ Employees**"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: 549b434e076743abb560a730d66f004b
+msgid "Employee profile linkage and manager hierarchy."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:54
+#: b37cff2d3fd44a0b929565f6249efa50
+msgid ""
+"Routes expense reports to designated team managers for validation and "
+"links personal bank accounts for direct disbursement."
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:93
+#: 3893496695004b76851d505807b6685f
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:95
+#: 0e3a3437fe71458d8c097a690853d819
+msgid ""
+"[Understanding the Expense Lifecycle and Accounting Flow](./01"
+"-understanding-the-expense-lifecycle-and-accounting-flow.md)"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:96
+#: a2b93095959745c7ad5ac444270e5785
+msgid ""
+"[Reinvoice Project Expenses to Customers](../task-guides/07-reinvoice-"
+"project-expenses-to-customers.md)"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:97
+#: 9b41deed76524ba2a53243ad65a93b56
+msgid ""
+"[Create and Manage Expense Categories](../task-guides/01-create-and-"
+"manage-expense-categories.md)"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:98
+#: 0c438cb2960546a1aa8169aac1c62b1e
+msgid ""
+"[Expense Record and Report Field Definitions](../settings-and-fields/02"
+"-expense-record-and-report-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:99
+#: a9bcfcabd6c643b3913c8966128c7ba2
+msgid ""
+"[Post Expenses to Accounting Journals](../task-guides/05-post-expenses-"
+"to-accounting-journals.md)"
+msgstr ""
+

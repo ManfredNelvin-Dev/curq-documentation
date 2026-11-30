@@ -1,0 +1,709 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:1
+#: 781a4a929236440a8c64fd9452a760ad
+msgid "Fulfill Sales Orders and Process Deliveries"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:3
+#: 4324b3bd4c0f461c93026baece690c73
+msgid ""
+"This tutorial guides logistics coordinators and shipping specialists "
+"through the end-to-end outbound order fulfillment process in CURQ "
+"Inventory, from monitoring the delivery pipeline on the overview "
+"dashboard to validating stock shipments against confirmed customer "
+"orders."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:5
+#: 2ed2c040a42b48e0b8320ece54b67f77
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:6
+#: ef1c9d9a1e264e0aae7bcf6f0cfd347a
+msgid ""
+"Ensure the **Inventory** and **Sales** applications are active with "
+"cross-module integration."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:7
+#: 4524227122b042c68d7651c10ad7bb43
+msgid ""
+"Verify that at least one confirmed sales order *(e.g., `S00042`)* has "
+"generated an active outbound delivery order."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:8
+#: 651f4e7972bc474f88a625f04ba5a114
+msgid ""
+"Confirm that required inventory is on hand in the primary warehouse "
+"storage location *(e.g., `WH/Stock`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:12
+#: 23a6e68df1d04e54ad320d18cfae1141
+msgid "1. Process and Validate Outbound Delivery Orders"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:14
+#: dce5c4c489e84646897f9fe1ece7815d
+msgid "1.1 Open the Outbound Delivery Queue"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:16
+#: c147530103d54165af038257bb83fcec
+msgid "Navigate to **Inventory > Overview**."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:17
+#: bd8ff550dd7643fda304e7c45e66553e
+msgid "Locate the **Delivery Orders** operational card:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:19
+#: d82735ba3f874b5880d7796e445e3a61
+msgid ""
+"![CURQ Inventory Overview dashboard highlighting the Delivery Orders card"
+" with 6 To Deliver action button](../media/006.png)"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:19
+#: cd2a8cdae5fd4437a317e5f19d008dd7
+msgid ""
+"CURQ Inventory Overview dashboard highlighting the Delivery Orders card "
+"with 6 To Deliver action button"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:21
+#: 13a610d4dcd14ea1a0922ca98f352bd9
+msgid "Review the card indicators:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:22
+#: 31c795148787429a800f7b6f6f3f6176
+msgid ""
+"**6 To Deliver**: Primary action button displaying the count of pending "
+"outbound shipments."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:23
+#: 7b2a066a9ba24812a276676f21a433f4
+msgid ""
+"**Late (6)**: Urgent alert indicating transfers past their planned "
+"shipping deadline."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:24
+#: 4ff2f99bce2a4e0aa1e312b82910d5ae
+msgid ""
+"**Operations (6)**: Total volume of active fulfillment orders in the "
+"queue."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:25
+#: 5d11050380834c33b2081bb6380aa07a
+msgid ""
+"Click the dark blue **6 To Deliver** button to open the fulfillment "
+"register."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:29
+#: 2c9276908d7a4c83ad75bcc0c96977ac
+msgid "1.2 Triage Ready Deliveries in the Register"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:31
+#: 7bcc5219d924428c8eda4349a14f1d54
+msgid ""
+"CURQ opens the delivery orders register pre-filtered to isolate "
+"actionable orders:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:33
+#: dd61a7940771417a8908f3108ca8e176
+msgid ""
+"![CURQ Delivery Orders list register displaying Reference, Contact, "
+"Scheduled Date, Source Document, and Ready status](../media/007.png)"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:33
+#: 08fd82f225fc4a5b9b2b47144e4e3321
+msgid ""
+"CURQ Delivery Orders list register displaying Reference, Contact, "
+"Scheduled Date, Source Document, and Ready status"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:35
+#: a93ee36dd1f44cccbd77d55c8b1a915c
+msgid "Review the applied filters in the search bar:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:36
+#: cef7ca0412d642fa900334b4df3fabb2
+msgid ""
+"`Operation Type: My Company: Delivery Orders`: Restricts records to "
+"outbound customer shipments."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:37
+#: 9c6ddb65dc8f4363b494488b2e64b01c
+msgid ""
+"`Ready`: Isolates transfers where all required products are physically "
+"reserved in stock."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:38
+#: 525bb1891fc441858c66891f75a34421
+msgid "Review delivery attributes:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:39
+#: 0aa6d58e057a4fca9b92c185921d25e4
+msgid "**Reference**: Unique outbound transfer code *(e.g., `WH/OUT/00069`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:40
+#: b6d4a14f77984722a70af79f3d04d9f7
+msgid ""
+"**Contact**: Customer recipient entity *(e.g., `John Doe`, `Acme "
+"Technologies`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:41
+#: b656838027304e0384d6c1936d693d2d
+msgid ""
+"**Scheduled Date**: Target dispatch date, styled in red text for overdue "
+"shipments *(e.g., `18 days ago`, `11 days ago`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:42
+#: 4aa9610819c6465babf98975081071cc
+msgid "**Source Document**: Originating customer sales order *(e.g., `S00042`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:43
+#: 0ae74e259e2a488db5f8d97272b9350c
+msgid "**Status**: Operational readiness badge (*Ready*)."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:44
+#: 81322ba5e6d241ac818dbc4c14a637c0
+msgid "Click on the reference link for **WH/OUT/00069** to enter the form view."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:46
+#: d45ba58faa5a437db75ac6b512ae2075
+msgid ""
+"For more details about the fields and controls on the delivery order "
+"register, see [**Delivery Orders List Register Data Dictionary"
+"**](../settings-and-fields/01-warehouse-operations-and-transfer-field-"
+"definitions.md#7-delivery-orders-list-register-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:50
+#: 9bfb946d05024661a45b60728f8ff677
+msgid "1.3 Inspect Reserved Quantities and Order Details"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:52
+#: 5d40116e2168490487c54a08e29d6274
+msgid "CURQ displays the comprehensive delivery order form:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:54
+#: 45806c0a6b774140817c1e313bd2ad7c
+msgid ""
+"![CURQ Delivery Order form view for WH/OUT/00069 showing header fields, "
+"status chevron bar, and Operations tab](../media/008.png)"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:54
+#: 51d40d1787f14c10a8a2ee4b086c8305
+msgid ""
+"CURQ Delivery Order form view for WH/OUT/00069 showing header fields, "
+"status chevron bar, and Operations tab"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:56
+#: b4ac0134a51a48cb86cc2e7b7e8f1a09
+msgid "Review header attributes:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:57
+#: 29f1c1d4534b49868111e2f6bc27250b
+msgid ""
+"**Delivery Address**: Destination shipping address for the customer "
+"*(e.g., `John Doe`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:58
+#: ff5d8533772c4d83990152d11cf8db83
+msgid ""
+"**Operation Type**: Confirms outbound routing *(e.g., `My Company: "
+"Delivery Orders`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:59
+#: e6b3b8d690ef4694a22aa417df5563dc
+msgid "**Scheduled Date & Deadline**: Customer delivery timeline constraints."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:60
+#: db47543b890e4d288c0376b66c9ecfab
+msgid "**Source Document**: Direct cross-module link to sales order `S00042`."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:61
+#: 97dbe343826e4223846970bd3d00d3e4
+msgid "Review the **Operations** tab product lines:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:62
+#: ff8fddc4cb3847868cea3a8647629512
+msgid "**Product**: Deliverable item name *(e.g., `Fair Phone 5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:63
+#: bcd232d8ead04fa8b7e11bc87ca2c0c6
+msgid "**Demand**: Ordered quantity requested by the customer *(e.g., `1.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:64
+#: 2ff412fd75b24dfd8d1b74f9460e2b8f
+msgid ""
+"**Quantity**: Measured quantity prepared for packing *(e.g., `1.00 "
+"Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:66
+#: e17e11fcb6294c7d98b5116e795c8749
+msgid ""
+"For more details about header fields and line item parameters, see "
+"[**Delivery Order Header Fields Data Dictionary**](../settings-and-"
+"fields/01-warehouse-operations-and-transfer-field-definitions.md#9"
+"-delivery-order-header-fields-data-dictionary) and [**Operations Tab Line"
+" Item Definitions**](../settings-and-fields/01-warehouse-operations-and-"
+"transfer-field-definitions.md#10-operations-tab-line-item-definitions)."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:70
+#: d83865f8cd934620883911331432a178
+msgid "1.4 Verify Product Availability and Validate Shipment"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:72
+#: 9ef82439d7e64506ab3c57b9224bc775
+msgid ""
+"Before goods physically leave the loading dock, warehouse operators "
+"confirm stock availability and validate the transfer:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:74
+#: f60ff372b1764e2d92c90c7d393f6c10
+msgid ""
+"![CURQ Delivery Order form view highlighting Product Availability "
+"Available and the Validate action button](../media/009.png)"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:74
+#: 0afbb35538b140ef8aa8801dfb2d0a16
+msgid ""
+"CURQ Delivery Order form view highlighting Product Availability Available"
+" and the Validate action button"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:76
+#: 6939123a1bab480084d61aeeee235419
+msgid "**Verify Stock Reservation**:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:77
+#: 9d6ab8b77b1f4c4ea1f97422a5e85db2
+msgid ""
+"Inspect the **Product Availability** field. A green indicator displaying "
+"**Available** confirms that required stock has been successfully reserved"
+" in `WH/Stock` and is not allocated to competing orders."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:78
+#: 002dd3035e6e435f921780c05e544db9
+msgid "**Execute Validation**:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:79
+#: f27b8f3c5d694ebc88e58c318d4aa200
+msgid "In the upper-left action bar, click the dark blue **Validate** button."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:80
+#: c78b2a8933be41359765cbd0219735a6
+msgid "**Automated Stock Accounting**:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:81
+#: a2f4a4dc2e49421abc238b6bea7ab933
+msgid "CURQ transitions the status chevron from **Ready** to **Done**."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:82
+#: d4d88a1e3afb424cb8f1641bcc33d37c
+msgid ""
+"Balanced stock moves transfer the physical product units out of "
+"`WH/Stock` and into `Partner Locations/Customers`."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:83
+#: 5cf7ad0e35ea4ce992ebaaba068bdf57
+msgid ""
+"Connected Sales Order `S00042` automatically updates delivered quantities"
+" from `0` to `1`, unlocking customer invoice generation in CURQ "
+"Accounting."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:85
+#: f8cf2056bd254bab8b1c973adc77ce6c
+msgid ""
+"For more details about action buttons and stage triggers, see [**Delivery"
+" Order Form Action Buttons and Smart Controls**](../settings-and-"
+"fields/01-warehouse-operations-and-transfer-field-definitions.md#8"
+"-delivery-order-form-action-buttons-and-smart-controls)."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:89
+#: 17bf00869b1b4343a5c37c8dd408ce40
+msgid "2. Review Validated Shipments and Stock Valuation"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:91
+#: 2686baca938b414d8a0d649769ed22df
+msgid "2.1 Review Validated Order State and Completed Metrics"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:93
+#: 1fd2222b496f4e95b3ed853a0240282d
+msgid ""
+"Upon successful validation, CURQ updates the form view to reflect the "
+"finalized dispatch:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:95
+#: c4a216eeaa4a4d14a5e072e41def9416
+msgid ""
+"![CURQ validated Delivery Order form view showing Done status chevron, "
+"Effective Date, and Valuation smart button](../media/010.png)"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:95
+#: a138c990e3ff4b968c6abd38beaf4516
+msgid ""
+"CURQ validated Delivery Order form view showing Done status chevron, "
+"Effective Date, and Valuation smart button"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:97
+#: 61722f21efd0464897efcd6ac49f9ca3
+msgid "**Terminal State Controls**:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:98
+#: 9120b968d5434d9693e8bbd850896d68
+msgid ""
+"The **Validate** and **Cancel** buttons are removed to prevent duplicate "
+"processing."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:99
+#: 47cad15e817c44ec88959c8b45580959
+msgid ""
+"Active action buttons are now restricted to **Print** *(to generate the "
+"final Delivery Slip)* and **Return** *(to process customer returns)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:100
+#: 2ead625a127e4cae95ad406e04777bf7
+msgid "**Effective Date**:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:101
+#: 32d207e41eb740d184ab341dbee611a9
+msgid ""
+"CURQ logs the immutable dispatch timestamp in **Effective Date** *(e.g., "
+"`11/05/2026 17:26:52`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:102
+#: 3a061c6698b24f6c8318b07dbad64665
+msgid "**Audit Chatter**:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:103
+#: efe897af712c4b81b0b8f916d43f597d
+msgid ""
+"The chatter feed logs the state transition: `Ready -> Done (Status)` "
+"along with automated creation references."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:107
+#: 9680fbc7880a406aafe2f6780f721872
+msgid "2.2 Access Tracking Smart Buttons on Validated Transfers"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:109
+#: 47b22a4e84284e9ea54109c39234a0be
+msgid ""
+"The validated delivery order header exposes smart buttons that link the "
+"physical dispatch to operational moves and accounting ledger entries:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:111
+#: 69b9824b731d461b9c12da3b2fb2e0d3
+msgid ""
+"![CURQ validated Delivery Order form highlighting Moves and Valuation "
+"smart buttons with a red box](../media/011.png)"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:111
+#: b72b4e5d9b2c4c0987501d419e8ccfd8
+msgid ""
+"CURQ validated Delivery Order form highlighting Moves and Valuation smart"
+" buttons with a red box"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:113
+#: 04862b0962624176ad67566baa7990a2
+msgid "**Smart Button Navigation**:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:114
+#: 6a4ebc6cafe04694b1d2acf0faf195f6
+msgid ""
+"**Moves Smart Button**: Displays the detailed physical stock moves "
+"executed during fulfillment."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:115
+#: b83c50c1c3f94518b95ad9c0843879b6
+msgid ""
+"**Valuation Smart Button**: Provides immediate drill-down access to "
+"inventory valuation ledger records and cost postings."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:116
+#: df0f025a23024238bd1c70bbf544537d
+msgid ""
+"Click the **Moves** smart button to inspect the underlying warehouse "
+"picking transactions."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:118
+#: b34350fb17d1457f8e740b9fa4173fae
+msgid ""
+"For more details about transfer smart buttons and navigation headers, see"
+" [**Validated Transfer Smart Controls Data Dictionary**](../settings-and-"
+"fields/06-stock-moves-analysis-and-valuation-field-definitions.md#1"
+"-validated-transfer-smart-controls-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:122
+#: 4141a7c1eaee46e4b2f3ebada5a0ebec
+msgid "2.3 Inspect Detailed Operations and Stock Move Records"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:124
+#: 467b70119774432eb043e292a3c1e498
+msgid ""
+"CURQ displays the **Detailed Operations** view itemizing the exact source"
+" location and picked quantities:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:126
+#: d8a3a27c05f44bf3bfd16131a98ced14
+msgid ""
+"![CURQ Detailed Operations view displaying Product, Pick From source "
+"location WH/Stock, Quantity, and Unit of Measure](../media/012.png)"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:126
+#: 7e20e05bdbc64bab96e82a4d66fc0ec8
+msgid ""
+"CURQ Detailed Operations view displaying Product, Pick From source "
+"location WH/Stock, Quantity, and Unit of Measure"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:128
+#: 461823db1dd84b7eb00a96b01a753f67
+msgid "**Review Physical Stock Movement Attributes**:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:129
+#: 590c20e7f4ae49b39b28a8d078fe1c5b
+msgid ""
+"**Product**: Specific inventory item transferred *(e.g., `Fair Phone 5 "
+"(Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:130
+#: 80bbee51d77b4ea4bc528590f249e4e1
+msgid ""
+"**Pick From**: Source warehouse storage bin or shelf location *(e.g., "
+"`WH/Stock`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:131
+#: 84bd054f4fbd446ca23b043b432b39ab
+msgid ""
+"**Quantity**: Precise count of units decremented from the source location"
+" *(e.g., `1.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:132
+#: a5eb6c4b8288433ba656c4f46f96992f
+msgid "**Unit of Measure**: Standard measuring unit applied *(e.g., `Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:133
+#: c5ed9b097b70469f959e835e45170271
+msgid ""
+"Navigate back to the delivery order via the breadcrumb link *(e.g., "
+"`WH/OUT/00069`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:137
+#: c032e4714d744a18ab108b11254db7b1
+msgid "2.4 Audit Automated Stock Valuation Ledger Postings"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:139
+#: ff71dcbb448f4b4f81c3f4b376d1ebd6
+msgid ""
+"From the delivery order header, click the **Valuation** smart button to "
+"audit financial inventory impacts:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:141
+#: fed2f0298d0a47b4b8e48ca07c4e925b
+msgid ""
+"![CURQ Stock Valuation register displaying Date, Reference WH/OUT/00069, "
+"Product, Quantity negative 1.00, and Total Value](../media/013.png)"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:141
+#: d24e98c2f31744a9b9392c560b5a6fe5
+msgid ""
+"CURQ Stock Valuation register displaying Date, Reference WH/OUT/00069, "
+"Product, Quantity negative 1.00, and Total Value"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:143
+#: af6b984214474dd18ec17fde189707dc
+msgid "**Audit Stock Valuation Register Fields**:"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:144
+#: c698389340f049b19185cfc328c886da
+msgid ""
+"**Date**: Exact execution timestamp matching the transfer effective date "
+"*(e.g., `11/05/2026 17:26:52`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:145
+#: af672ee6c11b4dec993bffb849aded7d
+msgid "**Reference**: Outbound transfer identifier *(e.g., `WH/OUT/00069`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:146
+#: d6822afb7ede48b081426a4164a2e321
+msgid "**Product**: Catalog product evaluated *(e.g., `Fair Phone 5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:147
+#: 94bbf8fbd4434dcc9a63e7dec28d57de
+msgid ""
+"**Quantity**: Net stock quantity delta *(e.g., `-1.00`)* representing "
+"stock reduction."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:148
+#: 06e4ee7183d8405c8fb5c4416c816167
+msgid ""
+"**Total Value**: Monetary balance sheet change recorded for this stock "
+"movement *(e.g., `€ 0.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:149
+#: adaff312b014485e9310e5d683f69695
+msgid ""
+"Verify that financial stock decrement entries reconcile with cost of "
+"goods sold accounts in CURQ Accounting."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:151
+#: fdf53728994b421295da0a7fe2fecc61
+msgid ""
+"For more details about financial stock ledger entries and quantity "
+"deltas, see [**Stock Valuation Register Data Dictionary**](../settings-"
+"and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md#4"
+"-stock-valuation-register-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:155
+#: c4248a3ab0204ed88362a7fdf76d7756
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:157
+#: baf836ed0f174571956c06658a2dd438
+msgid ""
+"[Process Outbound Delivery Orders and Customer Shipments](../task-"
+"guides/03-process-outbound-delivery-orders-and-customer-shipments.md)"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:158
+#: f4759fed291f43648b93f6b9fa9d98b1
+msgid ""
+"[Audit Stock Moves and Inventory Valuation](../task-guides/04-audit-"
+"stock-moves-and-inventory-valuation.md)"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:159
+#: 5787ea62b51b4820b324e1f031a4c075
+msgid ""
+"[Warehouse Operations and Transfer Field Definitions](../settings-and-"
+"fields/01-warehouse-operations-and-transfer-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:160
+#: ed3fcaf7ccad45698e2abb92533570c6
+msgid ""
+"[Stock Moves Analysis and Valuation Field Definitions](../settings-and-"
+"fields/06-stock-moves-analysis-and-valuation-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:161
+#: 9c14c64198944fc0983baf230ea93aa1
+msgid ""
+"[Navigate Inventory and Manage Stock Operations](./01-navigate-inventory-"
+"and-manage-stock-operations.md)"
+msgstr ""
+

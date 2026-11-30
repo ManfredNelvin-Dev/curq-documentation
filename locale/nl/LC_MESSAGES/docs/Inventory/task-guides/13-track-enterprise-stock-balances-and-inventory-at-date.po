@@ -1,0 +1,343 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:1
+#: 17c19c4c29f54fbfa1a7301d9fefef89
+msgid "Track Enterprise Stock Balances and Inventory at Date"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:3
+#: c30a774b3b674abe9b73eece8d7d462d
+msgid ""
+"This operational guide provides procedures for warehouse managers, "
+"inventory controllers, and financial auditors to inspect company-wide "
+"stock levels, analyze unit costs and total valuation, evaluate free-to-"
+"use availability against incoming and outgoing pipelines, perform inline "
+"quantity adjustments, and generate historical point-in-time stock "
+"snapshots in CURQ Inventory."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:5
+#: 433533a83dbe415a95b65bdaa4035115
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:6
+#: 872eb9740aeb4d039e5340f1084f0250
+msgid "Operational access permissions to the CURQ Inventory application."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:7
+#: d330bf7091434e53b7a434d133d3a1cd
+msgid ""
+"Validated stock receipts or inventory adjustments establishing on-hand "
+"product quantities."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:8
+#: 0182424e21d2495f86e250ad71a4e1cb
+msgid ""
+"Familiarity with inventory availability calculations separating physical "
+"on-hand stock from unreserved free-to-use availability."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:12
+#: 7a2c2496a3d94279a52e3fb3b9eaab8d
+msgid "1. Track Enterprise Stock Balances and Historical Snapshots"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:14
+#: f979fc4241be4d448e5b59597141f2dc
+msgid "1.1 Access the Stock Report and Audit Enterprise Stock Balances"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:16
+#: e8621eecba2349b2a97ac517f537a526
+msgid "In the top navigation bar, click the **Reporting** menu."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:17
+#: a067c0ebf2ae41f3ada9e4cc3e91aa1e
+msgid "Select **Stock**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:19
+#: 32ef7867439c4cbc9758122aaef516e0
+msgid ""
+"![CURQ Stock report register displaying Product Fairphone 5, Unit Cost "
+"99.00 EUR, Total Value 4950.00 EUR, On Hand 50.00, Free to Use 50.00, "
+"Incoming 0.00, and Outgoing 0.00](../media/071.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:19
+#: 1cd91768d59c4b2db3f37da51f379380
+msgid ""
+"CURQ Stock report register displaying Product Fairphone 5, Unit Cost "
+"99.00 EUR, Total Value 4950.00 EUR, On Hand 50.00, Free to Use 50.00, "
+"Incoming 0.00, and Outgoing 0.00"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:21
+#: a829cc2f80214e44bac4ef9d70a1583d
+msgid "**Filter by Product Category**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:22
+#: fa1a3b1fe374491886c01d51e9fe76be
+msgid ""
+"On the left sidebar, click the **CATEGORY** panel drawer to filter "
+"inventory by product lines *(such as `All`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:23
+#: 27949a5e03db43c1ac31e7b2ab12a163
+msgid ""
+"Click the collapse icon *(double left chevron `<<`)* to hide the category"
+" drawer and maximize table width."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:24
+#: b3a5d1118450465fb3039c56939013d8
+msgid "**Audit Stock Register Columns**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:25
+#: 95dfb22ea894466193e2eef06cebb0ad
+msgid "**Product**: Catalog item description or SKU *(e.g., `Fairphone 5`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:26
+#: 1105b20241ea4749b91b168170ff8540
+msgid ""
+"**Unit Cost**: Standard purchase cost or inventory valuation cost per "
+"unit *(e.g., `€ 99.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:27
+#: 6858c70f4574477c8b0327b3bb41a498
+msgid ""
+"**Total Value**: Extended asset value calculated by multiplying on-hand "
+"quantity by unit cost *(e.g., `50.00 Units` at `€ 99.00` equals `€ "
+"4,950.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:28
+#: 2956ca8ff5d545d487024eb71e75ceb3
+msgid ""
+"**On Hand**: Total physical units currently held in warehouse storage "
+"*(e.g., `50.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:29
+#: cccbaa54ed574c78a08290fe44efe0fb
+msgid ""
+"**Inline Adjustment Pencil Icon**: Clicking the blue pencil icon directly"
+" next to the on-hand quantity opens an inline adjustment field, enabling "
+"authorized controllers to correct stock counts immediately without "
+"navigating to the Physical Inventory adjustments menu."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:30
+#: 663a52212abe4d698d1ed6636c79fe2d
+msgid ""
+"**Free to Use**: Physical units available to promise for new customer "
+"sales orders *(e.g., `50.00`)*. Calculated as On Hand Quantity minus "
+"Outgoing reserved units."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:31
+#: 0061ec456c4741e29ab9eb545ae157bc
+msgid ""
+"**Incoming**: Total units scheduled on approved vendor purchase orders or"
+" incoming transfers awaiting dock intake *(e.g., `0.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:32
+#: 48fb0c373b024e52ba0ec176383c0a32
+msgid ""
+"**Outgoing**: Total units reserved for confirmed customer delivery orders"
+" or manufacturing orders awaiting physical picking *(e.g., `0.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:33
+#: 49329cdb04a14d3d8fc7c6ea6075190a
+msgid "**Unit**: Standard unit of measure *(e.g., `Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:34
+#: 19cb1a2e2b394675acf82277767a5294
+msgid "**Execute Row-Level Shortcuts**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:35
+#: 9671e1381e244f9892c6e4106345e1c0
+msgid ""
+"**History Control** *(clock counter-clockwise icon)*: Click **History** "
+"on any product line to open the Moves History register pre-filtered to "
+"that specific item, displaying all historical inbound receipts, internal "
+"relocations, and customer shipments."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:36
+#: 9673cf0c9718444eb36ecb44f71b4d9e
+msgid ""
+"**Replenishment Control** *(cycle arrows icon)*: Click **Replenishment** "
+"to navigate directly to the replenishment board and adjust "
+"minimum/maximum safety stock thresholds or trigger an immediate purchase "
+"order."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:38
+#: 4273c4373cd6438b9a4a3f948cc73378
+msgid ""
+"For more details about the columns and controls on the enterprise stock "
+"register, see [**Stock Register Columns and Row Controls Data Dictionary"
+"**](../settings-and-fields/05-stock-and-location-reporting-field-"
+"definitions.md#1-stock-register-columns-and-row-controls-data-"
+"dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:42
+#: 993a46e8d1b443338b43d7c6752f7d98
+msgid "1.2 Generate Historical Inventory at Date Snapshots"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:44
+#: ab3239e0bcd4479d86edb19a0161d6c9
+msgid ""
+"For financial audits, month-end balance sheet reconciliations, and tax "
+"compliance, CURQ enables inventory controllers to recalculate warehouse "
+"stock balances and asset valuations as of any historical timestamp:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:46
+#: 1fa2b827f56e440ba977ac1a6818d63f
+msgid ""
+"In the upper-left action bar of the Stock report, click the dark blue "
+"**Inventory at Date** button:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:48
+#: 2ae30f4e6503411faba666a766dce43f
+msgid ""
+"![CURQ Inventory at Date modal dialog prompting for audit cutoff "
+"timestamp with Confirm and Cancel buttons](../media/072.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:48
+#: 123471a3f3c34ca99f5f635d97c328b8
+msgid ""
+"CURQ Inventory at Date modal dialog prompting for audit cutoff timestamp "
+"with Confirm and Cancel buttons"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:50
+#: ec26986592104e15b88140dba78df183
+msgid "**Configure Historical Cutoff**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:51
+#: a50cf0b7eecf4b47892c784747fd454b
+msgid ""
+"**Inventory at Date Field**: Enter or select the exact historical cutoff "
+"date and time *(e.g., `11/09/2026 10:29:11`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:52
+#: 1bc69508f7934e878ba57b99ce3d4e31
+msgid "**Execute Historical Recalculation**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:53
+#: 66e9459914cd438d9fd526b63f4ca48c
+msgid "Click the dark blue **Confirm** button."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:54
+#: b459fe75455e457682a0823798d2a2d3
+msgid ""
+"CURQ rolls back subsequent stock moves, receipts, deliveries, and "
+"adjustments, displaying physical on-hand quantities, unit costs, and "
+"total valuation exactly as they stood at that historical moment."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:55
+#: 3f76c9cd8fa64bbf89f346216ec7ee51
+msgid "**Dismiss Without Changes**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:56
+#: 3776da244f114f7091c038526c5c30bf
+msgid ""
+"Click **Cancel** to abort the wizard and maintain real-time current stock"
+" balances."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:58
+#: 9fbfc2d7d64440c18e02dd546d64558f
+msgid ""
+"For more details about historical cutoff parameters and modal controls, "
+"see [**Inventory at Date Modal Controls Data Dictionary**](../settings-"
+"and-fields/05-stock-and-location-reporting-field-definitions.md#2"
+"-inventory-at-date-modal-controls-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:62
+#: becf705f66404d45bf89609db7b6b1df
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:64
+#: c51c364d33644d28ab7f3df836620609
+msgid ""
+"[Stock and Location Reporting Field Definitions](../settings-and-"
+"fields/05-stock-and-location-reporting-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:65
+#: 8ba3b931d3b4463d9b20203474c9f75c
+msgid ""
+"[Track Inventory by Location and Storage Bins](./12-track-inventory-by-"
+"location-and-storage-bins.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:66
+#: 34491ab2bc5c413a9757ec8f108857ea
+msgid ""
+"[Audit Historical Stock Movements in Moves History](./11-audit-"
+"historical-stock-movements-in-moves-history.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:67
+#: 176c0b9394344c3493b3fca0310156a9
+msgid ""
+"[Audit Stock Moves and Inventory Valuation](./04-audit-stock-moves-and-"
+"inventory-valuation.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:68
+#: d94672cf2509425db04e14bd09fe317e
+msgid ""
+"[Product Catalog and Traceability Field Definitions](../settings-and-"
+"fields/02-product-catalog-and-traceability-field-definitions.md)"
+msgstr ""
+

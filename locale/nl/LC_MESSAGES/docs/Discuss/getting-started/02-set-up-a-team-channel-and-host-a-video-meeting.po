@@ -1,0 +1,434 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:1
+#: b9d975fda3314bb4a48b23caad6c977d
+msgid "Set Up a Team Channel and Host an Instant Meeting"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:3
+#: 5e64c18cb3d546359648753cd6e2ee5a
+msgid ""
+"Welcome to CURQ Discuss. In this tutorial, you will learn how to create a"
+" structured team communication space and host a real-time collaborative "
+"video session. You will configure a dedicated department channel, set "
+"member access permissions, invite coworkers, and launch an instant video "
+"conference with screen sharing in 4 straightforward steps."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:5
+#: 5ff6e38da109479e8ad14462d0103d7b
+msgid ""
+"By the end of this exercise, you will understand how to coordinate "
+"project teams and replace lengthy external meetings with lightweight, "
+"built-in CURQ video sessions."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:18
+#: 1a32382364af4eb196d7200257266346
+msgid "1. Hands-On Exercise: Set Up a Channel and Host a Meeting"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:22
+#: 27298d2463444fef9a24d7ce80ec7751
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:23
+#: 46e733ec2f474204ace1ee4cc6831c27
+msgid "Access to a standard CURQ instance with the **Discuss** app installed."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:24
+#: 94042eb191844302a939fb276f0d7063
+msgid ""
+"A computer equipped with a functional microphone and webcam (optional for"
+" screen sharing)."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:25
+#: e3e53c959fd74f41a145d268ebf2d0f9
+msgid ""
+"A modern web browser (Google Chrome, Mozilla Firefox, or Microsoft Edge) "
+"with permissions enabled for media devices."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:29
+#: 587cbe2dc9a14d34be30414813cdcb2d
+msgid "1.1 Create the Team Channel"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:31
+#: ae1f10ee203a47168cbf9591914e9065
+msgid "Let us begin by establishing a central room for department communications:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:33
+#: f20d9deccba74feb8b1b1a7853c21f73
+msgid "From the main CURQ dashboard, click the **Discuss** app icon."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:34
+#: 7153f126a05141dc858d4bf388f551b7
+msgid ""
+"In the left navigation sidebar, click the **+** (plus) icon next to the "
+"**Channels** heading."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:35
+#: a706bb8e546b445f9e09d34c327207ab
+msgid ""
+"Type the channel name: `operations`. CURQ automatically formats the name "
+"as `#operations`:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:37
+#: 85f261c117864815b250a206626858a8
+msgid "![Create channel inline input](../media/003.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:37
+#: 6b14c3393409479d9f764fcf98f12c86
+msgid "Create channel inline input"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:39
+#: 471b9249983741bc9c0654d49fe117a0
+msgid "Press **Enter** or click **Create: #operations**."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:40
+#: 4dae6c538ad944e085e0fdb6c391ac5e
+msgid "The new channel opens immediately, displaying an empty conversation feed:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:42
+#: 51ab22210f2d499087995341e94c1a91
+msgid "![Created channel view](../media/004.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:42
+#: 7a46898c92ea4a3da49e8422536750ec
+msgid "Created channel view"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:46
+#: 8041b9a2d4a24e91960a31deacd77a90
+msgid "1.2 Configure Channel Privacy and Invite Teammates"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:48
+#: 71cd9dc79141475682401d2aec54e3f0
+msgid ""
+"By default, newly created channels are public to all internal users. If "
+"you need to restrict membership to a specific operational team:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:50
+#: be81740daf6d4b01b852ab9ef06ea0f7
+msgid ""
+"Hover over `#operations` in the left sidebar and click the **Gear** "
+"(Settings) icon."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:51
+#: 0b81c7f38b1749728efdb68ebef820fd
+msgid ""
+"In the channel form view, enter a brief description in the "
+"**Description** field (e.g., `Daily logistics, order fulfillment, and "
+"dispatch updates`)."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:52
+#: 83b4a15f75b14610809ca7675bd019ba
+msgid "Select the **Privacy** tab:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:53
+#: 94aea1e598b0431f8f04adf23338e200
+msgid ""
+"View the default **Authorized Group** (e.g., `User types / Internal "
+"User`), or configure **Auto Subscribe Groups** and **Auto Subscribe "
+"Departments** rules."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:55
+#: 4591d890c7474c9482384c4322355fb9
+msgid "![Channel privacy settings](../media/014.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:55
+#: 521f77adbc7542ca84dd0f890d3a3e86
+msgid "Channel privacy settings"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:57
+#: 2d5a96dac3c64b7682082f22436ec167
+msgid "Select the **Members** tab:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:58
+#: b5152a4a751c4829b8d4c0d489f195cc
+msgid "Click **Add a line** under the **Partner** column."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:59
+#: de5d0ed8206643e5a37f2fcda6c25c96
+msgid ""
+"Select a teammate (e.g., `George Watson` or `John Doe`) from the dropdown"
+" to add them to the channel roster *(external portal attendees appear "
+"under **Guest**)*."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:61
+#: a85d66bf8da4496dae32251bd5272695
+msgid "![Channel members tab](../media/015.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:61
+#: 3262c3430bbf462bb0284105475fcd3f
+msgid "Channel members tab"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:63
+#: a20bd42cd169458bb9280f48b58e25b8
+msgid "Click the cloud icon in the top header to save your channel configuration."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:65
+#: f1f9bebf71f743c2915e32d3854144e4
+msgid ""
+"For definitions of **Group Name**, **Description**, **Privacy Tab**, and "
+"**Members Tab** fields, see [**General and Technical Channel Fields"
+"**](../settings-and-fields/01-channel-and-chat-settings-definitions.md#11"
+"-general-and-technical-channel-fields), [**Privacy Tab**](../settings-"
+"and-fields/01-channel-and-chat-settings-definitions.md#12-privacy-tab), "
+"and [**Members Tab**](../settings-and-fields/01-channel-and-chat-"
+"settings-definitions.md#13-members-tab)."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:69
+#: eb088aeacfe943b08f6aa9808574c713
+msgid "1.3 Launch an Instant Video Call with the \"Start a meeting\" Button"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:71
+#: 3cd9897cdef640c7a1dd959f4ea0ff30
+msgid ""
+"When urgent issues arise and text messaging is too slow, launch an "
+"immediate video meeting without leaving your browser:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:73
+#: 53a217886ef345fd8a0325db5de4c752
+msgid "Return to the Discuss workspace."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:74
+#: d69755b4b3a74c32bb479725737578a8
+msgid ""
+"At the top of the left sidebar, click the purple **Start a meeting** "
+"button (or press the keyboard shortcut `m`):"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:76
+#: 6f6ec8f22f5449f4860b99fb53a0e2fe
+msgid "![Start a meeting sidebar button](../media/016.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:76
+#: 021ccbe13bf94d9ca9611dcf7b648f61
+msgid "Start a meeting sidebar button"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:78
+#: 0cfe82d4d2dd4d78a5ea3eeab6f8ed83
+msgid ""
+"When prompted by your web browser, select your camera and microphone, "
+"then click **Allow while visiting the site** (or **Allow this time**):"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:80
+#: 445d26d030b14d1187bd04359db29711
+msgid "![Call browser permission prompt](../media/017.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:80
+#: 24c461dde41843c987f03d213bc5fed2
+msgid "Call browser permission prompt"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:82
+#: 6ed0fd8a9b354e2aa1901447b96944a6
+msgid ""
+"CURQ instantly opens the conference window and displays the **Invite "
+"People** dialog:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:83
+#: 1a0e20716f714dfe9b2ceb83edfbaa5f
+msgid ""
+"Select teammates from the list (such as `George Watson`, `John Doe`, or "
+"`Anmol`) and click **Invite to Group Chat** to ring them directly."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:84
+#: 4a23293fe9e34a98b20551eaf1d05815
+msgid ""
+"Alternatively, click the copy button at the bottom of the popover to "
+"share the direct meeting URL."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:86
+#: 46eb7e50e28b41908787353778269ca4
+msgid "![Start a meeting invite popover](../media/018.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:86
+#: bc878a874c384db9a73c2b812fc8ebef
+msgid "Start a meeting invite popover"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:90
+#: b35a8d6be1ea4231ac558f7012c8ce1b
+msgid "1.4 Test In-Call Controls and Screen Sharing"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:92
+#: 7f6e65467027457c89af3a91d1348a12
+msgid ""
+"Now that your call is active, familiarize yourself with the media control"
+" toolbar located at the bottom of the conference window:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:94
+#: e2b0c9056c394db48e3468f4a2c1153c
+msgid "![Call active controls toolbar](../media/019.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:94
+#: 09edfefa2f6743ec9f39d46f236d964b
+msgid "Call active controls toolbar"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:96
+#: f5ceffaefb0648d8a4e09985ec93cd86
+msgid ""
+"**Microphone (Mute)**: Click the microphone icon to mute or unmute your "
+"voice during discussions."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:97
+#: dfde8253bfb4453d9ebfbca96c3bf37d
+msgid ""
+"**Deafen (Headset)**: Click the headset icon to temporarily silence all "
+"incoming audio from other participants."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:98
+#: 851e1945b95e4b7d887021af35652d9c
+msgid ""
+"**Camera**: Click the camera icon to turn your webcam video broadcast on "
+"or off."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:99
+#: 5e22fea1f1034ca7a44f847717f27f28
+msgid ""
+"**Screen Share (Monitor)**: Click the monitor icon to share your screen. "
+"In your browser dialog, choose whether to share your entire desktop, a "
+"single application window, or a specific browser tab."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:100
+#: e341481149454c9c806571c6202a92ad
+msgid ""
+"**More Options (Three Dots)**: Adjust audio sensitivity thresholds and "
+"hardware device settings."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:101
+#: 3219c0bbd255470c82c5e1f36bc52590
+msgid ""
+"**Hang Up (Red Phone)**: When your discussion is complete, click the red "
+"phone icon to disconnect."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:103
+#: 8f4133ea8f01494b951cd3552a26426e
+msgid ""
+"Because you used the **Start a meeting** feature, the temporary "
+"conference room closes automatically once all participants disconnect, "
+"leaving your permanent channels clean and uncluttered."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:105
+#: b2f44ca021704172883536cc4cafe406
+msgid ""
+"Congratulations! You have configured a team communication channel and "
+"hosted an instant real-time conference."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:109
+#: 530b447b5e544ca4bd906c33cf59f755
+msgid ""
+"For detailed audio threshold and video background blur parameters, see "
+"[**Voice and Audio Parameters**](../settings-and-fields/03-voice-video-"
+"and-canned-responses-specifications.md#1-voice-and-audio-parameters) and "
+"[**Video Display and Privacy Parameters**](../settings-and-fields/03"
+"-voice-video-and-canned-responses-specifications.md#2-video-display-and-"
+"privacy-parameters)."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:113
+#: 2110561d8c714e928b93a1e2d6bcd81f
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:115
+#: b51dae447c814ff9a70a5496c571655c
+msgid ""
+"[Create and Manage Channels](../task-guides/01-create-and-manage-"
+"channels.md)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:116
+#: bd7cef4a716e40f183e36043371a0245
+msgid ""
+"[Start and Manage Voice and Video Calls](../task-guides/04-start-and-"
+"manage-voice-and-video-calls.md)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:117
+#: fd631871af7d45a79f30f45ea5242858
+msgid ""
+"[Voice and Video Hardware and Backgrounds](../task-guides/08-configure-"
+"voice-and-video-hardware-and-backgrounds.md)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:118
+#: 8d90a52475b14eb89d88ccda4588c578
+msgid ""
+"[Voice, Video, and Canned Responses Specifications](../settings-and-"
+"fields/03-voice-video-and-canned-responses-specifications.md)"
+msgstr ""
+

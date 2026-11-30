@@ -1,0 +1,376 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md:1
+#: 37079b717d7244c496b07dedd1d2b905
+msgid "Accrual Plans and Milestone Specifications"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md:3
+#: 1f5af4aea63048609ff7ac056f32a1a1
+msgid ""
+"This document catalogs the configuration fields, calculation frequencies,"
+" and allocation rules governing automated accrual plans in CURQ."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md:7
+#: caee19eabc794463930a6800ad6d6466
+msgid "1. Accrual Plan Attributes"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md:9
+#: 4b8b641f09274f30a1535cdc3d997f9e
+msgid ""
+"**Warning - Cross-System Impact (Employee Compensation & Financial "
+"Liabilities):** Modifying accrual formulas, frequency cycles, or **Carry-"
+"Over Time** rules affects all enrolled employees across the company "
+"retroactively. Setting an incorrect carry-over rule can either wipe out "
+"legitimate employee earned leave (triggering labor disputes) or generate "
+"unbounded carryover balances that inflate accrued payroll liabilities on "
+"the company balance sheet. Non-technical administrators should always "
+"test new accrual plans on a test employee record before assigning "
+"company-wide."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md:11
+#: c64525f3f4af4bfaaaa3383a0c2332b3
+msgid ""
+"The following fields define master accrual plans in **Time Off > "
+"Configuration > Accrual Plans**:"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 7642b12aaa8a48d88e6344ad2202e9fd 78560d250a14459ebdc0bdaa078083a4
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 5a845bdbeb8f45bc9484adb18b08e8be b5b6564e85d54dbd8d28c9c6155e2c37
+msgid "Description & Options"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 274be26da5544bf791edf9bfb303a164 3fee9fe2fdef49c48480ec7b267a49fd
+msgid "**Name**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 42267b0f878d4699b30f2479a8db22fa
+msgid ""
+"Descriptive name of the accrual plan *(e.g., `Standard Vacation Accrual -"
+" 1.5 Days/Month`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 4c59567cd861441ea97c8c67c4d27f3f
+msgid "**Accrued Gain Time**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 4b32c0854492448386e8079c05c2306d
+msgid ""
+"Specifies when accrued days are credited: **At the start of the accrual "
+"period** *(credited on the 1st day of the accrual period)* or **At the "
+"end of the accrual period** *(credited on the final day of the completed "
+"period)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 0718ccb85f5c4462bca9762f9dec57c1
+msgid "**Carry-Over Time**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: a7e9e4f0a845406a98c6dfd41544fef8
+msgid ""
+"Specifies when unconsumed days roll forward or reset: **At the start of "
+"the year** *(January 1st)*, **On the allocation date** *(anniversary of "
+"allocation start date)*, or **Other** *(custom date)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: dfb13d3686714eba88ae382df0bc1597
+msgid "**Based on worked time**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 12f867f403394e7683fe1ddad7b19790
+msgid ""
+"When enabled, leave accrues proportionally based on attendance or working"
+" hours logged in Timesheets."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: a592a1cdb9034426b10deea8482b267f
+msgid "**Milestone Rules**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 1d5e2761e4624c60ad7678b60f6762be
+msgid ""
+"Sequential milestone rules executed by the plan based on employee tenure "
+"milestones."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md:23
+#: 800b9c7f7471486e94d13283b663fc86
+msgid "2. Accrual Milestone Level Attributes"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md:25
+#: 085c91335c2544a48e6d9a2f85fc47ee
+msgid ""
+"The following settings configure individual milestone rules within an "
+"accrual plan:"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 6164aaa9612f478dbc3d4a4c02255e16
+msgid "Operational Behavior & Boundaries"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 018277cc9207423c8107fc31100b1986
+msgid "**Employee accrue**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: eb70599589a643f7a508a9fdbf82b538
+msgid ""
+"Defines the accrual rate per cycle: **Amount** *(e.g., `1`, `1.5`)*, "
+"**Unit** (**Days** or **Hours**), and **Frequency** (**Daily**, "
+"**Weekly**, **Twice a month**, **Monthly**, **Twice a year**, or "
+"**Yearly**)."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 508363c6e75d45d4a7c14edbf88ea3f9
+msgid "**Cap accrued time**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 885b3e0fe6ad4c1aa837b58f8ba72692
+msgid ""
+"Checkbox enabling an absolute ceiling on total accumulated leave under "
+"this rule, with the numeric cap and unit *(e.g., `100 Days`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 8eee9accc59f4d0c8ba92ee0470ffdee
+msgid "**Start Accruing**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 29ca71b73fd142e4b2178431ac97a86c
+msgid ""
+"Waiting period *(numeric value and unit, e.g., `1 Days`)* after the "
+"allocation start date before the milestone begins accruing."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 7003a189a374466d880c0fa6e804ef71
+msgid "**Carry over**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 5e8af93873264daba7a9a36987524141
+msgid ""
+"Determines year-end balance rollover: **None. Accrued time reset to 0** "
+"*(forfeits unused balance)*, **All accrued time carried over** *(rolls "
+"over full balance)*, or **Carry over with a maximum** *(rolls over up to "
+"a specified cap)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 636a56f408d24fccba59b81749219e9c
+msgid "**Milestone cap**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 90060a567f784079ad492a3194d7aa64
+msgid ""
+"Checkbox enabling an annual accumulation limit restricting total leave "
+"earned under this milestone tier."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: b5ce9505e5b745368d0b726641031350
+msgid "**Carry Over Validity**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: ef566b53fe2344198da90830d36e471f
+msgid ""
+"Checkbox enabling an expiration duration during which rolled-over leave "
+"remains valid before lapsing *(e.g., `90 Days`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md:38
+#: 83ae8da54cc94157b34d7683bb874c40
+msgid "3. Allocation Record Attributes"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md:40
+#: dc5576ab3a374ab7ae5f0ddb7f1dba7d
+msgid ""
+"The following settings configure allocation grants in **Management > "
+"Allocations**:"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 94499e554a5b47eca2c9de2baa893ba2
+msgid "Allocation Field"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: c9e07809511d4c4ca2d9d2f8280289c4
+msgid ""
+"Administrative title for the allocation grant *(e.g., `Annual Vacation - "
+"2026`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: f1634f63bf1b4d99a076ec212660401a
+msgid "**Mode**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 79b0e90c2c724af9a42ce784076e134c
+msgid ""
+"Target recipient scope: **By Employee** *(individual)*, **By Company** "
+"*(entire company)*, **By Department** *(departmental team)*, or **By "
+"Employee Tag** *(custom tag group)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: ef04c9d38e3140a594a5efb4eea86b7a
+msgid "**Employee**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: d52393cb3ec048418f4ae381396adbda
+msgid "Specific employee receiving the allocation *(when mode is By Employee)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 02f58957d8c149cdb84bbcdeb8cc9b41
+msgid "**Time Off Type**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: b9d6c669844e4db38261792bb77eb2c0
+msgid ""
+"Leave category being allocated *(e.g., `Paid Time Off`, `Compensatory "
+"Days`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: f9ce7c9918494e108157fe4ae060505b
+msgid "**Allocation Type**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 390a25181de847d189e5707a324009a0
+msgid ""
+"Entitlement mechanism: **Regular Allocation** *(fixed immediate grant)* "
+"or **Accrual Allocation** *(dynamic plan accumulation)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 887efb02b849484081d927a7e5415e47
+msgid "**Accrual Plan**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 1e5bbb149b5047ad848a5ff456825b6d
+msgid ""
+"Linked accrual plan defining milestone calculation *(required when "
+"allocation type is Accrual Allocation)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 9583e73ad1ca451582c0010e34532b3b
+msgid "**Validity Date From / To**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 78d9c61aaa964e7385f0f1a1bf67d162
+msgid "Date range defining the legal validity window for the allocation."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 361ac8ed9ea14d179d65a3c6f8cd2aaf
+msgid "**Allocated Quantity**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 6fd89af792354b0ab549a9539aba6cba
+msgid ""
+"Number of days or hours granted under the allocation *(e.g., `15.00 "
+"Days`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 15ec93b3cbda4a0794801b7519e78403
+msgid "**Status**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md
+#: 3e9254244eab4249aed6bee53dbd41dd
+msgid ""
+"Lifecycle state: **Draft** *(unsubmitted)*, **To Approve** *(pending "
+"review)*, **Approved** *(validated)*, or **Refused** *(rejected)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md:56
+#: 65533d0427054855a960a524bd8cf4cc
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md:58
+#: ec2a70d36ab44bf98e163257423600ed
+msgid ""
+"[Configure Accrual Plans and Milestones](../task-guides/08-configure-"
+"accrual-plans-and-milestones.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md:59
+#: 5a3261c3e678450f960c61c640d665f6
+msgid ""
+"[Grant and Validate Employee Allocations](../task-guides/05-grant-and-"
+"validate-employee-allocations.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md:60
+#: b066a9e530fb4f48a05af9b5b0195a09
+msgid ""
+"[Understanding Time Off Types and Accrual Architecture](../core-"
+"concepts/01-understanding-time-off-types-and-accrual-architecture.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md:61
+#: e27f9923b239494d803c28d5dfe9d3a0
+msgid ""
+"[Holidays, Mandatory Days, and Activity Specifications](03-holidays-"
+"mandatory-days-and-activity-specifications.md)"
+msgstr ""
+

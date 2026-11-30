@@ -1,0 +1,422 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:1
+#: 08168a52c6cb424f9271866ddf4b1dba
+msgid "Convert a Lead into an Opportunity"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:3
+#: a4da67cd4786459bad81a9853924b7e9
+msgid ""
+"Capture unqualified inquiries, evaluate prospect suitability, identify "
+"duplicate records, and convert qualified leads into pipeline "
+"opportunities."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:5
+#: 0d996e3685db4c45859a1739e6601720
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:6
+#: 663c69e554654da7939b316a989c4f20
+msgid "Active user account with **CRM / User** rights."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:7
+#: 46efc37d56cc490faf492990abcfa4d9
+msgid "Active sales team and defined pipeline stages in **CRM**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:11
+#: d107d63ec8134b60a36e62f438e6d3a5
+msgid "1. Inbound Lead Intake Workflow"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:13
+#: 92b6dad42c124900b0f04e53ec424df4
+msgid "1.1 Enable the Leads Intake Workflow"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:15
+#: 033c95a33ed8459fabee95d5891d987a
+msgid "Open the **CRM** app."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:16
+#: 50563af295f34eea8713133ee4277f16
+msgid "In the top navigation bar, click **Configuration > Settings**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:17
+#: de26a9af0085421fb6b39f6a159af4b9
+msgid "Under the **CRM** section, locate the **Leads** option."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:18
+#: f8092932e01a418baffb7b53d5edc16d
+msgid ""
+"Check the box labeled **Add a qualification step before the creation of "
+"an opportunity**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:20
+#: e5484ce0fcbf4db99ba5c1c4643d9922
+msgid "![CRM settings page highlighting the Leads checkbox](../media/019.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:20
+#: d39f21a946ed4e048c0a93e1647dd3a0
+msgid "CRM settings page highlighting the Leads checkbox"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:22
+#: 00dc252570f94c158545c36bf63e71ab
+msgid "Click **Save** in the top-left control panel."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:23
+#: 7e83e2863e3b4ccabdca61a21a05de06
+msgid "A dedicated **Leads** menu item now appears in the top navigation bar."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:27
+#: 111b42ebd88c4bebb93cbb11c0981996
+msgid "1.2 Create and Manage Inbound Leads"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:29
+#: 2746ab8f23dd473bb3095e11e2771a1e
+msgid "In the top navigation bar, click **Leads**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:30
+#: b0f292a4c9fb4c73996865c3bec4b0ab
+msgid "Click **+ New** at the top left of the list view."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:32
+#: 29a5930a3e5c4627a9557c9e76a2425e
+msgid "![CRM Leads list view](../media/020.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:32
+#: dfc45974472146819237559b39d2d09b
+msgid "CRM Leads list view"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:34
+#: e0d8e0a812ac45e9a5694cd061e13fcc
+msgid "Fill in the prospective inquiry information:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:36
+#: f911950c72be4823b6326184435a0bdb
+msgid "![CRM lead form view](../media/021.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:36
+#: bda0a24323b54ec9b062b3bba7370b3e
+msgid "CRM lead form view"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:38
+#: 9d1d854980e24f30b8070cd6bef16851
+msgid "**Lead**: Type a descriptive subject (e.g., `Custom Desks(100 pieces)`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:39
+#: a077f6bd73084f0db4a3c358f3e49037
+msgid ""
+"**Customer** and **Company Name**: Enter prospect identity details (e.g.,"
+" `Global Logistics Corp`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:40
+#: 2e0c2c6c192847efa48dc25fe3700d17
+msgid ""
+"**Address**: Enter street, city, state, postal code, and country (e.g., "
+"`500 Enterprise Blvd, Chicago, 60601, United States`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:41
+#: 414f7a049c68433193a51f35a09c4434
+msgid ""
+"**Email** and **Mobile**: Enter communication coordinates (e.g., "
+"`corporate@globallogistics.com`, `+1 312-555-0180`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:42
+#: 34d775b4ba0b4a27943f7a9616784cad
+msgid "**Language**: Select correspondence language (e.g., `Dutch / Nederlands`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:43
+#: c73a3bc433ca4838a82cd7f14361c21c
+msgid ""
+"**Salesperson** and **Sales Team**: Verify lead assignment (e.g., "
+"`Siddharth Sathyan` on `Sales`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:44
+#: 718838d2a64f4b6bb84e93009ff084d0
+msgid ""
+"In the **Extra Info** tab, verify email tracking metrics and marketing "
+"attribution sources (**Campaign**, **Medium**, **Source**, **Referred "
+"By**)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:46
+#: df33e4a703e14237aaa6cdb1203d9f64
+msgid "![CRM lead extra info tab](../media/022.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:46
+#: 5b45d7193bd14fcfb69d40c96e08cdf1
+msgid "CRM lead extra info tab"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:48
+#: 60831ab6dcfc4ae787d4999545a1d356
+msgid "The system automatically saves the record as fields are completed."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:50
+#: 9884aa514c624addbd2d0e5ead61049c
+msgid ""
+"**Note:** For field formats and allowed constraints, see [**Inbound Lead "
+"Form Fields**](../settings-and-fields/01-lead-and-opportunity-field-"
+"definitions.md#3-inbound-lead-form-fields)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:54
+#: 66575467438342eba92790b860024a71
+msgid "2. Deduplication and Opportunity Conversion"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:56
+#: 47eafda82ad741278c93274e1f832ded
+msgid "2.1 Check for Duplicates Using Similar Leads"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:58
+#: 3a7a409d210a4650a90aa53770212ed2
+msgid ""
+"While reviewing an inquiry or pipeline record, inspect the stat buttons "
+"in the upper-right header."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:59
+#: 25f93b9642c44f2187008b38d10bcfb5
+msgid ""
+"When CURQ detects shared emails, phone numbers, or company names with "
+"existing records, the **Similar Lead** smart button activates and "
+"displays the match count (e.g., **Similar Lead 1**)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:61
+#: e8e906d6bd884b989f314e51b487afdb
+msgid "![CRM lead similar lead smart button](../media/023.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:61
+#: 37ae8756c59e40cd8ac175cbc1800d77
+msgid "CRM lead similar lead smart button"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:63
+#: 31b7031bbf6b4b698fcf7b02ac3b5da4
+msgid ""
+"Click **Similar Lead** to view and compare matching inquiries side by "
+"side, preventing redundant outreach and confirming whether to merge."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:67
+#: 368a884acfe245afb01c421b371fd10f
+msgid "2.2 Convert a Qualified Lead into an Opportunity"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:69
+#: 296d64e6cd5e4d0b82738d61c38136a2
+msgid ""
+"Open the qualified lead and click **Convert to Opportunity** in the top "
+"action bar."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:71
+#: df66fe233a494c858082d4bbe5c89141
+msgid "![CRM lead convert to opportunity modal](../media/024.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:71
+#: b8206ce8ac4a489c83348ff94630462c
+msgid "CRM lead convert to opportunity modal"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:73
+#: 0ed96c4ee14441119b2751e4b82b1c6a
+msgid "In the conversion dialog, select the **Conversion Action**:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:74
+#: ce9ff9a2cc26471fbc2722831dcb51d2
+msgid ""
+"**Convert to opportunity**: Creates a new opportunity card in your "
+"pipeline."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:75
+#: 9c41d441a5e44be6b07384c027cda288
+msgid ""
+"**Merge with existing opportunities**: Combines this lead into an "
+"existing deal card if duplicate records were detected. You can review "
+"matched records in the **Opportunities** table or click **Add a line** to"
+" search and append further opportunities."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:77
+#: be151c9406a346ef947bd07579aa4e81
+msgid "![CRM lead merge opportunities modal](../media/025.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:77
+#: a373eb9bcf9c4f35bb1a979d405197f9
+msgid "CRM lead merge opportunities modal"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:79
+#: eee4e4acada54d01a651ca9852154edb
+msgid "Choose the **Customer** destination:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:80
+#: 9d2d827e48d240d49f154902037b6691
+msgid ""
+"**Create a new customer**: Automatically creates a new partner record "
+"with the lead's details."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:81
+#: 83bcf48fa5b3470ba023acab5dfef3a7
+msgid ""
+"**Link to an existing customer**: Select if the company is already "
+"registered in Contacts."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:82
+#: 9f52a4cc8dfb41bfb102f21c6c181d15
+msgid ""
+"**Do not link to a customer**: Creates the opportunity without creating a"
+" contact profile."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:83
+#: f8d0a08971414ac6a6f5c5084c06ae3d
+msgid ""
+"Verify or adjust the assigned **Salesperson** (e.g., `Siddharth Sathyan`)"
+" and **Sales Team**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:84
+#: c1bc9147b11347c1b778e0a4b648584d
+msgid "Click **Create Opportunity**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:86
+#: 1dfb0412c94f4992b1f5e2628b75ac29
+msgid ""
+"**Note:** For behavioral rules and parameter outcomes of the conversion "
+"dialog, see [**Lead Conversion Dialog Parameters**](../settings-and-"
+"fields/01-lead-and-opportunity-field-definitions.md#4-lead-conversion-"
+"dialog-parameters)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:90
+#: 0130e58ff30d4d30b80700ede47cc716
+msgid "3. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:92
+#: 8055a245cd7043c2b27c2c09a9fd710b
+msgid ""
+"**Marking an Unqualified Lead as Lost**: If an inbound lead is spam, "
+"irrelevant, or not a commercial fit, click **Lost** in the top action "
+"bar. In the **Mark Lost** modal, select a **Lost Reason** from the "
+"dropdown, optionally add an explanation in **Closing Note**, and click "
+"**Mark as Lost** to close the inquiry."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:94
+#: 288b0a4acace44bebc18783dbf4f7079
+msgid "![CRM lead mark lost modal](../media/026.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:94
+#: f235b6607c234a3799f9e50a9a82f172
+msgid "CRM lead mark lost modal"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:96
+#: 1131cc72d994422cbaae6e5033151e7c
+msgid ""
+"**Accidentally Converted Lead**: Once converted, the lead transforms into"
+" an opportunity. If conversion occurred prematurely, navigate to **CRM > "
+"Sales > My Pipeline**, open the deal card, and keep it in the **New** "
+"stage until qualified."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:97
+#: 60b6269cfe66419bac64f6a140975673
+msgid ""
+"**Merged Leads Data Retrieval**: When leads are merged, all secondary "
+"email addresses and notes are preserved in the destination record's "
+"Chatter history."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:101
+#: 7b966222620648bcbd2d1967814ec260
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:102
+#: 6a05b6fbcefc4d4f9bdd270e78627926
+msgid ""
+"[Understanding Leads vs. Opportunities in CURQ](../core-concepts/01"
+"-understanding-leads-vs-opportunities.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:103
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:105
+#: 62dce793e93d4363a9b03f4aa6a17f34 ea49e8eff5954e6c9ce297d201d57784
+msgid ""
+"[Lead and Opportunity Form Field Definitions](../settings-and-fields/01"
+"-lead-and-opportunity-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/02-convert-leads-to-opportunities.md:104
+#: 6e1115e174d245ffab1f8515ea448ef5
+msgid ""
+"[Create and Manage Pipeline Opportunities](./01-create-and-manage-"
+"opportunities.md)"
+msgstr ""
+

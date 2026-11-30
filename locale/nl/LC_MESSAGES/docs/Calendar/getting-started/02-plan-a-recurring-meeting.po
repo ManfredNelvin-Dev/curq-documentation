@@ -1,0 +1,284 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:1
+#: 72624b04917b4871b8f123c51860ae63
+msgid "Plan a Recurring Meeting"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:3
+#: c48be8ca04a442428e3daf514b6a4571
+msgid ""
+"This tutorial guides you through setting up repeating events in CURQ 18 "
+"Calendar, configuring daily, weekly, or monthly repetition cycles, and "
+"establishing recurrence termination rules."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:6
+#: 9b024da4f696415e91a50ee5c30e37da
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:7
+#: af41be2a99134cf88729684784b48fb9
+msgid "You have permission to create calendar events."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:8
+#: 349ba7813f02405196807ad8fa5df147
+msgid ""
+"You have determined the recurring schedule and participant list for the "
+"series."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:12
+#: 754f6b29ca844b338fc51b9709364d26
+msgid "1. Configure and Verify Recurring Meetings"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:14
+#: 22b6b8c9ad804e4a8d8cf8ca22c15ae3
+msgid "1.1 Create or Open a Meeting"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:16
+#: d8aa5b662f004b2e8a8f4e6ca616eefa
+msgid "Navigate to **Calendar**."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:17
+#: f9cc833e986a4893b780886f845d8807
+msgid ""
+"Click an open time slot to create a new meeting, or click an existing "
+"event that you wish to convert into a repeating series."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:18
+#: 1e7fcafdd26d4057b2a88e71388aa71b
+msgid ""
+"Open the full event form by clicking **Edit** (or clicking **More "
+"Options** in the quick-create modal)."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:19
+#: 25664d25afac43a4b9c8e3051a9b8a56
+msgid ""
+"Enter the **Meeting Subject** (e.g., `Project Kickoff with Client`), "
+"start date, time, and expected duration."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:21
+#: 0a850dd2934f4bdb9524d0f9a0c9a7cc
+msgid "![Event form view before enabling recurrence](../media/006.png)"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:21
+#: 0d56160e1995486eab691a6e65cb1dc3
+msgid "Event form view before enabling recurrence"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:25
+#: 0f25e4d6ab2342dda1ad43753b63c939
+msgid "1.2 Enable Recurrence"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:27
+#: 9c82db41c1aa4368a3e8cb624476fb54
+msgid ""
+"On the left side of the meeting form, locate the **Recurrent** checkbox "
+"directly beneath **Duration**."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:28
+#: 516d7844450744f5a4ec7a5532394003
+msgid ""
+"Check the **Recurrent** box to convert the meeting into a repeating "
+"series."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:30
+#: 4696c8c9c25540bd9087497ddd70526d
+msgid "![Recurrent checkbox highlighted on meeting form](../media/007.png)"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:30
+#: 98075447de8340ce89eb3a52fd305dbe
+msgid "Recurrent checkbox highlighted on meeting form"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:34
+#: 3c65979e56bd4a42ae9544904f9bbfa2
+msgid "1.3 Configure Recurrence Rules"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:36
+#: 05b71a63ce884c1d83c030e79d6d3203
+msgid ""
+"Once **Recurrent** is enabled, CURQ expands the dedicated recurrence "
+"parameters:"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:38
+#: f120e6c15dc8400ca25ae1c9643bd742
+msgid "![Expanded recurrence configuration parameters](../media/008.png)"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:38
+#: 7add1ad17250466fb08904a09d8ee2ed
+msgid "Expanded recurrence configuration parameters"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:40
+#: 7467e1393d0e428aaf8dbc8d69c81a66
+msgid ""
+"**Timezone**: Confirm the base timezone (e.g., `Europe/Amsterdam`) used "
+"to evaluate meeting times across distributed participants."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:41
+#: 9970c1970c4b44298543b134cb75e28c
+msgid "**Repeat**: Select the repetition cycle frequency from the dropdown:"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:42
+#: 6072659d8ea04e67bfb07866e7960840
+msgid "**Daily**: Repeats every *X* days."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:43
+#: e17bae5b80e14f739e126d3444cbaaae
+msgid ""
+"**Weekly**: Repeats every *X* weeks on designated weekdays. Under "
+"**Repeat on**, select the specific days (e.g., select **S** for Sunday, "
+"or multiple weekdays for recurring standups)."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:44
+#: a3bd8649376044e08567fd3198e15ed5
+msgid "**Monthly**: Repeats on a specific calendar day of each month."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:45
+#: 85890e2913944b04bcf41707a2987be4
+msgid "**Yearly**: Repeats once annually on the scheduled date."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:46
+#: 71704330c8b94ac9bbd5c2ec840885b9
+msgid "**Until**: Specify the termination rule for the recurring series:"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:47
+#: 182f1e5c14f148c6a1d47dd88949ba28
+msgid ""
+"**Number of repetitions**: Automatically ends after a specified count of "
+"meetings (e.g., `1` or `10`)."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:48
+#: 8854e5b3e02b405e81552598f82ae0ba
+msgid "**End Date**: Stops recurrence after a fixed calendar deadline."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:49
+#: e273348588634b1199126b47498e3182
+msgid "**Forever**: Continues indefinitely until manually adjusted or removed."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:53
+#: 4beb684e7645470c86cb2de40c6339dc
+msgid "1.4 Save and Verify Series Occurrences"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:55
+#: 65d4fb3f97d048c1b2fa39cccb063870
+msgid ""
+"In CURQ 18, your settings save automatically as you make changes. Click "
+"the **Meetings** breadcrumb to return to the calendar grid."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:56
+#: 47afa2382b9343f98f01357449cdfd32
+msgid "In the top-left view switcher, change the view from **Week** to **Month**."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:57
+#: 435196312bf34c86af16ec076e6ca66a
+msgid ""
+"Verify that the scheduled meeting (e.g., `13:30 Project Kickoff with "
+"Client`) appears across all designated days (e.g., every Sunday) "
+"throughout the month."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:59
+#: 393b0b9d6d234ae1a100ab8714f89f39
+msgid ""
+"![Calendar Month view displaying recurring Sunday meeting "
+"series](../media/009.png)"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:59
+#: 41a29aa605a6490aab1babbda5373ac7
+msgid "Calendar Month view displaying recurring Sunday meeting series"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:61
+#: d4f0f827c57f46efb12f1d2a3595fbaa
+msgid ""
+"Click on any future occurrence in the series to confirm that all attendee"
+" lists, reminders, and video-call links are inherited."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:65
+#: 5c00db4fe98d498fbe498014e19e4c54
+msgid ""
+"For complete definitions of **Repeat**, **Repeat Every**, **Timezone**, "
+"and **Until**, see [**Recurrence Configuration Fields**](../settings-and-"
+"fields/01-meeting-form-field-definitions.md#2-recurrence-configuration-"
+"fields)."
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:69
+#: cd7ed19635d246c4859244a4ae6669e5
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:71
+#: 26c652bafb694b608c14ebda87031134
+msgid "[Create Your First Meeting](./01-create-your-first-meeting.md)"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:72
+#: 8d4bac9933a1478b9978beb01c724bda
+msgid ""
+"[Manage Meetings and Attendees](../task-guides/02-manage-meetings-and-"
+"attendees.md)"
+msgstr ""
+
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:73
+#: ../../docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:74
+#: 07d251df1ea24c6d8e440ffd48b034f6 5ea879c1ecd04cf3ab002726972c0e10
+msgid ""
+"[Meeting Form Field Definitions](../settings-and-fields/01-meeting-form-"
+"field-definitions.md)"
+msgstr ""
+

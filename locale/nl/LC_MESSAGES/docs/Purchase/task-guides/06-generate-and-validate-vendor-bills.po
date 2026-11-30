@@ -1,0 +1,331 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:1
+#: 1949993df76342af99a197ea98f1e3be
+msgid "Generate and Validate Vendor Bills"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:3
+#: 7466f4291b144a978c1ddb1dc53bca97
+msgid ""
+"This guide covers how to generate vendor bills directly from confirmed "
+"purchase orders, complete and post bills to the general ledger, and "
+"register supplier payments in CURQ 18."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:5
+#: 049cceaa7e87483f9c4ea73d52e17876
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:6
+#: 18e20044472f4980a76600082c07b416
+msgid "Active user account with **Purchase / User** rights."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:7
+#: 7c9910e5404f487e91cbfc6b833b5267
+msgid "Configured Chart of Accounts and partner records in **Contacts**."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:11
+#: 9baeca0bafa84a619f395d169f39fdf2
+msgid "1. Vendor Bill Processing Lifecycle"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:13
+#: d3a0ccbdbdea4a6684d007060180faf2
+msgid "1.1 Create a Vendor Bill from the Purchase Order"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:15
+#: be7f4fa5475442939adb24a82b94447d
+msgid ""
+"Navigate to **Purchase → Orders → Purchase Orders** and open the "
+"confirmed order."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:16
+#: e11e98d10bf4410a9217e7e3745dc78b
+msgid "Click the **Create Bill** button in the top action bar."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:18
+#: 969094a7bdd5477b87e9edab17b0ba88
+msgid ""
+"![Confirmed Purchase Order highlighting Create Bill "
+"button](../media/037.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:18
+#: 0198611aea8641728f08fc1f6e428dcc
+msgid "Confirmed Purchase Order highlighting Create Bill button"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:20
+#: bd3cec6b7df641139d15bb9ff92cf19d
+msgid ""
+"CURQ automatically drafts a new vendor bill pre-filled with the order's "
+"vendor, line items, verified received quantities, negotiated unit prices,"
+" and applicable taxes."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:24
+#: 1db62cac498c48659264c8e4ac8602a6
+msgid "1.2 Complete and Confirm the Bill"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:26
+#: ada0afed4fd6462d8deebf07ef37d383
+msgid "On the draft vendor bill form:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:27
+#: 06c722e943ec4ae8b8da7dac76bbbc6d
+msgid ""
+"**Bill Reference**: Enter the supplier's formal invoice or tax receipt "
+"number."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:28
+#: a13790f7c01b46819aab91d5b5c505c6
+msgid "**Bill Date**: Set the issue date stated on the vendor's invoice."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:29
+#: c16a762208414b4481b3639ee80f94c3
+msgid "**Payment Terms**: Verify the agreed payment schedule (e.g., *30 Days*)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:30
+#: ac6054ae5d7b449a865675c7a3338856
+msgid ""
+"Click the **Confirm** button in the top action bar to post the journal "
+"entry to the general ledger."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:32
+#: 427219b4e26142768ba74ce73ad9f822
+msgid "![Draft Vendor Bill form highlighting Confirm button](../media/038.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:32
+#: 4d3bbbef3d3f4373a4bf966aa011fc36
+msgid "Draft Vendor Bill form highlighting Confirm button"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:34
+#: fdb6f70eef9649cf9e725afaccea1a68
+msgid ""
+"The bill status updates to **Posted**, assigning an official bill number "
+"(e.g., `BILL/2026/10/0004`)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:36
+#: 347732f58a0a4b21bc78d2772d2b0996
+msgid ""
+"![Vendor Bill in Posted status ready for payment "
+"registration](../media/039.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:36
+#: 51b05ce8fdd14144a9684339e610ebbd
+msgid "Vendor Bill in Posted status ready for payment registration"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:38
+#: f2603e5effbf45b58a6f095afdf84bea
+msgid "Returning to the originating purchase order:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:39
+#: 586da666b8eb4db3951ee737ee3025b9
+msgid "The **Vendor Bills** smart button displays the count of linked bills."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:40
+#: 7caa6124f1a74fca9b571590359c10fb
+msgid ""
+"Under the **Products** tab, the **Billed** column updates to reflect the "
+"invoiced quantity."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:42
+#: d67699e34e4b462281d293f03a52350f
+msgid ""
+"![Purchase Order line showing updated billed quantity and Vendor Bills "
+"smart button](../media/040.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:42
+#: 47099e0c2b764961891ce6aab512bd67
+msgid ""
+"Purchase Order line showing updated billed quantity and Vendor Bills "
+"smart button"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:46
+#: 26b597a331fc4d6c8fa2b426f86b14a4
+msgid "1.3 Register Supplier Payment"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:48
+#: d13d8cc6ffa044bab63d8a3e985be817
+msgid "On the posted vendor bill, click the **Pay** button in the top action bar."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:50
+#: 4e778e4a17cf4a6988d508d8adec3be6
+msgid "![Posted Vendor Bill highlighting Pay button](../media/041.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:50
+#: bb8ee9848fe34a7e8313e41ac2c26725
+msgid "Posted Vendor Bill highlighting Pay button"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:52
+#: 9069ef79679942ce9601408042a4e6e2
+msgid "In the **Pay** modal dialog:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:53
+#: 2c90d5ae67884b8983001a05718a3b63
+msgid "**Journal**: Select the disbursement account (e.g., *Bank*)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:54
+#: 078e6e8476b14b9d9d67429eb787d644
+msgid "**Payment Method**: Choose the settlement method (e.g., *Manual Payment*)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:55
+#: f160ede73a41458199972f6818219dfd
+msgid "**Amount**: Confirm the payment amount (e.g., `€ 460.00`)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:56
+#: 9f792a7749284aa79ea27d6558c6a4a9
+msgid "**Payment Date**: Specify the transaction execution date."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:57
+#: 0f95f1aeb3454df48d95ad76dd506d41
+msgid ""
+"**Memo**: CURQ automatically populates the bill reference (e.g., "
+"`BILL/2026/10/0004`)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:58
+#: f8cefbc9e36c4307a84df7060b3fd612
+msgid "Click **Create Payment**."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:60
+#: 0e1b027425fd44bd814a55171d277264
+msgid "![Pay modal dialog highlighting Create Payment button](../media/042.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:60
+#: 1fe1f88b7ca34e788765f577d6c99e90
+msgid "Pay modal dialog highlighting Create Payment button"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:62
+#: 8a83aebce1844096bdb58d1c65472a15
+msgid "CURQ processes the payment:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:63
+#: 0b5f5b47766e470dbe6f67e87ba84947
+msgid "The bill displays an **IN PAYMENT** ribbon across the upper-right corner."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:64
+#: 5efc65282223448cab39442fdd684f0f
+msgid ""
+"A **Payments** smart button appears in the stat area to trace the linked "
+"disbursement record."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:65
+#: 63953016dfaf43f0888a489c755b01a4
+msgid ""
+"An automated status entry is logged in the chatter (*Not Paid → In "
+"Payment*)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:67
+#: e614cb7ba05640c7a214759289c41c65
+msgid ""
+"![Vendor Bill with In Payment ribbon and Payments smart "
+"button](../media/043.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:67
+#: 043240b59dd7436e887f22f11e8e5f15
+msgid "Vendor Bill with In Payment ribbon and Payments smart button"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:71
+#: 54b90d7ab48e4e919f8e2b4992cf6ee5
+msgid ""
+"For complete vendor bill form field definitions (**Bill Reference**, "
+"**Bill Date**, **Accounting Date**, **Payment Terms**, **Journal**), see "
+"[**Vendor Bill Form Fields**](../settings-and-fields/02-warehouse-"
+"receipt-and-vendor-bill-field-definitions.md#4-vendor-bill-form-fields)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:75
+#: f0608465311c4b96869e65601da5a582
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:77
+#: 5b54e2846585481e8e055959a4001d14
+msgid ""
+"[Reconcile Vendor Bills with Bill Matching](./07-reconcile-vendor-bills-"
+"with-bill-matching.md)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:78
+#: 972dafa397d14f5da074f1ed5e202613
+msgid ""
+"[Receive Products and Manage Backorders](./05-receive-products-and-"
+"manage-backorders.md)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:79
+#: 6018755bcd8e4d80a2853d918fabd056
+msgid ""
+"[Understanding Bill Control and 3-Way Matching](../core-concepts/02"
+"-understanding-bill-control-and-3-way-matching.md)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:80
+#: 3f6cc70b72d84925bdbdd7f7d27965ef
+msgid ""
+"[Warehouse Receipt and Vendor Bill Field Definitions](../settings-and-"
+"fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md)"
+msgstr ""
+

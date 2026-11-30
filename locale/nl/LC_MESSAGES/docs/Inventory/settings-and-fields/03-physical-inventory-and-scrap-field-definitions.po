@@ -1,0 +1,579 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:1
+#: 4d99d5bda14747beba741943783e3a96
+msgid "Physical Inventory and Scrap Field Definitions"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:3
+#: a7f5bea4d82a4e4a98da8fa4abb609de
+msgid ""
+"This document provides a comprehensive data dictionary for physical "
+"inventory adjustments, cycle count registers, scrap orders, and stock "
+"write-offs in CURQ Inventory."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:7
+#: 40681e69cf1d4eb680d18859a3abd8a3
+msgid "1. Physical Inventory Adjustments Register Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:9
+#: acdace8fe5dd49988038a352b7e75919
+msgid ""
+"The Physical Inventory Adjustments register itemizes theoretical stock "
+"balances, counted quantities, and reconciliation actions:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 50daa3110320440d8a9c58707a993f97 73355f4cf2624d78a82bbb489ff30471
+#: 81aa7aebd20643c69bddeb7a930d8225 a15a5e68aab74905a1ad01fea78ad1d6
+#: c8acf26dbe2843ac99652efa6d2142d7 ecd1a9b5f58a4e59a4f1dc3b46cf2bd7
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 44c5f585a643436eb2decef5d6a42ec6 751c85cc47c6451eac488b63aaa178fe
+#: 973a9c575e5c4230a167875ca01d3ba8 a0b575f9f1d74ca4994102d7ed3e8614
+#: c02d11bcd0974546a9e076879f6b9c13 cdce8b97e2a44c9684ce85962961ff97
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 112bbeba90c744d6a42a7fde61b134c1 57ff724657ac4cfdb089ee1ea42f3762
+#: 5ad11c3a39ae4381b2cad25fb45eb6ea c73ed4c7a5404f9b9c5d4ae7bfcb431e
+#: d23ac19dfce440c194598c2e3a09a24a fa822e9b29c64dea8d44a952a5c35f03
+msgid "**Product**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: e8fdcbc57f254a69982f17228d9c9016
+msgid ""
+"Catalog item name and specification being audited during the physical "
+"inventory count."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 011d9d89d39945b6bacf2064aad31f6c 8c191277f28c4256ae34705368274d8c
+msgid "**Lot/Serial Number**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 8874633df6564b05986c6d7840cd7c03
+msgid ""
+"Specific tracking identifier for items managed by lot batches or unique "
+"serial numbers."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 7dc1bac5aa9e4279863992b7b59d5432
+msgid "**On Hand Quantity**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 8d6a0608a5b945df86d52fff3740ad0b
+msgid ""
+"Theoretical stock balance calculated by CURQ from cumulative historical "
+"transfers."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: acc8e5291788498cbb91bebf9701a913
+msgid "**Unit of Measure (UoM)**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: a1cbc0b60fab4adebd8ed4ba1468813d
+msgid "Measurement unit applied to the product quantity *(e.g., `Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 2726f676d9e44680bb922f0645404d79
+msgid "**Counted Quantity**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 58ac3f704bbe46a59afdcedc8c5d13df
+msgid ""
+"Editable field capturing the actual physical quantity counted on shelves "
+"by the audit team."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: ad4851892e1b496dacc80ea9541ce132
+msgid "**Difference**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: c3b45d22d2cd4380b79006bdc9402292
+msgid ""
+"Calculated variance reflecting surplus *(positive value)* or shrinkage "
+"*(negative value)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 883e85d817984d99948d587d18e3f217
+msgid "**Scheduled Date**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 45dac31db64246fa85c7662133f66d75
+msgid "Planned target date for completing the physical inventory audit task."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 09551f9afde943a1bfd8e134123419c0
+msgid "**User**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 7e65284443db4840baed4117cda0b32f
+msgid ""
+"Assigned warehouse specialist or inventory auditor responsible for the "
+"cycle count."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:24
+#: 56b7336d07a7471dbbcc41434977d05c
+msgid "2. Scrap Orders Register Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:26
+#: 35cf5243a2ad4d138370c4fad771eccf
+msgid ""
+"The Scrap Orders register itemizes all historical and active stock write-"
+"offs:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:28
+#: 94989f0b581540519456d2b5c369975c
+msgid "2.1 Register Columns"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 09f1b7c8feb74fe7b2faab20063a9f0f da89867ce1dc4ad59b976cc901b58a68
+#: ddf0955e5b2d4c1caeed1090dadc438d
+msgid "**Reference**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 2e298b32d4f84da8b945dab3d4ac5dc1
+msgid ""
+"Unique alphanumeric identifier assigned to the scrap order upon creation "
+"*(e.g., `REF0001`, `SP/00001`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 80b77000c9fd4e50893f6585a946e855 9aeb70aa902d45e5bb86d944d727146d
+#: deb6522f16e443659de6e6ed8fdab73b e0d4e8759765494493720171fc2d02ba
+msgid "**Date**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: dc2ac83e8b8545eab6930a2ff4c0f2f5
+msgid ""
+"Timestamp recording the date and time when the scrap transaction was "
+"initiated or executed."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 16a125bca7e0472794f131ae24bdbd10
+msgid "Relational link displaying the catalog item written off to scrap."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 2526a672d0934046891d1fed30b228fd 3d7d804e785348e1b0f645da8145666d
+#: 6830be9e75dd4b8d8d49394e1a458c90 76b949c8b44b4d12ad08b057a3bcabca
+#: e45e59f2d4fa4794aa6111becea8568d
+msgid "**Quantity**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 8066760ef3974d5292177943b887ae85
+msgid "Numeric count of units discarded from inventory."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: a00abf523f4e4adcb8f26c1615b6dee5
+msgid "**Unit of Measure**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 6ba029fe6cec466caf43aa21ccae1db4
+msgid ""
+"Standard measurement unit applied to the scrapped product quantity "
+"*(e.g., `Units`, `kg`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 5122f450b35b4f4dbb09f3c34f3c92b1 88209245c1124fb29b14488c3fce2628
+msgid "**Status**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 1366592ba53041bda0bc00370d576b8e
+msgid "Operational lifecycle stage badge (*Draft*, *Done*)."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:41
+#: fd99242394bd4ef6a7e83734dd8b3e88
+msgid "3. Scrap Order Form Fields and Action Controls Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:43
+#: 016ad8c5e04a45dd913d29a0b26df961
+msgid ""
+"The Scrap Order form captures product specifications, disposal "
+"quantities, replenishment triggers, and scrap justifications:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:45
+#: 86087f8c02574246b77a8146d87612c8
+msgid "3.1 Scrap Order Fields"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 052aa971d10145ccb2923b529aecd385
+msgid ""
+"Mandatory relational field selecting the inventory catalog item to be "
+"scrapped *(e.g., `Fair Phone 5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: a5b514deda6944b495346241bf2f7016
+msgid ""
+"Mandatory numeric field specifying the exact number of units to be "
+"deducted from stock *(e.g., `2.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 055993bea44b40b0bf4c3fca25b50d22 809c2e39991d43b99a9b8e38b7e1733d
+msgid "**Replenish Quantities**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: c57303e33bfa47d4a3ea366f42712d05
+msgid ""
+"Optional toggle instructing CURQ replenishment rules to automatically "
+"reorder replacement stock for the scrapped units."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: aaebf595869841fe8846b6eff297d086 f9e6d327db2240888fe579faf775de01
+msgid "**Scrap Reason**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 12b75fa8353441dc9cd73658526ecc18
+msgid ""
+"Optional descriptive field or dropdown recording the root cause of the "
+"write-off *(such as transit damage, defect, or expiration)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: d7916c23d3d44b809bab7519cb069d51 f544607981714bd1a4800351ffc5501a
+msgid "**Source Document**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: a7864114fdb4442d8d8b9ba9bbf633c4
+msgid ""
+"Optional reference field linking the write-off to an originating transfer"
+" *(e.g., `WH/IN/00070`)* or quality ticket."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:55
+#: 775b584e275d4165969e958b1cf51aad
+msgid "3.2 Scrap Order Action Buttons"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: c473ea4ab313410985844e901b0c45b8 ea281b6be90f426fa2ad88a772e099a0
+msgid "Button"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 496cc85daf4341dc9c9ac9aff4006427 e8e08185ae484bc18c41b62d9a03f7a9
+msgid "Behavior"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 4b7096af8bb1469cbd7b96997cdc4e90
+msgid "**Validate**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 6b5c923ad1314fc9a73773128194bee5
+msgid ""
+"Commits the scrap write-off, deducts stock from storage, posts valuation "
+"entries, and advances status to **Done**."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:63
+#: 13c29f273ec8492c9e83f1a04fb8044c
+msgid "4. Validated Scrap Order and Smart Controls Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:65
+#: a815795bcd564fc1b8619a5d71814ed1
+msgid ""
+"Following validation, CURQ freezes operational parameters, logs immutable"
+" timestamps, and exposes relational move buttons:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:67
+#: 9ae821e22d624410b5775a602e01389d
+msgid "4.1 Validated Scrap Fields"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 16e9052b36a34fef92fc64754f93182d
+msgid "**Order Reference**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: beb6d0bdbf4c4cf5b13a57426080b1de
+msgid ""
+"System-generated tracking code displayed as the form header upon "
+"validation *(e.g., `SP/00001`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: b1e708671d3443e29568d52eee15dc09
+msgid "Locked catalog item that was scrapped *(e.g., `Fair Phone 5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: dcb9a1f632934ffbb0a9113b35d86ac0
+msgid ""
+"Locked unit count and unit of measure deducted from stock *(e.g., `2.00 "
+"Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: eb983e04bcb7452a86e3a2596946aff0
+msgid ""
+"Checkbox indicating whether automated replenishment was triggered for the"
+" scrapped units."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: c930bdf30a4840d4af9b91bd8f4febe0
+msgid ""
+"Tag recording the verified cause of the write-off *(e.g., `Transit "
+"Damage`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 90a872c79e8a499fba3530e9a826e257
+msgid ""
+"Optional originating transfer or reference document linked to the scrap "
+"order."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 9ac8ab18ec084672a1d78e8ea5ecacb2
+msgid ""
+"Immutable timestamp recording when the scrap order was validated *(e.g., "
+"`11/06/2026 15:15:55`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:79
+#: 907aea1d3d044b6fa067ad577c276219
+msgid "4.2 Validated Smart Buttons"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 48f2426ef40e4a37acfbb96dcf8acf37
+msgid "**Product Moves**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: de66cc53c16a41a9a59a9f1be982ed7c
+msgid ""
+"Opens the balanced double-entry stock moves generated by the scrap write-"
+"off."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:87
+#: 14bbae5620d147069d46936900dee63f
+msgid "5. Scrap Moves History Register Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:89
+#: 09f67d3f909f47ebbe0ae352a3fbd94b
+msgid ""
+"Clicking the Product Moves smart button opens the Moves History register "
+"itemizing source and destination coordinates:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 4aca6bdd66d64d5b8ca20a76ae3f7071
+msgid "Timestamp of physical movement execution *(e.g., `11/06/2026 15:15:55`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 044b903f3faa413d87b08cfd583860aa
+msgid "Transactional reference code linking to scrap record `SP/00001`."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 0ddeb150f221495da8fe3709df418342
+msgid "Specific catalog item transferred *(e.g., `Fair Phone 5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 5e9a61604f0640b8b80d51e0c18a0a9b
+msgid ""
+"Tracking identifier if the scrapped item is managed by lots or serial "
+"numbers."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 14f66422960f48208986f2b27f25dd09
+msgid "**From**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 8bb221b3b4bc4847a7eec0157cdaf89c
+msgid ""
+"Source warehouse location decremented during write-off *(e.g., "
+"`WH/Stock`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: a72955fd1f9742968662345a4f990d13
+msgid "**To**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 9f8e76cfb6914489b2a95027248caac2
+msgid ""
+"Virtual destination location credited during write-off *(e.g., `Virtual "
+"Locations/Scrap`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: b0cd21d1ca634aedb752ba6b5049d854
+msgid ""
+"Stock quantity deducted, styled in red text *(e.g., `2.00 Units`)* to "
+"indicate inventory reduction."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: e2131a3745e647e49bc233a14cc427aa
+msgid "Finalized execution badge (*Done*)."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:104
+#: 99bd8ee880324bed8dae7ae99cb7a1af
+msgid "6. Stock Move Record Form Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:106
+#: 9289bd11f60b4a21bcf5129b4afff2de
+msgid ""
+"Drilling down into an individual move row displays detailed operational "
+"accountability:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 793dafbb05a547508a1da8fe8592bc29
+msgid "Execution timestamp matching the scrap order completion date."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: f6866c95a32f40a880761a84ee6a1525
+msgid "Unique identifier for this individual stock transfer *(e.g., `SP/00001`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 264c0116fd94403ebb4f50bf445e897e
+msgid "**Source**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 5a52165e94be477ebaa157fbd3a3e052
+msgid "Originating business document triggering the physical movement."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 53454306da3947aa93bd67ebd12e77d8
+msgid "Catalog description of the material transferred."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 8700a6742dea4698b9ed9ffec30d2ddd
+msgid "Exact unit count moved between locations *(e.g., `2.00 Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 1ff2d40547b346c899bb8a546257e713
+msgid "**Done By**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md
+#: 53c6a2f971b14708910ed9fc2315b39e
+msgid "User identity logging the warehouse operator who validated the move."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:119
+#: 789504042367423a8241a26499929efa
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:121
+#: 3a1d423875cb4a7fbf39c949c186c228
+msgid ""
+"[Conduct Physical Inventory Counts and Adjustments](../task-guides/07"
+"-conduct-physical-inventory-counts-and-adjustments.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:122
+#: 051f7757667146ed9b9d3666a5e57cb2
+msgid ""
+"[Process Scrap Orders and Inventory Write-Offs](../task-guides/08"
+"-process-scrap-orders-and-inventory-write-offs.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:123
+#: f260c9dd208c477390970d7ea14d29cc
+msgid ""
+"[Warehouse Operations and Transfer Field Definitions](./01-warehouse-"
+"operations-and-transfer-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:124
+#: 1bfd9d94887b42979744127ee0a0c8c3
+msgid ""
+"[Stock and Location Reporting Field Definitions](./05-stock-and-location-"
+"reporting-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:125
+#: f34bfecf479a4daa95e3cbd0232e6e15
+msgid ""
+"[Understanding Double-Entry Inventory and Stock Flows](../core-"
+"concepts/01-understanding-double-entry-inventory-and-stock-flows.md)"
+msgstr ""
+

@@ -1,0 +1,467 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:1
+#: 97c1debb789d49339ba63943ef2f9335
+msgid "Analyze Expense Reports and Spending"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:3
+#: 1d3c7fcf0acd4f9a99854af9ffb25cf7
+msgid ""
+"The Expenses Analysis report helps organizations monitor employee "
+"spending, maintain budget discipline, and identify organizational cost "
+"trends. It delivers deep analytical insights into aggregate expenditures,"
+" category distributions, monthly variances, and top employee spenders."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:5
+#: 3d97cfb8e1fe42699ec3adb656a54de7
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:6
+#: e6a1d561b4594a8d92c62b798f3ef893
+msgid "User access rights: **Expenses / Administrator (Manager)**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:7
+#: 8cc515515729407e8f650e44f8701f25
+msgid ""
+"Historical expense records in **Approved**, **Posted**, or **Done** "
+"status."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:11
+#: abd8f77472c942a6b5b50d17590298c2
+msgid "1. Access and Navigate Expense Analytics"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:13
+#: ad7cd47ab9124d00b3b9ad1bbeb108ca
+msgid "1.1 Access the Expenses Analysis Workspace"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:15
+#: dc0d9129572f497e8028a05cd48671a7
+msgid "To access the aggregate analytical dashboard:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:17
+#: 63e620bf15e14a178edfc031a26cbddb
+msgid "Open the **Expenses** application."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:18
+#: 9282aa8a23524987a78202a6adda9c70
+msgid "In the top navigation bar, navigate to **Reporting → Expenses Analysis**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:20
+#: 8a00f2d30f754f5482da44a48f35a917
+msgid ""
+"![CURQ Expenses top navigation bar highlighting the Reporting menu and "
+"Expenses Analysis dropdown option](../media/031.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:20
+#: 5845478d102942ce8794235698e61612
+msgid ""
+"CURQ Expenses top navigation bar highlighting the Reporting menu and "
+"Expenses Analysis dropdown option"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:22
+#: 2c2712befd0b48b6b25cce2c7b1113f6
+msgid ""
+"The **Expenses Analysis** view opens. By default, CURQ displays corporate"
+" expenditure data for the current fiscal period in an interactive stacked"
+" bar chart grouped by month:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:24
+#: c3dd3814c6624d9f873dc555a5c91100
+msgid ""
+"![CURQ Expenses Analysis graphical view displaying a stacked bar chart of"
+" expenses by month and employee](../media/032.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:24
+#: 994d3cfdf15d43dba48c01084eedd2c3
+msgid ""
+"CURQ Expenses Analysis graphical view displaying a stacked bar chart of "
+"expenses by month and employee"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:28
+#: 25d067c63a78441f9af4f4964c45e69f
+msgid "1.2 Switch and Configure Visual Chart Types"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:30
+#: e1e8ba2d39414b14a42f0834c05db2d7
+msgid "**Chart Toolbar and Display Controls**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:31
+#: 2fedc5cc52e7458f84ab9fec5af0be42
+msgid ""
+"**Measures**: Click the **Measures** dropdown to choose the calculated "
+"analytical dimension *(defaulting to `Total In Currency`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:32
+#: 2f9ce323c61f465789c4978c1c956e28
+msgid ""
+"**Chart Types**: Switch between **Bar Chart**, **Line Chart**, and **Pie "
+"Chart** displays."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:33
+#: 6002dd9229e04ca3a283cf7f2ae17c01
+msgid ""
+"**Stacked Bar Chart**: Toggle stacked bar representation to view "
+"proportional employee or category contributions per period."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:34
+#: 87a4da43cc774043959066b22b1c6c1d
+msgid ""
+"**Sort Order**: Use the ascending and descending sort icons to rank "
+"period expenditure."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:35
+#: fba1316d61a541fb930379d6f40d586b
+msgid ""
+"**Legend and Axis**: Review the horizontal timeline *(e.g., `October "
+"2026` at `€ 75.00` and `November 2026` at `€ 2,500.00`)* and claimant "
+"legend *(e.g., `Siddharth Sathyan`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:36
+#: 1e3cbb8840454c988acf3b91de4e8817
+msgid ""
+"**View Selectors**: Use the view toggle buttons in the upper-right corner"
+" to switch between:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:37
+#: a5d1ca6a40a84bc68e28a49addf728f7
+msgid "**Graph View** *(Bar Chart, Line Chart, Pie Chart)*"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:38
+#: 37cbdde97e60417fa944ebce81735f78
+msgid "**Pivot View** *(Multi-dimensional spreadsheet matrix)*"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:39
+#: f562c6d0ace94ebd88e5dc3f706497f9
+msgid "**List View** *(Itemized transaction log)*"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:43
+#: fe6f7b04648d4c1d99ddf73369becf09
+msgid "2. Drill Down into Spending Patterns"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:45
+#: b8154e5af4ff4efcaa033a38884eaab6
+msgid "2.1 Analyse Expenses by Employee"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:47
+#: f087d0648b504166948b836c8670a412
+msgid ""
+"Evaluating expenditures across staff members highlights top claimants and"
+" verifies travel policy compliance:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:49
+#: 3cc66488236a4634aff7fe8f2ac68e39
+msgid ""
+"In the upper-right view switcher, click the **Pivot View** icon *(second "
+"icon)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:50
+#: 6e8e42cb3f3b4752b7854e6cb2a30504
+msgid ""
+"The default pivot matrix displays employees along the row axis with "
+"monthly expenditure columns:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:52
+#: 585aad002d314c45a84acaa6a03a720f
+msgid ""
+"![CURQ Expenses Analysis pivot table matrix displaying employee "
+"expenditure across monthly columns](../media/033.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:52
+#: 5b71b6892aef4b089a8a70238bd46524
+msgid ""
+"CURQ Expenses Analysis pivot table matrix displaying employee expenditure"
+" across monthly columns"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:54
+#: 7deb9b3b2f594b93a1f024dfc6848360
+msgid "**Inspect Employee Spend Matrix**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:55
+#: 8fce5d584eb14ef292dc71497aaa3c96
+msgid ""
+"The matrix breaks down monthly columns *(e.g., `October 2026`, `November "
+"2026`)* alongside the cumulative corporate **Total**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:56
+#: ba156dcb09ac4f72b62571d6de410903
+msgid ""
+"Click the plus (`+`) toggle next to an employee name *(e.g., `Siddharth "
+"Sathyan`)* to drill down into period subtotals:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:57
+#: 52376479b847484cb72b052875c6fec9
+msgid "**October 2026**: `€ 75.00`"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:58
+#: e71d2ba20ba4428b80631660f5dd2732
+msgid "**November 2026**: `€ 2,500.00`"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:59
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:83
+#: 1ee61f63aad0438da7ddc2cb99267f63 4d916a743a4b45b0a6b70678f44753a5
+msgid "**Total In Currency**: `€ 2,575.00`"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:60
+#: f998343b5f794f6b96e7a86d956be9fc
+msgid "**Sort and Rank Claimants**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:61
+#: c43c51665b9041b08ed22a09900862f7
+msgid ""
+"Click the **Total In Currency** column header to sort expenses in "
+"ascending or descending order."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:62
+#: f2990440d97a425ca276475b24512958
+msgid ""
+"Instantly identify employees with the highest reimbursement totals and "
+"cross-reference claimed amounts against project deliverables."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:63
+#: 233c6f2bf44b484a89d352c879fd6fe5
+msgid "**Matrix Controls**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:64
+#: 6184bd83dca349eba7323534e159c910
+msgid "Click **Flip Axis** to swap rows and columns."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:65
+#: 65186ea06c9f4a5eb35a6f02dd44e482
+msgid ""
+"Click **Expand All** to reveal all nested sub-dimensions across all "
+"claimants simultaneously."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:69
+#: 91a9d58c8ab845babd3e401756334e2a
+msgid "2.2 Analyse Expenses by Category"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:71
+#: 6a80ade76c3541daa13f11fff2cf01a7
+msgid ""
+"Understanding how expenditures distribute across expense categories "
+"assists finance leaders in negotiating vendor corporate rates and "
+"enforcing category caps:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:73
+#: 6426dbf362414eca8b77fc3f39fa1bcc
+msgid ""
+"In the **Pivot View**, click the dimension selectors or column groupings "
+"to group expenditure by **Category**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:74
+#: 90f0a6a91f70415186985ea8a0fdf8dd
+msgid ""
+"The matrix dynamically reorganizes columns to display expenditures "
+"grouped across configured expense categories:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:76
+#: 58796ed1bd8945a087cd10b6ab4f7153
+msgid ""
+"![CURQ Expenses Analysis pivot table matrix grouped by expense "
+"categories](../media/034.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:76
+#: 6d53e67720a6446bb1a1ef787ab74c5b
+msgid "CURQ Expenses Analysis pivot table matrix grouped by expense categories"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:78
+#: 8cdbcfb839344eefbc361659f0015315
+msgid "**Evaluate Category Allocations**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:79
+#: 50d418c62f274118ae4e90453ed762e0
+msgid "Review corporate spending across individual category columns:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:80
+#: 75ff3945b0f94c4dbbbee7df39c8783c
+msgid "**[EXP_GEN] Expenses**: `€ 1,300.00`"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:81
+#: c1e9fba7b76f4f45996301ec9df2a97e
+msgid "**[FOOD] Meals**: `€ 1,200.00`"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:82
+#: 6333c39478b543cbb8522bf33d7aa7a8
+msgid "**Travel Expenses**: `€ 75.00`"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:84
+#: ac5e814d601a41c198396b5d1022d56f
+msgid ""
+"The row axis displays claimant allocations across each category *(e.g., "
+"`Siddharth Sathyan`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:85
+#: c89acd1d309f4d1b96e848d142bb76ef
+msgid "**Identify Cost Drivers and Enforce Caps**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:86
+#: 1a3024965d8e43edb5465c2e0445054b
+msgid ""
+"Click the **Total In Currency** column header to sort categories from "
+"highest to lowest expenditure."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:87
+#: 65a32c1e7d2c40c6a70fd4978ccdae4a
+msgid ""
+"Pinpoint category cost drivers *(such as general expenses and client "
+"meals)* to adjust expense limits or negotiate preferred commercial rates."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:91
+#: 1fddb1d202754b2a8393d1cf83a6d294
+msgid "2.3 Filter, Bookmark, and Export Analytical Reports"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:93
+#: b37adbc589164ee590affac4b8cf88f7
+msgid ""
+"**Apply Dynamic Filters**: In the search bar at the top, filter by "
+"operational status *(e.g., `To Post`, `Approved`, `Done`)*, filter by "
+"date ranges, or group by department and analytic distribution accounts."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:94
+#: a1f858821a7d46b08a90a9bd1074775e
+msgid ""
+"**Export to Excel**: In the upper toolbar of the Pivot View, click the "
+"**Download (Excel)** icon *(third icon in the pivot controls toolbar)* to"
+" export an `.xlsx` spreadsheet complete with sub-totals and formulas for "
+"board and executive reporting."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:95
+#: fc9d50eb1ade4bc1a0ce023f2c36875f
+msgid ""
+"**Save Favorite Filters**: Click the search bar dropdown, expand "
+"**Favorites**, and select **Save current search** to bookmark recurring "
+"analytical configurations for fast quarterly or monthly audits."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:97
+#: af285ca499bb4df4925bcdb62a196cf5
+msgid ""
+"For details on register metrics, pipeline statuses, and currency "
+"attributes, see [**My Expenses Register and Pipeline Data Dictionary"
+"**](../settings-and-fields/02-expense-record-and-report-field-"
+"definitions.md#1-my-expenses-register-and-pipeline-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:101
+#: bcda791626da44ab91fa24c2b616ec0b
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:103
+#: d974ac6faa334ed7b13f61877c78d67c
+msgid ""
+"[Post Expenses to Accounting Journals](./05-post-expenses-to-accounting-"
+"journals.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:104
+#: 9ff012ffd4a740df95e546d37f0c154e
+msgid ""
+"[Review, Approve, and Refuse Expenses](./04-review-approve-and-refuse-"
+"expenses.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:105
+#: ec0961f742764944a351619a77f7d6f5
+msgid ""
+"[Submit and Track Expense Reports](./03-submit-and-track-expense-"
+"reports.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:106
+#: a5c63a786a614ee19a742c843f94c8cb
+msgid ""
+"[Understanding the Expense Lifecycle and Accounting Flow](../core-"
+"concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:107
+#: c2bc522033374abdaf92e532f5942824
+msgid ""
+"[Expense Record and Report Field Definitions](../settings-and-fields/02"
+"-expense-record-and-report-field-definitions.md)"
+msgstr ""
+

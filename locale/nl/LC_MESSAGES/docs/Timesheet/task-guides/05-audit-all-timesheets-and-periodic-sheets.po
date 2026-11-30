@@ -1,0 +1,348 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:1
+#: c77fe32628c64760be46651f8dae5c0c
+msgid "Audit All Timesheets and Periodic Sheets"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:3
+#: e5ca1751773e4c8a9a25006bb9de4dab
+msgid ""
+"This guide explains how administrators, department leads, and operations "
+"managers monitor organization-wide timesheet sheets, track submission "
+"compliance, and audit logged hours across projects in CURQ Timesheets."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:5
+#: ea8c96cf0d0f44389a7eebd22e2c6bda
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:6
+#: c3f998bc0bf843d58877f0b9ddda75d5
+msgid "Active user account with **Timesheets / User** rights."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:7
+#: 248483de550a4561820fb88d959edee9
+msgid "Assigned project tasks and active analytic accounts in **Projects**."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:11
+#: 239c98f77df84d65b1d9946e6ca734ee
+msgid "1. Audit Employee Timesheet Sheets"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:13
+#: 09f3859fe1f14102ad15946edeafb9a3
+msgid "1.1 Access the All Timesheet Sheets Overview"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:15
+#: 7005a891a5234ca29ca7dfb4a17c8f24
+msgid ""
+"The **All Timesheet Sheets** workspace provides centralized "
+"administrative oversight across all company staff:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:17
+#: c375a11004a746d29058d986cc117049
+msgid "Open the **Timesheets** application."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:18
+#: c326285569794f6b863d1283a1766b8b
+msgid "In the top navigation bar, click the **Timesheets** management menu."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:19
+#: a97967b4cacd483084c6d59ede6f3369
+msgid "Select **All Timesheet Sheets**:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:21
+#: 4a8751486f024318b8725bb409246a98
+msgid ""
+"![Navigating to All Timesheet Sheets in the top navigation "
+"bar](../media/009.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:21
+#: 5ed33cc631e8480e9937b37c924589a6
+msgid "Navigating to All Timesheet Sheets in the top navigation bar"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:23
+#: c367d7ca3fe843269f632b2d8a52a521
+msgid "The dashboard displays all employee timesheet sheets across departments."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:27
+#: 8026ff2256c64194bed4d4344c594dd2
+msgid "1.2 Inspect Employee Timesheet Sheets"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:29
+#: 2150fe371d24459383097d5eb209c813
+msgid ""
+"The list view consolidates key operational metadata for each timesheet "
+"cycle:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:31
+#: 2970ee42ae9a434589388aec01873971
+msgid ""
+"![All Timesheet Sheets list view displaying employee timesheet "
+"records](../media/002.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:31
+#: d7d6e5941b824cb8bdd95611145e8f2c
+msgid "All Timesheet Sheets list view displaying employee timesheet records"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:33
+#: 536b15d1e157418b953666e6d7b85bee
+msgid ""
+"**Employee**: The team member or contractor who recorded the working "
+"hours."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:34
+#: 65f65c444d5f4827b21bfb271d3acfb0
+msgid "**Period**: The reporting cycle range *(e.g., `Week 44, 2026`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:35
+#: f684581c398a4c3eb548d33b7f3266ee
+msgid ""
+"**Date From & Date To**: Exact calendar boundaries of the reporting "
+"period."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:36
+#: a276ab2f86ed4e9e8da20106aa1d2c72
+msgid "**Reviewer**: Assigned manager or HR officer responsible for approval."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:37
+#: 2da82d5e6e2b4841a70ac73453e95028
+msgid ""
+"**Status**: Workflow state *(e.g., `Open`, `Waiting Review`, or "
+"`Approved`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:38
+#: 49cfc9fadb5b404aad82fe199c5325ce
+msgid ""
+"**Total Time**: Cumulative working hours recorded across all activities "
+"in the sheet."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:40
+#: 6d7c37e5ef594e1ab441a48f34b55a2d
+msgid ""
+"For complete field descriptions, cycle rules, and status parameters, see "
+"[**Periodic Timesheet Sheet Fields**](../settings-and-fields/01"
+"-timesheet-line-and-sheet-field-definitions.md#2-periodic-timesheet-"
+"sheet-fields)."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:44
+#: 1130ef27d89e4ef8acdafcf9a6d0a378
+msgid "1.3 Examine Summary and Line Item Breakdowns"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:46
+#: 9f0e4efdfe754b93bba8ff3a984ed99c
+msgid "Click any timesheet sheet row to open the complete inspection view:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:48
+#: b423a112bd0246b381f2fd9e9300d88d
+msgid ""
+"![Detailed timesheet sheet form view showing the Summary grid and status "
+"workflow](../media/001.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:48
+#: 4390ed76400648d6820f333c06edf40f
+msgid ""
+"Detailed timesheet sheet form view showing the Summary grid and status "
+"workflow"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:50
+#: 5856f858c54c406b8ec7c8f253215dbe
+msgid ""
+"**Summary Grid**: Review the matrix distribution of hours by project, "
+"task, and daily date column. Verify that hours align with standard weekly"
+" expectations."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:51
+#: f5bb583a31cb4f5899dcb536c8d40f36
+msgid ""
+"**Details Tab**: Review individual task descriptions, start times, and "
+"linked sales order items to ensure client billable work is accurately "
+"tagged."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:52
+#: 656f750f636c4dff8d781b624fc8930e
+msgid ""
+"**Chatter Activity**: Check employee notes, submission timestamps, and "
+"previous review feedback."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:54
+#: 1a3e6ff890da4e36a9d4ba41d6ddf50e
+msgid ""
+"For matrix grid calculations and **Details** tab column definitions, see "
+"[**Summary Matrix Grid Specifications**](../settings-and-fields/01"
+"-timesheet-line-and-sheet-field-definitions.md#3-summary-matrix-grid-"
+"specifications) and [**Timesheet Sheet Details Tab Fields**](../settings-"
+"and-fields/01-timesheet-line-and-sheet-field-definitions.md#1-timesheet-"
+"sheet-details-tab-fields)."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:58
+#: 15cca614fdeb4f3a8d4d0e3023a78615
+msgid "2. Apply Administrative Filters and Groupings"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:60
+#: e1e8b548166d4daa8070eaf52c540dad
+msgid ""
+"Use advanced filtering and grouping to identify missing submissions and "
+"track reviewer backlogs:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:62
+#: 15532b7b72f64ec69e35ac77c3150c46
+msgid "Click the search bar dropdown arrow to expand the search panel:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:64
+#: 403bbb784ead4ca8b46d70c65f86d725
+msgid ""
+"![Search dropdown panel showing Filters, Group By, and Favorites options "
+"in All Timesheet Sheets](../media/003.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:64
+#: a5d413a45b6848bfa8030d5626a8253f
+msgid ""
+"Search dropdown panel showing Filters, Group By, and Favorites options in"
+" All Timesheet Sheets"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:66
+#: 74bb61ada0e34790a33a4836244fedd2
+msgid "**Predefined Filters**:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:67
+#: 75f23cd328e54d73967f77bda5e73803
+msgid ""
+"**In Draft**: Identifies employee sheets that are currently in progress "
+"but have not yet been submitted."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:68
+#: 27010fe9bd884cc98ffd8e24a125c631
+msgid "**Submitted**: Displays sheets waiting for manager validation."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:69
+#: 00abea5513344ec5869ab49316d691c0
+msgid "**To Review**: Isolates sheets requiring immediate review."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:70
+#: 01257e054e50470f8634b0fa48d57d20
+msgid "**Dynamic Grouping**:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:71
+#: 0c892aa589bf48fbb6a98b90a845520c
+msgid ""
+"**Employees**: Groups records by employee to track compliance over "
+"consecutive periods."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:72
+#: bf538ef7dca54eb6b8db799ad2009494
+msgid ""
+"**Department**: Segments timesheets across engineering, operations, or "
+"consulting teams."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:73
+#: dda0c98292034ec48094dcf9d01a2fa7
+msgid ""
+"**Reviewer**: Groups records by assigned manager to identify review "
+"bottlenecks."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:77
+#: 0ead3613329643a7af8945f0636d5493
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:79
+#: 430e6860e2ca4b99b2feda9632afdba5
+msgid ""
+"[Review, Approve, and Refuse Timesheet Sheets](./04-review-approve-and-"
+"refuse-timesheet-sheets.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:80
+#: 79a3b9c79c3146db994f4bf7397859ca
+msgid ""
+"[Generate and Analyze Timesheet Reports](./07-generate-and-analyze-"
+"timesheet-reports.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:81
+#: 2e3b1e6c9f7340e9b6a9a6c307a943df
+msgid ""
+"[Timesheet Line and Sheet Field Definitions](../settings-and-fields/01"
+"-timesheet-line-and-sheet-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:82
+#: 0bbe4cc5141442e793292675d0b342ed
+msgid ""
+"[Timesheet Configuration and Review Specifications](../settings-and-"
+"fields/02-timesheet-configuration-and-review-specifications.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:83
+#: 896c6911a6a14e7e8d02c19a7b064d40
+msgid ""
+"[Understanding Timesheet Architecture and Project Integration](../core-"
+"concepts/01-understanding-timesheet-architecture-and-project-"
+"integration.md)"
+msgstr ""
+

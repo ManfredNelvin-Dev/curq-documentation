@@ -1,0 +1,396 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:1
+#: 4d7a07909e1b42108c451148a201d8b0
+msgid "Configure Voice and Video Hardware and Backgrounds"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:3
+#: f85f43ce244d49e194d4d7d3824c250c
+msgid ""
+"Adjust microphone hardware inputs, configure voice sensitivity and push-"
+"to-talk hotkeys, apply real-time video background blur, and export RTC "
+"diagnostic logs in CURQ Discuss."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:5
+#: 6a04565dd18e4ea5b697610861857899
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:6
+#: d08e92358c30400db4d981c6411c1219
+msgid "Active user account with **Discuss / Administrator** rights."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:7
+#: 6969abb89030483dbd188e26ab784057
+msgid "Configured base system records and access permissions."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:11
+#: aeac5125687a40ad9402e4ff54cd877e
+msgid "1. Configure Audio Input and Voice Detection"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:13
+#: b28b8410086c42238a0b5970bcbff884
+msgid "1.1 Select Audio Input Hardware"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:15
+#: 3890fe18a84243e4a38a2f09dcd0ad0c
+msgid ""
+"Ensure crystal-clear audio during team calls by selecting the appropriate"
+" microphone:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:17
+#: d8c5a03366204c2ca955bcdef28ca2c3
+msgid "Open the **Discuss** application."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:18
+#: b196569741fa4443b5b6823986097586
+msgid ""
+"In the top navigation menu, click **Configuration** and select **Voice & "
+"Video**:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:20
+#: a72124beb8754ec2964e6bd680152230
+msgid "![Discuss configuration menu voice and video](../media/040.png)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:20
+#: 53fb038a84374af2b207dc684ca25dba
+msgid "Discuss configuration menu voice and video"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:22
+#: eb48669fc3384328b6062bd50850cb32
+msgid "The **Voice & Video Settings** dialog opens:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:24
+#: ebe72daeddc5487b9f56fb2f996e65ef
+msgid "![Voice and video settings dialog](../media/041.png)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:24
+#: 2a6071922d364d319b37dae690273d56
+msgid "Voice and video settings dialog"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:26
+#: 7027d1901ab54be9a10aa346844c7a3a
+msgid "Under **Input device**, click the dropdown menu."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:27
+#: b363ffc651dc4807aadd0899afd5ce9d
+msgid ""
+"Select your dedicated headset, USB external microphone, or built-in "
+"system mic."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:28
+#: 3634a188593d4fc9b46553184751d46a
+msgid ""
+"Selecting **Browser default** allows CURQ to follow whatever microphone "
+"is marked default in your operating system settings."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:32
+#: aecbc5d9af8f40cf9545e1106d3dfcb5
+msgid "1.2 Configure Audio Mode: Voice Detection Sensitivity vs Push-to-Talk"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:34
+#: 7b38980aed454ce595761003700d7077
+msgid ""
+"CURQ provides two **Audio Mode** options for transmitting audio during "
+"conferences:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:36
+#: e905796a609e4a3998d15fd62b741643
+msgid "1.2.1 Option A: Automatic Voice Detection"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:37
+#: b5147bfec54049079eb2bfaabe370b8d
+msgid ""
+"Transmits your voice automatically whenever your speaking volume crosses "
+"a sensitivity threshold:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:38
+#: 05cf8f7ee41146aa8cfdafe1e05b9a4f
+msgid ""
+"Under **Audio Settings**, ensure **Audio Mode** is set to **Voice "
+"Detection**."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:39
+#: 7ecf60e2318e48618b35fc4874aa7f3a
+msgid "Adjust the **Voice detection threshold** slider (default is `5%`):"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:40
+#: 0701353a5a384d9295afad617b442e35
+msgid ""
+"**Lower Percentage (closer to 0%)**: Increases sensitivity, capturing "
+"softer voices or whispers."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:41
+#: 9e7d35faa3e84bc0956e41e901ce79ec
+msgid ""
+"**Higher Percentage (15% - 30%)**: Filters out background office hum, air"
+" conditioners, and mechanical keyboard clicks so the microphone opens "
+"only when you speak firmly."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:43
+#: 1dbef2a2789a414c89f2e84ab21a9e5b
+msgid "1.2.2 Option B: Push to Talk Hotkey"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:44
+#: 0097fd6692a84ad495948ae43112eaf4
+msgid ""
+"Keeps your microphone completely muted until you press and hold a "
+"designated shortcut:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:45
+#: ff28509024d540c4986007ddc3a1b85b
+msgid "Set **Audio Mode** to **Push to Talk**."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:46
+#: 4fdbb5374e2d4d748e8b47bf71d05700
+msgid ""
+"Click inside the **Push-to-talk key** field and press your desired "
+"keyboard hotkey (e.g., `Space`, `Ctrl + Space`, or `Alt`)."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:47
+#: da6c9312150a452cbe3853a754ea5637
+msgid ""
+"Set the **Delay after releasing push-to-talk** slider (default is `200 "
+"ms`):"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:48
+#: 4662f4fb57564b80bb12f9947c036bae
+msgid ""
+"This brief buffer keeps the microphone open for a fraction of a second "
+"after releasing the key, ensuring the last syllable of your sentence is "
+"never clipped off."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:50
+#: 5c9bb35aa89a4e29b8123494d382fda5
+msgid ""
+"For allowable ranges and defaults across **Input device**, **Audio "
+"Mode**, **Voice detection threshold**, **Push-to-talk key**, and **Delay "
+"after releasing**, see [**Voice and Audio Parameters**](../settings-and-"
+"fields/03-voice-video-and-canned-responses-specifications.md#1-voice-and-"
+"audio-parameters)."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:54
+#: 03473b8f9b6d46619934a69781def9a8
+msgid "2. Configure Video Display Rules and Background Blur"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:56
+#: 71c89a77eee541dd92e0ff1343ae8592
+msgid ""
+"Protect privacy in home offices or busy environments and optimize video "
+"layout:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:58
+#: 685722d1f89c45e59f0cc305b839401e
+msgid "2.1 Show Video Participants Only"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:59
+#: fe88632882394efab925c7e31d0e1421
+msgid "Under **Video Settings**, toggle on **Show video participants only**."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:60
+#: 058cba60eb6141f38f565832c811fc0c
+msgid ""
+"When active, participants who have turned off their webcams are hidden "
+"from the primary video grid, dedicating screen space to active speakers "
+"and screen shares."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:62
+#: 93169b6c60fc483fa309fd08be2688ea
+msgid "2.2 Apply Real-Time Background Blur"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:63
+#: be4b2705a22b43d5b535e22b79fcd9e7
+msgid "Toggle on **Blur video background**:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:65
+#: e0d861a8368949ebaff66d30984c4cbd
+msgid "![Voice and video blur background settings](../media/042.png)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:65
+#: cd88df4a53814c73b2c518e596d5708e
+msgid "Voice and video blur background settings"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:67
+#: b50e17b0b4534ea688e2c3efeb25c14e
+msgid "Adjust the dual blur refinement sliders:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:68
+#: ac508a8c4b2349aa93d91c6760accb3f
+msgid ""
+"**Background blur intensity**: Controls how heavily your surroundings are"
+" obscured (from subtle softening at 30% to complete privacy masking at "
+"100%)."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:69
+#: ed06e245d4424780b90290a807dafff3
+msgid ""
+"**Edge blur intensity**: Adjusts the smoothing perimeter along the edge "
+"of your shoulders and hair to produce a clean, professional portrait "
+"effect."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:71
+#: d2f62637843d460b9baca6509065678b
+msgid ""
+"For full setting values across **Show video participants only**, **Blur "
+"video background**, **Background blur intensity**, and **Edge blur "
+"intensity**, see [**Video Display and Privacy Parameters**](../settings-"
+"and-fields/03-voice-video-and-canned-responses-specifications.md#2-video-"
+"display-and-privacy-parameters)."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:75
+#: 1fe3f070da9e4d0495ab975091d72260
+msgid "3. Download RTC Technical Diagnostic Logs"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:77
+#: c9d1735bbf9745cb915f95f1bdfaaa65
+msgid ""
+"If you experience dropped calls, audio stuttering, or media packet loss "
+"during WebRTC conferences:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:79
+#: e9466ba8545746279b5b0b0e3b85cd1b
+msgid "Navigate to **Discuss > Configuration > Voice & Video**."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:80
+#: 57f8463ab5f9495baac49fade20c51d1
+msgid "Scroll to the bottom under **Technical Settings**:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:82
+#: e286232708d74273b4f00bd1f0053df3
+msgid "![Voice and video download logs button](../media/043.png)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:82
+#: 468c4412c1a3421db08d44b05dd0528c
+msgid "Voice and video download logs button"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:84
+#: 9b008a9d68654f0cba4600bf0921370c
+msgid "Click the **Download logs** button."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:85
+#: fadaf966ade44ee6babe8025e6d3944c
+msgid "Your browser downloads a JSON file named `RtcLogs_YYYY-MM-DD_HH-mm.json`."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:86
+#: a4e0eabf1e7949d38654ff67013d105f
+msgid ""
+"Attach this diagnostic file to your IT or helpdesk support ticket to "
+"inspect ICE connection states, network latency, codec negotiations, and "
+"bandwidth constraints."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:90
+#: 496ee577459c49fb9efb55b5d405b3cd
+msgid ""
+"**Tip (Advised Settings):** Select certified system audio inputs and "
+"standard resolution (720p/1080p) video devices for optimal bandwidth "
+"efficiency during group calls."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:94
+#: 0b17338f993b4f81ba420aef033fa2ea
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:95
+#: 287d963867114d64a3b1381aa476d343
+msgid ""
+"[Start and Manage Voice and Video Calls](04-start-and-manage-voice-and-"
+"video-calls.md)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:96
+#: 2bc71c6bb6904d17838fd5c92cfcab02
+msgid ""
+"[Understanding Channels, Collaboration, and WebRTC Architecture](../core-"
+"concepts/02-understanding-channels-collaboration-and-webrtc-"
+"architecture.md)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:97
+#: 42761d4468df40f0a0ec20383925242d
+msgid ""
+"[Voice, Video, and Canned Responses Specifications](../settings-and-"
+"fields/03-voice-video-and-canned-responses-specifications.md)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:98
+#: 07f04c94bd484f9b97fc998142ffb263
+msgid ""
+"[Channel and Chat Settings Definitions](../settings-and-fields/01"
+"-channel-and-chat-settings-definitions.md)"
+msgstr ""
+

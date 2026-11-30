@@ -1,0 +1,321 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:1
+#: d35652c64c3e4b3bb451b55def9f2eb2
+msgid "Configure Predictive Lead Scoring"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:3
+#: 5405f2979a2e4966a88f0ac26f65ffd4
+msgid ""
+"Configure automated win probability calculations, select statistical "
+"attributes, set historical lead cutoff dates, and retrain pipeline "
+"predictive scoring models."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:5
+#: 7ad80dfae576475383b9180ef8997621
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:6
+#: ffb12562d29e4544b9860ae8b252cf79
+msgid "Active user account with **CRM / Administrator** rights."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:7
+#: b5945851684f47dc983aa1218bcf6bc6
+msgid "Active sales team and defined pipeline stages in **CRM**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:9
+#: 67662d5531f44f0199e1bc51d249a003
+msgid ""
+"**Warning (Configuration Advisory):** Modifying predictive lead scoring "
+"requires administrative privileges. Because misconfiguration can lead to "
+"operational disruptions or workflow errors, configuration by a user "
+"administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:14
+#: 9bb16260ba6447c88c12cfbe67a2fc04
+msgid "1. Predictive Lead Scoring Configuration"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:16
+#: 20dd5b9fdbf74cd09c3a37b92d32c124
+msgid "1.1 Access Predictive Lead Scoring in Settings"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:18
+#: 8936ac216f4740da9bd70d7214b36375
+msgid "Open the **CRM** app from your main dashboard."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:19
+#: 3a20f23d004b42ac8da383320c41c72d
+msgid "In the top navigation bar, click **Configuration > Settings**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:20
+#: 225c73ad7e6848a29c4756fbc8eb8c1b
+msgid ""
+"Under the **CRM** section, locate the **Predictive Lead Scoring** "
+"configuration block."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:22
+#: 540096ff927c4e608217ca2f14dd7896
+msgid ""
+"![CRM Settings page highlighting the Predictive Lead Scoring "
+"configuration block](../media/086.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:22
+#: 80bd66db8a28420c86b100331b2f2622
+msgid ""
+"CRM Settings page highlighting the Predictive Lead Scoring configuration "
+"block"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:24
+#: dd9bf9d7c13b47c9a74a2c44424706d6
+msgid ""
+"Review the active model summary, which lists the statistical fields "
+"currently factored into probability calculations and the historical "
+"cutoff date (e.g., *\"The success rate is computed based on Stage, Phone "
+"Quality, and Email Quality for the leads created as of the "
+"12/28/2025.\"*)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:28
+#: dd1a40e0ffdc4a94a7ba93cf0d79f7c3
+msgid "1.2 Configure Statistical Attributes and Historical Cutoff Dates"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:30
+#: 8c1ad139fa4a47dcb5db31b57f5e3aad
+msgid ""
+"Inside the **Predictive Lead Scoring** block, click the purple **Update "
+"Probabilities** button."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:31
+#: 90e744d2e9e9426fb509718400be9734
+msgid "The **Update Probabilities** modal dialog opens:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:33
+#: 7b5542c03e4548bca998b0de3512048d
+msgid ""
+"![Update Probabilities modal dialog displaying extra statistical fields "
+"and the lead creation start date](../media/087.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:33
+#: aa294d43a0fb4ee0b687d8e018a839b1
+msgid ""
+"Update Probabilities modal dialog displaying extra statistical fields and"
+" the lead creation start date"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:35
+#: f9e2eb22aa924d6a9b5e31f818fa5450
+msgid ""
+"Review the explanatory guidance: *\"The success rate is computed based on"
+" the stage, but you can add more fields in the statistical analysis.\"*"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:36
+#: 55ea0e12a877403787943b26de26bed0
+msgid ""
+"In the fields multi-selection input, add or remove variables to include "
+"in the statistical model:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:37
+#: f72fd4e96be04242ae05e05001c83401
+msgid ""
+"**Stage**: Automatically evaluated as the primary baseline for "
+"probability progression."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:38
+#: 5b1e7573a4e44ba0be92bfde592f2b5e
+msgid ""
+"**Phone Quality**: Evaluates the completeness and formatting validity of "
+"customer phone numbers."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:39
+#: 21ad3f165fcd4b42b72bef8e8d0182d7
+msgid ""
+"**Email Quality**: Evaluates contact email deliverability and domain "
+"structure."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:40
+#: 87c7c2fdbe284b86a6e4fa3e221e6d30
+msgid "**Country / State**: Evaluates geographical historical conversion rates."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:41
+#: aa74c98a20c042ee936167bcdd465fe5
+msgid "**Source / Medium**: Evaluates marketing attribution channels."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:42
+#: 4c670ab4dfaa4de7b7d449a61ccc85dd
+msgid ""
+"In the **Consider leads created as of the:** field, select or enter a "
+"historical cutoff date (e.g., `12/28/2025` or 12–24 months prior). "
+"Records created before this threshold will be excluded, ensuring outdated"
+" sales cycles or discontinued pricing don't skew modern win predictions."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:44
+#: 4716a4856f11441a9190917c1324c8f5
+msgid ""
+"**Note:** For mathematical details, Bayesian weighting rules, and "
+"parameter definitions, see [**Predictive Lead Scoring Parameters"
+"**](../settings-and-fields/02-pipeline-configuration-and-assignment-"
+"settings.md#4-predictive-lead-scoring-parameters)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:48
+#: 1e73e04121d64c87a55d3f7085a78f03
+msgid "1.3 Retrain Probabilities Across Active Deals"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:50
+#: 54c74b6a14174c36b0c8d47d514da56c
+msgid ""
+"After choosing your statistical variables and setting the date threshold,"
+" click the purple **Update** button at the bottom of the modal dialog."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:51
+#: e46ed25d83a74c45b7c1555f9d49d628
+msgid ""
+"CURQ executes the Bayesian predictive algorithm across all active "
+"opportunities meeting the date criteria:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:52
+#: e67b6c97684e4e6fbf3c53732970c795
+msgid ""
+"High-quality records with validated email, phone, and advanced stage "
+"progress receive elevated win probability ratings."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:53
+#: 4aed4d1d7125458a9f4a65491cb29755
+msgid ""
+"High-risk or data-sparse deals update with realistically lower "
+"probabilities."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:54
+#: 104fda6b95324061b85e4950be25dfc9
+msgid "In the top action bar of Settings, click **Save**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:55
+#: abcc278daf324e3da76f60d168795ac8
+msgid ""
+"Open **CRM > Sales > My Pipeline** to verify that opportunity cards and "
+"form views display the freshly calibrated win probabilities."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:59
+#: 6a7ebeb4cc654b0dbe9322e0c20dae5d
+msgid "2. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:61
+#: 7f1578418e8c44dbaf25645ea39f17c1
+msgid ""
+"**Manual Overrides are Protected**: If a salesperson manually typed a "
+"custom win probability percentage on an individual deal, retraining the "
+"predictive model **does not overwrite** their manual input. The deal "
+"preserves the custom value until explicitly cleared or reset."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:62
+#: 03f42756324243d49209a4337dce78e3
+msgid ""
+"**Insufficient Historical Data**: If your database contains fewer than 50"
+" closed (won or lost) deals within the chosen date window, the model may "
+"lack statistical significance. Consider extending the cutoff date further"
+" back or relying on default stage probabilities until deal volume "
+"increases."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:63
+#: fcd008c921f54e27891679b8ab037903
+msgid ""
+"**Adding Marketing Attribution**: When introducing new marketing campaign"
+" sources, add `Source` to the statistical fields list so the model starts"
+" factoring origin channels into probability weights."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:67
+#: fbd93901ab84411b84b345daf277d165
+msgid ""
+"**Tip (Advised Settings):** Retain default Bayesian scoring weight "
+"factors until a minimum threshold of 100 won/lost historical deals is "
+"reached in the database."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:71
+#: 01043533469b47d29a76e2b757a33f13
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:72
+#: 8000088335064ade8ed66d917b76ea1c
+msgid ""
+"[Pipeline Configuration and Assignment Settings](../settings-and-"
+"fields/02-pipeline-configuration-and-assignment-settings.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:73
+#: a718e38c8ad64361a80164b2e3e658cc
+msgid ""
+"[Understanding Lead Assignment and Predictive Scoring](../core-"
+"concepts/02-understanding-lead-assignment-and-predictive-scoring.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:74
+#: 7ca21fde59b642d0979a39ce3eb7d3af
+msgid ""
+"[Create and Manage Pipeline Opportunities](./01-create-and-manage-"
+"opportunities.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:75
+#: 7d01df15f8d042468b979e1ea0862c83
+msgid "[Configure Custom Pipeline Stages](./05-configure-pipeline-stages.md)"
+msgstr ""
+

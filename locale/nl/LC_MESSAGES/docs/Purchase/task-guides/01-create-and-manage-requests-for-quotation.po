@@ -1,0 +1,379 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:1
+#: 9a63941b274e40ee865887d054c49100
+msgid "Create and Manage Requests for Quotation"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:3
+#: e4f90007444446f39ee9ed5aac3aaa91
+msgid ""
+"This guide covers how to initiate a new Request for Quotation (RFQ), "
+"select suppliers, configure delivery dates and destinations, add line "
+"items and sections, and review financial totals in CURQ 18."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:5
+#: 26d6662bbb91480fbbf8f4a23af86144
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:6
+#: 34453689a8204b45ac3733f079162190
+msgid "Active user account with **Purchase / User** rights."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:7
+#: 755c987f0736487684b968e387907e99
+msgid "Defined product catalog with sales pricing and active customer records."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:11
+#: 83f76d92352a47c4b9569d702e787080
+msgid "1. Create and Configure Requests for Quotation"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:13
+#: 557207eea0b3467cbe65e54611f4594b
+msgid "1.1 Start a New RFQ"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:15
+#: c59eb5870f4c463e8d0ba201d9af9acf
+msgid "Open the **Purchase** application from the main dashboard."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:16
+#: 539fa1e691c2442e9aa1ddddecbbad3b
+msgid ""
+"In the top navigation, ensure you are on **Orders → Requests for "
+"Quotation**."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:17
+#: 233459f0d6654a638bcfadcaeb392254
+msgid ""
+"Click the blue **New** button in the upper-left corner to open a blank "
+"RFQ form."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:19
+#: a723397a96f34deea4df6f922cb67801
+msgid "![Click New on the Requests for Quotation list view](../media/001.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:19
+#: f2a77641512945d283c2bdd1b2361320
+msgid "Click New on the Requests for Quotation list view"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:23
+#: d2fa75a3e5fb4db9b5ac227bd2927dff
+msgid "1.2 Configure Vendor and Delivery Parameters"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:25
+#: d531e1281234474aaea39cdc69266094
+msgid ""
+"Select your supplier in the **Vendor** field (for example, *Acme "
+"Technologies*). The system automatically fills in their default "
+"**Currency** (e.g., *EUR*), **Payment Terms**, and **Fiscal Position** "
+"based on their contact record."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:27
+#: 2c1dbe31f2fc44f5a4e19cc1efdc3b4b
+msgid ""
+"In the **Vendor Reference** field, enter any external reference, "
+"quotation code, or catalog number provided by the supplier."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:28
+#: 501f82ffff7948b6ad5cde1f282c31a1
+msgid ""
+"In the **Order Deadline** field, select the date and time by which the "
+"vendor must respond with pricing or quote confirmation."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:29
+#: 05f21da5d54c4018bd684d60b9fdd4a5
+msgid ""
+"In the **Expected Arrival** field, specify the target delivery date when "
+"materials or products are expected at your facility:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:30
+#: 7f6eaa5fc8cf4692b998487c1d0dcba7
+msgid ""
+"**On-Time Delivery**: Displays the vendor's historical delivery "
+"reliability percentage (or *No On-time Delivery Data* if newly "
+"registered)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:31
+#: 80cab2cbeda24181ac5c256a4c0ac051
+msgid ""
+"**Ask confirmation**: Check this box to enable automated receipt "
+"reminders. Enter the number of **day(s) before** receipt to automatically"
+" email the supplier a confirmation request prior to scheduled delivery."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:32
+#: 49e16e2c99434feeb884cb5781972201
+msgid ""
+"*(Optional)* In the **Project** field, select an active project to "
+"allocate procurement expenses and material costs directly to that "
+"project's profitability sheet."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:33
+#: 05845c8379124861a320c1bd7d17de45
+msgid ""
+"*(Optional)* To assign a dedicated procurement **Buyer**, link a **Source"
+" Document**, set **Incoterms**, or review fiscal settings, open the "
+"**Other Information** tab (detailed in [Configure Commercial and Incoterm"
+" Details](#14-configure-commercial-and-incoterm-details))."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:35
+#: 4d1d80ff7bc7460ab1ae21ca52ade1d6
+msgid ""
+"![Request for Quotation form view showing vendor and order deadline "
+"fields](../media/002.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:35
+#: 6c0d388a229c41bbaf19582ecf0fc58a
+msgid "Request for Quotation form view showing vendor and order deadline fields"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:37
+#: 61e99fb49b2d42128efda2c47aae9a99
+msgid ""
+"For complete field definitions across quotation headers and shipping "
+"terms, see [**Request for Quotation / Purchase Order Header Fields"
+"**](../settings-and-fields/01-rfq-and-purchase-order-field-"
+"definitions.md#1-request-for-quotation--purchase-order-header-fields)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:41
+#: eede7d66e5e642b8ae4d289c2d6affb6
+msgid "1.3 Add Products and Line Items"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:43
+#: f1a5a0dec8c041edaf9dae44438c9e31
+msgid "Under the **Products** tab, click **Add a product**."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:44
+#: 9044bcd58f3f4a8fa7a4c1c5a00ae5df
+msgid ""
+"Select your item in the **Product** column (for example, *Fair Phone 5 "
+"(Black)*). The system automatically populates the line **Description** "
+"and default parameters."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:46
+#: a8f5011fe3ca4946ba56aa1e4cd75340
+msgid ""
+"Enter the requested order volume in the **Quantity** column (for example,"
+" `4.00`)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:47
+#: dcf911e57117419189c4ad093ce325e6
+msgid ""
+"Verify the **Unit of Measure** (UoM) (e.g., `Units`). CURQ defaults to "
+"the purchase unit of measure configured on the product record."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:48
+#: fe70e802dbc849e3af2dc8285d334cde
+msgid ""
+"Check the **Unit Price** column (for example, `45.00`): enter the agreed "
+"price or review the default product cost price."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:49
+#: 6135c4719502439a97bade64ef0f5413
+msgid ""
+"Verify the applied **Taxes** mapped by the vendor fiscal position (e.g., "
+"*Inkopen - Import buiten EU hoog*)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:50
+#: 6b922654af9e456f9bc55c18e54ad071
+msgid ""
+"*(Optional)* Click **Add a section** to organize items under descriptive "
+"headings, or click **Add a note** to insert inline instructions for the "
+"vendor."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:51
+#: 4ad520c3188f472792f41c3e13fa57f3
+msgid "Review the calculated financial summary at the bottom right:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:52
+#: 9ebe0b3178a549119e3db5fb8caa1206
+msgid "**Untaxed Amount**: Net line sum before taxes (e.g., `€ 180.00`)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:53
+#: 7aeb5d829ad044889f275e0cc1bf2441
+msgid "**Taxes**: Calculated tax total based on the applied fiscal position."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:54
+#: b8b9e2039b68488c86a771f378ca12d0
+msgid "**Total**: Grand total including taxes (e.g., `€ 180.00`)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:56
+#: 29d70f7155944d36b08d42bf0fdfcee4
+msgid ""
+"![Configured product lines, unit prices, taxes, and financial totals on "
+"RFQ form](../media/003.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:56
+#: 631b990dfc3a468d8df345677e92a994
+msgid ""
+"Configured product lines, unit prices, taxes, and financial totals on RFQ"
+" form"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:58
+#: efd91b2ed8bf485fbddcd1660af1d7f3
+msgid ""
+"For order line column definitions (**Product**, **Description**, "
+"**Quantity**, **Unit of Measure**, **Unit Price**, **Taxes**, "
+"**Amount**), see [**Products Tab Order Line Columns**](../settings-and-"
+"fields/01-rfq-and-purchase-order-field-definitions.md#2-products-tab-"
+"order-line-columns)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:62
+#: 7b5bed249b824cd9abc5f0a2382da6ef
+msgid "1.4 Configure Commercial and Incoterm Details"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:64
+#: dd6dcf2d07ba43b083d006dc6cbb7b66
+msgid ""
+"Open the **Other Information** tab to verify commercial ownership, "
+"payment terms, and accounting details:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:66
+#: ff26c65f28ef4fb3a95604c86ef84698
+msgid ""
+"**Buyer**: Assign the internal team member responsible for this "
+"procurement request (for example, *George Watson*)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:67
+#: f5f18e9e1e5045aa8feda78026c95bd0
+msgid ""
+"**Source Document**: Note any originating sales order, project, or "
+"manufacturing order reference."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:68
+#: 0192e5685b474d158792085e63bdb281
+msgid ""
+"**Incoterm & Incoterm Location**: Select standardized freight risk terms "
+"(such as EXW, FOB, or CIF) and specify the agreed delivery location."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:69
+#: 855dd25731c44751bd7b7e12690f2622
+msgid ""
+"**Payment Terms & Payment Mode**: Define the agreed credit terms and "
+"payment execution method."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:70
+#: b0912b8365544af99d45a7e5256db576
+msgid ""
+"**Supplier Bank Account**: Select the vendor's registered bank account "
+"for disbursements."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:71
+#: fd14ba5470ec45bf921dccdb6f620c43
+msgid ""
+"**Fiscal Position**: Verify the automatic tax mapping rules applied to "
+"line items (for example, *Niet-EU landen*)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:73
+#: 367b61d053444733b4084dcdd56d5df3
+msgid ""
+"![Other Information tab showing commercial settings and vendor terms on "
+"request for quotation](../media/004.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:73
+#: c5f55a3daee34fc1bd39a49ebe8eb4b3
+msgid ""
+"Other Information tab showing commercial settings and vendor terms on "
+"request for quotation"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:75
+#: 429a809e72cb449988837b63347d5c53
+msgid ""
+"For complete specifications of commercial fields, Incoterms, and payment "
+"terms, see [**Other Information Tab Fields**](../settings-and-fields/01"
+"-rfq-and-purchase-order-field-definitions.md#3-other-information-tab-"
+"fields)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:79
+#: 155563b8b40b4f7ea4f99e894adf0b16
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:81
+#: 58ad58f688f14571b061b3047dc9ac5a
+msgid ""
+"[Send and Print Requests for Quotation](./02-send-and-print-requests-for-"
+"quotation.md)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:82
+#: f34654b5e38e4adc981916973bf00b5d
+msgid ""
+"[Confirm Purchase Orders and Manage Approvals](./03-confirm-purchase-"
+"orders-and-manage-approvals.md)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:83
+#: e17a60ec961546ee96572ba41d4b3a18
+msgid ""
+"[RFQ, Purchase Order, and Blanket Order Field Definitions](../settings-"
+"and-fields/01-rfq-and-purchase-order-field-definitions.md)"
+msgstr ""
+

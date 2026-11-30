@@ -1,0 +1,362 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:1
+#: c4e5f421c343483bafc617c8ae989b15
+msgid "Create and Use Canned Responses"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:3
+#: 70e18efe52e64f43b42bb668bf1e2b8c
+msgid ""
+"Standardize recurring client messages, create shortcut triggers, share "
+"pre-written responses across departments, and insert templates into chat "
+"windows and record chatter in CURQ Discuss."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:5
+#: 9344aee223d7456e94224dd0bb74a1f9
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:6
+#: e2d976a573de4094973f8570ca792b5a
+msgid "Active user account with **Discuss / User** rights."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:7
+#: 78d1bcc816a34b9890268604e7d1a3a9
+msgid "Configured base system records and access permissions."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:11
+#: 6dd54c6cc38546aa88430ddea3117469
+msgid "1. Create Canned Responses"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:13
+#: e0c634a29b35474795477b15833360f2
+msgid "1.1 Create a Personal Canned Response"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:15
+#: 05d00f4fbdb64c658f03fdc481e3e98b
+msgid ""
+"Personal canned responses allow individual sales reps, customer service "
+"agents, or project managers to quickly insert reusable text snippets "
+"using a simple keyboard shortcut:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:17
+#: 89e3326b1a8b47e7856b3b3a5a2873b2
+msgid "Open the **Discuss** application from your main dashboard."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:18
+#: c19d5175f70f4d01b2f20101a40092ef
+msgid ""
+"In the top navigation bar, click **Configuration** and select **Canned "
+"Responses**:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:20
+#: 7092b09478274e6abff3e6e01cea54dc
+msgid "![Discuss configuration menu canned responses](../media/034.png)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:20
+#: 224351d68cd3435b8c9beb544e1fd6f2
+msgid "Discuss configuration menu canned responses"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:22
+#: ea7c9285d3444337a4cca703b5bc6857
+msgid ""
+"In the canned responses list view, click **New** (or click the top row of"
+" the editable table):"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:24
+#: 6bee71a437df46b78bd5f3117c29012b
+msgid "![Canned responses list view](../media/035.png)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:24
+#: e07c32f6b4b94948b20ed67b70dd3535
+msgid "Canned responses list view"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:26
+#: 000583da320a4af49485d848cf90af5d
+msgid "Configure the template fields:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:27
+#: 18a2f4d8ed2f443bbedfcb8d4ff678b3
+msgid ""
+"**Shortcut**: Enter the trigger keyword without the colon (e.g., `quote-"
+"followup`). The system will trigger this snippet when you type `:quote-"
+"followup`."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:28
+#: ce4caa7fa07640b3b43f1a919ab8a138
+msgid "**Substitution**: Type the full text body that will replace the shortcut."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:29
+#: bed9953e229e441f8de627942c315bf3
+msgid ""
+"**Description**: Enter an explanatory label (e.g., `Standard follow-up "
+"for open customer quotations`)."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:30
+#: b592ae49669f46c7b08cf30c1c8bdee6
+msgid ""
+"**Authorized Groups**: Leave this field blank to keep the template "
+"strictly personal to your account."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:31
+#: f26da717f181413998890d4aa09be0eb
+msgid "Click the cloud icon (or press `Enter`) to save."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:35
+#: 8e40140afac54e69aa08d7623729f501
+msgid "1.2 Create Shared Department Canned Responses"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:37
+#: 840acdf2bb254feea907c60218097b8e
+msgid ""
+"To enforce uniform brand messaging, consistent payment instructions, or "
+"approved legal disclaimers across an entire team:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:39
+#: df2c2d33da654166b65471e93d14fd8e
+msgid "Navigate to **Discuss > Configuration > Canned Responses**."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:40
+#: 4a72c486ced5436cadc96999fc0d7da9
+msgid "Click **New**."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:41
+#: 74a6e781774a41b997f6f7e908d0aed1
+msgid ""
+"Enter the **Shortcut** (e.g., `bank-details`) and **Substitution** text "
+"containing official corporate bank coordinates, IBAN, and payment "
+"remittance instructions."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:42
+#: fa694b25a7134bd1bfcac60b2627e9ec
+msgid "In the **Authorized Groups** field:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:43
+#: 3ef4df9d81304895a5acc36c23a487c2
+msgid ""
+"Click the dropdown and select one or more user groups (e.g., `Sales / "
+"User`, `Accounting / Accountant`, or `Helpdesk / User`)."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:44
+#: 37ebbedd09734ee8bfd52c197dc358bb
+msgid "Click the cloud icon to save."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:45
+#: fe77298ea0304fa5b5c7d10ca2d428b3
+msgid ""
+"The canned response is now available to every employee who belongs to the"
+" designated authorized groups."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:47
+#: 0d2bc3b9a1984461b999bb4625d7265e
+msgid ""
+"For field definitions (**Shortcut**, **Substitution**, **Description**, "
+"**Authorized Groups**) and personal vs. shared scopes, see [**Canned "
+"Response Field Specifications**](../settings-and-fields/03-voice-video-"
+"and-canned-responses-specifications.md#3-canned-response-field-"
+"specifications) and [**Canned Response Scopes**](../settings-and-"
+"fields/03-voice-video-and-canned-responses-specifications.md#31-canned-"
+"response-scopes)."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:51
+#: 5783581ffd3a478abadad536a6b55ee6
+msgid "2. Insert Canned Responses into Messages and Record Chatter"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:53
+#: 08011b5ede84412ca8bcee47311c9450
+msgid ""
+"Canned responses work across the entire platform, including channels, "
+"direct chats, and document chatter feeds on Sales Orders, CRM Leads, and "
+"Customer Invoices:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:55
+#: da746de739ae451398fd18012302b3ab
+msgid "Click inside any message composer box or chatter pane."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:56
+#: 86addb831e2d40369ad3ac806110eac0
+msgid ""
+"Type a colon (`:`) followed immediately by the initial letters of the "
+"shortcut (e.g., `:hello` or `:quote`):"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:58
+#: 4e7da6b1544943608efa89e6d9dc00a7
+msgid "![Canned responses colon shortcut composer](../media/036.png)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:58
+#: c7bcb94cf10e4df6a730dbafef80bcd0
+msgid "Canned responses colon shortcut composer"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:60
+#: 0dd83a645fdf41cf85ca755e8fd0bd08
+msgid ""
+"A suggestions dropdown appears displaying matching shortcuts, "
+"descriptions, and preview text."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:61
+#: 3af110cae0f140bb91dc41d8a6e385dd
+msgid ""
+"Select the desired snippet by pressing **Tab**, **Enter**, or clicking "
+"with your mouse."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:62
+#: d6dd1909049e4c23877b3447f88df3cc
+msgid "CURQ immediately replaces the shortcut with the full substitution text."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:63
+#: 8e95cde3d4ae4b7a9cbd5903016e2fbc
+msgid ""
+"Customize any dynamic values (such as customer names or dates) directly "
+"in the text before clicking **Send**."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:67
+#: 685ef1646f62480aa583175186b5344d
+msgid "3. Search, Filter, and Manage Canned Responses"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:69
+#: 5efadd30a1ef4cfc9402ca954234145d
+msgid "Organize and maintain your template library over time:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:71
+#: c79d17ab2afb46d290d416a6f8decae4
+msgid "Open **Discuss > Configuration > Canned Responses**."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:72
+#: 8af3de7944d6447382501b500eb0771d
+msgid ""
+"In the top search bar, use the default filter **My canned responses** to "
+"view templates you created personally."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:73
+#: 032078ae364d4b62bc29b138b2e61e34
+msgid ""
+"Remove the filter or select **Shared canned responses** in the Filters "
+"dropdown to inspect department-wide templates."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:74
+#: b85171610b23422797bd7376000f5d7b
+msgid "To edit an existing template:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:75
+#: a0b4396edc344b5cbb162597b704f1d5
+msgid "Click directly on the table row to open inline editing."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:76
+#: 57cbcde1869f438a9eaf2f1455625268
+msgid "Update the shortcut keyword, substitution text, or authorized groups."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:77
+#: 5dd7ae71ae1b492fad89c1ce53a27ca0
+msgid "To delete obsolete templates:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:78
+#: 561ff90582bd44bda4b76c8fcbff0ce5
+msgid "Select the checkbox next to the target template row."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:79
+#: 7a121d968793429cb9c7340acc2856e3
+msgid "Click the **Action** (Gear) menu at the top and select **Delete**."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:83
+#: 4bc1d9ae8037486ab4558e127bd95e01
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:84
+#: cf79616a857b440aaff9ff9f3e463e54
+msgid "[Collaborate Using Record Chatter](09-collaborate-using-record-chatter.md)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:85
+#: 235ca7943d604c00a94bb0a54b5fae97
+msgid ""
+"[Understanding Unified Business Communication and Chatter Architecture"
+"](../core-concepts/01-understanding-unified-business-communication-and-"
+"chatter-architecture.md)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:86
+#: 359081b7702f4f958debf26e09738c80
+msgid ""
+"[Voice, Video, and Canned Responses Specifications](../settings-and-"
+"fields/03-voice-video-and-canned-responses-specifications.md)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/06-create-and-use-canned-responses.md:87
+#: e2dec9b6347646c481710aa72f077ed2
+msgid ""
+"[Channel and Chat Settings Definitions](../settings-and-fields/01"
+"-channel-and-chat-settings-definitions.md)"
+msgstr ""
+

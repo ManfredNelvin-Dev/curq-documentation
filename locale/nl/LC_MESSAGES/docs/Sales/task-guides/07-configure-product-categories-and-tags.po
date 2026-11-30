@@ -1,0 +1,846 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:1
+#: ef2304ae1d2946c5a66415da293bfa5d
+msgid "Configure Product Categories and Tags"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:3
+#: b9381d98eb7a4c168b64589b08efcfe6
+msgid ""
+"Organize catalog items, browse and filter products in Kanban and List "
+"views, establish hierarchical category trees, configure warehouse removal"
+" strategies, set inventory costing methods, and manage centralized "
+"product tags in CURQ 18 Sales."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:6
+#: 302ce6b9f5e748a9a860a1e785d65cfa
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:7
+#: fefefa7814e54bd89ed10c6d22884909
+msgid "Access permissions as Sales Administrator."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:8
+#: cfd61c21761a47878048d0e7aadbec00
+msgid "Products registered in the catalog under **Sales > Products > Products**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:10
+#: 1559f8486b244339bc768759d5372051
+msgid ""
+"**Warning (Configuration Advisory):** Modifying product categories and "
+"tags requires administrative privileges. Because misconfiguration can "
+"lead to operational disruptions or workflow errors, configuration by a "
+"user administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:15
+#: 49b55ddc70f943bb8221432b5a59b8e3
+msgid "1. Browse, Search, and Filter Catalog Products"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:17
+#: 9d9a2846791f4d3992c7840e434b2aea
+msgid ""
+"Open the **Sales** app and click **Products > Products** (or **Products >"
+" Product Variants**)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:19
+#: 5e3e37b304a24b76be7480bf417754de
+msgid ""
+"![Products navigation menu dropdown showing Products and Product "
+"Variants](../media/053.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:19
+#: 9a9e2f59533d48e48ed4261ad2ff1039
+msgid "Products navigation menu dropdown showing Products and Product Variants"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:21
+#: b041d8a61c394697a239d0d7cc4584b4
+msgid "Switch between layouts using the view switcher icons at the top right:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:22
+#: 4299fcca4fe34394a6df43564ec7db24
+msgid ""
+"**Kanban Card View**: Displays visual cards with catalog pictures, "
+"prices, on-hand inventory levels, and variant counts."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:24
+#: aac53dd0a7b243c3b2f35b97785fa9af
+msgid "![Products catalog in Kanban card view](../media/066.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:24
+#: ab577b37aba34419adaf95370bffe15f
+msgid "Products catalog in Kanban card view"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:26
+#: e52e63c946e64e438b7824b8bc3a017e
+msgid ""
+"**List View**: Displays an expandable table showing internal references "
+"(SKUs), names, sales prices, costs, stock levels, and units of measure."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:27
+#: fab63c2210814b7b9adcb36e500f47c5
+msgid ""
+"Click into any product row or card to open the master product overview "
+"form:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:29
+#: ec3bcc0749444fd39ad3e5bbb4ca2e89
+msgid ""
+"![Product detail form showing General Information, Attributes & Variants,"
+" and Sales tabs](../media/067.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:29
+#: d1924ca7964c4b82ac69d8543d1f1b32
+msgid ""
+"Product detail form showing General Information, Attributes & Variants, "
+"and Sales tabs"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:31
+#: fa01ca44ce354ad285db7399caa4ed1b
+msgid "**Search and Filter Results**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:32
+#: 6e0c309b1b154b3083368dfe3f957e93
+msgid ""
+"Type a product name, internal reference SKU *(e.g., `[FURN_5555]`)*, or "
+"scan a barcode into the top search bar."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:34
+#: feda3364501b4220969acb6817b2b378
+msgid ""
+"![Products search bar dropdown showing Filters and Group By "
+"options](../media/068.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:34
+#: d1d02e1e04f94d0bb1ed3d92cf7c1fc7
+msgid "Products search bar dropdown showing Filters and Group By options"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:36
+#: 93c2a729b7ea474ca4f619aee4fd19e4
+msgid ""
+"Select filter toggles: **Sales** (active items), **Services**, **Goods**,"
+" or **Combo**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:37
+#: ffd66428fa3742d686000b150c928321
+msgid ""
+"Under **Group By**, choose **Product Type** to separate items into "
+"distinct columns:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:39
+#: 85876f247b064211aa98e6b5996d4a51
+msgid "![Products catalog grouped by Product Type](../media/069.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:39
+#: bad58f5a9b7140c6988f22cc361d346b
+msgid "Products catalog grouped by Product Type"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:41
+#: 6ec0dc02ea2b4a31a2357d61a095f54d
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Quotation and Sales Order Field Definitions"
+"](../settings-and-fields/01-quotation-and-sales-order-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:45
+#: df16da39d7d2494797b48cdc339c4017
+msgid "2. Product Category Hierarchy and Logistic Rules"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:47
+#: d8c844922884433896420dfdaa7ad83e
+msgid "2.1 Create a Product Category and Hierarchy Tree"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:49
+#: a38510c0d88c441897f38b9a791c8234
+msgid ""
+"Product categories organize catalog items into structured accounting and "
+"logistical groups:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:51
+#: f54babaf01db4be49067e00cfce295a3
+msgid ""
+"In the top navigation bar, click **Configuration > Products > Product "
+"Categories**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:53
+#: 38020766455c4a2bb7b4de3566410943
+msgid ""
+"![Configuration menu dropdown showing Product Categories highlighted "
+"under Products](../media/070.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:53
+#: 69fba1e4738f46abb6dfa1a451ceb262
+msgid ""
+"Configuration menu dropdown showing Product Categories highlighted under "
+"Products"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:55
+#: 10418ec173154288991b9879a2032a1b
+msgid ""
+"Review the list of existing categories arranged by their full "
+"hierarchical path *(such as `All / Saleable / Office Furniture`)*:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:57
+#: 569b437f386e49b5bc7dc32fa20d183b
+msgid ""
+"![Product Categories list view displaying hierarchical category "
+"paths](../media/071.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:57
+#: af6e8860d37d48a08c1bb164b5d62ee0
+msgid "Product Categories list view displaying hierarchical category paths"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:59
+#: 7ca623cae78045639afcf4862822512b
+msgid "Click **+ New** at the top left of the list view."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:61
+#: fcd112fe83e94564a106e4054c168075
+msgid ""
+"![Product Categories list view with New button "
+"highlighted](../media/072.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:61
+#: 0d05e333a99448d39051e38493590714
+msgid "Product Categories list view with New button highlighted"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:63
+#: 88a56169d7ee419c8475a079191a9e3a
+msgid "Configure core identity fields:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:64
+#: 35e222b8bd104b0ba1a149aa183aa162
+msgid ""
+"**Category**: Enter a clear name *(e.g., `Office Furniture` or "
+"`Consumables`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:65
+#: 420ed6e0fa76420fb441b1beee8ecfee
+msgid ""
+"**Parent Category**: Select the broader classification this group belongs"
+" to *(such as `Saleable` or `All`)*, or leave empty for a top-level "
+"category."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:67
+#: 0f3600e1d67f4c0f977e52910c2d4d66
+msgid ""
+"![Product Category form view showing name, parent category, logistics, "
+"and costing method](../media/073.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:67
+#: abdde474d137448c93659b5996c73aba
+msgid ""
+"Product Category form view showing name, parent category, logistics, and "
+"costing method"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:71
+#: d7a89884b1324226b2318705362afc77
+msgid "2.2 Configure Warehouse Logistics and Packaging Rules"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:73
+#: 020254c1005e4b74ab2d10dac78c14e9
+msgid "Under the **Logistics** section of the category form:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:75
+#: f625f377f7e64e97991a0c47ba6f5ea5
+msgid ""
+"**Force Removal Strategy**: Select how warehouse pickers retrieve goods "
+"when fulfilling orders:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:76
+#: 616da989396b46b998aaf17bd50c1476
+msgid ""
+"**First In First Out (FIFO)**: Picks the oldest available inventory lots "
+"first (essential for goods with shelf-life concerns)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:77
+#: e483df51341b4294b984925339440580
+msgid "**Last In First Out (LIFO)**: Picks the most recently received lots first."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:78
+#: 0ca8f1d099d5407a90ffa68c27435f26
+msgid ""
+"**Closest Location**: Routes pickers to the nearest physical stock bin to"
+" optimize travel time."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:79
+#: 8ae927737fea449a95da8c733b882c7d
+msgid ""
+"**Least Packages**: Selects larger packages to minimize picking "
+"operations."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:80
+#: 141fced4caee4966bfbe209ad2f361d5
+msgid "**Reserve Packagings**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:81
+#: de5109c761e9415aa7f542f7b6926dd7
+msgid ""
+"**Reserve Only Full Packagings**: Prevents splitting packaging "
+"containers. If an order requests 2 pallets (1,000 units each) and only "
+"1,600 units are in stock, CURQ reserves only 1 full pallet (1,000 units),"
+" leaving 600 units unreserved."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:82
+#: bf5ca3c8307145f4963100d291b963ac
+msgid ""
+"**Reserve Partial Packagings**: Allows breaking open boxes or pallets to "
+"fulfill orders up to available stock."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:86
+#: 5ab114fa96e64b80a4f31b8c5a90a2b8
+msgid "2.3 Configure Costing and Inventory Valuation Methods"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:88
+#: 6849a346191b40c9b7ff3c4953979232
+msgid ""
+"Under the **Inventory Valuation** section, establish how CURQ values "
+"items in this category:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:90
+#: 847fd2b44a5543cc943bcae1fa849254
+msgid "**Costing Method**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:91
+#: f9f5cd4734054653b4a2a560d8354820
+msgid ""
+"**Standard Price**: The cost is managed manually by entering an amount in"
+" the **Cost** field on each product record. Vendor purchases do not alter"
+" the recorded cost."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:92
+#: 3806ef86d810464494704f5b93101764
+msgid ""
+"**Average Cost (AVCO)**: CURQ recalculates the cost automatically as a "
+"weighted average upon receiving each vendor shipment: $$\\text{New Cost} "
+"= \\frac{(\\text{Current Qty} \\times \\text{Old Cost}) + "
+"(\\text{Received Qty} \\times \\text{Purchase Price})}{\\text{Total New "
+"Qty}}$$"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:94
+#: 1e56498e249148398c3db5fdaeb606c6
+msgid ""
+"**First In First Out (FIFO)**: Costs sold products based on the exact "
+"purchase invoice price of the oldest available inventory lot."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:95
+#: 4c8b08634bf943c4ad4349b43c8440d8
+msgid "Click the cloud icon to save."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:99
+#: b37454d15baf419891d5fa8789f5aa26
+msgid "3. Create and Manage Centralized Product Tags"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:101
+#: c72d8dc836b14b5e840c1b5c2a1d1be2
+msgid ""
+"Unlike categories (where every item has exactly one category), tags allow"
+" multiple labels to be attached across products and variants:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:103
+#: 3062f089dfbf43cb98820b15ac97e7b9
+msgid "Navigate to **Sales > Configuration > Product Tags**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:105
+#: 3afb3f269c8945b392870fb3a31913ed
+msgid "![Access product tags menu](../media/074.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:105
+#: d434658367f24712b186238e2dd63c0d
+msgid "Access product tags menu"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:107
+#: 04a24cebb9a34ad9825de1b8ee3b9f71
+msgid "Review configured tags, their display sequence, and linked items:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:109
+#: 083c634bc2784b8e9ea466c979bdf2fb
+msgid "![Product tags list view](../media/075.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:109
+#: d2e83147e323445b968a5cdfadde5081
+msgid "Product tags list view"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:111
+#: 039c871596a24bbbafcd8a8231849179
+msgid "Click **+ New**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:112
+#: 78821fa615034762a8d7b3b1bd469d3d
+msgid ""
+"In the **Name** field, enter a concise label *(e.g., `Bestseller`, `Eco-"
+"Friendly`, `Fragile`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:113
+#: 76ad1d1cd6c94fbda8836ae001d0c8db
+msgid "Manage tag scopes:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:114
+#: f1e562c94c5e4351be4902f275a99f86
+msgid ""
+"**Product Templates tab**: Click **Add a line** to attach this tag to a "
+"master product across all its variations:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:116
+#: 4951a9c23c0b4f3da37eafe915438fbb
+msgid ""
+"![Product Tag form view showing Name field and Product Templates tab with"
+" Fair Phone 5 assigned](../media/076.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:116
+#: 0185d6bd699c43009708900134b005ab
+msgid ""
+"Product Tag form view showing Name field and Product Templates tab with "
+"Fair Phone 5 assigned"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:118
+#: 36015b51b4ea4af5a8a79cd68a11ee14
+msgid ""
+"**Product Variants tab**: Click **Add a line** to attach this tag "
+"exclusively to specific variants *(such as tagging only the White finish "
+"of a smartphone)*:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:120
+#: 80a4e97606304f31baebb838d1cfd1a7
+msgid "![Product tag variants tab](../media/077.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:120
+#: cd4bffdcac594b9f834eb9724726d4f6
+msgid "Product tag variants tab"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:122
+#: fdbfa783dcec48018cbeddce8f809183
+msgid ""
+"**All Products tab**: Displays the consolidated list of every variant "
+"covered by this tag:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:124
+#: 0245911af6754fad981f6ac0e26e1976
+msgid ""
+"![Product Tag form view showing All Products tab listing all variants "
+"using this tag](../media/078.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:124
+#: e3323296c4a84879820b858c62685ae5
+msgid ""
+"Product Tag form view showing All Products tab listing all variants using"
+" this tag"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:126
+#: e182e27c40da410bb735f1fe49d38ea9
+msgid ""
+"**Reorder Tag Sequences**: In the list view, hover over the drag handle "
+"on the far left of any row and drag it up or down. The sequence controls "
+"the order in which badges appear on product pages and search filters."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:130
+#: b8c45ef9752147e9b6c65196eb645b58
+msgid "4. Assign Categories and Tags to Products"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:132
+#: 48802f26975c473e8a199a452a92c9b7
+msgid "**Assign Category to Product**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:133
+#: 7a81ae6648be46958b7c1cc26887d2ab
+msgid "Open **Sales > Products > Products**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:134
+#: bc5ad358cd7a4031a95b7bc5381dfe09
+msgid ""
+"Under the **General Information** tab, set the **Product Category** field"
+" *(e.g., `All / Saleable / Office Furniture`)*:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:136
+#: 5ee9f78f1ddc450ea51aa664809378e8
+msgid ""
+"![Product template form showing Category field assigned under General "
+"Information tab](../media/079.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:136
+#: 446171e6250b481a8f7da906599f7765
+msgid ""
+"Product template form showing Category field assigned under General "
+"Information tab"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:138
+#: 12f69766bfd8493782bbfa9036c43552
+msgid "**Group Products by Category in Kanban**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:139
+#: 186481f2469d4045be6e99fe857e10d8
+msgid "In **Sales > Products > Products**, switch to the **Kanban** card view."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:140
+#: af97b3ed7208411990412be9d0924b7b
+msgid ""
+"In the search bar dropdown, open **Group By** and select **Product "
+"Category**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:141
+#: b97c9753fa354689a70eeb518801939d
+msgid ""
+"CURQ organizes the screen into category columns showing products and "
+"stock levels:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:143
+#: 173040d55b274391881f075086973376
+msgid "![Products grouped by category Kanban view](../media/080.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:143
+#: 0770a4d5697b4df3a6775b883a8c3d48
+msgid "Products grouped by category Kanban view"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:145
+#: 8a9ce365c5054dcab405a6bee52b8e64
+msgid "**Apply Category-Wide Pricing in Pricelists**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:146
+#: a706ca8c4ab0459e8f167f1f5e8c8fdb
+msgid "Open **Sales > Products > Pricelists** and select an active list:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:148
+#: 169e9c83045848508fb0e70793437beb
+msgid "![Products navigation menu dropdown showing Pricelists](../media/081.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:148
+#: b331612edbc548049cc471ea308dffe4
+msgid "Products navigation menu dropdown showing Pricelists"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:150
+#: 26a6e8781cbc4bf68e1b119a62d9f55b
+msgid ""
+"In **Price Rules**, click **Add a line**, set **Apply To** to **Product "
+"Category**, and choose your category."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:151
+#: 3f792c572c414633867606d365f79c6b
+msgid ""
+"Enter a discount percentage or formula. The rule applies automatically to"
+" all products inside this category and its subcategories:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:153
+#: 1542b110944b45e2b9d9f28179f59165
+msgid "![Pricelist rule category modal](../media/082.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:153
+#: 691c3be393fd4e1cb01a152a0a95418b
+msgid "Pricelist rule category modal"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:155
+#: 06d2e39fa5b94f4d88647cbfb61142cc
+msgid "**Assign Tags to a Master Product**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:156
+#: 3f50d5c5df4f4005bfbf5b55837a1599
+msgid "Open the product form and click the **Sales** tab."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:157
+#: a0fe3e5e74d943678b3a3aac0fd77ed6
+msgid "Under **Extra Info**, click the **Tags** field and select or type tags:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:159
+#: d579faac7c554bdeb8818109559c5cdf
+msgid ""
+"![Product template form showing Sales tab and Tags field highlighted "
+"under Extra Info](../media/064.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:159
+#: 3eb0fe65244045f3bb03b7c30a145e0b
+msgid ""
+"Product template form showing Sales tab and Tags field highlighted under "
+"Extra Info"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:161
+#: 342f79baecf34302b96e24ac1b4c68d4
+msgid "**Assign Tags to an Individual Variant**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:162
+#: 9abb33ac444d471baa727f9d9d3ee9c5
+msgid "Click the **Variants** stat button on the product form:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:164
+#: 020ada0c8188415fb48640abbbfbb148
+msgid ""
+"![Product template form showing Variants stat button "
+"highlighted](../media/083.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:164
+#: 8433e2801ab14b6a9f697ebcca16fc02
+msgid "Product template form showing Variants stat button highlighted"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:166
+#: d58743c33ece4f7b9cd4663ed295f238
+msgid "Review the filtered list of variants for this template:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:168
+#: 10f81f0bc60d4940b64220d186bf0e61
+msgid ""
+"![Product Variants list view filtered by product "
+"template](../media/084.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:168
+#: 529dda2707474b06bba4e49e29fd6409
+msgid "Product Variants list view filtered by product template"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:170
+#: c0d4491200184c6caeae040772ecb461
+msgid "Select a specific variant and open its form."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:171
+#: 3ecc24f797df4e85a608f7724dc39f4c
+msgid "In the **Variant Tags** field, assign variant-specific labels:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:173
+#: a55ee3cd1b004e958d689d917151550e
+msgid "![Product variant form showing variant tags assignment](../media/085.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:173
+#: 1c2d8e43bff5496db412ad85bf29b5c6
+msgid "Product variant form showing variant tags assignment"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:175
+#: 658a0ee310c14d89bb99f47dd2047842
+msgid "**Group Products by Tags in Kanban View**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:176
+#: bd16f07b89bf4a699fb6b9e826e0907f
+msgid "Open **Sales > Products > Products** in Kanban view."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:177
+#: b4eb3b09eb5b489a8f71b95584b012dd
+msgid ""
+"Open **Group By** in the search bar and select **Tags**. Products display"
+" organized into tag columns:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:179
+#: 2310e76aecb04177b26c03efe15fccbf
+msgid "![Products grouped by tags in Kanban view](../media/086.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:179
+#: 146b6e0ed5fd4fb4bc31ff7cd56d2efa
+msgid "Products grouped by tags in Kanban view"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:183
+#: a3b9be7d097f426e8c5933ad2f95a848
+msgid "5. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:185
+#: 821fd6b3cd564d0f8e1a2eebb70d7181
+msgid ""
+"**Preventing Circular Hierarchy Loops**: CURQ prevents setting a category"
+" as its own parent or choosing a descendant sub-category as a parent. If "
+"an error occurs, verify the category hierarchy tree."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:186
+#: 5ffc9ec7b7af4bc6aafa76fa8816f7f6
+msgid ""
+"**Protected System Categories**: Top-level root categories *(such as "
+"`All` and `Saleable`)* are protected from deletion to safeguard system "
+"costing integrity."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:187
+#: 4f90de1da7514055b932c6c9677b8ecf
+msgid ""
+"**Variant Already Tagged Through Master Template**: If an individual "
+"variant is unavailable for selection under the **Product Variants** tab "
+"on a tag, check the **Product Templates** tab. If the parent product "
+"template is already linked, all of its variants already inherit the tag "
+"automatically."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:188
+#: c2a9a8ac07404df3b78cd3958df8e45d
+msgid ""
+"**Filtering Archived Products**: To view discontinued or archived items, "
+"click into the search bar, open **Filters**, and check **Archived**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:192
+#: 4a09db4b38374a2ca6bd6ec8cf288eee
+msgid ""
+"**Tip (Advised Settings):** Maintain a hierarchical category structure "
+"(Category / Subcategory) aligned with the balance sheet inventory "
+"valuation accounts."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:196
+#: 57e5c83d1bc84e28a887f9f57f32efc4
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:197
+#: eeaa42c468934f628d813a0badd70ab8
+msgid ""
+"[Configure Products and Product Variants](./06-configure-products-and-"
+"variants.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:198
+#: ea1e6d04224042349e907855c045a367
+msgid ""
+"[Configure Pricelists and Pricing Rules](./08-configure-pricelists-and-"
+"pricing-rules.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:199
+#: 673e3f6f33814311923ad22bb77b4727
+msgid ""
+"[Quotation and Sales Order Field Definitions](../settings-and-fields/01"
+"-quotation-and-sales-order-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/07-configure-product-categories-and-tags.md:200
+#: e7273a38fecd4187827175b0bb338ccc
+msgid ""
+"[Sales Configuration and Delivery Settings](../settings-and-fields/03"
+"-sales-configuration-and-delivery-settings.md)"
+msgstr ""
+

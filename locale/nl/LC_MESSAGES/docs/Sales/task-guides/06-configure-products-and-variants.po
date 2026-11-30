@@ -1,0 +1,722 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:1
+#: 437e49df76434b4f996de69cbb369dd8
+msgid "Configure Products and Product Variants"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:3
+#: 173ccf1252134339b573ae2f666d8f4b
+msgid ""
+"Create master product catalog items, configure attributes and variations,"
+" set variant price surcharges, and assign catalog tags in CURQ 18 Sales."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:6
+#: c7f35987970d441b9328e5facf52ea71
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:7
+#: a61f0ebd087f485ab14e089b1598ae4f
+msgid ""
+"To manage multi-attribute items, verify that **Variants** is enabled in "
+"**Sales > Configuration > Settings**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:9
+#: e08b2e7ac3d04d998a6a2945f0a4bd98
+msgid "![Enable variants setting in Sales settings](../media/052.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:9
+#: 478a90839f794bd5bd50b874dfb80a6d
+msgid "Enable variants setting in Sales settings"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:11
+#: 0b3c86b8450c469ead75634d967ccd53
+msgid ""
+"**Warning (Configuration Advisory):** Modifying products and variants "
+"requires administrative privileges. Because misconfiguration can lead to "
+"operational disruptions or workflow errors, configuration by a user "
+"administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:16
+#: 53080c1f1a9c4b2785482003c6b8571b
+msgid "1. Product Master and Variant Configuration"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:18
+#: b89b6d59867a4586812439029fb2d00f
+msgid "1.1 Create a Master Product"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:20
+#: e26502a3f2ef4bd6b70e8bba54ca4dd5
+msgid "Navigate to **Sales > Products > Products**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:22
+#: 0a17385ebe6d40eda5b949a796306c25
+msgid "![Products navigation menu dropdown showing Products](../media/053.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:22
+#: 2f550c5f96794c70aa3e24601f9cb65e
+msgid "Products navigation menu dropdown showing Products"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:24
+#: a24c8f1e0fe747d28068da32fbad97b2
+msgid ""
+"In the products catalog view, click **+ New** to open a blank product "
+"template form."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:26
+#: 626da3c6ea104bb3abf4dae060297569
+msgid "![Create new product button](../media/054.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:26
+#: 3f0402d81fd94594bdf36e41a4d4967c
+msgid "Create new product button"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:28
+#: a6c4f2ce8ef44974a763ce8da7802bed
+msgid "In the top title field, enter the product name *(e.g., `Fair Phone 5`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:29
+#: 419943c735174bdcaa91d51282c9a751
+msgid "Under the **General Information** tab, configure core attributes:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:30
+#: e6e0eb0a929a41f3be429d0bba9d5bc3
+msgid "**Product Type**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:31
+#: aa0e38e27e09458dad3e4e38a4b9951e
+msgid ""
+"**Goods**: Tangible physical products tracked with stock inventory or "
+"consumable supplies."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:32
+#: b4c445738d6249d4a3b815a95e03cc23
+msgid ""
+"**Service**: Intangible services, consulting hours, or maintenance "
+"agreements."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:33
+#: e384dbab7057456cb723acb4d9799289
+msgid "**Combo**: Bundled choices across multiple products."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:34
+#: baecf4340a224933af6c86c646b4cff3
+msgid ""
+"**Invoicing Policy**: Choose **Ordered quantities** (billed on order "
+"confirmation) or **Delivered quantities** (billed on validated warehouse "
+"shipment)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:35
+#: 0085d02eae334827859a2be63099dc6f
+msgid ""
+"**Sales Price**: The standard base selling price excluding taxes *(e.g., "
+"`€ 199.00 per Units`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:36
+#: 6525e17efad84dca8a6c516a1d706190
+msgid ""
+"**Sales Taxes**: Select applicable customer sales tax rates *(e.g., "
+"`Verkopen - BTW hoog (21%)`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:37
+#: a99601c32764411f8b3397a6415ef2da
+msgid ""
+"**Purchase Taxes**: Select vendor procurement taxes *(e.g., `Inkopen - "
+"BTW hoog (21%)`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:38
+#: 1b1c9700e255489597f1b152f59bedd5
+msgid ""
+"**Category**: The internal accounting classification *(e.g., `All / "
+"Software` or `All / Physical`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:40
+#: 739b8b58e10642fd8ff4a71daf556ac5
+msgid "![Product form general information](../media/055.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:40
+#: 1751314a4f634c3688567a19949f8c3b
+msgid "Product form general information"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:42
+#: 761537580f47416a8a9f0b3232cdde24
+msgid ""
+"In the top-right corner, click the camera icon to upload a high-"
+"resolution catalog photo."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:46
+#: 028803b72bf647ebb57eae0b6d3a6fd1
+msgid "1.2 Configure Global Attributes and Values"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:48
+#: 1d3ef88a0f0240c495a44094ff3613d7
+msgid "Before assigning variations, define reusable product dimensions:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:50
+#: f0df8064e9cb4cf892a9ccfc5440d1d1
+msgid "Navigate to **Sales > Configuration > Attributes**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:52
+#: 8011930de8d44e1a9cb36dff854f76d8
+msgid "![Access Attributes menu under Configuration](../media/056.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:52
+#: b623d352411449938f873888a7c657f1
+msgid "Access Attributes menu under Configuration"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:54
+#: 668699b17b9f4af7956d1226190d49b5
+msgid ""
+"![Product attributes list view with New button "
+"highlighted](../media/057.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:54
+#: d860282ffffa472188a4c09d637695e1
+msgid "Product attributes list view with New button highlighted"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:56
+#: dccbbfab3c6c48c9a154a9c37a5e8156
+msgid "Click **+ New** to create an attribute *(e.g., `Color`, `Brand`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:58
+#: ecc8b17a7fa444e88b69d3503e6a5c8c
+msgid ""
+"![Attribute configuration form showing display types, variant creation "
+"modes, and attribute values table](../media/058.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:58
+#: c021cc6314bb4e4595635bb8905ce238
+msgid ""
+"Attribute configuration form showing display types, variant creation "
+"modes, and attribute values table"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:60
+#: 4a7de8acc08b42f1ba7055c28462cedf
+msgid "Configure display and generation behavior:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:61
+#: fe9643cf3dab40ab938fbf540fc7b73e
+msgid "**Attribute Name**: Enter the dimension label *(e.g., `Color`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:62
+#: b63d8eb53cb64cfa9314743eb7a397b2
+msgid "**Display Type**: Choose how options render on quotes and portal views:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:63
+#: 4579f78c0bb4447ba08278274520d248
+msgid "**Radio**: Circular radio buttons for short text lists."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:64
+#: 804611dea0b842848e7954677ad4aab8
+msgid "**Pills**: Clickable interactive buttons."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:65
+#: 562be4b4f77a493098bce6958faaee0f
+msgid "**Select**: Compact dropdown selector for extensive value lists."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:66
+#: a859acc8bffc4a06854dab2f9b4301af
+msgid "**Color**: Visual color swatch circles with HTML hex codes."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:67
+#: b071e04d324144dd8d7f17634549fc83
+msgid "**Multi-checkbox**: Checkboxes allowing multi-value selection."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:68
+#: e8e6016ed35448b4adb3b13cea84d0df
+msgid "**Variant Creation**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:69
+#: 9bb1f38e0790462bab78f2d9ebdeacd2
+msgid ""
+"**Instantly**: Automatically generates every possible variant SKU the "
+"moment the product is saved."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:70
+#: d59cfe0b8f8f437799b0e516a1cb9e6d
+msgid ""
+"**Dynamically**: Generates a variant record only when that specific "
+"option is first selected on a quotation."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:71
+#: e66fdb09ed0c40d695014efa47b541a0
+msgid ""
+"**Never**: Treats the attribute as a purely visual customization without "
+"generating separate database SKUs."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:72
+#: 95c257e6cbb14974b1fb2828964193eb
+msgid ""
+"**eCommerce Filter**: Set visibility in online catalogs to **Visible** or"
+" **Hidden**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:73
+#: 29e1c91dc9ae438ea13a0d49972aa6fd
+msgid ""
+"In the **Attribute Values** table, click **Add a line** to enter each "
+"value *(e.g., `Black` with extra price `10.00`, `White` with `0.00`, "
+"`Orange` with `15.00`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:77
+#: 8c9106325cac4473a3e037a0a7aa14e0
+msgid "1.3 Configure Attributes and Generate Variants on a Product"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:79
+#: 29b88e849ceb4bcf8ec578db4278ee99
+msgid ""
+"On the product form (e.g., `Fair Phone 5`), click the **Attributes & "
+"Variants** tab."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:80
+#: c584fe51b34547448649b483d8ccafe5
+msgid "Click **Add a line**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:82
+#: 51badb71de054131ac3abea83563d258
+msgid "![Product attributes and variants tab](../media/059.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:82
+#: 1910cb27b22b43ae96d27744935c1dca
+msgid "Product attributes and variants tab"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:84
+#: 1557f9d613394942b83767cd9578e458
+msgid "In the **Attribute** column, select an attribute *(e.g., `Color`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:85
+#: 84a1e52ce8a44d1e8a3c08fb9de55240
+msgid ""
+"In the **Values** column, select all available choices *(such as `Black`,"
+" `White`, `Orange`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:86
+#: ee743cdcc2b946479f4669e953616821
+msgid "Repeat for additional dimensions if needed."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:87
+#: 74e32d61a96f4bb3abf7c555ae4b84e7
+msgid ""
+"CURQ computes the matrix and generates individual variant records "
+"automatically. A smart button labeled **Variants 3** appears in the top "
+"stat bar displaying the count."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:91
+#: 56907ed0342f44ce9a380d12286b1586
+msgid "1.4 Set Variant Price Extras, Exclusions, and Costs"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:93
+#: b4b85fb5849c403398b93fc4a6b3dd51
+msgid ""
+"If specific variations incur higher manufacturing expenses or warrant "
+"premium pricing:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:95
+#: 2ee0f358566b44e49ac6f77644c2d1b0
+msgid ""
+"On the **Attributes & Variants** tab, click the **Configure** button next"
+" to an attribute row (e.g., next to `Color`)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:96
+#: 0bc806f3e6fd40f7aa062bd35a389feb
+msgid "In the **Product Variant Values** list:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:97
+#: c8035ae1198443baa60391600582343e
+msgid ""
+"In the **Extra Price** column, enter or verify the surcharge *(e.g., `€ "
+"10.00` for Black, `€ 0.00` for White, `€ 15.00` for Orange)*. When a "
+"salesperson or portal customer selects a variant, CURQ automatically "
+"appends the extra price to the product base price."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:99
+#: 4a8dd013b5e749558202dc4385e38ca3
+msgid "![Configure dynamic fields modal](../media/060.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:99
+#: 0eb7a96d26cd4a5ba717f317e5b88812
+msgid "Configure dynamic fields modal"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:101
+#: 1e813ab422314274ac1701569e46ac05
+msgid "**Configuring Incompatible Variant Exclusions**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:102
+#: c4db74d841d5459b83949738e97f5a27
+msgid "Click into an attribute value row (e.g., `Black`) to open its detail form."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:103
+#: f858632b807a4e0298aadb4eab2e40ce
+msgid ""
+"View the assigned **HTML Color Index** *(e.g., `#150f0f`)* and **Extra "
+"Price** *(e.g., `€ 10.00`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:104
+#: 7f06a645ebd94669b6dfc89591d806cf
+msgid ""
+"Under the **Exclude for** table, click **Add a line** to establish "
+"conditional exclusions that prohibit invalid product or attribute "
+"combinations."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:106
+#: 7fe8a3c2d5104123a7460a9e959217d4
+msgid ""
+"![Product variant value detail form showing extra price and exclude for "
+"table](../media/061.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:106
+#: aa010742606d496496f4e199c92f8274
+msgid ""
+"Product variant value detail form showing extra price and exclude for "
+"table"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:108
+#: 40d2fc2dc42d45de867d4e5f1bc9d6f1
+msgid "**Setting Variant-Specific Costs**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:109
+#: 181193f9e4044667a39b94bc6823a339
+msgid "Return to the product form and click the **Variants** stat button."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:110
+#: f234f8c2d4104dfbb24e8ed35b0b2be1
+msgid "Click into a specific variant record."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:111
+#: e0db5ee02cb04ec59d9b2fb734635ba1
+msgid ""
+"Under **General Information**, enter the exact procurement **Cost** for "
+"this specific SKU."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:113
+#: 9d8606924e8a40458ff97d6e9dcc7df5
+msgid "![Product variants cost column](../media/062.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:113
+#: c9191fbbfd424daeae8f9bc30c29113a
+msgid "Product variants cost column"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:115
+#: bdbce9e6afe244058f18239efff0d55c
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Quotation and Sales Order Field Definitions"
+"](../settings-and-fields/01-quotation-and-sales-order-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:119
+#: 483cc67d88804665995a66a68103c4ef
+msgid "2. Configure Sales Tab, Upsell Products, and Customer Descriptions"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:121
+#: 2464a22c025641cca0f64c3fdaa0c1a8
+msgid ""
+"Open the **Sales** tab on the product template form (e.g., `Fair Phone "
+"5`):"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:123
+#: 5b72c607ee7b4f708febd750706ff3d0
+msgid ""
+"![Sales tab options showing upsell products, eCommerce tags, quotation "
+"description, and sales warnings](../media/063.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:123
+#: 9bc221bf854f47bf9bd0ef23d6d27a5d
+msgid ""
+"Sales tab options showing upsell products, eCommerce tags, quotation "
+"description, and sales warnings"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:125
+#: 81817ab7c4f74cb2bdf9e99cf473f4c0
+msgid "**Upsell and Cross-Sell Recommendations**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:126
+#: 0ec07818005c4341ad403431ba3fc8e8
+msgid ""
+"In the **Optional Products** field, select complementary items *(such as "
+"protective cases, chargers, or cables)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:127
+#: 16238f663c554c6d8d9c16e95b7c8242
+msgid ""
+"When this product is quoted, these optional items appear automatically on"
+" customer portal quotation views, allowing clients to add them with a "
+"single click before digitally signing."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:128
+#: b2da148ed9664cdfb410830fab395bfc
+msgid "**Product & eCommerce Tags**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:129
+#: 849e53b71a8d41628cea6165032d31ee
+msgid ""
+"Assign categorization labels *(e.g., `Phone`)* under **eCommerce Shop > "
+"Tags** to group and filter products quickly in the catalog."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:131
+#: 14b45a02993f437590ea45d88e85608f
+msgid "![Product form tags assignment](../media/064.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:131
+#: f77fcfea8a9f4e9691d142a406132a85
+msgid "Product form tags assignment"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:133
+#: 909d25858de34c608704556f3d1f0073
+msgid "**Quotation Description**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:134
+#: ac3687fdc28b4de893502d031e9ae8dd
+msgid ""
+"In the **Quotation Description** box, enter customer-facing technical "
+"specifications or marketing copy. Anything typed here prints directly "
+"under the product line on quotation PDFs, the portal view, and customer "
+"invoices."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:138
+#: a44e1c8fbeab470283a663c0cdcb93e1
+msgid "3. Selling Product Variants on Quotations"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:140
+#: b53cd73721e34e2d9f2427d60b0f71cf
+msgid "When adding multi-attribute products to a sales quotation:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:142
+#: e1a2f83aff294129a263f9d858d1330f
+msgid "**Product Configurator Modal**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:143
+#: 95f4390882c34a15b7de9fe813012ba6
+msgid ""
+"When adding a product template with variants (e.g., `Fair Phone 5`), CURQ"
+" displays the **Configure your product** pop-up modal."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:144
+#: bbd264f67fcb471b97d70fa1ed2fce10
+msgid ""
+"Select options using visual color swatches *(Black, White, Orange)*. CURQ"
+" calculates the price in real time *(e.g., € 199.00 base + € 10.00 = `€ "
+"209.00` for Black)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:145
+#: 8f9c7eb0a5634f36a8f7866fed8ebf02
+msgid ""
+"Adjust the quantity and click **Confirm** to add the configured variant "
+"to the order lines."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:147
+#: 603987ecd07242f69ed584da00d5a7f6
+msgid ""
+"![Configure your product pop up modal on quotation line showing Fair "
+"Phone 5 color swatches and computed price](../media/065.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:147
+#: 32db26893bcf4e2a8f6592b9f769ed7e
+msgid ""
+"Configure your product pop up modal on quotation line showing Fair Phone "
+"5 color swatches and computed price"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:149
+#: ea42812d178f48798e2422803621a956
+msgid "**Order Grid Entry Modal (Matrix Entry)**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:150
+#: 9659937bbdd44fc888f98e0c6d59f5b0
+msgid ""
+"If **Variant Grid Entry** is active, CURQ displays a tabular grid *(e.g.,"
+" sizes on rows, colors on columns)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:151
+#: c408167d9ff44c298011534d37f2975b
+msgid ""
+"Enter quantities directly into grid cells. Incompatible or excluded "
+"combinations appear crossed out."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:155
+#: 22ecd6331d1e44dfa71411bd71db7074
+msgid "4. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:157
+#: 768553bc3023464a8109edff2a57f872
+msgid ""
+"**\"Cost\" Field Hidden on Master Product Form**: When a product template"
+" has multiple variants, CURQ intentionally hides the master cost input "
+"because each variation may have a different manufacturing cost. Open the "
+"**Variants** smart button and set the cost directly on each individual "
+"variant card."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:158
+#: 2124a13e9f4e48e4a51e123d924509fd
+msgid ""
+"**Archiving an Individual Variant**: If a specific size or color is "
+"discontinued while other options remain active, click the **Variants** "
+"smart button, select the discontinued variant, click **⚙ Actions > "
+"Archive**. The variant will no longer appear on new quotations."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:162
+#: 629e9a70a4824857b9aead8a9578a7ac
+msgid ""
+"**Tip (Advised Settings):** Configure attributes as dynamic variants only"
+" when physical inventory or pricing differs; set storable product "
+"tracking appropriately."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:166
+#: 6ee2d47540074b72a94c3e13dd3c60d8
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:167
+#: 2938ab0256e3448c945236fc169a1c4f
+msgid ""
+"[Configure Pricelists and Pricing Rules](./08-configure-pricelists-and-"
+"pricing-rules.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:168
+#: 4c2507e5d1404963ae62311281fd8e40
+msgid "[Sales Reporting and Analytics](./13-sales-reporting-and-analytics.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:169
+#: a621ecf9725247b5ab8e58883c5a68bb
+msgid ""
+"[Quotation and Sales Order Field Definitions](../settings-and-fields/01"
+"-quotation-and-sales-order-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/06-configure-products-and-variants.md:170
+#: c88f9faa81514655b1fd61df291f9182
+msgid ""
+"[Sales Configuration and Delivery Settings](../settings-and-fields/03"
+"-sales-configuration-and-delivery-settings.md)"
+msgstr ""
+

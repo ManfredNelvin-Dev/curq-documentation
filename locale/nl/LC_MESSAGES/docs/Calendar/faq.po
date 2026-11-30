@@ -1,0 +1,127 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Calendar/faq.md:1 1478acb6d4d944279cf84f78ca6468dd
+msgid "Calendar FAQ"
+msgstr ""
+
+#: ../../docs/Calendar/faq.md:3 21d89a45727243528d6e61c53751829b
+msgid ""
+"Frequently asked questions about scheduling meetings, attendee "
+"invitations, reminders, recurring events, and calendar synchronizations "
+"in CURQ 18 Calendar."
+msgstr ""
+
+#: ../../docs/Calendar/faq.md:7 c47fa8d303a547a4b2c7a0a8879139fe
+msgid "1. How do I schedule a meeting and invite attendees?"
+msgstr ""
+
+#: ../../docs/Calendar/faq.md:9 7d6553f0b09c4e5aa22c11e8ff601039
+msgid ""
+"Navigate to **Calendar**, switch to the Day, Week, or Month view, and "
+"click on your desired time slot. In the quick-create pop-up, enter the "
+"meeting summary and click **Edit** (or press Enter) to open the full "
+"event form. In the **Attendees** field, select internal colleagues or "
+"enter external email addresses. CURQ automatically dispatches email "
+"invitations with calendar ICS attachments when the meeting is saved."
+msgstr ""
+
+#: ../../docs/Calendar/faq.md:13 95b209e6484f4de181e03d19bf8c3d5f
+msgid "2. Can I configure recurring meetings or repeating events?"
+msgstr ""
+
+#: ../../docs/Calendar/faq.md:15 e330da3a2e974644aae0db1e5bcaa879
+msgid ""
+"Yes. Open or create an event in the **Calendar** form view and check the "
+"**Recurrent** checkbox. You can specify the repetition frequency (Daily, "
+"Weekly, Monthly, or Yearly), the repeat interval (e.g., every 2 weeks), "
+"specific weekdays, and the recurrence end boundary (either by number of "
+"occurrences or a specific end date)."
+msgstr ""
+
+#: ../../docs/Calendar/faq.md:19 f370da6423ef42f58a2a2c9aa2524d33
+msgid "3. How do reminders and event notifications work?"
+msgstr ""
+
+#: ../../docs/Calendar/faq.md:21 ebcaa2624e5a4e39bef37dcadf74fab6
+msgid ""
+"In the meeting form under the **Reminders** field, you can assign one or "
+"more notification rules, such as *Notification 15 minutes before*, *Email"
+" 1 hour before*, or *SMS reminder*. When the reminder threshold is "
+"reached, CURQ triggers browser push notifications, internal system "
+"alerts, or automated email messages to all confirmed attendees."
+msgstr ""
+
+#: ../../docs/Calendar/faq.md:25 37fc2e3ed5cc46f29049e483c787f3ea
+msgid "4. How do I view other team members' calendars side-by-side?"
+msgstr ""
+
+#: ../../docs/Calendar/faq.md:27 865426cdd36e417c94f795aad1731293
+msgid ""
+"In the right-hand sidebar of the Calendar view, locate the **Attendees / "
+"Everyone's Calendars** section. Check the boxes next to your colleagues' "
+"names to overlay their scheduled commitments alongside your own calendar."
+" Each attendee's events are color-coded to easily identify scheduling "
+"overlaps and determine mutual availability."
+msgstr ""
+
+#: ../../docs/Calendar/faq.md:31 1342abd1975241a1846aded329ffcae9
+msgid ""
+"5. Can I synchronize CURQ Calendar with Google Calendar or Microsoft "
+"Outlook?"
+msgstr ""
+
+#: ../../docs/Calendar/faq.md:33 93af9a688f604f69acbc727c791c9315
+msgid ""
+"Yes. CURQ supports two-way synchronization with external calendar "
+"providers via Google Calendar and Outlook Calendar integrations "
+"configured under **Settings → General Settings → Integrations**. Once "
+"configured, events scheduled or modified in CURQ automatically reflect in"
+" your external calendar, and vice versa."
+msgstr ""
+
+#: ../../docs/Calendar/faq.md:37 d258226104a9470a9d757933b5f5f4bc
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Calendar/faq.md:39 72455d7f4db7436c9ee63073830512c1
+msgid ""
+"[Create Your First Meeting](./getting-started/01-create-your-first-"
+"meeting.md)"
+msgstr ""
+
+#: ../../docs/Calendar/faq.md:40 febeb50454264f8c802e3a00ccfb02b3
+msgid "[Navigate the Calendar](./task-guides/01-navigate-the-calendar.md)"
+msgstr ""
+
+#: ../../docs/Calendar/faq.md:41 506d74210c5b4426840dc253e3e0423d
+msgid ""
+"[Manage Meetings and Attendees](./task-guides/02-manage-meetings-and-"
+"attendees.md)"
+msgstr ""
+
+#: ../../docs/Calendar/faq.md:42 63302bd869bc485ea0fdad54dd583738
+msgid ""
+"[Calendar Settings and Integrations](./settings-and-fields/03-calendar-"
+"settings-and-integrations.md)"
+msgstr ""
+

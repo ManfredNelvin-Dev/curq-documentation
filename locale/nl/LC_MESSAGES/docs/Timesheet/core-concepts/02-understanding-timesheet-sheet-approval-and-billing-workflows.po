@@ -1,0 +1,384 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:1
+#: ec3bb49a0cdf4a0ab81ee18f455a8e6d
+msgid "Understanding Timesheet Sheet Approval and Billing Workflows"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:3
+#: c4bc167fa2764228b257b182eb07a9ac
+msgid ""
+"Timesheet governance is vital for organizational payroll compliance, "
+"project cost control, and client billing accuracy. This document details "
+"the lifecycle stages of timesheet sheets, review policies, refusal "
+"remediation processes, and the downstream billing mechanisms triggered "
+"when time logs are approved."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:7
+#: ab6e102edcb94abd8ee10907863f0a74
+msgid "1. The Timesheet Sheet State Machine"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:9
+#: d3b7e8c2356d4b66812bc6586f3c15b2
+msgid ""
+"Timesheet sheets move through four distinct operational stages to "
+"maintain data integrity and regulatory accountability:"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:23
+#: 60e9ef5c50484ab4b69f8d35e6cf7d7c
+msgid "**New**:"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:24
+#: 985f268a750347efb8c3cfd3462788e0
+msgid ""
+"The container is generated for an upcoming or active cycle *(e.g., "
+"current workweek)*."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:25
+#: fab5c8a16b674cad90596943dc375010
+msgid "Period boundaries and company assignment are initialized automatically."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:27
+#: 76c7fa95f51e43a6b2d02847f75d6241
+msgid "**Open**:"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:28
+#: 456d0f65e10043a6a612cdd1dc36a0c3
+msgid ""
+"The employee actively adds lines, records hours via the matrix grid, or "
+"logs entries via the live timer."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:29
+#: c5f73e7cc6024e1f8c0cca6f1caef64a
+msgid "Hours remain fully editable by the employee."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:31
+#: 00686a26c4284155866533973fbc188c
+msgid "**Waiting Review (Submitted)**:"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:32
+#: ce857ae0735c418cb99d8027a3e78691
+msgid "The employee clicks **Submit to Reviewer**, finalizing their declaration."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:33
+#: 8bd0dabfdddb4ce6bf194efe3c0acb16
+msgid "Entries are locked against further modification by the employee."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:34
+#: d257b66d9b4a409e959988ac5119c958
+msgid "Review activities and notifications are routed to the designated manager."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:36
+#: 5d8963c94f2d4b7391df1e2cc8e8b905
+msgid "**Approved**:"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:37
+#: 3b064c6010154f4492584bbe9af241d6
+msgid "The reviewer validates that hours are accurate and properly allocated."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:38
+#: 76dbf98edc00402e90e365765f8c95ca
+msgid "Delivered quantities update automatically on linked sales order lines."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:39
+#: cbe9adb4eb1440d79daec0675da3f0e3
+msgid "Entries become immutable records for accounting and payroll export."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:41
+#: 91d93d982c6b4cc69652e19427d9ee6c
+msgid "**Refused**:"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:42
+#: 42fc44404dfb474eb0120b6601def342
+msgid ""
+"If discrepancies or missing task allocations are identified, the reviewer"
+" rejects the sheet."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:43
+#: b5e22493d63d4f9eb788a773bf93c5f1
+msgid ""
+"The sheet returns to the **Open** stage, unlocking the lines so the "
+"employee can correct and resubmit."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:61
+#: f1af31f14068452ba3b39727328411ac
+msgid "2. Bidirectional Details-Summary Synchronization"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:63
+#: 4d6aa1be759145ebbf9b507d53fa1a5c
+msgid ""
+"A unique architectural feature of CURQ Timesheet Sheets is bidirectional "
+"synchronization between entry modes:"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:65
+#: 4b41d412ed2c42a485034641c06c8dda
+msgid "**Details Tab (Atomic Records)**:"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:66
+#: b25db8eecea34d4e9b0b8e5fd2a96c25
+msgid ""
+"Allows employees to log discrete work items with comprehensive textual "
+"descriptions, specific date stamps, and task associations."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:67
+#: 15524d3260d14173a4e6c53ed8f879c3
+msgid "**Summary Tab (Matrix Grid)**:"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:68
+#: 449483f1f3804a22b369fce6f3b85cf5
+msgid ""
+"Aggregates recorded hours across a weekly calendar grid arranged by "
+"project and task rows."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:69
+#: 4c4c9422440e479294ad3bbeca722ab2
+msgid ""
+"Adjusting a numeric cell on the Summary matrix automatically creates or "
+"updates the underlying atomic line on the Details tab."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:70
+#: 2443007fafb543909bee0bb3f40f4d60
+msgid ""
+"Adding a line on the Details tab immediately updates the matching date "
+"column and total sum in the Summary matrix."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:74
+#: 0c2b51ce1eab47829c449f1815aaf781
+msgid "3. Timesheet Review Policies and Authorization"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:76
+#: d49cc4b7d6eb4d46aac7cb92153bbdbd
+msgid ""
+"Organizations configure review workflows based on their management "
+"structure:"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:45
+#: 0777b570afb441dd8dbcb5c8bee04135
+msgid "Policy Configuration"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:45
+#: 2c39eb6d193645b69c185a5a7b4416f7
+msgid "Authorized Reviewer"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:45
+#: 291446b582d046619d7b234774d33731
+msgid "Ideal Organizational Context"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:45
+#: 59832b282cb340efa7702787c03ed9eb
+msgid "**Employee's Direct Manager**"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:45
+#: bcbc14e353f14c36bf4609b6eea721a0
+msgid "Line manager defined on the HR Employee profile."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:45
+#: 5a063127ad854bc18a3a77e5916978b2
+msgid ""
+"General corporate structures where direct leads monitor attendance and "
+"overall capacity."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:45
+#: cdeac4722b744891a1787d2b329d336e
+msgid "**Timesheet / HR Reviewer**"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:45
+#: 9c1005dd05f943e686676b0ca67ecde8
+msgid "Designated compliance officer or timesheet supervisor."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:45
+#: 433627c5a564460b918ba0d6329818c0
+msgid ""
+"Centralized organizations where human resources audits labor regulations "
+"and payroll hours."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:45
+#: b0c7bd2e32164a87ac62d66248614d50
+msgid "**Project Manager Validation**"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:45
+#: e3fb8696d4d44ee99b24ee774ec586da
+msgid "Project managers responsible for specific deliverables."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:45
+#: 8673d6cd82c54ece91c04277b6d7de23
+msgid ""
+"Professional services firms where billable deliverable accuracy is "
+"governed by project leads."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:86
+#: c577b556a1804252acaf1e0c99842bb7
+msgid "4. Client Billing and Invoicing Integration"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:88
+#: cb2381802d45404a8774919c711d7819
+msgid ""
+"When timesheets are integrated with customer sales orders, approval "
+"triggers automated billing logic based on the service invoicing policy:"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:90
+#: df2349c0d0894ff7943773ebe31f940a
+msgid "4.1 Time and Materials (Billed on Timesheets)"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:92
+#: 367044a8d59f447996b6215a2b4e9e3f
+msgid "**Policy**: Billed based on delivered quantities."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:93
+#: fbc04f0e767f46efaf243a6d81975635
+msgid ""
+"**Mechanism**: Every approved timesheet hour increments the **Delivered "
+"Quantity** on the corresponding sales order line."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:94
+#: f2f9fe84a3904d679d5bfc4c2f07c0c5
+msgid ""
+"**Invoicing**: Creating a customer invoice pulls all unbilled approved "
+"timesheet hours at the contracted hourly rate."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:96
+#: 0e6d6c7958fb44e8863a87e9d63cbe8f
+msgid "4.2 Fixed Price / Milestone Deliverables"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:98
+#: abf641ac2eda425bb03eb95400a9bb95
+msgid "**Policy**: Billed based on milestone completion or upfront fixed fees."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:99
+#: 1be1acfd6777491cba41fc8b14b69a48
+msgid ""
+"**Mechanism**: Approved timesheet hours consume the task budget and "
+"update internal analytic costs without altering invoiceable sales order "
+"quantities."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:100
+#: 1591450564f3404b980a504e40792826
+msgid ""
+"**Profitability**: Allows project managers to track real-time project "
+"margins by comparing fixed contract revenue against incurred labor costs."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:102
+#: 09398f2ec5d04de091f3f7cbdc817d41
+msgid "4.3 Prepaid Service Packs"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:104
+#: f689ecd511a345b598708d0165ad28d2
+msgid ""
+"**Policy**: Clients purchase a block of hours in advance *(e.g., 50 "
+"support hours)*."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:105
+#: 050f5c80b1d8433490cbbdca9d452a94
+msgid ""
+"**Mechanism**: Approved timesheets deplete the remaining prepaid service "
+"balance until exhausted, alerting account managers when replenishment is "
+"needed."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:109
+#: dcfc034d38bf418182fedf70e239e440
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:111
+#: fd4e29983c614c42b6452b4ad251a3b4
+msgid ""
+"[Review, Approve, and Refuse Timesheet Sheets](../task-guides/04-review-"
+"approve-and-refuse-timesheet-sheets.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:112
+#: bd1d03a36b7d47e786879a3b20a87b8d
+msgid ""
+"[Configure Timesheet Policies and Encoding Rules](../task-guides/06"
+"-configure-timesheet-policies-and-encoding-rules.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:113
+#: 9b04acfae4cf47369edb91480f3e5aca
+msgid ""
+"[Understanding Timesheet Architecture and Project Integration](./01"
+"-understanding-timesheet-architecture-and-project-integration.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:114
+#: 37bbe0a30b214e25af3ab293b53871e6
+msgid ""
+"[Timesheet Line and Sheet Field Definitions](../settings-and-fields/01"
+"-timesheet-line-and-sheet-field-definitions.md)"
+msgstr ""
+

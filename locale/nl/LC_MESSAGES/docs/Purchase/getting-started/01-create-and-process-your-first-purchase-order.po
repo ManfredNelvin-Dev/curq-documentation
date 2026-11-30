@@ -1,0 +1,511 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:1
+#: 78c61fa1c1194cb2bf3c6976256f7491
+msgid "Create and Process Your First Purchase Order"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:3
+#: 7ec3bc121f944d8da7f7b25ab0e367e3
+msgid ""
+"This tutorial walks you through the complete procurement lifecycle in "
+"CURQ 18—from creating and sending an initial Request for Quotation (RFQ),"
+" through order confirmation and warehouse receiving, to generating and "
+"validating the final vendor bill."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:6
+#: 9afc0d88d9a6432c9494626ea1b9dbdb
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:7
+#: 1a752743f16b45e4bd694423d13ac69f
+msgid ""
+"Access to the **Purchase**, **Inventory**, and **Accounting** / "
+"**Invoicing** applications in CURQ."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:8
+#: 0e42628c407344978967ac87e0187d61
+msgid "At least one vendor contact record created in **Contacts**."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:9
+#: fa4db5ad31364b10a1ced1c9effa47d0
+msgid "At least one product configured as a storable product in your database."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:13
+#: 52f4cd6f209c42359a342bc4e914ed0e
+msgid "1. End-to-End Purchase Order Lifecycle"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:15
+#: 0d7cbbfa7d4242c98c65862df6e331fb
+msgid "1.1 Create a Request for Quotation (RFQ)"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:17
+#: da40cd01b7374afbb30bbe347d8a8d90
+msgid ""
+"Begin by drafting a quotation request to ask a supplier for pricing and "
+"delivery availability:"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:19
+#: 80c3a96561ef47b89f659937b1af426b
+msgid "Open the **Purchase** application from your CURQ dashboard."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:20
+#: d63525e3076d409099e5b9c46dfefe86
+msgid ""
+"In the top navigation, ensure you are on **Orders → Requests for "
+"Quotation**."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:21
+#: c5f3a8e4894044a9a434f06b98da110c
+msgid "Click the blue **New** button in the upper-left corner."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:23
+#: bcc82cabf91b407ca05e3b4959bc266e
+msgid "![Click New on the Requests for Quotation list view](../media/001.png)"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:23
+#: d3780c09142042d1b4f781a01d65c50b
+msgid "Click New on the Requests for Quotation list view"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:25
+#: 8ade1c50c9d5492aaf0e19a9042bd68c
+msgid ""
+"On the blank RFQ form, configure the vendor and scheduling details in the"
+" header:"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:26
+#: cf6148f6e69c4acfb687aec4654afc79
+msgid ""
+"**Vendor**: Select your supplier. CURQ automatically populates default "
+"payment terms, currency, and tax fiscal positions."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:27
+#: 14fbac44f91641b4994bce45b0ea27c1
+msgid ""
+"**Vendor Reference**: Enter any external catalog or quotation reference "
+"provided by the supplier."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:28
+#: a604c7111a1545ee92e7f741a7367c72
+msgid ""
+"**Order Deadline**: Set the date by which the vendor should respond with "
+"confirmation."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:29
+#: bf2c5c636ea34dc29e0597491bd99d8c
+msgid ""
+"**Expected Arrival**: Specify the target date when goods are expected at "
+"your facility."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:31
+#: 9ecd1349de8f4fb4a4b5cb1900c38b6b
+msgid ""
+"![Request for Quotation form view showing vendor and order deadline "
+"fields in header](../media/002.png)"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:31
+#: c173e951a44a41128ddcc25dae92d4b1
+msgid ""
+"Request for Quotation form view showing vendor and order deadline fields "
+"in header"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:33
+#: 0ea9c7208a794966913c682e9dea578a
+msgid "Under the **Products** tab, click **Add a product**:"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:34
+#: 9b29242e74454cd4b6533fc74b9812c0
+msgid ""
+"Select your product in the **Product** column (e.g., *Fair Phone 5 "
+"(Black)*)."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:35
+#: f3031ac9df0d48dcbe9de2ae36bcdf14
+msgid "Enter the requested quantity in the **Quantity** column (e.g., `4 Units`)."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:36
+#: 8d5c50282caa473a8b1788e9d66a15a9
+msgid ""
+"Review the **Unit Price** (loaded from product defaults or entered "
+"manually)."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:37
+#: 5a383af7e8cf44f8b9937baf235af959
+msgid ""
+"Verify the applied **Taxes** and inspect the calculated **Untaxed "
+"Amount** and **Total** at the bottom right."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:39
+#: e386b4e4b790412fa5e6ea35da07eb5a
+msgid ""
+"![Configured product lines, unit prices, taxes, and financial totals on "
+"RFQ form](../media/003.png)"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:39
+#: bec3ddbc97214d6a9c8ea97f0fc4092a
+msgid ""
+"Configured product lines, unit prices, taxes, and financial totals on RFQ"
+" form"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:41
+#: a8de07766b6843be997607e1625e03f9
+msgid ""
+"For detailed definitions of all header fields, tab settings, and line "
+"item columns, see [**Request for Quotation / Purchase Order Header Fields"
+"**](../settings-and-fields/01-rfq-and-purchase-order-field-"
+"definitions.md#1-request-for-quotation--purchase-order-header-fields), "
+"[**Products Tab Order Line Columns**](../settings-and-fields/01-rfq-and-"
+"purchase-order-field-definitions.md#2-products-tab-order-line-columns), "
+"and [**Other Information Tab Fields**](../settings-and-fields/01-rfq-and-"
+"purchase-order-field-definitions.md#3-other-information-tab-fields)."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:45
+#: e4adc0f3db6b4ff3b0a16ab7a7370bd3
+msgid "1.2 Send the RFQ to Your Supplier"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:47
+#: da6e36e5aea349d08d18ea009fe56776
+msgid "Transmit the quotation request to your vendor for commercial confirmation:"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:49
+#: 0ce81927fcce41b395a2585a092de940
+msgid "In the top action bar of the RFQ form, click **Send by Email**."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:51
+#: cd01c848d70940f3af07f6559cd32005
+msgid ""
+"![Send by Email and Print RFQ action buttons on the RFQ "
+"form](../media/005.png)"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:51
+#: 04670e94d7274f038c3ff3f0b1d3adab
+msgid "Send by Email and Print RFQ action buttons on the RFQ form"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:53
+#: e39d8909762342b48c2d4dec400e88a5
+msgid ""
+"The email composer modal appears with a pre-formatted message and an "
+"automatically compiled PDF attachment (`Request for Quotation - "
+"[Ref].pdf`)."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:55
+#: cfb9ce192a4d4c5e985e19aa212d79a9
+msgid ""
+"![Compose Email popup with attached RFQ PDF and message "
+"body](../media/006.png)"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:55
+#: 09b6521ffae24c0eb130c211879ebc55
+msgid "Compose Email popup with attached RFQ PDF and message body"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:57
+#: c6a57069ebe44ccd904dd58419636f3b
+msgid ""
+"Verify the recipient email address, review the message text, and click "
+"**Send**."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:58
+#: 1c597823a4724d139a28ed4195d782be
+msgid ""
+"The document status badge advances from **RFQ** to **RFQ Sent**, and an "
+"audit copy is saved in the record chatter."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:62
+#: 6e6d91cf622748509c7013a5d557aa8f
+msgid "1.3 Confirm the Purchase Order"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:64
+#: 14e2ff78d9a6430aba6bde593ced2290
+msgid ""
+"When the vendor confirms availability and accepts your pricing terms, "
+"convert the quotation into an active purchase order:"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:66
+#: 7223ea795165451687d110a55d44d79a
+msgid ""
+"Open the sent RFQ from **Purchase → Orders → Requests for Quotation** (or"
+" stay on the current form)."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:67
+#: c7550e472b0c4a73869dc263fcf329ab
+msgid "Click the blue **Confirm Order** button in the top action bar."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:69
+#: 2cee3867b84243efa9931889309cb9cd
+msgid "![Click Confirm Order on the RFQ action bar](../media/010.png)"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:69
+#: ac50072b8efc45ae8756975b0aacc6bb
+msgid "Click Confirm Order on the RFQ action bar"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:71
+#: 899d67f36100431a874d3cf0c7072911
+msgid ""
+"The document status updates to **Purchase Order** (or **Locked** if "
+"automatic locking is active)."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:75
+#: 5bc1da33587c4864899907be68a674d3
+msgid "1.4 Receive Goods at the Warehouse"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:77
+#: 9c980b7b194c4e7f95b8ccd19f9531ac
+msgid ""
+"Confirming the purchase order automatically generates an incoming "
+"shipment in the Inventory application:"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:79
+#: bab436ea570d4313b2c90e653ebfba66
+msgid ""
+"On the confirmed purchase order, click the **Receive Products** button in"
+" the top action bar (or click the **Receipt** smart button in the top "
+"right)."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:81
+#: 1f0e96a9f2c645ba8c990c6d29eb3850
+msgid ""
+"![Confirmed Purchase Order showing Receive Products button and Receipt "
+"smart button](../media/011.png)"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:81
+#: 644af29c719e4d8db66ca85f44115079
+msgid ""
+"Confirmed Purchase Order showing Receive Products button and Receipt "
+"smart button"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:83
+#: 0fc79985217b4f27a527194be75c200e
+msgid "CURQ opens the linked incoming receipt form (`WH/IN/`)."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:84
+#: 7f3caee2069c45d3b87af097ae1e6c48
+msgid ""
+"In the **Operations** tab, verify that physical deliveries match the "
+"**Demand** column."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:85
+#: 7e93057bb4314023a8a11c7e3f6f622c
+msgid "Click **Validate** in the top action bar to confirm stock receipt."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:87
+#: cee9bcd254094331967e0b908a0e605b
+msgid "![Validate Incoming Warehouse Receipt](../media/026.png)"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:87
+#: 3f7387d906234b04a56f93a9e93f6dc4
+msgid "Validate Incoming Warehouse Receipt"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:89
+#: 57b562ebdcdb4507aaacf13eeb3e8248
+msgid ""
+"The receipt status changes to **Done**, and products are officially added"
+" to your warehouse stock."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:91
+#: ab24fca874fe46f4b1a29d2a283bb2c4
+msgid ""
+"For complete field definitions of warehouse receipts and operation lines,"
+" see [**Warehouse Receipt Header Fields**](../settings-and-fields/02"
+"-warehouse-receipt-and-vendor-bill-field-definitions.md#1-warehouse-"
+"receipt-header-fields) and [**Receipt Operations Line Columns"
+"**](../settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-"
+"definitions.md#2-receipt-operations-line-columns)."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:95
+#: 3129683a08c24a168b10383455637c4b
+msgid "1.5 Generate and Validate the Vendor Bill"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:97
+#: 0248bb9248f64a6990977a84fc9f40e1
+msgid "Complete the procurement cycle by registering the supplier's invoice:"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:99
+#: b6bf5f6d56fb4fa4adef98b56db2031d
+msgid ""
+"Return to the purchase order by clicking its breadcrumb reference at the "
+"top of the screen."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:100
+#: f68eb5947158433eb84cf41444882738
+msgid "Click the blue **Create Bill** button in the top action bar."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:102
+#: d6c370fa3fe740408f7233a1f255f74f
+msgid "![Purchase Order highlighting Create Bill button](../media/037.png)"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:102
+#: a7bee50d5ba24e47b04e7468a04f0d96
+msgid "Purchase Order highlighting Create Bill button"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:104
+#: 3c3d7bf5715a4e828506a701d60562bf
+msgid ""
+"CURQ generates a draft **Vendor Bill** pre-filled with the order lines, "
+"prices, and quantities verified during receiving."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:105
+#: 42881ff7721a4a09b7143befbe602fe5
+msgid ""
+"Enter the supplier's formal invoice number in the **Bill Reference** "
+"field and set the **Bill Date**."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:106
+#: f92c5ccf5c0e434f8100ae3a7d93d34e
+msgid "Click **Confirm** to post the bill to accounts payable."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:108
+#: 2fe20ddb8e1349ab843fd31bac0e5b80
+msgid "![Draft Vendor Bill form highlighting Confirm button](../media/038.png)"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:108
+#: d11ed23f9af44b0d9f066e2a07a2e1b8
+msgid "Draft Vendor Bill form highlighting Confirm button"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:110
+#: 752999139de7409cafb4319cd93ae80e
+msgid ""
+"When payment is made to the supplier, click **Pay** in the top action bar"
+" to register payment and settle the liability."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:112
+#: f4b64d8e637b4cfab8c4c5102eb78460
+msgid ""
+"![Vendor Bill in Posted status ready for payment "
+"registration](../media/039.png)"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:112
+#: 44264f677cea432ea4002934e465133d
+msgid "Vendor Bill in Posted status ready for payment registration"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:114
+#: f21f9d93aebd48a1abe3213ad8467dae
+msgid ""
+"For complete vendor bill form field definitions, see [**Vendor Bill Form "
+"Fields**](../settings-and-fields/02-warehouse-receipt-and-vendor-bill-"
+"field-definitions.md#4-vendor-bill-form-fields)."
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:118
+#: b7b81502e0a149cdba334911f452f712
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:120
+#: 9af2942bf5414976baf1472b1336c1d0
+msgid ""
+"[Create and Manage Requests for Quotation](../task-guides/01-create-and-"
+"manage-requests-for-quotation.md)"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:121
+#: 0444c20a63224629a2d8edebff602a39
+msgid ""
+"[Receive Products and Manage Backorders](../task-guides/05-receive-"
+"products-and-manage-backorders.md)"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:122
+#: 3f2a0e7f88584be7ba2b1614fd89f813
+msgid ""
+"[Generate and Validate Vendor Bills](../task-guides/06-generate-and-"
+"validate-vendor-bills.md)"
+msgstr ""
+
+#: ../../docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:123
+#: 917160a92ac04aebb16a2001134a5cec
+msgid ""
+"[Understanding the Procurement Lifecycle and Order States](../core-"
+"concepts/01-understanding-the-procurement-lifecycle-and-order-states.md)"
+msgstr ""
+

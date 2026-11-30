@@ -1,0 +1,126 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Website/faq.md:1 e9a79ed7c10941b6a93f136df1c57a25
+msgid "Website and eCommerce FAQ"
+msgstr ""
+
+#: ../../docs/Website/faq.md:3 5d10d8832eef45ebb1201d30c9d2948b
+msgid ""
+"Frequently asked questions about website administration, multi-site "
+"selection, product publishing, payment providers, and customer portal "
+"accounts in CURQ 18."
+msgstr ""
+
+#: ../../docs/Website/faq.md:7 a9c4a8ed88544518a4cb5cdf17ce4f89
+msgid "1. How do I switch between managing My Website and My Website 2?"
+msgstr ""
+
+#: ../../docs/Website/faq.md:9 c0b5d6c7cf1646c9b239c3d8b13b1c9c
+msgid ""
+"In the top header bar of the Website application or configuration screen,"
+" click the **Settings of Website** dropdown selector to switch between "
+"`My Website` and `My Website 2`. Every page layout, menu structure, and "
+"eCommerce setting dynamically filters to the chosen website."
+msgstr ""
+
+#: ../../docs/Website/faq.md:13 60e899dddcc54023a5d669b3273521a2
+msgid ""
+"2. Why does a catalog product like Conference Chair not appear on the "
+"shop page?"
+msgstr ""
+
+#: ../../docs/Website/faq.md:15 f76591c9844f4c31afc6d43cc29a26cc
+msgid ""
+"Open the product template in the backend or visit `/shop` while in edit "
+"mode, and verify that the product is toggled to **Published**. "
+"Unpublished items remain completely hidden from public website visitors."
+msgstr ""
+
+#: ../../docs/Website/faq.md:19 309e47f872ef4a09931a0b22d48989c6
+msgid "3. Can customers pay for online orders using Wire Transfer?"
+msgstr ""
+
+#: ../../docs/Website/faq.md:21 933c9faf87644f949edf2023dc21b401
+msgid ""
+"Yes. Customers can select `Wire Transfer` during checkout to review "
+"payment instructions and confirm their order immediately without entering"
+" payment card credentials. The resulting order remains in quotation "
+"status until accounting validates receipt of funds."
+msgstr ""
+
+#: ../../docs/Website/faq.md:25 871716b9b6e24a22914b8b081a00b28e
+msgid "4. Where do messages submitted through the Contact Us form go?"
+msgstr ""
+
+#: ../../docs/Website/faq.md:27 ee944e89eebb41939cc3a54e739ffa0f
+msgid ""
+"Submissions through the `/contactus` page generate a new lead record in "
+"CRM, automatically routed to the `Website` sales team and assigned to "
+"`Admin or Selected Salesperson` for commercial follow-up."
+msgstr ""
+
+#: ../../docs/Website/faq.md:31 30a8bd9147ac4d09ba477a4b1191a5c6
+msgid "5. Can a customer choose Pick up in store instead of Standard delivery?"
+msgstr ""
+
+#: ../../docs/Website/faq.md:33 a51aa51c7f104421b36fbd280c628d5f
+msgid ""
+"Yes. If `Pick up in store` is enabled under shipping methods, shoppers "
+"can select in-store collection at checkout with zero delivery surcharge, "
+"and choose the pickup location from the selected warehouse outlet."
+msgstr ""
+
+#: ../../docs/Website/faq.md:37 e8561bf6a5004b418ed7ba77b775ded8
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Website/faq.md:39 bf32424866bd4f4194ed59f29cc50510
+msgid ""
+"[Build and Publish Your First Web Page](./getting-started/01-build-and-"
+"publish-your-first-web-page.md)"
+msgstr ""
+
+#: ../../docs/Website/faq.md:40 c06268ec31174b63a0a8b0d0bc3127da
+msgid ""
+"[Set Up an eCommerce Storefront and Checkout](./getting-started/02-set-"
+"up-an-ecommerce-storefront-and-checkout.md)"
+msgstr ""
+
+#: ../../docs/Website/faq.md:41 38cd46310dbc4e8980ad39a4ff623a69
+msgid ""
+"[Understanding Website Architecture and Content Delivery](./core-"
+"concepts/01-understanding-website-architecture-and-content-delivery.md)"
+msgstr ""
+
+#: ../../docs/Website/faq.md:42 9626ae75918d43d08b95d4217850e2a5
+msgid ""
+"[Understanding eCommerce Checkout and Customer Portals](./core-"
+"concepts/02-understanding-ecommerce-checkout-and-customer-portals.md)"
+msgstr ""
+
+#: ../../docs/Website/faq.md:43 fb6f865d5bd84ef98a02c3058220b9e3
+msgid ""
+"[Website Configuration and Domain Settings](./settings-and-fields/01"
+"-website-configuration-and-domain-settings.md)"
+msgstr ""
+

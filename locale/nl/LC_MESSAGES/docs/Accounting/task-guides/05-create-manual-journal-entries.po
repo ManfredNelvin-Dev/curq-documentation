@@ -1,0 +1,911 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:1
+#: fe36cf60e73b4024a5c5918a5ed495c4
+msgid "Create and Manage Manual Journal Entries"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:3
+#: 19fb6968605a460fab3a376524076fb3
+msgid ""
+"Record non-operational transactions, adjust general ledger balances, set "
+"up initial opening balances, manage month-end accruals, and reverse "
+"adjusting entries in CURQ Accounting."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:6
+#: 4735ca419ee245e5a995bc01419c8a53
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:7
+#: 98316854253a4ed3ab3a5fa8b4f14d1c
+msgid ""
+"Ensure your user role has **Accounting / Officer** or **Administrator** "
+"permissions."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:8
+#: f05b7c5f5e2f4011a90191729b212677
+msgid ""
+"Verify that your Chart of Accounts is configured with active general "
+"ledger accounts under **Accounting > Configuration > Chart of Accounts**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:10
+#: f2c1e45f3357477a83b69c6a305f38f9
+msgid ""
+"![Chart of Accounts configuration form showing code, name, and account "
+"type](../media/073.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:10
+#: dfe3e170adf94e0aa81a8495a2af821f
+msgid "Chart of Accounts configuration form showing code, name, and account type"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:12
+#: 8871a0a05e294d03909bc88da73df760
+msgid ""
+"For complete Chart of Accounts field and RGS classification definitions, "
+"see [**Chart of Accounts Field Definitions**](../settings-and-fields/02"
+"-chart-of-accounts-and-taxes-field-definitions.md#1-chart-of-accounts-"
+"field-definitions)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:13
+#: 88ce613fd3f54cee807d29abd9b8e150
+msgid ""
+"Ensure a **Miscellaneous Operations** journal *(or dedicated adjusting "
+"journal)* is configured in **Configuration > Journals**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:14
+#: 3e919a1515874958a28853f183ef5cca
+msgid ""
+"Confirm that the target accounting period is not blocked by a fiscal lock"
+" date."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:18
+#: dcee0bd17e0c4ab6aa05e04f36c693b3
+msgid "1. Create and Post Manual Journal Entries"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:20
+#: e4d2884950ed46adb15be6b97ef62e81
+msgid "1.1 Create a Draft Journal Entry"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:22
+#: c4ba2479ffac4a6386cb5aef569c8156
+msgid ""
+"Use a manual journal entry when recording transactions that do not "
+"originate from customer invoices, vendor bills, or bank statement lines "
+"*(such as payroll journals, depreciation adjustments, tax settlement "
+"entries, or cost corrections)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:24
+#: a61a9d28bc444a90a2bb459613956a85
+msgid "Open the **Accounting** application."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:25
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:100
+#: 46f632397bab4c5ba1059ef798d21d42 93bafc7b20684ab9b0359b3e5c1921f1
+msgid ""
+"In the top navigation bar, select **Accounting > Accounting > Journal "
+"Entries**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:26
+#: 01c964f30dc2476699815b7e5d315fc4
+msgid "In the upper-left action bar, click **+ New**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:28
+#: 2d371d45235344598029295f781883d3
+msgid ""
+"![Create draft manual journal entry form with placeholder sequence and "
+"Reference field](../media/037.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:28
+#: 3bdac4450b5a47c89e2fc2dff84285fd
+msgid ""
+"Create draft manual journal entry form with placeholder sequence and "
+"Reference field"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:29
+#: 2d0b1ce99c2d4135807454a36f8ba373
+msgid "In the journal entry header, configure the administrative parameters:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:30
+#: daae702cce66449c85fa2970031eea1c
+msgid ""
+"**Reference**: Enter a concise, descriptive title identifying the "
+"business purpose *(e.g., `Monthly Depreciation - Oct 2026` or `Accrued "
+"Audit Fees Q4`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:31
+#: 4ad0a16257ea4d89a433af105599b01e
+msgid ""
+"**Accounting Date**: Select the legal effective date of the entry. This "
+"date determines which fiscal month, quarter, and tax period the entry "
+"impacts."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:32
+#: 1c291dcdeafe4b89bf5606bcd04f34eb
+msgid ""
+"**Journal**: Select the appropriate journal *(typically `Miscellaneous "
+"Operations`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:33
+#: 180bce3a85fd412382b307f735afc412
+msgid ""
+"**Operating Unit**: *(If enabled)* Select the branch or division "
+"responsible for the entry."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:35
+#: 4f6127a61a154d29800cd02055828513
+msgid ""
+"**Note:** In the **Draft** state, the journal entry has not posted to the"
+" general ledger, does not affect financial reports, and consumes no "
+"permanent sequence number."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:39
+#: 5280dcd612574dafae04fec1d0132ed0
+msgid "1.2 Add Balanced Journal Items (Debits and Credits)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:41
+#: ba5960ed2c194cd8b2b64c994e508582
+msgid ""
+"Under double-entry bookkeeping rules, every journal entry must balance: "
+"the total value of all debit lines must equal the total value of all "
+"credit lines."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:43
+#: 39f7c4385cc94bde8c1ee0f8f83d76ed
+msgid "Select the **Journal Items** tab."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:44
+#: 2b753eb0dfef4546ab08140d9f17c373
+msgid ""
+"Click **Add a line** to enter the first side of the transaction *(e.g., "
+"an expense or asset debit)*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:45
+#: 6061edcb298945cdbde24c0e667e1602
+msgid ""
+"**Account**: Select the general ledger account *(e.g., `4200000 Office "
+"Rent`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:46
+#: 294bf1ee05bb4fbbbec85746acd63dab
+msgid ""
+"**Partner**: Select a contact if the line affects customer receivables "
+"(`1101010`) or vendor payables (`1203010`). For standard income or "
+"expense allocations, this can remain blank."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:47
+#: 4883062d7e0c4b4ebdf8400f8b2f033b
+msgid "**Label**: Enter an explanatory memo describing the specific line item."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:48
+#: 8b246c5b239748cf9bc4f8f8bcea7ac8
+msgid ""
+"**Analytic Distribution**: *(Optional)* Assign a percentage of the amount"
+" to cost centers or analytic projects for managerial accounting."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:49
+#: 4486ed86dc3741b5b72a047fd0234726
+msgid "**Debit**: Enter the debit amount."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:50
+#: aec44efbfe934fda92401aeead17952e
+msgid ""
+"Click **Add a line** to enter the offsetting side of the transaction "
+"*(e.g., a liability or accrual credit)*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:51
+#: 9f1af29adfa04c0b88c3f23e5616223e
+msgid ""
+"**Account**: Select the counterpart general ledger account *(e.g., "
+"`1400000 Accrued Liabilities`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:52
+#: 7ceb01219c2542a1af9e252220dc5a3c
+msgid "**Label**: Enter the counterpart description."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:53
+#: 1e9aabdd2fa2455ab5eec2e162a5980e
+msgid "**Credit**: Enter the credit amount matching the debit."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:54
+#: f3287b51db3b4b44a2e2f6aa1352116e
+msgid "Verify the totals row at the bottom of the table:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:55
+#: 6505b4c8f7d3497ea35c24eadb7b1bf9
+msgid "The total **Debit** column must match the total **Credit** column exactly."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:56
+#: a1789849c6f34f40ad270a85e6e0b60f
+msgid "If there is an imbalance, CURQ displays a difference and prevents posting."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:58
+#: da617267a7484d36ba258e527b33a343
+msgid ""
+"![Draft manual journal entry showing balanced debit and credit lines "
+"totaling 100.00](../media/038.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:58
+#: 6c5c20c2ae514358a5e6d4372d518f33
+msgid ""
+"Draft manual journal entry showing balanced debit and credit lines "
+"totaling 100.00"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:62
+#: 0b683786a0234b11aa3d83efa5e06259
+msgid "1.3 Post the Journal Entry to the General Ledger"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:64
+#: 0655db9d46f8494f88e115c8d89ee43d
+msgid "Review all lines, accounts, and dates for accuracy."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:65
+#: 68a4727aa3d94ff9affbdf250dd8349d
+msgid "In the upper action bar, click **Post**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:66
+#: 1c7d65804ae946ca91be2b8fe603283c
+msgid "**Observe the result**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:67
+#: daf8651b7ad34e2a916e7172b3bc676a
+msgid "The status changes from **Draft** to **Posted**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:68
+#: 984c95abcdab45bb93ad51c32cb9fe3a
+msgid ""
+"CURQ assigns a sequential, permanent reference number *(e.g., "
+"`MISC/2026/10/0001`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:69
+#: 94955587e40c4d24b8d622704fd4bece
+msgid ""
+"The debit and credit amounts immediately update the general ledger, "
+"balance sheet, and profit & loss reports."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:70
+#: 93a44507309e466898a413e2e60ce11a
+msgid ""
+"Action buttons appear in the upper action bar: **Reverse Entry** and "
+"**Reset to Draft**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:72
+#: 369dba49d5984bd1b5a9f1b9b5423ac3
+msgid ""
+"![Posted manual journal entry MISC/2026/10/0001 in Posted state with "
+"Reverse Entry and Reset to Draft](../media/039.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:72
+#: 47826d3babb3454d994c6d247cc0587e
+msgid ""
+"Posted manual journal entry MISC/2026/10/0001 in Posted state with "
+"Reverse Entry and Reset to Draft"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:76
+#: e1765abd8def42f9a71fdb3fe575f791
+msgid "2. Reverse a Journal Entry (Accruals and Adjustments)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:78
+#: fb04bde961b442fdafdbc9904aa2c9fd
+msgid ""
+"Reversals are standard practice for temporary month-end accruals *(e.g., "
+"estimating an unbilled utility expense at month-end and reversing it on "
+"the first day of the following month)* or correcting posted accounting "
+"errors."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:80
+#: d4aa8e5f1ca244c6b1891b7628d3a079
+msgid ""
+"Open the posted journal entry you wish to reverse under **Accounting > "
+"Accounting > Journal Entries**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:81
+#: eaa1acf3a3fc409083faed63a8f7c403
+msgid "In the upper-left action bar, click **Reverse Entry**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:82
+#: 957d35059688449495c233a100713105
+msgid "In the **Reverse** dialog, configure the reversal parameters:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:83
+#: 089b8125cd6f435d9336f6c41fd6157e
+msgid ""
+"**Journal**: Select the journal for the reversal *(defaults to "
+"`Miscellaneous Operations`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:84
+#: e89642f72fe1486c8d2319901fefada2
+msgid ""
+"**Reversal date**: Choose the legal date for the offsetting entry *(e.g.,"
+" today's date for an immediate error correction, or `11/01/2026` for a "
+"next-month accrual reversal)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:86
+#: 4da4cb33c5634265a39e12501c5f24e6
+msgid ""
+"![Reverse dialog showing Journal and Reversal date "
+"fields](../media/040.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:86
+#: 93213aab4f674532ba56099b49d43c11
+msgid "Reverse dialog showing Journal and Reversal date fields"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:87
+#: 628e9b5575924fc0aee086ca0c3e352f
+msgid "Click **Reverse** *(or **Reverse and View**)*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:88
+#: 2f81b0de64844e96a846c8e41e20600c
+msgid ""
+"CURQ generates an exact opposite journal entry *(e.g., "
+"`MISC/2026/10/0002`)*, swapping all debits to credits and credits to "
+"debits *(crediting `4210040 Bankkosten` for `€ 100.00` and debiting "
+"`1003010 Stortingen onderweg` for `€ 100.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:89
+#: 62d753e788514961bdf846d6837382fe
+msgid ""
+"The chatter audit trail records: `This entry has been reversed from "
+"MISC/2026/10/0001 (Accrued Office Expenses Oct 2026)`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:90
+#: 6fce8e2176554790934f521fb8eff18b
+msgid ""
+"The reversed entry is posted immediately, neutralizing the financial "
+"effect in the designated period."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:92
+#: e7c4dd50eb2046c1bfdd33ea235c78cc
+msgid ""
+"![Posted reversed journal entry MISC/2026/10/0002 with swapped debits and"
+" credits](../media/041.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:92
+#: 2fea4b4fb43a48d9b559f0f78c3d1c20
+msgid ""
+"Posted reversed journal entry MISC/2026/10/0002 with swapped debits and "
+"credits"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:96
+#: 5dadf9d1a1534ac8a15d878dcf131053
+msgid "3. Record Opening Balances During System Migration"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:98
+#: 93d0646f39c44e0c98a84a05f2fec075
+msgid ""
+"When transitioning to CURQ from a legacy accounting system, record "
+"historical asset, liability, and equity balances as of your cutover date:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:101
+#: 116de653707a47a285431e394771ac32
+msgid "Click **+ New**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:102
+#: 3a7a2af32f2448bc9569f58f8ef94c55
+msgid "Configure the opening voucher header:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:103
+#: 928e9aec5a0e4b25bfed4e16781e2dcf
+msgid "**Reference**: `Opening Balances Cutover 2026`"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:104
+#: 8a1989a7d4d143eba889f3e299261930
+msgid ""
+"**Accounting Date**: Set to the final day of your prior accounting period"
+" *(e.g., `12/31/2025` or the day immediately prior to your go-live "
+"date)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:105
+#: 61e2d536c1f9405f8051b9065c011c1f
+msgid "**Journal**: `Miscellaneous Operations`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:106
+#: 012308f63365477699c2ebb2f2c415f3
+msgid "On the **Journal Items** tab, enter your trial balance lines:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:107
+#: 55821adf86a9476688446b5d6a697d61
+msgid ""
+"**Asset Accounts**: Enter opening balances in the **Debit** column "
+"*(e.g., `1002010 Rekening-courant bank` for `€ 8,000.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:108
+#: 676feeaeef05418a99648ea17bf3a768
+msgid ""
+"**Liability Accounts**: Enter opening balances in the **Credit** column "
+"*(e.g., bank loans, trade payables, tax obligations)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:109
+#: 694044bda0eb477aa12568795250decb
+msgid ""
+"**Equity & Retained Earnings**: Enter accumulated capital and prior "
+"earnings in the **Credit** column *(e.g., `0501010 Normale aandelen "
+"aandelenkapitaal` for `€ 8,000.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:110
+#: d0fafac1889c4ce6a7a74eaa576b736a
+msgid ""
+"If migrating open customer invoices or vendor bills individually, post "
+"individual invoices and bills with their original amounts, or offset the "
+"total receivables and payables against a migration clearing account."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:111
+#: 418b063e3bf248c597cc175c113461c0
+msgid "Confirm that Total Debits equal Total Credits *(both `€ 8,000.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:113
+#: 347815d8db7f437287eb26e4bbbe2296
+msgid ""
+"![Balanced opening balance journal entry with debit to bank and credit to"
+" share capital](../media/042.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:113
+#: 7e615faae47948d4bea06e2437c1b270
+msgid ""
+"Balanced opening balance journal entry with debit to bank and credit to "
+"share capital"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:115
+#: d2d0143eba284d5fbe0480f534d0be70
+msgid "Click **Post**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:119
+#: fa4a76cf73e145a8b94353c0238282a4
+msgid "4. Audit and Manage Analytic Items"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:121
+#: 2e44e1d4b25e454b8a6d595365f3eaea
+msgid ""
+"Analytic items represent the managerial accounting ledger in CURQ. Unlike"
+" statutory journal items that post strictly to balanced general ledger "
+"accounts, analytic items track operational revenues and project costs "
+"across projects, departments, and cost centers."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:123
+#: e555056d11f24ecda695917fc1d4b40c
+msgid ""
+"In the top navigation bar, select **Accounting > Accounting > Analytic "
+"Items**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:124
+#: 591c0584ab514a869ed48ffa3406e2ad
+msgid "Review the analytical ledger showing project and department postings:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:126
+#: 70e5209cc6444911a4596370ec6c457b
+msgid ""
+"![Analytic items ledger list view showing dates, descriptions, projects, "
+"and amounts](../media/170.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:126
+#: 06434efbe39b4367b3608f0902c5af48
+msgid ""
+"Analytic items ledger list view showing dates, descriptions, projects, "
+"and amounts"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:128
+#: fd68545d18624e38a5a4c6acb08c3962
+msgid "Understand the analytical item columns:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:129
+#: d5b233fe10274703a713bda89adf1472
+msgid "**Date**: Effective operational or posting date of the transaction."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:130
+#: 1163a4d9bb8a4c878917771ff78ed984
+msgid ""
+"**Description**: Originating transaction label *(e.g., `Server setup`, "
+"`Frontend project setup`, or timesheet allocations)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:131
+#: 97cd725202d2471dbd85840cd0f6baae
+msgid ""
+"**Project**: Designated analytical account or project cost center *(e.g.,"
+" `Development` or `Internal`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:132
+#: ea8b58eea2f94bd096b37dbb7da35d92
+msgid ""
+"**Amount**: Financial impact allocated to the analytical project "
+"*(positive for revenue or neutral balance, negative for project "
+"expenses)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:133
+#: 22e4363075fc4661a6f6bd27eed44a11
+msgid "Filter and analyze data:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:134
+#: bdb7fe1763f14900a4ae8259090c2c5b
+msgid ""
+"Use default search filters such as **From last fiscal year** or group by "
+"**Project** to aggregate profitability."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:135
+#: 177102b8b9b14aa69651fe780691821f
+msgid ""
+"Switch to the **Pivot View** (grid icon in top-right) to analyze costs by"
+" month and project matrix."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:136
+#: d6aa7e67c47742dc8dc1f320d90f5a23
+msgid ""
+"Switch to the **Graph View** (bar chart icon) to visualize expenditure "
+"trends."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:137
+#: 77a9cbe403554f978e636eb59ccfa2f2
+msgid "Direct analytical adjustments:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:138
+#: f71964f3f2024578b151f7d46de65e88
+msgid ""
+"To record an internal analytical cost reallocation without creating a "
+"statutory general ledger move, click **+ New**, specify the date, "
+"project, description, and amount, and save the item."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:142
+#: 39a900c2faa941a3a14fbf007e6ff7c9
+msgid "5. Audit the Global Journal Items Ledger"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:144
+#: 46da695aa40e4300a7155ff8fde31c03
+msgid ""
+"While the Journal Entries view displays balanced accounting vouchers, the"
+" **Journal Items** registry presents a global, line-level ledger of all "
+"individual debit and credit movements across every journal:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:146
+#: f79f434fa3e245ce9c3042a5891b00e1
+msgid ""
+"In the top navigation bar, select **Accounting > Accounting > Journal "
+"Items**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:147
+#: 90a0ad04650b4354ac49f6adbdb16a84
+msgid "Review the global transaction ledger:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:149
+#: 2fea2309a1a24f488e01767c05186050
+msgid ""
+"![Global Journal Items ledger list view showing dates, entries, accounts,"
+" partners, debits, credits, and matching numbers](../media/186.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:149
+#: de9e21e8f49f4eaeb8aace271240a3cd
+msgid ""
+"Global Journal Items ledger list view showing dates, entries, accounts, "
+"partners, debits, credits, and matching numbers"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:151
+#: 959a3d38cb7b40999afabb5ae92e2daf
+msgid "Understand key journal item columns:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:152
+#: d6c7660e014c407e9d96347982c63291
+msgid ""
+"**Date**: Accounting date on which the move was posted *(e.g., "
+"`10/31/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:153
+#: 9d94314759214b85861a9cd9cd9a5b03
+msgid ""
+"**Journal Entry**: Originating accounting voucher reference *(e.g., "
+"`INV/2026/00007`, `BILL/2026/10/0003`, `DEPR/2026/10/0001`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:154
+#: 67b35f8a768e4174ba68ed94ea0a0464
+msgid ""
+"**Account**: Specific general ledger account impacted *(e.g., `8010100`, "
+"`1101010`, `7001010`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:155
+#: d0303d68935047b4ab6f48970aba7b03
+msgid ""
+"**Operating Unit**: Branch or operational business division responsible "
+"for the transaction."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:156
+#: aa57d387e6a349a694ddfce6e9496ee6
+msgid "**Partner**: Associated customer, vendor, or employee."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:157
+#: 5c787228f74e4cc7b7a8d2b0aa00e8ce
+msgid "**Label**: Description of the line transaction."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:158
+#: 610c47eee3794ec09da4814dfe821f7d
+msgid "**Debit / Credit**: Monetary figures allocated to the account."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:159
+#: 14be9f05103d43a7a0da3b56c06148e9
+msgid ""
+"**Matching**: Reconciliation tracking code *(e.g., `P6`, `5`)* indicating"
+" whether the line has been matched against an offsetting entry."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:160
+#: 43e55e30f18942d49611f554ca3f49e6
+msgid "Verify overall equilibrium:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:161
+#: 5f7ae06048d64a1384f40ea0a8ea86a6
+msgid ""
+"The footer confirms that total debits equal total credits across all "
+"filtered lines *(e.g., `€ 13,785.13` equal `€ 13,785.13`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:165
+#: 3f2e7be8b6af46ef8b63223ff0ed2be8
+msgid "6. Lock and Secure Entries with Cryptographic Hash Chaining"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:167
+#: 63d17c01c8dc4b5eaa6960b4a24ba9ad
+msgid ""
+"For statutory compliance and tamper-evident audit trails, CURQ enables "
+"cryptographic hash chaining to permanently lock posted entries:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:169
+#: 6cb5e57417004803bf092b74d2f20aff
+msgid ""
+"In the top navigation bar, select **Accounting > Accounting > Secure "
+"Entries**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:170
+#: 09d78bec0550479a94ebdaa6dc85a98f
+msgid "Review the parameter dialog:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:172
+#: d6702ffc96184bb785dfa06c2a07817f
+msgid ""
+"![Secure Journal Entries modal showing Secure entries up to cutoff date "
+"and Secure Entries button](../media/189.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:172
+#: 87bf7ebf08be4cdeb826630baba7cdae
+msgid ""
+"Secure Journal Entries modal showing Secure entries up to cutoff date and"
+" Secure Entries button"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:174
+#: f2b05d523b1849d386f9a11328377941
+msgid "Configure the immutability cutoff:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:175
+#: 35c1f1f67b9e4cc38fc0fbdcac5b1cc8
+msgid ""
+"**Secure entries up to**: Enter the calendar cutoff date *(e.g., "
+"`12/30/2025`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:176
+#: dc7a9e5bfe0242818c42801e3814c61b
+msgid ""
+"*Notice*: Securing entries computes SHA-256 hash chains across all posted"
+" entries up to this date inclusive, rendering them permanently uneditable"
+" and immutable to satisfy legal anti-fraud regulations."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:177
+#: 708f58011e1a4d6faa8a7f02f140be11
+msgid ""
+"Click **Secure Entries** to execute the cryptographic lock, or click "
+"**Discard** to cancel."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:181
+#: f24bb5d3e44943729b77f714f020fdcc
+msgid "7. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:183
+#: 32cb929be78547acb47d5fdfb5072943
+msgid ""
+"**Modifying a Posted Journal Entry**: If an error is discovered on a "
+"posted entry before the fiscal period is locked, open the entry and click"
+" **Reset to Draft**. Make the required line adjustments, verify that "
+"debits still equal credits, and click **Post**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:184
+#: 9acadc156a964ca19ec43180bd379ca3
+msgid ""
+"**Fiscal Lock Date Prevents Editing**: If an entry falls inside a locked "
+"period, CURQ prevents both **Reset to Draft** and direct edits *(see "
+"[**Manage Lock Dates and Fiscal Year-End Closing**](./12-manage-lock-"
+"dates-and-fiscal-year-end-closing.md))*. Do not modify the historical "
+"period; instead, use **Reverse Entry** or create a new adjusting entry in"
+" the current open fiscal period."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:185
+#: 407b4b691b1a48109a43eb02423ba1aa
+msgid ""
+"**Posting to Accounts Receivable or Payable Without a Partner**: CURQ "
+"requires a **Partner** on every line affecting receivable (`1101010`) or "
+"payable (`1203010`) accounts. If omitted, the general ledger will "
+"balance, but aged partner balance reports and reconciliation widgets will"
+" show unallocated partner balances."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:186
+#: 8da027d1e9434115b534505904559811
+msgid ""
+"**Foreign Currency Journal Entries**: When recording entries involving "
+"foreign currencies, ensure the company currency Debit/Credit amounts "
+"reflect the accurate converted rate while the **Amount in Currency** "
+"field stores the nominal foreign currency figure."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:190
+#: 508e75f4073b45d892b6cc0c02588207
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:192
+#: 4fcf39b5729a42cb86cbb8ee220b5249
+msgid ""
+"[Manage Lock Dates and Fiscal Year-End Closing](./12-manage-lock-dates-"
+"and-fiscal-year-end-closing.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:193
+#: 26093b89fc7e452aa4d2ff73a97b1ad8
+msgid ""
+"[Generate Financial Reports and Trial Balance](./07-generate-financial-"
+"reports-and-trial-balance.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:194
+#: 34590b5aa3a347a29e0395cb589fe1b4
+msgid ""
+"[Payment, Bank, and Journal Entry Field Definitions](../settings-and-"
+"fields/04-payment-bank-and-journal-entry-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/05-create-manual-journal-entries.md:195
+#: 3106b9f0a36048a584a91b0787ab9472
+msgid ""
+"[Understanding Double-Entry Bookkeeping and Journals](../core-concepts/01"
+"-understanding-double-entry-bookkeeping-and-journals.md)"
+msgstr ""
+

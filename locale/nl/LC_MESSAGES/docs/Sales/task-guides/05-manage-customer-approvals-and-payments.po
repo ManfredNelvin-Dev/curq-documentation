@@ -1,0 +1,451 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:1
+#: c56d5e9771f440c098291ce76091e662
+msgid "Manage Customer Approvals and Online Payments"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:3
+#: c60d1acd27e144d7b69dfb1883c65091
+msgid ""
+"Configure digital signatures, require online prepayments, set deposit "
+"percentages, and connect payment provider gateways in CURQ 18 Sales."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:6
+#: f3c62827bd114b8b918d9d1b92d6c94e
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:7
+#: af52cd33adcb4c6ba597b2a8e64e5f31
+msgid "Sales Administrator rights to modify settings and payment gateways."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:8
+#: 6891976c981c403180b02d69ea32629d
+msgid ""
+"Valid merchant account credentials (if connecting live online payment "
+"providers like Stripe, PayPal, or Adyen)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:12
+#: 29737fe0a1a9407a8141bd88014d107b
+msgid "1. Online Signature and Payment Configuration"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:14
+#: 578da2df0fd1479d801ebd80befc9238
+msgid "1.1 Enable Online Signature and Payment Globally"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:16
+#: 92208e23176b4b7fab7a1d1e508fef1f
+msgid "Open **Sales > Configuration > Settings**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:17
+#: 11b3fa92665043ba855e66b13da162ae
+msgid "Locate the **Quotations & Orders** section:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:19
+#: 2f7f17c1306243d1ad5e3cb0dd8765c4
+msgid ""
+"![Sales settings showing Online Signature option highlighted in red "
+"box](../media/043.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:19
+#: 958fbe91881d4af4946b98291b27b700
+msgid "Sales settings showing Online Signature option highlighted in red box"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:21
+#: 97175a42df0140409c07c3013adf9303
+msgid "Configure confirmation controls:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:22
+#: 3106cdbfbd9f4c969369136ed77e94eb
+msgid ""
+"Check **Online Signature**: Requests digital customer signatures on "
+"portal quotes."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:23
+#: 97bd1131a645407eb0dbb21bf26b8f0e
+msgid "Check **Online Payment**: Demands an online prepayment to confirm orders."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:24
+#: bec23bae12e046499b77459d81d1d53a
+msgid ""
+"Set the default **Prepayment amount** *(e.g., `100 %` or a standard "
+"deposit like `20 %`)*:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:26
+#: a5bbd6808e2344e1827bd06de49972b0
+msgid ""
+"![Sales settings showing Online Payment option and prepayment percentage "
+"highlighted in red box](../media/044.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:26
+#: 6adc22e462d1442fbfa79f3c58f9e487
+msgid ""
+"Sales settings showing Online Payment option and prepayment percentage "
+"highlighted in red box"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:28
+#: 18adab499abe462abb3b0b880e467d2a
+msgid "Click **Save** in the top action bar."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:32
+#: 3a4973f8b02840919fb75833f94e47fc
+msgid "1.2 Configure Quotation-Specific and Template Sign and Pay Rules"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:34
+#: a183b39bcb114c5ba7f493cc0b56af9a
+msgid ""
+"You can establish default rules on quotation templates or customize "
+"policies on individual contracts:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:36
+#: 6a90af6003484a598691128901d9e4c2
+msgid "**On Quotation Templates**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:37
+#: 0b62cc6a63034e8bb95b24e8ed181c35
+msgid ""
+"Navigate to **Sales > Configuration > Quotation Templates** and open a "
+"template."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:38
+#: 2b921d29df264d2f85df162d1b56b7a9
+msgid ""
+"Under the **Optional Products** tab, configure the **Online "
+"Confirmation** section:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:40
+#: c66e68a637e849dfb9236d41ca1a9280
+msgid ""
+"![Quotation template form showing Online Signature highlighted in red box"
+" alongside Online Payment percentage](../media/045.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:40
+#: 9b8f9d0ac29a43e5a8b408b34f1ee9d5
+msgid ""
+"Quotation template form showing Online Signature highlighted in red box "
+"alongside Online Payment percentage"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:42
+#: e578d2658c174d4a822318f82b55b890
+msgid "**On Individual Quotations**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:43
+#: 6510004037764cc3867be8e6e3b8af63
+msgid "Open your quotation in **Sales > Orders > Quotations**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:44
+#: 7ca521b369e04259b5a213ab089ea03d
+msgid "Click the **Other Info** tab."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:45
+#: d14f334235e4412b8d4c7cf18d28a0b0
+msgid ""
+"Under **Quotations & Orders**, toggle **Online signature** and **Online "
+"payment** or override the deposit percentage:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:47
+#: f8552200465544c0a981b3e35c086e57
+msgid ""
+"![Draft quotation Other Info tab showing Online signature highlighted in "
+"red box alongside Online payment](../media/046.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:47
+#: 8171227b11a84f22b48ce3bb0606ad57
+msgid ""
+"Draft quotation Other Info tab showing Online signature highlighted in "
+"red box alongside Online payment"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:49
+#: cff9e79b69644fb3bd5231323aa195f7
+msgid "Save the quotation."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:53
+#: b71136f2571541299ef6b4abd15693eb
+msgid "1.3 Configure Payment Providers"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:55
+#: f9234f8db3bc4e4b8557b6db9b95b145
+msgid ""
+"To offer credit cards, instant bank transfers, or mobile wallets in the "
+"customer portal:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:57
+#: 02f05752668644b89b38f31cd05ec003
+msgid ""
+"Open **Sales > Configuration > Payment Providers** (or via **Accounting >"
+" Configuration > Payment Providers**):"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:59
+#: 9fbc567890c3456eb3e761de48d99022
+msgid ""
+"![Navigate to Payment Providers from the Configuration "
+"menu](../media/047.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:59
+#: 47de7b2bea18495182f3f72b639d438e
+msgid "Navigate to Payment Providers from the Configuration menu"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:61
+#: 72dd546b099e4668ba3befc418bdd011
+msgid "The Kanban view lists available integration connectors:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:63
+#: 4cf1359c23b7483d9082a380d75707ac
+msgid "![Payment providers Kanban view](../media/048.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:63
+#: e9685bc5667e4857b3e46e324b837e59
+msgid "Payment providers Kanban view"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:65
+#: 0e84133e1a7d444082a8bfe486837b54
+msgid ""
+"Select your provider *(such as Stripe, PayPal, Authorize.Net, or Wire "
+"Transfer)*:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:66
+#: 64c756752198489c8cd6db311cbe164a
+msgid ""
+"In the **State** dropdown, select **Test Mode** (for sandbox "
+"verification) or **Enabled** (for live production)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:67
+#: a5ab1d277b1e47a7b148f9c55314924d
+msgid ""
+"Under the **Credentials** tab, paste your API Publishable Key and Secret "
+"Key."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:68
+#: 624a9673dc514434a135bf81f386975e
+msgid ""
+"Under the **Configuration** tab, select supported currencies, journal, "
+"and payment icons:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:70
+#: 4aab2572c8404eb49f17edb887814d1c
+msgid ""
+"![Payment provider form showing state selection and configuration tab "
+"options](../media/049.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:70
+#: 062dc881295d44d997e6e65d071d6719
+msgid ""
+"Payment provider form showing state selection and configuration tab "
+"options"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:72
+#: 0128ae5693db4d21b6b9df6ab9c9e45f
+msgid ""
+"Under the **Messages** tab, customize feedback messages displayed during "
+"checkout:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:74
+#: a00d52ad0f754ef09180b5d786cbfd4b
+msgid ""
+"![Payment provider form showing custom customer feedback "
+"messages](../media/050.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:74
+#: 5894b1f845e848a48f8356b0ceda18f8
+msgid "Payment provider form showing custom customer feedback messages"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:76
+#: a1cb5486b102422ab129e0d67e426d5a
+msgid "Click **Save**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:78
+#: c0d683302a0d44fbbd3671dc16c4cc6b
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Quotation and Sales Order Field Definitions"
+"](../settings-and-fields/01-quotation-and-sales-order-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:82
+#: dbbfb6c640684556b5090da911e96374
+msgid "2. Customer Signing Experience and Offline Overrides"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:84
+#: 7d45bc682da647c1bc1b33979109b4ea
+msgid "**Customer Portal Signing**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:85
+#: a4d3800dbe854ab4996b33b473703b9c
+msgid ""
+"When customers open the quote online, clicking **Sign & Pay** launches "
+"the signature modal with Draw, Auto-type, and Load options:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:87
+#: 02c4d00226c840b185d83f06b11c8ab4
+msgid ""
+"![Customer portal Validate Order modal showing Auto Draw and Load options"
+" and Accept and Sign button](../media/051.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:87
+#: e13be93426c64e0a831a6e0c0cff4835
+msgid ""
+"Customer portal Validate Order modal showing Auto Draw and Load options "
+"and Accept and Sign button"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:89
+#: 10bd1cf60eb144c89ca8df6dca7c571b
+msgid "**Override Online Requirements for Offline Settlements**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:90
+#: 1021085146494b1181cb7e94461e1ded
+msgid ""
+"If a client with an online payment requirement agrees to pay via offline "
+"corporate check or bank wire transfer:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:91
+#: cd4d5ece91d8484ba3ebc55f439ccd91
+msgid "Open the quotation in the backend."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:92
+#: 15ff25a307d147a8aad55a3682ae4f78
+msgid "In the top action bar, click **Confirm** directly."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:93
+#: fe0a26b2b2d04c4a8dd8d657296474aa
+msgid ""
+"CURQ bypasses the online portal gateway, confirms the sales order "
+"immediately, and releases inventory reserves."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:94
+#: 2dcb4ce993ee4ff6b8ebc7b865b34008
+msgid ""
+"When the physical check or wire arrives, register payment against the "
+"generated invoice in Accounting."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:98
+#: b960d97f33014be986e6f4f5dbe35eb3
+msgid "3. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:100
+#: 596b020dc1bb45dbabd27064a2bb592b
+msgid ""
+"**Customer Paid but Webhook Failed to Confirm Order**: If a payment "
+"processor charges the customer but network latency prevents the automated"
+" callback, open the sales order Chatter. Locate the transaction ID, click"
+" into the transaction, and click **Capture Transaction** or click "
+"**Confirm** manually on the order."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:101
+#: 332fbc0a21274ac0a6537d4a6c6e6e93
+msgid ""
+"**Customer Signature Audit Trail Needed**: If legal counsel requires "
+"proof of signature, open the sales order Chatter. Click on the attached "
+"`Order_S00042_Signed.pdf`. The document includes the visual signature, "
+"signer's printed name, UTC timestamp, and client IP address."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:105
+#: 5bd9da39e5ec4b9eb8c07da9b971476b
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:106
+#: 7dc9ae8f9e98498ba81c2b80932bdb99
+msgid ""
+"[Complete a Sale with Online Signature and Payment](../getting-"
+"started/02-complete-a-sale-with-online-signature-and-payment.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:107
+#: 300bae74123d47d3913f5f96226eea0b
+msgid ""
+"[Understanding the Sales Order Lifecycle and State Machine](../core-"
+"concepts/01-understanding-the-sales-order-lifecycle.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:108
+#: ../../docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:109
+#: 3ac063e7833e4060ae84077bbb2dc298 ccd81ea45ee24d5891e80ef77aad8d2c
+msgid ""
+"[Sales Configuration and Delivery Settings](../settings-and-fields/03"
+"-sales-configuration-and-delivery-settings.md)"
+msgstr ""
+

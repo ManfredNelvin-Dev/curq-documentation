@@ -1,0 +1,267 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:1
+#: 9087d3a91d884f29b2fa6e351c88b613
+msgid "Understanding the Procurement Lifecycle and Order States"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:3
+#: 49310a487bbd4d42b68e2c7be187552d
+msgid ""
+"This guide explains the architectural principles, state transitions, "
+"operational relationships, and locking mechanisms governing the "
+"procurement lifecycle in CURQ 18 Purchase."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:7
+#: 9d7bfb73d2ad474a8f94831e8315a6c0
+msgid "1. The Core Procurement Lifecycle"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:9
+#: be781826f6f24066a99fa33fb689d492
+msgid ""
+"Procurement in CURQ 18 is structured as an integrated lifecycle that "
+"coordinates commercial purchasing negotiations, physical warehouse "
+"receiving, and accounts payable validation across a single database "
+"model."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:26
+#: b5e3c254b6b147919a868f647f958ab3
+msgid "1.1 Stage 1: Request for Quotation (RFQ)"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:27
+#: b267fcef9fbc4bd5853f0cc1a07388ee
+msgid ""
+"The initial stage of procurement. An RFQ represents an unconfirmed "
+"negotiation draft where buyers enter requested items, quantities, target "
+"delivery dates, and potential suppliers. While in the **RFQ** stage:"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:28
+#: ecb904a588a54f86aed9171093ad2618
+msgid "No warehouse stock moves or inventory allocations are created."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:29
+#: 67c84317b99b4eb48fed92fdafff1e63
+msgid "No financial liabilities or general ledger entries are recorded."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:30
+#: 5a10f5b000d14f9ca5dc8f073057cb78
+msgid ""
+"Multiple competing quotation alternatives can be drafted for the same "
+"procurement need to compare vendor bids."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:32
+#: 7333cffe584a4ab69fb64dbfe788cde2
+msgid "1.2 Stage 2: RFQ Sent"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:33
+#: f678efc8566b4de89367e1dbd454e904
+msgid ""
+"Advancing to **RFQ Sent** signals that the quotation has been transmitted"
+" to the supplier via email or exported as a PDF document. This state "
+"provides clear operational tracking:"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:34
+#: 7cd91aed3593489d82b8f83ea88365f7
+msgid ""
+"The system logs an audit copy of the message and PDF attachment in the "
+"record chatter."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:35
+#: 617ada76e2c141cfae3c4790883f7f1a
+msgid ""
+"The primary action button shifts to **Confirm Order**, highlighting that "
+"the document is ready for conversion as soon as the vendor confirms "
+"pricing and terms."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:37
+#: 01f8cf473c624281a72511eaa1b69a1f
+msgid "1.3 Stage 3: Purchase Order"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:38
+#: 9548b452afa641d08ed080b02395766c
+msgid ""
+"Confirming an order establishes a legally binding commercial agreement "
+"with the supplier. Transitioning to **Purchase Order**:"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:39
+#: b0737c024a5142379fec36ba6dcd780b
+msgid ""
+"**Generates Warehouse Receipts**: CURQ automatically creates an incoming "
+"receipt (`WH/IN/`) in the Inventory application, scheduling warehouse "
+"dock receiving."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:40
+#: 02ad5eaf608e49ce850513a6226a9bfa
+msgid ""
+"**Activates Billable Lines**: The order becomes eligible for vendor bill "
+"generation according to the configured bill control policy."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:41
+#: 6605e34640f84d60ad63b875dac618b4
+msgid ""
+"**Updates Lead Times**: The vendor's promised delivery date feeds "
+"directly into manufacturing schedules and sales order delivery forecasts."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:43
+#: 270e590e97df4ac8913c95aa1f597987
+msgid "1.4 Stage 4: Locked (Default State)"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:44
+#: 3d24ef409399448bbbd932f8e0a18af4
+msgid ""
+"When the *Lock Confirmed Orders* setting is enabled (the system default),"
+" confirming a purchase order immediately locks the record:"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:45
+#: 21a1731a800440ba8b6b061a3ffb979e
+msgid ""
+"Prevents accidental price edits, quantity modifications, or item "
+"deletions that could de-synchronize warehouse delivery receipts or "
+"accounts payable records."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:46
+#: ba8ec67ad5644ac98d13768eb8ae5d20
+msgid ""
+"Authorized users can temporarily click **Unlock** if legitimate post-"
+"confirmation adjustments are required."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:48
+#: 293d5cc38b1b43fca25c690807f7cf8a
+msgid "1.5 Stage 5: Cancelled"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:49
+#: 66479e2573204dcd9a258283db3f1ef8
+msgid "Cancelling a purchase order halts all downstream procurement operations:"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:50
+#: 755186f1cebc4e1f84f4e207cda8df96
+msgid ""
+"Cancels any unvalidated incoming warehouse delivery pickings linked to "
+"the order."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:51
+#: 08805adf663d480f81bffa28c88742e0
+msgid "Releases any reserved supplier capacity or expected stock counts."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:52
+#: f8f98ca740d945d9876d4a047ee9c6b8
+msgid ""
+"If goods were already received into inventory, a warehouse return picking"
+" must be processed before the order can be cancelled."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:56
+#: 44ec06775f574ef7bbc309ad090be4a5
+msgid "2. Cross-Module Architecture"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:58
+#: d69338e0151044caa7e059d474425fab
+msgid ""
+"The Purchase module serves as the commercial starting point for supply "
+"chain operations, directly driving Inventory and Accounting records:"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:72
+#: 1dccbc83d81b4a93a2c428638a5e1e81
+msgid ""
+"**Purchase Order to Warehouse Receipt**: Confirming the purchase order "
+"creates linked incoming warehouse receipt records. Warehouse operators "
+"receive goods against these receipts without seeing supplier pricing or "
+"sensitive commercial data."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:73
+#: 453ce555aa8d4c9ca916958f6e81b7c3
+msgid ""
+"**Purchase Order to Vendor Bill**: Accounts payable creates vendor bills "
+"referencing the purchase order. Billed quantities and costs are checked "
+"against the agreed purchase order terms."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:74
+#: 348c29edca2d4d68b54583c09b4e8eaf
+msgid ""
+"**Receipt to Bill Reconciliation**: Through 3-way matching, CURQ verifies"
+" that invoiced amounts correspond to physically delivered quantities, "
+"preventing overbilling on short shipments."
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:78
+#: 5c6460cff606401b84750d610952be36
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:80
+#: 896be4109f2045f787f90aba3eb90855
+msgid ""
+"[Create and Process Your First Purchase Order](../getting-started/01"
+"-create-and-process-your-first-purchase-order.md)"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:81
+#: 08d8777f86634a62abffe56218588e5f
+msgid ""
+"[Confirm Purchase Orders and Manage Approvals](../task-guides/03-confirm-"
+"purchase-orders-and-manage-approvals.md)"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:82
+#: 0a6eecc9f4d44176b606ee04221bde4d
+msgid ""
+"[Understanding Bill Control and 3-Way Matching](./02-understanding-bill-"
+"control-and-3-way-matching.md)"
+msgstr ""
+
+#: ../../docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:83
+#: 018865f41ad74bf1918c92cd7d8b0c4f
+msgid ""
+"[RFQ and Purchase Order Field Definitions](../settings-and-fields/01-rfq-"
+"and-purchase-order-field-definitions.md)"
+msgstr ""
+

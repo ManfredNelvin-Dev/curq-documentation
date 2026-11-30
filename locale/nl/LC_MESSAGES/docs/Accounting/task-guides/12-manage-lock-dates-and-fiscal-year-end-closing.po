@@ -1,0 +1,843 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:1
+#: d7fd041e0f974e7eb520b08509756708
+msgid "Manage Lock Dates and Fiscal Year-End Closing"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:3
+#: 81d81e1fb1c949cd8adcdf42122e7c94
+msgid ""
+"Configure reversible accounting period lock dates, protect filed "
+"statutory tax returns, execute the annual financial closing workflow, "
+"transfer net profit or loss to equity, and permanently seal historical "
+"fiscal years in CURQ Accounting."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:6
+#: 462a9a44b69b43918b775120784f28bd
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:7
+#: 7ae97c2058e94561aa8df83cd79efcfa
+msgid ""
+"Ensure your user account is assigned the **Billing Administrator**, "
+"**Accountant**, or **Financial Adviser** role. Configuring lock dates "
+"requires administrative accounting privileges."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:8
+#: 32a148cf7e6743e39b8d7d197c9cdae6
+msgid ""
+"Verify that all bank accounts, credit cards, and suspense clearing "
+"accounts are fully reconciled through the target closing period."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:9
+#: 0235cc1fbc8d49b083d9cfd7921a735e
+msgid ""
+"Confirm that customer invoices and vendor bills for the period are posted"
+" to the general ledger."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:10
+#: 9dc93b5cdff04a0f9974ce5a0260487a
+msgid ""
+"Verify that fixed asset depreciation entries have been computed and "
+"posted via [**Manage Fixed Assets and Depreciation**](./06-manage-fixed-"
+"assets-and-depreciation.md)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:11
+#: de50864da5f640db8041898efe6e0813
+msgid ""
+"Verify that statutory Dutch VAT returns have been finalized via [**File "
+"Statutory VAT Returns and ICP Declaration**](./08-file-statutory-vat-"
+"returns-and-icp-declaration.md)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:15
+#: cfd83a64860d4f939c38e4766413ba55
+msgid "1. Understand Lock Date Types and Protection Levels"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:17
+#: 116f4ca13aa4451d8a15f09f0d8aea5f
+msgid ""
+"CURQ provides two distinct tiers of accounting lock dates: **Reversible "
+"Lock Dates** and an **Irreversible Lock Date**. Understanding the "
+"boundaries of each lock date ensures operational data integrity without "
+"accidentally restricting authorized financial adjustments."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:19
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:150
+#: 3801a59635f4434497ef2ae6e520f2e5 848fc6e6bffa43b3b87d25e30e5036f9
+msgid "Open the **Accounting** application."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:20
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:151
+#: 16e462aa62bf43c798b1f4e7770b7284 8d944f55d77247d4b2d8fa6c55197a43
+msgid "In the top navigation bar, select **Accounting > Lock Dates**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:22
+#: 00dcad59a4aa46bd800eb7766f169321
+msgid "![Accounting navigation menu highlighting Lock Dates](../media/136.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:22
+#: b72ca670e1284bc48f4dc547da5d35ea
+msgid "Accounting navigation menu highlighting Lock Dates"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:24
+#: 066b82005df74cd38f7b3ea19d857185
+msgid "CURQ opens the **Lock Dates** configuration dialog:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:26
+#: f305e0ee9bf944c8988c5bfe21c41794
+msgid ""
+"![Lock Dates dialog showing Reversible Lock Dates and Irreversible Hard "
+"Lock Date](../media/137.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:26
+#: f8e0e52b693a49adaedae92121a38ad3
+msgid ""
+"Lock Dates dialog showing Reversible Lock Dates and Irreversible Hard "
+"Lock Date"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:28
+#: 9a010717b6674385affebeaecb55610b
+msgid "Evaluate the functional protection tiers:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:30
+#: be0609a1a2164fc398781c2e18a2993e
+msgid "**Reversible Lock Dates**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:31
+#: 3f089f3355554fb2befc3b9cc3cc6441
+msgid ""
+"**Sale Lock Date**: Blocks users from creating, modifying, posting, or "
+"cancelling customer invoices, customer credit notes, and related sales "
+"journal items dated on or before this cutoff date. Financial advisers can"
+" modify, advance, or clear this date at any time."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:32
+#: 6944d5f2d9164c17be93f1e56709636e
+msgid ""
+"**Purchase Lock Date**: Blocks users from creating, modifying, posting, "
+"or cancelling vendor bills, vendor refunds, and related purchase journal "
+"items dated on or before this cutoff date. Financial advisers can modify,"
+" advance, or clear this date at any time."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:33
+#: 4c483138d975455490a625612be453f0
+msgid ""
+"**Tax Return Lock Date**: Locks all journal entries and lines containing "
+"tax grids *(such as Dutch BTW boxes `1a`, `1b`, `2a`, `3a`, `4a`, `5b`)* "
+"up to this date. This prevents retroactive tax adjustments to periods "
+"where declarations have already been submitted to the *Belastingdienst*. "
+"Reversible by advisers if a formal supplementary tax return (*suppletie-"
+"aangifte*) is required."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:34
+#: 029cb783d9dd415884f7297a6b93c19e
+msgid ""
+"**Global Lock Date**: Prevents standard operational users *(non-advisers "
+"such as sales staff, billing clerks, and project managers)* from "
+"creating, modifying, or cancelling any journal entries dated on or before"
+" this date across all journals. Users with the **Adviser** role retain "
+"permission to post manual adjusting entries or auditor corrections."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:36
+#: 0c3077f816294ef89e61365d230ec67d
+msgid "**Irreversible Lock Date**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:37
+#: 757199c83760439baaeb11de9b1b5754
+msgid ""
+"**Hard Lock Date**: Permanently and irreversibly seals all accounting "
+"entries, general ledger journals, and financial documents dated on or "
+"before this date across the company. Once saved, entries on or before "
+"this date cannot be modified, unposted, cancelled, or reconciled by any "
+"user, including system administrators, advisers, and root users. This "
+"lock date cannot be moved backward or cleared."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:39
+#: 9fac367ee8574def9af0e2503aa2e556
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Customer Invoice, Vendor Bill, and Credit Note "
+"Field Definitions](../settings-and-fields/01-customer-invoice-and-vendor-"
+"bill-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:43
+#: fc11a6d9b9584d878867974c2631cbfa
+msgid "2. Configure Interim Period Lock Dates (Monthly or Quarterly)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:45
+#: 34d444a5b1174440be91e8626fb6fa8f
+msgid ""
+"After completing monthly bank reconciliations or filing quarterly VAT "
+"returns, configure reversible lock dates to prevent operational staff "
+"from posting transactions into closed interim periods."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:47
+#: a5040859b7b142fa90c1f23f0d23015d
+msgid "Select **Accounting > Lock Dates** from the top menu."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:48
+#: 1505cf370ff84a6cb20ef57ec7dbc26d
+msgid "In the **Lock Dates** dialog, set the appropriate cutoff dates:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:49
+#: 647b63b6dd304d61a8fb86863fdcf822
+msgid ""
+"To close Accounts Receivable for the prior month: Enter the last calendar"
+" day of that month into **Sale Lock Date** *(e.g., `09/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:50
+#: 3915cf64c2154191b7f8a9d61686284d
+msgid ""
+"To close Accounts Payable for the prior month: Enter the last calendar "
+"day of that month into **Purchase Lock Date** *(e.g., `09/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:51
+#: 3e03e208e4cf47239a36d303c7bdd591
+msgid ""
+"To protect a filed quarterly VAT return: Enter the final day of the filed"
+" tax quarter into **Tax Return Lock Date** *(e.g., `09/30/2026` for Q3 or"
+" `12/31/2026` for Q4)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:52
+#: 01e75b4e7c514410a0f70bf935100230
+msgid ""
+"To prevent general staff from recording any transactions in closed months"
+" while allowing the finance team to finalize adjustments: Enter the "
+"cutoff date into **Global Lock Date** *(e.g., `09/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:54
+#: 0cea4656e9ae41dca400fd0585f7a7d8
+msgid ""
+"![Filled Lock Dates dialog with September 30 2026 cutoff "
+"dates](../media/138.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:54
+#: 17723084b2cf4578803f8bedb96f7030
+msgid "Filled Lock Dates dialog with September 30 2026 cutoff dates"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:56
+#: 39c0d808f1564b08934902fe8e69e90c
+msgid ""
+"**Leave Hard Lock Date blank during interim monthly and quarterly "
+"closes.**"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:57
+#: c5fc2a626d784ea49fb699701327afb3
+msgid "Click the blue **Update** button to activate the lock dates immediately."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:59
+#: 4606ca952dbd46e4982e2cab4ce9be5f
+msgid ""
+"**Caution on Hard Lock Date:** Setting a date in **Hard Lock Date** is "
+"completely irreversible. In the example above, setting `Hard Lock Date` "
+"to `09/30/2026` permanently seals all records prior to October 2026 for "
+"all users. For routine interim closes, **leave Hard Lock Date empty** and"
+" use **Global Lock Date** instead, preserving the ability for financial "
+"advisers to post audit adjustments later."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:61
+#: 46c9c758ff954b8d81d2c082e1cc62b2
+msgid ""
+"**Note:** If a user attempts to validate, edit, or cancel a document "
+"dated on or prior to an active lock date, CURQ rejects the action with a "
+"validation error indicating that the accounting date falls within a "
+"locked period."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:65
+#: 2d5c3998d24342d183b40a1367a903fc
+msgid "3. Annual Fiscal Year-End Closing Workflow"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:67
+#: 427c245dadf648379d8799a31f1b7311
+msgid "3.1 Execute the Annual Fiscal Year-End Closing Workflow"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:69
+#: 0e28fb548d4b4b9190001ef5da5783cf
+msgid ""
+"Performing a formal fiscal year-end close in CURQ ensures that all "
+"operational sub-ledgers agree with the general ledger, statutory tax "
+"obligations are finalized, and annual net income is transferred to "
+"equity. Complete the closing process using the following sequence:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:71
+#: 0a8c69f3e7614f369999675cb6c856a5
+msgid "3.1.1 Step 1: Reconcile Financial and Clearing Accounts"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:73
+#: 35696b640518405892d28aef5a760021
+msgid ""
+"Navigate to **Accounting > Bank Statements** and verify that all bank, "
+"credit card, and payment gateway statements through December 31 have been"
+" imported and reconciled."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:74
+#: 4991fd1f6c6e48909c986ef3de929544
+msgid ""
+"Open the **Reconcile** widget under **Accounting > Reconcile** and "
+"confirm that all customer receipts and vendor payments are matched "
+"against open invoices and bills."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:75
+#: e1096df2614e489bb572436495480576
+msgid ""
+"Review suspense clearing accounts *(such as `1109000 Bank suspense "
+"account`)* and ensure the ending balance is zero."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:77
+#: c5c3bebc15554b6d8e4668b48423138e
+msgid "3.1.2 Step 2: Process Pending Operational Documents"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:79
+#: 4517b15e6e52465b83f987eef529f379
+msgid ""
+"Go to **Customers > Invoices** and filter by status `Draft`. Validate all"
+" completed customer invoices dated in the fiscal year."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:80
+#: 05191ef59b7f4cf09d5f2856f526e82d
+msgid ""
+"Go to **Vendors > Bills** and filter by status `Draft`. Validate all "
+"approved vendor bills belonging to the fiscal year."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:81
+#: de880a605a88452fb2072bbf31543a7c
+msgid "Process all approved employee expenses and credit notes."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:83
+#: 5d0b22c4b21a4ee580f52ead1d755e20
+msgid "3.1.3 Step 3: Reconcile Inventory and Stock Valuation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:85
+#: 00f8ea5cdccb4d39aaf3327ae50295a2
+msgid "*(If physical inventory management is utilized)*"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:86
+#: fd6ff147e9174831903d0e67bf1df98d
+msgid "Perform the year-end physical inventory count."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:87
+#: 71f58b214d1e4060989faa0252224939
+msgid ""
+"Process inventory adjustments so that recorded quantities match actual "
+"warehouse stock on hand."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:88
+#: 4b867d54f1e04e78a18acb5f2a9cd23d
+msgid ""
+"Confirm that stock valuation accounts in the general ledger align with "
+"perpetual inventory valuations."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:90
+#: 120f8d78d4354ece87d26464897ec111
+msgid "3.1.4 Step 4: Compute and Post Year-End Asset Depreciation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:92
+#: af8dc3ac73ab4a939c3bcf71b36807ed
+msgid "Navigate to **Assets > Compute Assets**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:93
+#: 3c827af58c99467a8ba65c93b0fd6de0
+msgid "Select the final date of the fiscal year *(e.g., `12/31/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:94
+#: 6b7ca7e9a02d45d28a47792ef5b2bfc3
+msgid ""
+"Click **Compute** to generate and post all outstanding monthly "
+"depreciation journal entries across active fixed assets through the end "
+"of the year."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:95
+#: 43af69a70b0647909568896f7aa3ccf2
+msgid ""
+"Review asset reports under **Reporting > Financial Assets report** to "
+"verify total accumulated depreciation and net book values."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:97
+#: 4dbf974ee2af40a6a4035a36d7673134
+msgid "3.1.5 Step 5: Post Accrual, Prepayment, and Adjusting Entries"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:99
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:128
+#: 5ae9cdebe0c547c4bc63bfb6fbb6de1e e4b19f99a8974dd9a72dcff41bcfd257
+msgid "Navigate to **Accounting > Journal Entries**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:100
+#: 24585064a7fc4cefa814b53fcb99d66a
+msgid ""
+"Click **+ New** to create adjusting journal entries in the "
+"**Miscellaneous Operations** journal dated `12/31/2026`:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:101
+#: 5f7277efa77545ca9779f41e42bd38c9
+msgid ""
+"**Accrued Expenses**: Record operational costs incurred in the fiscal "
+"year for which vendor bills have not yet been received."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:102
+#: 5901c034ed8f42af9f7750523956e4bd
+msgid ""
+"**Prepaid Expenses**: Reclassify expenses paid in advance to asset "
+"balance sheet accounts."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:103
+#: 1c369bdda8eb47dea917c371bc306413
+msgid ""
+"**Deferred Revenue**: Reclassify invoiced subscription or contract "
+"revenue earned in subsequent periods to liability accounts."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:104
+#: 9e37b0849cb642838ed64717e962c1f3
+msgid ""
+"**Bad Debt Provisions**: Record write-offs or adjustments for doubtful "
+"customer receivables."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:105
+#: a9f0186a88914942931bb2d6f41dde50
+msgid "Post each adjusting entry to the general ledger."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:107
+#: b9128405940a4c7098c9d1b616aacefe
+msgid "3.1.6 Step 6: Finalize Statutory Tax Returns"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:109
+#: bd0cc173378749d2b7a53e5947617b1b
+msgid "Navigate to **Reporting > NL BTW Statement**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:110
+#: 18e95c07f9c14659808ca16775a10e42
+msgid ""
+"Generate and calculate the final Q4 VAT return covering `10/01/2026` "
+"through `12/31/2026` via [**File Statutory VAT Returns and ICP "
+"Declaration**](./08-file-statutory-vat-returns-and-icp-declaration.md)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:111
+#: c9b1d7ee667b48178b366474471f4b12
+msgid ""
+"Validate, post, and click **Finalize** after submitting figures to the "
+"*Belastingdienst*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:112
+#: 5bb373280ecb48458692802bf902be8f
+msgid ""
+"Generate the corresponding **NL ICP Statement** for Q4 cross-border EU "
+"transactions."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:113
+#: c3abfebbecde4b2c887188d7a9fe457f
+msgid ""
+"Open **Accounting > Lock Dates** and set **Tax Return Lock Date** to "
+"`12/31/2026`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:115
+#: 4afb24d8890243aabede8daeb3f48077
+msgid "3.1.7 Step 7: Audit Financial Reports and Trial Balance"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:117
+#: 24572eb6cb624e0bab2ba042135f4bb3
+msgid "Navigate to **Reporting > MIS Reports**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:118
+#: 42e221dd2dce4b568a3df30814816714
+msgid ""
+"Generate the **Trial Balance** (*Proef- en Saldibalans*) for the full "
+"fiscal year (`01/01/2026` to `12/31/2026`) and confirm that total debits "
+"equal total credits."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:119
+#: 3b2c29dd7dcd4f3f888d3d58066a5b26
+msgid ""
+"Generate the **Profit and Loss** report using template `NL RGS Profit "
+"Loss` to establish the final net operating result for the year *(e.g., "
+"`Resultaat na belastingen`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:120
+#: fa974e7e05744717baa87419464fd527
+msgid ""
+"Generate the **Balance Sheet** report using template `NL RGS Balance "
+"Sheet` and review asset, liability, and equity positions."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:124
+#: 7ffaf086b9f84ac5a1bc85eb7ba0f47f
+msgid "3.2 Transfer Annual Net Profit or Loss to Equity"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:126
+#: b2033131f5d147b797685c2ff86da0fa
+msgid ""
+"Under Dutch accounting conventions and double-entry bookkeeping "
+"standards, the annual net profit or loss calculated on the Profit and "
+"Loss statement must be transferred to the company balance sheet equity "
+"reserve *(such as `0500000 Algemene reserve` / Retained Earnings)* to "
+"close the income and expense accounts for the new financial year."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:129
+#: 2df93c55d9f9489f8ef8f73cd6b9d29e
+msgid "In the upper-left action bar, click **+ New**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:130
+#: 6c15b6eac2e84785b88983c0bf4e8f6c
+msgid "In the entry header, specify the closing parameters:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:131
+#: e1b4d0f916ba44cfa5bd6d69d2bb4b0b
+msgid ""
+"**Reference**: Enter `Year-End Result Allocation 2026` *(or `Overboeking "
+"Resultaat Boekjaar 2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:132
+#: 09a1ee7af1564e1d9473b212eb980aff
+msgid ""
+"**Accounting Date**: Select the last day of the fiscal year *(e.g., "
+"`12/31/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:133
+#: 7e33e2586fff465fb338abf7f8ffaa2d
+msgid "**Journal**: Select `Miscellaneous Operations`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:134
+#: 2287dd62355d414685790b558f27f487
+msgid "Under the **Journal Items** tab, enter the balancing lines:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:135
+#: 5cbaf7bd7f4a42c8a7da6a1f9473d939
+msgid "**If the company generated a net profit**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:136
+#: 6db2504c89634992b769be1589240be7
+msgid ""
+"Add a line: Select the annual result clearing account *(e.g., `0590000 "
+"Onverdeelde winst` or P&L summary account)* and enter the net profit "
+"figure in the **Debit** column."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:137
+#: c46091013aad46668eb0f60f23a27fbc
+msgid ""
+"Add a line: Select the general equity reserve account *(e.g., `0500000 "
+"Algemene reserve`)* and enter the identical net profit figure in the "
+"**Credit** column."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:138
+#: d1da88772ce0452e963339fd78cd9d97
+msgid "**If the company sustained a net loss**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:139
+#: 05b20e9d61dc4882bf3acf92e6ac951c
+msgid ""
+"Add a line: Select the general equity reserve account *(e.g., `0500000 "
+"Algemene reserve`)* and enter the net loss figure in the **Debit** "
+"column."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:140
+#: 16d84fecec4a44d19dcc4e98fdd86c9a
+msgid ""
+"Add a line: Select the annual result clearing account and enter the "
+"identical figure in the **Credit** column."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:141
+#: 0f0e5fb4f5ab4de58a6127e9d52f58d3
+msgid "Verify that total debits match total credits exactly."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:142
+#: fe73d96fb5eb453fb07bdd3b95e76ff7
+msgid "Click **Post** to record the equity transfer in the general ledger."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:146
+#: 8b06906351034118b2af93adff78ba0d
+msgid "3.3 Seal the Fiscal Year with the Hard Lock Date"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:148
+#: 4a0920a5e6324395946464784592dc92
+msgid ""
+"Once all financial statements have been approved by management and signed"
+" off by the external auditor, seal the fiscal year permanently to ensure "
+"complete compliance and audit immutability."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:153
+#: b39e6b32bb194cecb43391db4ecd0bea
+msgid "![Accounting dropdown menu showing Lock Dates](../media/136.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:153
+#: ba4af83a7cae42be8a0e7fcb3abf999e
+msgid "Accounting dropdown menu showing Lock Dates"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:155
+#: 8c4e6f5841924ab69adb1155f99a00ec
+msgid ""
+"In the **Lock Dates** dialog, locate the **IRREVERSIBLE LOCK DATE** "
+"section:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:157
+#: 9389a7e3d20941ee8447da00bd6187ef
+msgid "![Lock Dates dialog with Hard Lock Date field](../media/137.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:157
+#: a7ae6b5574e6406382f5e9be3bddb4b8
+msgid "Lock Dates dialog with Hard Lock Date field"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:159
+#: b21ae1c57fcd4867a4122be3e946458d
+msgid ""
+"In the **Hard Lock Date** field, enter the closing date of the completed "
+"fiscal year *(e.g., `12/31/2025` or `12/31/2026` once that year has "
+"ended)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:160
+#: 4cd7bb9987b74fb6aedd5d9499c26586
+msgid ""
+"In the **REVERSIBLE LOCK DATES** section, ensure the other fields are "
+"aligned:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:161
+#: d3aff733f05b487fb13e53aeff4a6fad
+msgid "**Sale Lock Date**: `12/31/2026`"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:162
+#: 53b535ba989a43f2bef6be9ac3192c59
+msgid "**Purchase Lock Date**: `12/31/2026`"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:163
+#: 0b0aed39944c4b2ebb4b0332f2d4c017
+msgid "**Tax Return Lock Date**: `12/31/2026`"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:164
+#: 0691abb894704393ad3fa34c84091aae
+msgid "**Global Lock Date**: `12/31/2026`"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:165
+#: da50bbf47e92431989e534761a6d860d
+msgid "Click the blue **Update** button."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:167
+#: a9a5f63e83154fe9a6e792ccecd38b53
+msgid ""
+"**Important (Future Date Validation Rule):** CURQ enforces a strict "
+"safeguard: **no lock date can be set to a date in the future.** "
+"Attempting to set the Hard Lock Date or Tax Return Lock Date to a future "
+"date *(e.g., entering `12/31/2026` while today is `10/30/2026`)* triggers"
+" an `Invalid Operation: You tried to set Hard Lock Date to 12/31/2026, "
+"but it is in the future.` error. The fiscal year closing date can only be"
+" locked once that calendar year has concluded (on or after January 1 of "
+"the following year)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:169
+#: e948c9fbb0e742d784107cd001dbbb8d
+msgid ""
+"**Warning:** The **Hard Lock Date** is completely irreversible. Once "
+"confirmed, neither regular users, accounting managers, nor system "
+"administrators can modify, cancel, or post transactions dated on or prior"
+" to this date. Never set the Hard Lock Date until statutory audits and "
+"tax declarations are fully finalized."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:173
+#: c2b8fa3dbffd43d1a1331c217b1e6248
+msgid "4. Temporarily Reopen a Reversible Lock Date for Auditor Corrections"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:175
+#: 8b7bf49238eb4a599dbbd88bb5ea7bdd
+msgid ""
+"If an external auditor requires an adjusting entry in a closed interim "
+"period or prior year before the Hard Lock Date is applied:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:177
+#: fc53b4f4a978458aadcdf3b1db6429a8
+msgid ""
+"Log in with an authorized **Adviser** or **Accounting Administrator** "
+"user account."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:178
+#: 0c218766a4cf42ef98a70b60348f0367
+msgid "Navigate to **Accounting > Lock Dates**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:179
+#: b07c7e38d55a4819b32fbd128db3ba8f
+msgid ""
+"In the **Global Lock Date** *(or relevant sub-ledger lock date)* field, "
+"clear the date or move it backward to a date preceding the required "
+"transaction date."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:180
+#: aeea3146753b42378f5874817d39e85f
+msgid "Click **Update** to apply the change."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:181
+#: 9d06583002bc4099adb9dd20c057e030
+msgid ""
+"Post the required adjusting journal entry or correction via **Accounting "
+"> Journal Entries**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:182
+#: cae68bd1a9694faa8416615b10b1eecf
+msgid ""
+"Immediately return to **Accounting > Lock Dates**, re-enter the original "
+"cutoff date, and click **Update** to restore period protection."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:186
+#: d49a7af0a9c14e7c92f47cb5e7eef285
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:188
+#: 7ad4a40be938450f9e95f14ec6d32057
+msgid "[Create Manual Journal Entries](./05-create-manual-journal-entries.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:189
+#: 137b47235b914ed08f7683ca9da0e9f2
+msgid ""
+"[Generate Financial Reports and Trial Balance](./07-generate-financial-"
+"reports-and-trial-balance.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:190
+#: 170bd892298e4a1b9b52a34b72bd2f22
+msgid ""
+"[Manage Fixed Assets and Depreciation](./06-manage-fixed-assets-and-"
+"depreciation.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:191
+#: dc4eefb6a3d9494bbc8ba5dfa08a9e3c
+msgid ""
+"[Payment, Bank, and Journal Entry Field Definitions](../settings-and-"
+"fields/04-payment-bank-and-journal-entry-field-definitions.md)"
+msgstr ""
+

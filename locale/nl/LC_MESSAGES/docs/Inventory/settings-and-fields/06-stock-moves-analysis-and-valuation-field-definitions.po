@@ -1,0 +1,646 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:1
+#: 81a164bd86f54873a820954660313c6f
+msgid "Stock Moves Analysis and Valuation Field Definitions"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:3
+#: 2e81a18e263e4320bbf860bc1fc21e34
+msgid ""
+"This document provides a comprehensive data dictionary for transfer smart"
+" controls, detailed operations move lines, stock moves history, "
+"throughput analysis pivot matrices, and financial inventory valuation "
+"ledgers in CURQ Inventory."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:7
+#: 4fd85c41ea4e44929feabb02a184bdac
+msgid "1. Validated Transfer Smart Controls Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:9
+#: 62b4fd6aecca4e6796f4459e59ed7e2e
+msgid ""
+"**Warning - Cross-System Impact (Inventory Valuation & Accounting):** "
+"Adjusting costing methods (Standard, Average Cost / AVCO, FIFO) or "
+"toggling inventory valuation between Manual and Automated creates "
+"retroactive, irreversible ledger postings in CURQ Accounting. Modifying "
+"valuation settings on active product categories distorts balance sheet "
+"asset values and Cost of Goods Sold (COGS). Non-technical users should "
+"never adjust product valuation models without accountant oversight."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:11
+#: f5ee332e9ec244c7aa2693ba7d70490e
+msgid ""
+"Following the completion of an outbound delivery order or inbound stock "
+"receipt, CURQ activates dedicated navigation buttons in the form header:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:13
+#: a08a4147f22944d9ae45590804439dbf
+msgid "1.1 Validated Transfer Fields"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 0f098fa9854b4fae98095c7e04c99c80 220dc7f0f54c4601bfa85b6b7c9e674b
+#: 262309fe002f4d38abab329616f9a998 90bbfdf4778e49d49f2580d26cc65632
+#: d1325f30d7d0448bac0b4d259f53926f e73f379f0fd44220a2a53dbe75fedd08
+#: fbb9cd8cef1f4db7ba4ead4c906b7cf8
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 2ab6a8afaf1b432e95b02ffe260590dc 370f27c5ffa24c02be85e7f8351cc578
+#: 44d12ce119114c2fb3e2bad189cf44cc 4fcddd07748e4588be7e9fe4a88adc83
+#: c0d613f154a24d48aa6337695e6906a7 eeddfd5b17fb40849384e96073e4b860
+#: fcb6849d129d40df8da7157907038d07
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 1149db039fd34c3bb556c626aa1c10b3
+msgid "**Transfer Reference**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: e8f198f9c3f44711be5b36eb4eadb3ad
+msgid ""
+"System-generated transfer code displayed as the form header *(e.g., "
+"`WH/OUT/00069`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: cc428baf469b47878ab6ff790127c985
+msgid "**Delivery Address**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: eb88c7cefb9b4024b8bebb7b79506997
+msgid ""
+"Customer or destination contact receiving the dispatched goods *(e.g., "
+"`John Doe`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: f4f8dfff2b4349959d24c7cc7e8a8ea2
+msgid "**Operation Type**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 967fa31aba4141579fea828dcd5f7b70
+msgid ""
+"Warehouse route governing the completed transfer *(e.g., `My Company: "
+"Delivery Orders`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 55a3c4583c054c6bbc9858e6c4cd67a5
+msgid "**Scheduled Date**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 0bfb71f6e8744295985635f96c02da8e
+msgid ""
+"Planned execution date and time initially scheduled for the transfer "
+"*(e.g., `10/18/2026 13:08:44`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 623ca46b748e4cc1a0205f64419e2025
+msgid "**Effective Date**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: d93603cdcab240d5a2de83ace59a54f5
+msgid ""
+"Immutable timestamp recording the precise date and time of physical stock"
+" validation *(e.g., `11/05/2026 17:26:52`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: f4a93164eda546769df53a9df53c0e13
+msgid "**Source Document**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: fa7d239edffb427b80a885c82a1542ef
+msgid "Originating business record triggering fulfillment *(e.g., `S00042`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:24
+#: 14b1864cc27a49f9b9be3391561a3b41
+msgid "1.2 Operations Tab Columns"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 2dad3d4793574dd8aa9be08c0a1037a8 3f218c9bd94b40bdbec1ac8638b748e5
+#: 52e1f4e3fd51431eb1686bc947a83c49 b23cad3db53243fa96667afb056e0038
+#: ea1c008103354f4cb7d046bd1a9f2f4a
+msgid "**Product**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 1f51bd7e2ceb4e4396e5af43e9be8c52
+msgid ""
+"Catalog item or variant transferred during execution *(e.g., `Fair Phone "
+"5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: f6ff9e493ae843fdbd855c568d611ea6
+msgid "**Demand**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 8501572a68064b27bd3b461dab25badf
+msgid "Requested quantity specified on the originating order *(e.g., `1.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 31b1246b2cfb402f9f2a5d21350517bc 37b2c17506e849098f566cd23206c570
+#: 634303d3255644d4b4cf7db730cfa759 68144390e62949e595a47144600fd882
+#: bc58cadae0b44a28b490366de802e366
+msgid "**Quantity**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: b071a12c3ed14df5963969595425572f
+msgid "Actual physical quantity validated and moved *(e.g., `1.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 935bfaa18e5d47119dd70039a6be4c21
+msgid "**Unit**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 4106a475b55141f5b89a3f70a49da901
+msgid "Standard Unit of Measure applied to the transfer line *(e.g., `Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:33
+#: 8edf9281f1964d86bbe8c1241e946f18
+msgid "1.3 Header Action and Smart Buttons"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 1653c86c3f174e6d848e9a2b69e51902 615c48bb3105491392848a1c46728e58
+msgid "Button"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 115a1472e0bf4978a20846fb5dae764d b58fcb6f846f43b6a49b90290738d4e9
+msgid "Behavior"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 5cd0d44e40dc4d61b82a7d2c76ac449f
+msgid "**Moves**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: b80f6b2ea2024a4fb229c4d610d7ceac
+msgid ""
+"Opens underlying physical stock moves, source bins, and lot tracking "
+"lines for this transfer."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: ee5346a1642b41a196996e1b69a27cdc
+msgid "**Valuation**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: df4ad399ab8a45119438311d017d5c9c
+msgid ""
+"Clicking the currency-symbol smart button opens inventory ledger "
+"valuation entries for this transfer."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: d6116b9a924341a590e5dafc85c66d62
+msgid "**Print**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: d6cb13e8cd5b4c28b5369c4eb43845b5
+msgid ""
+"Generates and downloads the Delivery Slip, Receiving Slip, or picking "
+"operations document."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 641fc925810846079fd9e431d68a44b8
+msgid "**Return**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 45bfb62523e1448991bcde42a99eea3c
+msgid ""
+"Initiates reverse logistics by creating an inbound or outbound return "
+"transfer."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:44
+#: 83624dbef2514822b2f8e18827fa0b19
+msgid "2. Moves History List Register Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:46
+#: 2aee0c6cbf954395bdb509563776dbdc
+msgid ""
+"The List View itemizes atomic double-entry stock transactions and "
+"hardware tracking identifiers:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 0a83d6f0d09741208dcbf61aeb28f03d 30e9606ef8fa4a33843881b2fdbf9605
+#: 5c511f25e30843d78ccdae6be9e30b07
+msgid "**Date**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: a6e45a9e4b5c44b19ebb73b3f5e1957c
+msgid ""
+"Timestamp recording the exact execution date and time of the physical "
+"stock move *(e.g., `11/06/2026 16:24:39`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 1051ae36d864469eb1e42a64d1699e8a 3648d728a83e493f83cf5873bb4fa80f
+#: 6cf0e9a4e1fd434489b279ee92c23f1c 7d87e125b51a48bdb61f08cc974a2adf
+msgid "**Reference**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 8de9f3c63f524a62aa6c789c7c7267ca
+msgid ""
+"Transactional document code linking to the originating receipt, delivery,"
+" or scrap record *(e.g., `WH/IN/00110`, `SP/00001`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 1d41d895496648148e4c838ec62201d2
+msgid ""
+"Inventory catalog item or product variant transferred *(e.g., `Fairphone "
+"5`, `Fair Phone 5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 6889ea7248a948aeb48f022de123d4ed 93b240a97e04498c990d1ff6bb90f86b
+msgid "**Lot/Serial Number**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 6e7552f0ad824761b0d12351f5b9ce86
+msgid ""
+"Specific hardware serial string or production batch identifier tracked "
+"during movement."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 1ccc74eb43db4542a776113ffe91a87f dac9392f76c04f2facce85ae556e6630
+msgid "**From Location**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 98c896a63dcb470d8b12b9e95ecdead7
+msgid ""
+"Source storage location debited during execution *(e.g., "
+"`Partners/Vendors`, `WH/Stock`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 10f15d91e43b461b8bcb8951b2525e4c 5144463da54446958a271d5f5c1a7024
+msgid "**To Location**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 2d17cc2e67164ce2a0cc25e2dc87b7cc
+msgid ""
+"Destination storage location credited during execution *(e.g., "
+"`WH/Stock`, `Virtual Locations/Scrap`, `Partners/Customers`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 49b901883e4644dc8ea6c80a27834244
+msgid ""
+"Numeric count of physical units transferred, with warehouse stock "
+"deductions highlighted in red text *(e.g., `2.00 Units`, `1.00 Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 334a8284eca24fa89832f8fb14ae23c0 d295fecf85124ff090c8a2c3efd5e056
+msgid "**Unit of Measure**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 2cb2b8225e81418d8afe4950bfc4b5c2 a21ebf60ad85412abcd632ee96f29e54
+msgid ""
+"Standard measurement unit applied to the product quantity *(e.g., "
+"`Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 5446254dbd424a3daba6f5243a679e47 929d2c57608d4730ad3e5baf4621061c
+msgid "**Status**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 2619a8f55235454fa90d21dd98914867 a3a67d16e83a422885de36c0dc1c6542
+msgid "Operational lifecycle stage badge confirming terminal execution (*Done*)."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:62
+#: fe938b7ac9e94877ac3597071557c939
+msgid "3. Moves Analysis List Register Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:64
+#: 311799e32f364caa8df49b47d02309b0
+msgid ""
+"The List View itemizes atomic move records along with execution statuses "
+"and tracking references:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: d91f4c73abc44cac9cbba1b56b40d054
+msgid "**Date Scheduled**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: ade38c45c86243928fbb9d225660d474
+msgid ""
+"Scheduled or execution timestamp recording the date and time of the "
+"physical movement."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 96c7b99e4cb84353b26ea3939090f644
+msgid "Transactional document code linking to the originating operational record."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: d678530a726c40ca8c65f75ac36ea10a
+msgid "Inventory catalog item description and specification."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 1a04c90048d843e1858626d3aec32a55
+msgid ""
+"Hardware serial string or production batch identifier tracked during "
+"movement."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: d254a55878f34e1b8bdb907edf84d4d2
+msgid "Source storage location debited during execution."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 48bd23e9cb2043438f65d60d0ee6c0ed
+msgid "Destination storage location credited during execution."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 018cf0d972de447aa1345388981d6d6f
+msgid ""
+"Numeric count of physical units transferred, with inventory deductions "
+"displayed in red text."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:80
+#: 0b6d2612522a46e9bcae948f8d83f2a2
+msgid "4. Stock Valuation Register Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:82
+#: d9c543b7744e4e04851632917d0944d5
+msgid ""
+"Drilling into valuation ledgers from a validated transfer exposes "
+"financial double-entry records:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 827bb0cb4fcf4d8abfb5c09f9e34e880
+msgid ""
+"Exact execution timestamp matching the transfer effective date *(e.g., "
+"`11/05/2026 17:26:52`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 7f97792ad32746dfbb2078da0d0c9263
+msgid ""
+"Outbound or inbound transfer code *(e.g., `WH/OUT/00069`)* linking to the"
+" originating shipment."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 3567aafd5a4643f89073589bb84da048
+msgid "Inventory catalog item evaluated *(e.g., `Fair Phone 5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 707ecbe2a5bc4b368e1534b880222eca
+msgid ""
+"Signed numeric quantity delta *(e.g., `-1.00` for outbound deliveries "
+"reducing inventory, `+4.00` for inbound receipts)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 8fe9edaa96ae41bf98c5b339b17d73ee
+msgid "**Total Value**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 5188c7f3173848f8b0a82c16ed9f855a
+msgid ""
+"Extended balance sheet inventory value change *(e.g., `€ 0.00` or "
+"standard cost valuation)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:94
+#: 4b8d3b9e86054558aa66be5c2ba07839
+msgid "5. Enterprise Stock Valuation Register Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:96
+#: 45d515fe368f47beb018389f58e4e45f
+msgid ""
+"Navigating to **Reporting > Valuation** exposes global inventory asset "
+"valuations in tabular and pivot modes:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:98
+#: 9cbb67c2583747249179346f1e23a679
+msgid "5.1 Register Columns and Pivot Metrics"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: f8b1b51fbe5f4973b2b9cc120c286776
+msgid ""
+"Execution timestamp recording the physical move completion date and time "
+"*(e.g., `11/06/2026 16:24:39`, `11/06/2026 16:59:40`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 81b4b0db0ea3408aa83ed955f6b51313
+msgid ""
+"Transactional document code linking to the originating warehouse receipt "
+"or blank for direct cost revaluation adjustments *(e.g., `WH/IN/00110`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 172b58bd28234b35884802c3020ce92c
+msgid "Inventory catalog item evaluated *(e.g., `Fairphone 5`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: dad938e279414e29af602d0b7e3f438b
+msgid ""
+"Inventory volume delta committed by the transfer *(e.g., `50.00` for "
+"physical moves, `0.00` for pure valuation revaluations)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 389a9985b3844f2d99918aaf6d9e5e21
+msgid "**Remaining Qty**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 577d8e77fa414e9688ea76aa4381a32c
+msgid ""
+"Pivot table column calculating remaining physical stock units on hand at "
+"the close of the period *(e.g., `50.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 62c2928035d74987af63d7435bb85db0
+msgid "**Remaining Value**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: d807de72ffe1410a9538174ac1091140
+msgid ""
+"Pivot table column calculating remaining monetary asset balance at the "
+"close of the period *(e.g., `0.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:111
+#: f6151d7a5e914d148c22568b8953509c
+msgid "6. Valuation at Date Modal Dialog Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:113
+#: 2a5f050a2f684637bb1b7d4ecd1cb50e
+msgid ""
+"Auditors use the Valuation at Date wizard to generate historical asset "
+"snapshots:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:115
+#: cc8dee601d544183a53bb85327b2c0f7
+msgid "6.1 Modal Fields"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: e6da3990efd34fa390daecf49dd3c2d0
+msgid "**Valuation at Date**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 5f536bca19d74edb8c04da55351baa4a
+msgid ""
+"Audit cutoff timestamp selector determining the historical date and time "
+"for stock recalculation *(e.g., `11/06/2026 16:54:38`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:121
+#: 8a84c66c5dfd481aab33e69be9393d47
+msgid "6.2 Modal Buttons and Window Controls"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 6a64878d3a3341e89a59c1012c1fb448
+msgid "**Confirm**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 815e24188a5d4d519198b2b8eb07bf8c
+msgid ""
+"Recalculates stock valuation quantities and financial balances as of the "
+"selected historical cutoff."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: e308786955164f0e93eb80eba69d8cfa
+msgid "**Cancel**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md
+#: 96fd923dcaaa408a995ac5a46811fc1e
+msgid "Closes the popup without modifying the real-time valuation display."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:130
+#: 95876472af69498797b0446de7184238
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:132
+#: 427ed1af58944764b9d0f0e554dc4c57
+msgid ""
+"[Analyze Stock Moves and Warehouse Throughput](../task-guides/10-analyze-"
+"stock-moves-and-warehouse-throughput.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:133
+#: 2663a41ab4634be6b0fe02f72ebe355e
+msgid ""
+"[Audit Historical Stock Movements in Moves History](../task-guides/11"
+"-audit-historical-stock-movements-in-moves-history.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:134
+#: 4cf130e3f70646c29007f47e4ffc0d0d
+msgid ""
+"[Audit Stock Moves and Inventory Valuation](../task-guides/04-audit-"
+"stock-moves-and-inventory-valuation.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:135
+#: 870b5cd3950642628d530334e5e29602
+msgid ""
+"[Stock and Location Reporting Field Definitions](./05-stock-and-location-"
+"reporting-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:136
+#: a35ad96ad0ef42ff901ad57e9ad96688
+msgid ""
+"[Warehouse Operations and Transfer Field Definitions](./01-warehouse-"
+"operations-and-transfer-field-definitions.md)"
+msgstr ""
+

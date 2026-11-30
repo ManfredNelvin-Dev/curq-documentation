@@ -1,0 +1,426 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:1
+#: 29433beaf08942088d3e378566759a4b
+msgid "Explore Standard Dashboards and KPIs"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:3
+#: 80bd3bd5788542899af94449832152d6
+msgid ""
+"Welcome to CURQ Dashboards. The **Dashboards** application delivers real-"
+"time business visibility across your entire organization by consolidating"
+" critical metrics, financial performance, and operational health into "
+"interactive visual workspaces. Powered by the enterprise CURQ Spreadsheet"
+" engine, standard dashboards eliminate manual spreadsheet compiling and "
+"provide instant insights with live drill-down capabilities."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:5
+#: b8e6519d09264fcc9b3dbe63a0cbd729
+msgid ""
+"In this tutorial, you will explore how CURQ organizes enterprise "
+"dashboards, understand the KPI hierarchy, and complete a hands-on "
+"exercise to navigate dashboards, apply filters, and drill down into "
+"transactional records in 5 quick steps."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:18
+#: 5ff49ead19824ea3ab3c51f9c9416bc1
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:19
+#: 8790fe7c7852487e8dd1f3debf44d0e8
+msgid "Access to a standard CURQ instance with the **Dashboards** app installed."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:20
+#: a546a3ecdddc4342a1a6d87df4b2eb88
+msgid ""
+"Standard user account permissions with access to departmental modules "
+"(such as Sales or CRM)."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:24
+#: a5ed9fd480284e40a50c70cc4daa3613
+msgid "1. Navigate and Analyze Standard Dashboards"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:26
+#: 3876c0ab9c5e4890b25f7770ae4c5541
+msgid "1.1 Open the Dashboards Workspace"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:28
+#: 95104f3beed3478d92529a43c4aeac96
+msgid "To access your organization's standard dashboards:"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:30
+#: 77ebaa4399e04e979b4f48f3d7a6d80c
+msgid ""
+"Click the main application menu at the top left of CURQ and select "
+"**Dashboards**."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:31
+#: c383655d84004046ad713a0f82b29430
+msgid "Review the left navigation sidebar:"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:32
+#: f7d5e81027e04116a38f11435c4fdd79
+msgid ""
+"Dashboards are structured under departmental groups *(such as **Sales**, "
+"**Finance**, **Logistics**, **Services**, **Marketing**, and "
+"**Website**)*."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:33
+#: 66baefe712d14fe681138435d717a303
+msgid ""
+"Click on the dashboard you want to inspect *(for example, click **Sales**"
+" under the **Sales** group)*:"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:35
+#: c5ef0bf338c24292b4f697217dd61076
+msgid "![Select a standard dashboard from the left sidebar](../media/001.png)"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:35
+#: b401cfcf2f27498bb9fdeec410bf5a4e
+msgid "Select a standard dashboard from the left sidebar"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:37
+#: 126d6490107448228fa8b49d5065116f
+msgid ""
+"The dashboard canvas immediately loads with live summary cards, monthly "
+"sales trends, and top customer tables."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:39
+#: 4762460e9cc04586ae23e78ec63b947a
+msgid ""
+"For sidebar category grouping and display sequence rules, see "
+"[**Dashboard Group Configuration Fields**](../settings-and-fields/01"
+"-dashboard-configuration-and-group-specifications.md#1-dashboard-group-"
+"configuration-fields)."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:43
+#: a445c3b22ca14c0c8c7fd27215422842
+msgid "1.2 Read Summary KPI Cards and Benchmarks"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:45
+#: ba0f5d10941744a18c10c7a7f4c23f4f
+msgid ""
+"Each standard dashboard features headline KPI cards at the top of the "
+"canvas for an immediate 3-second operational health check:"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:47
+#: 144028b19bd24c2dbf00129d79707405
+msgid ""
+"Locate the top summary metric cards *(such as **Quotations**, **Orders**,"
+" **Revenue**, and **Average Order**)*:"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:49
+#: 37e148024b054e4ab3a3751473cf6455
+msgid "![Standard dashboard showing highlighted KPI cards](../media/002.png)"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:49
+#: ba49f8f6526f4a31ad68e0ba728557a3
+msgid "Standard dashboard showing highlighted KPI cards"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:51
+#: ee1ae4d1c09d4a37bde5b69c8dd5aa30
+msgid ""
+"Observe the comparison indicators beneath the primary values. These "
+"indicators denote percentage changes compared to the preceding timeframe."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:52
+#: b79ec8752fc042ac9434ed09cf725215
+msgid ""
+"Note how values refresh dynamically based on confirmed transactions in "
+"the system."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:56
+#: 0652466364bc4b07a126d23d9e53d017
+msgid "1.3 Analyze Top Performer KPIs"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:58
+#: 8a0f7dcc24764febb0e0036d5b50aa33
+msgid ""
+"Beyond aggregate totals, standard dashboards spotlight top-ranking "
+"operational segments to help you identify what is driving performance:"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:60
+#: 13d8f3ac191842448eae5669c8e0fae6
+msgid "In the left navigation sidebar under **Sales**, click **Product**."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:61
+#: a7e6a638e8f24d5e91115204ed9c5183
+msgid "Review the headline performer metric cards:"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:62
+#: cdb826e13702489d9ef53baad4f65212
+msgid ""
+"**Best Seller**: Displays the highest-volume product and total units sold"
+" *(such as `Fair Phone 5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:63
+#: 92fa5494bc684d96bdd025e3ca4382de
+msgid ""
+"**Best Category**: Highlights the product category generating the "
+"greatest sales volume *(such as `All / Software`)*."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:65
+#: 91df1578fb3945198b210b6fa5a6917c
+msgid ""
+"![Top Performer KPI cards showing Best Seller and Best "
+"Category](../media/003.png)"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:65
+#: 8a228e90d1424a668ff207e270175bb1
+msgid "Top Performer KPI cards showing Best Seller and Best Category"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:67
+#: ef03d6eea4ff4da0991e515a8163cf68
+msgid ""
+"Review the column charts below (*Best Sellers by Revenue* and *Best "
+"Sellers by Units Sold*) to evaluate product demand."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:69
+#: ca980ff0d2df4523ad648f67984e5e92
+msgid ""
+"For descriptions of all scorecard and chart formats (including column, "
+"bar, line, area, combo, pie/donut, and gauge widgets), see [**Chart and "
+"Metric Types Catalog**](../settings-and-fields/02-dashboard-chart-and-"
+"filter-definitions.md#1-chart-and-metric-types-catalog)."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:73
+#: 75f7a1a5b5d64723a24d7e94c14c25d6
+msgid "1.4 Apply Dimensional and Date Range Filters"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:75
+#: 2ec2de29b2e64c048293327371138bc7
+msgid ""
+"Standard dashboards feature a global filter bar across the top to focus "
+"your analysis on specific periods or segments without modifying "
+"underlying reports:"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:77
+#: 6b8f7e4f302c46fea33fdb453381b5ec
+msgid "Locate the filter controls at the top of the dashboard:"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:79
+#: 6c169b2d46a84e198f3fa92bee1c896e
+msgid ""
+"![Dashboard filter bar highlighted at the top of the "
+"view](../media/004.png)"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:79
+#: a17f1d8b332b491eaab27aaafc190325
+msgid "Dashboard filter bar highlighted at the top of the view"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:81
+#: 109ee89d554c4804aca6ab11a225f417
+msgid ""
+"**Select a Timeframe / Date Range**: Click the timeframe dropdown *(such "
+"as **Last 90 Days** or **This Month**)* to adjust the analytical window."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:82
+#: 8dd0f7987f874ed79969e9cbc4f3148a
+msgid "**Filter by Dimensions**: Select specific dimensions to narrow the scope:"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:83
+#: eaf122b7142948358a3c25ae1906a0d0
+msgid "**Country**: Filter metrics by customer geographical territory."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:84
+#: a0728811e93243669cff24489572bb99
+msgid ""
+"**Product / Category**: Isolate figures for an individual product line or"
+" category family."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:85
+#: 17c61f8610e94e79a614761c4e115870
+msgid ""
+"**Customer / Account**: Focus on a specific client account or partner "
+"profile."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:86
+#: 861c33190cde47f9bfac8f772826c200
+msgid ""
+"**Salesperson & Sales Team**: View performance for a specific team or "
+"representative."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:87
+#: db7f87646a4a4d3c947d73de73ee6e43
+msgid ""
+"**UTM Campaign Source & UTM Medium**: Track marketing campaign "
+"attribution."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:88
+#: 98c47a64114a48e6bbec3e4903dc23cc
+msgid "Watch as all KPI scorecards and graphical charts recalculate immediately."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:90
+#: 0f53cb50bcc2476994307ea3933b44ed
+msgid ""
+"For definitions and scope of every global filter parameter, see "
+"[**Standard Dashboard Global Filter Parameters**](../settings-and-"
+"fields/02-dashboard-chart-and-filter-definitions.md#2-standard-dashboard-"
+"global-filter-parameters)."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:94
+#: b666b85f7cf741f89aa5567481768802
+msgid "1.5 Drill Down into Source Records"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:96
+#: 87d58e0c68514cd39d3443b63346e1a1
+msgid ""
+"Every metric card and chart element is linked directly to the underlying "
+"transactional database:"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:98
+#: 25b38688600b4e43894482435bf178d1
+msgid ""
+"Click directly on any headline KPI card *(for example, click on the "
+"**Quotations** card indicated by the red arrow)*:"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:100
+#: fc031d176c154c7bac55fc48f1437277
+msgid "![Click on a KPI card to drill down into records](../media/005.png)"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:100
+#: 05975bdc17f34490b3db2ca24a0a2e26
+msgid "Click on a KPI card to drill down into records"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:102
+#: e75176a0e4ea4bab9080acced6c6d458
+msgid ""
+"CURQ opens the list view of matching quotation records with the active "
+"dashboard filters automatically applied:"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:104
+#: 7462c31d9bbc4f9e89fcc6626710e447
+msgid ""
+"![Filtered list of records opened from dashboard drill "
+"down](../media/006.png)"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:104
+#: 5643f439aaff49b784e407b46540ec39
+msgid "Filtered list of records opened from dashboard drill down"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:106
+#: 8665646252894ea0a83cb019e7b814fe
+msgid ""
+"Review the individual transactions, update records, or click the "
+"**Dashboards** breadcrumb at the top left to return to your dashboard "
+"view."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:110
+#: 4c5a5e13e39f427e8c2858344debff84
+msgid ""
+"For granular parameter descriptions and data dictionary field "
+"specifications, refer to [**Dashboard Configuration and Group "
+"Specifications**](../settings-and-fields/01-dashboard-configuration-and-"
+"group-specifications.md)."
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:114
+#: e4d566ee6a4c49e8ab64092815dbc12e
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:116
+#: 979aec6ec0f340e6b6a7f42d71563445
+msgid ""
+"[Set Up Your First Custom Dashboard](./02-set-up-your-first-custom-"
+"dashboard.md)"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:117
+#: d3c55c5d192749de893ce090efb32a47
+msgid ""
+"[Navigate and Filter Standard Dashboards](../task-guides/01-navigate-and-"
+"filter-standard-dashboards.md)"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:118
+#: 4820798fc2e3444aa670df06d11eff07
+msgid ""
+"[Dashboard Chart and Filter Definitions](../settings-and-fields/02"
+"-dashboard-chart-and-filter-definitions.md)"
+msgstr ""
+
+#: ../../docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:119
+#: 2814929fd23e4bb8bba8b34f75bfcb93
+msgid ""
+"[Dashboard Configuration and Group Specifications](../settings-and-"
+"fields/01-dashboard-configuration-and-group-specifications.md)"
+msgstr ""
+

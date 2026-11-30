@@ -1,0 +1,350 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:1
+#: 7b3910e82eff4b53a0d7fa803b4f3864
+msgid "Allocate Time Off to Multiple Employees"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:3
+#: 0811d35e1da64394991b86eac47662a4
+msgid ""
+"The **Multiple Requests** batch allocation tool enables Time Off Officers"
+" and HR Administrators to distribute leave allowances to dozens or "
+"hundreds of employees in a single administrative operation. Instead of "
+"generating individual allocation records one-by-one, administrators can "
+"target specific departments, legal company entities, or employee tags."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:5
+#: 7df7178e89ca420f96e68a10c7e593e1
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:6
+#: 89f88baf914c49deab101d451b25b756
+msgid "Active user account with **Time Off / User** rights."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:7
+#: 4fa07b4e42bb40dba813337e6756d0ea
+msgid "Configured employee profiles and operational time-off type structures."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:11
+#: 4e73ba43cf664334a38669ccda227789
+msgid "1. Batch Allocation Configuration and Execution"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:13
+#: 99bd8add8f6b4118a57694db3f9fb370
+msgid "1.1 Open the Multiple Requests Batch Wizard"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:15
+#: b586f9dd972041aaa705ad0b09aff286
+msgid "Access the batch distribution tool:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:17
+#: 934e956fd3404f77b8b336e3cf413fee
+msgid "Open the **Time Off** application."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:18
+#: 4a51c26fad014f0f92b890109a58da50
+msgid ""
+"In the top navigation bar, click **Management** and select "
+"**Allocations**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:20
+#: a26a212bcb7c4defbdfa0cf6ccf3d824
+msgid "![Navigating to Allocations from the Management menu](../media/062.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:20
+#: 3cb9ad6389db4443b3c2c4ece59e64be
+msgid "Navigating to Allocations from the Management menu"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:22
+#: ffc2efb5bc114e21a0a5c7b2fe9088b0
+msgid ""
+"Locate the **Actions / Settings gear icon** (`⚙`) adjacent to the "
+"**Allocations** page title."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:23
+#: d0e56ad535d54efd92774bcd2d8d2519
+msgid "In the dropdown menu, select **Multiple Requests**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:25
+#: 32fa9e3a46eb4f6895db6f3f4539e104
+msgid "![Multiple Requests action menu selection](../media/029.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:25
+#: de5120aaae7a4b4091d054229b415c5e
+msgid "Multiple Requests action menu selection"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:27
+#: 731fa017d7144a10b65dcc2a868856b7
+msgid "The **Multiple Requests** batch modal window opens:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:29
+#: d8271c904718459290adf0aa59aae885
+msgid "![Multiple Requests modal window](../media/030.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:29
+#: b96a3d7cd703470bac3933810518d927
+msgid "Multiple Requests modal window"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:33
+#: 874d4d3c0a674a478842fea6169b68ef
+msgid "1.2 Select the Employee Distribution Mode"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:35
+#: a04d0a92fa4446e598428c848593120d
+msgid "Choose how CURQ will identify the target group of recipients:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:37
+#: ff992f8ca49d403bb7a807e5b3156e09
+msgid ""
+"**By Employee**: Allows manual multi-selection of individual employees "
+"across different teams *(such as `George Watson` and `John Doe`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:38
+#: d7b8f07fee9349169dc7156011943ce1
+msgid ""
+"**By Department**: Allocates leave to all active employees currently "
+"assigned to a chosen departmental unit *(e.g., Sales, Engineering)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:39
+#: 615cde41c86644918a56d27032416f19
+msgid ""
+"**By Company**: Grants uniform entitlements across an entire legal "
+"business entity in a multi-company instance."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:40
+#: 470b189041f04c07a0f51b63d1a9e23b
+msgid ""
+"**By Employee Tag**: Selects all staff tagged with a specific analytical "
+"category *(e.g., `Shift Worker`, `Executive`, `Remote Employee`, or "
+"`Competition Winner`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:44
+#: e603ed8b183b442398ad3d9503145b98
+msgid "1.3 Configure Batch Allocation Parameters"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:46
+#: 51f540b6f3cf475ca715863875e7b2b3
+msgid ""
+"Define the entitlement attributes that will apply across all generated "
+"records:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:48
+#: 86933f19d3154844aa51bd1373b3c855
+msgid ""
+"**Time Off Type**: Select the leave category to allocate *(such as "
+"`Earned Time Off`, `Paid Time Off`, or `Compensatory Days`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:49
+#: 273ec5e0d76a4d629ea4e55e3ceb53a3
+msgid "**Allocation Type**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:50
+#: 10fd577ebcc74dc58af092489f97a208
+msgid ""
+"Select **Regular Allocation** to grant a fixed one-time balance "
+"immediately."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:51
+#: 343090accde14270b1eeef5df9e06af1
+msgid ""
+"Select **Accrual Allocation** to attach all recipients to an ongoing "
+"accrual plan."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:52
+#: 086e1b16e63042c69b88f9eeabc2385f
+msgid ""
+"**Allocation Quantity**: Enter the number of days or hours to grant "
+"*(such as `4.00 Days`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:53
+#: 96f43098bd344f689bebf61e7ce88046
+msgid ""
+"**Validity Period**: For regular allocations, specify the effective start"
+" date and optional expiration deadline *(e.g., `10/28/2026 -> No "
+"Limit`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:54
+#: ae29f8dfca5144498f8c24341bf154b0
+msgid ""
+"**Add a reason...**: Enter an explanatory justification that will be "
+"recorded across all generated employee allocation records."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:55
+#: 94a05c22c20f402f9c7f502b79348623
+msgid ""
+"Click **Create Allocations** (highlighted in red) to execute the batch "
+"distribution:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:57
+#: 92b5647929a44deda0c28a01e1534788
+msgid ""
+"![Configuring batch parameters and clicking Create "
+"Allocations](../media/063.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:57
+#: 47b381c5097340bb88b080cef4510cbb
+msgid "Configuring batch parameters and clicking Create Allocations"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:61
+#: ca28b221cc204ecfae725a28d8bac350
+msgid "1.4 Execute Batch Creation and Audit Generated Records"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:63
+#: 40da2c2b7a2c481683cd9a4afff7bdf2
+msgid "Generate and verify the batch records:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:65
+#: 35f58fca69ce49a7bf0945e8f2a12fdf
+msgid ""
+"Once **Create Allocations** is confirmed, CURQ automatically generates "
+"individual allocation records for all matching employees, marks them with"
+" status **Approved**, and displays them in the **Generated Allocations** "
+"list view:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:67
+#: fd98067deaf84dd1a3a71c53d76e46ea
+msgid ""
+"![Generated Allocations list view displaying approved "
+"records](../media/031.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:67
+#: 76f476b6adfb466d8517420a2d7eaa52
+msgid "Generated Allocations list view displaying approved records"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:69
+#: f1e7b6f06b11412ab1f02f0020e2ebbd
+msgid ""
+"The list confirms the allocated leave for each employee *(such as `George"
+" Watson` and `John Doe` with `4 days` of `Earned Time Off`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:70
+#: fc0192f06ef0407bbcd97fae7f2f3940
+msgid ""
+"Each recipient's personal leave balance updates immediately across their "
+"self-service dashboard."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:74
+#: 10967c9cd8d94f58965dbeea3e4b1826
+msgid "2. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:76
+#: 06fd82179d5e4bf88ec48df19f5ddf4e
+msgid ""
+"**Accidental Batch Allocation**: If leave was granted to the wrong group "
+"of employees, select all generated records in the **Generated "
+"Allocations** list view, click the **Action** gear menu, and click "
+"**Refuse** or **Delete**."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:77
+#: 168e5412bf9c457abca0bad3a53ec640
+msgid ""
+"**Employees Missing from Department Batch**: If a staff member did not "
+"receive an allocation during a **By Department** batch, verify that the "
+"**Department** field on their employee profile is correctly populated."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:81
+#: eb9bb8e2619b4e768c62ace0588b8b44
+msgid ""
+"For complete field definitions across **Mode**, **Time Off Type**, "
+"**Allocation Type**, **Validity Date From / To**, and **Allocated "
+"Quantity**, see [**Allocation Record Attributes**](../settings-and-"
+"fields/02-accrual-plans-and-milestone-specifications.md#3-allocation-"
+"record-attributes)."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:85
+#: 2f2508950959452a9cdcf5c08cffdb7c
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:87
+#: 5783b7be5adf46dd9150d8c6eb0e2b21
+msgid ""
+"[Grant and Validate Employee Allocations](./05-grant-and-validate-"
+"employee-allocations.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:88
+#: 049ee5a7097f4a7ca78bd138276db0c8
+msgid "[Configure Time Off Types](./07-configure-time-off-types.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:89
+#: d1b9f3e99b524243b9c33d66e96acd24
+msgid ""
+"[Accrual Plans and Milestone Specifications](../settings-and-fields/02"
+"-accrual-plans-and-milestone-specifications.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:90
+#: 52f8944e54494a9ca9e0eba3188af9f5
+msgid "[Configure Activity Types](./11-configure-activity-types.md)"
+msgstr ""
+

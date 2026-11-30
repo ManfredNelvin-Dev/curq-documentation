@@ -1,0 +1,371 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:1
+#: a9fb51599c5e483bb75d84cf9a3839d5
+msgid "Confirm Purchase Orders and Manage Approvals"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:3
+#: 95c814ca78544467bbbc43cc2de5d8fb
+msgid ""
+"This guide covers how to convert Requests for Quotation into official "
+"Purchase Orders, transmit purchase orders to vendors, manage order locks,"
+" and execute order cancellations in CURQ 18."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:5
+#: e37314c443d64290b38557804a929698
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:6
+#: 7a66f498598d4964aa0586e2fc79c760
+msgid "Active user account with **Purchase / User** rights."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:7
+#: de347330d2604905bf15228c22b9feb6
+msgid "Active vendor contacts in **Contacts** and defined catalog products."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:11
+#: 0b9ce78b1bce4eaaa39e5fcf7957823b
+msgid "1. Confirm and Transmit Purchase Orders"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:13
+#: 753c591ebb1f4f83a5d9d14fa43477eb
+msgid "1.1 Confirm a Purchase Order"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:15
+#: 66e79438d7ae429e9f01f48a1ecaa332
+msgid ""
+"Open the quotation from **Purchase → Orders → Requests for Quotation** "
+"(or open an order from **Purchase → Orders → Purchase Orders**)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:16
+#: f5daaa6650f44dc48ad6a95a3b58d651
+msgid ""
+"Click the **Confirm Order** button in the top action bar (highlighted in "
+"dark blue if previously sent to the vendor)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:18
+#: 7c07ab54d8f74cd5b3bdba0d26af9582
+msgid "![Click Confirm Order on the RFQ action bar](../media/010.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:18
+#: a0e81b708cce4ac6b7d284a1d9e5538d
+msgid "Click Confirm Order on the RFQ action bar"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:20
+#: f7cf2c8c55ef4bdaab2984b560b16c0b
+msgid ""
+"Upon clicking confirmation, the document status badge advances from **RFQ"
+" Sent** to **Purchase Order**."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:21
+#: 90097c4338cd41d2b4c9a23cf6f0fc67
+msgid "Dedicated smart buttons appear at the top of the form:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:22
+#: 3543aeaae63d4fa4a37118d40c1f918d
+msgid ""
+"**Receipt**: Direct shortcut to the generated incoming warehouse picking "
+"(`WH/IN/`) to receive the ordered items."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:23
+#: 83b0e36594d344fc9c97939cb15eb42c
+msgid ""
+"**Bill Matching**: Direct shortcut to the bill matching workspace to "
+"reconcile supplier invoices."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:25
+#: 3aff011bd79d454198c706edb6351844
+msgid ""
+"![Confirmed Purchase Order showing Receipt and Bill Matching smart "
+"buttons](../media/011.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:25
+#: f2f98938f28643659cfedc82ef6f3b82
+msgid "Confirmed Purchase Order showing Receipt and Bill Matching smart buttons"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:29
+#: abef61086eb448c9b7478846eb472aac
+msgid "1.2 Transmit the Official Purchase Order"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:31
+#: 884a2c696e1a4b619f9a80f96157e16c
+msgid "Once confirmed:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:32
+#: 0b31c277882047638c4cc5d0a2553da8
+msgid ""
+"The status updates to **Purchase Order** (or **Locked** if automatic "
+"locking is active)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:33
+#: e914ece09d0444fa94b43539d00893d0
+msgid "Click the **Send PO by Email** button in the top action bar."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:35
+#: 0c3a38a91f6f4014addb146d5c750837
+msgid ""
+"![Send PO by Email button on the Purchase Order action "
+"bar](../media/012.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:35
+#: b3eec37adc43472294dc380acc01bb7e
+msgid "Send PO by Email button on the Purchase Order action bar"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:37
+#: a6917bd9a0364407b348d89e1700254b
+msgid "An email composer modal appears, pre-populated with:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:38
+#: c747687eb4994bf1997bf1484fa70494
+msgid ""
+"**Recipients**: Defaults to the supplier's contact card and assigned "
+"buyer (e.g., *George Watson*, *Acme Technologies*)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:39
+#: e2c48d62801c49808053a740e3def733
+msgid ""
+"**Subject**: Pre-filled with your corporate entity name and order "
+"reference (e.g., *Inkooporder (Ref P00093)*)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:40
+#: 8dc9a910351b4b7e9515ecacf19715c2
+msgid ""
+"**Body**: Standard procurement text confirming the purchase order total "
+"(e.g., `€ 180,00`) and expected delivery date (`30-10-2026`)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:41
+#: a6d564ed352f410db157d8f10a1ae8d6
+msgid ""
+"**Attachments**: An automatically compiled formal purchase order PDF "
+"document titled `Purchase Order - P00093.pdf` (or localized `Inkooporder "
+"- P00093.pdf`)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:42
+#: 7a2b3606ad654c2a94768046dc6ab3b4
+msgid "Click **Send** to transmit the formal purchase order to the vendor."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:44
+#: 1cc7d2280c3548688c6cc35455059828
+msgid ""
+"![Compose Email popup with attached formal Purchase Order "
+"PDF](../media/013.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:44
+#: b8e0b6b4d75f40dc82f934ceca4d375f
+msgid "Compose Email popup with attached formal Purchase Order PDF"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:46
+#: 74ce1ca193e949b9a8b8bcd76a7fd179
+msgid ""
+"For order locking settings, status transitions, and procurement states, "
+"see [**Understanding the Procurement Lifecycle and Order States"
+"**](../core-concepts/01-understanding-the-procurement-lifecycle-and-"
+"order-states.md)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:50
+#: 03b75ab551fc4296b8a92b33750bf8a2
+msgid "2. Lock and Unlock Confirmed Orders"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:52
+#: d21080eb53cb4c628eaeb8388aff7c27
+msgid ""
+"When **Lock Confirmed Orders** is enabled in settings (the system "
+"default):"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:53
+#: 6b1de56a94c04e7494b491b63bb4364a
+msgid ""
+"Confirming an order automatically places it in **Locked** status to "
+"prevent unauthorized modifications that could de-synchronize warehouse "
+"delivery receipts or accounting bills."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:54
+#: c43a36c1dd0d4db0a4bcdbdce3cfe7a8
+msgid ""
+"You can also manually lock an active order at any time by clicking the "
+"**Lock** button in the top action bar:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:56
+#: a144394acc7444f9aaac91b9f0f39609
+msgid "![Lock button on the Purchase Order action bar](../media/014.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:56
+#: 15b4b3e3354644e0b32d05a0ddf3ddeb
+msgid "Lock button on the Purchase Order action bar"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:58
+#: 0a5901820f084a3ebf8348818bd4cb11
+msgid "To modify an existing locked order:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:59
+#: a6ac7cb0ec8d41bd85e726773e99c795
+msgid ""
+"Open the locked order and click the **Unlock** button in the top action "
+"bar."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:60
+#: dabe02e593a6466e859ed9c62b3107a7
+msgid "Make the necessary price or line adjustments."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:61
+#: c3332a1b4ef2472fb5ac884a76e216e3
+msgid "Click **Lock** to lock the record again."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:63
+#: e69d866b61094d248ec6428de58da73a
+msgid "![Locked Purchase Order showing Unlock button](../media/015.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:63
+#: 8af9bd65439249c98fe4830cd4236097
+msgid "Locked Purchase Order showing Unlock button"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:67
+#: 28536591e1994750a3e92868dc33e301
+msgid "3. Cancel a Purchase Order"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:69
+#: 967a9da81a544659b3b6886560641a38
+msgid "To void or cancel a confirmed order:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:71
+#: 0fe4190aec8547ae81a9be4c2414b2dc
+msgid ""
+"Open the purchase order and click the **Cancel** button in the top action"
+" bar."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:73
+#: 812220a481504bbfb0c287a0de6bed46
+msgid "![Cancel button on Purchase Order action bar](../media/016.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:73
+#: abfa717a7baa492bbed1371c95125e3e
+msgid "Cancel button on Purchase Order action bar"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:75
+#: 6711568d9e174d1f93339b1b6454855c
+msgid ""
+"The order status updates to **Cancelled**, any linked unvalidated "
+"warehouse delivery pickings are cancelled, and reserved stock allocations"
+" are reversed."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:76
+#: 44848ce501f741ba93230d3dce8ec7ec
+msgid ""
+"*(Optional)* If the cancellation was made in error, click **Set to "
+"Draft** to restore the document to draft status for revision and re-"
+"confirmation."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:78
+#: 1cd29234892f47f3ab7c6df2c3afc93c
+msgid "![Cancelled Purchase Order showing Set to Draft button](../media/017.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:78
+#: 34839d8842284451b16adf71ab80ec67
+msgid "Cancelled Purchase Order showing Set to Draft button"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:82
+#: 61b3972fff634f8b8e98b1e312413adf
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:84
+#: 1b444fdb2acd4b7fb5aa113b467e5183
+msgid ""
+"[Create and Manage Requests for Quotation](./01-create-and-manage-"
+"requests-for-quotation.md)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:85
+#: 54ae4d98aa6f425d9f699025d20d2e8a
+msgid ""
+"[Receive Products and Manage Backorders](./05-receive-products-and-"
+"manage-backorders.md)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:86
+#: 4dfb354a28fe41248a9e8c38abd4cbdb
+msgid ""
+"[RFQ, Purchase Order, and Blanket Order Field Definitions](../settings-"
+"and-fields/01-rfq-and-purchase-order-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:87
+#: 00a0ab3f7400477194a84154af032ee0
+msgid ""
+"[Understanding the Procurement Lifecycle and Order States](../core-"
+"concepts/01-understanding-the-procurement-lifecycle-and-order-states.md)"
+msgstr ""
+

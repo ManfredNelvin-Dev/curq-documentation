@@ -1,0 +1,364 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:1
+#: 48776ea474e1425d83f55935fd00e10b
+msgid "Manage Lot and Serial Number Traceability"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:3
+#: 4f8921edb3d1434b8af953fe5cea422d
+msgid ""
+"This operational guide provides procedures for inventory managers, "
+"quality control specialists, and warehouse supervisors to track product "
+"batches, manage unique hardware serial numbers, pre-allocate identifiers,"
+" and audit upstream and downstream traceability in CURQ Inventory."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:5
+#: 425d4b035782494ba2583fa6e82ea8e6
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:6
+#: 4f58aad8c53d45b28564ba6bdeee779b
+msgid "Operational access to the CURQ Inventory application."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:7
+#: c46979b13ffa48628325396080a9e610
+msgid ""
+"Products configured with tracking enabled (*By Unique Serial Number* or "
+"*By Lots*) in the product master."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:11
+#: bbcecc53ff7e48348002f2ca8dd41048
+msgid "1. Manage and Trace Lots and Serial Numbers"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:13
+#: 1e12bb82363b461e9ca2b06788116e02
+msgid "1.1 Access the Lots and Serial Numbers Register"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:15
+#: 2e99115822a747589f20668c7255e6f1
+msgid ""
+"In the top navigation bar of CURQ Inventory, click the **Products** "
+"dropdown menu."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:16
+#: 0a332a2e81e547a9a8cded05ca063d3f
+msgid "Select **Lots / Serial Numbers**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:18
+#: e0edd8d9e5a3425a98ae6c4d6cee68b2
+msgid ""
+"![CURQ Products top navigation menu highlighting Lots and Serial Numbers "
+"dropdown option](../media/028.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:18
+#: 749d96ecd2e84068a35dda2627e64c1b
+msgid ""
+"CURQ Products top navigation menu highlighting Lots and Serial Numbers "
+"dropdown option"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:20
+#: 29d52e6a069044e39888ddde8ccb2992
+msgid ""
+"When no serial records exist yet, CURQ displays the dedicated "
+"traceability empty state:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:22
+#: fa65c92cfe6a414a88e21bd437603101
+msgid ""
+"![CURQ Lots and Serial Numbers register empty state illustrating "
+"traceability report workflows](../media/027.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:22
+#: 794679c45e694bb0a8c27950f963da9d
+msgid ""
+"CURQ Lots and Serial Numbers register empty state illustrating "
+"traceability report workflows"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:24
+#: fb6973b30e2245dab772f7eb8caa3ad7
+msgid "**Traceability Architecture**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:25
+#: cd050a7f9c9245feb62c956f898c0306
+msgid ""
+"As indicated in the register overview, lots and serial numbers record the"
+" complete lifecycle of physical goods."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:26
+#: aee0f2007b774456870737e06d888538
+msgid ""
+"CURQ generates upstream traceability *(tracing back to vendor purchase "
+"orders and incoming delivery receipts)* and downstream traceability "
+"*(tracing forward to customer sales orders and outbound shipments)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:29
+#: 0ba338d8704444eda7215c4f64cb1851
+msgid ""
+"For more details about tracking columns and view controls on the "
+"register, see [**Lots / Serial Numbers Register Data Dictionary"
+"**](../settings-and-fields/02-product-catalog-and-traceability-field-"
+"definitions.md#4-lots--serial-numbers-register-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:33
+#: c5de3c7cfe5e4b2dae1ca9fd1e1016ea
+msgid "1.2 Create or Pre-Allocate a Lot or Serial Number"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:35
+#: 64691ec99e594211afb0e05cb42f10c0
+msgid ""
+"While serial numbers are commonly captured at the dock during inbound "
+"receiving, warehouse teams can manually pre-create and allocate serial "
+"identifiers before shipments arrive:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:37
+#: 12226e68053649268fdd66ebadaf0352
+msgid "In the upper-left corner of the register, click **+ New**."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:38
+#: 1824872ff8244cf69ea479aabd4dfc64
+msgid "CURQ opens the blank record form:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:40
+#: e2384296a00842f4bd87c6828bd7bea8
+msgid ""
+"![CURQ New Lot or Serial Number form view for 0000001 displaying Product,"
+" On Hand Quantity, Internal Reference, Cost, and Description "
+"tab](../media/029.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:40
+#: 57567c6e4df54def999e7a9fbdec8e12
+msgid ""
+"CURQ New Lot or Serial Number form view for 0000001 displaying Product, "
+"On Hand Quantity, Internal Reference, Cost, and Description tab"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:42
+#: 332374e1606c4509a4628f69e2973db6
+msgid "**Required Information to Fill**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:43
+#: 53f4ebad8a2049c5bab833524a0ac144
+msgid ""
+"**Lot/Serial Number (Mandatory)**: Enter the unique serial string or "
+"batch identifier *(e.g., `0000001`)*. CURQ may auto-suggest a sequential "
+"number."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:44
+#: 567e33fb1b454d80abd94db1a4224a5d
+msgid ""
+"**Product (Mandatory)**: Click the dropdown to select the specific "
+"catalog product this identifier tracks *(e.g., `Fair Phone 5` or `Fair "
+"Phone 5 (Black)`)*. A serial record cannot exist without an associated "
+"product."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:45
+#: 57cf0daa0d944b7fbe95e07f9b09043b
+msgid "**Optional Supporting Information**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:46
+#: 26dcfb01f47d4e56bc2998a874e9557e
+msgid ""
+"**Internal Reference**: Enter an optional internal manufacturer SKU, "
+"vendor heat number, or alternative barcode identifier."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:47
+#: 7d82b7acc25a4af09ed542297dc098c9
+msgid ""
+"**Cost**: Verify or adjust the standard unit cost applied to this "
+"specific lot or serial unit."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:48
+#: 9b27b8044d504a06943484e191167757
+msgid ""
+"**Description Tab**: Type internal notes regarding quality inspection "
+"certificates, supplier lot numbers, or special handling directives."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:49
+#: f2e99ad21e7348a286def990df8eda94
+msgid "**System-Calculated Metrics (Read-Only at Creation)**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:50
+#: 7b9d48486b0f45df95c95535f4d1c105
+msgid ""
+"**On Hand Quantity**: Displays `0.00` upon creation. This counter "
+"increments automatically when goods carrying this serial number are "
+"validated on an inbound receipt *(e.g., `WH/IN/00070`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:51
+#: cb099dc76fa54147a5825ab815654485
+msgid ""
+"**Total Value & Average Cost**: Computed automatically from inventory "
+"valuation ledger entries once stock is received into warehouse storage."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:53
+#: 3849b84e1abf4c629652ffe45399cbc1
+msgid ""
+"For more details about identifier strings, internal references, and cost "
+"parameters, see [**Lot / Serial Number Form View Data Dictionary"
+"**](../settings-and-fields/02-product-catalog-and-traceability-field-"
+"definitions.md#5-lot--serial-number-form-view-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:57
+#: cec6a6d22ac646f8a3762504cc643e2a
+msgid "1.3 Audit Location and Traceability Smart Controls"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:59
+#: eb185649f09d4a2b8f4af77340bc24ab
+msgid ""
+"Once saved and associated with physical stock moves, the record header "
+"provides direct drill-down buttons:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:61
+#: c1e23ce2432c4d0095b95baa002535d0
+msgid "**Location Smart Button**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:62
+#: 070d9457649b46339316e5a9f7b2604d
+msgid ""
+"Click **Location** in the header to view the exact physical warehouse "
+"storage location or bin *(e.g., `WH/Stock`)* where this specific "
+"serialized unit is currently stored."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:63
+#: d87e94fec10443b68f2ea5f9e02e43eb
+msgid "**Traceability Smart Button**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:64
+#: df1e9ca4d7ae46ef8c527afb58f444b0
+msgid ""
+"Click **Traceability** to generate the complete end-to-end movement audit"
+" log."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:65
+#: b5e34d452aa1465788af71177cd4415c
+msgid ""
+"Traces the originating vendor purchase order, the inbound receipt "
+"transfer, any internal shelf moves, and the destination customer delivery"
+" order."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:69
+#: 8194f0ca72fb465ea3b622121f5f8bd2
+msgid "2. Operational Best Practices: Dock Intake vs Manual Pre-Creation"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:71
+#: f0d3d43ae34b45fb9313cc3b2581a2ea
+msgid ""
+"**Direct Dock Assignment**: In high-volume operations, serial numbers are"
+" typically scanned or entered directly in the **Detailed Operations** "
+"table of an active inbound receipt *(as detailed in [Audit Inbound "
+"Detailed Operations](./02-process-inbound-receipts-and-vendor-"
+"deliveries.md#22-audit-inbound-detailed-operations-and-tracking-"
+"identifiers))*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:72
+#: 99f673e0aa2a4c66811e564260b143e7
+msgid ""
+"**Manual Pre-Creation**: Use this manual form when vendors supply advance"
+" shipping notices (ASNs) with pre-allocated serial numbers, when pre-"
+"printing asset barcode tags before unloading, or when migrating legacy "
+"inventory balances."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:76
+#: 36c6d12d2b094fed8b3b75e32ab62ce0
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:78
+#: d0143be84508406b95c65ecb26bd93e3
+msgid ""
+"[Product Catalog and Traceability Field Definitions](../settings-and-"
+"fields/02-product-catalog-and-traceability-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:79
+#: 3c4bad2b8a644ce79f7421070cae372c
+msgid ""
+"[Manage Product Catalog and Inventory Levels](./05-manage-product-"
+"catalog-and-inventory-levels.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:80
+#: d0b9909850b2410eb10d0efc5d8caa36
+msgid ""
+"[Process Inbound Receipts and Vendor Deliveries](./02-process-inbound-"
+"receipts-and-vendor-deliveries.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:81
+#: 7b2e390ffc414476b22aa4b0c445b236
+msgid ""
+"[Process Outbound Delivery Orders and Customer Shipments](./03-process-"
+"outbound-delivery-orders-and-customer-shipments.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:82
+#: fb587424326b45c1b4f0038ba95e3470
+msgid ""
+"[Warehouse Operations and Transfer Field Definitions](../settings-and-"
+"fields/01-warehouse-operations-and-transfer-field-definitions.md)"
+msgstr ""
+

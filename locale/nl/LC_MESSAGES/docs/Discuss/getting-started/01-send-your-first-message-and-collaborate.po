@@ -1,0 +1,589 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:1
+#: 00a249f4ce7242a29f531811c3545ca8
+msgid "Overview & Send Your First Message and Collaborate"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:3
+#: 5fa4f93b965d4fcc89965c7dfb53eb90
+msgid ""
+"Welcome to CURQ Discuss. The **Discuss** application serves as the real-"
+"time communications engine and collaboration backbone across the entire "
+"enterprise. It connects team members through open discussion channels, "
+"private direct chats, instant audio and video meetings, and record-level "
+"chatter directly embedded inside every customer quotation, invoice, and "
+"project task."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:5
+#: dda8c23ecbae4258a93da38795ad16ff
+msgid ""
+"In this tutorial, you will build a clear mental model of how CURQ "
+"organizes business communication and complete a hands-on exercise to send"
+" your first message, mention a teammate, react with emojis, start a "
+"direct message, and triage your inbox in 5 quick steps."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:20
+#: a21906c0f6d642c6ad04c0181121a664
+msgid "1. Hands-On Exercise: Send Your First Message and Collaborate"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:24
+#: 924652a5c6fb44b4aaa3e791080d83dc
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:25
+#: 3126cbb4d84a4ace8805dc1c8b61a3d6
+msgid "Access to a standard CURQ instance with the **Discuss** app installed."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:26
+#: 65af8857057649ec9aa5e22a12c2091a
+msgid ""
+"Standard default user accounts. No special administrative permissions or "
+"third-party meeting plugins are required."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:30
+#: 524c1936d57e469c9c808f642763bf5e
+msgid "1.1 Open the Discuss Workspace"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:32
+#: a32c4802584f43d6a6f0a2444b3e354a
+msgid "You can access CURQ Discuss from any screen inside the system:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:34
+#: 79ff88e0db204bec95ca5e36c6becea6
+msgid ""
+"Click the main application menu at the top left and select **Discuss** "
+"(or **Chat**)."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:35
+#: 2a8c8419157c4296b4612e88a26abfde
+msgid ""
+"Alternatively, from inside any other app (such as Sales or CRM), click "
+"the **Chat bubble** icon in the top-right header to view your recent "
+"conversations or expand into the full workspace:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:37
+#: 0fb2cb1cda6542dcb30ef571c0122f59
+msgid "![Top bar quick chat dropdown](../media/001.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:37
+#: aa4922ace6fa479d823dc733e8d5d361
+msgid "Top bar quick chat dropdown"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:39
+#: a27ed4a224444e2db67ceddd7278b56f
+msgid "In the full Discuss workspace, review the left navigation sidebar:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:40
+#: 2c7b0d1e50b74eb18394dcfed54214fc
+msgid ""
+"**Inbox**: Central feed for messages where coworkers mention you or "
+"updates on documents you follow."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:41
+#: 4b3aef4156014beb811e1e48122dd45a
+msgid "**Starred**: Saved messages bookmarked for later follow-up."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:42
+#: 2e9ad866f1864c74a5da3ec568511ecb
+msgid "**History**: Archived notifications you have already read and cleared."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:43
+#: 95a88b56b08c43e1b56fff09f7c65579
+msgid "**Channels**: Public and private rooms organized by topic or department."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:44
+#: d7c5449f534a4f8b9b6c721a7930ec6e
+msgid "**Direct Messages**: One-on-one and private group conversations."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:46
+#: 0f82a346713442368354b69d4b3b6fb5
+msgid "![Discuss workspace overview](../media/002.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:46
+#: e4d61608a72140309d623ae02d86086f
+msgid "Discuss workspace overview"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:50
+#: 2be87c973cc84c2ab20e52022d9c1db6
+msgid "1.2 Open or Join a Channel"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:52
+#: 19da3c38d83a485ab993f7c5ad1562a1
+msgid ""
+"Channels allow teams to discuss specific operational topics without "
+"cluttering one-on-one message threads:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:54
+#: dae4628e797a48db9b61a1ce7630f285
+msgid "In the left sidebar, locate the **Channels** section."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:55
+#: 852b0f3abc5c491e8cf752e80dba70a9
+msgid "Click the **+** (plus) icon next to **Channels**."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:56
+#: 4ea6e4cdcae740b4b7c3d6fabddd9e0f
+msgid ""
+"Type a channel name (for example, `operations`). The system automatically"
+" prepends the `#` symbol."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:57
+#: 3deb031aeee347598d8937fdf95d1965
+msgid ""
+"If the channel already exists in your system, click on it to join. If it "
+"is new, click **Create: #operations**:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:59
+#: 47ee86b71fcd4e23aab7f55e98ca3047
+msgid "![Create channel inline input](../media/003.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:59
+#: 53af6ba568fa49ca97cd04c91db8c6ec
+msgid "Create channel inline input"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:61
+#: a2228872bfd44dd8aad2a88348a5ec6f
+msgid "The channel opens immediately in the center chat pane:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:63
+#: e6d2298767cf40b794781a3be3dc5508
+msgid "![Created channel view](../media/004.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:63
+#: 3229a0a6c0dd4e77a46a9c3cd3bf17c0
+msgid "Created channel view"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:67
+#: 549605f966f444ee84256c0a1d966bd2
+msgid "1.3 Send a Message with an @Mention and an Emoji Reaction"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:69
+#: b2a67ff7c6f04b3ab3340c59bbf27aa1
+msgid "Now let us send your first message and alert a colleague directly:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:71
+#: 30a7343484a74cee8e3ce0f1f52b911f
+msgid "Click in the message composer box at the bottom of the channel window."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:72
+#: 930039e926264135808002981635b525
+msgid ""
+"Type an introductory note, followed by the `@` symbol to mention a "
+"teammate (e.g., `@John Doe` or `@Siddharth Sathyan`):"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:74
+#: 97d6fdcabe824c79b64bb4413e653a1a
+msgid "![User mention autocomplete dropdown](../media/005.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:74
+#: 9981c9d5a65c49e1898d63b3a81b7486
+msgid "User mention autocomplete dropdown"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:76
+#: a34cfd67703a44a6b69051314f3f92e1
+msgid ""
+"Select your coworker's name from the autocomplete dropdown. When you send"
+" the message, CURQ sends an immediate alert directly into their "
+"**Inbox**."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:77
+#: 3d284176586c458fa38d11c1bb133063
+msgid "Type your message (e.g., `Hi, Good morning`)."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:78
+#: b5e4df101bc140358670dab535142d4b
+msgid "Press **Enter** to publish the message to the channel feed:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:80
+#: 0927748abd714f4a9d6391ae6519ab74
+msgid "![Sent message in conversation](../media/006.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:80
+#: 7d4433f90d094eb89316f4c5e68497c2
+msgid "Sent message in conversation"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:82
+#: 8ec42286ebf24bf782421367b9a6a6f3
+msgid ""
+"Hover your mouse over the sent message bubble to reveal the quick-actions"
+" toolbar."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:83
+#: 749c1865def44183b286e0127f1c32c1
+msgid ""
+"Click the **Smiley Face** icon to open the emoji picker, or type a "
+"keyword like `sun` in the emoji search box:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:85
+#: 997f63516ce4483a805b0cc68f024e02
+msgid "![Message emoji reaction picker](../media/007.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:85
+#: c224bb7e2d43455ba3e2cb43c224548e
+msgid "Message emoji reaction picker"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:87
+#: 4d8fdbd284ce442c9ad30c49f557e2d2
+msgid ""
+"Select your desired emoji (such as `☀️` or `👍`). The emoji counter badge "
+"appears directly under the message bubble:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:89
+#: 54e5fabe3ac1411b90245e4c109999a1
+msgid "![Message emoji reaction added](../media/008.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:89
+#: dbdcaf7297444607a207d6d8b78a84dd
+msgid "Message emoji reaction added"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:93
+#: f306c557e8424cb9b799d9a96eeb178d
+msgid "1.4 Start a Direct Message with a Colleague"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:95
+#: a9a6f51987604e6cb937fb2584e9f91a
+msgid "When you need to hold a private one-on-one discussion:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:97
+#: 668b4afccb404c048fc854c0ca12d9be
+msgid ""
+"In the left sidebar, click the **+** (plus) icon next to **Direct "
+"Messages**:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:99
+#: 9cd0839369b2437bbf813d79dcb700d8
+msgid "![Start direct message button](../media/009.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:99
+#: e9a064d3afe644e58da5eb32db0d6248
+msgid "Start direct message button"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:101
+#: 832f850df6df4a19af112e8c2efe26c9
+msgid ""
+"Type the name of your colleague (e.g., `George Watson` or `John Doe`) and"
+" select them from the suggestions list:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:103
+#: 391acbd2fe2340be9b923223eeaf35cc
+msgid "![Search colleague direct message](../media/010.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:103
+#: b15f9faf670a4ecca229e248462c007b
+msgid "Search colleague direct message"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:105
+#: 2c686198745942d69efff979b50ad7b3
+msgid "Notice the colored availability badge next to their avatar:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:106
+#: 2e17116f3f40487b9b5ccf80d853e881
+msgid "**Green filled circle**: Online and actively using CURQ."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:107
+#: 4bc9fee7e37b45f69af1588c460118c5
+msgid "**Orange filled circle**: Away or idle (inactive for 30 minutes)."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:108
+#: 2adfe6e904ea4cb98d6ce14f1efe22bc
+msgid "**Hollow circle (`○`)**: Offline."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:109
+#: fe544713283c4f3b9d29023e1bc276cc
+msgid ""
+"**Green heart (`♥`)**: **System Bot** (automated assistant, e.g., "
+"CURQBot)."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:110
+#: 856d255542bc4aef98a60f0104aafb4b
+msgid "The private direct message window opens with a dedicated composer:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:112
+#: 4dc7ab40d9674a03b7ae31c108e5b0d4
+msgid "![Direct message conversation view](../media/011.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:112
+#: c8aab61525664740a5fa51a723ab2b78
+msgid "Direct message conversation view"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:114
+#: b497e93b76ea4a7492ce396d58e23b9c
+msgid ""
+"Type a private note and press **Enter**. Your private conversation feed "
+"displays real-time messages between you and your colleague:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:116
+#: 3ea63e7f0357448384c23bc07d3f4c15
+msgid "![Direct message conversation exchange](../media/012.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:116
+#: 0b7dbc10d1f849aab6435ed83d848b4c
+msgid "Direct message conversation exchange"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:120
+#: 333fc5703de44c9b9c2a4aad33fb5ab9
+msgid "1.5 Triage Your Inbox and Mark Notifications as Read"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:122
+#: fccb90f27af541c68fd23e8095712316
+msgid ""
+"Whenever teammates message you or mention you in conversations, updates "
+"arrive with unread notifications:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:124
+#: e5a31ce3d5c84fb4ba8fee4553fb2635
+msgid ""
+"A green unread counter appears next to the conversation or channel name "
+"in the left sidebar."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:125
+#: c5036c4118604572997bf97c32919c56
+msgid "Click into the conversation to open the incoming thread."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:126
+#: 238099ee18914239843118aff60104d6
+msgid ""
+"Notice the yellow notification banner at the top displaying the count of "
+"unread messages (e.g., `1 new message`):"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:128
+#: 68b5309bba9f491ea8b78e88dae97621
+msgid "![Unread message banner mark read](../media/013.png)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:128
+#: 6607c73530294b09909d50521e6e3970
+msgid "Unread message banner mark read"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:130
+#: 0aa5272a585a4b3db76352a2f8ae103b
+msgid ""
+"Click **Mark as Read** in the top yellow banner to clear the unread alert"
+" and reset the counter."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:131
+#: 16700c160a2a487f8c9f32c89e69445d
+msgid ""
+"In your central **Inbox**, clearing read notifications similarly archives"
+" them into **History**, keeping your daily workspace completely clutter-"
+"free."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:133
+#: 40dfcf1a3064416aa18346d3723055ab
+msgid ""
+"Congratulations! You have completed your first collaboration workflow in "
+"CURQ Discuss. You now know how to navigate the workspace, interact in "
+"channels, mention coworkers, send direct messages, and manage your inbox."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:135
+#: 5ca6595320e64b43a6879259a6794c1e
+msgid ""
+"For detailed descriptions of sidebar navigation views (**Inbox**, "
+"**Starred**, **History**, **Channels**, **Direct Messages**) and "
+"availability indicators, see [**Workspace Navigation Elements"
+"**](../settings-and-fields/01-channel-and-chat-settings-definitions.md#2"
+"-workspace-navigation-elements) and [**Real-Time User Presence Status "
+"Specifications**](../settings-and-fields/01-channel-and-chat-settings-"
+"definitions.md#3-real-time-user-presence-status-specifications)."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:139
+#: fc09889ac9b64424929e4f2daa0bd051
+msgid "2. Exploring Further: Key Capabilities of CURQ Discuss"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:141
+#: a6e9d20ba8bd4793bd9d0e02b727229b
+msgid ""
+"Now that you understand the fundamentals of CURQ Discuss, explore the "
+"architectural principles and advanced tools available in the application:"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:143
+#: dea8580fe8734f38b43fda826ebd6743
+msgid "2.1 Document Chatter Integration"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:144
+#: aae7a9f3bce44277b0fdcd7f35ba9628
+msgid ""
+"Discuss does not live in an isolated silo. It powers the communication "
+"pane (Chatter) on every CRM lead, sales quotation, inventory delivery, "
+"and accounting invoice across CURQ. When you log notes or mention "
+"coworkers on a business record, that conversation is permanently bound to"
+" the transaction, creating an unbroken operational audit trail."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:146
+#: 8d0c08b16d3a40538af4fc78d34a0040
+msgid "2.2 Instant Video & Voice Conferencing"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:147
+#: a87c0d5a46ef4a0d8655545d48f0776f
+msgid ""
+"Hold high-definition audio and video meetings directly in your browser "
+"without third-party meeting licenses or downloads. Click the purple "
+"**Start a meeting** button or use the header phone and camera icons to "
+"start one-on-one or multi-party video conferences with screen sharing."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:149
+#: 2c8ff5e37ab64b098c87cd4bb65449c5
+msgid "2.3 Reusable Canned Responses"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:150
+#: 7e8257347726439995828a16628bb3c7
+msgid ""
+"Speed up routine customer communications and internal answers using the "
+"colon (`:`) shortcut syntax. Insert pre-written, department-approved "
+"replies into any chat window or invoice chatter with a single keystroke."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:152
+#: 38ab0f7104814b29bff122c669f76abd
+msgid "2.4 Focused Do-Not-Disturb Modes"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:153
+#: 688e557c7f384ba4823a722ceb6e7842
+msgid ""
+"Prevent notification fatigue with granular mute options. Silence pings "
+"across all channels during deep-focus work blocks or configure per-"
+"channel alert rules to ensure you only receive alerts for mentions that "
+"truly require your attention."
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:157
+#: 19054ea9b9d74dffb23718a19a9ea01b
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:158
+#: cd599339657c492695159f365ba7203a
+msgid ""
+"[Create and Manage Channels](../task-guides/01-create-and-manage-"
+"channels.md)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:159
+#: 6786f39225034dd381c219502bfe32b3
+msgid ""
+"[Send Direct and Group Messages](../task-guides/02-send-direct-and-group-"
+"messages.md)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:160
+#: d08747cc1fd146e085bfbc6fe9d5a34d
+msgid ""
+"[Channel and Chat Settings Definitions](../settings-and-fields/01"
+"-channel-and-chat-settings-definitions.md)"
+msgstr ""
+
+#: ../../docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:161
+#: 95f5c5a76f0f4ef7950c4fec55c9144b
+msgid ""
+"[Understanding Unified Business Communication and Chatter Architecture"
+"](../core-concepts/01-understanding-unified-business-communication-and-"
+"chatter-architecture.md)"
+msgstr ""
+

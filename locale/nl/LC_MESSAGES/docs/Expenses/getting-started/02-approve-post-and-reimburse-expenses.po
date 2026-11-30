@@ -1,0 +1,637 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-30 12:50+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:1
+#: daa64bb8386a4421b79af3cde2154cc2
+msgid "Approve, Post, and Reimburse Expenses"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:3
+#: 84c03a02503943d698e1e7f9406b5d2f
+msgid ""
+"Welcome to the administrative lifecycle of CURQ Expenses. This tutorial "
+"guides department managers and finance personnel through reviewing "
+"submitted employee claims, approving expenditures, committing double-"
+"entry journal vouchers to the general ledger, and issuing direct employee"
+" reimbursements."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:14
+#: 7d705fc384a6488389cc599e67834d12
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:15
+#: fe7e391324644f9f94b7a297de2dbb01
+msgid ""
+"Managerial permissions: At least **Team Approver** rights in CURQ "
+"Expenses."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:16
+#: 781088623aa74f46bc61d96a00c256b0
+msgid ""
+"Accounting permissions: **Accounting / Accountant** (or **Adviser**) for "
+"general ledger posting and payment registration."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:17
+#: 73e88c64244b4c2d8a1fc45f2d72b000
+msgid "One or more expense reports in **Submitted** status."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:21
+#: f8beeee03bd042e5aacc9a9dec9bc420
+msgid "1. Hands-On Exercise: Approve, Post, and Reimburse"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:23
+#: 7265aa1ab3454a229f0434b761bec762
+msgid "1.1 Review the Administrative Scenario"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:25
+#: 8ef9d26dde6f4f69942499a41ffe5bca
+msgid ""
+"In this administrative walkthrough, you will process an approved employee"
+" expense claim through final settlement:"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:26
+#: 7e747392900842e9bc5548d4b57e77f1
+msgid "**Expense Report Summary**: `Client Lunch`"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:27
+#: 76cbd7ece3e849348f5f0304e777605d
+msgid "**Claimant Employee**: `John Doe`"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:28
+#: 147073776ad54c16a883f62eeff8225f
+msgid "**Approving Manager**: `George Watson`"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:29
+#: 3a5e0b1dcfb84578906af35b0a180d19
+msgid "**Net Reimbursement Liability**: `€ 1,200.00`"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:30
+#: b18d560e515f4331951a8ba184fd8d53
+msgid "**Accounting Destination Journal**: `Vendor Bills`"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:31
+#: 53f89d2104d74b1496baf49d3629b298
+msgid "**Settlement Method**: Direct bank transfer via corporate bank account"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:35
+#: f296cd5365344dfc92845181814f87ea
+msgid "1.2 Review and Approve the Claim"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:37
+#: e445b757df67470e82e4983165d90e88
+msgid ""
+"Department managers inspect pending submissions to verify business "
+"necessity and policy compliance:"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:39
+#: 5be67a89626c4615a87bb8e83dda41bd
+msgid "In the top navigation bar, navigate to **Expenses → Expense Reports**:"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:41
+#: 536f4f09bfda463db896de2db234511a
+msgid ""
+"![CURQ Expenses top navigation bar highlighting the Expense Reports menu "
+"item](../media/021.png)"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:41
+#: 935820087f304b52a5180c9176d99fdc
+msgid ""
+"CURQ Expenses top navigation bar highlighting the Expense Reports menu "
+"item"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:43
+#: b3a575f9d04545858cf4027c3f97354b
+msgid ""
+"Filter the queue by **Submitted** status and open the target report "
+"*(e.g., `Client Lunch`)*:"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:45
+#: 294c978f7dc0471f8ea5706dda59af47
+msgid ""
+"![CURQ Expense Reports All Reports register highlighting the submitted "
+"claim for Client Lunch](../media/022.png)"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:45
+#: 26b89e2fb4f847a5b4b82607f3282155
+msgid ""
+"CURQ Expense Reports All Reports register highlighting the submitted "
+"claim for Client Lunch"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:47
+#: c85a7786651547c0a90ec9abb0f4a9d1
+msgid ""
+"Alternatively, if accessing from the individual expense record, click "
+"**View Report** in the upper-left action bar to open the consolidated "
+"report:"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:49
+#: e01bedc522b34091990d45d5269db7fe
+msgid ""
+"![CURQ individual expense record highlighting the View Report action "
+"button in the upper toolbar](../media/041.png)"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:49
+#: 392ede3e873742c2ba4f2bb1d2df4440
+msgid ""
+"CURQ individual expense record highlighting the View Report action button"
+" in the upper toolbar"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:51
+#: 4c168eb5580b4597b373d84bd25dbbbb
+msgid "**Audit Checkpoints**:"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:52
+#: c726590211674c7e917e897eccbcb654
+msgid ""
+"Inspect attached receipt files in the **Files** sidebar to ensure amounts"
+" and vendor details match the logged lines."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:53
+#: 99d797f2a14d4068bc2d4e65d07a3851
+msgid ""
+"Verify that expense categories, applicable taxes, and analytic project "
+"tags are properly assigned."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:54
+#: e50842800c7f4e31bd70827f0773ed4d
+msgid "In the upper action bar, click the dark blue **Approve** button:"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:56
+#: a3f02e92e99648389f845d4da2c1d9b1
+msgid ""
+"![CURQ Expense Report form view for Client Lunch highlighting the Approve"
+" action button](../media/023.png)"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:56
+#: 01374d2613644655a6236a25fc4552ed
+msgid ""
+"CURQ Expense Report form view for Client Lunch highlighting the Approve "
+"action button"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:58
+#: 5d33808576d843ac8508236c6d99a740
+msgid "CURQ logs the approval event in the chatter audit trail."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:59
+#: e3531b506b2844dfb23168fded946886
+msgid ""
+"The **Manager** field is stamped with your user profile *(e.g., `George "
+"Watson`)*."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:60
+#: 1c5a54603d114f529b9a64755af9c39e
+msgid ""
+"The status advances to **Approved**, unlocking the claim for accounting "
+"journal posting:"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:62
+#: f70712fb44f2436db5aee328294639a6
+msgid ""
+"![CURQ Expense Report form view displaying Approved pipeline stage, "
+"populated Manager field, and Post Journal Entries "
+"button](../media/024.png)"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:62
+#: 75353c7bdf6c45fb8e3cbfd55de47842
+msgid ""
+"CURQ Expense Report form view displaying Approved pipeline stage, "
+"populated Manager field, and Post Journal Entries button"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:64
+#: 4d6d0d5e549549c68309222462fff370
+msgid ""
+"**Note:** If an expenditure violates corporate policy or lacks "
+"documentation, managers can click **Refuse** to mandate corrections. For "
+"complete guidance on refusal logging and claim resubmission, see "
+"[**Review, Approve, and Refuse Expenses**](../task-guides/04-review-"
+"approve-and-refuse-expenses.md)."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:68
+#: 7844f39d1c624947be14c465ea913d46
+msgid "1.3 Post Approved Expenses to the General Ledger"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:70
+#: 4028481af90b4c5fbc037ed34dbbefd8
+msgid ""
+"Financial users commit authorized expense liabilities into the accounting"
+" ledgers:"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:72
+#: 4526c61f79174cb29211964fed2a717b
+msgid "Open the approved expense report from **Expenses → Expense Reports**."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:73
+#: 6c06f354a2be444fa932bb91b92b3108
+msgid "In the upper action bar, click **Post Journal Entries**:"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:75
+#: de5f49880ee24002bb490a8cae25f775
+msgid ""
+"![CURQ Expense Report form view in Approved stage highlighting the Post "
+"Journal Entries button in the action toolbar](../media/026.png)"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:75
+#: 0283ab200cf8436e862a9fc15e7e581c
+msgid ""
+"CURQ Expense Report form view in Approved stage highlighting the Post "
+"Journal Entries button in the action toolbar"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:77
+#: 509de209b0c44d39bdf42fd80a9659a9
+msgid ""
+"CURQ generates and commits the corresponding journal entry voucher in the"
+" specified journal *(e.g., `Vendor Bills`)*."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:78
+#: 465e95888539408982c46d07366b259d
+msgid "The status ribbon advances from **Approved** to **Posted**."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:79
+#: 159b483e83cb48cf91b25b57a1ed4486
+msgid ""
+"A **Journal Entry** smart button appears in the upper stat bar, providing"
+" direct drill-down into double-entry accounting lines."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:80
+#: e800640622d145d6bd57c8c3950b7c47
+msgid ""
+"The dark blue **Pay** action button appears, reflecting the outstanding "
+"**Amount Due: € 1,200.00**:"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:82
+#: 2e64512ebcf34dbea247edf9c1ab7d8e
+msgid ""
+"![CURQ Expense Report form view displaying Posted pipeline stage, Pay "
+"action button, Amount Due, and chatter audit trail](../media/027.png)"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:82
+#: fb4ba554a62a4423ba56c6fd0ad9063e
+msgid ""
+"CURQ Expense Report form view displaying Posted pipeline stage, Pay "
+"action button, Amount Due, and chatter audit trail"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:84
+#: 2181480ea06e479888585e1eb7a87b96
+msgid ""
+"For complete definitions of accounting journals, accounting dates, and "
+"generated debit, tax, and credit lines, see [**Accounting Journal Posting"
+" Fields Data Dictionary**](../settings-and-fields/03-expense-"
+"reimbursement-and-posting-field-definitions.md#3-accounting-journal-"
+"posting-fields)."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:88
+#: b4276853367e4b28b9578e71df5b8e64
+msgid "1.4 Disburse Employee Reimbursement"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:90
+#: fb2fb8ff2664416a82e1e0ed2eab94f2
+msgid ""
+"Once the liability is recognized in Accounts Payable, funds can be "
+"disbursed to the employee:"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:92
+#: de0d2ba050e548f5b322d927ebfda128
+msgid ""
+"On the **Posted** expense report, click the dark blue **Pay** button in "
+"the upper action bar:"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:94
+#: efaf317da32740a98bb384feeb1fc52c
+msgid ""
+"![CURQ Expense Report form view in Posted stage highlighting the Pay "
+"action button in the upper toolbar](../media/028.png)"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:94
+#: b04fbc7408a54e319d719bf6f37747d0
+msgid ""
+"CURQ Expense Report form view in Posted stage highlighting the Pay action"
+" button in the upper toolbar"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:96
+#: ef01e1c167984500a3b16c028ee78178
+msgid "In the **Pay** pop-up modal, configure payment disbursement parameters:"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:97
+#: e57b94f46c504750b6efac90063d5512
+msgid "**Journal**: Select your corporate Bank or Cash account *(e.g., `Bank`)*."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:98
+#: 1a35e4ffe8354b55a29d7811320a1976
+msgid ""
+"**Payment Method**: Select the applicable disbursement rail *(e.g., "
+"`Manual Payment`, `Batch Deposit (Bank)`, or `Checks (Bank)`)*."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:99
+#: 3ec3048eff1144f09fa99afb0243eb6b
+msgid ""
+"**Recipient Bank Account**: Confirm the employee's personal bank account "
+"details *(e.g., `Account Number`)*."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:100
+#: 8739952ac53547d5af881ecc48ed6242
+msgid ""
+"**Amount**: Confirms the net disbursement figure *(e.g., `€ 1,200.00 "
+"EUR`)*."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:101
+#: fdd19866b44b4939bf5ec42e9d99c063
+msgid ""
+"**Payment Date**: Designate the effective transaction value date *(e.g., "
+"`11/29/2026`)*."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:103
+#: a5eb89048ec047ca8f88066a3b1dacc9
+msgid ""
+"![CURQ Pay pop-up modal over the Expense Report form highlighting the "
+"Create Payment action button](../media/029.png)"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:103
+#: b9130fab74d24d2580758db87462d196
+msgid ""
+"CURQ Pay pop-up modal over the Expense Report form highlighting the "
+"Create Payment action button"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:105
+#: 443e80d6da954596ae6ffb2235d0b6c7
+msgid "Click **Create Payment**:"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:106
+#: 284e0d22352847c19f5914efb4f1a01e
+msgid ""
+"CURQ books the payment transaction in the general ledger, clearing the "
+"employee payable balance."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:107
+#: 24098767fd0d47b6941ce4866b883cdc
+msgid "The status ribbon advances to **Done**."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:108
+#: 0feeb22c3e284b83bfe1700aa7dfbc4b
+msgid ""
+"A prominent green **IN PAYMENT** banner appears in the upper-right corner"
+" of the report sheet, confirming that the claim is fully settled:"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:110
+#: 511b66f997ea47cdb6189f4d8c6d12e9
+msgid ""
+"![CURQ Expense Report form view in Done stage displaying IN PAYMENT "
+"banner in the top-right corner](../media/030.png)"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:110
+#: 5194a94cf9c44d0e90b7a1767a804b15
+msgid ""
+"CURQ Expense Report form view in Done stage displaying IN PAYMENT banner "
+"in the top-right corner"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:112
+#: cd63049c16614316b5f8ad8d18cfad6d
+msgid ""
+"For complete field definitions of the payment modal, see [**Direct "
+"Reimbursement Payment Modal Fields Data Dictionary**](../settings-and-"
+"fields/03-expense-reimbursement-and-posting-field-definitions.md#1"
+"-direct-reimbursement-payment-modal-fields). To process payments for "
+"multiple claims at once, see [**Reimburse Employee Expenses**](../task-"
+"guides/06-reimburse-employee-expenses.md#2-reimburse-multiple-expense-"
+"reports-in-bulk)."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:116
+#: 932fa826542141a382ab2a99b80c3d7e
+msgid "2. Exploring Further: Settlement Governance"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:118
+#: 51241de6f85949638f456512937066dc
+msgid "2.1 Audit Trails and Approval Traceability"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:119
+#: 609d5f761fc9450ca64920e02a3efd66
+msgid ""
+"Every stage transition, attachment upload, manager approval, and refusal "
+"note is permanently logged in the Chatter audit feed with user stamps and"
+" ISO timestamps."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:121
+#: 3bec1a9742ed4912a798c2d018f8c2a3
+msgid "2.2 Rejection and Refusal Handling"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:122
+#: 58d78a9a31d3476cbe0d80b51b091d87
+msgid ""
+"Refusing an expense report sends the sheet back to the draft queue with a"
+" mandatory justification note, allowing employees to rectify and resubmit"
+" without losing entered receipt lines."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:124
+#: d0490a11c3c741279b613dd8410f92ab
+msgid "2.3 Batch Settlement and Grouped Payments"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:125
+#: 04ec2e3beb0844bfabb09a622ada9a40
+msgid ""
+"Finance teams can select multiple approved reports simultaneously from "
+"the management list view and execute a single consolidated bank payment "
+"per employee using the **Group Payments** feature."
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:129
+#: 5222ad74f97b4114b7644ae713f6ac84
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:131
+#: 8465e6878d7343c28e693fa2bb49120f
+msgid ""
+"[Record and Submit Your First Expense](./01-record-and-submit-your-first-"
+"expense.md)"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:132
+#: 07fa51c528594e6ba903f5fec9cdbf54
+msgid ""
+"[Review, Approve, and Refuse Expenses](../task-guides/04-review-approve-"
+"and-refuse-expenses.md)"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:133
+#: 588f53c27906473c9a31607e507c495a
+msgid ""
+"[Post Expenses to Accounting Journals](../task-guides/05-post-expenses-"
+"to-accounting-journals.md)"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:134
+#: 3f2190cb241e43b0bd6880368c485cd0
+msgid ""
+"[Reimburse Employee Expenses](../task-guides/06-reimburse-employee-"
+"expenses.md)"
+msgstr ""
+
+#: ../../docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:135
+#: 5c658652934c485e85931b11b2f234af
+msgid ""
+"[Expense Reimbursement and Posting Field Definitions](../settings-and-"
+"fields/03-expense-reimbursement-and-posting-field-definitions.md)"
+msgstr ""
+
+#~ msgid ""
+#~ "Click the **Journal Entry** smart button"
+#~ " in the top stat bar to review"
+#~ " the generated voucher:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![CURQ Expense Report form view "
+#~ "highlighting the Journal Entry smart "
+#~ "button in the top toolbar](../media/026a.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "CURQ Expense Report form view "
+#~ "highlighting the Journal Entry smart "
+#~ "button in the top toolbar"
+#~ msgstr ""
+
+#~ msgid "In the draft vendor bill, verify the lines and click **Confirm**:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![CURQ Draft Vendor Bill form view "
+#~ "highlighting the Confirm action "
+#~ "button](../media/026b.png)"
+#~ msgstr ""
+
+#~ msgid "CURQ Draft Vendor Bill form view highlighting the Confirm action button"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "CURQ validates and posts the journal "
+#~ "entry voucher *(e.g., `BILL/2026/11/0002`)*:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![CURQ Posted Vendor Bill displaying "
+#~ "document number and accounting "
+#~ "breakdown](../media/026c.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "CURQ Posted Vendor Bill displaying "
+#~ "document number and accounting breakdown"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Return to the Expense Report. The "
+#~ "status ribbon advances to **Posted**, "
+#~ "and the dark blue **Pay** action "
+#~ "button appears, reflecting the outstanding "
+#~ "**Amount Due: € 1,200.00**:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "On the **Posted** expense report, click"
+#~ " the dark blue **Pay** button in "
+#~ "the upper action bar."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Recipient Bank Account**: Confirm the "
+#~ "employee's personal bank account details."
+#~ msgstr ""
+
+#~ msgid "**Payment Date**: Designate the effective transaction value date."
+#~ msgstr ""
+

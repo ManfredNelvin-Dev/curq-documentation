@@ -1,0 +1,403 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:1
+#: 6c02cd43954648beba4dc600f3a2d7d5
+msgid "Configure Public Holidays and Mandatory Days"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:3
+#: e20c23fe1c0e4200937255c025be052e
+msgid ""
+"CURQ Time Off integrates organizational calendars with working schedules "
+"to ensure statutory compliance and business coverage. Administrators can "
+"define **Public Holidays** that automatically deduct non-working days "
+"from leave calculations, and schedule **Mandatory Days** that lock "
+"calendar dates to prevent employee absence during critical operational "
+"events."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:5
+#: fb23ef57419b4b37b475f2879eab91e4
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:6
+#: 723b05e05f0740e9aa2325cbfcfcea51
+msgid "Active user account with **Time Off / Administrator** rights."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:7
+#: 73b9c92a0b24464aabf2eedf1e8dbff6
+msgid "Configured employee profiles and operational time-off type structures."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:9
+#: f0a86771b71f41338d27dbca31a38e90
+msgid ""
+"**Warning (Configuration Advisory):** Modifying public holidays and "
+"mandatory days requires administrative privileges. Because "
+"misconfiguration can lead to operational disruptions or workflow errors, "
+"configuration by a user administrator with the assistance of an "
+"authorized CURQ advisor or consultant is advised."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:14
+#: 5067aade07364f1bb499cf3e38fcd41b
+msgid "1. Configure Public Holidays"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:16
+#: 6b2fe16724f04460b7550edd87ab9017
+msgid "1.1 Access the Public Holidays Interface"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:18
+#: 320c37c424054ab9a58b97de9d65e6b1
+msgid "Configure official national, regional, or corporate holidays:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:20
+#: ee99bf2230144e2da63c35a4ce12367f
+msgid "Open the **Time Off** application."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:21
+#: 24b41d4d7daa4218b3bf4eedcfcd24e4
+msgid ""
+"In the top navigation bar, click **Configuration** and select **Public "
+"Holidays**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:23
+#: bf16c090b8b245a0865b2e4a62bd8169
+msgid ""
+"![Navigating to Public Holidays from the Configuration "
+"menu](../media/050.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:23
+#: 6a26b62ce0f546af85d79fcb9a1cf84d
+msgid "Navigating to Public Holidays from the Configuration menu"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:25
+#: 9859c7653bfb49e283c04a3132a10bb7
+msgid ""
+"The **Public Holidays** list view displays all configured corporate "
+"holidays along with their scheduled observation dates and working "
+"schedules:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:27
+#: 5ef877b93dee44818b3aa251215acba5
+msgid "![Public Holidays list view with New button highlighted](../media/051.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:27
+#: 1c2e166446b840fc837cc4cc3883e251
+msgid "Public Holidays list view with New button highlighted"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:31
+#: 54733f0470a344f79c2d1cc2e633d15c
+msgid "1.2 Create and Configure a New Public Holiday"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:33
+#: b9ee0975bb4542b4a6a3c1520e5ccbf1
+msgid "Add a statutory non-working day to the system:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:35
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:73
+#: 12dc3fca02a04aff9d7b8c0a30f0d2e5 212ef0b9a76840ca93d7637be94144f9
+msgid ""
+"In the top-left action bar, click **+ New** (highlighted in red) to open "
+"an inline creation row."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:36
+#: 170324fed6334b049c59a92e04dbd9a4
+msgid "Complete the holiday parameters directly in the inline row:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:37
+#: 6c74ecc4d67246f0a4793074cec804d4
+msgid ""
+"**Name**: Enter the holiday title *(e.g., `Public Time Off`, `New Year's "
+"Day`, or `Independence Day`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:38
+#: d38c12df4de14a599dedcd88849ebf44
+msgid ""
+"**Start Date & End Date**: Specify the exact date range and time when the"
+" holiday is observed *(e.g., `09/01/2026 08:00:00` to `09/30/2026 "
+"17:00:00`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:39
+#: a1a56161247840bb8d6f0bc28014aada
+msgid ""
+"**Working Hours**: Link the holiday to a specific working schedule *(such"
+" as `Standard 40 hours/week`)*. Leave blank for company-wide application "
+"across all schedules."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:41
+#: 4c03456db68e479981dbd5cb235a8a5a
+msgid ""
+"![Entering public holiday details inline with Save and Discard "
+"options](../media/052.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:41
+#: 5f3a8f0943c74bec8f3629d41b0f7b71
+msgid "Entering public holiday details inline with Save and Discard options"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:43
+#: 504cf0298389490cb6ddcbcd15ee71bc
+msgid ""
+"Click **✔ Save** in the top action bar to confirm the holiday record. The"
+" new statutory holiday appears in the list view:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:45
+#: 664198ebfb164c94b15f5a63d9861450
+msgid ""
+"![Public holiday record saved and displayed in the list "
+"view](../media/060.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:45
+#: bbb0fe6aa3d1495c8e7d4ffc314a26b4
+msgid "Public holiday record saved and displayed in the list view"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:47
+#: 3f8ad9e403fa4c8981d5c30cf04f8dbc
+msgid ""
+"When employees request time off spanning this date, CURQ automatically "
+"skips the holiday from deducted leave totals (provided **Public Holiday "
+"Included** is disabled on the leave type)."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:49
+#: cb776e7d630d4149895839f544088326
+msgid ""
+"For complete public holiday field definitions (**Name**, **Company**, "
+"**Start Date**, **End Date**, **Working Hours**), see [**Public Holiday "
+"Attributes**](../settings-and-fields/03-holidays-mandatory-days-and-"
+"activity-specifications.md#1-public-holiday-attributes)."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:53
+#: a77f7fe09a1749f4a51f5fcc9c23fdaf
+msgid "2. Configure Mandatory Days and Lockouts"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:55
+#: 53d148d0795f4f49a03f5043c51198f8
+msgid "2.1 Access the Mandatory Days Interface"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:57
+#: 82927b0754e448ec887f04117649dcb8
+msgid "Define dates on which employees must be present and cannot take leave:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:59
+#: b6654ba550544c8cacec1695bcf83bf1
+msgid ""
+"In the top navigation bar, click **Configuration** and select **Mandatory"
+" Days**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:61
+#: 68b69a79984743c7a0f652f5ee50cef5
+msgid ""
+"![Navigating to Mandatory Days from the Configuration "
+"menu](../media/053.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:61
+#: 54ff1cdaf0884c39ac81419e5204d0ef
+msgid "Navigating to Mandatory Days from the Configuration menu"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:63
+#: c906474eeee94dc8b432d5cbe74c8530
+msgid ""
+"The **Mandatory Days** list view displays all active attendance lockouts,"
+" their observation date ranges, and assigned display colors *(such as "
+"`Christmas` from `12/24/2026` to `12/25/2026`)*:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:65
+#: 960bbdd1947348978fa3b007efe5e623
+msgid "![Mandatory Days list view with New button highlighted](../media/054.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:65
+#: ed71f1d257294f12bba9e2a844ba634f
+msgid "Mandatory Days list view with New button highlighted"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:69
+#: 248c8a9284414b6ebc9bbf3f121aa248
+msgid "2.2 Create a Mandatory Day Lockout"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:71
+#: 2288eb76f07b4ea4821e0673462e039a
+msgid "Prevent time-off requests during critical business periods:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:74
+#: 2bcf631a5b804077b2b14941bbc69dda
+msgid "Configure the mandatory attendance parameters:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:75
+#: 6b7e9798e9f34f4c881193b965cc5e22
+msgid ""
+"**Name**: Enter the operational event title *(such as `Fiscal Year-End "
+"Inventory Audit`, `Annual General Meeting`, or `Christmas`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:76
+#: cc23b536b47a493e966a5caf69fb960f
+msgid ""
+"**Start Date & End Date**: Define the blackout date range during which "
+"leave cannot be booked *(such as `12/24/2026` to `12/25/2026`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:77
+#: 3a3fbc0cbcf8447da509df7e1b412447
+msgid ""
+"**Color**: Select a color palette swatch *(e.g., green, teal, cyan, red, "
+"orange, yellow, blue, purple, magenta)* to visually highlight the "
+"blackout block on employee calendars."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:79
+#: 330468c8088a41e9bd3874f20d643b52
+msgid ""
+"![Configuring mandatory day lockout inline with color palette swatch "
+"selection](../media/061.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:79
+#: a391a6126b8541eeb61b54ec2b9c2ac5
+msgid ""
+"Configuring mandatory day lockout inline with color palette swatch "
+"selection"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:81
+#: 1c85bd9a6592470694d4d1332ff7b228
+msgid ""
+"Click **✔ Save** in the top action bar to confirm the lockout (or **⮌ "
+"Discard** to cancel)."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:82
+#: 2e820747cfcb4b4889821fa509655e59
+msgid ""
+"The blackout dates render as highlighted banners across employee "
+"calendars, and any attempt by an employee to submit a leave request "
+"covering these dates is automatically rejected by the system."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:84
+#: b038592f3f0a414da7b979384a0e0b95
+msgid ""
+"For mandatory blackout field definitions (**Name**, **Company**, "
+"**Departments**, **Start Date**, **End Date**, **Color**), see "
+"[**Mandatory Day Attributes**](../settings-and-fields/03-holidays-"
+"mandatory-days-and-activity-specifications.md#2-mandatory-day-"
+"attributes)."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:88
+#: 2884667dacd844f5bd1e6cdf183e2453
+msgid "3. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:90
+#: fa628109c9d144d8b5d757ea77ba2b64
+msgid ""
+"**Leave Deducted on a Public Holiday**: If leave totals still deduct days"
+" during a public holiday, check the settings of the requested **Time Off "
+"Type** and ensure that **Public Holiday Included** is unchecked. Also "
+"verify that the employee's calendar matches the **Working Hours** "
+"assigned to the holiday."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:91
+#: a68eb87c51904addbf6c4445fcd71426
+msgid ""
+"**Mandatory Day Lockout Not Enforced for Remote Staff**: If employees can"
+" still submit leave during a mandatory period, verify that their user "
+"profile or contract is assigned to one of the selected departments or "
+"that the department field was left blank for company-wide enforcement."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:95
+#: e38e236ad5724b1fa33bcb867de1ce48
+msgid ""
+"**Tip (Advised Settings):** Schedule statutory national public holidays "
+"at the beginning of each calendar year to ensure accurate working-day "
+"deductions."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:99
+#: a777a5af97fb4b0bbdac290c7b4e2504
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:101
+#: 12a11788401a44889060bf5835623690
+msgid ""
+"[Navigate Time Off Dashboard and Calendar](./03-navigate-time-off-"
+"dashboard-and-calendar.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:102
+#: bad9897b4bf44b358bd09a7326797cbe
+msgid "[Configure Time Off Types](./07-configure-time-off-types.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:103
+#: 8478d4029d9346f6a2139c0b661d383b
+msgid ""
+"[Holidays, Mandatory Days, and Activity Specifications](../settings-and-"
+"fields/03-holidays-mandatory-days-and-activity-specifications.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:104
+#: f1f62c49663542829da2918e44040c1f
+msgid "[Configure Activity Types](./11-configure-activity-types.md)"
+msgstr ""
+

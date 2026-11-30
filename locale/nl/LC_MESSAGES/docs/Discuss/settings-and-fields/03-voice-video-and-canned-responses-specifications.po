@@ -1,0 +1,335 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md:1
+#: 752a1249052f49fc9d1abaccedb85057
+msgid "Voice, Video, and Canned Responses Specifications"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md:3
+#: 1d5b427ff85c4837907aa3d2b6e49dd0
+msgid ""
+"This document provides factual specifications, hardware parameter limits,"
+" diagnostic log structures, and template rules for real-time conferencing"
+" and canned responses in CURQ."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md:7
+#: cb11b522d3be42988c736b54cf5757b0
+msgid "1. Voice and Audio Parameters"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md:9
+#: 8a9f7568a79d41c49380a2427585caeb
+msgid ""
+"Settings configured under **Discuss > Configuration > Voice & Video > "
+"Audio Settings**:"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: b49ba159a3794d49b0b2e7ddf3582ac8
+msgid "Parameter"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: e5842961b340409dad8e23caf258c2d6
+msgid "Options / Range"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 3671981e605c4a89b18c29f0a82d909e 5e3b67739b924d1db3b491a70da3b658
+#: be524190fe9a48c78036b86d1248396e
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 2406213eb77741a3b651e2a980fe95d6
+msgid "**Input device**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: b3e74c74a3254814aefd9960313987a9
+msgid "System-detected hardware"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 0d00042664dd4c098841b9d39b23f2c0
+msgid ""
+"Designates the active hardware microphone endpoint. (Default: `Browser "
+"default`)"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 1180b7f00c66435e8d18e99c7f8b38f4
+msgid "**Audio Mode**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 4aa680eceda141ed9903059fe7d14c9b
+msgid "• Voice Detection<br>• Push to Talk"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 743e309a3fb54562921ae3cd113c2758
+msgid ""
+"Determines how audio signals are captured and transmitted during calls. "
+"(Default: `Voice Detection`)"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 38031a1058f540b89071fc5346e8c837
+msgid "**Voice detection threshold**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 6aa6527bfb0145b9ba7d083c6558a674 6dc83932f8a84e06824944a3fff9dce6
+#: 7ea02763cb7a4bb198e701546f10b871
+msgid "`0%` to `100%`"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 59c0fae6befd41139d0ea329f3607bf8
+msgid ""
+"Sensitivity ceiling required to activate transmission in Voice Detection "
+"mode. (Default: `5%`)"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: e0fe478499954f83826d8c678479acd0
+msgid "**Push-to-talk key**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 9fff06585f604e5cbe6ee9d9e2b7895a
+msgid "Keyboard shortcut"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 9ab6105110af4464b9f55d73bf9348ba
+msgid ""
+"Dedicated hardware shortcut held down to transmit audio in Push to Talk "
+"mode (e.g., `Space`, `Ctrl+Space`)."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: f2c73a001e274d86bd26bfce751e61a6
+msgid "**Delay after releasing**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 7156ffcb0e804571b8e12bc1f7a4fb01
+msgid "`0 ms` to `2000 ms`"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 0c6211d567b34038a6d9151bb14bed6d
+msgid ""
+"Hold-open buffer applied after releasing the hotkey to avoid truncating "
+"sentence ends. (Default: `200 ms`)"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md:21
+#: 31d82ea182c34592b2494a965cf40922
+msgid "2. Video Display and Privacy Parameters"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md:23
+#: 8871423c38f744ed82114bc0fac786b1
+msgid ""
+"Settings configured under **Discuss > Configuration > Voice & Video > "
+"Video Settings**:"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: f71f6f4b78614882b4e60da677c4976c
+msgid "Setting"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 7813bd4c18cc451c945c158c21d2b479
+msgid "Allowable Values"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 7c662d24cc0a4a8ebcffe191e0fa5e3e
+msgid "**Show video participants only**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: a4dd3735d4b14f55bc1ca0ba08f16d09 c6a04413fa1847adaadc5c96bcff4c8d
+msgid "Enabled / Disabled"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 6255e8aec6f349f0b03fe5a7278175db
+msgid ""
+"Filters grid views to display only participants with active camera "
+"broadcasts."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 295572b315ee42b38e58dd431791f8ee
+msgid "**Blur video background**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 21c8c35c99a14cf39a864ef07e764019
+msgid "Real-time browser canvas silhouette isolation and blur filtering."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 28a239a647354e148abbe49ce5344622
+msgid "**Background blur intensity**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: de6ec4dde5b246f491faa07cc3cc2e3e
+msgid "Density of gaussian blur applied to surroundings behind the speaker."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 3cefe051b6c74b1393fc5891e31cc6dd
+msgid "**Edge blur intensity**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: f64027af8bff416cbf5346302b7c6d05
+msgid ""
+"Softness gradient applied along the perimeter boundary of the speaker "
+"silhouette."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md:34
+#: a82173a62ec3448a9dfab52b1fc566ff
+msgid "3. Canned Response Field Specifications"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md:36
+#: e2662f5e80a942e99e7ccc7d5e67b281
+msgid "Settings configured under **Discuss > Configuration > Canned Responses**:"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 5ec8df4a5e584681af4fee58919c14a1
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 099c0564bbf044f986e0f47ceb71e8e6
+msgid "**Shortcut**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 548f32fae60b4b01a3173ef30040f314
+msgid ""
+"Unique keyword triggering autocomplete without spaces or leading colons "
+"(e.g., `terms`, `bank-details`). Triggered in chat by typing `:shortcut`."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: df4ee838a82d471cb08e8b48d5aceafa
+msgid "**Substitution**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 26a016f39ff24e008da6757072d103dd
+msgid ""
+"The verbatim replacement text, paragraphs, or links inserted into the "
+"message box."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 38406beacd6a4fac95493e426e744215
+msgid "**Description**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: f3b43e3f19224eaab854a843c8d10760
+msgid "Explanatory title displayed in autocomplete menus to guide user selection."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: 2997aff72ba040de9c2217f8bd1439f4
+msgid "**Authorized Groups**"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md
+#: c2510499ea754a5a819f570558ab725f
+msgid ""
+"Defines organizational visibility: leaving empty restricts template to "
+"the author; selecting user groups shares across members."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md:45
+#: 1361f4915e2341c69921385f1c7bd5c0
+msgid "3.1 Canned Response Scopes:"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md:46
+#: bfdfb4b03894410192021e5ad3ba3d01
+msgid ""
+"**Personal Scope**: `Authorized Groups` is empty. The template is "
+"visible, searchable, and executable strictly by the user who created it."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md:47
+#: 6bf98ed9648c408291900d32c1dc11a0
+msgid ""
+"**Shared Department Scope**: `Authorized Groups` contains one or more "
+"security groups (e.g., `Sales / User`). Any user belonging to at least "
+"one designated group has autocomplete access."
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md:51
+#: d241cacc1b4f43f58d4de80d91564c4a
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md:52
+#: 4da2ab9735c34a44af5d8c3ed3796e2f
+msgid ""
+"[Start and Manage Voice and Video Calls](../task-guides/04-start-and-"
+"manage-voice-and-video-calls.md)"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md:53
+#: 33a70eac024c4d91b56dbc50a6c0f74f
+msgid ""
+"[Create and Use Canned Responses](../task-guides/06-create-and-use-"
+"canned-responses.md)"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md:54
+#: 3cb4dc988ff8486abac8cdded4966ab3
+msgid ""
+"[Configure Voice and Video Hardware and Backgrounds](../task-guides/08"
+"-configure-voice-and-video-hardware-and-backgrounds.md)"
+msgstr ""
+
+#: ../../docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md:55
+#: c8f022319d354d7f88a36bb95d3adc17
+msgid ""
+"[Understanding Channels, Collaboration, and WebRTC Architecture](../core-"
+"concepts/02-understanding-channels-collaboration-and-webrtc-"
+"architecture.md)"
+msgstr ""
+

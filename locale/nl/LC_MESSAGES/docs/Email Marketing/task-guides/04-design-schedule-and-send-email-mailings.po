@@ -1,0 +1,380 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:1
+#: a5d84bf1452547f7a79776a91250982a
+msgid "Design, Schedule, and Send Email Mailings"
+msgstr ""
+
+#: ../../docs/Email 2a6bef52844e49a389ae0401b40f18db
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:3
+msgid ""
+"This guide covers how to create a new email mailing, choose and customize"
+" responsive design templates, send test messages, and dispatch or "
+"schedule delivery in CURQ 18 Email Marketing."
+msgstr ""
+
+#: ../../docs/Email 21a55e99681c45c39f0b5b1e4df1b007
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:5
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Email 3911e09bd3184f1d82f771aac3912377
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:6
+msgid "Active user account with **Email Marketing / User** rights."
+msgstr ""
+
+#: ../../docs/Email 9f5330bafd8a4e9680d71a24a5511ffc
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:7
+msgid "Configured outgoing mail server and marketing list segments."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:9
+#: ff706f414d5a46a1a03af8d3be3aabd7
+msgid ""
+"**Warning (Template Safety & Compliance Rule):** Before modifying "
+"production email templates, always create a duplicate copy to test layout"
+" and dynamic field tags. Deleting or modifying dynamic tags (such as `{{ "
+"object.name }}`) without verification can break outbound automated "
+"broadcasts. Always verify that unsubscribe links (`[[opt_out]]`) remain "
+"intact to prevent domain blacklisting."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:13
+#: d65eb3cdc6004aa58522bad53822a96a
+msgid "1. Compose and Design Email Mailings"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:15
+#: f06505d1423542eea54aca69f85a5bb1
+msgid "1.1 Initialize a New Email Mailing"
+msgstr ""
+
+#: ../../docs/Email 006e604d43d24ab7b58b1a85b56f09a8
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:17
+msgid "Create a new mailing broadcast record:"
+msgstr ""
+
+#: ../../docs/Email 0a7185a16dec4375aae453d62b404a06
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:19
+msgid "In the top navigation bar, click **Mailings** (highlighted in red):"
+msgstr ""
+
+#: ../../docs/Email 40ce5ec6682e48dd96b9228d31f92179
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:21
+msgid "![Navigating to Mailings from the top navigation bar](../media/039.png)"
+msgstr ""
+
+#: ../../docs/Email 47feb3f4e47242edaac335373da94231
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:21
+msgid "Navigating to Mailings from the top navigation bar"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:23
+#: b9dcaaa58cc241c8b8ef31562c074b9f
+msgid ""
+"The **Mailings** list view displays all draft, in-queue, and completed "
+"email broadcasts."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:25
+#: bf43b6a26576474da7ff1f51e388a64a
+msgid ""
+"In the top-left control panel, click **+ New** (highlighted in red) to "
+"open the composer:"
+msgstr ""
+
+#: ../../docs/Email 303fb1172f8747eeb0820f764d97c735
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:27
+msgid ""
+"![Clicking the New button on the Mailings overview to compose an "
+"email](../media/027.png)"
+msgstr ""
+
+#: ../../docs/Email 6d3694fda5d2413b95b0accaab3270e0
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:27
+msgid "Clicking the New button on the Mailings overview to compose an email"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:31
+#: b6d29bdf946e457da6bb7d6df18e1096
+msgid "1.2 Configure Recipients and Message Headers"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:33
+#: d18d0fd1fe2d4f69b9e814949ba33d15
+msgid "Define message identification and target audience:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:35
+#: cfb7f4cce13d402ca74b718c12de38b5
+msgid "On the blank mailing form, enter the message headers:"
+msgstr ""
+
+#: ../../docs/Email 9b91b666001041a8be3431a7453de890
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:37
+msgid ""
+"![Mailing composer form view with Subject, Recipients, and Template "
+"selection](../media/013.png)"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:37
+#: d95c2b70bb334489b8fdecfae426d79c
+msgid ""
+"Mailing composer form view with Subject, Recipients, and Template "
+"selection"
+msgstr ""
+
+#: ../../docs/Email 7babefee64fc4adbab47436750047452
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:39
+msgid "Complete the essential fields:"
+msgstr ""
+
+#: ../../docs/Email 54b3546a6c604cd586f7bc5b3403f5f0
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:40
+msgid "**Subject**: The primary subject line visible in recipient inboxes."
+msgstr ""
+
+#: ../../docs/Email 9b84900f9d054081ab1f95f1cba41612
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:41
+msgid ""
+"**Preview Text**: A short secondary preview snippet displayed next to the"
+" subject."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:42
+#: b95834151fca4c36961cf2239f43a5f2
+msgid ""
+"**Recipients**: Choose **Mailing List** or select a business model "
+"*(e.g., `Contacts` or `Lead/Opportunity`)*."
+msgstr ""
+
+#: ../../docs/Email 866dd18c468644dd8402711532d7d992
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:43
+msgid ""
+"**Select Mailing Lists**: Choose one or more subscriber lists to receive "
+"the broadcast."
+msgstr ""
+
+#: ../../docs/Email 06cffc00e4e743e99e26657186430a4c
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:45
+msgid ""
+"For complete field definitions and configuration specifications, see "
+"[**Mailing Record Fields**](../settings-and-fields/01-mailing-and-"
+"campaign-field-definitions.md#1-mailing-record-fields)."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:49
+#: bdc28e4169f040b99e2e653b4228ba11
+msgid "1.3 Choose a Responsive Layout Template"
+msgstr ""
+
+#: ../../docs/Email 1873f520d5f64cb3ac59d635cc7d134e
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:51
+msgid "Select and customize the visual design of your email:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:53
+#: f27ffa01e3bd44fc880a7c2998da0f25
+msgid "Scroll down to the template selection grid."
+msgstr ""
+
+#: ../../docs/Email 1f8ba03ddc054567bc08a8352d93a83e
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:54
+msgid ""
+"Choose a pre-built layout that fits your campaign objectives *(e.g., "
+"`Newsletter`, `Promotion`, or `Event Announcement`)*."
+msgstr ""
+
+#: ../../docs/Email 5a2ee3e6cdaf4a159c1aa42bea348cbd
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:55
+msgid ""
+"The visual building blocks appear. Click on text elements, images, and "
+"buttons to customize your content using the live editor."
+msgstr ""
+
+#: ../../docs/Email 0a4eb36fcee64138ba080396e2c369ce
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:59
+msgid "2. Send a Test Email"
+msgstr ""
+
+#: ../../docs/Email 97fe086834344fd9a2b1d0f858a0c4ef
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:61
+msgid "Validate email rendering and link accuracy before broadcasting:"
+msgstr ""
+
+#: ../../docs/Email 05d5549420a04fadb48530a57516fc47
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:63
+msgid ""
+"In the top-left action bar, review the action options (highlighted in "
+"red) and click **Test**:"
+msgstr ""
+
+#: ../../docs/Email 794b1e0dc9ca44ff8051b54f20f8679a
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:65
+msgid ""
+"![Action buttons bar displaying Send, Schedule, and Test "
+"buttons](../media/006.png)"
+msgstr ""
+
+#: ../../docs/Email 5fede7647fb043179e850f2b5f260379
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:65
+msgid "Action buttons bar displaying Send, Schedule, and Test buttons"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:67
+#: af1727ec57e34758b9fd8e853d74ded7
+msgid "The **Test Mailing** modal opens"
+msgstr ""
+
+#: ../../docs/Email 4d355d2643ee49f0a47e15d742470e1c
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:68
+msgid "Enter your test email address and click **Send Test**."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:69
+#: c973478128a64f5894fc9bd912ce4fa6
+msgid ""
+"Open the email in desktop and mobile clients to verify design fidelity, "
+"image alignment, and CTA button destinations."
+msgstr ""
+
+#: ../../docs/Email 49c6d04781e34658ae0565f11eec6b7b
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:73
+msgid "3. Launch or Schedule Broadcast Delivery"
+msgstr ""
+
+#: ../../docs/Email 704d5ffd517047a98fdfbff5af17c15e
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:75
+msgid "Dispatch the campaign to your target audience:"
+msgstr ""
+
+#: ../../docs/Email 554d310d411b46be88b30b03ae31d237
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:77
+msgid "Return to the mailing form."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:78
+#: b9d6341b98b24e4fbd24d3a79083f05e
+msgid "Choose your dispatch method:"
+msgstr ""
+
+#: ../../docs/Email 9e4fb76ebefa4f61ac3f625269227e79
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:79
+msgid ""
+"**Immediate Send**: Click **Send** in the action bar, then confirm the "
+"prompt"
+msgstr ""
+
+#: ../../docs/Email 9e1af0a480e74edebb7500ac9bf1b45c
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:80
+msgid ""
+"**Scheduled Send**: Click **Schedule**, select the target calendar date "
+"and time, and click **Confirm**."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:81
+#: b8c618d910c54679be62fbc2e0e1fe97
+msgid ""
+"The mailing transitions to **In Queue** until the background scheduler "
+"transmits the messages."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:85
+#: afc7f05202114c4d92e84a0c7e74fcfd
+msgid "4. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:87
+#: bf7c74a8bd034fc89eaeecef000572b2
+msgid ""
+"**Canceling Queued Mailings**: If a mailing is in `In Queue` status and "
+"you need to abort delivery, open the record and click **Cancel** in the "
+"action bar before the scheduled time arrives."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:88
+#: a5fc016c78d1404b900e5c0de21135e8
+msgid ""
+"**Editing Sent Mailings**: Once a mailing transitions to `Sent`, the body"
+" content is permanently locked to preserve audit history. To reuse the "
+"content, select **Action > Duplicate** to create a fresh editable draft."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:92
+#: f6007ffc947547e9b6bf3d07614e1c48
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:94
+#: e717bd9c18d84b0c9b9506bf90876c06
+msgid ""
+"[Create and Send Your First Email Marketing Campaign](../getting-"
+"started/01-create-and-send-your-first-email-marketing-campaign.md)"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:95
+#: d6b3d77acf444ff682bc25bdf2d1763c
+msgid ""
+"[Generate and Analyze Email Marketing Reports](./06-generate-and-analyze-"
+"email-marketing-reports.md)"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:96
+#: f22c0067e50a4cafb966411d99ada63b
+msgid ""
+"[Understanding Email Marketing Architecture and Delivery Mechanisms"
+"](../core-concepts/01-understanding-email-marketing-architecture-and-"
+"delivery-mechanisms.md)"
+msgstr ""
+
+#: ../../docs/Email 022dbfabf05c43e98d8e6260f9b62c3e
+#: Marketing/task-guides/04-design-schedule-and-send-email-mailings.md:97
+msgid ""
+"[Mailing and Campaign Field Definitions](../settings-and-fields/01"
+"-mailing-and-campaign-field-definitions.md)"
+msgstr ""
+

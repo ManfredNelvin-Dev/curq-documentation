@@ -1,0 +1,491 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:1
+#: 9599d7536e054a3cb5ab36fcb7d0bbdd
+msgid "Configure Accrual Plans and Milestones"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:3
+#: 3c9112a66ab545cb869ca86795dd0d82
+msgid ""
+"Accrual plans automate progressive leave entitlement accumulation. "
+"Instead of crediting an entire annual leave quota at the start of the "
+"year, accrual plans calculate and award leave incrementally based on "
+"elapsed time, seniority milestones, or hours logged on timesheets."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:5
+#: 15134e54b2e747d68c81eba1a9c29c5c
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:6
+#: e3056cdac25b4f2a9ac234dea6bb1c49
+msgid "Active user account with **Time Off / Administrator** rights."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:7
+#: 493c83e71c6945c293260353c6b0662a
+msgid "Configured employee profiles and operational time-off type structures."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:9
+#: 8d3d4c7bb5e142948aef8ebd8eb202a3
+msgid ""
+"**Warning (Configuration Advisory):** Modifying accrual plans and "
+"milestones requires administrative privileges. Because misconfiguration "
+"can lead to operational disruptions or workflow errors, configuration by "
+"a user administrator with the assistance of an authorized CURQ advisor or"
+" consultant is advised."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:14
+#: 7e20fa85787248c8b1a6d2eb7bd9cc1a
+msgid "1. Accrual Plan and Seniority Milestone Setup"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:16
+#: 814a497d09414799af5ff1a97aaf5bac
+msgid "1.1 Access the Accrual Plans Interface"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:18
+#: e1b4bb5c665644558d453a16983e197a
+msgid "Open the administrative accrual plan catalog:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:20
+#: 1bd05ceb892b446bbee9277b28520554
+msgid "Open the **Time Off** application."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:21
+#: 1939caa39d3f43899b2aebb6b67f07b5
+msgid ""
+"In the top navigation bar, click **Configuration** and select **Accrual "
+"Plans**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:23
+#: 622ed08a8fb64ef7b293d1752b046f39
+msgid ""
+"![Navigating to Accrual Plans from the Configuration "
+"menu](../media/044.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:23
+#: 709b46fcaa40441ea181d55070a18abd
+msgid "Navigating to Accrual Plans from the Configuration menu"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:25
+#: f78b2165ec3a467cb862749138b33060
+msgid "The **Accrual Plans** list view opens:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:27
+#: 1783b177b78c4f74a760d67e83978aa0
+msgid "![Accrual Plans list view with New button highlighted](../media/045.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:27
+#: 32af0e8d51134e5aaa161e03a96d3d7f
+msgid "Accrual Plans list view with New button highlighted"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:29
+#: 01678f1db24f448f8ee8ca3405a92260
+msgid ""
+"The catalog displays the plan **Name** *(such as `Annual Leave Accrual "
+"Plan`)*, the count of active milestone **Levels**, and assigned "
+"**Employees**."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:33
+#: 0e99cdf1e98445c4a7ec288d0f5aa0c3
+msgid "1.2 Create a New Accrual Plan"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:35
+#: e0b47c47d803464daa8c43deb02810dd
+msgid "Initialize a new accrual plan:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:37
+#: 87089bf1739948fb86c15363b6606787
+msgid "In the top-left action bar, click **+ New** (highlighted in red)."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:38
+#: 437058abfccd4ab697a6df6386f808b5
+msgid "The accrual plan configuration form opens:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:40
+#: d12c73f0c73f473980a6350eff42f3a8
+msgid ""
+"![Accrual plan creation form view showing basic configuration and rules "
+"section](../media/046.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:40
+#: 16caa38d084f4c0b9b308164f74413d9
+msgid ""
+"Accrual plan creation form view showing basic configuration and rules "
+"section"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:42
+#: dae1a731bcc145f6bc701cc2a545abdb
+msgid "Configure the baseline plan parameters:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:43
+#: fb3fe75436da4826a3efa6937fd8ada4
+msgid ""
+"**Name**: Enter an organizational title *(such as `Annual Leave Accrual "
+"Plan`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:44
+#: 2f8c9b3385554970842f3c011210b580
+msgid "**Accrued Gain Time**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:45
+#: 75a57fe710544123a9644b82e4fdc9de
+msgid ""
+"**At the start of the accrual period**: Leave is awarded at the beginning"
+" of each cycle *(e.g., the 1st of each month)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:46
+#: 9a961b83cce143df8132747755f1bd84
+msgid ""
+"**At the end of the accrual period**: Leave is awarded only after the "
+"cycle has elapsed *(e.g., the last day of each month)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:47
+#: c28ac0b7534f484c86e2b02e99768f70
+msgid ""
+"**Carry-Over Time**: Select when unconsumed accrued days are evaluated "
+"for carry-over or forfeiture:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:48
+#: 5218bef3847646c48c9aa94462e2e24f
+msgid "**At the start of the year**: Evaluates balances on January 1."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:49
+#: 2f5f1595b8b1455cbb7ec6269fff403a
+msgid ""
+"**At the allocation date**: Evaluates balances on the anniversary of the "
+"employee's allocation start date."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:50
+#: b3c6c06bcc41437c9bd299da1a0bfe95
+msgid "**Other**: Evaluates balances on a specific calendar day."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:51
+#: a97f054530be4f71ae6e7030fd4e3785
+msgid ""
+"**Based on worked time**: Enable this toggle if leave accrues "
+"proportionally based on actual hours recorded on validated timesheets."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:53
+#: 71410250c9fa4e3c9c81d3ab4332b583
+msgid ""
+"For accrual plan parameters (**Accrued Gain Time**, **Carry-Over Time**, "
+"**Based on worked time**), see [**Accrual Plan Attributes**](../settings-"
+"and-fields/02-accrual-plans-and-milestone-specifications.md#1-accrual-"
+"plan-attributes)."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:57
+#: 6f24da7c7a9e4063ac1030409d011ae1
+msgid "1.3 Add and Configure Accrual Milestones"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:59
+#: 0c89088ba5214da1952cabfea4cc66ea
+msgid ""
+"Accrual rules dictate how much leave is earned, how frequently, and what "
+"caps apply:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:61
+#: 35ec8d8807b64e99acd0cca9e23c4921
+msgid "In the **Rules** section, click **New Milestone** (highlighted in red):"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:63
+#: 7a88a862acbb4d64953cc72791a91474
+msgid ""
+"![Accrual plan form view highlighting New Milestone button and opening "
+"the Create Milestone dialog](../media/047.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:63
+#: 4d90a840de514d058d39d73a5b4f8a22
+msgid ""
+"Accrual plan form view highlighting New Milestone button and opening the "
+"Create Milestone dialog"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:65
+#: b3d57a19ff2542c7bbf64384218b397c
+msgid ""
+"For milestone-level rules (**Employee accrue**, **Cap accrued time**, "
+"**Start Accruing**, **Carry over**, **Milestone cap**, **Carry Over "
+"Validity**), see [**Accrual Milestone Level Attributes**](../settings-"
+"and-fields/02-accrual-plans-and-milestone-specifications.md#2-accrual-"
+"milestone-level-attributes)."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:67
+#: 887973d88b0f48f99a65fcd14d8da438
+msgid "The **Create Milestone** modal dialog opens:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:69
+#: 38c613114d4f439db7bfd2e5144de879
+msgid ""
+"![Create Milestone dialog showing configured values and Save and Close "
+"button highlighted](../media/048.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:69
+#: 4eee74144b224da386d7b1630524a1cc
+msgid ""
+"Create Milestone dialog showing configured values and Save and Close "
+"button highlighted"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:71
+#: 2cdd482c77804fcfb678d4d8b65c060e
+msgid "Configure the milestone attributes:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:72
+#: 1c8a5b88d60544c7ba83b616d7abf85d
+msgid "**Employee Accrue**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:73
+#: 91b8b04549244eabb69d23c449297ba5
+msgid "Enter the **Amount** *(e.g., `1` or `1.50`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:74
+#: 2826837a20e2418d9ba4402b4e1e329d
+msgid "Select the **Unit** (*Days* or *Hours*)."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:75
+#: bd3629d9aa434d36bcadefb970ac5c7f
+msgid ""
+"Choose the **Frequency** (*Daily*, *Weekly*, *Monthly*, *Twice a month*, "
+"or *Yearly*)."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:76
+#: b65cd0207522420d9b13da2718be2f06
+msgid ""
+"**Cap Accrued Time**: Check this box to set a ceiling on total balance "
+"accumulation *(such as `100 Days`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:77
+#: 0c39d405a36541dcadcc41d8a2423910
+msgid ""
+"**Start Accruing**: Specify an initial waiting period before accrual "
+"begins *(such as `1 Days` or `3 Months` after allocation start date)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:78
+#: 37c8859482474ed191b25b3bd05016fc
+msgid "**Carry Over**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:79
+#: 905863578fa94497a5fee7f1e98d72f2
+msgid "**None. Accrued time reset to 0**: Forfeits all unused days at cycle end."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:80
+#: 979afff797df483dbb11ff023b19e846
+msgid ""
+"**All accrued time carried over**: Rolls forward the full unused balance "
+"into the new period."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:81
+#: ac5e4e9296f74dad8b98a4df9a8d427a
+msgid ""
+"**Carry over with a maximum**: Rolls forward up to a defined ceiling "
+"*(such as max `5.00 Days`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:82
+#: b2783b3427654470bb4d2ba6997e05ae
+msgid ""
+"**Milestone Cap**: Set an annual accumulation limit under this specific "
+"milestone tier."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:83
+#: 957875dd155d4c56b69b7fa688d26e39
+msgid ""
+"**Carry Over Validity**: Define an expiration window for carried-over "
+"days *(such as valid for `90 Days` before lapsing)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:87
+#: 9c3b4bc737fe4642b6e734ec2efead2f
+msgid "1.4 Save and Chain Progressive Seniority Milestones"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:89
+#: f4440418191c4765b0e9b10ee910d822
+msgid ""
+"In the milestone dialog, click **Save & Close** (highlighted in red) to "
+"confirm the milestone (or **Save & New** to define additional seniority "
+"tiers)."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:90
+#: 627dc658247c4cf5a4a068150f44d82f
+msgid "The milestone appears on the visual **Rules** timeline:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:92
+#: 7c12cb0269cd4be2aadd30e924d5e46d
+msgid ""
+"![Accrual plan form view showing the newly created milestone rule under "
+"the Rules timeline section](../media/049.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:92
+#: 8d06f67fadaa465b883bfda10ee7730d
+msgid ""
+"Accrual plan form view showing the newly created milestone rule under the"
+" Rules timeline section"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:94
+#: 720c41c069cd48bf96965d4c9a94b9c6
+msgid "Add subsequent milestones to reward employee tenure:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:95
+#: ab431485f25444c6a2c6352cfd85b185
+msgid "**Tier 1**: `after 1 Days` -> Accrue 1.5 Days Daily, capped at 100 Days."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:96
+#: a6785b86ecc54c16ad69e36663c60bda
+msgid ""
+"**Tier 2**: `after 1 Years` -> Increase accrual rate for established "
+"staff."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:97
+#: 2382fde2eba2491fb36d490d09e05d6b
+msgid ""
+"**Tier 3**: `after 5 Years` -> Reward long-term seniority with enhanced "
+"leave entitlements."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:98
+#: 30f5144a8f77420ea59d4e32c197136b
+msgid ""
+"Click the cloud save icon in the upper header or navigate away to persist"
+" the accrual plan."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:102
+#: c98f609fc81b4d18a9b9d9c27dc9e4c6
+msgid "2. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:104
+#: 7479f098fcac40beb74f82e0bdde2c5a
+msgid ""
+"**Accruals Not Calculating on Timesheet Submissions**: If a plan set to "
+"**Based on worked time** does not award leave, ensure that timesheets are"
+" submitted and approved in the Timesheets application."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:105
+#: 54e8e3e7d86d4f66b06a332dab2c94be
+msgid ""
+"**Unused Days Carried Over Beyond Policy Limit**: If an employee retained"
+" more leave than company policy allows, check the **Carry Over** rule on "
+"the active milestone to ensure either **Carry over with a maximum** or "
+"**None** is selected."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:109
+#: 04ca6e8a3b614b598f46c57c740af9fc
+msgid ""
+"**Tip (Advised Settings):** Configure monthly or annual accrual "
+"milestones matching standard statutory employment contracts with clear "
+"carry-over limits."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:113
+#: fe640c8ef7924dd8bc43cc6b0d3caa60
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:115
+#: e8a2fb2b04694029ba841a6bd6ca495b
+msgid "[Configure Time Off Types](./07-configure-time-off-types.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:116
+#: 95ea202e765e4196962010e2328dac9b
+msgid ""
+"[Grant and Validate Employee Allocations](./05-grant-and-validate-"
+"employee-allocations.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:117
+#: 434357790ea0471bb9a601b23e8c7ed4
+msgid ""
+"[Accrual Plans and Milestone Specifications](../settings-and-fields/02"
+"-accrual-plans-and-milestone-specifications.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:118
+#: a5ce29d6531741578e9fb9f74f4cb9e9
+msgid ""
+"[Configure Public Holidays and Mandatory Days](./09-configure-public-"
+"holidays-and-mandatory-days.md)"
+msgstr ""
+

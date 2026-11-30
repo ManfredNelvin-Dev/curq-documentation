@@ -1,0 +1,413 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:1
+#: 1deef8d1b39546568fc0f72f1da6fead
+msgid "Expense Category and Configuration Field Definitions"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:3
+#: 109f67c63054492f8617b7d470e54b79
+msgid ""
+"This document provides a comprehensive data dictionary for all "
+"configuration settings, category parameters, tax rules, accounting "
+"accounts, and global intake settings in CURQ Expenses."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:7
+#: 5e2db31066544e07b7c313303bf255db
+msgid "1. Expense Categories Register Data Dictionary"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:9
+#: 6ef2914becbc46718685a1a0315d7aa2
+msgid ""
+"The Expense Categories register (**Expenses > Configuration > Expense "
+"Categories**) itemizes configured expenditure types, commercial pricing, "
+"internal costs, and reinvoicing policies:"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 1563a4ff5f9141cbb9a38ede412d8244 23e9944d1fa3443a933c52614b50b53f
+#: 2a07d4f13d7b468380c377acac161749 5d8188b075ed463b934ab7bebe4b4de0
+#: b83103a156b543f8984898ed1153e7d9 da18fab1b151450b84f51eb583b27c07
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 7c04d5a871934b1ebab93d268635b504 86ab186afe0548aebb4fd12bcc06e023
+#: b7a5e4505ad04a7b81f96af1a9188906 cca3068ce26848bbaa2916215bd9ba47
+#: d16a44f18f58494fae7a54a4ee8c8320 fe062f5e624b42f8a9c959b3330cd09c
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: a7452ccbbc434d2c9d2e14a96762b73c
+msgid "**Name**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 7a5c73e1258f4fe989010fd564825b10
+msgid ""
+"Descriptive title of the expense category *(e.g., `Communication`, "
+"`Meals`, `Mileage`, `Travel & Accommodation`)*."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 3c6cd9fdeeb741d1a858e95a5a24b1f7 4244b36c78eb468cbab4f679375d4571
+msgid "**Reference**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: a2b796ccb5a34dbaa5bb61fdaceefeb8
+msgid ""
+"Alphanumeric tracking code used for category classification and automated"
+" email ingestion *(e.g., `COMM`, `FOOD`, `MIL`, `TRANS & ACC`)*."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 4585949a61c04d7296dc92e883b21e20
+msgid "**Note Column**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 90df2e43e6f7492493fcbf12afd23172
+msgid ""
+"Contextual policy notes, item descriptions, and employee spending rules "
+"*(e.g., `Phone bills, postage, etc.`, `Restaurants, business lunches, "
+"etc.`)*."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 2ff650daf1dd4a6f9dca2371b9752235 c2a5ea2a56ea44e18fb1ffc64aeb77fc
+msgid "**Sales Price**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 33298129c2fc4ab1b82e940374ef0c15
+msgid ""
+"Standard customer catalog price charged when reinvoicing expenses to "
+"clients *(e.g., `€ 1.00`)*."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 8a8448c8c63649bda178964dbab68c83 8a9938e3e3024859a836189c4926599a
+msgid "**Cost**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 9e665fc4253a4df494c3e1a66d246ffa
+msgid ""
+"Standard internal reimbursement cost per unit or distance allowance rate "
+"*(e.g., `€ 0.00`, `€ 1.00`)*."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: bc28f0e87fe24762b6c883aef1cea3df de0dc8c0d49b463685e12ed7152fa078
+msgid "**Purchase Taxes**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: e56c708c3ac14d7f9a4191db7c56d1bf
+msgid ""
+"Default input tax applied to supplier invoices or purchase receipts "
+"*(e.g., `Inkopen - BTW laag (9%)`)*."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 24f58e45aaa34ef4bf4826b0e9bb8f95 c30de5802d254004996f619f2530b610
+msgid "**Re-Invoice Costs**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: a33e8959200c440caad6f3a21072a3f9
+msgid ""
+"Commercial billing policy for client reinvoicing (`No`, `At cost`, `Sales"
+" price`)."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:23
+#: a794c3d13e35430a89567d09c7727ba6
+msgid "2. Expense Category Form Fields Data Dictionary"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:25
+#: 0ada9abf3ea644b491d8a105fdc90728
+msgid ""
+"The Expense Category form establishes the operational, financial, and tax"
+" attributes for individual expenditure types:"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:27
+#: f9e76e14d14547b9bec4c688a51dd34b
+msgid "2.1 General Information & Identification Fields"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: a7d4307df7f248bab5da70185f2c58c8
+msgid "**Product Name**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: c9055618dfb34796bd755957f48cfea4
+msgid ""
+"Primary label describing the expense type *(e.g., `Client Lunch`, `Hotel "
+"Accommodations`, `Mileage Allowance`)*. Required."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: f2d22dc1f8414daab4a3f5c1ead77ce8
+msgid ""
+"Specify the fixed reimbursement amount. Leave as `0.00` if employees are "
+"reimbursed based on the actual expense amount."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 8590d79ece744a2fb11c76c4cf84ac60
+msgid ""
+"Enter a short reference code *(e.g., `FOOD`, `TRAVEL`, or `COMM`)* used "
+"for matching categories during email intake. Optional."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 5bdc05e857064afdbdf88d15f44e29c3
+msgid "**Category**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 427cde969d9d42fc8b0134113f9e6e98
+msgid ""
+"Select the appropriate product category in the catalog hierarchy "
+"*(typically `All`)*. Required."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: c961fea5a0f94dff832077ee25f17120
+msgid "**Company**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 0628d0f0f24b4120be98d735c3392394
+msgid ""
+"Specify the company entity to which the expense category belongs. Leave "
+"blank if it applies across all companies. Optional."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: bfceba119f67491d924169e7f36e88c7
+msgid "**Guideline**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 32b6914ce382487ab16efd23ee045c74
+msgid ""
+"Contextual instructions, policy notes, and company spending limits "
+"displayed to employees when logging expenses under this category *(e.g., "
+"`e.g. Restaurants: only week days, for lunch`)*. Optional."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:40
+#: 2c633351d2e442c6b2820b4dfd6dc301
+msgid "2.2 Financial and Tax Mapping Fields"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:42
+#: a46b28c05c7d480a9425d4fd280aa7f3
+msgid ""
+"**Warning - Cross-System Impact (Accounting & Taxes):** The **Expense "
+"Account** and **Purchase Taxes** configured here directly govern journal "
+"entries generated in CURQ Accounting when expense reports are posted. "
+"Selecting an incorrect GL account or tax grid distorts corporate profit &"
+" loss statements and can lead to incorrect VAT returns. Non-technical "
+"users should consult with their finance team or accountant before "
+"modifying account or tax mappings."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 8bcb43066ef0495fb750109e828745fc
+msgid "**Expense Account**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 841b329316624beca5ba906540c308f5
+msgid ""
+"General ledger operating expense account debited upon posting *(e.g., "
+"`0101010 Verkrijgings- of vervaardigingsprijs kosten van`)*. Required."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 0ec4f7f94a44445790cdc7031cd29046
+msgid ""
+"Default input purchase tax rate applicable to the expense *(e.g., "
+"`Inkopen - BTW laag (9%)`)*. Optional."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: bf75aef25a7848fb95a72842cfddb877
+msgid "**Sales Taxes**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 8edcdad2939649c5bd048cd1fe2cf649
+msgid ""
+"Default output sales tax rate applied to customer invoices when the "
+"expense is reinvoiced at sales price *(e.g., `Verkopen - BTW hoog "
+"(21%)`)*. Optional."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:52
+#: eda46650a93149069cae8c0005a7c8d7
+msgid "2.3 Reinvoicing & Commercial Recovery Fields"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 1540c64f2720439893593bfec21a0f22
+msgid ""
+"Dictates whether and how the expenditure is billed to a client: `No` "
+"(internal cost only), `At cost` (billed at employee expense cost), or "
+"`Sales price` (billed at configured catalog sales price). Default: `No`."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: a15d4b4def0b43a2ae6ac88ce3685d50
+msgid ""
+"Fixed catalog price charged to the client when **Re-Invoice Costs** is "
+"configured to `Sales price`. Optional."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:61
+#: f45607e885974c9a9c5e66b52d14f051
+msgid "3. Global Expenses Module Settings Data Dictionary"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:63
+#: ea562eb4062e4f17810af225fe8f6849
+msgid ""
+"Global parameters configured under **Expenses > Configuration > "
+"Settings** dictate enterprise-wide workflow automation and external "
+"payment integrations."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:65
+#: d0ce2fef1b57449999c86bd1a59f2156
+msgid "3.1 Receipt Processing and Digitization (OCR)"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 6183751b15af4fe99ca685b6e96b9c8f
+msgid "**Expense Digitization (OCR)**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 1b9c7fb1c49f48b8afe17f39a1869fd6
+msgid ""
+"Enables automated receipt scanning using optical character recognition. "
+"Configurable options include: `Do Not Digitize` (disables scanning while "
+"keeping module installed), `Digitize on Demand Only` (scans only when "
+"clicking Digitize Document), or `Digitize Automatically` (automatically "
+"scans uploaded receipts)."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: d4ef9e9944584b6c911b1949da853313
+msgid "**Incoming Emails**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 0d9960e26b674a13805b0441de77126a
+msgid ""
+"Enables an inbound email alias *(e.g., `expenses@yourcompany.com`)* "
+"allowing employees to register receipts by emailing their photos to the "
+"system. Requires authenticated employee work email."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:74
+#: d0bd91ea874744ff80e68449ef6e2d35
+msgid "3.2 Reimbursement and Accounting Settings"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: c87c38e63b514012a42d3eb0780d7e07
+msgid "**Reimburse in Payslip**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 44b5babecd7c446a9fcf329b74a0b323
+msgid ""
+"When enabled, approved employee expenses can be incorporated directly "
+"into employee payroll payslips prior to journal posting. Default: "
+"Disabled."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: 6710ba391dea43d7a29eff2c3eb71318
+msgid "**Payment Methods**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md
+#: b405249a0d0c4878b02dc9b03f20fd81
+msgid ""
+"Configures allowable disbursement payment methods under Accounting "
+"*(Manual Payment Cash, Manual Payment Bank, Batch Deposit Bank, Checks "
+"Bank)*. Leaving blank allows all available options."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:83
+#: 18b3032a05114c428da4932ccaa39b11
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:85
+#: aa795245f89a4592a298e21c15409732
+msgid ""
+"[Create and Manage Expense Categories](../task-guides/01-create-and-"
+"manage-expense-categories.md)"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:86
+#: 88abbe18108a4be1add5a3ad6894171a
+msgid ""
+"[Expense Record and Report Field Definitions](./02-expense-record-and-"
+"report-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:87
+#: b3f9004f87254941a310941d13d3b84f
+msgid ""
+"[Expense Reimbursement and Posting Field Definitions](./03-expense-"
+"reimbursement-and-posting-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:88
+#: a24ed7000de042d4bc6a65ab03fba79f
+msgid ""
+"[Reinvoice Project Expenses to Customers](../task-guides/07-reinvoice-"
+"project-expenses-to-customers.md)"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:89
+#: 899fba1ea7654d7dbdff2421f45fdc64
+msgid ""
+"[Understanding Expense Reinvoicing and Analytic Costing](../core-"
+"concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md)"
+msgstr ""
+

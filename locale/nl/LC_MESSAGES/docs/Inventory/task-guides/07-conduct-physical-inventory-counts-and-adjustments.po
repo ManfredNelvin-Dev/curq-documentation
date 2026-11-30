@@ -1,0 +1,436 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:1
+#: 5aa16ed7a3fc426db644a340e0ec7baf
+msgid "Conduct Physical Inventory Counts and Adjustments"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:3
+#: 24cf0e3537b34f959894510f3d672950
+msgid ""
+"This operational guide provides procedures for inventory controllers, "
+"warehouse auditors, and stockroom managers to navigate the Operations "
+"menu, conduct cycle counts, record physical inventory adjustments, and "
+"reconcile warehouse stock balances with general ledger accounts in CURQ "
+"Inventory."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:5
+#: edaf56b4df294f8e974007e9cf51de18
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:6
+#: 06817340741641a3932b4b1031ff4257
+msgid "Operational access to the CURQ Inventory application."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:7
+#: 83778e5372aa436e8f62e8ea71e29191
+msgid "Authorized inventory controller permissions to apply stock adjustments."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:8
+#: 26d8ffd4d7454ff8b6f7071140b1dd4b
+msgid "Products configured with inventory tracking enabled."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:12
+#: 76cdf8d387d9498880f131416b1de8ab
+msgid "1. Perform Physical Inventory Counts and Adjustments"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:14
+#: a4edf4a9e3514679b274be6479dac0eb
+msgid "1.1 Access the Operations Menu and Physical Inventory Register"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:16
+#: 7e971ba75d22447c86b524bc34b99677
+msgid "In the primary top navigation bar of CURQ Inventory, click **Operations**."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:17
+#: 92eeecbd9e9049a9a7fccae4f5ca93d7
+msgid "CURQ opens the structured operations flyout menu:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:19
+#: 8f75997b56b948138bf3b12b479297bb
+msgid ""
+"![CURQ Operations top navigation menu displaying Transfers, Adjustments, "
+"and Procurement sections with live Overview counters](../media/032.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:19
+#: f183ecb564874cd393804c2f4d2ad0fa
+msgid ""
+"CURQ Operations top navigation menu displaying Transfers, Adjustments, "
+"and Procurement sections with live Overview counters"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:21
+#: 75132f14390b46ea86337b22dac06608
+msgid "Review the functional sections of the Operations menu:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:22
+#: 3e5d68c9ee834ee38ec7b465719645a0
+msgid "**Transfers**: Direct links to transactional transfer queues:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:23
+#: 3f95b6be885c48cf9bca6aed92ad7ee0
+msgid "**Receipts**: Inbound supplier deliveries."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:24
+#: e267fbe25483415198451ff0822617bc
+msgid "**Deliveries**: Outbound customer fulfillment shipments."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:25
+#: 593ce1ea993f4a14946b71207fb2506f
+msgid "**Dropships**: Direct vendor-to-customer dispatches."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:26
+#: 2901bf65388f49a28582712aeaed5b43
+msgid "**Adjustments**: Stock count auditing and loss write-offs:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:27
+#: ca599ba018b64a54a5f61a1141ddea72
+msgid ""
+"**Physical Inventory**: Periodic cycle counts and stock adjustment "
+"reconciliation."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:28
+#: 15ad7eabdd1c444694389913bfb3c14a
+msgid ""
+"**Scrap**: Destruction or write-off of damaged, expired, or obsolete "
+"stock."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:29
+#: f43064e4c55d4fd0841cb36bc51f47e1
+msgid "**Procurement**: Automated and manual replenishment engines:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:30
+#: 0f92698991e24e58abe1c18142a6a0f6
+msgid "**Replenishment**: Reordering rules execution register."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:31
+#: c00e8955f3db41aab5eef13507152134
+msgid ""
+"**Procurement: run scheduler**: Background engine triggering automated "
+"purchase and transfer rules."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:32
+#: fb6f54469a2c41baabfe3bbb35a7b576
+msgid "Under **Adjustments**, click **Physical Inventory**."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:36
+#: beee38bdbb084925bace2cc39dcebc7d
+msgid "1.2 Conduct Physical Counts on the Inventory Adjustments Register"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:38
+#: 77fcaac55c1247cfac8af1fd4f3fe696
+msgid "CURQ displays the inventory adjustments register:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:40
+#: 9242eb6f1f9a4c37964653f037f555d0
+msgid ""
+"![CURQ Inventory Adjustments register displaying Product, Lot Serial "
+"Number, On Hand Quantity, Counted Quantity, Difference, and Apply "
+"controls](../media/033.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:40
+#: a70a57b3d9034be998201d8b540077da
+msgid ""
+"CURQ Inventory Adjustments register displaying Product, Lot Serial "
+"Number, On Hand Quantity, Counted Quantity, Difference, and Apply "
+"controls"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:42
+#: e813bb89ded84d0c8146ebdda2d1eebe
+msgid "**Initial Stock State and Spreadsheet Import**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:43
+#: b496b85ec6ef493f9b26f459bafb336f
+msgid "If no counts are currently active, CURQ displays the empty state message:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:44
+#: 6c648b4b82a341509754f4af1d99956f
+msgid ""
+"*\"Press the 'New' button to define the quantity for a product in your "
+"stock or import quantities from a spreadsheet via the Actions menu.\"*"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:45
+#: 08600e5920884d8e822754fd3bbbb2d7
+msgid "**Review Inventory Adjustment Register Columns**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:46
+#: 738e67064d3d4239bf01cc9d6c08eee7
+msgid "**Product**: Catalog item description being verified on warehouse shelves."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:47
+#: a26ded406f3a4c58937469116e5dfbdc
+msgid ""
+"**Lot/Serial Number**: Specific serial or batch identifier for tracked "
+"items."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:48
+#: b87ebc9fbe794d01a02ca78c61225b89
+msgid ""
+"**On Hand Quantity**: Theoretical stock quantity recorded in CURQ "
+"internal storage *(e.g., `WH/Stock`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:49
+#: 7723244675724fe187d4b27f6093588e
+msgid "**UoM**: Unit of measure applied to the inventory count *(e.g., `Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:50
+#: f619e4640338458ab91240a53f0fa57b
+msgid ""
+"**Counted Quantity**: The actual physical count recorded by the audit "
+"team during stocktaking."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:51
+#: 632f61af635040eaa123512f4a837e39
+#, python-brace-format
+msgid ""
+"**Difference**: Real-time variance calculated as: $$\\text{Difference} = "
+"\\text{Counted Quantity} - \\text{On Hand Quantity}$$"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:53
+#: 7e471fdd6fe24448bb61f8a3992c0b22
+msgid "**Scheduled Date**: Target compliance deadline for the count audit."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:54
+#: e65849ee84194ef9906220a124c62b54
+msgid "**User**: Warehouse auditor or inventory specialist assigned to the count."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:56
+#: 640ba78c25de4964a90b1076344ea07f
+msgid ""
+"For more details about the fields and controls on the physical inventory "
+"adjustments register, see [**Physical Inventory Adjustments Register Data"
+" Dictionary**](../settings-and-fields/03-physical-inventory-and-scrap-"
+"field-definitions.md#1-physical-inventory-adjustments-register-data-"
+"dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:60
+#: 8692f78b917f42fabe6a98e83ba7b91e
+msgid "1.3 Record Cycle Counts and Apply Stock Adjustments"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:62
+#: 6c657459403c443192e4c98516b14d29
+msgid "**Record a Single Product Count**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:63
+#: e150b4eb07d44a21b213698458679851
+msgid "Click **+ New** in the upper-left action bar."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:64
+#: a85311c60d594af9a9796822dcfe97d8
+msgid "Select the **Product** and specify the location or storage bin."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:65
+#: a5ac2f90ed104b67a4e2cbbe06750e26
+msgid "Enter the physical count in the **Counted Quantity** field."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:66
+#: b4531c73f85c4d638535521efecd961f
+msgid "**Execute Single-Line Reconciliation**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:67
+#: ae38c8bf076448a1953b78fe4dc9cf7b
+msgid "Review the computed **Difference** column."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:68
+#: c6f84ce9b1f14b1f9f689c48b911e7a7
+msgid ""
+"Click the row-level **Apply** button to commit the adjustment for that "
+"single item."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:69
+#: e315eaa830984cd9b48815794160feba
+msgid ""
+"If the physical count matches theoretical on-hand, click **Set** to "
+"confirm zero variance."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:70
+#: 270f581c5bff4ca29035b16c169c9108
+msgid ""
+"If an incorrect count was entered, click **Clear** to reset the counted "
+"input."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:71
+#: fefd7cbb43f740789ea523617e06c18a
+msgid "**Execute Bulk Reconciliation**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:72
+#: a813500e1fc24f29b7f40697feb4b0ae
+msgid ""
+"When conducting complete periodic physical inventory audits, enter "
+"counted quantities across all rows."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:73
+#: bf45eed24e4e414a8837e139ae62abc4
+msgid ""
+"In the top action bar, click **Apply All** to commit all audited counts "
+"simultaneously."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:77
+#: 829db6cbb291407586336d1349786787
+msgid "2. Audit Double-Entry Ledger Impacts of Stock Adjustments"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:79
+#: 6e1ee35e19f84cc098df1637ae436f19
+msgid ""
+"When an adjustment is applied, CURQ executes balanced double-entry "
+"inventory transactions:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:81
+#: d0b3823a8b464829b4d5535d5caab366
+msgid "**Inventory Surplus (Counted > On Hand)**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:82
+#: 4bb8e6a32f454637ada564f9d857e6d1
+msgid ""
+"Moves stock from `Virtual Locations/Inventory adjustment` into internal "
+"warehouse storage `WH/Stock`."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:83
+#: 5b2873b6db684dea8811b635c39d6a9d
+msgid ""
+"Posts an automated inventory valuation entry debiting the Inventory Asset"
+" account and crediting the Inventory Gain account."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:84
+#: 23ad60813c6d472a8c48bb924f76a39a
+msgid "**Inventory Shrinkage (Counted < On Hand)**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:85
+#: 50621cf342f247af80e206057bbf7a96
+msgid ""
+"Moves stock out of internal storage `WH/Stock` into `Virtual "
+"Locations/Inventory adjustment`."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:86
+#: 133e18ce3baa42388641a08b5a30edb5
+msgid ""
+"Posts an automated inventory valuation entry debiting the Inventory Loss "
+"/ Shrinkage expense account and crediting the Inventory Asset account."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:87
+#: afc49957877c409d9d75e139fe16c560
+msgid ""
+"Click the **History** button on any adjustment row to view historical "
+"move records and past cycle counts."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:91
+#: 2ec5b5da02084ad9b8b72e7e960a0673
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:93
+#: 92be4267c8d54065bb7a2d561a2f60e3
+msgid ""
+"[Physical Inventory and Scrap Field Definitions](../settings-and-"
+"fields/03-physical-inventory-and-scrap-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:94
+#: cd6ef7ff8c74451ba2020c5ef58362bf
+msgid ""
+"[Process Scrap Orders and Inventory Write-Offs](./08-process-scrap-"
+"orders-and-inventory-write-offs.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:95
+#: c36a027b795a4d389a5f31b2f792c33a
+msgid ""
+"[Manage Replenishment and Automated Reordering Rules](./09-manage-"
+"replenishment-and-automated-reordering-rules.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:96
+#: a1a51141798e4cde961800cb1ee99b0a
+msgid ""
+"[Navigate Inventory Overview and Operation Types](./01-navigate-"
+"inventory-overview-and-operation-types.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:97
+#: 695f928c683346408606d74868e7f6dc
+msgid ""
+"[Manage Product Catalog and Inventory Levels](./05-manage-product-"
+"catalog-and-inventory-levels.md)"
+msgstr ""
+

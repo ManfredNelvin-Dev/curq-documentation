@@ -1,0 +1,365 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:1
+#: 697667903fcb4ac19ff681467a89815e
+msgid "Understanding Timesheet Architecture and Project Integration"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:3
+#: fd4711df894c4bfdb53c2e79298a98a2
+msgid ""
+"This document examines the underlying architecture, operational "
+"structure, analytic accounting connections, and project management "
+"integrations that power CURQ Timesheets. Understanding these "
+"architectural mechanisms enables operational managers and financial "
+"controllers to track resource effort, monitor deliverable budgets, and "
+"automate professional service invoicing."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:7
+#: baf19400b9c34ca3813dbf365d613b60
+msgid "1. Core Data Architecture and Operational Dual-Layer Structure"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:9
+#: 216d291801174cd7aeb6fb94dcc081b0
+msgid ""
+"CURQ Timesheets operates on a unified, dual-layer architectural model "
+"that balances detailed operational tracking with structured periodic "
+"approvals:"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:11
+#: bfd66f4c28ab44719fb458ad30fafa96
+msgid "**Granular Activity Layer**:"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:12
+#: 17ad2fd6290543698a143d57d262518d
+msgid ""
+"Every recorded duration, whether generated via the live timer, mobile "
+"interface, or manual entry, forms an individual analytic line."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:13
+#: 82235d26b1b648cbb5d893036e545fb6
+msgid ""
+"Each entry stores atomic activity metadata: date, employee, duration, "
+"project, task, and description."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:14
+#: 916649f193664a4ba119255bb7928161
+msgid ""
+"Direct binding to the analytic accounting ledger guarantees real-time "
+"cost tracking against project budgets."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:16
+#: 1beb59fc5e5b49ed93f73a1e46ad9cfd
+msgid "**Periodic Aggregate Layer**:"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:17
+#: a2ff6314711e4b0bbc9fa7179c09b53a
+msgid ""
+"Groups atomic timesheet entries into structured organizational cycles "
+"*(weekly, bi-weekly, or monthly)*."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:18
+#: 6083c81dbff04befa081a57792e3b8db
+msgid ""
+"Serves as the governance and legal approval document for payroll "
+"validation and client billing release."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:19
+#: 410abd35947b4d53a25dd3d0b9e4d17b
+msgid ""
+"Enforces period boundaries, approval workflows, and immutability once "
+"validated by reviewers."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:38
+#: fa49062878be43128f70b23915712ef9
+msgid "2. Architectural Comparison: Atomic Lines vs. Periodic Sheets"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:40
+#: cd137e61b03648b794244b76dee6cd3e
+msgid ""
+"The table below contrasts the functions, behaviors, and access models of "
+"the two timesheet tiers:"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: ce06751d02b440b780e5608ccdbc5550
+msgid "Architectural Dimension"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: 1e0fedf237304e14ba2eb0f742c4fe3e
+msgid "Atomic Timesheet Entries"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: 13e97288ea8443968e2d08eb858c9109
+msgid "Periodic Timesheet Sheets"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: 11e398ab4632427594fda6517316b739
+msgid "**Primary Objective**"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: b39e2222949f4576a9f9051702df2182
+msgid "Operational tracking of effort on tasks and deliverables."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: 640bc1ba3bc44103967ec4c446ef6f7f
+msgid "Administrative validation, compliance, and billing release."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: 5022dcf9603d4a5db09a39bd38f5937b
+msgid "**Workspace Location**"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: 27fdb0c0200f4a678386ed34ace66ab9
+msgid "**My Timesheets** & **All Timesheets**"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: 0623004ae77143bb9a0568f0a11148c7
+msgid "**My Timesheet Sheets** & **Timesheet Sheets to Review**"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: 0344242e608e4217972b8707e0622129
+msgid "**Data Granularity**"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: e0033d0abc814baa8c970f99e836f101
+msgid "Individual line records with custom work descriptions."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: b03ee00fbfa34b9b97e8b16b23d4fdc6
+msgid "Aggregated matrix grid grouped by employee, project, and date."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: 2f237160447149b68ad83b776060c75b
+msgid "**Locking Mechanism**"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: 24f551c77b3e4d69a9867a1734a1ef08
+msgid "Dynamic; editable until locked by an approved parent sheet."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: be983814a6a343da92d01d74a0463260
+msgid "State machine: `New` → `Open` → `Waiting Review` → `Approved`."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: dfc6a8b15a694c96a399c0a7e8aa535f
+msgid "**Financial Impact**"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: 04b82231f5fc4c94a481dfbb7a26c571
+msgid "Updates project consumed hours and analytic cost in real time."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: 1d1917c79e5f4d029e6a4776a0b3a9f9
+msgid "Finalizes billable quantities for customer invoicing."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: f7ca6b69ef164fbfb06b3923e9e41b0b
+msgid "**Approval Route**"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: d10d2c4da92f4d75bacefb26273f1cb3
+msgid "Filtered by project task managers or department leads."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:21
+#: 91c8b3d120724f1ea846cdf60fc51c55
+msgid "Designated timesheet reviewer or HR compliance manager."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:53
+#: 3f9d89af619c4162a7e8105f1a2d8c4e
+msgid "3. Project and Task Deliverable Integration"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:55
+#: ebf171be116144d79b28a624830ff1aa
+msgid ""
+"Timesheets natively tie into the CURQ **Project** application to ensure "
+"accurate effort accounting:"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:57
+#: 79958c2fe0cb496b9f011d19867583a7
+msgid "3.1 Hierarchical Task Allocation"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:59
+#: 074263f235db4af5acb192f0f35396bb
+msgid ""
+"When employees log time, the interface enforces project-task "
+"relationships:"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:60
+#: 1060ca74d10d442d8168c6462ff5cee0
+msgid ""
+"Selecting a **Project** immediately narrows the **Task** dropdown to "
+"active deliverables belonging solely to that project."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:61
+#: b4881e6ff5d24f93aa8bbd2a811959bd
+msgid ""
+"Tasks inherit analytic accounts, project managers, and billing parameters"
+" directly from parent projects."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:63
+#: 4009f2bd5a20404bb76d5efc820eac40
+msgid "3.2 Budget and Planned Hours Tracking"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:65
+#: e5d9ded4e633421392c849fad89b9b67
+msgid "Each project task maintains planned hour targets:"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:66
+#: 1c91e355f9744ff4bbaef1e2109e5636
+msgid ""
+"**Initially Planned Hours**: Budget allocated during sprint or "
+"deliverable scoping."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:67
+#: c1f40dc31bfa435c817cc93f48312b85
+msgid ""
+"**Recorded Hours**: Sum of all validated timesheet lines linked to the "
+"task."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:68
+#: ce7f00f28e39419ab01befdb94e39447
+msgid ""
+"**Remaining Hours**: Dynamically computed as `Planned Hours - Recorded "
+"Hours`."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:69
+#: 1aed92a58c7e44c48d7a773cf2745f38
+msgid ""
+"**Progress Percentage**: Visualized on Kanban cards and Gantt views to "
+"warn project leads of budget overruns early."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:73
+#: 6480952eb8c1480bb33e8e213bcf485b
+msgid "4. Analytic Accounting and Cost Rate Dynamics"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:75
+#: 50269b69410e41fab77b17f42e58ff35
+msgid ""
+"Timesheets connect operational effort directly with company financial "
+"ledgers:"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:77
+#: 828de0f76ee14de68e00097dfe358a57
+msgid ""
+"**Employee Cost Rate**: Configured on the employee HR profile. Every hour"
+" logged multiplies the employee's hourly cost against the project's "
+"analytic account, accumulating internal project expenses."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:78
+#: bc6b44739a9a4297b2d1045687dba4fe
+msgid ""
+"**Customer Sales Price**: Defined on linked service products in sales "
+"orders. When billing on time and materials, approved timesheet hours "
+"automatically establish billable delivery lines."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:79
+#: b58bc4f0313c466aa67f07e8b8e7fcdb
+msgid ""
+"**Real-Time Profitability**: By comparing revenue generated against "
+"internal labor costs, CURQ provides live gross margin analysis across "
+"projects, departments, and individual accounts."
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:83
+#: f561f06360d74da69c07cb01dded2e42
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:85
+#: de882db9e0d0481bb174944325bddda1
+msgid ""
+"[Understanding Timesheet Sheet Approval and Billing Workflows](./02"
+"-understanding-timesheet-sheet-approval-and-billing-workflows.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:86
+#: f2da19575431407d9307dbe9cc8faa52
+msgid ""
+"[Log Your First Timesheet and Submit for Approval](../getting-started/01"
+"-log-your-first-timesheet-and-submit-for-approval.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:87
+#: 066d9b5a3994425090001a6f28eb61fe
+msgid ""
+"[Configure Timesheet Policies and Encoding Rules](../task-guides/06"
+"-configure-timesheet-policies-and-encoding-rules.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:88
+#: 71f365c038f04c2a992c5900b6712371
+msgid ""
+"[Timesheet Line and Sheet Field Definitions](../settings-and-fields/01"
+"-timesheet-line-and-sheet-field-definitions.md)"
+msgstr ""
+

@@ -1,0 +1,458 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:1
+#: a28282cff4fb495189ccde131ce6ce62
+msgid "Website Configuration and Domain Settings"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:3
+#: 197a3e1d7b5c4071a7b77a89056b3b88
+msgid ""
+"This document details the configuration parameters, domain routing rules,"
+" multi-website options, and SEO/analytics technical specifications for "
+"CURQ 18 Website."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:7
+#: 469841b4550046f2a5a79fccf5508f33
+msgid "1. Website Info Specifications"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:9
+#: 927248ee4a244da39c9b111fbc2c6b63
+msgid ""
+"**Caution (Domain Routing & SSL Safeguard):** Modifying the **Domain** "
+"field without prior DNS record updates and active SSL/TLS certificates "
+"will drop the public website and eCommerce store offline immediately. "
+"Furthermore, changing the **Company** entity alters sales order invoicing"
+" journals and inventory stock locations for all future online checkouts. "
+"Non-technical users should never change production domain settings "
+"without network administrator verification."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:11
+#: 65b55f42db8e490f9d80f4182d0cabb4
+msgid ""
+"The **Website Info** configuration block establishes the foundational "
+"identity, routing address, language availability, and brand icon for each"
+" website instance in CURQ 18:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: 823aff5c29824062b5bbae655e6c7fe2 9eabafe52f134b5aa9ee645250ae8316
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: 6380374940554e7987ed13c0f6f26d1b df8bdd7b1c4c4a01aca181bb0a08b517
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: 3ceffefdb1e846dba4c9630c59478a15
+msgid "**Domain**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: ed9c353318124b36bc501eadd72e83f9
+msgid ""
+"Defines the public web address where this website resolves *(e.g., "
+"`https://curq.nl`)*. If left empty, the site serves as the fallback "
+"instance for unmatched domain requests."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: 18cb2716ce34412087f57abc5a56360f
+msgid "**Languages**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: c71d573519774594959d3eb785ad8212
+msgid ""
+"Lists all active languages accessible to visitors via the frontend "
+"language switcher *(e.g., `English (US)`)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: 279d1aeb19fa40d3a5ab7a804eeae930
+msgid "**Default**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: 1eb3b2fe73de456fa51ddefe398d2d32
+msgid ""
+"Specifies the default primary language loaded when visitors access the "
+"root domain without a language prefix. Visible when two or more languages"
+" are active."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: 2e71d5fe58944c2199fd667ab973f5a5
+msgid "**Website Name**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: 4ca94df3ea354441868be777607312ad
+msgid ""
+"Internal administrative label used across the backend to identify the "
+"website instance *(e.g., `My Website`)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: 0ee17b8256eb4c01801eec3bf038df0e
+msgid "**Company**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: 05a982a4963d40f0b384e7facede1fa6
+msgid ""
+"Designates the legal operating partner entity responsible for sales "
+"orders, inventory valuation, and accounting entries originating from this"
+" website."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: a218d4a0466f47d9a9476cacd11a7058
+msgid "**Favicon**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: 7f6a2e9eabd04e4eb14c266a7760ecab
+msgid ""
+"The browser tab icon displayed alongside the webpage title. CURQ "
+"automatically resizes and converts uploaded graphics (PNG, JPG, or ICO) "
+"into 256x256 ICO format."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:22
+#: ec98570ec7374891ab98d97dea38287f
+msgid "1.1 Multi-Website Scope and Routing Behavior"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:24
+#: fa59b41b195e4d2da0bc44e432075d08
+msgid ""
+"**Domain Routing**: In multi-website deployments, CURQ matches incoming "
+"HTTP requests against the **Domain** field. If a request does not match "
+"any configured domain, CURQ routes the visitor to the fallback website "
+"record (where Domain is blank or matches base database URL)."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:25
+#: 2e7530b0670546deac4dc9e4807ad736
+msgid ""
+"**Language Prefixes**: Non-default languages are injected into URL routes"
+" using ISO-639-1 language codes (e.g., `/nl/shop` vs. `/shop`)."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:26
+#: 3fd5526bb5ca4f4eaa805e9958d95c8d
+#, python-brace-format
+msgid ""
+"**Favicon Cache**: Favicon assets are cached by browsers and CDNs at the "
+"root path `/web/image/website/{website_id}/favicon`."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:28
+#: cde2a7a3347f47518e26bd4ea8019262
+msgid ""
+"For procedural instructions on managing domains, pages, and redirects, "
+"see [**Manage Webpages and Redirections**](../task-guides/03-manage-"
+"webpages-and-redirections.md)."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:32
+#: cd6a76398aaf417b95726c1f7ecf3920
+msgid "2. SEO and Web Analytics Specifications"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:34
+#: e7b893524c5843d487220e0168ddb557
+msgid ""
+"The **SEO** configuration block controls search crawler directives, "
+"tracking tag injections, ownership verification, and social graph "
+"previews:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: 88343a35f21744bc9cc76c0432b9f9c5
+msgid "**Google Analytics**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: 2e77df5b50934198adf2fb48e4250a99
+msgid ""
+"Injects Google Analytics 4 (GA4) `gtag.js` tracking scripts using your "
+"Measurement ID *(e.g., `G-XXXXXXXXXX`)* into the `<head>` of all rendered"
+" public pages."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: 8d70378133294f1e8fda9e66b1d19f00
+msgid "**Robots.txt**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: b3a9cb76264041f9ac02e3e8e56daa0e
+msgid ""
+"Opens the directive code editor to manage search crawler instructions "
+"governing which directories and endpoints search engines can index."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: 4aff3f74702e49a4bb4b4427fe6a7260
+msgid "**Default Social Share Image**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: d82783a249ed47e28cc01f7485b7b8c6
+msgid ""
+"Replaces the company logo with a standardized 1200x630 px Open Graph "
+"fallback graphic when URLs are shared across social networks."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: 142570cd68ef44c8b96bb7931c7642cf
+msgid "**Google Search Console**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: 1763702e3cbd4d28aafd410782c31b23
+msgid ""
+"Verifies domain ownership with Google Webmaster Tools by returning the "
+"required HTML verification token *(e.g., `google<alphanumeric>.html`)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: b4b2722ee46641bf99e7ef339146ae79
+msgid "**Plausible Analytics**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md
+#: 1ea96c5dc6f5420988e431f76718308f
+msgid ""
+"Integrates lightweight, privacy-friendly web analytics using your shared "
+"link authorization token and domain string without triggering cookie "
+"banner requirements."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:44
+#: 35485c311f4b433c9d75b52e67ab50ad
+msgid "2.1 Technical Details & Formats"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:46
+#: 5d8b7c23b2d541869a2a2a541938d871
+msgid "2.1.1 Google Analytics 4 (GA4)"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:47
+#: 41bea120f0f94c3db4df07972c8ddc6d
+msgid ""
+"**Tag Injection**: Injects "
+"`https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX` into the QWeb "
+"primary asset template."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:48
+#: e5b402ec59c7445e80a968de65c81547
+msgid ""
+"**Privacy Interaction**: In environments with the **Cookies Bar** "
+"enabled, Google Analytics scripts are held until the visitor grants "
+"consent to optional cookies."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:50
+#: 26e5f6e731594cec922e161e3987587c
+msgid "2.1.2 Robots.txt Specifications"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:51
+#: 81615967f6444a4d9ca9b346d2c134d7
+msgid ""
+"**Public Endpoint**: Directives compile directly to the standard public "
+"route `/robots.txt`."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:52
+#: 47c24895cff7429da22df0f38fb5873f
+msgid "**Standard Directives**:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:53
+#: 77a61ffbbbd04a98951ba0fdff0d8229
+msgid "`User-agent: *`: Applies following rules to all search engine crawlers."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:54
+#: 71ab99639f204671bce58e1fe5822ec9
+msgid ""
+"`Disallow: /web/login`: Restricts crawlers from indexing authentication "
+"and backend login forms."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:55
+#: 5d0e3ac48bec4785a3059ffc373852ac
+msgid "`Disallow: /shop/cart`: Prevents indexing transient shopping carts."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:56
+#: f075a9a4ddf941a69aef387dbb54cbbf
+msgid ""
+"`Disallow: /my/`: Blocks search spiders from indexing authenticated "
+"customer portal directories."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:57
+#: 27323f1efb1f4a84a9ae996b18de2c91
+msgid ""
+"`Allow: *`: Explicitly permits crawling all public layout and catalog "
+"pages."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:59
+#: c916b2932a9f4126bc128596341c8a18
+msgid "2.1.3 Default Social Share Image (Open Graph)"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:60
+#: bd49fb8545ec4e63a4957a0e8106741d
+msgid ""
+"**Image Dimensions**: Recommended aspect ratio is 1.91:1 (1200 x 630 "
+"pixels, minimum 600 x 315 pixels)."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:61
+#: d41c6dece58d489a8b3250d0fcd35a91
+msgid ""
+"**Metadata Tags**: Injected as `<meta property=\"og:image\" "
+"content=\"...\">` and `<meta name=\"twitter:image\" content=\"...\">`."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:62
+#: 21352b1379a54601af52967cb6f84742
+msgid "**Fallback Hierarchy**:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:63
+#: cfd28bbd0ae84d49acd1a951c6d94cfa
+msgid "Individual page custom Open Graph image (configured in Page SEO modal)."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:64
+#: cdcf367ae4aa4b6b8b57db92173115e0
+msgid "Default Social Share Image (configured in Settings)."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:65
+#: 04d3345aea2c48768350ddac96fb6045
+msgid "Operating Company Logo (system fallback)."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:67
+#: 9c0d4d5479344291abf0a9b54d472b27
+msgid "2.1.4 Google Search Console"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:68
+#: 2d60f86227a94dad8cde266da77e1a23
+msgid ""
+"**Verification Format**: Accepts the full file token string (e.g., "
+"`google1234567890123456.html`) or the raw verification key."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:69
+#: 6411017c3e0a4d82a9378f05897802e8
+msgid ""
+"**Response Handling**: CURQ automatically intercepts requests to the "
+"verification endpoint and returns the matching verification string to "
+"confirm ownership."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:71
+#: a50a670a31c34af0aad77fd32e29f550
+msgid "2.1.5 Plausible Analytics"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:72
+#: 64fd33764aa047b5a5cd6e093ae9cd93
+msgid ""
+"**Shared Link Auth**: The read-only authorization token generated from "
+"the Plausible dashboard settings."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:73
+#: d50912c058b54e65a275b67adc837985
+msgid ""
+"**Site Identifier**: The registered domain name matching the Plausible "
+"site record *(e.g., `curq.nl`)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:74
+#: 4f4e0c0a4a194f7e968808f14fcd94ae
+msgid ""
+"**Cookie-Free Advantage**: Operates without client-side cookies or "
+"personal data storage, exempt from GDPR consent banner requirements."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:76
+#: 89c17cfbd9d24707b11bf36c4318527a
+msgid ""
+"For step-by-step instructions on configuring page-level SEO and metadata,"
+" see [**Optimize SEO and Search Metadata**](../task-guides/04-optimize-"
+"seo-and-search-metadata.md)."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:80
+#: 8cc0398f941f4c12bd63e280a8aa59d8
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:82
+#: f54d0d6670eb436d9a06565cf85aa8a2
+msgid ""
+"[Optimize SEO and Search Metadata](../task-guides/04-optimize-seo-and-"
+"search-metadata.md)"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:83
+#: c8da841a6c7d48ffa4392f9e9a401af9
+msgid ""
+"[Manage Webpages and Redirections](../task-guides/03-manage-webpages-and-"
+"redirections.md)"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:84
+#: e9d0bd7f9b294e9da07895573986623b
+msgid ""
+"[Website Page, Product, and Reporting Field Definitions](./05-website-"
+"page-product-and-reporting-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:85
+#: 52334620713946ccaa2750b230138b2a
+msgid ""
+"[Understanding Website Architecture and Content Delivery](../core-"
+"concepts/01-understanding-website-architecture-and-content-delivery.md)"
+msgstr ""
+

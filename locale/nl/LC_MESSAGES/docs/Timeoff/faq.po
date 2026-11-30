@@ -1,0 +1,145 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timeoff/faq.md:1 e300ca29223c47bebfa8b533981c1364
+msgid "Time Off FAQ"
+msgstr ""
+
+#: ../../docs/Timeoff/faq.md:3 cc9debc4978947ac91268a319e29f810
+msgid ""
+"Frequently asked questions about leave entitlements, approval workflows, "
+"request statuses, and calendar configurations in CURQ 18."
+msgstr ""
+
+#: ../../docs/Timeoff/faq.md:7 95d157caa57b47b7bec130827f048caa
+msgid "1. Who can access the Management section in the Time Off application?"
+msgstr ""
+
+#: ../../docs/Timeoff/faq.md:8 2254c1c372ca4867baf6851878dfe72d
+msgid ""
+"Only users with **Time Off Officer** or **Administrator** permissions can"
+" access the **Management** section. Frontline team managers can access "
+"requests submitted by employees they directly supervise, while full "
+"administrators can review and approve leave and allocation records across"
+" all enterprise departments."
+msgstr ""
+
+#: ../../docs/Timeoff/faq.md:10 a929239665104e2a8f230886cf923c9b
+msgid "2. What is the difference between To Approve and Second Approval?"
+msgstr ""
+
+#: ../../docs/Timeoff/faq.md:11 927066f658554431a92e2b07d50c1977
+msgid ""
+"**To Approve** indicates that a submitted leave request is awaiting its "
+"initial review by the employee's direct manager (or HR officer). **Second"
+" Approval** indicates that the request has received its first approval "
+"under a dual-validation leave type and is waiting for final validation by"
+" a Time Off Officer before balances are officially deducted."
+msgstr ""
+
+#: ../../docs/Timeoff/faq.md:13 954e21ccd25e463a8e91c9cf607556c5
+msgid "3. How do I approve or refuse a time-off request?"
+msgstr ""
+
+#: ../../docs/Timeoff/faq.md:14 9f1f77e7f54547028b9867cc54c2aee7
+msgid ""
+"Navigate to **Time Off → Management → Time Off**. Locate the required "
+"request row in the list view and click **Approve** to authorize single-"
+"approval requests, **Validate** to complete a second approval, or "
+"**Refuse** to reject the request. Alternatively, open the request form "
+"view and execute the action from the top control bar."
+msgstr ""
+
+#: ../../docs/Timeoff/faq.md:16 0d17d47825784bafbde2239e2c306d3d
+msgid "4. How do I view approved or refused allocation requests?"
+msgstr ""
+
+#: ../../docs/Timeoff/faq.md:17 af6df1c4605d46b4b8209a88e593b037
+msgid ""
+"Navigate to **Time Off → Management → Allocations**. By default, the view"
+" applies the **First Approval** and **My Team** filters, which hide "
+"completed records. Click the clear (`x`) icon next to **First Approval** "
+"in the search bar, or select **Approved** or **Refused** from the left-"
+"hand status grouping panel."
+msgstr ""
+
+#: ../../docs/Timeoff/faq.md:19 1b648c0e701d495bb74a58f302e97b13
+msgid "5. Why is a submitted leave request not visible in the Management list?"
+msgstr ""
+
+#: ../../docs/Timeoff/faq.md:20 bd3162688d644f8d82f80ae4761e8488
+msgid ""
+"A request may be hidden by active search filters, such as the default "
+"**Waiting For Me** or **My Team** filters. Alternatively, the request may"
+" belong to a department or company branch outside your security access "
+"scope. Review the search bar, clear restrictive filter tags, and verify "
+"that your user account has the appropriate Time Off Officer permissions."
+msgstr ""
+
+#: ../../docs/Timeoff/faq.md:22 50eef684e62b46e2b4b4a9a21d53219b
+msgid "6. How does CURQ handle public holidays during an employee's vacation?"
+msgstr ""
+
+#: ../../docs/Timeoff/faq.md:23 dbf26f0b7d9541c6be4a9474406b3fd8
+msgid ""
+"If **Public Holiday Included?** is unchecked on the time-off type (the "
+"standard default), CURQ automatically excludes configured public holidays"
+" from the calculated leave duration. For example, if an employee requests"
+" leave from Monday to Friday and Wednesday is a designated public "
+"holiday, CURQ deducts exactly 4 working days from their balance."
+msgstr ""
+
+#: ../../docs/Timeoff/faq.md:27 11f7f48ec49249d2af02599eaf73521f
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timeoff/faq.md:29 eadecd6cb5ca4350be1035abe3d22ebf
+msgid ""
+"[Submit Your First Time Off Request](./getting-started/01-submit-your-"
+"first-time-off-request.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/faq.md:30 d4bb9b53a6ef4f8ea4dc1f5b7e0978aa
+msgid ""
+"[Set Up Your First Leave Allocation](./getting-started/02-set-up-your-"
+"first-leave-allocation.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/faq.md:31 c0f7d0cd469d40cfb13d01a4080cac8d
+msgid ""
+"[Understanding Time Off Types and Accrual Architecture](./core-"
+"concepts/01-understanding-time-off-types-and-accrual-architecture.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/faq.md:32 2619b61950264fceb097c0c2fd663e18
+msgid ""
+"[Understanding Multi-Tier Approvals and Allocation Mechanisms](./core-"
+"concepts/02-understanding-multi-tier-approvals-and-allocation-"
+"mechanisms.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/faq.md:33 84b683165fce49a5a43a13fb6343041d
+msgid ""
+"[Time Off Types and Request Field Definitions](./settings-and-fields/01"
+"-time-off-types-and-request-field-definitions.md)"
+msgstr ""
+

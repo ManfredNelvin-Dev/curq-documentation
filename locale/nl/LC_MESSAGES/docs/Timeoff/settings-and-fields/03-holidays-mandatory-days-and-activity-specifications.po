@@ -1,0 +1,317 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md:1
+#: 9345567d5d754e17920f7f8f893c0f5b
+msgid "Holidays, Mandatory Days, and Activity Specifications"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md:3
+#: 0a372cffd6e846adbfa0b1830fec534f
+msgid ""
+"This document catalogs configuration fields, calendar constraints, and "
+"activity scheduling parameters governing Public Holidays, Mandatory "
+"Blackout Days, and Activity Types in CURQ."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md:7
+#: 286ea7ec75f34da6aa99a5d100bb83ce
+msgid "1. Public Holiday Attributes"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md:9
+#: b5b9166929f147c4bbb795ced903b5f9
+msgid ""
+"The following fields configure official non-working holidays in **Time "
+"Off > Configuration > Public Holidays**:"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 483f5a6f39e945f8bf72bc00c1881c1d 99cf530f34d145a897367ffdf834cab6
+#: de474a6336034773abaee1817051b37f
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 56d510a5da0d468586b048c49fa5d7e2 751a56551ac94846ac1c988de64d37b7
+#: be7fccf0d20d465db91471a5b3eff622
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 3bea93ceb6f040d4825ec42d11b9127f 5d835195fdd74d3da2e56e97ef547e36
+#: edcb513726984590a2a7c402c1f7832f
+msgid "**Name**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 781853c98b34499ba7423df7df1e08a5
+msgid ""
+"Descriptive name of the holiday *(e.g., `New Year's Day`, `Independence "
+"Day`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 6cb05228d1114fe4b7b40eb24536c911 d5fa1bdd13534d94a61f2d90863268e4
+msgid "**Start Date**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: aef5d372f41b4b1eb6c2a9191b54d7e2
+msgid "Timestamp marking the start of the holiday period."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 288f9d1096014876bdbb411fa6aaa22a 8ab3e3fd89744752a52d9c732727f7b5
+msgid "**End Date**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: ed0bcdffc4f04156b96a27b04bf2c140
+msgid "Timestamp marking the conclusion of the holiday period."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: e0bdec1d8dbf4ac6b15af325e8dd4c11
+msgid "**Working Hours**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: c65e30d7409f44799add770e467a8372
+msgid ""
+"Specific working calendar schedule to which the holiday applies. Excludes"
+" working hours on that schedule."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md:20
+#: 086e4110b29d42ae87469429e3bbb63e
+msgid "2. Mandatory Day Attributes"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md:22
+#: 4529bf3d289446e4ae7a5ad45b0cada4
+msgid ""
+"The following fields configure attendance blackout dates in **Time Off > "
+"Configuration > Mandatory Days**:"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 6e6d3ce457e44439be9ced1fe7a9bbb9
+msgid ""
+"Event or operational title *(e.g., `Annual Inventory Count`, `General "
+"Meeting`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 7d918f0c35344e298dea70afff24fee6
+msgid "Date on which the mandatory attendance window begins."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: bad3f00d8e064836bd4c47b55c260c8c
+msgid "Date on which the mandatory attendance window ends."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 0be02c7b67f548fba60cd3416d1fc68a
+msgid "**Color**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: a5ab6d6f6bc246199112c91ae70e3e27
+msgid ""
+"Numerical color palette index used to render the blackout banner across "
+"employee calendars."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md:33
+#: cd112952d07e4093bc92b0b69871e513
+msgid "3. Activity Type Configuration Attributes"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md:35
+#: 76b1d26434f74f5a9d62af9ba8241ba8
+msgid ""
+"The following fields configure automated follow-up tasks and approval "
+"reminders in **Time Off > Configuration > Activity Types**:"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 0c5bd0745a3d4f0eaf9398e93534eb41
+msgid "Activity title *(e.g., `Time Off Approval`, `Document Verification`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 0a9587d2e854412db4ee7147622a62e9
+msgid "**Action**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 1dfd8893356c40cb83bbefa75267ca38
+msgid ""
+"Behavioral category: **None**, **Upload Document**, **Phonecall**, "
+"**Meeting**, or **Reminder**."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 1749452aac914da7b6c37b8b7fca7839
+msgid "**Default User**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 4c5e6e1f2e164cf8a039e35a4a7bc481
+msgid "Responsible user assigned by default when the activity is triggered."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 977b6aac18e24a218607243ff3b27b3c
+msgid "**Model**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 69a5826a846d4d3691bea5d5834bf2ea
+msgid ""
+"Target application document *(e.g., Time Off Request or Time Off "
+"Allocation)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 61193bd725534ad59640e67c76dd586c
+msgid "**Default Summary**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 8a0435b798dc4e7db6bda83db07073a4
+msgid ""
+"Pre-populated activity subject line *(e.g., `Review pending leave "
+"request`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 5a00784323374653a1f724752fa519b6
+msgid "**Icon**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 96c603f27a4b4b8e9a0cf4c554eac30b
+msgid "Vector icon displayed on activity notification badges."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: ec816692cf6a466eb5cb05cf0e23d3fb
+msgid "**Decoration Type**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 7f63e3a8ab9f4beb89df164c6fa1c524
+msgid "Visual badge style: **Alert**, **Error**, **Success**, or **Information**."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 1e95f94936284e1f92653a594299494e
+msgid "**Keep Done**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 2bb681def4e94f398f862f6fe86dd8d3
+msgid ""
+"When enabled, completed activities remain archived in chatter history "
+"instead of being deleted."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 28abf7cf6e814f71b248d33784df0236
+msgid "**Default Note**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 9a324f53ce1c4a4e8c38e68e70c9d62f
+msgid "Predefined instruction template inserted into the activity body."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: 1cc4f44a6d36435db8b6b8aecc6f42e1
+msgid "**Chaining Type**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: a6dbddec40854deba3493e0c79981c45
+msgid ""
+"Post-completion automation: **Suggest Next Activity** *(recommends next "
+"step)* or **Trigger Next Activity** *(automatically schedules next "
+"step)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: ecfaa2ec69214034800c651985c39417
+msgid "**Suggest**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: d08523b71b1c495a969487b9329c1759
+msgid "Follow-up activity recommended upon completion of this activity."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: aa81ce82f2854050afedba37d1ca8897
+msgid "**Schedule Delay**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md
+#: b463290394b04308afc77f6ce2c702c8
+msgid "Automatic deadline offset *(e.g., `2 Days` after creation)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md:54
+#: 1be198e132844871b679dc6804bdafaf
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md:56
+#: 6ef68b4d026d4cef82da450d696bfb01
+msgid ""
+"[Configure Public Holidays and Mandatory Days](../task-guides/09"
+"-configure-public-holidays-and-mandatory-days.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md:57
+#: d73d5e850a23468088803d7f84e90ffc
+msgid ""
+"[Review, Approve, and Manage Team Time Off](../task-guides/04-review-"
+"approve-and-manage-team-time-off.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md:58
+#: 82308f4f5796477988ef535dcf5fdf47
+msgid ""
+"[Understanding Multi-Tier Approvals and Allocation Mechanisms](../core-"
+"concepts/02-understanding-multi-tier-approvals-and-allocation-"
+"mechanisms.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md:59
+#: 60f6318ee9074c919811360e04893689
+msgid ""
+"[Accrual Plans and Milestone Specifications](02-accrual-plans-and-"
+"milestone-specifications.md)"
+msgstr ""
+

@@ -1,0 +1,587 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:1
+#: 72b7fd9e57c549f6a979efc24360d7a5
+msgid "Publish and Manage Products and Courses"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:3
+#: 0184c5b730c04677ac025ac0142bc486
+msgid ""
+"This guide details how to manage the publication status, SEO visibility, "
+"layout designs, and catalog listings for retail products and eLearning "
+"courses."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:5
+#: 25f181031cfb4e078af3c6f8d539dfcf
+msgid ""
+"Monitor, publish, and manage eCommerce products and eLearning course "
+"pages in CURQ 18 using the frontend Page Manager."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:7
+#: d30465eb142a4e0bba08b949047fb153
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:8
+#: 55b316c318c84b0394954f832af8415a
+msgid "Active user account with **Website / Editor** rights."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:9
+#: 8515e37cdf9546c0a71115e2a84ae494
+msgid "Configured base system records and access permissions."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:13
+#: 0df5b7b17dc0430bb835147105046e0c
+msgid ""
+"**Note:** The **Products** option requires the **eCommerce** app to be "
+"installed, while the **Courses** option requires the **eLearning** app. "
+"If either app is not installed in your database, its corresponding option"
+" will not appear in the **Site** menu."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:17
+#: 0c6e71345f2d4800b7ebe0318a267372
+msgid "1. Access Product & Course Pages"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:19
+#: dca6e8109a6244229ee6218aee32fb18
+msgid ""
+"Administrators can inspect all published and unpublished catalog items "
+"directly from the frontend top bar without opening backend settings:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:21
+#: 26ce00c68ad44d37b51aec2a6d7e75d0
+msgid ""
+"**Product Pages**: In the top administrative bar, click **Site** > "
+"**Products**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:22
+#: e5517599538c44dcb31766a4e15a9297
+msgid ""
+"**Course Pages**: In the top administrative bar, click **Site** > "
+"**Courses**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:24
+#: 762268964cfd4ac7b196caab3b5eb13d
+msgid ""
+"![CURQ Website top control bar with Site menu open highlighting both "
+"Products and Courses options](../media/057.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:24
+#: a40f90f7eb2f4bd7a5a7a3724cded13f
+msgid ""
+"CURQ Website top control bar with Site menu open highlighting both "
+"Products and Courses options"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:26
+#: 0ef6bc96dbb24f0a80e9cdde416c8268
+msgid ""
+"Both menus open a unified manager interface providing synchronized List "
+"and Kanban views tailored to your products and courses."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:30
+#: 4fcb08a64bc24f8193e13bf4eb952f4b
+msgid "2. Managing Product Pages"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:32
+#: e26ba6eebdf4405dac3cccccf907fb8f
+msgid ""
+"The **Product Pages** manager displays your store catalog with website-"
+"specific indicators across List and Kanban views:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:34
+#: a34bd7af584a4c529696419aed8bd9fb
+msgid "2.1 List View"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:35
+#: 35aa95e677914c17837126af113f4c97
+msgid ""
+"![Product Pages manager in list view showing Product Name, Website URL, "
+"Categories, Sales Price, On Hand stock, SEO optimized, and Is Published "
+"columns](../media/058.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:35
+#: c832e0e1a6a84a9c85eee36973536cf1
+msgid ""
+"Product Pages manager in list view showing Product Name, Website URL, "
+"Categories, Sales Price, On Hand stock, SEO optimized, and Is Published "
+"columns"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:37
+#: f2364b50664f4a6aa6b03b131723ce2c
+msgid ""
+"For complete column definitions, inventory indicators, and quick-creation"
+" field formats, see [**Website Page, Product, and Reporting Field "
+"Definitions**](../settings-and-fields/05-website-page-product-and-"
+"reporting-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:39
+#: 6c12a48b17884b79a2fcdacb4903dc9e
+msgid ""
+"The List view displays key storefront attributes including product "
+"display names, public URL paths (`/shop/...`), assigned eCommerce "
+"categories, retail sales prices, real-time on-hand stock quantities, SEO "
+"optimization flags, and read-only publication toggles."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:41
+#: 7da4136933fe45dfa5bef9ce0650a086
+msgid "2.2 Creating a New Product from Product Pages"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:43
+#: 0a30ce3220684c6b81598d811bfd2234
+msgid ""
+"You can add a new product directly from the Product Pages manager without"
+" navigating away to backend sales forms:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:45
+#: 899c5e1faa154b7f84f69aa49c2eb152
+msgid ""
+"In the top-left corner of the Product Pages manager, click the blue "
+"**New** button:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:47
+#: dc220e66b8eb40fba5fdffdd50471f1c
+msgid ""
+"![Product Pages manager highlighting the blue New button in the top left "
+"control bar](../media/059.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:47
+#: cf8604d47e044c1f92acb51d0c45fba4
+msgid ""
+"Product Pages manager highlighting the blue New button in the top left "
+"control bar"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:49
+#: 2a33ca518b3743faa1fb428879142136
+msgid "In the **New Product** dialog, enter initial catalog details:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:50
+#: 02898bb499f8463da9a9fbc130fcf704
+msgid "**Product Name**: Enter the title of the item."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:51
+#: 5600f08ba4dc42da9cf99b58179f5ae0
+msgid "**Photo**: Upload a thumbnail image for the store."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:52
+#: e0d9f2268e5544fe83004d0189bcb60f
+msgid "**Barcode**: Optional product barcode number."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:53
+#: ed779ef8bdc646f083c843fe2028fd5f
+msgid "**Track Inventory**: Check to enable inventory tracking."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:54
+#: 46511f03825c438aa187effcc0632ae6
+msgid "**Sales Price** & **Sales Taxes**: Set retail pricing and tax rule."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:55
+#: 2564664030c648e7af7af9da3883ff08
+msgid "**Website Category**: Assign website product category."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:56
+#: b2bf69a8a8f14e03a833b76f66090f02
+msgid "Click **Save**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:58
+#: c197dfdca31d4f16a363592748b102b2
+msgid ""
+"![New Product creation modal displaying Product Name, photo upload, Sales"
+" Price, and Category fields](../media/060.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:58
+#: 7b8d066c9e3f4f07b41b37be2c6e0b50
+msgid ""
+"New Product creation modal displaying Product Name, photo upload, Sales "
+"Price, and Category fields"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:60
+#: cdaa97e6862e44d18b41827ffc83ed64
+msgid "2.3 Kanban View"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:62
+#: 4019319ea2ee4fd5981b4923b583c592
+msgid ""
+"Click the **Kanban** icon in the upper-right corner of the control bar to"
+" view products as cards:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:64
+#: a8514ac353d7494dbae77e6beb9fc1d6
+msgid ""
+"![Product Pages manager in kanban view displaying visual product cards "
+"with thumbnail photos, price, variant count, and Published status "
+"toggles](../media/061.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:64
+#: 2cd648e469b1480eb9353abe56df4c8c
+msgid ""
+"Product Pages manager in kanban view displaying visual product cards with"
+" thumbnail photos, price, variant count, and Published status toggles"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:66
+#: 38a08670ce17437baa7364ab49a7ccc0
+msgid ""
+"**Card Information**: Each card displays the product image, title, "
+"website URL route, retail price, and website domain badge *(in multi-"
+"website mode)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:67
+#: 0f195e1f978e4a54b2bb95ef833e9bf8
+msgid ""
+"**One-Click Publishing**: The footer of each card includes an interactive"
+" **Published / Not Published** toggle switch. Clicking this toggle "
+"immediately publishes or unpublishes the product online without requiring"
+" you to open the full product form or frontend page."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:69
+#: d9d940d5910d4c1faa7a6d5e45f3fd15
+msgid "2.4 Product Batch Actions"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:71
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:121
+#: 1931997ad45640e6af27d69db279d6c8 ee207b6b226f4c0e8ee144e702e32f59
+msgid "From the list view:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:72
+#: 00829aecb5af459f8bf99434faedfed3
+msgid "Select target products using the checkboxes on the left."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:73
+#: ea61ff3dc17b420a8945bab18a886da6
+msgid "Open the **Action** menu:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:74
+#: cb393413c24548dcb76b2b6c5fadaa97
+msgid ""
+"**Publish / Unpublish**: Batch-toggle website visibility across catalog "
+"selections."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:75
+#: 170b1f96251145b88f3f81c2a9e60539
+msgid "**Duplicate**: Clone products into new draft items."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:76
+#: d50fecc1829d4696b70fac0b5758b180
+msgid "**Delete**: Remove selected product pages."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:80
+#: e7e68783a33f401982e72c47ae76f84f
+msgid "3. Managing Course Pages"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:82
+#: 0568e205b3d94e4db4d275c55c0637fc
+msgid ""
+"The **Course Pages** manager organizes online learning programs with "
+"progress, audience access, and visibility tracking:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:84
+#: babc67d9a9e94d3fbe49bbf48599db90
+msgid "3.1 List View"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:85
+#: ac9913ccb9314bf5bb371f04b09c23d8
+msgid ""
+"![Course Pages manager in list view displaying Name, Website URL, "
+"Responsible avatar, Course Type, Show Course To audience, and Published "
+"toggles](../media/062.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:85
+#: 1d826402c75b422799abb2a545bf2446
+msgid ""
+"Course Pages manager in list view displaying Name, Website URL, "
+"Responsible avatar, Course Type, Show Course To audience, and Published "
+"toggles"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:87
+#: 71be3e65dc0342afb6ac6af072819a99
+msgid ""
+"For course manager columns, audience access rules, and enrollment policy "
+"specifications, see [**Website Page, Product, and Reporting Field "
+"Definitions**](../settings-and-fields/05-website-page-product-and-"
+"reporting-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:89
+#: 9218514793af42779ab945ddb382c72f
+msgid ""
+"The List view provides real-time course oversight, displaying course "
+"titles, public URL routes (`/slides/...`), designated responsible "
+"instructors, course classification types, target audience access "
+"permissions, SEO optimization badges, and publication status toggles."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:91
+#: 78a3eafa5c5e45e9ab4bd34518363e69
+msgid "3.2 Creating a New Course from Course Pages"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:93
+#: 88cfb03d7400429780f3bd9500645fa3
+msgid "You can create an online course directly from the Course Pages manager:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:95
+#: 87b56cdc1a134727ae8100d05ff89b45
+msgid ""
+"Click the blue **New** button in the top-left corner of the Course Pages "
+"manager."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:96
+#: a42e4edd77204799b71d007058169377
+msgid "In the **New Course** dialog, configure the following options:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:97
+#: dd887c1ba0ea4864be0682450a9d0ec5
+msgid "**Course Title**: Enter the public name of the course."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:98
+#: 0a6954c672484be3a5ecb8729e3cbff3
+msgid ""
+"**Tags**: Assign relevant subject tags to facilitate website filtering "
+"and search."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:99
+#: fbeca1dd55474bf4b453e6c128d3dcbb
+msgid ""
+"**Choose a layout**: Select your preferred content layout format (sidebar"
+" syllabus structure or card grid view)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:100
+#: b7a803055a964b398731a82c930d16eb
+msgid ""
+"**Description**: Enter an overview summary explaining the course "
+"objectives to prospective students."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:101
+#: 317c085b994a4143b7b9b1aff305f0fd
+msgid ""
+"**Allow Rating**: Enable this checkbox to permit student star ratings and"
+" reviews."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:102
+#: 4880425c03454719914d462f5872da1f
+msgid "**Enroll Policy**: Select how learners join the course:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:103
+#: 0a173d9501884f6682ccc3492ab9108d
+msgid "**Open**: Anyone can enroll freely."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:104
+#: f17f474ba13149c99ed0b892fb654150
+msgid "**On Invitation**: Enrollment is restricted to invited users."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:105
+#: f95f552653d34f5c9ff7854fef7412ed
+msgid ""
+"**On payment**: Enrollment requires purchasing the associated course "
+"product through the website."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:106
+#: 2ec85452fd48435a825abe3ec6e13348
+msgid ""
+"Click **Save** to create the course and open its landing page in edit "
+"mode."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:108
+#: 99c4159190be4024bdc1be472be3c080
+msgid ""
+"![New Course creation modal displaying Course Title, layout cards, and "
+"Enroll Policy](../media/063.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:108
+#: 52e0f96c919b48419b5ac879263929bf
+msgid ""
+"New Course creation modal displaying Course Title, layout cards, and "
+"Enroll Policy"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:110
+#: fcddf7c8171941b0a9a1250952a671b1
+msgid "3.3 Kanban View"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:112
+#: e4322e7fc69a4659a21a9284cf841f9d
+msgid ""
+"Click the **Kanban** icon in the upper-right corner to view courses in "
+"card format:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:114
+#: c1935d7ae4a74e8fb58f200cc588ce1a
+msgid ""
+"![Course Pages manager in kanban view displaying course cards with level "
+"tags, review counts, completion metrics, and Published status "
+"ribbons](../media/064.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:114
+#: 97a7a6b4752244228947ed49b5d7a025
+msgid ""
+"Course Pages manager in kanban view displaying course cards with level "
+"tags, review counts, completion metrics, and Published status ribbons"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:116
+#: aefc60ea9d3c4c35a093a8414dd6face
+msgid ""
+"**Card Information**: Each card presents the course cover image, title, "
+"instructor, visibility settings, and enrolled attendee metrics."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:117
+#: 25da12e1fd0f4103bd2bc66faddb8e91
+msgid ""
+"**One-Click Publishing**: An interactive **Published / Not Published** "
+"toggle switch is located in the card footer, enabling you to publish or "
+"take a course offline without opening the course form."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:119
+#: 52f9c83d402e4956afc621fb44f78f6f
+msgid "3.4 Course Batch Actions"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:122
+#: 82b6a3e4fed4456985f0606a15d5210a
+msgid "Select target courses using the row checkboxes."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:123
+#: f233489648f54d7fb1621c2ee10e4954
+msgid "Open the **Action** menu to perform bulk operations:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:124
+#: d8d56ca8e3464f23ac825eceea68271d
+msgid "**Publish / Unpublish**: Batch-update public course availability."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:125
+#: 24d9ba15e7604722933adf8cc414948c
+msgid "**Duplicate**: Duplicate course structures."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:126
+#: 0fa00672f9b04212bedbaaba21205625
+msgid "**Delete**: Remove selected course pages."
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:130
+#: 15d37ec3bbc149d488abc9383baec2d3
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:132
+#: c993377e63f6441fbb28878e591b5a72
+msgid ""
+"[Set Up an eCommerce Storefront and Checkout](../getting-started/02-set-"
+"up-an-ecommerce-storefront-and-checkout.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:133
+#: 59cff76a879247679a106cf868eb15b9
+msgid ""
+"[Configure Product Attributes, Ribbons, and Categories](./08-configure-"
+"product-attributes-ribbons-and-categories.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:134
+#: 623f8e23f4b141c68865c2703d950111
+msgid ""
+"[Website Page, Product, and Reporting Field Definitions](../settings-and-"
+"fields/05-website-page-product-and-reporting-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:135
+#: 27f65fbe27014a428273ba811bc49787
+msgid ""
+"[eCommerce Shop and Checkout Settings](../settings-and-fields/02"
+"-ecommerce-shop-and-checkout-settings.md)"
+msgstr ""
+

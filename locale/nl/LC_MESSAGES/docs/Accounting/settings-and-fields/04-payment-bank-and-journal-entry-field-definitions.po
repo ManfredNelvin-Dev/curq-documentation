@@ -1,0 +1,3324 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:1
+#: 3e1d65a5c3e64a458cc0ade72389717b
+msgid "Payment, Bank, and Journal Entry Field Definitions"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:3
+#: 64ea8269386a442cb535932c7051f0ea
+msgid ""
+"This document provides technical data dictionaries and field "
+"specifications for payment registration wizards, payment records, bank "
+"statements, the bank reconciliation widget, manual journal entries, "
+"customer banking mandates, SEPA direct debit payment modes, batch debit "
+"orders, and accounting lock dates in CURQ Accounting."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:7
+#: 5f66762fd6b8447cae7f8f4bd5cb3855
+msgid "1. Payment Registration and Refund Wizard Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:9
+#: b1ed7737a3364c2a9ed19bb260f27b74
+msgid ""
+"The Payment wizard opens when clicking **Register Payment** on a "
+"validated customer invoice or vendor bill, or clicking **Pay** on a "
+"confirmed credit note."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 04f3de09aed54ebb9feaad7564f31213 0f665f7481eb492ebedcdd7be1c9d2df
+#: 13e240e5b4894c3c942fad74b6bf0150 17db7225c6194af6bc3d5008cad2a857
+#: 1e158a3cae7d4c9dbdff4a0577870c96 217d7e41b531477fa0d1019b4b934a6c
+#: 2318ac27de18442caaf9a9940e6955a5 249c3060ed5c40aeb5f24c8f684d0c69
+#: 27be88b2dd144b46adad83d4b9994f79 2d5a8a987fa84cde907b68a9ace68944
+#: 2d81399c4a8d4cb9a39db4ea9fe592cb 31fed4dfa367410ebf4726373f09b0c6
+#: 43eae632bd8743449c77a05a1139d943 48d6d0fda0d648ba9b66710f5d36b091
+#: 4e43c2c7612e4660a03b1c9e7736356d 5408a94ccfbb40718f9b68eae526bca8
+#: 63d63ce829dd44c68b72c4618b83055c 6b56b7b0eb0142b9ab76804a40a4326b
+#: 91a3e8c1f7db47218dbedd1a96156934 968ce553c5794d6eb558840270295dfb
+#: 9cfb294736f14e78b5abaf9a0018f406 a18d4077622e48ce8c511c6eec60c9d0
+#: bb09ab86f18e4d2a840974129094f318 c6a0d9702087428ab9db8b5ee34b811e
+#: c9317e39ef2942dba2c0e4929b90660c d4d1cf2aa22c4ca7873a5ecc57738b08
+#: d4eb3dd35b3948908b0fa9f09e6c6088 d574a4aae6f24983adeb0c6a7ad40a48
+#: dd9cfadd0b054cbf8fbd5ab1d8e32eb9 e3f8e67a1dd0404d83f4d721f0140087
+#: e9b83ba456d243e8b738248d0c763fa9 f03ea1a7e04747f8a6d762f7a81951d0
+#: f083e620624d45c0bf1e77acbbe9c9ef fff0157307e84de29794d01d0fe3772d
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0684578310d948d68e9f5e394c0ffb35 0b6310445de34d819749525101ebfb03
+#: 2da2f2569ced446a83f6cb4f7803e22e 2f9dfb9d5f364ffa9ea864799e213b26
+#: 30fb9190eb9a443d8ce7fa62ac9d09b3 34eef2630dc44411bc1daafd56ad9f2d
+#: 3b4b002bf9ab43d9b9b8a8217e501fd0 41eeeff497494dbebf6b7125293ac43d
+#: 44cb876e42ab44afb6abf39a3ecc57fa 4b917945536d4aa2b717c36ccf669722
+#: 5b8ee9b8ffd546638358d1d6c3e900d0 5c8db9b3c23b4b5b9b58cd6162523c32
+#: 5e2bafabac324cddae18857758aa56f2 5f8e5d6e69034d3cab4d93a8cf5aeace
+#: 604fb91a18af4f548f283df30c8937ce 681aae1d816a472fb3d7ca78b7164e9e
+#: 693e863d74f84ab6b332bd70078d0f90 6ab85a4a757043bfbb8129ab70c5bc92
+#: 7694540ef85c4d158cf1dd2cf95e1553 78420256584247888c254213df282fff
+#: 7962f66bbda549ae961ce1bcf8c3d9eb 79daf868bcf64af3a46bb4a7fe29ebca
+#: 9e45e142ed734f848722ae2e867ff19b a0abad40b14e4045bee84f8f2d7912fd
+#: c6c9f874a3c24ac6bfb99d368d945cfd ca2655e2eb324c8aa9e052a5274db44a
+#: ca4a2f848a9a40ecad52fc4b4c12b7d9 d708cc34d26142cf8a12d13d5cc1f775
+#: dffb3be15003494e996ad6bf956349f5 ec50531862e241679d801e4f50bc2feb
+#: eedd9cf560714cc7b97ae7a33ae3f9cf fa9ba281b39d45eaa757c00d0665870b
+#: fc5c3ebdec054469b81d8e38b770a826 fed0ef4f244045d59187d0d595bf78a1
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 2692b6bfbff5448fa3a5e732b0ee8bc3 52fae2947874474590840abf22ec252c
+#: 93f693f7e9dc4bfb88d87b71eeed7c06 aba448cddeb145a4877fac2708e75bda
+#: bf4268af2d8b4ca0b42a0ff3cb9e32c7 cc206d7602ff4843a7cfd875a6c1496e
+#: eb697d8816de42c1b32e4613b07cb9a1 fb99d07f1cf546438e8e3c4c4c9b7e6b
+msgid "**Journal**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 8d0aebab23d84d8581756e717a3c5339
+msgid ""
+"The financial bank or cash sub-ledger through which funds are received or"
+" disbursed *(e.g., `Bank` or `Cash`)*. Determines whether transactions "
+"route through outstanding clearing accounts."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 22f376c505524dd8a91b12c53a9f1659 26dc66eba3104aecb9d0bc800c856659
+#: 29caffa047344aa3bd4e9599616ebd3a 3625b4b878de4afabb55a957eca39be6
+#: cf6dc6b1bc614dc4a44959bf8efb42db dbcc01a71ba944699d490980c83a3782
+msgid "**Payment Method**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 51196e1b0e6d4b6f9ab65cf8e3243b79
+msgid ""
+"The settlement mechanism *(e.g., `Manual Payment`, `SEPA Credit "
+"Transfer`, or `SEPA Direct Debit`)*. Dictates batch export eligibility "
+"and bank execution parameters."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 7375e803ac1f47dead11ce30b9778872
+msgid "**Recipient Bank Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b4c9141d378942fbb223647c926887aa
+msgid ""
+"The partner IBAN or bank account receiving disbursed funds. Required for "
+"electronic vendor SEPA payments and customer credit refunds; optional for"
+" incoming customer receipts."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 2acaa32ecd104a66a227bd3010af726e 315c38c298a94253a98af2cdf5a8a361
+#: 411e09741aac4f3da649449cf4dcf4a8 73e3bf79034544928818af669ef547e9
+#: 76e5ab1cdbd348ccb8bed148c8f0c235 a3adcefe4e6c4aadaaf2e0ddae0ce8dc
+#: b5afd7ea75174af0ade7b7316d5c0785 b786ddae5dad47d98a233a6a95bb6172
+#: bef073200e6e4b328f4888c4bf7f2b5e ee6ea49e2efd48a096f2e7a47e3d72b9
+msgid "**Amount**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 7b34ad07762a47ffaa0c0da69b33b1c2
+msgid ""
+"The settlement amount in document currency. Defaults to the total open "
+"residual balance, but can be edited downwards to process a partial "
+"settlement."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c2e24c2d76fd469aadad863f0e36d6f3 ce4f2eedf790466ca548c34695e4889c
+#: f2191782c69945a6a66e8cadc7eee44b
+msgid "**Currency**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 7d65140940584716a9215586379390a3
+msgid "The currency in which the payment transaction is executed."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 99aac32cf25b49d9b45d25822493e4c2 bd125a83f08e4c7785038d06dad178f7
+#: dc75b27a64a944f4bdfeed53062411e0
+msgid "**Payment Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: d6e544fe0b5f4bcdbfa15f8d9e25382b
+msgid ""
+"The official date on which the payment was initiated or transferred. "
+"Determines the accounting period for the outstanding accounts clearing "
+"move."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 043634bd3ff14fcfb38ae5bb1e9ae62d 54bd67c996154a07bf708a0f28572778
+#: cf74600321004446a0431e37055e492c d64bf0646d3e4e8a99e36ad3e4883924
+msgid "**Memo**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 6f7226817dce4846815a7a3b3469bcb7
+msgid ""
+"The tracking reference stamped on the payment voucher and passed to bank "
+"communication lines. Defaults to the invoice, bill, or credit note number"
+" *(e.g., `INV/2026/00001` or `RINV/2026/00003`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:23
+#: 4f8a1f77168148ecb41b4f5bbc275ce5
+msgid "2. Standalone Payment Form Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:25
+#: 32801ab76b494c50a88144369c4779b2
+msgid ""
+"Standalone payment records are created directly from **Customers > "
+"Payments** (or **Vendors > Payments**) when recording customer deposits, "
+"prepayments, or direct partner settlements."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 2bdcc9b1344b4421bf392877b87af0ae 41f4f70635b3457dbf5f29a39f0f89fd
+#: 5e12d5135f51446bb0d4d24fe7a37241 8af2638952374068ad2daec52434e548
+#: 8e7ae0022eaf463d822b7db2daedb0b9 cefba4fa9a484f97b585f7cea70dc3b7
+msgid "**Payment Type**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 08e8c755305f49e48073fc4a07f520e9
+msgid ""
+"Dictates the direction of funds: `Receive` (inbound cash inflow from "
+"customers) or `Send` (outbound cash disbursement or customer refund)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 29da53e9b285416a8f3710a75b52dac9 7fe8804151d34bce9167472cb7ea5f09
+#: a18f34a4d2d949438f9e14a05ca849fd
+msgid "**Customer**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 620e9c6023f84a9e88717d24db0d15c2
+msgid ""
+"The partner receiving credit or issuing funds *(labeled `Vendor` under "
+"Vendors > Payments)*. Auto-populates linked receivable account `1101010`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 22d01c267c4b43bfa2240b608e1c45ee
+msgid ""
+"The monetary figure transferred, along with the designated currency "
+"selector *(defaults to `EUR`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 136ce174779a489a9e10f940d825986e 21550321efe14f2b849ea2b3e9d0c77f
+#: a86d09642a51442bb12461453a6b8e83 b3f6517203c04a108ea76010b6958507
+#: be6482b5f9ab49e4891aa3929ae80800 c3aec261111441c993489b5977480ce7
+#: c9101d530f0948d4a1c103b66930c480 dba429f88d9e4449aca01535c2addcc5
+#: ece44898376a43318d1003a1e1a808ef f9fa425eb0434b068b20cdba37ffb637
+msgid "**Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: d237fc6c6bf94a75981da02946e280a6
+msgid "The effective calendar accounting date of the payment transaction."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 84fa9415e3914ae69dbac717a01605a7
+msgid ""
+"Descriptive text, transaction reference, or contract identifier used for "
+"partner ledger reconciliation."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 139661ba6f214820858ef3049cf90fdd
+msgid ""
+"The financial liquidity sub-ledger recording the transaction *(e.g., "
+"`Bank` or `Cash`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 2190da8bff2046ac9e8ad980a1485b31 528c5694eb214be88ac458cf221f4f7e
+#: 6c679aae811f474d83296d32f9e35116 ae7c1ce723d5432c93ba7fc629a11266
+#: d10e536e23cf427f80df0b5858be998f
+msgid "**Operating Unit**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 99eedf405ecc4b6f90ae3b3e5909f832
+msgid ""
+"The operational branch or business division responsible for the payment "
+"transaction."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: e55faa8aed064c0697b529e27a2532ae
+msgid ""
+"The payment mechanism configured on the selected journal *(e.g., `Manual "
+"Payment` or `SEPA Credit Transfer`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 422e27f9f0e4478b90605f0b2a5973bb 6560d604138f494fb6d4b8ca840fb94c
+#: bc271689a8fa4e10b28a69855610c480
+msgid "**Company Bank Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: a5e15df890a345f2a05f5298741535dc
+msgid "The specific company bank account receiving or disbursing funds."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:41
+#: 5ed5ee04e48a45449f11daa907488941
+msgid "3. Customer Payments List View Columns"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:43
+#: 5d9d4295c3a348a788b7c62ff5d4f0d1
+msgid ""
+"Navigating to **Customers > Payments** displays all recorded customer "
+"receipts and outbound refunds:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 96e53f81db0c4de2b740ea1cc7951578 fc52336198244f0a9d3a154f182c8c2e
+msgid "The effective value date of the payment transaction."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 53ffce7053964a49bf031461b0d04bd5 a0e43676a8ab45ff8a90dd82a0ab6e61
+#: a80fb702da1e4063827e1360709a8683 b9e14d348ff349c0963880650faabd1a
+msgid "**Number**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: ce932deacee44f9da797cf997bb2e002
+msgid ""
+"Sequential payment voucher sequence assigned by CURQ *(e.g., `PAY00001` "
+"or `PAY00003`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c5eaee263dc540519af778b18d9b8ee8
+msgid ""
+"The financial bank or cash sub-ledger where the entry is recorded *(e.g.,"
+" `Bank`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 66e44dd868a24d3ba471bcf60fd9f47c
+msgid "The operational branch or business division associated with the entry."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 5ca62891a41b47f083b12036c0564004
+msgid "The execution mechanism applied to the payment *(e.g., `Manual Payment`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: ff9176d1f68948da963ed15a78fdc42f
+msgid "The legal partner entity credited or debited."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: eda0c68b40464b7aa7827e24f3aa16c5
+msgid "**Amount In Currency**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 3898432490f2494ba59139718bacb00b
+msgid ""
+"The payment amount expressed in the transaction currency *(negative "
+"figures indicate outbound refunds)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f9523c11038147cc98cc83a55b8d081f
+msgid "The payment amount converted to the company base currency."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 38dfa057423d486ea88d977bfc4e9298 5f816ab788294ce18570ffd82ff4155f
+#: 67f393c89a8b4392bce40431438810ed
+msgid "**State**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 955e49a987e344fab1140d4c844283df
+msgid ""
+"The lifecycle stage of the payment: `Draft` (unconfirmed), `In Process` "
+"(yellow badge), or `Paid` (green badge)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:59
+#: 28ce3d4f66c041bc975499de14da3b36
+msgid "4. Vendor Payments List View and Record Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:61
+#: 3ba7ab41a8684c3187a07b78749779b0
+msgid ""
+"Navigating to **Vendors > Payments** displays all recorded supplier "
+"disbursements and outbound refunds:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:63
+#: f20cea7056fc4ce79d8ba2a8600c2f73
+msgid "Clicking **+ New** opens the standalone vendor payment creation form:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:65
+#: fe9478dea1fc4dd3b0db6cb5cab0a752
+msgid ""
+"Opening a validated payment record *(e.g., `PAY00002`)* displays the "
+"payment parameters, linked bills stat button, and action controls:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 727a2a2107554f59aa86a46fe03afac0
+msgid ""
+"Defaults to `Send` for supplier disbursements *(or `Receive` for incoming"
+" vendor credit refunds)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 084b516f5b0645fd92cbd2dc70d63197
+msgid "**Vendor**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 56f7d4aa0bb240e1bdcc02b25c457eda
+msgid ""
+"The supplier receiving payment *(e.g., `Acme Technologies`)*. Auto-"
+"populates linked payable account `1203010`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 7767678476cb46e281ba04182af9f763
+msgid "The disbursement sum in document currency *(e.g., `€ 99.00 EUR`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 86564b711edf47558017e1045c1e47c4
+msgid ""
+"Descriptive text or source document identifier *(e.g., vendor bill number"
+" `BILL/2026/10/0001`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0b578ed9375f4dc99ffcb3423aab4d4e
+msgid ""
+"The financial liquidity journal handling the disbursement *(e.g., "
+"`Bank`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 6ed6bbf1c3f449dfba271bc31d0d9427
+msgid ""
+"The operational branch or business division responsible for the "
+"disbursement."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b36e1b7eaa0f4b5680efcc746c6c708f
+msgid ""
+"The payment execution mechanism *(e.g., `Manual Payment` or `SEPA Credit "
+"Transfer`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: a762301767424d0daefc3aca1a360cf1
+msgid "**Vendor Bank Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 07045261a960453cb22cfbbb6582711a
+msgid "The verified supplier bank account or IBAN receiving funds."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: bd84555480f24e18a1b9cf0535bd6aae e2bbfd3a9ce9437b8e3ad0276627bf37
+msgid "**Validate Button**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 37d659f197f4407c8c52822532c8a497
+msgid ""
+"Confirms the payment voucher and advances the record to `In Process` "
+"state."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 1c5e817347bb4ffeafc345261a4ad4e4
+msgid "**Reset To Draft Button**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 82c66feb516846a88cdcc1f16a04a433
+msgid ""
+"Reopens a payment voucher to draft status if modifications are required "
+"prior to bank clearance."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f64bf879efd44ac3aba6ad4c45c4d153
+msgid "**Mark as Sent Button**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 08c02f89e3124d368855af83e948e98f
+msgid ""
+"Updates internal status indicating payment instructions were transmitted "
+"to the bank."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: bf7b3fb0cd7745359130e4a4ae81898d
+msgid "**Bills Stat Button**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 6a2149ec273244a283de9a2260524aa1
+msgid ""
+"Smart button linking to the source vendor bills settled by this "
+"disbursement *(e.g., `1 Bill`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:85
+#: a071956fb389493b93b11b6764f603cf
+msgid "5. Standalone Payment Status Lifecycle"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:87
+#: a227e24615fc45689c9ca6e6737aaf1e
+msgid ""
+"Standalone customer and vendor payments transition through dedicated "
+"processing stages:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 18d73fe3437f4169bab33f39f7c6143c 5d7e02fcfcf646ceb252a5912bbe115b
+#: 930359a352c34136a003c435145b7d99
+msgid "**Draft**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: daf747a63d364005bc53fcd55f9f3198
+msgid ""
+"Preliminary payment voucher prior to validation. Zero balance sheet or "
+"P&L impact. All fields can be edited or deleted."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c32648fc96fb4d62881060eb60205240
+msgid "**In Process**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 3a7df82a91e6418b8697a77f93b8d5da
+msgid ""
+"Validated payment transaction staged in interim liquidity accounts. "
+"Displays yellow badge in list views. Debits/credits the transitory "
+"clearing account (`1002017 Outstanding Receipts` or `1002018 Outstanding "
+"Payments`) against the partner receivable/payable account (`1101010` / "
+"`1601010`). Preserved in audit trail and locked against edits."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0736d4a168ff42519189255c39afc243
+msgid "**Paid**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: fab836f080354e54821e4be44051d327
+msgid ""
+"The payment move is fully matched and reconciled against a confirmed bank"
+" statement line. Displays green badge in list views. Clears the "
+"transitory clearing account into the physical bank account (`1002010 "
+"Rekening-courant bank`). Fully settled and locked."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:97
+#: e427ec698f014140881dcbd17c3617e5
+msgid "6. Bank Statement Form and Line Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:99
+#: 3d37bcc4a8854e2fb73c85a0919a7489
+msgid ""
+"Bank statements group cleared bank transactions, confirming opening and "
+"closing statement balances against legal bank records."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 6b82b9ec2ad148469d10f07898d5fcd4
+msgid "**Reference / Name**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: d2d82899f2364b02bacb8686eb659fd6
+msgid ""
+"The unique statement name or bank sheet reference number *(e.g., "
+"`BNK1/2026/001` or bank monthly extract date)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 56911ae6e1a34fd6a07a7c1f4e0435b3
+msgid "The specific bank journal linked to the underlying bank account IBAN."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 44ce0a00845a49d18c9ae13fc3bd90ea
+msgid ""
+"The statement generation or extraction date reported by the financial "
+"institution."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: ac62b2a3641a41d99b5c1e7637d26eda
+msgid "**Starting Balance**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c1fb8d4cd6ec45028350117bec0325e2
+msgid ""
+"The opening cash balance at the beginning of the statement period. "
+"Automatically derived from the validated ending balance of the previous "
+"statement."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 9211b355dfe9462598125406f7a522cb
+msgid "**Ending Balance**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 54a20a00ecc64434a36f16f798b6d3c6
+msgid ""
+"The physical closing balance printed on the official bank account "
+"statement. Used to verify the integrity of entered lines."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 3c8999f6a11a4d508ee3f726c1d568bc
+msgid "**Computed Balance**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 66d33f949486485d8e7e5b6c17f14526
+msgid ""
+"Real-time calculated balance: `Starting Balance` + net sum of all "
+"statement transaction lines."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 7bf4c387dd464433addab2ad5dfbb2d7
+msgid "**Difference**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: a7e0aaabd9bb4abba8d0defdb16d54b6
+msgid ""
+"The variance between `Computed Balance` and `Ending Balance`. Must equal "
+"`€ 0.00` before the statement can be officially closed."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c36d5234113c45e99c1b73405e6d3214
+msgid "**Line: Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: a3b32925151642848fb19bf6249b48d3
+msgid ""
+"The value date on which the individual debit or credit transaction "
+"cleared the bank account."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 1b53371625f846d98fa636a27f2e3f3c 52d0d482926145e2a10a9d2e151eff69
+msgid "**Line: Label**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 45f92eab0627497ea478e4e7c01f55cc
+msgid ""
+"The narrative transaction text, payer name, or reference transmitted in "
+"the bank statement feed *(e.g., `Payment INV/2026/00001` or `Bank Monthly"
+" Maintenance Fee`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 3fa971db6c054185accb7b85697d03cd de2efb1b72ae4bd6be6113179287a7e4
+msgid "**Line: Partner**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f456e6a0fef74c82a76057627d353451
+msgid ""
+"The recognized commercial customer or vendor identified from the bank "
+"transaction metadata."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b4b0d43896dc4c91a7e9047858110b03
+msgid "**Line: Amount**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 20aba3410598482ab1d76e529e6fa151
+msgid ""
+"The financial value of the line: positive figures represent inflows "
+"(receipts); negative figures represent outflows (expenditures)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 4b8a013e31764fbba9f90ac771c4cec0
+msgid "**Line: Foreign Currency**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 3a9a66ec46654b979b080b27294e3e5b
+msgid ""
+"Optional currency and amount columns populated when a transaction clears "
+"in non-base currency."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:118
+#: 9f172258ee8c4d00b01aaf1d4aeba73c
+msgid "7. Bank Reconciliation Widget Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:120
+#: 74f645da417b4520ad3b9b87c7346e14
+msgid ""
+"The interactive reconciliation dashboard matches cleared bank lines "
+"against open ledger moves or generates direct adjusting lines."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 1b0e00fd51f5450280c1afffc8d0086f
+msgid "**Bank Transaction Header**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: e30b19e7f71e4e09a382220076265dca
+msgid ""
+"Displays the statement line currently being reconciled, including "
+"clearing date, transaction label, partner, and monetary amount."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 803e00ef57684bbca983954dd3f5ae6f
+msgid "**Match Existing Moves Tab**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 2b8cb352609a44ea9b2ea9e72a60ff45
+msgid ""
+"Searchable candidate table showing outstanding open receivables, "
+"payables, and outstanding clearing lines matching the counterparty or "
+"amount."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: cbb7d0cfc7aa4a068bd9b4d1609527d0
+msgid "**Candidate Line: Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: a9baff4b28fd48e0b48c892534538b00
+msgid "Accounting date of the existing open invoice, bill, or payment move line."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 88b220a745f34423bc36aca2d1823c6b
+msgid "**Candidate Line: Reference**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b85396e904c54441ae482c357c1913ed
+msgid ""
+"Document number of the open item *(e.g., `INV/2026/00001` or "
+"`BILL/2026/10/0001`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: eb8217cd9a6e44c980a5e3e161554666
+msgid "**Candidate Line: Partner**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: fcc5fa290f2b4be9b1418dc66a6760bd
+msgid "Commercial counterparty assigned to the open move line."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 3b105bf321af48b3926c9d43ad298477
+msgid "**Candidate Line: Open Amount**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 2f9aa590455640cd9d6afadab7317194
+msgid "The remaining unsettled residual balance available for matching."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0cfbd0ed7c874b4eabb0de64e32f6192
+msgid "**Manual Operations Tab**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 1aa472f0294b4d1d89d8069f8b2eaa7d
+msgid ""
+"Entry sub-form used to generate write-off entries, bank fees, or "
+"liquidity transfers directly during reconciliation without an invoice."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: dff4b91331c34c35a6fa2a4e3fba7e97
+msgid "**Manual: Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 180b4f45484d4015af7bb9a5d9d09927
+msgid ""
+"General ledger account receiving the offset debit or credit *(e.g., "
+"`4210040 Bankkosten` for bank charges or `1002010 Spaarrekening` for "
+"internal transfers)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 1bb2ae6a435e4847865a3184e350e3a8
+msgid "**Manual: Taxes**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b1b193750d37465ab95ef1cb15a9782a
+msgid "VAT rules applied to the manual adjustment row."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 4d46f634bbd748d88aea69be11dcaea6
+msgid "**Manual: Analytic Distribution**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: fe550ff3c8764f82b8142c8a1fe072d0
+msgid "Cost center allocations assigned to operational expense adjustments."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 29c1a478bd2647c19ea61ff7ae08aebd
+msgid "**Manual: Label**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: cfd0e461b8b64992822680d77a7b0945
+msgid ""
+"Transaction description posted to the newly created counterpart journal "
+"item."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 86f7d30079a44f66a56cb2170b0768e3
+msgid "**Manual: Amount**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 866a3c0e532142b6aba44769c08e35fe
+msgid "Numeric adjustment sum absorbing any remaining statement discrepancy."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c330669c836d4103b28851882a358422
+msgid ""
+"Commits the reconciliation, creates clearing journal items, marks "
+"matching items as settled, and advances to the next statement line."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:140
+#: b6cff1b5859a4ff48a513e25f56378e7
+msgid "8. Manual Journal Entry and Item Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:142
+#: 07e7cddb497144b78d608f770d705381
+msgid ""
+"Manual journal entries record non-commercial adjustments, accruals, "
+"opening balances, and capital movements in **Accounting > Accounting > "
+"Journal Entries**."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f2b0191d824040059bb31def41638558
+msgid ""
+"System-assigned sequential voucher number governed by journal prefix "
+"rules *(e.g., `MISC/2026/10/0001`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: bc719cf085674cadb666bbe0a8ca9801
+msgid ""
+"The accounting sub-ledger where the entry is recorded *(e.g., "
+"`Miscellaneous Operations` or `Exchange Difference`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f8145d4a67f14c2bb07c66b35dba5805
+msgid ""
+"The accounting date determining which fiscal year and accounting period "
+"absorbs the entry."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 5a6cb739235243dc8276f033ae4abb52 730fe595100b45388c832d53ea37bf6a
+#: a8e179d429594a9e9cd228eb3f108dd5
+msgid "**Reference**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 9d136c54c9b246e99bc17936e7e4e7dd
+msgid ""
+"External document reference, contract identifier, or audit trail "
+"memorandum."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 31e8fac535d04c21879574d0ef2cff9e
+msgid "**Line: Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 88d71316beed4131b632b7702d9a5dbc
+msgid ""
+"The general ledger account affected by the line *(e.g., `4210010 "
+"Kantoorkosten` or `0501010 Gestort en opgevraagd kapitaal`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: dfdf43e4a3e74427b2578ed650495be2
+msgid ""
+"The commercial partner linked to the row. Mandatory when booking to "
+"receivable or payable control accounts."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 8b7a711011454f3c88dd00a4612b8204
+msgid ""
+"Narrative audit description explaining the specific debit or credit "
+"movement."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 4f6dfaf2c84a4637b230de39210a1d7e
+msgid "**Line: Analytic Distribution**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 568351d9a7054e8da91c4e01eb260bc4
+msgid ""
+"Cost center allocations dividing revenues or costs across business units "
+"or projects."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 6526a905af5046ae996061a3f14b346d
+msgid "**Line: Taxes**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 071ed37e95154faeb37eab6ef7d120cb
+msgid ""
+"Tax definitions linked to the line. Triggers automatic VAT calculation "
+"and tax grid reporting."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: a5f07fa38020405284ca82f2ea0a1998
+msgid "**Line: Debit**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f214591467c8450aa90b4f222312d29b
+msgid "The monetary value debited to the account in company currency."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 9f923ad96f4b4dafb2c2e456eb53fb4c
+msgid "**Line: Credit**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c215cd7dd3bd4a558a97c34e94f4d04e
+msgid "The monetary value credited to the account in company currency."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: eeb07159246f48ed9c7bf64cd5aba107
+msgid "**Line: Tax Grids**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: ecf7d6ea80424409bfa629e03aee40e4
+msgid ""
+"Statutory tax declaration boxes where the entry reports *(e.g., `+1a`, "
+"`+5b`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:161
+#: be456918babf444ba75235c870259117
+msgid "9. Reverse Entry Wizard Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:163
+#: ee74af224d3546a5a403ed0012deb004
+msgid ""
+"The Reverse Entry wizard generates contra-entries to negate prior journal"
+" entries for period-end accruals or correction vouchers."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: cc23926568924708920e8d7a7635036a
+msgid "**Reversal Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: a53a1e6691854789aa638037a10a494f
+msgid ""
+"Dictates when the contra-entry takes effect: `Specific Date` (user-"
+"defined date) or `Journal Entry Date` (mirrors the original entry date)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 76183fc43bbd4e6b9af1a716e07d8389
+msgid ""
+"The exact calendar accounting date applied to the newly generated "
+"reversal entry."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 13ed7f4b025a47d69ecd227862b9a1b1
+msgid "**Use Specific Journal**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 28be521c95134b9c874fa5ccbd228f0e
+msgid ""
+"Optional toggle allowing the contra-entry to post into an alternate "
+"journal instead of the source voucher journal."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: e8a3925f90c74428b64b2d69f65fc595
+msgid ""
+"The target journal designated to receive the reversal voucher when the "
+"specific journal toggle is enabled."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0d5b7586fa0e42eaa01ecb96bbac637e 3c506cbe6eb34da59f46d14c25ccc9ff
+#: 3ec10d6b0fbe4fd38d4e47db14d3c149 6bcb7382b79c46509c323704cf4a5a3f
+#: 9548f6cd056945049dda02dbf7d5a365
+msgid "**Description**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 559d63026b0649268ea9bcf04e7f6d26
+msgid ""
+"Default memo assigned to the reversal voucher, automatically prefixed "
+"with `Reversal of: <Original Entry Number>`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:175
+#: 8349e1af51824bea8fedc87d8e250e39
+msgid "10. Customer Banking Mandate Form Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:177
+#: b1fcca67921b4edf8790b2a9b87907ee
+msgid ""
+"Customer banking mandates legally authorize direct debit collections from"
+" a partner's bank account under **Customers > Banking Mandates**."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 25d954cd3bb04a12acf20d39d3872e4f
+msgid ""
+"Permanent unique mandate identifier assigned upon validation *(e.g., "
+"`BM0000009`)*. Can be manually entered during draft stage or "
+"automatically generated by CURQ sequence."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 4e8f135994c045a7980a6abdb1e567cb 701a3da099154f9bbe30c46972f9d3a2
+#: 7942c44335dc484ea5a543f1c78261ee c431292f993c450d965488a0585bb4f1
+#: c5219465d07f4e51b386c6918abde1a7 d97937a8a01f4cf782884c4f86b45329
+#: f6fe87f9d93a4fba995071c3e10622ee
+msgid "**Partner**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 361580f135a64d54b92b153163c33221
+msgid "The customer entity granting debit authorization *(e.g., `John Doe`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b33da65e83174b278ab7643a6168bb95
+msgid "**Bank Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 43caa76660be4974adc4cb4638618591
+msgid ""
+"The verified customer IBAN linked to the partner record where funds will "
+"be debited *(e.g., `BE39 1031 2345 6719 - Adyen`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 79205670a15148c28b5aedc9fa7cde09 e7dc5aee16f84d999f7203d7a7fcd5b9
+msgid "**Format**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 866d631ec7484bf29ac23f5c97d29894
+msgid "The electronic direct debit standard *(defaults to `Sepa Mandate`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 2a7f6e79b5ba4e5e9361b2f125c10ff9 5a9327708e8b4083b19564542870a76c
+msgid "**Type**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f5c3c2f925844cca91871a66ac306e6f
+msgid ""
+"The recurring authorization scope: `Recurrent` (for recurring "
+"subscription or installment debits) or `One-Off` (valid for a single "
+"collection run only)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: a32a4a4052b647c4bf00f440dea44473 f9ef5dcb6e34492c9fc82df33c1bc8eb
+msgid "**Scheme**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: d6318e4bae024da8a4ad960f9c3e7d40
+msgid ""
+"The regulatory clearing framework: `Basic (CORE)` (for retail consumers "
+"and standard commercial entities with full refund rights) or `B2B` (for "
+"corporate entities without automatic refund rights)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f64f5e34fcb74553933ae8d75e99405e
+msgid "**Sequence Type for Next Debit**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 1deec7aab5154622a05bd631a7541908
+msgid ""
+"Controls the ISO 20022 XML mandate marker: `First` (for initial debit in "
+"a recurring series) or `Recurring` (for subsequent recurring debits). "
+"Automatically updated by CURQ after successful file generation."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 56159d224be04bc9aef4e274f45526fa
+msgid "**Date of Signature of the Mandate**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 499e43013f8f4385873085682e9e9071
+msgid ""
+"The calendar date on which the debtor signed the authorization agreement."
+" Required for legal compliance and statutory banking audits."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 2d35661c0f304df2b42c8d04e10ce2d2 fecd213ca7a245e1b8e3b9ba1b1e2622
+msgid "**Date of the Last Debit**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c76ee201301e4d9b817a509f97a152e1
+msgid ""
+"System-maintained timestamp recording the execution date of the most "
+"recent direct debit run utilizing this mandate."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 3da991b536b64df898851944b6e949f9
+msgid "**Scan of the Mandate**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 7a546e49a215407881750125a11ae8e4
+msgid ""
+"File attachment field allowing upload of the signed physical or digital "
+"mandate document."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:194
+#: 8fb2fdc464524d6fbc86fbcaf35bb21d
+msgid "11. Customer Banking Mandates List View Columns"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:196
+#: 1fab65ad54cd4e06b9b38e507e416230
+msgid ""
+"The Banking Mandates list view displays active and historical customer "
+"authorizations:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 67895003c09348068a50030988050875
+msgid "Unique mandate sequence number *(e.g., `BM0000009`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 2b21147f771d497e9f790fc481b3fffd
+msgid "The commercial debtor customer."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 3d6378eaff6d498cab1e0581f5f4ce3a
+msgid "Mandate transmission standard *(e.g., `Sepa Mandate`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 5acb3fe928cc40b38c2e8172481f3df2
+msgid "Mandate periodicity: `Recurrent` or `One-Off`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 9af42fffa5bb46cea53db2b7ce64f37f
+msgid "Regulatory scheme: `Basic (CORE)` or `B2B`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: ecb171a5dcb04ad8b6d94b4f40cb3006
+msgid "**Sequence Type**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c8fba68ffef14f1c9b14a2ed30f098f7
+msgid "Current sequence state: `First` or `Recurring`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c4d3c5c496db40d7b4818192f6d9fce5
+msgid "**Signature Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 790cb84c332b49cb9ffbcc5bc0157891
+msgid "Effective execution date of the mandate agreement."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 54d12486a3cd4972ab5f42a45aa0d001
+msgid "Most recent collection execution date."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 7ca8c4202ac74b358abb1d54e41b5821
+msgid "**Status**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: aa71a898053242339a2b36c9b2fd9a33
+msgid "Lifecycle state: `Draft`, `Valid`, or `Cancel`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:212
+#: bb9c9c4176be4842a4cbb02f4580fad0
+msgid "12. Banking Mandate Status Lifecycle"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c6af96c2ca754d09ac06d7a7af67b61d
+msgid ""
+"Newly initialized mandate prior to validation. Cannot be attached to "
+"debit orders or customer invoices. All fields can be adjusted."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 50248797782a421ebb39a1ca7138f9c8
+msgid "**Valid**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f23cabcc950f44a59db22e13daac5d4b
+msgid ""
+"Confirmed authorization active for direct debit processing. Fully "
+"eligible for batch pulling and transaction inclusion. Core banking "
+"identifiers locked; can be printed or canceled."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 9f3ac7897e004b518c78dda99a157108 a85a410264d24b70bb38838c9f17c411
+msgid "**Cancel**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 62c1b6a86e234c5297ba8d5bc99f47c5
+msgid ""
+"Revoked authorization. Excluded from all future direct debit generation "
+"runs and ineligible for transaction generation. Read-only historical "
+"record."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:222
+#: 8ad11f98faa446f9b6ec44b8c742249a
+msgid "13. Direct Debit Payment Mode Configuration Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:224
+#: 8cff7daa3e1a4e56bc82efce8b4dde1a
+msgid ""
+"Payment modes define automated bank settlement and matching rules under "
+"**Accounting > Configuration > Payment Modes**:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 2b2191f46ca44a4d9bade45a5747f987
+msgid "**Name**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: cde210d3c47e4891940d8815b8b2fcb2
+msgid "Descriptive name for the payment configuration *(e.g., `Direct debit`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 4d2d2b80177f4cf696e2a6e10edd716c
+msgid ""
+"Underlying technical execution sink *(e.g., `SEPA Direct Debit for "
+"customers`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 1207f56d2aee46be8d9feb67e74144f7
+msgid ""
+"Monetary direction: `Inbound` (customer collection) or `Outbound` "
+"(supplier disbursement)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 73ed1cca00ef402b8d8f8e395b680427
+msgid "**Selectable in Payment Orders**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 6be291bc066a4c3b9d1c1807f003dd1c
+msgid ""
+"Boolean toggle enabling this payment mode to appear in batch payment "
+"order creation dialogs."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f5003717f391446e85f430d42c208106
+msgid "**Link to Bank Account?**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 8dace66d88c3410684abf42460d840c4
+msgid ""
+"Dictates journal pairing: `Fixed` (binds directly to a specific bank "
+"journal) or `Variable` (allows selection across specified journals)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f6b5d8c53251433cbd875272b1a50ccb
+msgid "**Fixed Bank Journal**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: e79f718fe60744719f53fce0892321e5
+msgid ""
+"The specific financial bank journal linked when `Fixed` is selected "
+"*(e.g., `Bank`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0f189fbf769240a29d7de1b505ce20c2
+msgid "**Payment mode for refunds?**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 063a591f5cfa42d5b43243d5914c2393
+msgid ""
+"Boolean flag indicating whether this mode processes customer credit "
+"refunds."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f10cda3cd4bc4052a129a40f7e2ff6d3
+msgid "**Disallow Debit Before Maturity Date?**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 3a97704bef4645959459ee433a07cf72
+msgid ""
+"Enforces that debit orders cannot execute prior to the invoice payment "
+"term due date."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 894e89807f8e49ca80f8d0c47cd2b290
+msgid "**Default Payment Execution Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0413406e427047449f8169fe889ff8f4
+msgid ""
+"Controls execution date populating in batches: `Immediately`, `Due Date`,"
+" or `Fixed Date`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 5c03aa5b701e400d9ac99278044de37e
+msgid "**Group Transactions in Payment Orders?**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b40cb0c950df45cea13e7556973fb395
+msgid ""
+"Consolidates multiple invoices for the same debtor into a single "
+"aggregated bank transaction line."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 3346e2fae980409f96251fcfb42f6faf
+msgid "**Journals Filter**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f5d642e685ae459bab570f2cd9906076
+msgid "Filter restriction limiting eligible invoices to specified journals."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 43489235c80d47e8a6bcafb1bfb83d31
+msgid "**Payment Mode on Invoice**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 7089d3dd78164928ac420f6b8d279e36
+msgid ""
+"Matching criterion for pulling open move lines: `Same`, `Same or empty`, "
+"or `Any`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 2f88d7c3734d4c078a9c8b63f6732944
+msgid "**Target Moves**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c54a9da97aa74e72a8757497a8921f19
+msgid "Invoice status filter: `All Posted Entries` or `All Entries`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: aaa2945db3ad4289ab90ddf95e870ade
+msgid "**Type of Date Filter**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: fe0ff5ac346f4d2eb80b879b9f6a0eab
+msgid ""
+"Date criterion used for invoice maturity filtering: `Due` (due date) or "
+"`Move` (invoice date)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b88330baaad04b42a2a59101c27577b6
+msgid "**Show bank account in invoice report**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 7e894a770bfd45629e57dc4e7458dfd6
+msgid ""
+"Controls printing of debtor/creditor bank account on customer invoice "
+"PDFs: `Full`, `First n chars`, `Last n chars`, or `No`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b00417657b884ba1bd992bd7c317fc2e
+msgid "**SEPA Creditor Identifier**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: d87fdb5c290144e8b12c170480bfed67
+msgid ""
+"The organization Incassant ID *(e.g., `NL69ZZZ123456780000`)* required "
+"for compiling valid ISO 20022 XML direct debit messages (`pain.008`)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:247
+#: 66117cb63ccf4df49196605673de5c76
+msgid "14. Debit Order Batch Form Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:249
+#: fa51cc44e13b4e30ad381e708809f9f5
+msgid ""
+"Debit order batch documents group eligible customer direct debit items "
+"for electronic ISO 20022 XML export under **Customers > Debit Orders**."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:251
+#: bf16538c3321440393b53fcbba254b49
+msgid "14.1 Header Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 57b3824d0fdd47069cdbd9d2295650a4
+msgid ""
+"Sequential batch reference assigned automatically by CURQ upon "
+"confirmation *(e.g., `PAY0002`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 14b9fd42b5454ef4aeb4b11b937a4a8c c5003514b6004bd5b436a836771b71d4
+msgid "**Payment Mode**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c7ad8dc4b3564e72ba1a69711a87c598
+msgid ""
+"The direct debit payment configuration linking customer collection rules "
+"to the company settlement bank account *(e.g., `SEPA Direct Debit for "
+"customers (Bank)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0eb5ca42ddbd466bb00c3d6b6fe8cef6 9e00fa50e50245339c161348279a7f4e
+msgid "**Bank Journal**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 79ee9ae497354727affe212a082198d8
+msgid ""
+"The financial liquidity journal recording the clearing entries. "
+"Automatically populated from the selected payment mode *(e.g., `Bank`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: ef1ea631bb854289b5332e7c8908c56e
+msgid ""
+"The organization IBAN receiving the collected customer funds *(e.g., "
+"`NL93 ABNA 0417 1643 00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: d16e421db5dc486ca23b33cb73615a54
+msgid ""
+"The monetary direction of the batch order *(defaults to `Inbound` for "
+"customer collections)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 964a83a785ea4f2b95f1ef766a66d551 9ec52abff5fc4b52940756de95099a0f
+msgid "**Payment Execution Date Type**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 66a50e3f4a4a4cdf8c205aaaed776e39
+msgid ""
+"Controls transaction scheduling *(defaults to `Due Date` to respect "
+"invoice payment terms)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:262
+#: f11a951cd839476b9010190003bbe648
+msgid "14.2 Transactions Tab Table Columns"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:264
+#: b31f418220be4eb68d24877e3751e6a5
+msgid ""
+"The Transactions tab displays all individual customer collection items "
+"assembled into the batch:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 2820f9af9c714a769a8c0d066da98eac 3bbe676a77e042be88f1067833991fdd
+#: 82bed82446334134bda8267203de5b2f be94930d57c241e0a637bd9917565a96
+msgid "**Payment Reference**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: d9524e299a4645bb9986d40216800386
+msgid "Internal collection line identifier *(e.g., `P00002`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 5cf684c9da004f458a92ccd8eae62f0e
+msgid "The customer being debited *(e.g., `John Doe`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: bf2db1bac15249499e97ec5f09931f57
+msgid ""
+"The monetary figure to collect in transaction currency *(e.g., `€ "
+"252.89`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: a40997be9a22453f9b5a6b4458731183
+msgid "Currency denomination of the collection *(defaults to `EUR`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: ce563afef3b04a598a9adc806a5dddc6 e76a5a4eecb74f0dba6cbf17ba925c0f
+#: eca4bbcb64b34c9f8ceba5fe90efc9b1
+msgid "**Partner Bank Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: d601e72521d441ab85907e881ce8826b
+msgid "Authorized customer debtor IBAN *(e.g., `BE39 1031 2345 6719`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0eb1287dacf843caabe4060255ff8471 92956eed83584274ab2cf2dd5ce6b486
+#: a53c877e89de4b9d80b26cce0f06a5d5
+msgid "**Communication**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 1f84b852a51e4689b018a318369617a7
+msgid ""
+"Remittance narrative transmitted to the debtor bank statement *(defaults "
+"to customer invoice number `INV/2026/00006`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 7b29f37a791748ee8fa382f01f6cfdbc
+msgid "Lifecycle status of the individual line: `Draft`, `Confirmed`, or `Paid`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:276
+#: 3905d8b764044bd4bba2fa573d8e9c0e
+msgid "14.3 Other Information Tab Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:278
+#: 0e5e9caa87044240aeb0210678d2a0d4
+msgid ""
+"The Other Information tab configures electronic file generation metadata,"
+" banking protocol flags, and batch settlement options:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: d3869e849ae44dbcbb006c0edcaedc3d
+msgid "**SEPA Payment**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f8b35b0d727e45528b4416dd029f2237
+msgid ""
+"Checkbox indicating that the batch conforms to European SEPA direct debit"
+" standards. Automatically enabled when selecting a SEPA payment mode."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0f05b7efb1364a2eb781da57ebd80790 e13d865c47c541bf9489f5abfac38cbb
+msgid "**Batch Booking?**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 14c54077f0d948139adf04f8297d3fca
+msgid ""
+"Checkbox determining whether the clearing bank reports the collection run"
+" as a single consolidated bank line or separate individual transaction "
+"lines."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 99e29d5496b94625a460043e1466167d f994076f9e6346b3a00906675b0ac5da
+msgid "**Charge Bearer?**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 2ba8f575cfcb4e19bb0508c5dd6c8222
+msgid ""
+"Specifies which party incurs banking charges *(defaults to `Following "
+"Service Level` according to SEPA scheme rules)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: bd05a25f703442df8f469247fb0ee69e
+msgid "**Number of Payment Transactions**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 1760b3181d1247e09725e1114265b2a9
+msgid "Total count of distinct customer debit items bundled into the batch order."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 1c4809e147fd429d83beb0a29c5485a9 2133b0b760ee43a98804e856c3ef5a3c
+msgid "**File Generation Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: a526fd54ae9d4026a54261681b5833c3
+msgid "Timestamp recording when the ISO 20022 XML file was exported."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 6baaf348e04c4d8a9de546be79e608c3 e8516c22fa8843d9a377b37b9807d4c6
+msgid "**Generated by**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0226629f6d3b4cda83efb6c39a850dfd 5d50fd75b90c4af487b1227d18fb172a
+msgid "The user account responsible for compiling the electronic banking file."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 37875174dd0b4e9fa6fa0f2900c3f8d6 9bd7246c4f2a488d92918ce867c64cc7
+msgid "**File Upload Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: eccaf5ba05dc4e80a6228a6c7c24bbfc
+msgid ""
+"Timestamp recorded when the user marks the file as successfully uploaded "
+"to the banking portal."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f8bd13e7a30a41c6ba40735384aed0e4
+msgid ""
+"Optional internal narrative or audit label explaining the debit order "
+"collection batch."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:293
+#: 204a12c6df494d0abcefad5a30a8a009
+msgid "15. Debit Order Transaction Line and Modal Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:295
+#: 670a922c7ee9435791143a7cf254e725
+msgid ""
+"Clicking **Add a line** in the Transactions tab opens the **Create "
+"Transactions** modal to configure or review an individual direct debit "
+"item:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 41718463cd514c92b3005215544f76e7
+msgid ""
+"Reference transmitted with the payment instruction *(e.g., customer "
+"invoice reference `INV/2026/00006`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0f7aa78bc991484f87c5f88ef81cbcf2
+msgid "**Journal Item**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 7faf93178bda436eaf1427bbcd09321d
+msgid ""
+"The specific unsettled customer receivable journal item (`1101010 "
+"Handelsdebiteuren nominaal`) selected for direct debit collection. Auto-"
+"populates counterparty, mandate, bank account, and amount details."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 5426eaacde9249d48063e29cb4137e39
+msgid "Scheduled settlement value date for the specific transaction line."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 5f0b30ee8fef489bb04a310d71f680d7 c3756c44792a4ee299d8f33e7921ef19
+msgid "**Due Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 3cfe04e7915b4e2d948b0dbefed1a20f
+msgid "Maturity date derived from the linked customer invoice terms."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b39aae4ecf45473ea9c76acfa9dc722d
+msgid "The transaction collection sum in transaction currency."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c8f17db349ae4c3ba9a4c623f0bb58be
+msgid "**Amount in Company Currency**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: ca38e8235b74427a9a7b8b76eeefed12
+msgid "Collection amount converted into the base ledger currency (`EUR`)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 8dd08817a3184b9eba4cabbe8fe35bb9
+msgid "**Currency of the Payment Transaction**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: aea54905d6034cfb9ece1802f933ef9a
+msgid ""
+"The currency denomination applied to the transaction *(defaults to "
+"`EUR`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: cc747101a5874ae19c6b2b312a6fcb4a
+msgid "The customer entity being debited *(e.g., `John Doe`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f15ca315ef154862808bb4fc461c4100
+msgid "The authorized customer IBAN registered on the partner profile."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c3669b48255b487bb4c4e83fa5c434c7
+msgid "**Direct Debit Mandate**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c3f8a79d1bf14cbb95fad75262b1f4f8
+msgid ""
+"The validated SEPA banking mandate reference authorizing the debit "
+"*(e.g., `BM0000009`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: d853d6c042d949128f1321a8b796151c
+msgid "**Priority**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 312e205b0fff42b0beba47ba6c7e64b4
+msgid "Banking execution urgency level *(defaults to `Normal`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c7c1fb5bf73b4a658ea5d01f74418ff9
+msgid "**Local Instrument**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 2df0aff6e3af4824b1e691f476dadf6b
+msgid ""
+"SEPA scheme identifier *(e.g., `CORE` for consumers/businesses or `B2B` "
+"for inter-corporate collections)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 2eeb70187d8c4a22af71d4738374ea96
+msgid "**Category Purpose**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0dd5b2a7996f4e89a889550d86ab39c2
+msgid "High-level ISO 20022 business classification code."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 03b1ae07db4743e9bb66397072e546ad
+msgid "**Purpose**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 49e01762df674ed7a1cf97caff838b81
+msgid "Detailed ISO 20022 transaction reason code."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 932bec5ab1ef4aee9e1385f8524ed85a
+msgid "**Communication Type**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 23f85af7189145c28939188da57cfe54
+msgid ""
+"Remittance format: `Free` (unstructured narrative) or structured "
+"reference."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c830f01c71c1461d81fc19d7f65de4c4
+msgid ""
+"Remittance narrative stamped onto the customer's bank statement "
+"*(defaults to invoice number)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:318
+#: 2061241f5930416e9cfbb100434c7dd2
+msgid "16. Debit Order Status Lifecycle"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: a2fce4bb8be643a1ae454be7e24df95e
+msgid ""
+"Initial order creation and line assembly. Invoices remain in **Posted** "
+"status with open residual balance. Lines can be freely added, modified, "
+"or removed."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b6b0e8e696274937b72e7bee7b03ad47
+msgid "**Confirmed**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 337cf0fca9fa4697bf7d1f1d2a1220cc
+msgid ""
+"Payment lines validated and locked for electronic file compilation. "
+"Invoices remain in **Posted** status reserved for direct debit batching. "
+"Parameters locked."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 366fb73960ca4da9bf19c38fa6a510b6
+msgid "**File Generated**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: bc868585fc2640a5bee6246e5e0e9c98
+msgid ""
+"The ISO 20022 XML batch file (`pain.008`) is compiled and downloaded. "
+"Invoices remain in **Posted** status awaiting bank execution. Output file"
+" is fixed."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 223d2cca70e641fea3a9a5e0921a59c7
+msgid "**File Uploaded**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 460e9c14c7024e14b0ae275ad3a3f836
+msgid ""
+"Confirmation that the XML batch was uploaded to the commercial banking "
+"portal. Invoices remain in **Posted** status with a linked **Payment "
+"Lines** stat button until cleared via bank statement reconciliation."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:329
+#: 61f95a9cc5b6484d8d0a4c5a2bc56474
+msgid "17. SEPA Direct Debit Payment Transaction Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:331
+#: 7fda720eabc74cec9b25734b232ab487
+msgid ""
+"Payment transactions represent the individual customer execution records "
+"generated under batch debit orders and viewed via the **Payment Lines** "
+"stat button on invoices:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 771d2836b78e47d0885a655ebe85425a
+msgid "Monetary direction *(defaults to `Receive` for customer collections)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: d9806e76688d47c1b44f97171d42a252
+msgid ""
+"The legal debtor partner record linked to the transaction *(e.g., `John "
+"Doe`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: d8fa25f86ed442e3984c7d49b56e9815
+msgid ""
+"The financial sum collected in transaction currency *(e.g., `€ 252.89 "
+"EUR`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 2d6dc290653846999aac57cc3cef559a
+msgid "Value date assigned to the payment transaction *(e.g., `10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: d78913fdf2bc4860be9a6b5e008a8d81
+msgid "Internal payment batch identifier *(e.g., `PAY0002`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f60a671905444dca8b48f2350a714d0b
+msgid "Source commercial document reference *(e.g., `INV/2026/00006`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: ef3b36efa469419ab9d7960424fcf0c3
+msgid "The financial liquidity journal handling the transaction *(e.g., `Bank`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: aacfa53275f44e6faf5e411b49c719ff
+msgid "The organizational branch or division assigned to the entry."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b49f29ea3e1549bf91512e7ff8c53aeb
+msgid "Technical payment handler *(e.g., `SEPA Direct Debit for customers`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: ef7e61bd89e9472aa27abade614f294d
+msgid ""
+"Lifecycle stage: `Draft` (unconfirmed), `In Process` (staged), or `Paid` "
+"(cleared)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:348
+#: f05a47d5050c40b0a788fdebabd8a605
+msgid "18. Vendor Payment Order Batch Form Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:350
+#: b44855ea3f8c4c0db8f98f1199ff81e5
+msgid ""
+"Payment order batch documents group eligible supplier bills for "
+"electronic ISO 20022 XML credit transfer export under **Vendors > Payment"
+" Orders**:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:352
+#: 04a553e78abe40b4a389d54a22805db0
+msgid "18.1 Header and Form Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 7b7f114a184d4fadb9b75d7b6b5c5685
+msgid ""
+"Sequential batch reference assigned automatically by CURQ upon "
+"confirmation *(e.g., `PAY0001`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b9cfa2ce48ca44c6afd3f8416ed0c5d0
+msgid ""
+"The outbound disbursement payment configuration linking supplier payment "
+"rules to the company settlement bank account *(e.g., `Manual` or `SEPA "
+"Credit Transfer`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: a5a9d26c8871430f8807254c5d93ea84
+msgid ""
+"The financial liquidity journal recording the outgoing clearing entries "
+"*(e.g., `Bank`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 772b20a7c70e4072b9bb593b160b6e87
+msgid ""
+"The organization IBAN disbursing funds to suppliers *(e.g., `NL93 ABNA "
+"0417 1643 00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: e33c856cdaeb40d5bd1a41d4f1054210
+msgid ""
+"Checkbox determining whether the clearing bank reports the payment run as"
+" a single consolidated debit on bank statements or separate individual "
+"transaction entries."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: ab628195bf644ae7bb3d86773d4ecb11
+msgid ""
+"Specifies which party incurs banking charges *(defaults to `Following "
+"Service Level` according to European SEPA scheme rules)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: d5b59a0bebd945f7aaaf1d22ac3861f5
+msgid ""
+"The monetary direction of the batch order *(fixed to `Outbound` for "
+"supplier payments)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 5b4aac5ac5ad45aea293755240f6d306
+msgid ""
+"Controls transaction execution scheduling *(defaults to `Due Date` to "
+"respect supplier invoice payment terms, or `Immediately`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: a93e1cc77e6548e7a0e930e30dce7d90
+msgid ""
+"Timestamp recording when the ISO 20022 XML credit transfer file was "
+"exported *(e.g., `10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 12f47c67699c4f05a1ad83647ca8dec6
+msgid ""
+"Timestamp recorded when the user marks the file as successfully uploaded "
+"to the banking portal *(e.g., `10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 7ac27d40f433402498f63c93141df144
+msgid "Optional internal narrative or audit label explaining the payment run."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:369
+#: e6347c9dd8454e3eb6310482ec11386b
+msgid "18.2 Transactions Tab Table Columns"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0b75953eaf09454aaf86366b446d78bb
+msgid "The supplier receiving payment *(e.g., `Acme Technologies`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 9e33a62e353747d28eaf01d1626a9468
+msgid ""
+"Mandatory remittance information transmitted to the supplier bank "
+"statement *(e.g., `BILL/2026/10/0001`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: acb0139f7eb34ceea90ede41a94a226d
+msgid "Recipient supplier IBAN registered on the vendor contact profile."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: dfce6d20038e453c9e05090085233ad1
+msgid "Contractual payment term maturity date *(e.g., `10/27/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b418d671ecc641bbafa31ef1edc2e49e
+msgid ""
+"Scheduled settlement value date for the payment line *(e.g., "
+"`10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: bb18a4faab53410bb7e24d9bca5ee443
+msgid "The transaction disbursement sum in currency *(e.g., `€ 99.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f380b52c14b34a3c8e42546d90ae0b25
+msgid "Internal system transaction voucher sequence *(e.g., `PO0001`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:381
+#: c5401906105c40a484b60c998c97b4d4
+msgid "18.3 Action Buttons and Lifecycle Controls"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0ebafcfd056541cd9df8288cdeee9786
+msgid "**Create Payment Lines from Journal Items**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 7ff1723f25ae4efb8ff731b731271433
+msgid ""
+"Opens the batch retrieval wizard to query open vendor payable items "
+"across specified due-date ranges."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 5e6e7f54bce1428099991cfe7452eeca
+msgid "**Confirm Payments**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b7999bd6bdbe4a11b28a58d7a201f27e
+msgid ""
+"Locks payment lines, assigns batch identifier *(e.g., `PAY0001`)*, and "
+"advances order to `Confirmed` status."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 5f50b8ff64414e9cb5117b3f34071bae
+msgid "**Generate Payment File**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: ced6deda47f54588ab8398af52b9a5f6
+msgid ""
+"Compiles the validated transaction lines into a standardized ISO 20022 "
+"XML credit transfer file (`pain.001`) and advances to `File Generated` "
+"status."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 637f39caffbe45889d854d8d14320b96
+msgid "**File Successfully Uploaded**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 55053dc0433648babb4d1ca478102218
+msgid ""
+"Confirms batch upload to the commercial banking portal, records `File "
+"Upload Date`, and advances order to `File Uploaded` status."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: af1a364aa9894d3988b3f8a110083ca9
+msgid "**Cancel Payments**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: cdb7445670344c4999af9a05af65fe40
+msgid ""
+"Voids an unexecuted payment order and releases attached vendor bills back"
+" to open status."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:393
+#: f8656e4cbc46489eb9d2c1502c150e38
+msgid "19. Lock Dates Dialog Field Definitions"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:395
+#: f5e309cc5f784ebd813690574656fb29
+msgid ""
+"Navigating to **Accounting > Lock Dates** opens the configuration dialog "
+"used to define sub-ledger restrictions, tax period locks, and statutory "
+"fiscal year closing boundaries:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:397
+#: 4153f2d3424d40fba1fcb9eab29102c6
+msgid "19.1 Reversible Lock Dates"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 324cafed0c5d4a2a983ee4b7e8cb88bb
+msgid "**Sale Lock Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: fbc960bd1b134aa1b94885584a6f9697
+msgid ""
+"Cutoff date restricting customer invoices, customer credit notes, and "
+"sales journal items. Prevents creating, modifying, posting, or cancelling"
+" sales entries dated on or before this date. Can be modified, advanced, "
+"or cleared at any time by authorized financial advisers."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 3e5bbe8cd798447c8d623b4e6eb4b384
+msgid "**Purchase Lock Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 2e0517a436ac430cb64a51c1120e2a5d
+msgid ""
+"Cutoff date restricting vendor bills, vendor refunds, and purchase "
+"journal items. Prevents creating, modifying, posting, or cancelling "
+"purchase entries dated on or before this date. Can be modified, advanced,"
+" or cleared at any time by authorized financial advisers."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 4e5acdfccd194486b9823f964dd68209
+msgid "**Tax Return Lock Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: cfb34842661f4bb3b376bdbd4f8c3b1c
+msgid ""
+"Cutoff date locking all journal entries and lines bearing statutory tax "
+"grids *(e.g., Dutch BTW rubrieken `1a`, `1b`, `2a`, `3a`, `4a`, `5b`)*. "
+"Cannot be set to a future date relative to the current system date. "
+"Ensures transactions included in submitted tax returns cannot be altered."
+" Can be adjusted by advisers if a formal supplementary declaration "
+"(*suppletie*) is approved."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 26595c65bd7a44618ad9f1a7f8069a94
+msgid "**Global Lock Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 9e77ce214f454514ba0200965a9decb4
+msgid ""
+"Operational cutoff date restricting non-adviser users *(e.g., billing "
+"clerks, sales officers, purchasing agents)* across all journals. Prevents"
+" creating, editing, posting, or cancelling transactions dated on or "
+"before this date. Users with the **Adviser** role retain permission to "
+"record adjusting journal entries behind this date."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:406
+#: bf5b93452a454683b34c6b4f10995387
+msgid "19.2 Irreversible Lock Date"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 436bc294744b4b4785b1503787d4a340
+msgid "**Hard Lock Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 61c8989c60d54afda1ed35cf0f9f5646
+msgid ""
+"Permanent, company-wide statutory cutoff date. Completely and "
+"irreversibly locks all journal entries, general ledger moves, and "
+"documents dated on or before this date. Must be on or before the current "
+"system date (cannot be set to a future date). Once saved, no user "
+"*(including system administrators, controllers, advisers, and root "
+"accounts)* can modify, post, unpost, cancel, or reconcile entries prior "
+"to this date. This date cannot be moved backward or cleared."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:412
+#: a41690254f094c0ea6fbfb8e67042062
+msgid "19.3 Dialog Action Buttons"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 4d8b61bf71284277adf678f43578ab88
+msgid "**Update**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: dddbe5d3253e4382bd7f72392627641b
+msgid ""
+"Commits the configured cutoff dates to company parameters and immediately"
+" enforces validation rules across all accounting workflows."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 8975788227f541a78f1bb933472c4e52
+msgid ""
+"Discards any unsaved changes and closes the dialog without modifying "
+"active lock dates."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:421
+#: 8d409480a9e74c29a89d31d347a2429b
+msgid "20. Cost and Revenue Spreading Field Definitions"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:423
+#: e5a57e63ec3c44b4988e6444ff1e993e
+msgid ""
+"Spread tables and templates govern automated deferred revenue and prepaid"
+" expense amortization schedules in **Accounting > Spread "
+"Costs/Revenues**:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:425
+#: 4f954987e76843b28b9f85bb12041916
+msgid "20.1 Spread Board Header and Form Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c4265fe75c9441f4a5dc4593cd91b89c
+msgid "**Spread Board Name**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 32c77a881656481dbb89d3ea667506bf
+msgid ""
+"Descriptive identification label of the spreading schedule *(e.g., `One "
+"year offices cleaning contract` or `Annual SaaS License Deferral`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0b8619c0cf784018b98ac906c002a4f7
+msgid "**Spread Template**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 7549fb691ed0466d91bc8920fe2ab7b0
+msgid ""
+"Optional pre-configured template populating repetition count, period "
+"type, and default ledger accounts."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 1df033ddb64646db9ecec36a9302489a 408e86824cf541dbbaca78b7c0497fc0
+msgid "**Invoice Type**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 46acb4fdebf043a3a597db0f5c1adb99
+msgid ""
+"Distinguishes whether the schedule governs customer sales income "
+"(`Customer Invoice`) or vendor expense prepayments (`Vendor Bill`)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: cc9ec3f9379840c48a4d2f322b91074f
+msgid "**Debit Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 85a0ec6bc87e4a3dadb1ce4cf3782f44
+msgid ""
+"For deferred revenue: the Balance Sheet liability account debited each "
+"month (`2101010 Vooruitontvangen bedragen`). For prepaid expenses: the "
+"P&L operating expense account debited each month (`4301010 Huurkosten`)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: d017b94bea4240099a0bd0c1f5cb99a5
+msgid "**Credit Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 8f411cd0b3af469da547ac58dd274141
+msgid ""
+"For deferred revenue: the P&L operating revenue account credited each "
+"month *(e.g., `8010100 Huuropbrengsten` or `8001010 Omzet`)*. For prepaid"
+" expenses: the Balance Sheet asset account credited each month *(e.g., "
+"`1301010 Vooruitbetaalde kosten`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 1eb4feb1cbf34740bfb7dad5331cc97b 32cab34d4a024e2b8e46e6f02f835069
+#: 4717021e208f415692464faf2fe773da 62c5a756d91d497ba3084f6b77dbed8c
+msgid "**Journal Entry**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c1d40fd3a0e64a0ab573310ad84501d3
+msgid ""
+"Read-only reference displayed when linked to an originating commercial "
+"invoice or bill *(e.g., `Draft Invoice`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 461bb817dcf94375b2eb045b33b257ae b50cbf98c5264ce39f4cb738917f0fcb
+msgid "**Invoice Line**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: fe1575c22c6f4fc4a8c25cf05de75c4a
+msgid ""
+"Read-only reference to the specific product line item tied to this "
+"amortization schedule *(e.g., `Cloud Hosting Standard`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 9fd3bc44caaa4964a4e1215714a78a3e
+msgid "**Estimated Amount**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: a2423651d0784a9d894fa032ccd1a85e
+msgid ""
+"Initial projected financial sum to be amortized before document linking "
+"*(e.g., `1,200.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c4b703525e334af7a084774c3025982c
+msgid "**Total Amount**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: bc19016b454a4ba8b1df1a9b49434016
+msgid ""
+"The actual net monetary value derived from the linked commercial invoice "
+"or bill line *(e.g., `-1,200.00` for revenue deferral)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: cf4d35afe9fc40cf9ac4cdad694580b3
+msgid "**Auto-post lines**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 444e38698e4242439a741ced39d891bb
+msgid ""
+"Checkbox controlling automatic confirmation. When enabled, CURQ posts "
+"recognition journal entries automatically upon their scheduled dates via "
+"automated background crons. When disabled, entries remain in `Draft` "
+"status for manual accountant validation."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 6915790effff4d4e96cb2e1656977154
+msgid "**Number of Repetitions?**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 06be2ceb3ff5431ea0f49bf5467380f6
+msgid ""
+"Total number of amortization installments *(defaults to `12` for an "
+"annual schedule)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: da34fc14be2844bea3294f36616594b1
+msgid "**Period Type?**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 47979c33f6f94b74ba14b43e421a1a3b
+msgid "Frequency of recognition intervals: `Month`, `Quarter`, or `Year`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f7f2d443b9204351823de089b9204bac
+msgid "**Start Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 75277b02543d445e81f3ece3d4acd366
+msgid ""
+"Inception date of the amortization schedule *(defaults to the start of "
+"the year or current month, e.g., `01/01/2026` or `10/01/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 15032ad5699b49acaeb3e8ce3c166bc6
+msgid "**Calculate by days?**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: efe1189c9f73455493fdd44b76b815df
+msgid ""
+"When enabled, CURQ weights monthly recognition installments by the exact "
+"number of calendar days in each period rather than dividing the amount "
+"into equal monthly slices."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 4c3e49958cb54ba8a830c74fd3323322
+msgid ""
+"Base currency of the amortization schedule *(configured in the "
+"**Details** tab, defaults to `EUR`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: a507f918d360474f857760c502574731
+msgid "**Analytic Distribution**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 358b2a506b444f2aa7ccfded2e50de67
+msgid ""
+"Cost center or analytical department tag assigned to recognition entries "
+"*(configured in the **Details** tab)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:446
+#: 4b12571b7f8541ac92f96908b4df0d26
+msgid "20.2 Spread Lines Tab Columns and Summary Totals"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0ae7e56c5f824154868d0e88123b871e
+msgid ""
+"Sequential installment identifier *(e.g., `Annual Cloud Subscription "
+"2026/1` for period 1)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 4be4df33514b445f961c278ddf20b17b
+msgid ""
+"The calculated periodic portion amortized within that specific interval "
+"*(e.g., `100.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 491c8d332f314d5aa512205cb37684e8
+msgid ""
+"Accounting date on which the periodic installment is scheduled to post "
+"*(e.g., `10/31/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 81f876ead5fd474d9fccab21d42d72a7
+msgid ""
+"Direct link to the generated accounting voucher once posted *(e.g., "
+"`MISC/2026/10/0003`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: d0e044784bc646979bb9b5cd396cb3ed e315a283ed994499ad2977d9ec436bfe
+msgid "**Create Move**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 58345c9010db43f9a9ba7264f4e445ac
+msgid ""
+"Action button to post an unbooked recognition voucher to the general "
+"ledger."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 18f638282ab54c68b0776d29489d6819
+msgid "**View Move**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0e2eba0be7844ea2b1922c95cc39fab9
+msgid ""
+"Opens the posted accounting journal entry to review debited and credited "
+"accounts."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: ff5c2ae45e564d3d81be54f1c8ece33b
+msgid "**Delete Move**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: ba58939aa2e04581a51f60e991404e86
+msgid ""
+"Voids and unposts the generated journal entry, returning the line back to"
+" draft status."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 16d6b650fb524d7489df612a90977037
+msgid "**Unspread Amount**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: d0e022bce68b4ef996abb5bb0bedd5da
+msgid ""
+"Financial sum remaining to be divided into recognition schedule rows "
+"*(reaches `0.00` upon recalculation)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 04d5f254f0484d8ea78e8b564bb9c983
+msgid "**Unposted Amount**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: ec5157471e4f4055bebb2c02216140e7
+msgid ""
+"Total outstanding balance across all future installment lines that have "
+"not yet been posted to the General Ledger."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:461
+#: 83895178f03d4ae885e688d82afdc793
+msgid "20.3 Link Invoice Line with Spread Board Modal Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 831ceca296084f2d9eec21ff049262d7
+msgid "Commercial document type *(fixed to `Customer Invoice` or `Vendor Bill`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: be6ff7cb45b44a1c929d66be2ff3299a
+msgid ""
+"Reference to the originating commercial invoice or bill *(e.g., `Draft "
+"Invoice`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: fbf2b62268b84f76a43431c6d73138e1
+msgid ""
+"Specific commercial line item being linked to the amortization schedule "
+"*(e.g., `Cloud Hosting Standard`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: ad2ece5abe7d489bb12b85cef2de2da9
+msgid "**Spread Action Type**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 2de9b7aa91f1456096d53a86aae2107a
+msgid ""
+"Radio selector determining the creation method: `Create from spread "
+"template` or `Create new spread board`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: ed1ca74ccf57410384e44d4b9a8d0930
+msgid "**Spread Board**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b1896707b7324cfeb4afbabacac9a88a
+msgid ""
+"Dropdown selector to choose an existing unlinked spread schedule *(e.g., "
+"`Annual Cloud Subscription 2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:471
+#: 4d1acc2138c647e9b3d0f8a230efeb09
+msgid "20.4 Spread Table Action Buttons"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 2724b8228ecc41a69e6d25348c42199b
+msgid ""
+"Generates the individual accounting entry for a selected spread line "
+"installment."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: e9a05d4471204b18a6e7aa31645fe754
+msgid "**Create All Moves**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: e6cdd57f1d4049f0b015eb06bac077d8
+msgid ""
+"Compiles and posts accounting vouchers for all remaining unbooked spread "
+"lines simultaneously."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: d4772047b12d4816a257532774cfa7d6
+msgid "**Recalculate unposted lines**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: e562879cb1e6400bad6621a40c3f60e3
+msgid ""
+"Updates dates and values for future unposted lines without altering "
+"previously posted historical entries."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 5c95850947f14c72bd717d6233778290
+msgid "**Recalculate entire spread**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c4aa0c167ab54b5eb69ade52bd47bafb
+msgid ""
+"Completely recomputes the entire amortization schedule from the original "
+"start date."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: cce74dd2fc24487abe7336c6821e9cd8
+msgid "**Undo spread**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b756bcd836ab4f21ae8f09ebc96aece9
+msgid ""
+"Clears all calculated installment lines and returns the spread table to "
+"an empty draft state."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: cf4b29563fb2446dbc7b7db4ebb928fe
+msgid "**Unlink Invoice Line**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 710288f29bf841eaac4c53c746962b9e
+msgid "Disconnects the spread table from the source invoice line."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:484
+#: 5db9489966cd4387b8d1fc4ac490e372
+msgid "21. Analytic Items Ledger Field Definitions"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:486
+#: c22efee09c744ac889b7eeea70b2508e
+msgid ""
+"Analytic items track managerial cost and revenue allocations across "
+"project dimensions without affecting the statutory double-entry general "
+"ledger under **Accounting > Accounting > Analytic Items**."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f0c6aac9588849a5b5637688c8fd1f81
+msgid ""
+"Calendar date on which the operational expense, timesheet hour, or "
+"revenue occurred."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: caee9b91c17c4543bcb28cdee07f8a41
+msgid ""
+"Operational narrative or task description *(e.g., `Server setup`, "
+"`Frontend project setup`, `Time Off`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 54ca94cbc6c44a73b53b0cd7f6c393ac
+msgid "**Project**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 24bc5f86e96d417188734693dbec264b
+msgid ""
+"The assigned analytical account, department, or project cost center "
+"*(e.g., `Development`, `Internal`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 5e8deb34d53c49aa8aa9c2133e60dbc5
+msgid ""
+"Financial impact attributed to the analytical account in company currency"
+" *(positive for revenue/credit allocations, negative for "
+"costs/expenses)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 7234d6655f204762a881eb48fb2ad884
+msgid "**Financial Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: e6b2c4516f3a400aac3eba81decd3127
+msgid ""
+"Optional link to the statutory general ledger account associated with the"
+" origin move line."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: d7d9b076bffa4998ba4e368d9cfef30f
+msgid "**Unit of Measure**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: baa0e6294a4c407f8406ab1620f0b4ea
+msgid ""
+"Operational unit used when tracking quantities or time *(e.g., `Hours`, "
+"`Units`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 67b962e4f46b4b1196f7ee669e3d9992
+msgid "Optional counterparty associated with the operational activity."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 50054335ebb848c393a74b437568daff
+msgid "**User**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c626ba8edf4547c6a1f969d83a2a3c01
+msgid ""
+"System user who performed the activity, logged the timesheet, or created "
+"the entry."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:501
+#: 39746087252d475b969f152061ce3dcc
+msgid "22. Global Journal Items Ledger Field Definitions"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:503
+#: ee9a689d69774309aa4d5cd401e84bbc
+msgid ""
+"The global ledger under **Accounting > Accounting > Journal Items** "
+"aggregates all debit and credit moves across all journals:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 890d9f3d5e8c47e2bb3bf891b8320ce1
+msgid ""
+"Legal accounting date on which the journal item posted to the general "
+"ledger."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 81ebe4a5f7df4c9e9b7eeb054df4045c
+msgid ""
+"System document sequence reference linking directly to the parent "
+"balanced voucher *(e.g., `INV/2026/00007`, `BILL/2026/10/0003`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 42b9f7da53b74ca59096468acdc1d269
+msgid "**Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 40ee4af72f09454dba6dd9b3cc90e2a0
+msgid ""
+"Chart of accounts code and description debited or credited *(e.g., "
+"`8010100 Netto-omzet`, `1101010 Handelsdebiteuren`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: adff202463194e4ca478cfd24d681bf6
+msgid "Branch or departmental entity responsible for the accounting transaction."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 431d863c18574e7f9c35f1df119a26e7
+msgid "Commercial counterparty customer, vendor, or employee linked to the line."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 93683205aadc4f279123031bd5de949e
+msgid "**Label**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 872d4a5e93e34ce69d0a72a49daaa3bd
+msgid "Detailed transaction narrative or invoice line item text."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 21afa133075049f584a88f3b3d05c5d7
+msgid "**Debit**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 7379229f998b48228c5df34c1f62d644
+msgid "Positive financial sum debited to the account in company base currency."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0e35da0dcbe546acbfc973cac112daf9
+msgid "**Credit**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 68e46197f80747258a3319c77be9b377
+msgid "Positive financial sum credited to the account in company base currency."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: a1a88eb78f80496495e28314a94dfd6f
+msgid "**Matching**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: a0ebb7631ccd489193cd191346caeac4
+msgid ""
+"Reconciliation matching code assigned when the line is reconciled against"
+" an offsetting entry *(e.g., `P6`, `5`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: a00e4251fbea40258360e86aa61ce91d
+msgid "**Preview**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b3f3d8a371e042e8868b6991894a4e08
+msgid "Quick-view preview link for transaction attachments or PDF vouchers."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:520
+#: 9a2a61e84cde407fa639efeb131bde27
+msgid "23. Secure Journal Entries Parameter Definitions"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:522
+#: c18993069aec48a6aa77faaa8df97ecb
+msgid ""
+"Launched under **Accounting > Accounting > Secure Entries** to "
+"cryptographically lock historical posted entries:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 87a1cf533c6c4624b51a66a9b8731552
+msgid "**Secure entries up to**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: fd82f50d1e8b41c9b3842e6bce5ab3b0
+msgid ""
+"Date boundary defining the inclusive cutoff date up to which all posted "
+"entries are permanently locked."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b769c368b94641b48e1e59400369206e
+msgid "**Secure Entries**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 817ea632d5184bf4a50896e76cb63638
+msgid ""
+"Action button computing SHA-256 hash chains across all prior moves, "
+"making them legally immutable."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: bdc147d13e1148859334b9068dd860f5
+msgid "**Discard**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c5034feb7b4244158be055ad4c2238ae
+msgid "Closes the security wizard without applying the cryptographic lock."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:532
+#: ae666237655b494b94e989c6b02a4b87
+msgid "24. Accounting Dashboard Journal Cards Data Dictionary"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:534
+#: 1addfa4da76141b38853412b8ee72f36
+msgid ""
+"The Accounting Dashboard at **Accounting > Dashboard** displays 12 "
+"interactive cards representing the company's core and specialized sub-"
+"ledgers:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: ea065d2f394e41b68e72c82cf58530fa
+msgid "**Customer Invoices**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 98f794f9d70d4b4e9757656b2a1586b6
+msgid ""
+"Sales sub-ledger tracking customer receivables. Features real-time aging "
+"bar charts and counters (`To Validate`, `Unpaid`, `Late`). Action button "
+"`New` creates draft sales invoices."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 57cd0882ca504bbfabe64373fd472d54
+msgid "**Vendor Bills**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 33675cfa42e4450faf200dafeb1372c9
+msgid ""
+"Procurement sub-ledger tracking supplier liabilities. Features aging bar "
+"charts and counters (`To Validate`, `To Pay`, `Late`). Action buttons "
+"`Upload` (batch document ingestion) and `New` (manual vendor bill "
+"creation)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 4a71eada022549ff9faf5f3fec42350d
+msgid "**Bank**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 35de6859ed3647cebf5a963cfe864388
+msgid ""
+"Electronic banking liquidity sub-ledger. Displays current general ledger "
+"bank balance and dynamic balance trendline. Action buttons `Import (OCA)`"
+" (statement file ingestion) and `Transactions` (reconciliation "
+"interface)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 16f1ddbeaf9f4161b907d5f38ee09a3d
+msgid "**Cash**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 3385145f980b4b7799fdc57eae1d8928
+msgid ""
+"Physical cash register sub-ledger. Displays physical vault and petty cash"
+" balances with dynamic balance trendline and statement reconciliation "
+"tools."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 383b39b372794927a2b51b2653330397
+msgid "**Miscellaneous Operations**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 6b7463011b24478fb80000e525df547d
+msgid ""
+"General journal sub-ledger. Used for manual adjustments, opening "
+"balances, payroll vouchers, and unallocated non-commercial entries. "
+"Action button `New` launches pre-selected manual vouchers."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 16766b12d58f4c0ab117ab208035246f
+msgid "**Exchange Difference**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: c00b8aa5551741a098652d6b056fc19d
+msgid ""
+"Dedicated sub-ledger isolating realized foreign currency exchange gains "
+"(`8501020`) and losses (`4501020`) generated during multi-currency "
+"invoice payments and bank reconciliations. Uses sequence prefix "
+"`EXCH/YYYY/MM/XXXX`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 2d7429b2a3b64795904848ce43bd9293
+msgid "**Accruals**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: a32b3e795b2a4d3bb71b448b8a70e6d7
+msgid ""
+"Dedicated sub-ledger isolating period-end expense accruals, deferred "
+"revenues, and recurring spreading schedules from general miscellaneous "
+"entries. Uses sequence prefix `ACCR/YYYY/MM/XXXX`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0141a98fa5134191bc78968cf31320b5
+msgid "**Depreciations**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b1938250358f416fa5868d68c864f7c2
+msgid ""
+"Dedicated sub-ledger receiving automated monthly asset amortization "
+"vouchers generated by the fixed assets engine. Uses sequence prefix "
+"`DEPR/YYYY/MM/XXXX`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f271a4618570430db632afd16587f877
+msgid "**Foreign currency revaluation**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: cda9d63854644751af6cd53270bd5903
+msgid ""
+"Dedicated sub-ledger recording period-end unrealized exchange rate "
+"revaluations for foreign currency bank accounts, receivables, and "
+"payables. Uses sequence prefix `FCR/YYYY/MM/XXXX`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 10fa331104c740a184fbae7f8fdf6133
+msgid "**Wages**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 9444c8c8e1b9463a80097043bb59b1e6
+msgid ""
+"Dedicated payroll sub-ledger recording gross salaries, employer social "
+"security charges, wage tax withholdings, and net salaries payable. Uses "
+"sequence prefix `WAG/YYYY/MM/XXXX`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: da11d1b01a624c62b893c311f2abda41
+msgid "**Inventory Valuation**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 3acb8780330a41c7b247445c646bad22
+msgid ""
+"Automated sub-ledger recording perpetual stock valuation movements, goods"
+" receipt variances, and periodic inventory shrinkage adjustments. Uses "
+"sequence prefix `STJ/YYYY/MM/XXXX` *(Stock Transaction Journal)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 791b9ff8bd704ad9a01a77263ee19ac7
+msgid "**Taxes**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 9bd507a81cca48a58924bace3c16bcc9
+msgid ""
+"Dedicated sub-ledger recording statutory tax adjustments, quarterly "
+"Belastingdienst VAT clearance vouchers, and small business scheme (KOR) "
+"settlements. Uses sequence prefix `TAX/YYYY/MM/XXXX`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:553
+#: 3b0fffdb456340e38d1ec1a1423e3c84
+msgid "25. Accounting Dashboard Card Action Menu Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:555
+#: a1e161a78c5240a49dc85e2394470187
+msgid ""
+"Accessible by clicking the three dots icon in the upper-right corner of "
+"any journal card on the dashboard:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 60bc15a456ad464c984d368ce030cefe
+msgid "**View > Invoices / Bills / Operations**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: e8f85687fb204c1ca0917683a3338e66
+msgid ""
+"Direct shortcut opening the filtered document list view for this specific"
+" journal."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: dc16eba6886f401190bc85184525d025
+msgid "**View > Credit Notes / Refunds**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: eddc7ef9a60e4fb3aca01daa9b0bd17e
+msgid "Direct shortcut opening filtered credit notes or vendor refunds."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: af88917cc55f4cdd8ce81b0b89d3d2a2
+msgid "**View > Journal Items**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: ef85a84b2c7246cc88a4650178d756a5
+msgid ""
+"Direct shortcut displaying individual general ledger line items posted to"
+" this journal."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 59bd0cdaf19244e082a36d4f68decbf4
+msgid "**New > Invoice / Bill / Operation**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 0b9d4272243b45568364f4e71aab8e67
+msgid "Initializes a blank draft document pre-routed to this specific journal."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 93ee0b7d740c478eab9c2c98767c7516
+msgid "**New > Credit Note / Refund**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: b12f30d4812f4bf19ff15d72ef3c0b69
+msgid "Initializes a blank corrective credit note pre-assigned to this journal."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 87001702f7b04013b94300afa167aa27
+msgid "**New > Upload Invoices / Bills**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 7d703b3651974851888ccefa5dc94ea1
+msgid ""
+"Launches the document uploader for automated optical character "
+"recognition (OCR) and PDF ingestion."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 18916d5d041a45f9937c39e5f2c85d32
+msgid "**Reporting > Invoices Analysis**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 52d4fb45d63749f3b4b1d7de58a7c03a
+msgid ""
+"Opens the multidimensional OLAP cube and graphical trend dashboard for "
+"this journal."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: a1485e94b5c647f1972efda1e700c563
+msgid "**Color Swatches**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: f6edce0029f0468e936d914601a32419
+msgid ""
+"Palette of 11 distinct color tags allowing users to color-code the left "
+"vertical border stripe of the journal card."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: ce985ea6361941b4a3ac4eca4e33b088
+msgid "**Remove from Favorites / Add to Favorites**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: fcc373b3c2d840019576d123f1aca1fb
+msgid ""
+"Star icon toggle displaying or hiding the card on favorite-filtered "
+"dashboard views."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 19ea7ba5e59b469e887f85a2971000ae
+msgid "**Configuration**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md
+#: 842ffd8d86c442ee822d47e26610a221
+msgid ""
+"Administrative shortcut opening the underlying journal configuration form"
+" to adjust accounts, sequences, and lock rules."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:571
+#: 71023c5a48c545d3823a72203910b006
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:573
+#: f42cd23cbc0c498484cd436d3c8dddf2
+msgid ""
+"[Register and Reconcile Payments](../task-guides/03-register-and-"
+"reconcile-payments.md)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:574
+#: 0053265903014cf5a832e47c01b32f95
+msgid ""
+"[Import and Reconcile Bank Statements](../task-guides/04-import-and-"
+"reconcile-bank-statements.md)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:575
+#: 85ac07d84d6a4880aca0d2f880e8d30c
+msgid ""
+"[Create Manual Journal Entries](../task-guides/05-create-manual-journal-"
+"entries.md)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:576
+#: 10a6e288743c49a5a1b390a5cf413e09
+msgid ""
+"[Manage SEPA Direct Debit Orders and Mandates](../task-guides/10-manage-"
+"sepa-direct-debit-orders-and-mandates.md)"
+msgstr ""
+

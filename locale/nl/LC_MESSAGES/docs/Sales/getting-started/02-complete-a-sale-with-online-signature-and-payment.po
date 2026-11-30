@@ -1,0 +1,421 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:1
+#: bc393723669f4faeba26b29ca282cf2c
+msgid "Complete a Sale with Online Signature and Payment"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:3
+#: f0fad21e8833456d80cdd4166462f220
+msgid ""
+"Follow this walkthrough to experience how modern B2B transactions close "
+"in CURQ 18: requiring digital customer signatures and online prepayments "
+"to automate sales order confirmation and invoicing."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:5
+#: 778959d01b55444084df37cf959a5a48
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:6
+#: 0426c97db1c247808dd1350785d40836
+msgid "Active user account with **Sales / User** rights."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:7
+#: 1e0fe4ee9f684648b94b54cceb425460
+msgid "Defined product catalog with sales pricing and active customer records."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:11
+#: 3d3d25196e6c44dc9f506d5a5da9fdba
+msgid "1. Complete Online Signature and Payment Workflow"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:13
+#: 43b039c1501b415995815ea6d8e09fe3
+msgid "1.1 Scenario Overview"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:15
+#: 282b1d355e1840c995fd0a06e3e8a282
+msgid ""
+"Your company prepares an international commercial quote for **Acme "
+"Technologies**:"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:16
+#: cdf3ed0c250d4d2e9bf12df073bab636
+msgid ""
+"**Customer**: `Acme Technologies` (100 Innovation Way, Austin, TX, United"
+" States)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:17
+#: 836a0688372b4189a977d7a7741a9c24
+msgid "**Product**: `Fair Phone 5 (Black)`"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:18
+#: ad02493786154eb894c0547085927905
+msgid "**Quantity**: `1.00`"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:19
+#: 4da96462051b484b8d5acbcb13a7f5f3
+msgid "**Price**: `€ 209.00` (zero export VAT)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:20
+#: b282c9ea00aa4c94adb114f26d793f25
+#, python-format
+msgid ""
+"**Commercial Rules**: Require an online customer signature and 100% "
+"online prepayment before order release."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:21
+#: 7f436c28271f4d249acb7a9679a4916c
+msgid ""
+"As soon as payment clears, CURQ automatically confirms the sales order, "
+"locks prices against tampering, reserves warehouse inventory, and "
+"generates the paid customer invoice."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:36
+#: fad13e8ea8d74792876f25f8c2a8883a
+msgid "1.2 Draft the Quotation with Online Terms"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:38
+#: fbeef90ce304443680f3d99b2e6e16fb
+msgid "In the **Sales** app, click **+ New**."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:39
+#: 39b0e29e525244f0892fd476e6b3c090
+msgid "In the **Customer** field, select `Acme Technologies`."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:40
+#: 1cc294da0ba4453a9e6415315437a9f3
+msgid ""
+"Under the **Order Lines** tab, click **Add a product** and select `Fair "
+"Phone 5 (Black)`. Set the quantity to `1.00`."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:42
+#: 0dd81985266146fa85c3c9829d7a47db
+msgid "![Draft quotation with customer and order lines](../media/007.png)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:42
+#: 8865c87275f7499baf278a0511c43b10
+msgid "Draft quotation with customer and order lines"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:44
+#: 94d77f7b84564845851ca989253acffd
+msgid "Open the **Other Info** tab:"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:45
+#: 6563bf2dbb334db49bd44ba21d05e9d7
+msgid "Under the **Sales** section, check **Online signature**."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:46
+#: 70b1e629c7444e47910424f324b2a0e5
+msgid ""
+"Check **Online payment** and confirm the deposit percentage is set to "
+"`100 %`."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:48
+#: 3942b24118d1478b87cba619c410eaa2
+msgid ""
+"![Other info settings enabling online signature and "
+"payment](../media/008.png)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:48
+#: de8420c7fc5842bc8b576b12a7cf0697
+msgid "Other info settings enabling online signature and payment"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:50
+#: b84f563d35e946378642633dc2869d01
+msgid ""
+"For complete field definitions, pricing parameters, and delivery options,"
+" see [**Other Info Tab Fields**](../settings-and-fields/01-quotation-and-"
+"sales-order-field-definitions.md#3-other-info-tab-fields)."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:52
+#: d11de34876ce4bfa8086eafcd9f6bb6e
+msgid ""
+"In the top action bar, click the cloud icon (or press `Ctrl+S`) to save "
+"the quotation."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:56
+#: 8748a4462a1843de92ba240d01fd485f
+msgid "1.3 Preview the Customer Portal"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:58
+#: 00af50e2c0414bfe85f7988a5081c294
+msgid "To simulate the exact customer experience without leaving your desk:"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:60
+#: b77b6edb57234492b63be750971a2ddb
+msgid ""
+"In the top action bar of the quotation, click the **Customer Preview** "
+"button (looks like an external window icon)."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:62
+#: 647db39711794166b2eddcb91d504b79
+msgid "![Customer portal preview button](../media/009.png)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:62
+#: fca2fbf5900941caa5d152ccc20d0800
+msgid "Customer portal preview button"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:64
+#: 4a87d4293a5b4ad8a95b1990803fd635
+msgid "CURQ opens the customer portal view in a browser tab."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:65
+#: f9f6481d30f1493ca8f549ee48179802
+msgid ""
+"Review how the customer sees the quotation lines, unit costs, untaxed "
+"subtotal, and tax computations in a clean, professional web layout."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:69
+#: db2c4314bd5e43608b87cb510c671ef1
+msgid "1.4 Draw the Electronic Signature"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:71
+#: 33dc665a686f47b0b8ab265e2828f9a3
+msgid ""
+"On the portal page, locate the action buttons at the bottom right and "
+"click **Sign & Pay**."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:72
+#: 25ce008e7b8a455b8fc18647fc56af6d
+msgid "The **Validate Order** modal dialog opens:"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:74
+#: 34f7529fd5b74eb2b7cb48139ed6e840
+msgid "![Customer portal sign modal](../media/010.png)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:74
+#: f16a772d91794ddbaa957b8fc4d2ebbc
+msgid "Customer portal sign modal"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:76
+#: c428453ae534485788bd9d8ce608c308
+msgid ""
+"Review the legal confirmation prompt. In the signature box, draw a "
+"signature with your mouse or trackpad, or select **Type** to generate a "
+"styled script signature."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:77
+#: b64a8ae7071e494a83e18bbca054c984
+msgid "Click **Accept & Sign**."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:78
+#: 1c207a5b65c645b79e912b0e1854fbc1
+msgid ""
+"CURQ logs the signature along with a cryptographic audit trail (timestamp"
+" and client IP address)."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:82
+#: da47f2ad31954d8b8f60f9abb746b697
+msgid "1.5 Submit Online Prepayment"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:84
+#: c50e1d0d5fe94adcb3b09f4df7a75e14
+msgid ""
+"Immediately after signature submission, a notification banner appears: "
+"*\"Thank You! Your order has been signed but still needs to be paid to be"
+" confirmed.\"*"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:87
+#: 23d2422573cd4411a22ba856c1acd005
+msgid "Click the yellow **Pay Now** banner button."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:89
+#: b0fe51c01a58428cb5469d41b69a4433
+msgid "![Customer portal signed quotation with Pay Now prompt](../media/011.png)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:89
+#: 290833edfc9342afb23f06fd0da1598b
+msgid "Customer portal signed quotation with Pay Now prompt"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:91
+#: b95f26eb835f49b59f440c0bef65db68
+msgid "The **Payment Methods** modal displays the active gateway options:"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:93
+#: 77cff5b2159748188869f4c8ecd1fc8a
+msgid "![Customer portal payment method modal](../media/012.png)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:93
+#: 574f7cd89c0947a2940857713107c084
+msgid "Customer portal payment method modal"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:95
+#: 2109c63f417d4d25855caca117b64672
+msgid ""
+"Select your test payment method *(such as Test Gateway or Wire Transfer)*"
+" and click **Pay**."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:96
+#: cdf6559a24e5464b965020d3c8c1b87f
+msgid ""
+"Upon processing, the portal reloads displaying a green confirmation "
+"banner: *\"Thank you! Your payment has been successfully processed.\"*"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:99
+#: bfb860f51eec43f9a9969f48824b5276
+msgid "![Customer portal payment processed confirmation banner](../media/013.png)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:99
+#: 79f74de53c1b4fd4948b0accf1abb94d
+msgid "Customer portal payment processed confirmation banner"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:103
+#: ff4b6078a37d46b6b8d602677a104b42
+msgid "1.6 Verify Automated Backend Execution"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:105
+#: 54bd01f9d334453b945e5bb307132ad5
+msgid "Return to the backend sales interface (or close the preview tab):"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:107
+#: b837a917630f431cb2940e5d8dde2eeb
+msgid "Refresh the quotation record."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:108
+#: deb385851c5a4b019d8fdc22cdf46ab8
+msgid "Observe the state transformation:"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:109
+#: d338bb2da0e64a80b619f7565dc8dbca
+msgid "The status bar has moved automatically to **Sales Order**."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:110
+#: f8cc83dc48b44b0486a1827937dbb65a
+msgid ""
+"The order is marked with a **Locked** badge, preventing accidental line "
+"alterations."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:111
+#: 96de8507aec14577825b2d4c006ae1a8
+msgid ""
+"In the **Chatter** timeline on the right, CURQ has archived the signed "
+"PDF agreement, logged the transaction reference, and posted the payment "
+"receipt."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:112
+#: fe31dbf48a3844818427b31524fea615
+msgid ""
+"Smart buttons show both the reserved **Delivery Order** and the **Paid "
+"Invoice** ready for accounting reconciliation."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:116
+#: add3174a2fd245e69d1497f0a07de260
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:118
+#: 695ed27b668140b0b07aeb5a50c5e1e9
+msgid ""
+"[Process Your First Sale from Quote to Invoice](./01-process-your-first-"
+"sale.md)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:119
+#: c7e49597d2a7468f9a8235ae9ebb3e50
+msgid ""
+"[Manage Customer Approvals and Online Payments](../task-guides/05-manage-"
+"customer-approvals-and-payments.md)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:120
+#: 6c904848719843f9a22a1cf9c9562625
+msgid ""
+"[Configure Quotation Templates and PDF Quote Builder](../task-guides/09"
+"-configure-quotation-templates.md)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:121
+#: ed051f5240694328a830239fc61dc1c8
+msgid ""
+"[Quotation and Sales Order Field Definitions](../settings-and-fields/01"
+"-quotation-and-sales-order-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:122
+#: 76cf5115bb6a4636a32c2ccc1f59287b
+msgid ""
+"[Understanding the Sales Order Lifecycle and State Machine](../core-"
+"concepts/01-understanding-the-sales-order-lifecycle.md)"
+msgstr ""
+

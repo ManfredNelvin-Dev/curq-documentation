@@ -1,0 +1,413 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:1
+#: d4f2e9ab540149cd8ec2a1a4a709a91c
+msgid "Configure Pricelists and Pricing Rules"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:3
+#: 1689a633c0db4233ad5bfe4a6263fb58
+msgid ""
+"Establish multi-currency price lists, configure volume quantity tiers, "
+"and automate formula-based margin pricing rules in CURQ 18 Sales."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:6
+#: 325c1eb7c9d54a8799b088f1ee65a2a1
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:7
+#: 01df5d41e5504eeca639357bd32d4bb3
+msgid ""
+"Enable **Pricelists** in **Sales > Configuration > Settings**. Select "
+"**Advanced price rules (discounts, formulas)** to unlock volume breaks "
+"and margin controls."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:9
+#: ac39a7084dbd49b29fb6660934979b96
+msgid "![Enable pricelists setting](../media/087.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:9
+#: ac8409af7b744616a4c60edeccdf2a2c
+msgid "Enable pricelists setting"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:11
+#: 31fdc0a1faf14919bcd23a56741b4bb5
+msgid ""
+"**Warning (Configuration Advisory):** Modifying pricelists and pricing "
+"rules requires administrative privileges. Because misconfiguration can "
+"lead to operational disruptions or workflow errors, configuration by a "
+"user administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:16
+#: d4a6bedfc9724adc9a3e0fe545e24239
+msgid "1. Create and Configure Pricelists"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:18
+#: 099e8e54e6e8471081a683a0d1d8bddb
+msgid "1.1 Create a Customer Pricelist"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:20
+#: 67deb720d6e74192acdbad5c83f07873
+msgid "Navigate to **Sales > Products > Pricelists**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:22
+#: 6e52b64aabd84e8bbf84562cea18e4f8
+msgid "![Pricelists list view with New button highlighted](../media/088.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:22
+#: 3b18372f47b04fce94fd808f0190426a
+msgid "Pricelists list view with New button highlighted"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:24
+#: fef40a34a6e94268838a1a1b65731dfc
+msgid "Click **+ New**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:25
+#: 297072461e2d4407a7b7f46de90366d4
+msgid ""
+"In the top name field, enter a descriptive title *(e.g., `VIP Wholesale "
+"Tier` or `EUR Continental List`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:27
+#: 46675db8544043da82c397c312f99631
+msgid ""
+"![Pricelist configuration form showing company, country groups, and price"
+" rules tab](../media/089.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:27
+#: 8ab9f633ca5f489aabf823a472fb1203
+msgid ""
+"Pricelist configuration form showing company, country groups, and price "
+"rules tab"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:29
+#: bff7f47b1784494f92003d942a3870b0
+msgid "Configure pricelist parameters:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:30
+#: 74da1c11ea124967b591fa5f7bafc42d
+msgid "**Currency**: Select the operational currency for this price schedule."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:31
+#: f41a3c5b04f0430a9c089a080ee24fd0
+msgid ""
+"**Company**: Restrict to a specific subsidiary in multi-company setups, "
+"or leave blank for all."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:32
+#: 594dbd2b5ab84569bae0ae642ac471c1
+msgid ""
+"**Country Groups**: Automatically apply this pricelist to website and "
+"portal visitors from specific geographic trade zones."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:36
+#: 0786774b17c74b2e9c218f6f9c4c0a03
+msgid "1.2 Configure Rule Scopes and Volume Tiers"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:38
+#: 4162c84a5360426fad95587acc1affb6
+msgid ""
+"Under the **Price Rules** tab, click **Add a line** to open the **Create "
+"Pricelist Rules** modal:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:40
+#: f280cfdc1226483491e22efbf7e1151d
+msgid "![Pricelist rule modal](../media/090.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:40
+#: 27d4ac5108cb48db886ceff3841e5526
+msgid "Pricelist rule modal"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:42
+#: 59ab6a77ed4d4271979433e67ed198a5
+msgid "Select the rule scope under **Apply On**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:43
+#: fdaee8fe1efd45809d6f8411eb5edd97
+msgid "**All Products**: Global store-wide discount or markup."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:44
+#: cae2aa2f9e224267826b1f2c52de3bec
+msgid ""
+"**Product Category**: Applies to all items in an internal category "
+"*(e.g., Office Furniture)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:46
+#: db40afa369e84baab5269d10d3ef1870
+msgid "![Pricelist rule category modal](../media/082.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:46
+#: 1aab4f923c394ad2b645c2cebe09138e
+msgid "Pricelist rule category modal"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:48
+#: b8cb4d7103f44b0798e0257f0242ba3c
+msgid "**Product**: Restricts the rule to a specific catalog item."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:49
+#: aecc66d33bd24fd28d1a13b1d0d88b62
+msgid "**Product Variant**: Targets an exact SKU or attribute combination."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:50
+#: 9e627b4728464bb29f25357836f88e53
+msgid ""
+"In the **Min. Quantity** field, enter the volume threshold *(e.g., enter "
+"`20` for wholesale discounts)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:51
+#: e4e35893ca9940f3ac375eee5bfe7a95
+msgid ""
+"In **Validity**, define start and end dates for seasonal promotions, or "
+"leave blank for permanent rules."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:55
+#: 608b53a024e24db3a3440dbb2b99d9e0
+msgid "1.3 Select Computation Methods (Fixed, Discount, Formula)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:57
+#: 08090035387f4e8a90ce22dd251ea04e
+msgid ""
+"Under the **Computation** section of the rule modal, choose your "
+"calculation logic:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:59
+#: 1c54fab0f71a48b3828b90301a90cd42
+msgid ""
+"**Fixed Price**: Overrides standard catalog prices with an absolute "
+"amount *(e.g., `$ 99.00` flat)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:60
+#: b79f80c021604141acee4d7f0b35837d
+msgid ""
+"**Discount**: Deducts a percentage from the base catalog sales price "
+"*(e.g., enter `15 %`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:61
+#: bdf817fc0d8644dfbf9d4836f1bff982
+msgid "**Formula**: Dynamic calculation based on live catalog parameters:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:62
+#: abeb6e75069846eb999f793f2043dd08
+msgid ""
+"**Based On**: Choose **Sales Price**, **Cost** (cost-plus pricing), or "
+"**Other Pricelist**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:63
+#: e35c9f9aa2784deb8ca1aba3a350d4c9
+msgid ""
+"**Discount**: Enter a percentage modifier *(e.g., `-20 %` for markup or "
+"`10 %` for discount)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:64
+#: e468acfa32a745f48c7797b56f12a582
+msgid "**Surcharge**: Add a fixed surcharge *(e.g., `+ $ 5.00` handling fee)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:65
+#: 278773c1a0734740948ae8676d745f90
+msgid ""
+"**Min. Margin & Max. Margin**: Set profitability safeguards *(e.g., "
+"ensure at least `$ 10.00` margin over cost regardless of discount)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:66
+#: dfcd1ed992554527857c820e38a17857
+msgid ""
+"Click **Save & Close** (or **Save & New** to add additional quantity "
+"tiers)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:68
+#: 132f8477e1d64df8ae370ba2bac6bd5f
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Pricing, Pricelists, and Unit of Measure "
+"Specifications](../settings-and-fields/02-pricing-pricelists-and-"
+"discount-specifications.md)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:72
+#: fea63c2f87f8462f9f25629f15839b0a
+msgid "2. Assign Pricelists to Customers or Quotations"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:74
+#: 8006a61750814c9392461aeba99daa84
+msgid "**Assign to Customer Profile**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:75
+#: d168117ec6c54b5b840c69d020efd63c
+msgid "Open the customer record from **Sales > Orders > Customers**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:76
+#: 8259b7751f0e43519759631ece7e1f3f
+msgid ""
+"In the **Sales & Purchase** tab, set the default **Pricelist**. Any "
+"quotation created for this contact will automatically apply their "
+"negotiated tier."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:78
+#: e2c228972fa14162913ac19c75e69ff2
+msgid ""
+"![Customer profile Sales and Purchase tab showing default pricelist "
+"assignment](../media/091.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:78
+#: 23e5ad07ae654741a4c8edfc30463e66
+msgid ""
+"Customer profile Sales and Purchase tab showing default pricelist "
+"assignment"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:80
+#: dfc1157466c547d2935717dcec0be955
+msgid "**Override on an Individual Quotation**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:81
+#: 2c18827b66c34abb82aeb22d7e2a7f6b
+msgid ""
+"On any draft quote, click the **Pricelist** dropdown and select a "
+"different list."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:82
+#: bc6f257f7c034cc28c546aa57b8a02ab
+msgid "CURQ recomputes all order line prices in real time."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:84
+#: 81740528c1f34935a0e5df4bbe182e49
+msgid "![Quotation pricelist override](../media/092.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:84
+#: ccb856a49af24dc0b77342bc8e4e95a9
+msgid "Quotation pricelist override"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:88
+#: 303b1203b00a44a3b87cdfcf57283df5
+msgid "3. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:90
+#: cdfcf3c7c2364ba8aa960786aaf7a86d
+msgid ""
+"**Conflicting Rules (Specific vs. Global)**: If multiple rules apply to "
+"the same item, CURQ's pricing engine prioritizes by specificity: `Product"
+" Variant Rule > Product Rule > Category Rule > Global Rule`. The most "
+"specific rule always takes precedence."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:91
+#: d78d59083fe7424eb28cbf540b310106
+msgid ""
+"**Volume Discount Not Triggering**: Verify that the sales order line "
+"quantity matches or exceeds the **Min. Quantity** defined in the rule. "
+"Also check if the rule has an expired date window under **Validity**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:95
+#: 3afd631734384c358ab679784fb4fe0f
+msgid ""
+"**Tip (Advised Settings):** Base customer pricelists on standard public "
+"sales prices with percentage discounts rather than fixed overrides to "
+"simplify seasonal updates."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:99
+#: df81a37fdde7401685ad3f3b0134c450
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:100
+#: 796439cecd9f427a84a904c097a9eaea
+msgid "[Sales Reporting and Analytics](./13-sales-reporting-and-analytics.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:101
+#: a18dc2daab5f4a75a349f040fb0e0a6d
+msgid ""
+"[Pricing, Pricelists, and Discount Specifications](../settings-and-"
+"fields/02-pricing-pricelists-and-discount-specifications.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:102
+#: 9da63ea22ee6446a9a61454d30250650
+msgid ""
+"[Sales Configuration and Delivery Settings](../settings-and-fields/03"
+"-sales-configuration-and-delivery-settings.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:103
+#: 40b8950c878b4457b4018e77b9103cbe
+msgid ""
+"[Quotation and Sales Order Field Definitions](../settings-and-fields/01"
+"-quotation-and-sales-order-field-definitions.md)"
+msgstr ""
+

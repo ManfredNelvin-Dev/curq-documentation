@@ -1,0 +1,291 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Expenses/faq.md:1 267ab5f87e6f45d8bfb8b4c28d383a58
+msgid "Expenses FAQ"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:3 b04697b87f6b4154a34aa80514fd11cf
+msgid ""
+"Frequently asked technical, operational, and financial questions "
+"regarding CURQ Expenses, receipt capture, approval hierarchies, general "
+"ledger postings, customer reinvoicing, and employee reimbursements."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:7 0f09d058c9f64f2ea34933eb7b9a11e6
+msgid ""
+"1. What is the difference between \"Employee (to reimburse)\" and "
+"\"Company\" in the Paid By field?"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:8 28721887644f4a83a3f58b718798fa7d
+msgid ""
+"**Employee (to reimburse)**: The staff member used personal funds or a "
+"personal payment method for the purchase. The company owes money to the "
+"employee, and a reimbursement disbursement (via bank transfer, cash, "
+"check, or payroll payslip) is required."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:9 e3e2926f1ca74dd1aa960c02758cdf6e
+msgid ""
+"**Company**: The purchase was paid for using a company payment method or "
+"corporate account. No employee reimbursement takes place; the general "
+"ledger posting credits the company bank/cash account directly."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:13 4e678e16ba56435bb2e4aa443a739845
+msgid "2. Why can't I edit an expense report after submitting it?"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:14 60143b3f041f4e4dbf99b3bcd9c2e4dc
+msgid ""
+"Once an expense sheet is submitted to a manager, CURQ locks the document "
+"to preserve audit integrity and prevent unauthorized changes while under "
+"review. If you need to make corrections:"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:15 6954dfda77c941af8d2af7ed2ee5ca2d
+msgid ""
+"Contact your approving manager and request that they click **Refuse** or "
+"return the sheet."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:16 53b33da747804782bfdd2be1945ff670
+msgid ""
+"If the report is in **Refused** status, click **Reset to Draft** to "
+"unlock the report and expense lines, amend the details, and resubmit."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:20 d5f0bfc6db95449589a94b618b384739
+msgid ""
+"3. How do I reinvoice an expense to a client if I forgot to select the "
+"Sales Order during initial logging?"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:21 d256a194a0da44c2bba87f7d7223735f
+msgid ""
+"You can assign or adjust the **Customer to Reinvoice** field at any time "
+"before the expense report is formally approved by a manager:"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:22 08b892fcb8234e5f8bb4e9eb3e56b405
+msgid "Open the draft or submitted expense sheet."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:23 bac5fb32be7e465097d16e5372c5dd14
+msgid "Click on the specific expense line."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:24 a1878c7d08664b9388bbed68cbc6978a
+msgid ""
+"In the **Customer to Reinvoice** field, select the target confirmed sales"
+" order *(e.g., `S00048 - John Doe`)*."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:25 996d88f56ad14eef977e75a79e96cbca
+msgid ""
+"Ensure the **Analytic Distribution** is properly allocated *(allocations "
+"must sum to 100%)*, then save the record."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:29 c8350e8ea395431c93713dab81406ffa
+msgid "4. What happens when a manager refuses an expense report?"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:30 1e32f919bdca4603a527b6579b533568
+msgid ""
+"When a manager clicks **Refuse**, CURQ requires a mandatory justification"
+" note:"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:31 f0ac9f30d67f4d91bc22ab77e25ef564
+msgid "The status updates to **Refused**."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:32 2204a45daace43e2926a795797e8c996
+msgid ""
+"The refusal reason is permanently logged in the record chatter and "
+"dispatched to the employee."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:33 fcfd9b4fa69946899c8709c788a17423
+msgid ""
+"The employee can inspect the feedback in chatter, click **Reset to "
+"Draft**, adjust missing receipts or unallowable lines, and submit the "
+"report again via **Submit to Manager**."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:37 b6eaff32c8cf4a04a51c5148860ba1d4
+msgid "5. How does OCR receipt scanning work in CURQ Expenses?"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:38 0562f0f0d5dd416f915ca6e98b9c23d1
+msgid ""
+"When **Expense Digitization (OCR)** is activated in **Configuration > "
+"Settings**:"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:39 42085a6990d4449a987578e93ea53890
+msgid ""
+"Dragging and dropping a PDF or image into **My Expenses**, or clicking "
+"the dark blue **Upload** button, triggers automated optical character "
+"recognition."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:40 de3606c6ebd8489da1450e404a3e5d3b
+msgid ""
+"The system detects the vendor name, invoice date, currency, total amount,"
+" and taxes, creating a pre-populated draft record in **Generate "
+"Expenses**."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:41 92b2cafaffcc4609990b96b26cee2bf7
+msgid ""
+"The employee opens the record, reviews the extracted values against the "
+"side-by-side receipt preview, selects the category, and creates the "
+"report."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:45 0830a664cffc4dbdaa0fa8006fc911ab
+msgid ""
+"6. Can we reimburse employees through monthly payroll payslips instead of"
+" bank transfers?"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:46 7120fc2f788e476e9e13dfa903e7a0d5
+msgid "Yes. If your company uses CURQ Payroll:"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:47 d714527e8a6a4ed9b37052f6020a845b
+msgid ""
+"Enable **Reimburse in Payslip** under **Expenses → Configuration → "
+"Settings**."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:48 c6ccec71ee9c43d1b2d1b0557288ef7a
+msgid "Open an **Approved** expense report *(before posting)*."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:49 af5ead5a8eeb450aaa0d9b951528915c
+msgid "In the upper action bar, click **Report in Next Payslip**."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:50 9fe5e598613248828bdb63faee244ce0
+msgid ""
+"The approved amount is automatically added as a non-taxable reimbursement"
+" allowance line on the employee's next scheduled payroll payslip."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:51 3663cad33e20420bad6121b3153f6abd
+msgid ""
+"The report status updates to **Posted**, and advances to **Done** when "
+"the payslip is processed."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:55 2a09b2cf3c6e41e88eb6e6f28f85048e
+msgid "7. How does quantity-based mileage reimbursement calculate totals?"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:56 5795c3ce16b34ed6808399ceaf3ab25d
+msgid ""
+"When an expense category *(e.g., `Mileage`)* has a fixed cost rate "
+"defined on its master record *(e.g., `€ 1.00` per mile)*:"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:57 bfa3636198fb4fcebbd0acf5c1789cae
+msgid "The employee selects the category on the expense form."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:58 1e5f0b033c0e49d7988ba8a2503a497e
+msgid ""
+"The employee enters the total distance traveled in the **Quantity** field"
+" *(e.g., `50`)*."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:59 8c3769efc02940d48ae3bf7b53f333ee
+msgid "CURQ automatically calculates the line total:"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:66 16694cf939514e14a45aef297e96dafd
+msgid ""
+"8. Why is an expense report marked \"Approved\" but the employee has not "
+"received payment?"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:67 af71abb28f8d4aaea2717670a5bc8f55
+msgid ""
+"Approval and payment are separate operational steps in CURQ to enforce "
+"segregation of duties:"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:68 984af512a649469e88306c3a7808e5e2
+msgid ""
+"**Approval** is performed by department managers to authorize business "
+"necessity."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:69 a2d545b4ec8c459187a754e189bc2f82
+msgid ""
+"**Posting** must then be executed by the accounting team via **Post "
+"Journal Entries** to commit the liability to the general ledger."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:70 88028a13f4c94dbfb20db9bbe1077dcf
+msgid ""
+"**Payment** must finally be registered by finance via **Pay** (or "
+"**Report in Next Payslip**) to disburse funds."
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:74 b0f6a84de2a84a288f87b2e077cfeb87
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:76 e3b96ac7e66b42fab20726c2a44f5f18
+msgid ""
+"[Record and Submit Your First Expense](./getting-started/01-record-and-"
+"submit-your-first-expense.md)"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:77 0f53470983fc473fa8ab11c368b05492
+msgid ""
+"[Approve, Post, and Reimburse Expenses](./getting-started/02-approve-"
+"post-and-reimburse-expenses.md)"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:78 feb833b4f5d44e00a162a5f60bd16c8d
+msgid ""
+"[Understanding the Expense Lifecycle and Accounting Flow](./core-"
+"concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md)"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:79 9421733c7011482bbe157981b6a94dbb
+msgid ""
+"[Expense Record and Report Field Definitions](./settings-and-fields/02"
+"-expense-record-and-report-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Expenses/faq.md:80 fde38f992900430ba69b2082f1d1e8de
+msgid ""
+"[Expense Reimbursement and Posting Field Definitions](./settings-and-"
+"fields/03-expense-reimbursement-and-posting-field-definitions.md)"
+msgstr ""
+

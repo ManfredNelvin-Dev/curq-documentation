@@ -1,0 +1,978 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:1
+#: 7df02f03bb1a4563bae341962d880f53
+msgid "Replenishment and Reordering Rules Field Definitions"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:3
+#: a4494a68ea074c1788ce165389df0edf
+msgid ""
+"This document provides a comprehensive data dictionary for the "
+"replenishment board, minimum/maximum reordering rules, vendor pricelists,"
+" and forecasted stock calculation parameters in CURQ Inventory."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:7
+#: 525d541c08e54de4b380f9a4c63b2a52
+msgid "1. Replenishment Board Header and Navigation Controls Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:9
+#: 99b35ac990c04ad2979337d95bd02181
+msgid ""
+"**Caution (Automated Procurement Risk):** Minimum and maximum reordering "
+"rules trigger automated Requests for Quotation (RFQs) and manufacturing "
+"orders in Purchase. Inaccurate quantity thresholds or exaggerated safety "
+"stock lead times can automatically commit significant company capital "
+"without buyer review. Always simulate reordering rules in a staging "
+"environment before activating automated procurement triggers."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:11
+#: 1351ce3002bb492099eb2da140c3bddf
+msgid ""
+"The header and filter drawer provide controls to search, filter planning "
+"horizons, and switch display modes across replenishment propositions:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:13
+#: 85340e1e91ec45c59417723f877e213f
+msgid "1.1 Header Elements and Filters"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 245d2c4cd5194724b4ad1c36ecc22800
+msgid "Element / Filter"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 428a864278e4427782ce2b7d8b5c7179 573e9bc6546649129741edc89fe0deb2
+#: 5a15d29959f040179a5c37378f0912ab 5c83e51cee0049169024893dfd023dbc
+#: 971dfa8249bc45a8961443c3ec72e39d
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 14469a7f33da4253bfa3b13d6821f045
+msgid "**Replenishment Board Title**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 264447ffb3a94f1983b90e1737160a68
+msgid ""
+"Module header indicating active navigation within the procurement "
+"replenishment register."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 9ed8004147cd4303868a922920d6cb8e
+msgid "**Search Bar**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: b9bd4d764e4b44eab8e68cdf6815b954
+msgid ""
+"Keyword lookup field to filter replenishment lines by product name, SKU "
+"reference, or category."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: b104b880b3e34766acb8c8df9c6874b0
+msgid "**Not Snoozed Filter Tag**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: eb3092db2f634adc9b3319591859ee2d
+msgid ""
+"Default filter tag active in the search bar that excludes deferred or "
+"snoozed replenishment lines from the active view."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 2ec16e89a319426abd97e66219b3d2a8
+msgid "**HORIZON Filter Control**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 71d9c94549f14232bc4eb83d976d9120
+msgid ""
+"Forward planning filter *(e.g., `0 days`)* defining the time window used "
+"to project customer demand, delivery orders, and incoming receipts."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 52ce3281df6f47b6b5f62dc1a972cdf9
+msgid "**TRIGGER Filter Control**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 8694cd321e63459db03a26261f2939aa
+msgid ""
+"Categorical filter distinguishing between **Manual** rules requiring "
+"buyer review and **Automated** rules managed by the system scheduler."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 7485e33931fe4a41ba30c5181e992167
+msgid "**CATEGORY Filter Control**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: f968c6319764470eaa4f5224ed93828e
+msgid ""
+"Multiselect filter grouping replenishment propositions by product "
+"category."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:24
+#: 71669ea3705d47bc8a7697139a5d2eff
+msgid "1.2 Header Buttons and View Switchers"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 9b5d852123bd4b80a0214cb16000bf28
+msgid "Button / Control"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 1de852e83a80422cb38df6213efc6635 4dacec0365254b72ab145a2740a6969b
+#: 50d3c0f6b261470498bca6cef3e3861b 98c44f846d6841f4807bb68f58c8c147
+#: c89ff774589440d685ee3c4633117264 ce41373d2c03486399593c2c55b6ab17
+msgid "Behavior"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 0a9b34f470a04fba81460dfb6e5cd086
+msgid "**+ New Action Button**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 3dedcb4a3e9e400a99bf07aa2bd3e5da
+msgid "Inserts a new manual reordering rule for a specified product and location."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 03044c183a62424aa548ebf0c269a142
+msgid "**Settings Gear Icon**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 8ece26d214924d55ae62bbe61523a3dd
+msgid ""
+"Opens administrative view customization, reordering automation "
+"parameters, and scheduled action settings."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 2f5d82b0c767496d97e1160f8458020d
+msgid "**Horizon Drawer Toggle**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 43bd61cd4ab24e9c968884cd30a98955
+msgid "Expands or collapses the left planning horizon filter drawer."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: a7dbc7bafedb42efa66d77e7f6e1c84d
+msgid "**Refresh Action Control**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 652e2d04d01d489084d98cb876ccf29f
+msgid "Recalculates real-time stock balances and refreshes proposition lines."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 93295050cc864425bc6c9b0a06ddb759
+msgid "**List View Switcher**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 1f1a5d4bf94f498084b118fac8801d27
+msgid ""
+"Switches the board to a tabular list of replenishment propositions and "
+"stock metrics."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: acb42f3242404cb786e9d152f1cc9ca5
+msgid "**Kanban View Switcher**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 023ea59daae741bf95a4878f0a1b157c
+msgid ""
+"Switches the board to visual replenishment cards grouped by category or "
+"priority."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:37
+#: 18b43231b62c4eebae13a50e8054fc12
+msgid "2. Search: Product Lookup Modal Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:39
+#: 6ed83d0e873e4b9590c574d8a382173b
+msgid ""
+"Clicking **+ New** on the Replenishment board and selecting **Search "
+"More...** opens the filtered product selection dialog:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:41
+#: 98c3942125d9480db09ff1f24e3f03ae
+msgid "2.1 Modal Fields"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 0ef4d92e55ba45628ef230169934ae32 137adfc9758148d5b3fd53e1677e85c8
+#: 3f46cc15f3ac47648f05b92505bc77ee 6924ee45cffc4c30aabab89956d7ba97
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: e68cda6c3e1d4c67ab3166631e2ac7d8
+msgid "**Internal Reference**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: d6a63fde9f98498f96a0f5afb43c2c69
+msgid "Alphanumeric enterprise SKU identifier assigned to the product variant."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 8a09a44770bb455f9872627d065d1c1e
+msgid "**Name**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 749bd2d02e894efa917f65b23dad7caa
+msgid "Primary catalog title of the inventory item *(e.g., `Fairphone 5`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: fb7b74814b0e4a3caed9a3e0dea1cd56
+msgid "**Website**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: bcf44ba316d649ceb93f2b917f09ab38
+msgid "Relational link showing online eCommerce availability."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: db2c4bb151c54e498519155615947189
+msgid "**Variant Values**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 8751676408eb4f229fa24c547a26e3e7
+msgid "Specific attribute combination tags distinguishing variant permutations."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: b265f4c162884147a7c638abe452f878
+msgid "**Sales Price**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: da130255e5c74230bbb998d91e0b60e7
+msgid "Standard customer selling price configured for the item *(e.g., `1.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 07f6a6d15ab24901a65977d53f3c24b0
+msgid "**Cost**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 9d6da7376fb347c6a427af00ddb7c518
+msgid ""
+"Standard or moving average cost price used for valuation accounting "
+"*(e.g., `0.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 239cb464370a40eaab85835a17beae22 69d558a453f6435baeea8e8da04fbd03
+msgid "**On Hand**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 530a73739c384857ad8745a37b618caa
+msgid ""
+"Real-time physical inventory count stored in internal warehouse locations"
+" *(e.g., `0.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 884785aa03db4352b3a6f9abbf449c20
+msgid "**Forecasted**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: a0180f46351546f3ba66071c8c4cc0c7
+msgid ""
+"Projected inventory availability after factoring in scheduled receipts "
+"and dispatches *(e.g., `0.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: ce624410ec954d03af270d4feeafd30d
+msgid "**Unit**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: ae3a11d872334e6788f7864421ddc1bc
+msgid "Primary unit of measure applied to inventory tracking *(e.g., `Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:55
+#: 87dc82fd110949ff8e7c89aebc5d7df6
+msgid "2.2 Modal Buttons"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 1e78f126b5b14c128ba9df7c82ac7aba 3ead33d226804705999ff8c48994a55f
+#: a0831d97e5b14f7dad2506357f51e3fe b1f4e1b873834e538cfa01592d2d69fb
+#: e43745b1d7124b78988f21e68be78d3e
+msgid "Button"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 210b6560578647f18891813aebcb89e3
+msgid "**New**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: fd6e72c47b2a43be9026cc0970abc6ef
+msgid ""
+"Opens a creation form to create a new product record directly from the "
+"modal."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 7cc1a4a6c9e847888445af40861d826a 8d15d6c7fd1e4198aa908a52e4a55f83
+msgid "**Close**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: d04c3ee7968249478e7e834050440841
+msgid "Closes the lookup modal without making a product selection."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:64
+#: 64953ffec09f42a191d9ebc139cc2c9a
+msgid "3. Replenishment Table Columns Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:66
+#: 6cbcdb465366444bb587c649801182a2
+msgid ""
+"The table grid displays real-time stock metrics, safety limits, and "
+"calculated procurement recommendations:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: db9c8a13a5a849bb80d6c0bcabaeb18f
+msgid "**Product**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 0c6fc806b07b49c3a1ffa4f5da595824
+msgid ""
+"Relational link displaying the catalog item name requiring inventory "
+"replenishment *(e.g., `Fairphone 5`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 63afc7460b5d4a42be7fe44bcec9bd83
+msgid ""
+"Real-time physical inventory quantity currently stored within internal "
+"warehouse locations *(e.g., `0.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 7e29341a7d494c99b44b3c00fa919914
+msgid "**Forecast**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: fa7b7399876d47c0901690a1205faa33
+msgid ""
+"Projected inventory quantity calculating on-hand stock plus incoming "
+"receipts minus outbound sales reservations *(e.g., `0.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 973be816c77a40c0a470cd739573a20b
+msgid "**Forecast Origin Icon**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 0f652f3f6dc04c318372e33850bf9a43
+msgid ""
+"Visual indicator *(such as a factory or truck icon)* signifying whether "
+"projected replenishment originates from purchasing or manufacturing "
+"routes."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 4b6c3cbcb5a14f2f87d0db62e95d4990
+msgid "**Min**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 9f57aa2ed5cd4fabb44e256d0725a3d0
+msgid ""
+"Minimum safety stock threshold configured for the item *(e.g., `10.00`)* "
+"below which automated or manual reordering triggers."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: d657e981020e496c8dbace460c2fee29
+msgid "**Max**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: eaea5a7477cb4198bfec79256a97aa4b
+msgid ""
+"Maximum target stock capacity ceiling configured for the item *(e.g., "
+"`50.00`)* defining the upper replenishment limit."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 16f02f3683c94cd68d5dab16d5fb9881
+msgid "**To Order**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: b7c0d21ae83d4283be73dc6613dc2df5
+msgid ""
+"Recommended quantity to purchase or manufacture *(e.g., `50.00`)* to "
+"return projected stock levels to the configured maximum limit."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 25d3aa71ca8144d2aa48ae64bc30e7a9
+msgid "**Unit of Measure (UoM)**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: bf5fa141b5264008bb4ecf069e22f053
+msgid "Standard unit applied to the product inventory count *(e.g., `Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:81
+#: 02c255fdb24f49cba712adb23289ab0f
+msgid "4. Row-Level Action Controls Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:83
+#: ed1db205809b4056885c368553b709aa
+msgid ""
+"Each row in the replenishment register exposes dedicated action buttons "
+"for rapid execution without navigating away from the board:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: e7deb9b885014b86bde0a1f1afcd59ed
+msgid "**Order (Truck Icon)**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 684b9eb5820c4858ad3a63beb7411c75
+msgid ""
+"Immediately generates a procurement document *(such as a draft Purchase "
+"Order or Manufacturing Order)* for the specified `To Order` quantity."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 95a00a2af38e47afaee47894d2998af7
+msgid "**Automate (Cycle Icon)**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 7db28a47a9254746b54e8930c837700c
+msgid ""
+"Converts the rule from manual review to automated background scheduler "
+"execution."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 317561ec70e8420bb8636360996e4273
+msgid "**Snooze (Bell Icon)**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: c9b689c7b3a6429281e1dd3929c2204e
+msgid ""
+"Temporarily hides the replenishment proposition from the active register "
+"until a defined future date."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:93
+#: 4de413c71ca5419d854cc8ce1b724c6a
+msgid "5. Procurement Warning Dialog Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:95
+#: 8073494620ba4c1bbdf0833f0e9f76c7
+msgid ""
+"When automated purchase order generation encounters vendor pricing "
+"discrepancies, CURQ displays a modal blocking action:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 24e327d351e74eb3bae15191c85f935e
+msgid "**Edit Product**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 170184758e8949b9a6e3485fe3ed209e
+msgid ""
+"Redirects directly to the product form's Purchase tab so supplier pricing"
+" or quantity rules can be fixed."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 65d1fd2e31454026ad99931423b6fc16
+msgid ""
+"Closes the warning modal and returns to the replenishment board without "
+"generating orders."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:104
+#: aeab2da11455482089182e7d0907ba3b
+msgid "6. Product Purchase Tab and Vendor Pricelist Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:106
+#: 4afb3c358b5644fe8ea929d38c150dc0
+msgid ""
+"Navigating to the product form from replenishment displays vendor "
+"agreements, bill matching rules, and lead times:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:108
+#: 9c5553865cd04aeda215f3116c8053be
+msgid "6.1 Product and Purchase Tab Fields"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 38e44403b67f4f8198d8b0e2b2e56eba cc5f9b959f6d4eaaa0b9fcb74abe97ff
+msgid "**Vendor**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 32a86beb7d92402b82f6312a219e438d
+msgid ""
+"Relational link selecting the partner organization supplying the product "
+"*(e.g., `Acme Technologies`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 4fa28ab75b664c739dbb4c733202e7fd
+msgid "**Minimum Quantity**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 190e1439af6c4ded94251848c2a0c6f6
+msgid ""
+"Threshold value specifying the minimum order volume required by the "
+"supplier to honor the agreed price *(e.g., `100.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 4a9ae5f8b18049458ca5cc3f3b96e026
+msgid "**Contracted Price**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 53f8aa503e984c199ade1f7c30e971af
+msgid "Unit purchase cost agreed upon with the supplier *(e.g., `99.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: e720edcee5114bbd86e8d18babdf6382
+msgid "**Currency Selector**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 542c5db2e7b240db9cbd9ca08fca2faf
+msgid "Transaction currency applied to vendor procurement orders *(e.g., `EUR`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 2524e486b3054f31a444070aade2d483
+msgid "**Delivery Lead Time**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 8b6c7ddc1dc44ad2a6b3bf9e44d9808f
+msgid ""
+"Estimated duration in days required by the vendor to deliver goods "
+"following order placement *(e.g., `1` day)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 4308b452dfce4fc0ac49cf549b34ecc3
+msgid "**Purchase Unit**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 8f6b07e451024aafa7836311fcd5191a
+msgid ""
+"Specific measurement unit used when ordering goods from suppliers *(e.g.,"
+" `Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 6f1c7446ad0e47d6a7da58dfba67a38f
+msgid "**Control Policy**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 05b1a4d1b81f4aada6a34060d2061a1f
+msgid ""
+"Bill matching rule selecting between **On ordered quantities** and **On "
+"received quantities** (enforcing 3-way matching against warehouse "
+"receipts)."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 8021c81f93074343851996e5aa2c5542
+msgid "**Purchase Description**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: de2b7c746367457c88ef1e7944b5facf
+msgid ""
+"Text area for internal instructions or vendor notes appended "
+"automatically to outbound purchase orders."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:121
+#: 9ff7e351fbdf445396bdcd6803592cd3
+msgid "6.2 Header Smart Buttons"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 4041802ae0024cb89e9e902d201a2b2e
+msgid "**Update Quantity**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: f5f101c732b342318d8657eb2907f060
+msgid ""
+"Opens the on-hand inventory adjustment interface to manually update stock"
+" quantities."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 83adce6655254333bd804e0d6b1eacb1
+msgid "**Replenish**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 0b8a540126b44d89890d3a183cb101a9
+msgid "Launches the manual replenishment wizard for a one-off stock order."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 729bacc6014f447289de4896ebe6dd45
+msgid "**Print Labels**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: ae2dd445f9464d74a72c79e7e0e6c3aa
+msgid ""
+"Opens the label printing dialog to generate product and shelf barcode "
+"tags."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:131
+#: 058bf84082a24becb04450f41862fbcd
+msgid "7. Generated Request for Quotation (RFQ) Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:133
+#: 3d2bb3a9e6a5464697e3c5fa358dfe80
+msgid ""
+"Clicking the generated order reference opens the procurement order in the"
+" CURQ Purchase module:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:135
+#: 7a2c19a8ca0649b0a4ee5c9b1486a5ee
+msgid "7.1 RFQ Fields and Financial Summary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 74980330e63d4ee9992f7119cb702114
+msgid "**RFQ Document Identifier**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: ef8a7509354442b48c1ae24ec80e59c9
+msgid ""
+"Alphanumeric purchase document code assigned upon replenishment "
+"generation *(e.g., `P00132`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: b6e087bf632e462cbd73a723d210be23
+msgid ""
+"Relational link displaying the contracted supplier selected by the "
+"replenishment engine *(e.g., `Acme Technologies`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 45b9c0b853cb4a31bc34848b07ca646e
+msgid "**Vendor Reference**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: fafa46b3874847b1b580e6f2b1876ae2
+msgid ""
+"Optional supplier-issued quotation number or external commercial "
+"reference code."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 2ff00abae3b74542a8c150882bc89f29
+msgid "**Currency**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: e4925b21f6484ad3afe95597d38a104b
+msgid ""
+"Transaction currency applied to the purchase order and vendor pricing "
+"*(e.g., `EUR`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: f9523d7bea6d48549f0b814e5f2d4c19
+msgid "**Order Deadline**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: d85d1b1d29bb45229f373d1ea2c381d4
+msgid ""
+"Target date and time by which the purchase order should be confirmed with"
+" the vendor *(e.g., `11/06/2026 17:30:00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 1aa33bf279864efbafca148220ed8519
+msgid "**Expected Arrival**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 68fd10a569a5447a9a31e2a1582407fe
+msgid ""
+"Estimated delivery timestamp factoring in vendor transit lead time "
+"*(e.g., `11/07/2026 17:30:00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 1bf267a3e9584add839132f274ff2ef2
+msgid "**On-Time Delivery**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: e3e30712a3af4c1e88c99138cbe1641d
+msgid ""
+"Performance metric tracking historical vendor delivery punctuality "
+"*(e.g., `0% On-Time Delivery`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 05f40bf089ef453c999a534c5f7dfe5f
+msgid "**Project**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: dca053c299104f4f984be32339e0d04f
+msgid ""
+"Optional project workspace linked to track procurement material costs "
+"against a project."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: e60c99e6985e4f638e812a9d53f60788
+msgid "**Products**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: fcceb1ec0f364a519e281e3f59602a2f
+msgid ""
+"Itemized procurement table displaying the ordered product *(e.g., "
+"`Fairphone 5`)*, quantity, unit of measure, price, taxes, and amount."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 81d4956dae854ef887b659f510524172
+msgid "**Quantity**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 82240152ca864ff79d44f4473f625993
+msgid ""
+"Required replenishment volume populated directly from the reordering rule"
+" deficit *(e.g., `50.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: d491c4bbe2104cc69eb4ce2403d33390
+msgid "**UoM**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: c1abe854501d4c28a058644ba2ebe2e7
+msgid "Unit of Measure applied to the ordered product quantity *(e.g., `Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 51ad7b09428d40fa8e26a18b24c87f0b
+msgid "**Unit Price**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: ea497f8d34b54027a612ccef7481f474
+msgid ""
+"Agreed purchase cost per unit drawn from the approved vendor pricelist "
+"*(e.g., `99.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: f76040b4b82f4deaa319d66b395f0489
+msgid "**Taxes**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: f1bfcdbc6eaf40f3afea14b005c8105d
+msgid ""
+"Applicable import or VAT purchase tax classification tags applied to the "
+"order line."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 2786cc47d63f4724a8583beb8bbd2983
+msgid "**Amount**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 8458ad64a58a485fb06d8208691053aa
+msgid "Calculated line-item subtotal before taxes *(e.g., `€ 4,950.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:154
+#: 859065bd8c7847e5850a858c58f335b4
+msgid "7.2 RFQ Action Buttons"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: ce83859a09ab418d96b21f13186536e4
+msgid "**Send by Email**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 6593ca9c655145639c5f8041be961e29
+msgid ""
+"Emails the RFQ document directly to the supplier and updates the status "
+"to **RFQ Sent**."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: ff84ba2dff7c48e3adf499d7ea3058e4
+msgid "**Print RFQ**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 1eb0a74851b542dea9b940785aa9ea6a
+msgid "Generates and downloads a formal quotation request PDF."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 248b453b64944c3aad82a5f593d34655
+msgid "**Confirm Order**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 04d01485b8a7485abf0096a66fb5384a
+msgid ""
+"Converts the RFQ into an approved Purchase Order and generates inbound "
+"dock receipts."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: 791ec47ae2244462bc196b214958ed49
+msgid "**Cancel**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md
+#: afcde036fe5346f190c6580095a371cd
+msgid "Cancels the draft procurement request without inventory impact."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:165
+#: a576f3f3373d44049c245aaf0fdc7aec
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:167
+#: f0a8ab121a83459c94f8b75610b7bba3
+msgid ""
+"[Manage Replenishment and Automated Reordering Rules](../task-guides/09"
+"-manage-replenishment-and-automated-reordering-rules.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:168
+#: 54ff03e424ec476da713dd344d58cdad
+msgid ""
+"[Understanding Reordering Rules and Lead Times](../core-concepts/02"
+"-understanding-reordering-rules-and-lead-times.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:169
+#: 0944c6ff78a84f3e866f696903f6d75e
+msgid ""
+"[Product Catalog and Traceability Field Definitions](./02-product-"
+"catalog-and-traceability-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:170
+#: 5452e8476b9c4313937b8eec9a3fcba7
+msgid ""
+"[Warehouse Operations and Transfer Field Definitions](./01-warehouse-"
+"operations-and-transfer-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:171
+#: eea52a22267a445db19532dc4b29ef1d
+msgid ""
+"[Stock and Location Reporting Field Definitions](./05-stock-and-location-"
+"reporting-field-definitions.md)"
+msgstr ""
+

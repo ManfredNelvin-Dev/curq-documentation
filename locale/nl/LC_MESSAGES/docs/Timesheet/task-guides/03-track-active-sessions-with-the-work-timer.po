@@ -1,0 +1,324 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:1
+#: dec6b64fe26545c39af66e67c21eefb0
+msgid "Track Active Sessions with the Work Timer"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:3
+#: f8e80a825a78490ca85c3681a448ae08
+msgid ""
+"This guide details how to track working time in real time using the CURQ "
+"interactive work timer, switch between tasks seamlessly without session "
+"collision, and automatically convert running sessions into accurate "
+"timesheet lines."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:5
+#: 04971ef521954ab1b6c49d055c75d450
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:6
+#: e3d8da829bd146539594eb5682833cd5
+msgid "Active user account with **Timesheets / User** rights."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:7
+#: 50dc33b180db46df9a3ff0bd42aa10a7
+msgid "Assigned project tasks and active analytic accounts in **Projects**."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:11
+#: ef9075c17dd34ef6b1a889b7eebdc6b4
+msgid "1. Launch and Monitor the Work Timer"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:13
+#: e6841948f32a422fafb811e8e4df6b01
+msgid "1.1 Launch the Work Timer Modal"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:15
+#: e4badcaf2eb54c4997260c5f4a9d6a65
+msgid "Access the live timer from the Timesheets navigation interface:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:17
+#: 289a3178c3ce409ab47379091a1a2f56
+msgid "Open the **Timesheets** application."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:18
+#: 71e5b0589af645abad8b04f594a8e8a4
+msgid "In the top navigation bar, click the **Timesheets** menu."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:19
+#: 2c65ca7978e54017b50c974b8dd8199a
+msgid "Select **Start work**:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:21
+#: 1ba8a3002ad342d493ede48e0bc490c9
+msgid "![Navigating to Start work in the top navigation bar](../media/014.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:21
+#: db99a38118fc4562ab5efe414eb07ecb
+msgid "Navigating to Start work in the top navigation bar"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:23
+#: b6c73e569e294672ba458d8e62932785
+msgid "The **Start work** dialog window opens in a focused modal."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:27
+#: 78a2294ac7e54659b32a64e0d5119c48
+msgid "1.2 Specify Session and Deliverable Parameters"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:29
+#: c93da68817a041f1a75e7bf0462d27e9
+msgid "Configure activity metadata before launching the clock:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:31
+#: 552c9d8bb6fc4af18b462486614e0594
+msgid ""
+"![Start work dialog window displaying entry fields and action "
+"button](../media/026.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:31
+#: 6ee0ffda99334990a9fe65210083dff8
+msgid "Start work dialog window displaying entry fields and action button"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:33
+#: d6aa70901b644da79ea8f2b298d1fa27
+msgid "Complete the session parameters:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:34
+#: ecf9bcb197074c0bb9e5decfb9f34b5c
+msgid "**Project**: Choose the target customer or internal project."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:35
+#: 84db3165fd0a4d5aa28db971d3add986
+msgid ""
+"**Task**: Select the specific task deliverable within the project. "
+"Selecting the project automatically restricts the task list to valid "
+"deliverables."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:36
+#: 775fedb96ec645b7b2eeb2378b2fc94a
+msgid ""
+"**Description**: Enter an operational summary describing the work about "
+"to be performed."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:37
+#: de43ffd9f19d4defbafeb84c7b1369c1
+msgid ""
+"**Start Time**: Initialized automatically with the current system "
+"timestamp."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:39
+#: 50cea14bb3cf48ad8b3f574f10738656
+msgid ""
+"For complete field descriptions of the **Start work** dialog, see [**Work"
+" Timer Session Fields**](../settings-and-fields/01-timesheet-line-and-"
+"sheet-field-definitions.md#4-work-timer-session-fields)."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:43
+#: d9008c4587e545d8a4101746c9e77632
+msgid "1.3 Run and Monitor the Active Timer"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:45
+#: 6e4e117d03634e72a1da5823f6e970b6
+msgid "Initiate the real-time tracking session:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:47
+#: 87e98d75ab5c4f7b8acacd784ac3b547
+msgid "Click **Start new timer** at the bottom of the dialog:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:49
+#: 051448f09f4b41f484850437fbc1861a
+msgid ""
+"![Active timesheet entry form displaying real-time tracking session "
+"details](../media/025.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:49
+#: 17d67bba3ef84f089b136886c15ccc6a
+msgid "Active timesheet entry form displaying real-time tracking session details"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:51
+#: d0c11966f8e74d64a67f3ecad92f188d
+msgid "The timer begins actively recording elapsed time:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:52
+#: 8d5fb084bf3d45eeab03eef9f5a417cc
+msgid ""
+"A live timesheet entry displays the project, task, start time, and "
+"running duration."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:53
+#: 61f267fcc1b641edb356788470b266a7
+msgid ""
+"You can freely navigate across other CURQ modules while the timer runs "
+"continuously in the background."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:57
+#: 4b3e5387d998496baa042e7a2ec629ff
+msgid "2. Transition Between Concurrent Tasks"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:59
+#: e3cca600e4f040f7aa165488b866faf3
+msgid "To switch activities when an active timer is already running:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:61
+#: 3d11d5380c2d4db59e973a7f41e469e8
+msgid "Re-open **Timesheets** > **Start work**."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:62
+#: 4df7e22293474745bf25aeb9a8526bf4
+msgid ""
+"CURQ detects the active session and displays a **PREVIOUS TIMER** warning"
+" banner:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:64
+#: 8f8ad63012f941aeb22f905e15f5f492
+msgid ""
+"![Start work dialog displaying the Previous Timer notification and stop "
+"confirmation button](../media/027.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:64
+#: f73f96df3f9f4cf98441df93320f7080
+msgid ""
+"Start work dialog displaying the Previous Timer notification and stop "
+"confirmation button"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:66
+#: 48c4cf9cb1b3454d852ef3d9cb95c3be
+msgid ""
+"Review the running timer's details, including its accumulated duration "
+"*(e.g., `00:03 hour(s)`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:67
+#: f141c1ca9a9f45bb889657e7bd64a436
+msgid "Select the new **Project** and **Task** for the upcoming deliverable."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:68
+#: cb56e7276cc04d039c4a74e115583135
+msgid "Click **Stop previous timer and start the new one**."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:69
+#: cf27708378ec4592bd9c47bf417d8297
+msgid ""
+"The system automatically finalizes and logs the previous session before "
+"immediately starting tracking on the new task."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:73
+#: 58c582846a9e4b19864e27b09caa89ed
+msgid "3. Stop and Save Timer Durations"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:75
+#: f1e54a75fccb45ccb1345d3e68f18517
+msgid "Conclude your tracking session and convert time into persistent records:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:77
+#: a6d0ad38295f449380fd3af7e5bb7fae
+msgid "When work on the deliverable concludes, stop the active timer."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:78
+#: 906dd8647f2541fb9cba518918836181
+msgid "The duration is converted into an atomic timesheet record."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:79
+#: 364135bb5ef5447db988ab414383d0c0
+msgid ""
+"The entry immediately reflects in your **My Timesheets** log and "
+"aggregates into the active **My Timesheet Sheets** weekly matrix grid."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:83
+#: 57f1f5dfde714fb588bcd97b70b808e1
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:85
+#: 486d43cf5dd54e42821ea9a885d97609
+msgid ""
+"[Track Live Work Hours with the Timer](../getting-started/02-track-live-"
+"work-hours-with-the-timer.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:86
+#: 58714a41a7bb405f830e291e6c412999
+msgid ""
+"[Manage Daily Timesheets and Line Entries](./02-manage-daily-timesheets-"
+"and-line-entries.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:87
+#: 476b62630bff4f1086ddd8678c1f9204
+msgid ""
+"[Create and Submit Timesheet Sheets](./01-create-and-submit-timesheet-"
+"sheets.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:88
+#: 97a360f5f2654d35ba179e32db307345
+msgid ""
+"[Timesheet Line and Sheet Field Definitions](../settings-and-fields/01"
+"-timesheet-line-and-sheet-field-definitions.md)"
+msgstr ""
+

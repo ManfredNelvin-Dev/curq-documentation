@@ -1,0 +1,589 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:1
+#: ce911845b07c47ed9d41b21d05609a31
+msgid "Track Inventory by Location and Storage Bins"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:3
+#: f41056836e4d492f963000ccbf4dcad3
+msgid ""
+"This operational guide provides procedures for warehouse managers, "
+"inventory controllers, and logistics supervisors to audit on-hand stock "
+"balances across physical storage locations and bins, analyze inventory "
+"distribution in pivot matrices, evaluate storage utilization in graphical"
+" charts, and trigger direct history auditing or reordering replenishment "
+"from location rows in CURQ Inventory."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:5
+#: 9fedc7e5ff5d4f9abb4cf2946fe189f6
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:6
+#: 58b8cd9c230f4448854a5bc93c1de7a1
+msgid "Operational access permissions to the CURQ Inventory application."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:7
+#: 5c0b6f3191d949d79248594efab9992c
+msgid ""
+"Validated stock receipts into internal storage locations *(such as "
+"`WH/Stock`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:8
+#: c308efe15c1f40e2aba6e2c5c931bdf8
+msgid ""
+"Familiarity with the CURQ location hierarchy separating internal "
+"warehouse storage from external partner and virtual scrap locations."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:12
+#: 5f4c6c8cd39f463ea9cf3f9a16bb83e3
+msgid "1. Audit and Adjust Storage Bin Stock"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:14
+#: 522f6218e2cd4d61a144c3314c9703ac
+msgid "1.1 Access the Locations Report and Audit Internal Warehouse Stock"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:16
+#: 333f5629dc794e5b9fbbbba5d311dea4
+msgid "In the top navigation bar, click the **Reporting** menu."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:17
+#: a63e65fd0ad642c48ad3782c20291216
+msgid "Select **Locations**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:19
+#: 0bb01210337d4a70b4bfe2d68584875d
+msgid ""
+"![CURQ Locations list register displaying Location WH Stock, Product "
+"Fairphone 5, On Hand Quantity 50.00, Reserved Quantity 0.00, and row "
+"controls](../media/067.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:19
+#: c5a0fbf1de324a7e8071b44e9c57d332
+msgid ""
+"CURQ Locations list register displaying Location WH Stock, Product "
+"Fairphone 5, On Hand Quantity 50.00, Reserved Quantity 0.00, and row "
+"controls"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:21
+#: c1b2ab9a368244d99f1c0f0c964afd66
+msgid "**Understand the Internal Locations Filter**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:22
+#: 52362ab3e752499592d4a42aa3e88540
+msgid ""
+"CURQ automatically applies the **Internal Locations** filter tag in the "
+"search bar upon opening the report."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:23
+#: c3c5b5bf670c4f37b8baed02c5314f9b
+msgid ""
+"This filter restricts the view strictly to internal physical storage "
+"locations owned and managed by the company *(such as main warehouse "
+"storage `WH/Stock`, staging zones, or pick bins)*, excluding vendor "
+"intake, customer dispatch, inventory loss, and scrap virtual locations."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:24
+#: 0c5dcfc3846448d68e7e344409e80e68
+msgid "**Audit Granular Location Inventory Columns**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:25
+#: 645031f796944c49831f5fc6b45dca0b
+msgid ""
+"**Location**: Specific storage zone, bin, aisle, or rack where stock is "
+"physically held *(e.g., `WH/Stock`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:26
+#: 9e8ec1f014304b529ef2f48ec02208c2
+msgid "**Product**: Catalog item description or SKU *(e.g., `Fairphone 5`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:27
+#: c111be6c059d4233a43dd8b908721547
+msgid ""
+"**Lot/Serial Number**: Hardware tracking serial or production lot string "
+"assigned to the stored units *(remains blank for non-serialized stock "
+"items)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:28
+#: 58ae450b6b794295b66d584e26ad485f
+msgid ""
+"**On Hand Quantity**: Total physical units currently located in the bin "
+"*(e.g., `50.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:29
+#: ce5971e6ed9f4046ae338b69c684e2e6
+msgid ""
+"**Reserved Quantity**: Units committed to confirmed outbound delivery "
+"orders, manufacturing work orders, or pending internal transfers awaiting"
+" physical picking *(e.g., `0.00`)*. Net available stock for new sales "
+"orders equals On Hand Quantity minus Reserved Quantity."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:30
+#: ab85db00236b48a3b8359ff6bdda7fcc
+msgid ""
+"**Unit**: Standard measurement unit applied to the inventory count "
+"*(e.g., `Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:31
+#: 09d8e4ed0d2040cfa0acc101cb6be355
+msgid ""
+"**Summary Total Row**: Bottom row aggregating total physical stock on "
+"hand *(e.g., `50.00`)* and total reserved stock *(e.g., `0.00`)* across "
+"all filtered storage bins."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:32
+#: aadb994046e94a13a2efdc4074022a90
+msgid "**Execute Row-Level Action Shortcuts**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:33
+#: ee4947f6aa7a46b5bbe7ed98e414c21a
+msgid ""
+"**History Control** *(clock counter-clockwise icon)*: Click **History** "
+"on any location line to open the Moves History register pre-filtered to "
+"that specific product and location. This allows immediate auditing of all"
+" past stock receipts, internal relocations, and customer shipments "
+"affecting that bin. 32:    * **Replenishment Control** *(cycle arrows "
+"icon)*: Click **Replenishment** on any location line to navigate directly"
+" to the replenishment rules configuration for that product at that "
+"location. Warehouse controllers can inspect min/max thresholds, review "
+"procurement lead times, or trigger an immediate purchase order."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:36
+#: 2bc1521f80814596b71c55fcad487daf
+msgid ""
+"For more details about the columns and controls on the locations "
+"register, see [**Locations List Register and Action Controls Data "
+"Dictionary**](../settings-and-fields/05-stock-and-location-reporting-"
+"field-definitions.md#3-locations-list-register-and-action-controls-data-"
+"dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:40
+#: 55e0343ae40f48ad983525101da26209
+msgid "1.2 Record Opening Stock Balances and Manual Adjustments via + New"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:42
+#: 1cbd5af1f3414c61a091c6324cc49c92
+msgid ""
+"When initializing warehouse stock for the first time or performing manual"
+" inventory adjustments directly from the Locations register:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:44
+#: 644af4f813ef4a43a3e04f52d849c137
+msgid ""
+"In the upper-left action bar of the Locations register, click the **+ "
+"New** button."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:45
+#: bb17abc4bc72467f8013c58e10a7e8ee
+msgid ""
+"CURQ transitions the header controls to **Save** and **Discard** and "
+"appends an inline editable row at the bottom of the table:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:47
+#: 9742b4ed0e83457dad60737c2b4b21ee
+msgid ""
+"![CURQ Locations register showing the Save and Discard action buttons and"
+" an inline editable stock balance line highlighted in "
+"red](../media/070.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:47
+#: c3d7fc31c5464fbb81e8168d1bc09034
+msgid ""
+"CURQ Locations register showing the Save and Discard action buttons and "
+"an inline editable stock balance line highlighted in red"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:49
+#: fea45b8f0807418eb415666cd3c7334c
+msgid "**Distinguish Stock Balances from Storage Location Records**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:50
+#: b91f99171d6641ae94e29b0395706fb8
+msgid ""
+"**Stock Balance Entry**: Clicking **+ New** on this reporting view does "
+"not create a new physical warehouse location. Instead, it inserts a new "
+"inventory balance line to record physical unit quantities inside an "
+"existing location."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:51
+#: 593176770eae46c6a42c3c2f0a258a45
+msgid ""
+"**Warehouse Location Configuration**: Full warehouse location creation "
+"*(such as defining new storage racks, aisles, or bins)* is managed "
+"separately under **Configuration > Locations** once the storage locations"
+" setting is enabled in system settings."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:52
+#: de972bd671ce47219be2bf5e2c7a0514
+msgid "**Configure Inline Stock Line Attributes**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:53
+#: 2a03f74492004f24a7b4f60861b8e64c
+msgid ""
+"**Location**: Pre-selects default warehouse storage *(e.g., `WH/Stock`)*."
+" Click the dropdown arrow to select a different existing location, or "
+"click the external link arrow *(right arrow icon)* next to the location "
+"name to inspect the underlying location setup. Creating new locations "
+"directly from this field is restricted to prevent unauthorized or "
+"misspelled bin records. Location setup must be configured under "
+"Configuration > Settings."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:54
+#: 358516ba051444f983524843e0a9a29f
+msgid ""
+"**Product**: Click the product dropdown to select the inventory catalog "
+"item to stage in this bin."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:55
+#: d5fb0b44e28d491da6c2aefb8a25b353
+msgid ""
+"**Lot/Serial Number**: If tracking is activated on the product, select or"
+" enter the specific lot or serial number string."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:56
+#: 345cd29af4f748a89676a7dcddff8f5c
+msgid ""
+"**On Hand Quantity**: Enter the physical opening balance or adjusted unit"
+" count *(defaults to `0.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:57
+#: 44180b51f186433b865782397db4ef7c
+msgid "**Commit or Cancel the Stock Line**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:58
+#: 401d4b78c91047a3a4f6f0f6a13150b7
+msgid ""
+"Click the dark blue **Save** button *(checkmark icon)* to commit the "
+"stock line. CURQ automatically posts an inventory adjustment move "
+"crediting physical stock to the destination location from `Virtual "
+"Locations/Inventory adjustment`."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:59
+#: 29a300a480ae476da9c5669153027070
+msgid ""
+"Click **Discard** *(undo arrow icon)* to cancel the entry and revert the "
+"register to standard view mode."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:61
+#: f31198bf1386413d9f2c2b258fb43c98
+msgid ""
+"For more details about inline balance recording controls, see [**Inline "
+"Stock Balance Entry Data Dictionary**](../settings-and-fields/05-stock-"
+"and-location-reporting-field-definitions.md#4-inline-stock-balance-entry-"
+"data-dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:65
+#: c36a7d8332884dc0b191efb85813f9ef
+msgid "2. Analyze Storage Stock Across Pivot and Graph Views"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:67
+#: 424286d7a00f465b8711192c24640830
+msgid "2.1 Aggregate Storage Bin Stock in Pivot View"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:69
+#: 12f271ecb727460caaf2c266be3d9b1b
+msgid ""
+"To analyze multi-location inventory distribution across products and "
+"warehouse storage zones:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:71
+#: a471c7d84fe44d9c9c3ae3ea9e81d698
+msgid ""
+"In the upper-right corner of the Locations register, click the **Pivot** "
+"view switcher icon."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:72
+#: 8363e5e8d28340d0bce12743d5a671bf
+msgid "CURQ renders the multi-dimensional location stock matrix:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:74
+#: c85ad75601e1495184775ee5b011aba0
+msgid ""
+"![CURQ Locations Pivot View displaying WH Stock column with 50.00 units "
+"under Fairphone 5](../media/068.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:74
+#: d45492780c5f4ef5bc3649c8216a0e1e
+msgid ""
+"CURQ Locations Pivot View displaying WH Stock column with 50.00 units "
+"under Fairphone 5"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:76
+#: 6c0fccc3549b40cdb3f7f07bc9ac1311
+msgid "**Analyze Multi-Bin Distribution**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:77
+#: a7e427bc9d494442aa661c97c782e35f
+msgid ""
+"**Column Dimensions**: Displays internal storage locations *(e.g., "
+"`WH/Stock`)* nested under total company stock, with sub-metric "
+"**Quantity**."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:78
+#: 6ae89538892e44a3973852d013158328
+msgid ""
+"**Row Dimensions**: Displays inventory catalog items *(e.g., `Fairphone "
+"5`)* nested under total stock lines."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:79
+#: 0719dcdab32e4b36be711f1334d31ba5
+msgid ""
+"**Matrix Intersections**: Each cell reports the exact physical unit "
+"quantity residing in that specific location *(e.g., `50.00` Units of "
+"`Fairphone 5` in `WH/Stock`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:80
+#: 205adc5bd65047c291b3e0a6416be0b3
+msgid "**Utilize Pivot Analytical Controls**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:81
+#: 270873fc79ad4b2da269612b645254e7
+msgid ""
+"**Measures Dropdown**: Confirm that the calculation metric is configured "
+"to physical stock **Quantity**."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:82
+#: 725c13fb090f4a03b5473d4d155f2d5b
+msgid ""
+"**Flip Axis Control**: Click the horizontal arrows icon to swap rows and "
+"columns, viewing products as column headers and storage locations as "
+"rows."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:83
+#: 44b3c73635ba4417bc0e884800e23b0d
+msgid ""
+"**Expand All and Collapse All**: Click the expandable cross arrows icon "
+"to reveal or conceal sub-location bin hierarchies."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:84
+#: 940c515254084cc8a6c75e58fb6a7633
+msgid ""
+"**Download (XLSX)**: Click the download tray icon to export the live "
+"location stock matrix directly to Microsoft Excel format for third-party "
+"auditing."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:85
+#: 0f79819e7c6a4e49bbda3e45213134f4
+msgid ""
+"**Insert in Spreadsheet**: Click the spreadsheet icon to embed the live "
+"location data matrix into an internal CURQ spreadsheet dashboard."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:89
+#: d7358faa9215479d9d723d1450f3f602
+msgid "2.2 Visualize Storage Utilization in Graph View"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:91
+#: 22f9024b4cf240c2ad3f0a04824e3b8e
+msgid ""
+"To evaluate warehouse space utilization and compare inventory "
+"concentrations across bins:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:93
+#: 11627d027d60416fb05b30422a9e95fa
+msgid ""
+"In the upper-right corner of the Locations report, click the **Graph** "
+"view switcher icon."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:94
+#: 2df8aeed9089488f9fcde6286b5a13ee
+msgid "CURQ renders the visual storage distribution chart:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:96
+#: 086b9357c3ff4ee0b9dc9f3a9c8a6767
+msgid ""
+"![CURQ Locations Graph View displaying a bar chart with 50.00 units "
+"allocated to WH Stock](../media/069.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:96
+#: a97143d2ac0149bd834d9e9da89d31e4
+msgid ""
+"CURQ Locations Graph View displaying a bar chart with 50.00 units "
+"allocated to WH Stock"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:98
+#: 5f1d12e9d49e41a48599d3a72247f02e
+msgid "**Interpret Graph Metrics**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:99
+#: 796f3e4fe3ac4b3b93173316b8b6a2c3
+msgid ""
+"**Horizontal X-Axis**: Displays physical warehouse storage locations "
+"*(e.g., `WH/Stock`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:100
+#: 9fea5671bd154b1dbbfe14b117163f1e
+msgid ""
+"**Vertical Y-Axis**: Scales physical product unit quantities from `0.00` "
+"to `50.00`."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:101
+#: 2e497a99dab143b484f0a1f89a6c1d5a
+msgid ""
+"**Visual Bar Representation**: A single solid blue bar illustrates "
+"`50.00` units situated within `WH/Stock`."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:102
+#: 2c82d315ba2745508013fbd0d5623c8a
+msgid ""
+"**Legend**: Top-right legend confirms that the active measured attribute "
+"is **Quantity**."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:103
+#: 68205d568c4749b3816870a7113fb22d
+msgid "**Adjust Graph Display Modes**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:104
+#: 297bb01cbed648a7b9c93affeb175456
+msgid ""
+"**Chart Type Switchers**: Toggle between **Bar Chart** *(default for "
+"discrete bin comparisons)*, **Line Chart** *(for progressive "
+"distribution)*, and **Pie Chart** *(for overall warehouse percentage "
+"share)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:105
+#: 3a59902293e04f5ab0fa4f08ce361a55
+msgid ""
+"**Layout Modes**: Select **Stacked Bar** or **Cumulative Grouped** to "
+"visualize multiple product variants stored within the same physical bin."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:106
+#: 28e28a8636a248308bbb8b09779c843a
+msgid ""
+"**Sorting Controls**: Click **Ascending** or **Descending** sort icons to"
+" order bins by stock volume, quickly identifying high-density storage "
+"areas and underutilized warehouse capacity."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:110
+#: 2d4da39c23be492f94a07b0b7d4f7407
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:112
+#: 855f34b73f9044bea12b9c2b77021070
+msgid ""
+"[Stock and Location Reporting Field Definitions](../settings-and-"
+"fields/05-stock-and-location-reporting-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:113
+#: a2a8bb9814cd4d47a66460523c99c8db
+msgid ""
+"[Track Enterprise Stock Balances and Inventory at Date](./13-track-"
+"enterprise-stock-balances-and-inventory-at-date.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:114
+#: 30915eeed697496e81b1c2ebfce5497d
+msgid ""
+"[Audit Historical Stock Movements in Moves History](./11-audit-"
+"historical-stock-movements-in-moves-history.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:115
+#: 595c51b9c86e427c8a2baf66368ebe25
+msgid ""
+"[Audit Stock Moves and Inventory Valuation](./04-audit-stock-moves-and-"
+"inventory-valuation.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:116
+#: 5670e6ffff8748f1be6d8567e3cedc88
+msgid ""
+"[Warehouse Operations and Transfer Field Definitions](../settings-and-"
+"fields/01-warehouse-operations-and-transfer-field-definitions.md)"
+msgstr ""
+

@@ -1,0 +1,428 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md:1
+#: e0275c34e6364b8dbad66115caf4a73b
+msgid "Time Off Types and Request Field Definitions"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md:3
+#: 08f461a2407447a69d04eb7626db992d
+msgid ""
+"This document provides a factual, scannable reference catalog of "
+"configuration fields and validation states governing Time Off Types and "
+"Employee Leave Requests in CURQ."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md:7
+#: ecce4215d779451dbdb27f6e7b55ea74
+msgid "1. Time Off Type Configuration Fields"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md:9
+#: e87c865709fd4e639c40c94b90ff0ed9
+msgid ""
+"The following fields configure leave policies and operational constraints"
+" in **Time Off > Configuration > Time Off Types**:"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: e46cfbe7a8494aeba63e7d676b0a2de0 f20e4c46612d4f9bb6f35320586463a5
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 5cfd5f2b9974455988dc50e902b021ae d3bcc979518945c2a5570a4953fc4252
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: c8f15ed760ec4dd5bd9b379c5935ac52
+msgid "**Name**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 76fed6cff061493a86f2ea0a100ad39f
+msgid ""
+"Client-facing title of the leave category *(e.g., `Paid Time Off`, `Sick "
+"Leave`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 1c672a8624ef46ddb850d17a20c5a7df
+msgid "**Approval (Time Off Requests)**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 66c0fd8a44944ff6968fafc4e3adad97
+msgid ""
+"Defines required authorization workflow for leave requests: **No "
+"Validation**, **By Time Off Officer**, **By Employee's Approver**, or "
+"**By Employee's Approver and Time Off Officer** *(Dual Validation)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: c2b27e56c47c4f6c95cd126ac7ddd14a
+msgid "**Requires allocation**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 3bcdaf8c623f4420acf5ff4a91e8eac4
+msgid ""
+"Determines entitlement requirements under **Allocation Requests**: "
+"**Yes** *(requires pre-allocated balance)* or **No Limit** *(unlimited "
+"booking allowed)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: c24a54489ebc4e709325dc7ddc4cf5dc
+msgid "**Employee Requests**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 38fdbd0b98174e1ea0db87eb53398e0e
+msgid ""
+"Controls whether employees can submit self-service allocation requests: "
+"**Extra Days Requests Allowed** or **Not Allowed**."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 54725eaef0c2430c814ab8afe29f2271
+msgid "**Approval (Allocation Requests)**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: d71fc2ebeb274c63930c9475dde7b544
+msgid ""
+"Approval rule for allocation requests: **No Validation**, **By Time Off "
+"Officer**, **By Employee's Approver**, or **By Employee's Approver and "
+"Time Off Officer**."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: c0b63bed12da4b2a8349bc235b60449d
+msgid "**Notified Time Off Officer**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 6bea36fe8bcc4201b210a746c223326b
+msgid ""
+"HR officer selected to receive notifications for submitted requests "
+"*(defaults to `Nobody will be notified`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: aefc20c9e29b4777acf71ff8a3afe1c7
+msgid "**Take Time Off in**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 1ad1b5ca78b84aca892a546932cc85eb
+msgid ""
+"Granularity of leave requests: **Day** *(full-day increments)*, **Half "
+"Day** *(morning/afternoon)*, or **Hours** *(custom hourly times)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 83b4e16dbbd044c1a9ae238a67b53f22
+msgid "**Public Holiday Included**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: e29cec3098d545b6aa94c84f16e2baa3
+msgid ""
+"When enabled, public holidays within the request span deduct from the "
+"leave balance. When disabled, public holidays are treated as non-working "
+"days and excluded from deductions."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 8e308a2eb37843dd81b80ad53a4ddc77
+msgid "**Show On Dashboard**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: a78bcb30e5c045d4b4621d35a4ad626a
+msgid ""
+"When checked, displays a summary balance card on the employee's personal "
+"Time Off Dashboard."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: bf9a1565faa44dc8af04033962d6f8fe
+msgid "**Allow To Attach Supporting Document**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 8cdd6d6522f2446cb525ca6394e90776
+msgid "Toggles the file attachment field on employee leave request forms."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 8882b5c8581b452781dc9cdaff5ad85d
+msgid "**Kind of Time Off**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 9d335998e7eb48179dfc945b09071194
+msgid ""
+"Classification for accrual and payroll calculations: **Absence** *(non-"
+"working absence)* or **Worked Time** *(worked time)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: b9fb80ca0ae64bfc806ba8d0c1fe2dfa
+msgid "**Display Time Off in Calendar**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: d3a95a45d0864e7c9110d3bf5821d2c7
+msgid "When checked, renders leave entries of this type on calendar views."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 1bab3bfecd9e42c3a9e3ff2152c48a27
+msgid "**Allow Negative Cap**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: f8179d5cbe5549d390a160fc4066c881
+msgid ""
+"When enabled, allows employees to submit requests that exceed their "
+"available balance *(reveals the **Maximum Excess Amount** limit when "
+"active)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: aca930c9e8bd4cea812b372b47ca8c22
+msgid "**Generate Timesheets**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 0083fe29710546e599a53db6ec37bf60
+msgid ""
+"When enabled under **Timesheets**, automatically generates timesheet "
+"lines when a request of this type is validated."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 40b1c4d06a5342448c834b2b3e39bba3
+msgid "**Project**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: dc903321c25d40a5b39e3c7d70acbd86
+msgid ""
+"Default project linked to auto-generated leave timesheets *(e.g., "
+"`Internal`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 42a73d08a7014b81bc20e9086486e481
+msgid "**Task**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 9e80f6f3544c46dd90e6c773d04683dc
+msgid ""
+"Default task linked to auto-generated leave timesheets *(e.g., `Time "
+"Off`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: d9b994f4e4064426b83ce449640f0068
+msgid "**Color**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 414f89deb70e4a88bd2421fd6982c01b
+msgid ""
+"Color swatch under **Display Option** used to render leave entries across"
+" calendar views."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: c2abf96bbd984cc0b51931ab44c6ed8c
+msgid "**Cover Image**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 38c4a815ad86404d9feb5be9300480a8
+msgid ""
+"Vector icon symbol under **Display Option** representing the leave type "
+"on dashboard summary scorecards."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md:34
+#: 13accb6d639942d9b5084608dcee5815
+msgid "2. Employee Leave Request Fields"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md:36
+#: 3dc2af7bc2e14bdb93e7e1806ec63af3
+msgid ""
+"The following fields define individual absence requests in **My Time > My"
+" Time Off** and **Management > Time Off**:"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 34b180b259cb4ff286e4a995546393ae
+msgid "**Employee**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 064d71fd67284a2386a17f0ea6423025
+msgid ""
+"The employee taking leave. Inherited automatically from user session or "
+"selected by manager."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 166f79d9cf9943fabf98960c5ddd2067
+msgid "**Department**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 38fa60e18a104f8d8c912aabd6987d8d
+msgid "Read-only department associated with the selected employee profile."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 2359a1dc39e149ef88ed724e9b15fb0c
+msgid "**Time Off Type**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 2acf6ee48e1c4b378ca1354707ab1c56
+msgid ""
+"The leave category selected for the request. Dictates validation workflow"
+" and duration units."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: aa828fe0a1704b8f95d010a46853bab4
+msgid "**Date Start & Date End**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 0ab044c5faee4e2b8d9d4da2964d30da
+msgid "Calendar dates defining the leave period."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 7452e91a100a40959f765ea19be00250
+msgid "**Half Day**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 8eacb9a92d4f4f589440de71ca7f26b9
+msgid "Checkbox indicating a morning or afternoon half-day absence."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 6de2b6731daf4a0ab157601fa99ebfee
+msgid "**Request Hour From / To**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: e303ba4e065949359b358a1cd7462bd5
+msgid "Start and end times defining custom hourly leave requests."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 2ffb3a2d9b3940979fc4e9193099da18
+msgid "**Requested Duration**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: cc2a841f616d45709c4c004ec220f782
+msgid ""
+"System-calculated duration in days or hours based on employee working "
+"calendar."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 841cae3286af48f6948ef6afaa111668
+msgid "**Description**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 717677205f2849a298e9e1c2a6fa7970
+msgid "Optional explanation or operational reason provided by the requester."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 763c5b1791874cc0808daedfe3e46487
+msgid "**Supporting Document**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 4f59a46738b64479bda7d449dc1e9d09
+msgid ""
+"File attachments providing medical certificates or administrative "
+"justification."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 6ba588450b4f42a9898e0589517455d1
+msgid "**State / Status**"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md
+#: 9e73ea0619964b5aa32e7d8e1121efd6
+msgid ""
+"Lifecycle state: **Draft** *(unsubmitted)*, **To Approve** *(pending "
+"review)*, **Second Approval** *(pending HR review)*, **Approved** "
+"*(validated)*, or **Refused** *(rejected)*."
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md:53
+#: 9781b50262164a308ba5a9792bfe6ed1
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md:55
+#: 241577dc122a47aa86cc0a5aaa894d14
+msgid "[Configure Time Off Types](../task-guides/07-configure-time-off-types.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md:56
+#: c94fe0b8f6244cb684fa0acd5e60de0d
+msgid ""
+"[Review, Approve, and Manage Team Time Off](../task-guides/04-review-"
+"approve-and-manage-team-time-off.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md:57
+#: c0b990665cc44438804654763ba7e8b2
+msgid ""
+"[Understanding Time Off Types and Accrual Architecture](../core-"
+"concepts/01-understanding-time-off-types-and-accrual-architecture.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md:58
+#: f5182ba1f4ec4ce89079ef026110afba
+msgid ""
+"[Holidays, Mandatory Days, and Activity Specifications](03-holidays-"
+"mandatory-days-and-activity-specifications.md)"
+msgstr ""
+

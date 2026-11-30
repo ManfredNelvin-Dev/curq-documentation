@@ -1,0 +1,348 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:1
+#: fa8dd3a3ede343a69fe81d4ef8754619
+msgid "Understanding Support Teams, SLA Policies, and Escalation Architecture"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:3
+#: 6fde074662db4db7a3230fcae6570172
+msgid ""
+"In high-volume enterprise support operations, handling inquiries on an "
+"ad-hoc basis creates SLA breaches, duplicate troubleshooting, and "
+"orphaned customer requests. CURQ Helpdesk provides an architectural "
+"framework structured around functional team topologies, automated stage "
+"reactivations, Service Level Agreement (SLA) timers, and cross-module "
+"project integration."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:5
+#: cdf492bcab3f4410b27b13e757f0535f
+msgid ""
+"This document explains the conceptual foundations governing multi-channel"
+" team routing, SLA tracking mechanics, and automated lifecycle "
+"escalation."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:9
+#: 43c7bd141cbd4a83bca588a525b0fe1d
+msgid "1. Support Team Topologies and Ingestion Architecture"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:11
+#: 54ac5cf3e8b44363aaa73b0ffd1c295a
+msgid ""
+"Rather than maintaining a flat, unstructured pool of support tickets, "
+"CURQ organizes operational capacity into functional **Helpdesk Teams** "
+"*(e.g., Customer Care, Technical Support, Development Team, Billing)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:13
+#: a8bf411f7df440489920cca90f8ae660
+msgid ""
+"Each team functions as an autonomous queue with dedicated inbound "
+"communication aliases, member rosters, and operational parameters:"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:40
+#: 79a5e25d8c004de7a1e9332443ce8f0c
+msgid "1.1 Inbound Channel Segregation"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:41
+#: 41a8a488eb054830bd6038cc12a6dce7
+msgid ""
+"**Email Ingestion**: Each team can configure a unique email alias *(e.g.,"
+" `dev` or `support`)*. Inbound emails sent to that alias bypass manual "
+"intake and are directly converted into tickets assigned to that "
+"department."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:42
+#: 3990e59ab41c4e63bb5887b9574be9a6
+msgid ""
+"**Portal Visibility**: Support desks can selectively expose specific "
+"teams to client web portals, allowing customers to self-classify "
+"inquiries upon submission."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:44
+#: 79ed1f9de8434051be5ab0ddf3a4d899
+msgid "1.2 Tiered Team Routing"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:45
+#: b0497768ba2d49c0b3cd158d477deb29
+msgid ""
+"**Tier 1 (Triage & Intake)**: Validates customer identity, reproduces "
+"errors, and filters out duplicate or out-of-scope inquiries."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:46
+#: 47c21ec93d9e4e95a8ef8341807a9bde
+msgid ""
+"**Tier 2 (Specialized / Engineering)**: Handles complex root-cause "
+"remediation, infrastructure failures, or software code fixes tied "
+"directly to project tasks."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:50
+#: 5bd758bc1af849bdaee9e0c12121acad
+msgid "2. Service Level Agreements (SLAs) and Stage Duration Tracking"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:52
+#: e76f443144154545ac0ca09dc09cb400
+msgid ""
+"Service Level Agreements define contractual commitments regarding "
+"response velocity and resolution time. CURQ enforces SLAs dynamically "
+"through real-time stage duration timers:"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:66
+#: 7c72c475c83641b6933660ddcfe639a2
+msgid "2.1 Active vs Paused SLA Clocks"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:67
+#: cedc174964ae40149bee06dd25bb25e7
+msgid ""
+"**Intake Time**: Measures elapsed time from customer submission until an "
+"agent transitions the ticket out of `New`. Displays active duration on "
+"the stage badge *(e.g., `New 18h`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:68
+#: ef7bbc36325b47489f4c34b005284149
+msgid ""
+"**Remediation Time**: Tracks active diagnostic and engineering effort "
+"while the ticket resides in `In Progress`."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:69
+#: 62c4546cc384454cadd48a062fe7aa6a
+msgid ""
+"**Waiting Time**: When an agent requires additional diagnostic logs from "
+"the customer, moving the ticket to `Awaiting` pauses internal resolution "
+"SLA clocks, ensuring team performance metrics reflect only controllable "
+"working hours."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:73
+#: 55c94063e06d4cd58c1c50f16c5d18fc
+msgid "3. Automated Event Reactivation Logic"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:75
+#: 86d65cadb6034a3597c5fe0110493cc4
+msgid ""
+"A frequent point of failure in customer support operations is the "
+"\"dormant ticket trap\": an agent places a ticket on hold awaiting "
+"customer logs, the customer replies weeks later, but the ticket remains "
+"buried in an inactive queue."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:77
+#: 942f2a265a1a46bc8a8a5f6c4a15b497
+msgid ""
+"CURQ eliminates this failure mode through the **Auto Update Ticket "
+"Stage** engine:"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:90
+#: 6a1a2c4a3ac248efad6b4168cae6d262
+msgid ""
+"**Source Stages**: Designated holding stages *(e.g., `Awaiting`)* where "
+"tickets wait for counterparty action."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:91
+#: 23bba7dd15924f799d6cdfff6799d7ff
+msgid ""
+"**Event Trigger**: An inbound message or customer email reply linked to "
+"the ticket sequence *(e.g., `HT00065`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:92
+#: d7b7e289079c411da6f5c2b3bbbad0a4
+msgid ""
+"**Destination Stage**: The operational target stage *(e.g., `In "
+"Progress`)* to which CURQ instantly moves the record, re-enabling active "
+"queue alerts for internal specialists."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:96
+#: d0c4a2254e474ff1a20b7508ca5ea659
+msgid "4. Customer Satisfaction (CSAT) Rating Architecture"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:98
+#: 7beb12cb12eb4a36a4a62a5d10131e6a
+msgid ""
+"Quality assurance and customer satisfaction tracking are embedded "
+"directly into stage progression:"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:100
+#: e6682ed740ef44dc9ef4e2aece32a93e
+msgid ""
+"**Trigger Rules**: When **Customer Rating** is configured to `Rating when"
+" changing stage`, advancing a ticket to terminal resolution *(e.g., "
+"`Done`)* automatically fires an automated customer survey email."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:101
+#: 4e3e4f4fd2354d26953c66a2f859001d
+msgid ""
+"**Survey Feedback Aggregation**: Customers select satisfaction scores "
+"*(Happy, Neutral, Unhappy)* directly within the email body. CURQ records "
+"the feedback on the ticket card and aggregates corporate CSAT ratings "
+"inside **Reporting > Customer Rating**."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:102
+#: fae06aa851f84a778eaf1ea7ca5036d3
+msgid ""
+"**Administrative Exclusions**: Tickets classified with `No rating` "
+"suppress automated dispatches, preventing survey fatigue on internal test"
+" records or administrative tasks."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:106
+#: 7f0334d362e249abaff53cb4e967ea9b
+msgid "5. Cross-Module Enterprise Integration"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:108
+#: 492469cf209743cab10adff2cd6e4428
+msgid ""
+"CURQ Helpdesk does not operate as an isolated silo. It shares the core "
+"database schema across the enterprise:"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:79
+#: 6e0979b806aa49d3955c5a86fc5e2a2d
+msgid "Integrated Application"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:79
+#: 5a58a72f0c0540468be65a94c3290e8f
+msgid "Architectural Relationship"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:79
+#: 262c2bfb74764f7ea9e6a2a2c20a30f4
+msgid "Operational Value"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:79
+#: e43429ce88b34a9f85424d50102cd6e4
+msgid "**Contacts & Accounting**"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:79
+#: 68077a05a4f14cea97d8357ff72fee5f
+msgid "Direct foreign-key linkage to counterparty debtor records."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:79
+#: 3b002ad913694fc5aab3e4c2b8db8ed4
+msgid ""
+"Specialists immediately view client contract terms, credit status, and "
+"invoicing history during support triage."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:79
+#: d427fba2b6f4439a924620f85e4407c4
+msgid "**Projects & Tasks**"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:79
+#: b2699c41ae59451daa918b314dfb4f17
+msgid "Direct attachment of project tasks to support tickets."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:79
+#: 857661426a344f00a3380a9e63332837
+msgid ""
+"Engineering bugs are delegated to development sprint boards without "
+"losing customer-facing chatter and ticket status visibility."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:79
+#: 39b549bb569e411781da10b18a9acb7f
+msgid "**Users & Security**"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:79
+#: 0a64ef0fd77842aeb07f6398c2ec3005
+msgid "Unified role-based access control."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:79
+#: 0f6e9f20d05342d1aa4dd42a4a4756f7
+msgid ""
+"Team leaders, internal specialists, and customer portal users operate "
+"under centralized authentication and audit logging."
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:118
+#: 07c931b804624ccaaeba59b013a89bfa
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:120
+#: 92daa6f6aaee4477b66b8511bcb0acc4
+msgid ""
+"[Understanding Ticket Lifecycle and Routing](./01-understanding-ticket-"
+"lifecycle-and-routing.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:121
+#: f9dec7d918164bfebf674d8b9a96a3fc
+msgid ""
+"[Configure a Support Team and Automate Ticket Intake](../getting-"
+"started/02-configure-a-support-team-and-automate-ticket-intake.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:122
+#: 0e7e31f8b08448bab79779caff8135c2
+msgid ""
+"[Configure Helpdesk Teams and Routing](../task-guides/03-configure-"
+"helpdesk-teams-and-routing.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:123
+#: 81325a7a5c3c47f388a3732364a2a1fa
+msgid ""
+"[Analyze Helpdesk Performance and Reports](../task-guides/04-analyze-"
+"helpdesk-performance-and-reports.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:124
+#: a9f3da82617342eeb3822131f6dfb34c
+msgid ""
+"[Helpdesk Team Field Definitions](../settings-and-fields/02-helpdesk-"
+"team-field-definitions.md)"
+msgstr ""
+

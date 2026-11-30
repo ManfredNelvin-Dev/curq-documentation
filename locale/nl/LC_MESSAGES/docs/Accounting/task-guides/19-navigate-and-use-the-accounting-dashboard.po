@@ -1,0 +1,1195 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:1
+#: 3568672351304b7a81c990784eb47755
+msgid "Navigate and Use the Accounting Dashboard"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:3
+#: 13ddf8503727432a90e17f252eee4e4a
+msgid ""
+"The **Accounting Dashboard** is the central operational command center in"
+" CURQ Accounting. Located at **Accounting > Dashboard**, it delivers "
+"immediate visibility into cash liquidity, customer receivable aging, "
+"vendor payable obligations, and direct shortcuts to all accounting sub-"
+"ledgers."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:5
+#: 7c1f1084d7ea46ed80213f59dcb08bff
+msgid ""
+"Rather than navigating through multi-level menus, accountants use the "
+"dashboard to monitor financial health at a glance, import statements, and"
+" launch pre-routed journal vouchers with automated account assignments."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:7
+#: 125b0620bfb74f3ab3309bbae788ba84
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:8
+#: 102d904f74db41378cadb040b2792e3f
+msgid "Active user account with **Accounting / User** rights."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:9
+#: b1c7dd619edf47cb9d2fd59ad048c28c
+msgid "Underlying business application activity and reporting data available."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:13
+#: f3f49dce76b2454b8a5413f55189b3ca
+msgid "1. Dashboard Overview and Journal Topology"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:15
+#: 3fa714fcf9974a499b89f461f5ecafc1
+msgid ""
+"The dashboard organizes your company's sub-ledgers into 12 dedicated "
+"cards across trade, liquidity, and specialized general journals:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:17
+#: 4596183ef04c419381c22a83dc968a7f
+msgid ""
+"![Accounting Dashboard displaying 12 journal cards including trade aging "
+"charts, liquidity trendlines, and specialized general "
+"journals](../media/205.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:17
+#: e63532b12c9d42e681ca83422a94d79e
+msgid ""
+"Accounting Dashboard displaying 12 journal cards including trade aging "
+"charts, liquidity trendlines, and specialized general journals"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:19
+#: ac550fb732a24ac38e558c85c95aface
+msgid ""
+"**Trade Journals**: `Customer Invoices` and `Vendor Bills` (visualizing "
+"aging distributions and payment processing stages)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:20
+#: 98e480b7124b4333921d148bcf45e69a
+msgid ""
+"**Liquidity Journals**: `Bank` and `Cash` (tracking real-time reconciled "
+"bank balances and statement import tools)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:21
+#: 0e5888b493204d6685deda03abc05d94
+msgid ""
+"**Specialized General Journals**: `Miscellaneous Operations`, `Exchange "
+"Difference`, `Accruals`, `Depreciations`, `Foreign currency revaluation`,"
+" `Wages`, `Inventory Valuation`, and `Taxes`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:25
+#: 14137a41fe064ebeb2236bf247079d63
+msgid "2. Primary Accounting Operational Cards"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:27
+#: 1028343dcb0c405a93850227dac445b6
+msgid "2.1 Audit Commercial Receivables via Customer Invoices"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:29
+#: 5f5fd984a7244771b215ce06f37c1071
+msgid ""
+"The **Customer Invoices** card monitors customer debt, collection "
+"urgency, and billing pipeline stages:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:31
+#: 35595343ef0941bc92b0fe6be0ce9eac
+msgid "In the top navigation bar, select **Accounting > Dashboard**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:32
+#: 58e3bff182cd4aae807df690d75b45e7
+msgid "Locate the **Customer Invoices** card in the upper-left grid:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:33
+#: 372f4bf02d0f4895948282c0e99dcce4
+msgid ""
+"**Aging Bar Chart**: Classifies outstanding receivables across six "
+"dynamic time buckets:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:34
+#: cbf3df1a25ef41518d003387c519b546
+msgid "`Due`: Receivables currently past their commercial payment terms."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:35
+#: d076a696876c4e25910164068b96b8ec
+msgid ""
+"`25 - 31 Oct`: Outstanding balances maturing in the preceding calendar "
+"week."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:36
+#: 1a79737d3a2743c3bb6d66c534d292f2
+msgid "`This Week`: Balances maturing within the current 7-day operating cycle."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:37
+#: e9a74398d5074410b5c8a80149676ef3
+msgid ""
+"`8 - 14 Nov`: Projected customer receipts maturing in the next operating "
+"cycle."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:38
+#: a9c1a4b1564d41f2afd916ef4a8b585c
+msgid "`15 - 21 Nov`: Medium-term receivables maturing in two weeks."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:39
+#: 79492b5fcd714190bf540dd9d5ca5444
+msgid ""
+"`Not Due`: Validated invoices whose due dates fall beyond the active "
+"projection window."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:40
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:75
+#: 460fc1142d8c471599b1de7c3c978fe8 d6547c4609694b8fbce3b9e2984f6adc
+msgid "**Processing Counters**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:41
+#: b38e791be63746309c6da0b4558d278f
+msgid ""
+"**To Validate**: Draft sales invoices awaiting manager confirmation "
+"*(e.g., `1 To Validate (€ 1,200.00)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:42
+#: bfc03d992e594cd298d6792eef8c6a4b
+msgid ""
+"**Unpaid**: Total volume of posted customer invoices awaiting full "
+"settlement *(e.g., `3 Unpaid (€ 379.57)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:43
+#: d20a342792624f4f8d2dd06a25c59867
+msgid ""
+"**Late**: Overdue invoices that have exceeded contract maturity dates "
+"*(e.g., `2 Late (€ 280.57)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:44
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:79
+#: 317fbe28dd544c8583f0623fc23bc6bd 7f99265291a041f0a14e3a402e0133f4
+msgid "Operational actions:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:45
+#: 825b9dc1004a4503ab2f14f7f3d076e2
+msgid ""
+"Click **New** on the card to open a draft customer invoice directly pre-"
+"routed to `Customer Invoices` *(see [**Create and Validate Customer "
+"Invoices**](./01-create-and-validate-customer-invoices.md))*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:47
+#: 43ddfe422a8c40e1a52c5d501e862d17
+msgid ""
+"![Draft customer invoice initialized directly from the dashboard Customer"
+" Invoices card](../media/214.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:47
+#: 9989402cf74d479d8a9f6d05eb117a8d
+msgid ""
+"Draft customer invoice initialized directly from the dashboard Customer "
+"Invoices card"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:49
+#: e726b236c4cb422d887e216630f7c40b
+msgid ""
+"Click on any hyperlinked counter *(e.g., `3 Unpaid`)* to view an "
+"immediate list of filtered customer invoices."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:50
+#: 07c964dd30c640c98b41e45b09cf0540
+msgid ""
+"Click the three dots icon in the upper-right corner of the card to reveal"
+" the fast-action dropdown menu:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:52
+#: 4cc18cd951e94efd811a9401863cdf8f
+msgid ""
+"![Customer Invoices journal card action menu showing View, New, "
+"Reporting, and Color options](../media/206.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:52
+#: a80c8e58c66c435fa41e5e9eb17c0663
+msgid ""
+"Customer Invoices journal card action menu showing View, New, Reporting, "
+"and Color options"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:54
+#: c1b15d60838a44ae965f6a8b085cb296
+msgid "**View**: Fast shortcuts to filtered views:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:55
+#: e088db0b465844e4ad29dcc55ab7a980
+msgid "**Invoices**: Opens the sales invoice list view."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:56
+#: 4c1603c0891d427997cba7df4d58ada1
+msgid ""
+"**Credit Notes**: Opens customer credit notes *(see [**Issue and Manage "
+"Customer Credit Notes**](./09-issue-and-manage-customer-credit-"
+"notes.md))*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:57
+#: f4b18ff46a174984881e6457614141c9
+msgid ""
+"**Journal Items**: Opens the detailed debit/credit line ledger for this "
+"journal."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:58
+#: b36dfc5eccd846f3a32929f627222d48
+msgid "**New**: Fast creation actions:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:59
+#: 469f093933be46c08ff792cdade2805a
+msgid "**Invoice**: Initializes a new draft sales invoice."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:60
+#: 8a0d38103a73464cb2d0f3c351050323
+msgid "**Credit Note**: Initializes a new customer refund voucher."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:61
+#: ffac511b5e114e0ebf15281dbee76cad
+msgid "**Upload Invoices**: Launches the batch document import dialog."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:62
+#: bde48056cff14930b50e4c542b31c920
+msgid "**Reporting**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:63
+#: 078ab8977a99472d991f657a8bccfe4e
+msgid ""
+"**Invoices Analysis**: Directly launches the multidimensional OLAP sales "
+"report *(see [**Analyze Invoicing Trends and Product Margins**](./18"
+"-analyze-invoicing-trends-and-product-margins.md))*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:64
+#: e17eb734f59f4503af580e7fbc350a62
+msgid ""
+"**Color Palette**: Click any color swatch to customize the card vertical "
+"left border stripe for rapid visual identification."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:65
+#: 34a26439a8fe464983e5cddd7de41aba
+msgid ""
+"**Configuration**: Opens the journal master definition to adjust sequence"
+" prefixes, default accounts, or allowed payment methods."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:69
+#: 1ab82338762f436994feb1124aafbcc5
+msgid "2.2 Manage Vendor Obligations via Vendor Bills"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:71
+#: c629b8441d9442fbb59c09cae0869b29
+msgid ""
+"The **Vendor Bills** card tracks supplier procurement liabilities, "
+"payment staging, and working capital outflows:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:73
+#: dbabbe6400f4420e8edfadaa80b87c3a
+msgid "Locate the **Vendor Bills** card in the top row:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:74
+#: 7727a11f86e147c48a8cfee3d981f449
+msgid ""
+"**Aging Bar Chart**: Visualizes supplier payment deadlines across "
+"identical aging time brackets, allowing cash managers to plan "
+"disbursements."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:76
+#: 197abbf4a4a44d3ab04a463ae29de2f1
+msgid ""
+"**To Validate**: Draft vendor bills awaiting approval or three-way "
+"matching against purchase orders *(e.g., `2 To Validate (€ 990.00)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:77
+#: e6b428b34fd04264a6f7a9e9e3d0a2bf
+msgid ""
+"**To Pay**: Approved bills ready for electronic payment batching *(e.g., "
+"`1 To Pay (€ 1,452.00)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:78
+#: 1511fe44f63342ea8a60cdc33ae7b388
+msgid ""
+"**Late**: Overdue supplier invoices exposing the company to commercial "
+"interest or vendor credit holds *(e.g., `1 Late (€ 1,452.00)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:80
+#: eb6706f980e742ebafae4c7a37e21c2b
+msgid ""
+"Click **Upload** to ingest vendor invoices via automated PDF/OCR "
+"processing."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:81
+#: 10829204b3604b6fbdede062d02a6ed0
+msgid ""
+"Click **New** to open a blank manual vendor bill form pre-routed to "
+"`Vendor Bills` with sequence prefix `BILL/YYYY/MM/XXXX` *(see [**Create "
+"and Process Vendor Bills**](./02-create-and-process-vendor-bills.md))*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:83
+#: ad32ca84c5de41409d10e3b145e30c3e
+msgid ""
+"![Draft vendor bill initialized directly from the dashboard Vendor Bills "
+"card](../media/215.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:83
+#: 6cfb4682785649d69161d5e8ead05efe
+msgid ""
+"Draft vendor bill initialized directly from the dashboard Vendor Bills "
+"card"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:85
+#: 5990c28c9a5c475e9d329acef79ac72f
+msgid ""
+"Click **1 To Pay** to batch outgoing SEPA credit transfers directly *(see"
+" [**Manage SEPA Vendor Payment Orders**](./13-manage-sepa-vendor-payment-"
+"orders.md))*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:89
+#: 405c3078dacb4568b18f3716c392f9f9
+msgid "2.3 Monitor Liquid Balances via Bank and Cash Cards"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:91
+#: 7a7d9f55c5f947baa2a0f2204330d450
+msgid ""
+"The **Bank** and **Cash** cards provide real-time liquidity oversight and"
+" automated electronic reconciliation:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:93
+#: 2dda3a9e681245d5bc0eb96fb08f8b19
+msgid "Inspect the **Bank** card:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:94
+#: cd7606f7e82245ed924ddbf29cfee4df
+msgid ""
+"**Balance**: Displays the total general ledger book balance of the bank "
+"account *(e.g., `€ 252.89`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:95
+#: fbb552ed086b4431a217acd2c732eafc
+msgid ""
+"**Balance Trendline**: Continuous linear plot tracking cumulative account"
+" balance fluctuations across recent accounting dates."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:96
+#: 8f7d6d7a701d461793b84a843e1e4888
+msgid ""
+"**Import (OCA)**: Primary action button launching the electronic "
+"statement import wizard for CAMT.053, OFX, QIF, and CSV files *(see "
+"[**Import and Reconcile Bank Statements**](./04-import-and-reconcile-"
+"bank-statements.md))*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:97
+#: 669666dff9fb40feb2b169d0c895b7ca
+msgid ""
+"**Transactions**: Direct shortcut opening the interactive bank "
+"reconciliation interface to match statement lines against open invoices, "
+"bills, and transit accounts *(see [**Register and Reconcile "
+"Payments**](./03-register-and-reconcile-payments.md))*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:98
+#: 4200de7ef8864ca9a0b85d5978cb6484
+msgid "Inspect the **Cash** card:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:99
+#: 7c8f4b03df774e09902b8ee490545a78
+msgid ""
+"Displays physical vault and petty cash balances *(e.g., `€ 50.00`)* with "
+"independent reconciliation tools."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:103
+#: 0a3fac74e7a44fa29efe964f7f2fb57b
+msgid "3. Fast-Track Adjustments in Pre-Configured General Sub-Ledgers"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:105
+#: cdadad8643714d9aabeb8b9c93949fff
+msgid ""
+"Clicking **New** on any general journal card on the dashboard immediately"
+" creates a manual Journal Entry pre-assigned to that specific sub-ledger,"
+" eliminating manual journal selection errors."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:107
+#: 8b210b083b7744018a651d6e41da2b71
+msgid ""
+"For workflows already detailed in dedicated guides, use the dashboard "
+"card as an entry shortcut:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:109
+#: 1da156eea0e74d5897e2066243fc1652
+msgid "**Accruals**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:110
+#: ac4988758e364a03bda94eccbc30d79d
+msgid ""
+"Dedicated sub-ledger isolating period-end expense accruals, unearned "
+"income, and amortization schedules from general operational entries."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:111
+#: 67dc7b515a8c47d1807aea4c4f4014c2
+msgid ""
+"Clicking **New** on the **Accruals** card pre-configures the voucher with"
+" **Journal** set to `Accruals` and sequence prefix "
+"**`ACCR/YYYY/MM/XXXX`**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:113
+#: 9a02b443ae2a45a38503484d6d99bacd
+msgid ""
+"![Accruals draft journal entry form with ACCR sequence prefix and Journal"
+" Items tab](../media/210.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:113
+#: 2df858a26cf448849a7ad36cf0990b2a
+msgid ""
+"Accruals draft journal entry form with ACCR sequence prefix and Journal "
+"Items tab"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:115
+#: 8b0168f9f96d4d9789b3cc7a74c28d29
+msgid ""
+"*Detailed procedure*: [**Manage Deferred Costs, Revenues, and "
+"Accruals**](./14-manage-deferred-costs-revenues-and-accruals.md) and "
+"[**Reverse a Journal Entry (Accruals)**](./05-create-manual-journal-"
+"entries.md#2-reverse-a-journal-entry-accruals-and-adjustments)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:117
+#: 3cf64da12b7e4383b8f3826626d15357
+msgid "**Exchange Difference**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:118
+#: 20106b13839a45f998f0a8fb0f0ef0d1
+msgid ""
+"Dedicated sub-ledger recording realized foreign currency gains "
+"(`8501020`) and losses (`4501020`) calculated during multi-currency "
+"invoice settlements and bank statement reconciliations."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:119
+#: 9ae7af8cfd9a49ce9b26e0c664a26eec
+msgid ""
+"Clicking **New** on the **Exchange Difference** card opens a draft entry "
+"pre-routed to `Exchange Difference` with sequence prefix "
+"**`EXCH/YYYY/MM/XXXX`**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:121
+#: 5553b30b00664b51bb6737db71d35686
+msgid ""
+"![Exchange Difference draft journal entry form with EXCH sequence prefix "
+"and Journal Items tab](../media/211.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:121
+#: 48384c053b4a42e28de02f1c53bfd9d3
+msgid ""
+"Exchange Difference draft journal entry form with EXCH sequence prefix "
+"and Journal Items tab"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:123
+#: 6d7e6c71ad0c4e0f991b65db061cad5c
+msgid ""
+"*Detailed procedure*: [**Register and Reconcile Payments**](./03"
+"-register-and-reconcile-payments.md)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:125
+#: f79127a22a2b4fe6af9335412f7061a7
+msgid "**Taxes**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:126
+#: 5588e5c6e6114cd297521d6fa8a0b627
+msgid ""
+"Dedicated sub-ledger recording quarterly VAT clearing vouchers, small "
+"business scheme (KOR) adjustments, and statutory payments to the tax "
+"office."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:127
+#: 25e37aa2b4cb4ab08627cacc93b03d79
+msgid ""
+"Clicking **New** on the **Taxes** card pre-assigns the voucher to the "
+"`Taxes` sub-ledger with sequence prefix **`TAX/YYYY/MM/XXXX`**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:129
+#: c33c10820e6641ec90b0f4a5f7491003
+msgid ""
+"![Taxes draft journal entry form with TAX sequence prefix and Journal "
+"Items tab](../media/212.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:129
+#: 951305cd33ba47a58d83b6fe4a0710c0
+msgid ""
+"Taxes draft journal entry form with TAX sequence prefix and Journal Items"
+" tab"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:131
+#: e5b1b7541451477c9e2b73aad7fa5a9d
+msgid ""
+"*Detailed procedure*: [**File Statutory VAT Returns and ICP "
+"Declaration**](./08-file-statutory-vat-returns-and-icp-declaration.md)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:133
+#: 4935920042cf4740879f7eb35f47cf92
+msgid "**Depreciations**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:134
+#: 17fd2951523a4dcc83ee52b25423c92c
+msgid ""
+"Dedicated sub-ledger receiving automated monthly depreciation write-downs"
+" generated by the fixed asset management engine."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:135
+#: 704568831bb04cc9aadda257b4d58434
+msgid ""
+"Clicking **New** on the **Depreciations** card initializes a manual "
+"write-down voucher pre-assigned to `Depreciations` with sequence prefix "
+"**`DEPR/YYYY/MM/XXXX`**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:137
+#: 3fe7ff2fef304f49911dcd93ab0532eb
+msgid ""
+"![Depreciations draft journal entry form with DEPR sequence prefix and "
+"Journal Items tab](../media/213.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:137
+#: 58cfd4b471814c869b253efee8013685
+msgid ""
+"Depreciations draft journal entry form with DEPR sequence prefix and "
+"Journal Items tab"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:139
+#: 392616158a7241aaa32c18f250e2379a
+msgid ""
+"*Detailed procedure*: [**Manage Fixed Assets and Depreciation**](./06"
+"-manage-fixed-assets-and-depreciation.md)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:141
+#: e38b516355d74703958efd860c22280e
+msgid "**Miscellaneous Operations**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:142
+#: 34ec368ad5604f9385304242602135a7
+msgid ""
+"General journal sub-ledger used for miscellaneous year-end closing "
+"entries, opening balances, and unallocated non-commercial adjustments."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:143
+#: 19dcc8e7f4af4694a7c1e3d94be75e19
+msgid ""
+"Clicking **New** on the **Miscellaneous Operations** card opens a draft "
+"journal entry pre-assigned to `Miscellaneous Operations` with sequence "
+"prefix **`MISC/YYYY/MM/XXXX`**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:145
+#: 8620cc14e17b45e8b16e40c17f464769
+msgid ""
+"![Miscellaneous Operations draft journal entry form with MISC sequence "
+"prefix and Journal Items tab](../media/216.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:145
+#: 6f337a2ef0814022a55c877a5d83d399
+msgid ""
+"Miscellaneous Operations draft journal entry form with MISC sequence "
+"prefix and Journal Items tab"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:147
+#: cb37006031d64702acbd43e0a3e78924
+msgid ""
+"*Detailed procedure*: [**Create Manual Journal Entries**](./05-create-"
+"manual-journal-entries.md)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:151
+#: b8c8fd5ff5504b92afb4b68664574ef5
+msgid ""
+"4. Post Month-End Unrealized Currency Adjustments via Foreign Currency "
+"Revaluation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:153
+#: f8681e95285948db93820ba2f87d5097
+msgid ""
+"Under international and Dutch accounting standards, monetary assets and "
+"liabilities denominated in foreign currencies *(such as USD bank accounts"
+" or unpaid GBP receivables)* must be revalued to the official closing "
+"spot rate at the end of every fiscal month or quarter."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:155
+#: f9214e3448b64a0e9f379dce93d8139b
+msgid ""
+"On the **Accounting Dashboard**, locate the **Foreign currency "
+"revaluation** card."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:156
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:183
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:215
+#: 625dea10983e4946a266ea1f4dc7cca6 cbbfc5db4e0f49179d7de1a3ef716480
+#: d7931225a6a740088441df870347022c
+msgid "Click **New** on the card:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:157
+#: db31bd77f49b4896899d2703fd086b19
+msgid ""
+"CURQ opens a new journal entry voucher with **Journal** pre-selected as "
+"`Foreign currency revaluation` and sequence prefix "
+"**`FCR/YYYY/MM/XXXX`**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:159
+#: 4a7e64f459ad40fbb7b3cfaf63ad0b99
+msgid ""
+"![Foreign currency revaluation journal entry creation form with FCR "
+"sequence and Journal Items tab](../media/209.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:159
+#: 4690634f2d5142e4a12ba3ae1261401d
+msgid ""
+"Foreign currency revaluation journal entry creation form with FCR "
+"sequence and Journal Items tab"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:161
+#: 7cd82906a40448418a5769f33e728502
+msgid ""
+"In the **Reference** field, enter the revaluation context *(e.g., "
+"`Unrealized FX Revaluation - October 2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:162
+#: 0267f6e71bec4fed852fb37c18e2caae
+msgid ""
+"Set the **Accounting Date** to the final day of the period *(e.g., "
+"`10/31/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:163
+#: 30f28cda124344498f88dea8baede7a7
+msgid "In the **Journal Items** tab, click **Add a line**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:164
+#: 85b9f4a73fe7442eb5020885e9781cef
+msgid "**For an Unrealized Currency Gain**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:165
+#: 0b193b3b0092492881c7a425fa07e32c
+msgid ""
+"Debit the asset or receivable account *(e.g., `1002020 USD Bank Account` "
+"or `1101010 Accounts Receivable`)* by the net gain in local currency EUR."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:166
+#: 68ba05d104394b63a9051164e6661eaa
+msgid ""
+"Credit the P&L unrealized currency gain account *(e.g., `8501030 "
+"Ongerealiseerde koersverschillen`)* by the matching amount."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:167
+#: d2a9de1f0b7a49c5b238ec57e4513a9c
+msgid "**For an Unrealized Currency Loss**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:168
+#: 47217d1dd2e44ccf89a09ed913d995f3
+msgid ""
+"Debit the P&L unrealized currency loss account *(e.g., `4501030 "
+"Ongerealiseerde koersverschillen`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:169
+#: 4dd97427a265448cbe535b8eb49b4058
+msgid ""
+"Credit the balance sheet account *(e.g., `1002020 USD Bank Account` or "
+"`1203010 Accounts Payable`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:170
+#: 4dd38763d63544f89d10f46cbec62c74
+msgid "Click the Save icon and click **Post**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:171
+#: e4e89291d5a4464ab4960fa1eed24cb8
+msgid "In the header action bar, click **Reverse Entry**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:172
+#: 2607f08f7822477daa204bfc763e7981
+msgid ""
+"Set **Reversal Date** to the first day of the subsequent fiscal period "
+"*(e.g., `11/01/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:173
+#: a6da3267fed646febe4497e49a0fbfa1
+msgid "Click **Reverse**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:174
+#: 3f91f50c930549ebab0b35e2e4a9bba5
+msgid ""
+"CURQ generates an automated contra-entry on day one of the new period, "
+"ensuring subsequent real settlements compute realized exchange gains and "
+"losses accurately without double-counting."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:178
+#: 44d74a30a7ef407e83866014b08b8c4c
+msgid "5. Record Monthly Payroll Commitments via the Wages Journal"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:180
+#: 6e9815ffe83c4edeb4517831101e31e5
+msgid ""
+"Payroll transactions contain sensitive employee compensation details that"
+" must be aggregated into financial statements without exposing individual"
+" remuneration figures in general operational journals."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:182
+#: 753a8b4be76d4f23a19be0e08a9e60b9
+msgid "On the **Accounting Dashboard**, locate the **Wages** card."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:184
+#: 593e991217584d04b7ddf9ba6ae2bec7
+msgid ""
+"CURQ initializes a new voucher with **Journal** pre-set to `Wages` and "
+"sequence prefix **`WAG/YYYY/MM/XXXX`**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:186
+#: b5c9f425785e452194c692868f57f419
+msgid ""
+"![Wages journal entry creation form with WAG sequence and Journal Items "
+"tab](../media/207.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:186
+#: 6a9352393a984f7593452eed091f3120
+msgid "Wages journal entry creation form with WAG sequence and Journal Items tab"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:188
+#: dfe5e5075b61441db90d10d7e9c326ac
+msgid "Configure the header:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:189
+#: b21a308eb79f4dfebf8e3026d39a3776
+msgid ""
+"**Reference**: Enter the payroll run identifier *(e.g., `Monthly Payroll "
+"Run - October 2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:190
+#: 70314de441634cb3aaa2c4c85acd04ce
+msgid ""
+"**Accounting Date**: Select the wage recognition date *(e.g., "
+"`10/31/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:191
+#: 64716f78a32a41c39b9b46639e3c4d10
+msgid ""
+"In the **Journal Items** tab, enter the standard double-entry payroll "
+"components:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:192
+#: 4298d1033cad4b0281d5ac03ab3a6859
+msgid "**Line 1 (Gross Salaries)**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:193
+#: af762e502dd547a5ac8ef8ac448f7f49
+msgid "Account: `4001010 Lonen en salarissen` (Expense)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:194
+#: 048296f275644eed93bfe0f51a445cdd
+msgid "Debit: Total gross payroll amount *(e.g., `€ 10,000.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:195
+#: f9e84e326dea459188e94f1726657850
+msgid "**Line 2 (Employer Social Contributions)**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:196
+#: c7a98fd1246845efbb7bd743e9a846bc
+msgid "Account: `4002010 Sociale lasten werkgever` (Expense)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:197
+#: 1391bb0fd3f44d24b799828502da1839
+msgid ""
+"Debit: Employer social security and pension contributions *(e.g., `€ "
+"2,200.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:198
+#: d0efd873c4494f1b9a5d4e4ab3582478
+msgid "**Line 3 (Tax & Social Security Withholding Liability)**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:199
+#: dbc9a7df28cd41b0a37ed81d08608db2
+msgid "Account: `1206010 Te betalen loonheffing en premies` (Current Liability)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:200
+#: 18e1ad8a18e14354ab04cdaf9ab82944
+msgid ""
+"Credit: Statutory wage tax and employee social security withholdings "
+"*(e.g., `€ 4,200.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:201
+#: 93f99118b9014155bbeac1570d5f5d59
+msgid "**Line 4 (Net Salaries Payable)**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:202
+#: 7cafe23368e34365958f163d98e3b9fe
+msgid "Account: `1207010 Te betalen nettolonen` (Current Liability)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:203
+#: b3647ee62a1540268e6f2c64db7aa5e3
+msgid "Credit: Net monetary amounts owed to employees *(e.g., `€ 8,000.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:204
+#: dfc702490d464c3e860a2fa34a754cfc
+msgid ""
+"Verify total debits equal total credits (`€ 12,200.00 = € 12,200.00`) and"
+" click **Post**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:205
+#: 9460bbc0b2994d25a46f376674784f2d
+msgid ""
+"When disbursing net wages to employee bank accounts via SEPA payment "
+"batching:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:206
+#: 656b268dee684a5ea28c285e1058a408
+msgid ""
+"Debit `1207010 Te betalen nettolonen` and Credit `1002010 Rekening-"
+"courant bank`, completely clearing the liability to zero *(see [**Manage "
+"SEPA Vendor Payment Orders**](./13-manage-sepa-vendor-payment-"
+"orders.md))*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:210
+#: 75ba52699db34fdfbda88c9f57d0bb61
+msgid "6. Record Stock Adjustments via Inventory Valuation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:212
+#: 39f385b4fbdc4d8e89a02fb105576d4e
+msgid ""
+"For companies maintaining periodic inventory accounting or recording "
+"physical stocktaking discrepancies, the **Inventory Valuation** card "
+"isolates goods adjustments from commercial procurement invoices."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:214
+#: b4541f27e4f94626bf63bfcbb902f325
+msgid "On the **Accounting Dashboard**, locate the **Inventory Valuation** card."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:216
+#: e0c17e3c729f435abeccacedc9bbd773
+msgid ""
+"CURQ initializes a voucher with **Journal** pre-set to `Inventory "
+"Valuation` and sequence prefix **`STJ/YYYY/MM/XXXX`**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:218
+#: fa3ccc8b12aa447684007224e413b6d4
+msgid ""
+"![Inventory Valuation journal entry creation form with STJ sequence and "
+"Journal Items tab](../media/208.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:218
+#: edb19be046a841a8afabb005dfffa07a
+msgid ""
+"Inventory Valuation journal entry creation form with STJ sequence and "
+"Journal Items tab"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:220
+#: 5e25672e98a2498a8b2e75fee7b7812c
+msgid ""
+"In the **Reference** field, record the audit basis *(e.g., `Annual "
+"Physical Inventory Count Adjustment 2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:221
+#: 9360db604e6f4a3b9e1d9cbe0878ee29
+msgid "Add balanced journal items according to the physical audit result:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:222
+#: f6c2133724bf4aeeb0d9b0d1ee4ea4d5
+msgid "**Case A: Stock Shrinkage / Inventory Write-Off (Deficit)**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:223
+#: 5f7e0a39cb6946fe936da3ac5f9967ef
+msgid ""
+"Debit: `7001090 Voorraadverschillen en afboekingen` (P&L Cost of Goods "
+"Sold expense)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:224
+#: 114a0be56ad640b28fb25fede131d729
+msgid ""
+"Credit: `0201010 Handelsgoederen voorraad` (Balance Sheet current asset "
+"account)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:225
+#: 29244c2d668940aaac36d9a857918edc
+msgid "**Case B: Stock Surplus (Overage)**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:226
+#: faff8fd5cda34226b3a55537de23b402
+msgid "Debit: `0201010 Handelsgoederen voorraad` (Balance Sheet asset increase)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:227
+#: 2349b13c8d5d4b1c95c250efb4d76b41
+msgid ""
+"Credit: `7001090 Voorraadverschillen en afboekingen` (P&L expense "
+"reduction)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:228
+#: 508172d4a3964cd88fd1a54fa942fba0
+msgid "Verify line balance and click **Post**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:229
+#: abdc56040e5341e7997d21bc574ba2de
+msgid ""
+"The updated inventory book balance immediately reflects in your Balance "
+"Sheet under current assets *(see [**Generate Financial Reports and Trial "
+"Balance**](./07-generate-financial-reports-and-trial-balance.md))*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:233
+#: ee74ef4b954d4c2e807196163aaa9fd1
+msgid "7. Edge Cases and Dashboard Troubleshooting"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:235
+#: dc236a20e40247d28ce76dd529715114
+msgid ""
+"**Journal Missing from Dashboard**: If a specific journal does not appear"
+" as a card on the dashboard, navigate to **Accounting > Configuration > "
+"Journals**, open the journal record, and verify that **Show Journal on "
+"Dashboard** is enabled. Configure journal accounts, payment methods, and "
+"dashboard preferences across the journal tabs:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:237
+#: 7d6cfdf522a14e1a9f02435d6a787190
+msgid ""
+"![Journal Entries tab](../media/076.png) ![Incoming Payments "
+"tab](../media/077.png) ![Outgoing Payments tab](../media/078.png) "
+"![Journal Advanced Settings tab](../media/079.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:237
+#: efdc41ec4ba841279bd4736b6dea739f
+msgid "Journal Entries tab"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:237
+#: 72b537d0133c489f8fd4ad14713fb748
+msgid "Incoming Payments tab"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:237
+#: 10e59ad41ca54fccba094d81baaece26
+msgid "Outgoing Payments tab"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:237
+#: 4a374ee9288d482ba69ca9c36902110c
+msgid "Journal Advanced Settings tab"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:242
+#: a9948d34477344cf80dc7e8f5009d177
+msgid ""
+"For complete journal parameter specifications, see [**Financial Journals "
+"Field Definitions**](../settings-and-fields/02-chart-of-accounts-and-"
+"taxes-field-definitions.md#3-financial-journals-field-definitions)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:243
+#: a80adf6bc51347b483070ee2aa0bd2e6
+msgid ""
+"**Unbalanced Dashboard Warning**: If a journal card displays an "
+"unexpected red alert icon, one or more unposted draft entries contain "
+"balance discrepancies. Click the card title to review and balance draft "
+"items."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:244
+#: b7e957441e7947dc8c1d6d3737e56c71
+msgid ""
+"**Filter Persistence**: Dashboard counters reflect real-time database "
+"state. If numbers appear unexpectedly low, verify the top search bar is "
+"clear and no restrictive partner or date filters are active."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:248
+#: 7c99015c2f854597a20c275e54522227
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:250
+#: a178c0f5b6ab40b9b1015e17b8abc2e8
+msgid ""
+"[Create and Validate Customer Invoices](./01-create-and-validate-"
+"customer-invoices.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:251
+#: d6bb9138429b4416bfcf4306b2f25998
+msgid "[Create and Process Vendor Bills](./02-create-and-process-vendor-bills.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:252
+#: 95079743fbf143c88b030e668747d557
+msgid ""
+"[Import and Reconcile Bank Statements](./04-import-and-reconcile-bank-"
+"statements.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:253
+#: 6df9ced481354ff0bb7a6fe74fa45a92
+msgid ""
+"[Generate Financial Reports and Trial Balance](./07-generate-financial-"
+"reports-and-trial-balance.md)"
+msgstr ""
+

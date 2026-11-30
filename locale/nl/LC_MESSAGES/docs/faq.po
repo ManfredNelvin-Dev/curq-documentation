@@ -1,0 +1,207 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/faq.md:1 b5839fa695c64632a0069611a41675c0
+msgid "CURQ Product FAQ"
+msgstr ""
+
+#: ../../docs/faq.md:3 4e924fe54e314981868ad5aa286f9399
+msgid ""
+"Frequently asked questions about the CURQ business management platform, "
+"modular architecture, multi-company and multi-website capabilities, "
+"security permissions, and third-party integrations."
+msgstr ""
+
+#: ../../docs/faq.md:7 e9bf02fecaf0401687577e02cee7fc83
+msgid "1. What is CURQ and what business functions does it support?"
+msgstr ""
+
+#: ../../docs/faq.md:9 704732b569ce4ebaa66d04ff128e23cf
+msgid ""
+"CURQ is an integrated, modular enterprise management platform that "
+"unifies core business operations into a single system. It provides native"
+" applications for **CRM**, **Sales**, **Invoicing & Accounting**, "
+"**Website & eCommerce**, **Inventory & Purchasing**, **Projects & "
+"Timesheets**, **Team Discussions**, and **HR/Timeoff**. Because all "
+"modules share a unified PostgreSQL database, data flows seamlessly across"
+" departments without manual re-entry or custom connectors—for example, "
+"confirmed sales orders instantly update stock reservations and draft "
+"accounting entries."
+msgstr ""
+
+#: ../../docs/faq.md:13 32f912a79888434f910b3918789aa209
+msgid "2. How does CURQ's modular architecture work?"
+msgstr ""
+
+#: ../../docs/faq.md:15 06906ab6dfcd498abecbe4e11f0c39a5
+msgid ""
+"CURQ operates on a flexible modular framework where applications can be "
+"activated on demand. Organizations can begin with a single module (such "
+"as CRM or Invoicing) and progressively activate additional applications "
+"as operational requirements expand. When a new module is enabled, it "
+"automatically links with existing database records:"
+msgstr ""
+
+#: ../../docs/faq.md:16 03e32ee79621409882726d79b902a5da
+msgid ""
+"Contacts created in **Website** forms immediately populate **CRM** "
+"pipelines."
+msgstr ""
+
+#: ../../docs/faq.md:17 677615337646464c93496c3b97f5a550
+msgid ""
+"Confirmed **Sales** orders trigger pickings in **Inventory** and draft "
+"customer invoices in **Accounting**."
+msgstr ""
+
+#: ../../docs/faq.md:18 c113e83ebb2a46eba1960c1b60a41aa0
+msgid ""
+"Billable hours logged in **Timesheets** sync directly into linked "
+"customer contracts and invoices."
+msgstr ""
+
+#: ../../docs/faq.md:22 701965f2b53a407d8e9c6f796ddc30ea
+msgid ""
+"3. Does CURQ support multi-company, multi-website, and multi-currency "
+"operations?"
+msgstr ""
+
+#: ../../docs/faq.md:24 69476d9e6f7a4806a17c87f69f92218d
+msgid "Yes. CURQ natively supports complex organizational structures:"
+msgstr ""
+
+#: ../../docs/faq.md:25 cfa8b262a80f4c75a328f1ea8725c10f
+msgid ""
+"**Multi-Company**: Maintain separate legal entities with dedicated charts"
+" of accounts, warehouses, journals, and bank accounts, while retaining "
+"centralized management and automated inter-company transactions."
+msgstr ""
+
+#: ../../docs/faq.md:26 b097354a0a3441aa845316e3aedf36c0
+msgid ""
+"**Multi-Website**: Host and manage multiple independent public "
+"storefronts and branded websites from a single backend, with distinct "
+"domain routing, theme styling, and catalog visibility."
+msgstr ""
+
+#: ../../docs/faq.md:27 942cfeaf98974d60a72fc925483599b4
+msgid ""
+"**Multi-Currency**: Handle transactions in multiple foreign currencies "
+"with automated daily exchange rate updates and automatic foreign currency"
+" gain/loss accounting entries."
+msgstr ""
+
+#: ../../docs/faq.md:31 f52635b3849d4022a573628db5ea1f34
+msgid "4. How are user access rights, security roles, and permissions managed?"
+msgstr ""
+
+#: ../../docs/faq.md:33 f1b4018d175e4fae9e923477f0e31ad0
+msgid "Access control in CURQ is governed through role-based access management:"
+msgstr ""
+
+#: ../../docs/faq.md:34 81d4af99418f426cb0fde0409004e2c6
+msgid ""
+"**Role-Based Groups**: Administrators assign predefined access levels "
+"(such as *Internal User*, *Officer*, or *Administrator*) per application."
+msgstr ""
+
+#: ../../docs/faq.md:35 45847f4bc71e48c4adcf0cf2882a19e4
+msgid ""
+"**Granular Permissions**: Permissions control record creation, "
+"modification, export, and deletion privileges."
+msgstr ""
+
+#: ../../docs/faq.md:36 3e04f23814b14a9da64c2b8c2b971fc8
+msgid ""
+"**Record Rules & Domains**: Record-level security restricts access to "
+"data based on organizational parameters (such as company ID, sales team "
+"membership, or branch location), ensuring staff members only access "
+"records pertinent to their responsibilities."
+msgstr ""
+
+#: ../../docs/faq.md:40 9754d61d17aa4eb09b0aec8634c7c2a7
+msgid ""
+"5. How does CURQ integrate with third-party software and external "
+"services?"
+msgstr ""
+
+#: ../../docs/faq.md:42 b71083c5851d4c29bfb9fa75f941b434
+msgid "CURQ includes built-in integration capabilities and open API protocols:"
+msgstr ""
+
+#: ../../docs/faq.md:43 ad5fa6932ad54917b87319b8c421e373
+msgid ""
+"**APIs**: Standard REST, XML-RPC, and JSON-RPC endpoints allow "
+"bidirectional communication with external applications, mobile apps, and "
+"custom business portals."
+msgstr ""
+
+#: ../../docs/faq.md:44 676a2e83d3764e04a76768be7a134bec
+msgid ""
+"**Payment Gateways**: Pre-configured connectors for payment processors "
+"(such as Stripe, PayPal, and SEPA Direct Debit) support secure online "
+"checkout and automated payment reconciliation."
+msgstr ""
+
+#: ../../docs/faq.md:45 e7884c72f6a64ecb9da3df17316a23d9
+msgid ""
+"**Logistics & Communication**: Direct integrations support parcel "
+"carriers (such as Sendcloud), transactional and marketing email servers "
+"(SMTP/IMAP), and SMS gateways."
+msgstr ""
+
+#: ../../docs/faq.md:46 0a71869a8ed9441aadbe61e4d246644e
+msgid ""
+"**Data Migration**: Built-in CSV and Excel import/export tools enable "
+"rapid bulk data ingestion and synchronization."
+msgstr ""
+
+#: ../../docs/faq.md:50 38ad616eb33e497289ea9475ae436508
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/faq.md:52 3a7da42fa7af45aaa28a68f81f3f9557
+msgid "[CURQ System Overview](Articles/00-overview.md)"
+msgstr ""
+
+#: ../../docs/faq.md:53 7221e9321be641fc8173e9162f31c587
+msgid ""
+"[System Security & Data Privacy](Articles/01-system-security-and-data-"
+"privacy.md)"
+msgstr ""
+
+#: ../../docs/faq.md:54 2da8e2dad38d40f3a82ca9ef3c31c337
+msgid ""
+"[User Roles & Permissions Setup](Articles/03-user-roles-and-permissions-"
+"setup.md)"
+msgstr ""
+
+#: ../../docs/faq.md:55 ac87f67334c84abc8da0659af4721216
+msgid "[Data Import & Export Guide](Articles/02-data-import-and-export-guide.md)"
+msgstr ""
+
+#: ../../docs/faq.md:56 7509622acd4f4f25b1af0c3fddf5689d
+msgid ""
+"[Multi-Currency & Localization Guide](Articles/05-multi-currency-and-"
+"localization-guide.md)"
+msgstr ""
+

@@ -1,0 +1,398 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:1
+#: 534a5ed9fc1242f58b54504df29fea6c
+msgid "Setting Up Your First Test Pipeline"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:3
+#: a2f6a973928249e8a4514433a7782e20
+msgid ""
+"Welcome to CURQ CRM. In this introductory tutorial, you will learn how to"
+" configure your sales workspace by adding a custom pipeline stage, "
+"adjusting its win probability, and creating a test deal card."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:5
+#: da79dc2a64aa44348de0dc80365e4ffc
+msgid ""
+"By the end of this exercise, you will understand how pipeline columns "
+"reflect your real-world sales process and feel confident customizing the "
+"Kanban board for your team."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:8
+#: 0112b5cd5fae4160855cd8921217afb3
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:9
+#: 707870dfd957479fa41b58b3f42f0754
+msgid "Access to a standard CURQ instance with the **CRM** app installed."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:10
+#: 6266df99fee54ac08bc0268de8d80409
+msgid ""
+"Standard default pipeline stages. No advanced permissions or multi-team "
+"configurations are needed."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:14
+#: 0f7402f8e464450ab10239dbc7f134ab
+msgid "1. Configure Your Test Pipeline"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:16
+#: 99213a77815145e9b21b9dfda4b705b6
+msgid "1.1 Open the Kanban Pipeline"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:18
+#: d47c7130fd144f89a75c8b20ff74cdb1
+msgid ""
+"From the main CURQ dashboard, click the **CRM** app icon to open **My "
+"Pipeline**."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:19
+#: f672927ed7274712a182305358e3e13c
+msgid ""
+"Notice your existing stage columns (*New*, *Qualified*, *Proposition*, "
+"*Won*)."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:20
+#: ee4dc1ce9a5c4664aa31dcea77f1bfff
+msgid "Scroll horizontally to the far right of the board."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:24
+#: 72f7f1f0e86443c8816d5730ffa6c7af
+msgid "1.2 Add a Custom Stage"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:26
+#: ff31830d59944af9b6820a66bcffbcbb
+msgid ""
+"Let us add a new stage called **Technical Evaluation** where deals will "
+"pause while solutions architects evaluate customer requirements."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:28
+#: be7a37685f25418cad9711f7b525f13b
+msgid "At the top right of the last stage column, click the **+ Stage** button."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:30
+#: 46a626b0f5c4448599e23248c4a06d46
+msgid "![CRM pipeline stages add stage button](../media/007.png)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:30
+#: 4579edf659a345ab90addbd2b84df372
+msgid "CRM pipeline stages add stage button"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:32
+#: 3990a22c1c5f46cfb2bc2a2ec87826a6
+msgid "In the text box that appears, type `Technical Evaluation`."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:34
+#: aac3c0767d2845909d6f03eb9e560b1f
+msgid "![CRM pipeline stages inline create add button](../media/008.png)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:34
+#: 639238dc980040cabff2721b9d37823f
+msgid "CRM pipeline stages inline create add button"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:36
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:76
+#: 592b0b1a025744a3badd359e58119f15 efeef251d81e47d795caad0b21797ce5
+msgid "Click **Add**."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:37
+#: 2a29e22298ec4f1395c44bd65131a4b8
+msgid ""
+"The **Technical Evaluation** column is immediately added to your pipeline"
+" board:"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:39
+#: 9b3ac32b7fc74077879ee9483f582ff3
+msgid "![CRM pipeline stages new column created](../media/009.png)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:39
+#: 4aef92b0a2f4443b96bb117586647972
+msgid "CRM pipeline stages new column created"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:43
+#: b5adf586929d4b33a8bd2839bc2af0fd
+msgid "1.3 Set the Stage Default Win Probability"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:45
+#: 100eb08a342b43789296e71f1f2de488
+msgid ""
+"Every stage should reflect the statistical likelihood that a deal in this"
+" stage will eventually close:"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:47
+#: fe74c81ab221457d91f01b3825c56470
+msgid ""
+"Hover your cursor over the title of the **Technical Evaluation** column "
+"and click the gear icon (Settings)."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:48
+#: 75690fb085ad4a589a8cf4a9471db187
+msgid "Click **Edit Stage**."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:50
+#: 27732b68583243dd898fec2bc82ecdf6
+msgid "![CRM pipeline stages column actions dropdown](../media/010.png)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:50
+#: eb89d840862d4680b06636045f962d5c
+msgid "CRM pipeline stages column actions dropdown"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:52
+#: b3fef29cfb9c47519283b7921be530da
+msgid "In the stage edit modal dialog:"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:54
+#: 6803e97293464d86823cff09de3406fb
+msgid "![CRM pipeline stages edit modal](../media/011.png)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:54
+#: a911492bcccd49ba9b75772f51928a09
+msgid "CRM pipeline stages edit modal"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:56
+#: 8d07857111644a589ae9d8058d589e19
+msgid "In the **Default Probability** field, enter `50%`."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:57
+#: 0337c55e1af442ecac5afd22a42a5b48
+msgid ""
+"In the **Requirements** field, type `Technical architecture must be "
+"approved by engineering lead.`"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:58
+#: dee0fb37ee464b87ba957ff4d0af8a82
+msgid "Click **Save**."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:60
+#: 8d44cba5211944ffa5e01d660a32da9c
+msgid ""
+"Now, whenever a salesperson drags an opportunity into this column, its "
+"probability updates to 50% automatically."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:64
+#: 3e55780392484b8db9863b94218d2391
+msgid "1.4 Add a Test Opportunity Card"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:66
+#: 2c7def45aa4f4dbfb4fd7094e1f69086
+msgid "Let us verify that your new stage works by adding a test deal:"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:68
+#: 00847c0178dc46be9009dd14db115ee9
+msgid ""
+"At the top of your new **Technical Evaluation** column, click the **+** "
+"button."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:69
+#: 99c2228e40384ab286141d7c86a9a30d
+msgid "In the quick-add card:"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:71
+#: 670420517a284d3cb0a746ebd8cf7e4c
+msgid "![CRM pipeline quick creation card](../media/012.png)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:71
+#: b646b7e6a663414b818a2b2cda964fd1
+msgid "CRM pipeline quick creation card"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:73
+#: 4d7583ec2cb74249b8cee85fa04f4fe0
+msgid "**Contact**: Select or type `Global Logistics Corp`."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:74
+#: af35f2077c3a4b6dbd1c8e353aa583cf
+msgid "**Opportunity**: Type `Test Deal - Cloud Migration`."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:75
+#: c4dc1aca1ac147e38fb2269eefd87f6c
+msgid "**Expected Revenue**: Enter `20000`."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:77
+#: 24ff019f178f498e8fa12f947fd6d22d
+msgid "The test deal card appears directly inside your new stage column:"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:79
+#: 430ade3dc6af4622982b4e88bca4928b
+msgid "![CRM test deal card in new stage](../media/013.png)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:79
+#: 3f8211f2a87c453aba6301a53c93b38d
+msgid "CRM test deal card in new stage"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:81
+#: f8b1bce35202446a9d53bf5836f6c8fb
+msgid "Click into the newly created card to open its full form view:"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:83
+#: 3f7d5c6b61c847958a097bb2f488aebb
+msgid "![CRM test deal opportunity form view](../media/014.png)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:83
+#: b1c8da296f8f4c128c3df69ca67257c9
+msgid "CRM test deal opportunity form view"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:85
+#: 0e9e73efd2034f3698f6f0b5dc459e16
+msgid "Review the stage calculations on the opportunity record:"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:86
+#: 800cb64c966748bbb7651d6f483a7c32
+msgid ""
+"The status indicator highlights **Technical Evaluation** as the active "
+"stage milestone."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:87
+#: f27654ed664444d3b103f267e615c320
+msgid "The **Expected Revenue** displays `€ 20,000.00`."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:88
+#: 9b41cd1d035a44c084c5c2cd483fdc14
+msgid ""
+"The baseline stage probability defaults to `at 50.00 %`, while CURQ's "
+"predictive lead scoring computes the calculated probability (`91.67 %`)."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:90
+#: b7be60de831a4428a944156e4d01aa68
+msgid ""
+"Congratulations! You have successfully customized your sales pipeline by "
+"adding a new stage, defining its milestone requirements, and verifying "
+"deal calculations."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:94
+#: 7af41d82932d4395b5ba3836882a5ee3
+msgid "2. Next Steps"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:96
+#: 2b1c81283e9349209a552271e11bbb80
+msgid ""
+"To learn how to configure multi-team routing and automated lead "
+"distribution, see [**Configure Sales Teams and Rule-Based Lead Assignment"
+"**](../task-guides/06-configure-sales-teams-and-assignment.md)."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:97
+#: ebcfc6ff295e4adb86aaff01ebf07694
+msgid ""
+"To explore all stage parameters, see [**Pipeline Configuration and "
+"Assignment Settings**](../settings-and-fields/02-pipeline-configuration-"
+"and-assignment-settings.md)."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:98
+#: c10895de803441caa80668b46a95f5e3
+msgid ""
+"To understand the commercial strategy behind stage velocity, see "
+"[**Understanding Leads vs. Opportunities in CURQ**](../core-concepts/01"
+"-understanding-leads-vs-opportunities.md)."
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:102
+#: 51c125ec1c214809bae5bcebf40f8434
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:104
+#: 70754dce2b60437db18b39ca570e084a
+msgid ""
+"[Track Your First Lead from Inquiry to Won Deal](./01-track-your-first-"
+"lead-from-inquiry-to-won-deal.md)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:105
+#: c1739ca6a5974162b8fd6710ae375e67
+msgid ""
+"[Configure Pipeline Stages](../task-guides/05-configure-pipeline-"
+"stages.md)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:106
+#: 8d2e235d4d944ec79a7222a7a15e3304
+msgid ""
+"[Pipeline Configuration and Assignment Settings](../settings-and-"
+"fields/02-pipeline-configuration-and-assignment-settings.md)"
+msgstr ""
+
+#: ../../docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:107
+#: 6150ccb63cd84cebb79d291fc4b53a75
+msgid ""
+"[Understanding Leads vs. Opportunities in CURQ](../core-concepts/01"
+"-understanding-leads-vs-opportunities.md)"
+msgstr ""
+

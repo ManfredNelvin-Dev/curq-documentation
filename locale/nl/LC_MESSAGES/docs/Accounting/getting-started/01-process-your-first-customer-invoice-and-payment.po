@@ -1,0 +1,468 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:1
+#: 6f6201d400204fdab3896a873fe56f54
+msgid "Overview & Process Your First Customer Invoice to Payment"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:3
+#: b746d1253d4242f4a62c3821f822fdc5
+msgid ""
+"Welcome to CURQ Accounting. The **Accounting** application serves as the "
+"financial backbone of your enterprise, providing real-time double-entry "
+"bookkeeping, automated receivables and payables tracking, bank "
+"reconciliation, and statutory financial reporting."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:5
+#: 419e608bea2847948eaa1d600cf6b718
+msgid ""
+"In this tutorial, you will build a clear mental model of how CURQ handles"
+" the core invoicing workflow and complete a hands-on exercise to create a"
+" draft customer invoice, validate and post it to the general ledger, "
+"register customer payment, and verify the resulting balance in 4 quick "
+"steps."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:16
+#: d275c2fae5e64f7694607f872f42e457
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:17
+#: 7676205d436745539358d6de1d482a2e
+msgid "Active user account with **Accounting / User** rights."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:18
+#: 8f076f8192174027bf0ece2cc9366aae
+msgid "Configured Chart of Accounts and partner records in **Contacts**."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:22
+#: 1739a2c3283d4195a065688386f1ea79
+msgid "1. Hands-On Exercise: From Invoice to Settlement"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:24
+#: 9b409e5c9dd74baea2fe5ef0a3e7fe5a
+msgid "1.1 Scenario Overview"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:26
+#: 5e1ec6f7fa844b42bbd175d09d434ed9
+msgid ""
+"Your company delivers merchandise to a corporate client, **Acme "
+"Technologies**:"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:27
+#: 3be8c3379cd649bf99f7f735baa4e8fc
+msgid "**Customer**: `Acme Technologies`"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:28
+#: ffd6caacba14486eb78a9ed3237ce00d
+msgid "**Line Item**: `Fair Phone 5 (White)`"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:29
+#: 56268ec4c71146b4802fb619bd2b625b
+msgid "**Quantity**: `1.00 Units`"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:30
+#: 3fb155c4bf64480dbfa1480e7d3c6e5a
+msgid "**Unit Price**: `€ 199.00`"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:31
+#: d4a9cae854074f80b97c2c0b8772a279
+msgid "**Applicable Tax**: `0% VAT (BTW Nul)`"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:35
+#: c77ed982483345c587b97ef84f5182d0
+msgid "1.2 Create a Draft Customer Invoice"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:37
+#: 89afbb51c53549e59e9afecc54c62c9b
+msgid "Open the **Accounting** app from your main CURQ dashboard."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:38
+#: 1350d879656c4931b96c77bd7fa80a65
+msgid "In the top navigation menu, select **Customers > Invoices**."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:39
+#: 5e200c6133bb494689936243b8113663
+msgid "In the upper-left action bar, click **+ New**."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:41
+#: 08c4fd3fe3ee42e3ac445619979cd5fa
+msgid "![Click New to create an invoice](../media/001.png)"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:41
+#: 8e39127dc6bc47e98a579a6063ebddde
+msgid "Click New to create an invoice"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:43
+#: 053a33e405b24fc6a0b06899553cc6f3
+msgid "In the **Customer** field, select `Acme Technologies`."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:44
+#: 2964cfe6c0fe434eb8931f8151809ec5
+msgid ""
+"CURQ automatically populates the customer's billing address (`100 "
+"Innovation Way, Austin 78701, United States`)."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:45
+#: 54c2828d251448e6a287fce43d7b66a4
+msgid "In the **Invoice Date** field, select today's date."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:46
+#: 50326414a6ba44779219cc412f1b5763
+msgid "Notice that CURQ automatically sets the **Due Date**."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:47
+#: 8c475c87b980413c89e8861558f32422
+msgid "Leave the **Journal** set to the default `Customer Invoices`."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:49
+#: 75029ec9143a4cd9be8ef5a248ffd5b6
+msgid ""
+"**Note:** At this stage, the document is in **Draft** state. It has "
+"received a draft tracking identifier, but **no journal entry has been "
+"posted** to your general ledger yet."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:53
+#: f2a93935279f486c83d0b7208d0b95bd
+msgid "1.3 Add Invoice Lines and Verify Automatic Tax Computation"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:55
+#: 38be383e903a47b4969267c41f4bf827
+msgid "Under the **Invoice Lines** tab, click **Add a line**."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:56
+#: ec1aad2b534b41bb9090becd60afb7ef
+msgid "In the **Product** column, select `Fair Phone 5 (White)`."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:57
+#: 2426c87def734f05b90478c2cc46b04f
+msgid "Verify the **Quantity** is `1.00` and the **Price** is `199.00`."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:59
+#: fea5efc67af9497c93f31b55b0564236
+msgid "![Add product line to customer invoice](../media/002.png)"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:59
+#: 5c1d89682e3647c6af90d789b403849e
+msgid "Add product line to customer invoice"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:61
+#: f6925ca3c3a244cc8cf0e14e6351ecc5
+msgid "Inspect the financial summary block at the bottom right of the form:"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:62
+#: df6dc38906a24a7cafa64a9cd4f088d6
+msgid "**Untaxed Amount**: `€ 199.00`"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:63
+#: d72437fe608544d9998c3aaaac8f0abd
+msgid "**BTW Nul**: `€ 0.00`"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:64
+#: d7bd3e5c86b14747b0deee9497f6db14
+msgid "**Total**: `€ 199.00`"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:65
+#: 9cb2c7921603454abc9cef85f4b6a248
+msgid "Click the **Journal Items** tab next to Invoice Lines."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:66
+#: eb05a1b1521b40108c1545e215a1176b
+msgid ""
+"CURQ displays the pre-calculated financial lines that will be posted once"
+" confirmed: a debit to Accounts Receivable (`€ 199.00`) and a credit to "
+"Product Sales Revenue (`€ 199.00`)."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:70
+#: 4375975110b74790a206205728821e22
+msgid "1.4 Confirm and Post the Invoice"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:72
+#: 830bb51a74ce4044b33133e521fde6b7
+msgid "When your invoice details are verified:"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:74
+#: 0366dd7fb25642c39518ca04f8c80b0a
+msgid "Click the **Confirm** button in the upper-left action bar."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:76
+#: 59071ab855ad4e8e922929d749da83ab
+msgid "![Click Confirm to post customer invoice](../media/003.png)"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:76
+#: 73829002fc5a4fd2bbec8ae83a5dd3c2
+msgid "Click Confirm to post customer invoice"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:78
+#: 4e8da34ea801458187ca32abb9aa2cb9
+msgid "Observe the state transformation:"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:79
+#: d66fc9daf75a48babeea5458bd07a641
+msgid ""
+"The status indicator in the top right advances from **Draft** to "
+"**Posted**."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:80
+#: 2534fc8bd97a4ab5bd0a8ff16020d22c
+msgid ""
+"CURQ allocates a permanent, chronological sequence number to the invoice "
+"*(e.g., `INV/2026/00005`)*."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:81
+#: 59802892381f424c8eb8cd3540c244ca
+msgid ""
+"The balanced debits and credits are now officially recorded in your "
+"General Ledger."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:82
+#: 1f5f51bf31204047a2939c4e6818dd5b
+msgid ""
+"In the document chatter stream on the right, CURQ creates an audit entry "
+"recording who validated the invoice and when."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:84
+#: 70b6166604f34b5ca4aedea1142b6440
+msgid ""
+"![Confirmed customer invoice with sequence number "
+"INV/2026/00005](../media/004.png)"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:84
+#: 085ea2cb2c8842bea94043d78598a1f4
+msgid "Confirmed customer invoice with sequence number INV/2026/00005"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:88
+#: e56850eccdcd4cd98b7cd838d1384321
+msgid "1.5 Register Customer Payment"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:90
+#: 8a8d1d05627e42a7b653bb6a8236ffdd
+msgid "When the customer pays via bank transfer or cash:"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:92
+#: 50fccf72cff443209f83605389ac86e7
+msgid ""
+"On the posted invoice screen, click the **Pay** button in the top action "
+"bar."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:93
+#: cadbbde55f7a4134a7d5afa3e400220e
+msgid "A payment registration modal opens:"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:94
+#: 6112d90529f44b508f97ca8cd39ea767
+msgid "**Journal**: Select `Bank`."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:95
+#: 17fd654efb2b4132907097de461ce720
+msgid "**Payment Method**: Keep `Manual Payment`."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:96
+#: 170bfb90f8224ed7b63b338560a3c020
+msgid "**Amount**: Leave the full amount (`€ 199.00`)."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:97
+#: ff65af24a3104ab88f63ccba85d1b6e6
+msgid "**Payment Date**: Keep today's date."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:98
+#: a9594055157b45739657e146dc537b6c
+msgid "**Memo**: Automatically references the invoice number `INV/2026/00005`."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:99
+#: d3380ee031c2406895f0c0fa9e345daa
+msgid "Click **Create Payment**."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:101
+#: b4b466d881b5417198f46594bd973bd6
+msgid "![Payment registration modal](../media/005.png)"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:101
+#: 61eff221a9a742df921bbbcd428c02d0
+msgid "Payment registration modal"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:103
+#: d0e96f5ef33c4e389b3656dc2447cdc3
+msgid "Observe the updated invoice status:"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:104
+#: 65cec1ef3658495cbec2b1adab95ee7a
+msgid "A green ribbon reading **In Payment** appears in the upper right corner."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:105
+#: 97eb286d83884468bc3f3615c021de11
+msgid ""
+"A **Payments** smart button appears at the top showing `1` linked payment"
+" transaction."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:107
+#: 8768724dd7144e64b6546666d028d40d
+msgid "![Customer invoice with In Payment green ribbon badge](../media/006.png)"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:107
+#: 46f129b9a0264ec8a16f0a1ef5e34192
+msgid "Customer invoice with In Payment green ribbon badge"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:109
+#: e02049b7fcbe4d44a06d8e54b8187aa4
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Customer Invoice, Vendor Bill, and Credit Note "
+"Field Definitions](../settings-and-fields/01-customer-invoice-and-vendor-"
+"bill-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:113
+#: 2accf96203594fa4b03664daf2136624
+msgid "2. What You Accomplished"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:115
+#: 827f3f12f0f844e3a5d0ec10bbf95d7a
+msgid "In this tutorial, you completed a full financial cycle:"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:116
+#: 6907feb216cc42bb8c2d143efa8cdb60
+msgid ""
+"Created an initial customer invoice draft without risking premature "
+"ledger postings."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:117
+#: fdb11756e8f5448f9c76644ff7b19676
+msgid "Relied on automated tax calculation and fiscal date derivation."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:118
+#: 22890555343043fea8818e08ff6a39e2
+msgid ""
+"Posted the official journal entry into the General Ledger with a "
+"permanent sequence number."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:119
+#: e4c437c8721044eabc2c6b589fa97493
+msgid ""
+"Recorded incoming customer payment and cleared the outstanding receivable"
+" balance."
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:123
+#: 6ba30f70ea7e4c0b88f94b504c9c2d7a
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:125
+#: c91d3f0cfa6545a181df71ca41d5a51c
+msgid ""
+"[Create and Validate Customer Invoices](../task-guides/01-create-and-"
+"validate-customer-invoices.md)"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:126
+#: efc0e10d155c428ea4a856969c06cbd0
+msgid ""
+"[Register and Reconcile Payments](../task-guides/03-register-and-"
+"reconcile-payments.md)"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:127
+#: ef73be1db8b8406d903474c19fbc7532
+msgid ""
+"[Customer Invoice and Vendor Bill Field Definitions](../settings-and-"
+"fields/01-customer-invoice-and-vendor-bill-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:128
+#: 8a4a6c0eeecd4de5b7f01f2afd47cd75
+msgid ""
+"[Understanding the Invoice and Bill Lifecycle](../core-concepts/02"
+"-understanding-the-invoice-and-bill-lifecycle.md)"
+msgstr ""
+

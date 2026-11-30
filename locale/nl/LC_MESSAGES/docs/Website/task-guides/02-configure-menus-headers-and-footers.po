@@ -1,0 +1,1368 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:1
+#: e51b8da5658e42579e4aa5227f4c8e02
+msgid "Configure Menus, Headers, and Footers"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:3
+#: 39da74e340ad48119b5fb1a551f7453d
+msgid ""
+"This guide details how to build and organize navigation menus, dropdown "
+"submenus, mega menus, header branding, and footer layouts in CURQ 18 "
+"Website."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:5
+#: 5e8293b2c473469ca963d6c7df27389d
+msgid ""
+"Organize website structure, build hierarchical dropdowns, design "
+"responsive mega menus, and customize header and footer navigation layouts"
+" in CURQ 18."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:7
+#: d23ea6e8a5ca4261bd1460fbf1e977af
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:8
+#: dff08bd1151441158986753f57e1df34
+msgid "Active user account with **Website / Administrator** rights."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:9
+#: b579e4abcaf74601b707171775d93eb0
+msgid "Published website domain and access to the CURQ website builder."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:11
+#: d76c2942d4a74ed7a51d9066e4126af2
+msgid ""
+"**Warning (Configuration Advisory):** Modifying menus, headers, and "
+"footers requires administrative privileges. Because misconfiguration can "
+"lead to operational disruptions or workflow errors, configuration by a "
+"user administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:16
+#: ef077c46968446969b9696e2c85b13c3
+msgid "1. Menu Structure and Hierarchy Configuration"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:18
+#: b26536be14584d0ea6e45e54db9693b9
+msgid "1.1 Accessing the Menu Editor"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:20
+#: 3337de45ec5241288fcf93dfe3064839
+msgid ""
+"CURQ 18 provides visual menu management directly from the frontend "
+"website builder as well as through contextual inline editing popovers:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:22
+#: 73800164003a44ef85ea0a06c9305800
+msgid "Open the CURQ 18 main dashboard and click the **Website** app icon."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:23
+#: 405833d787c949f790039e29a1476bc7
+msgid "Ensure you are working on the intended website:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:24
+#: 302c4ed55e92496c84e15f0cef270f56
+msgid ""
+"If your database manages multiple websites, check the website selector "
+"dropdown in the top administrative bar *(press hotkey `Alt + w`)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:25
+#: 4ecd324f1d634e34b0bb2e48920f371b
+msgid ""
+"Menu trees are strictly isolated per website. Switching the active "
+"website updates the live preview and loads that website's distinct "
+"navigation structure."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:26
+#: 4b285046450b48bc86b913207fac7e4a
+msgid "Access the Menu Editor using one of the following methods:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:27
+#: 945e3e1c00034071a69a53051f44ff80
+msgid ""
+"**Method A (Top Administrative Bar)**: Click the **Site** menu in the top"
+" bar, then select **Menu Editor**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:29
+#: 139e3034d0d548edbb1670e8d1f7f4d5
+msgid ""
+"![CURQ Website top control bar with Site menu open highlighting the Menu "
+"Editor option](../media/026.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:29
+#: f9fdcf564e3f4fb8ba9e3aab997ba14a
+msgid ""
+"CURQ Website top control bar with Site menu open highlighting the Menu "
+"Editor option"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:31
+#: bccf7bfc404a4a37aa5ddd4cadae84fa
+msgid ""
+"**Method B (Inline Navbar Popover)**: In edit mode *(click the blue "
+"**Edit** button in the top bar)*, click directly on any navigation link "
+"in the header navbar. A floating popover appears showing the link "
+"destination with action buttons: click the **Edit Menu** icon *(sitemap "
+"hierarchy icon)* to launch the menu tree editor."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:33
+#: 94ff0c21fa84463bbed9b4d733a0599e
+msgid ""
+"![Header navbar in edit mode with link popover showing arrow pointing to "
+"the Edit Menu button](../media/027.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:33
+#: 5fe14e4af4074e7e83f111d89844de61
+msgid ""
+"Header navbar in edit mode with link popover showing arrow pointing to "
+"the Edit Menu button"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:36
+#: fc5d89440ca148d19f887c3c25aa1fb1
+msgid ""
+"The **Edit Menu** modal opens, displaying your website's active "
+"navigation tree in an interactive sortable list."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:38
+#: b529b7bcaf4f4b6e8cdf1283fac0b7c4
+msgid ""
+"**Note:** Navigation items such as **Shop** (`/shop`) and **Courses** "
+"(`/slides`) are automatically added to this menu hierarchy when their "
+"respective apps (**eCommerce** and **eLearning**) are installed. You can "
+"rearrange their display sequence or rename them through the Edit Menu "
+"modal just like standard custom links."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:40
+#: bed74f6faaec42688987522086999af4
+msgid ""
+"![Edit Menu modal dialog showing the list of existing navigation links, "
+"drag handles, edit icons, and add buttons](../media/028.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:40
+#: 01df0c11ddb54f43a33d09a51e59e48c
+msgid ""
+"Edit Menu modal dialog showing the list of existing navigation links, "
+"drag handles, edit icons, and add buttons"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:44
+#: dac4ed0645744209beb2eac3240edac3
+msgid "1.2 Adding and Editing Menu Items"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:46
+#: 539fb55b2ffe48b28baca9663dc8c86f
+msgid ""
+"Standard menu items link visitors directly to internal pages, page "
+"sections (anchors), external web addresses, or email mailto links:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:48
+#: c83d5292ca5b4cac85765db3a395e934
+msgid ""
+"In the **Edit Menu** modal, locate the action buttons at the bottom: "
+"click **+ Add Menu Item** to create a standard navigation link *(or click"
+" **+ Add Mega Menu Item** for rich multi-column panels)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:50
+#: ce7de8949a264377a5bd910d37fcab33
+msgid ""
+"![Edit Menu dialog highlighting the Add Menu Item and Add Mega Menu Item "
+"links at the bottom](../media/029.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:50
+#: 5f98b4b20be745eeae34a72ef80a1777
+msgid ""
+"Edit Menu dialog highlighting the Add Menu Item and Add Mega Menu Item "
+"links at the bottom"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:52
+#: ce38f2bacac445cb848f13f51009f4af
+msgid "The **Add a menu item** dialog opens with two configuration fields:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:53
+#: ffe6a51094de47fc85527273285340ce
+msgid ""
+"**Name**: Enter the text label displayed in the website navigation bar "
+"*(such as `T&C`, `Services`, or `Contact Us`)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:54
+#: 836bdf26fba64025a9e8b135edd3c615
+msgid ""
+"**Url or Email**: Specify the target link destination. CURQ includes "
+"built-in autocomplete and validation:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:55
+#: eb2a327c82ec4b4aba3853d30530bf91
+msgid ""
+"**Internal Pages**: Type `/` *(such as `/t`)* to open an autocomplete "
+"dropdown list of existing published pages on your website. Select the "
+"target page *(such as `/terms`)* from the suggestions."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:56
+#: 516bc01af1b6413193b36fdf80acbf6d
+msgid ""
+"**Section Anchors**: Type `#` followed by a block anchor ID *(such as "
+"`#contact-section` or `#pricing`)* to smoothly scroll to a specific "
+"section on the current page, or use global anchors `#top` and `#bottom`."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:57
+#: 7f7743ebf6434ef59d7eab11207ab73f
+msgid ""
+"**External URLs**: Type the full external web address including the "
+"protocol *(such as `https://example.com`)*. Note that URLs cannot contain"
+" spaces."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:58
+#: f4089ff7a11948ed9d79651da16c9d36
+msgid ""
+"**Email Links**: Type an email address *(such as `info@company.com`)*. "
+"CURQ automatically prefixes the destination with `mailto:` upon saving."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:59
+#: 3323bcfd7f75458c9daa4c737aa98393
+msgid "Click **OK** to confirm the menu item."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:61
+#: a695b9b58d71444c8a3b07060162567b
+msgid ""
+"![Add a menu item modal showing Name input, Url or Email field with "
+"autocomplete suggestions highlighting terms and Ok "
+"button](../media/030.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:61
+#: 1b0fd0394a394fd78b0e0acd97f6a201
+msgid ""
+"Add a menu item modal showing Name input, Url or Email field with "
+"autocomplete suggestions highlighting terms and Ok button"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:63
+#: a6ddb172666f428daf3ac2f149ed9f76
+msgid ""
+"The newly created menu item appears immediately at the bottom of the "
+"navigation tree in the **Edit Menu** list."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:65
+#: 927a1de15767468088cfd9e31c1e6dc4
+msgid ""
+"![Edit Menu dialog showing the newly created menu item highlighted at the"
+" bottom of the list](../media/031.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:65
+#: a4f07c8e9f4e441b8d33449b07b45394
+msgid ""
+"Edit Menu dialog showing the newly created menu item highlighted at the "
+"bottom of the list"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:67
+#: d42e9ce78c4a477a88e65e69091898c0
+msgid "To edit an existing menu item at any time:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:68
+#: c0cd3c276bd649aeb4f364041c691678
+msgid "Click the pencil icon *(**Edit Menu Item**)* next to the item in the list."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:69
+#: 7670bd797d9846c7b38edc21d08e23d6
+msgid "Update the label name or destination URL in the dialog, then click **OK**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:70
+#: 83471fb782c644e4a321feb6c6391c1c
+msgid ""
+"Click **Save** in the bottom-left corner of the **Edit Menu** dialog to "
+"apply your changes to the live website. The new navigation item appears "
+"immediately in your website's header navbar."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:72
+#: a268ec9c1b4440e7955d2bb91eed5f8f
+msgid ""
+"![Website frontend navbar showing the newly added menu link published "
+"live](../media/032.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:72
+#: 01fbb322c3a344018457fb84d57ce2a2
+msgid "Website frontend navbar showing the newly added menu link published live"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:76
+#: dc704400201347cd94f195568708de33
+msgid "1.3 Organizing Hierarchy and Dropdown Submenus"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:78
+#: cbf471191d4346ad8c86f20cda69afef
+msgid ""
+"Group related navigation items into clean dropdown submenus using "
+"intuitive drag-and-drop hierarchy controls:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:80
+#: 5ac75e59d3f043afbcc9041346d60593
+msgid ""
+"In the **Edit Menu** dialog, locate the items you want to nest inside a "
+"parent dropdown."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:81
+#: a490040042394f09ac1359a9bdcb190f
+msgid "Review the drag handles:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:82
+#: 7cae2889652a47eeb587bba048e00fed
+msgid ""
+"Each menu item features a drag handle *(three horizontal bars icon)* "
+"along the left column."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:83
+#: 36f81383a8ba497dbd5e71569117fad6
+msgid "Click and hold the drag handle on the left side of the child menu item."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:85
+#: bf2be4dfeb7849c289a48e2378b2a9e1
+msgid ""
+"![Edit Menu modal highlighting the drag handles on the left column and "
+"mega menu badges](../media/033.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:85
+#: 5af88c568b134124acd9b637d8ce2dcc
+msgid ""
+"Edit Menu modal highlighting the drag handles on the left column and mega"
+" menu badges"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:87
+#: ba0b66b623224fcdadfd12b6612dfcfe
+msgid ""
+"Drag the item vertically below the target parent menu item, then shift "
+"the cursor slightly to the **right**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:88
+#: f2995b07629343d08fe58fed3a3048fe
+msgid "A visual indentation indicator and width shift appear:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:89
+#: f8343c64d0a344e487b8f68175777f3f
+msgid ""
+"Releasing the mouse button indents the item under the parent menu item "
+"*(such as nesting `Contact us`, `Info`, and `T&C` under `Support`)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:90
+#: 8419355edd1342829afe60d88c42107c
+msgid ""
+"The indented items now function as submenu entries inside that parent's "
+"dropdown menu on the website navbar."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:92
+#: a8d0c6bb7be14fb9b44fe5ee1d129a60
+msgid ""
+"![Edit Menu modal showing nested submenu items indented under Support "
+"with red indicator arrows](../media/034.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:92
+#: a4aeeff9b4d045ddb80444a9b1c049e4
+msgid ""
+"Edit Menu modal showing nested submenu items indented under Support with "
+"red indicator arrows"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:94
+#: d33391637a884c6fa5e4303e22cb9560
+msgid "Review hierarchy constraints and indicator badges:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:95
+#: edf8b202b90344639ec0041305e15e4e
+msgid ""
+"**Two-Level Maximum Depth**: CURQ navigation menus support up to two "
+"hierarchy levels. You can nest submenu items under a primary root menu "
+"item, but you cannot nest a third level inside a submenu."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:96
+#: 3117bc940b514b40aedbd4bfa9a91b6e
+msgid ""
+"**Homepage Indicator**: The menu item linked to your website's home URL "
+"displays a house icon *(Home indicator)* on the right side of the row."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:97
+#: 077b38fbc98748629aefe2fa5ecc7186
+msgid ""
+"**Sequence Reordering**: To reorder items within the same level, drag the"
+" handle vertically up or down without horizontal indentation."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:98
+#: 230483f9915548bb9aebaf99d7b5f812
+msgid "Deleting menu items:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:99
+#: 94544b7bf59249bfaac91c00c6be30ab
+msgid ""
+"Click the trash can icon *(**Delete Menu Item**)* next to any item to "
+"remove it from the navigation tree."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:100
+#: 36353bc734e746f98a03d237adb691c5
+msgid ""
+"*Important*: Deleting a parent menu item automatically removes all nested"
+" child submenu items beneath it."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:101
+#: ef2877c88b234f61a2e47e755c9e3603
+msgid "Click **Save** to write the updated navigation hierarchy to the database."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:103
+#: 9d6bb3c9c2a84da98b497376375b1cf5
+msgid ""
+"![Frontend website navigation bar displaying the expanded Support "
+"dropdown menu containing Contact us, Info, and T&C](../media/035.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:103
+#: f16843f831754f20b46548f0f0add812
+msgid ""
+"Frontend website navigation bar displaying the expanded Support dropdown "
+"menu containing Contact us, Info, and T&C"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:107
+#: d9355066c9f645b49445afd6006b01bf
+msgid "1.4 Creating and Styling Mega Menus"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:109
+#: cdefc17903fb42898ba5a91674c346a2
+msgid ""
+"Mega menus replace narrow vertical dropdowns with expansive, multi-column"
+" navigation panels. They allow you to showcase categorized links, "
+"promotional banners, service thumbnails, and icons across the full "
+"viewport width:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:111
+#: 2d3e1ca099b64db787dfd044d8d4e801
+msgid ""
+"In the **Edit Menu** modal, click the **+ Add Mega Menu Item** link at "
+"the bottom."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:113
+#: 4514cb8ef9034ab6a454961ca6fcaf39
+msgid ""
+"![Edit Menu dialog with arrow highlighting the Add Mega Menu Item "
+"link](../media/036.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:113
+#: 64cf1fe415424b5b96072a3c928394e1
+msgid "Edit Menu dialog with arrow highlighting the Add Mega Menu Item link"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:115
+#: b7cc8dab22bf44eaa108cbfa93dd9e72
+msgid "In the dialog prompt:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:116
+#: 9cab39fe55164129826f65121d3da9dd
+msgid ""
+"Enter the **Name** for the mega menu category *(such as `Sitemap`, "
+"`Products`, or `Solutions`)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:117
+#: ff4186c2a87f473fa0d4e0e5c0182e4d
+msgid ""
+"Notice that the URL field is automatically hidden and disabled because "
+"clicking a mega menu item toggles the interactive dropdown canvas panel "
+"rather than opening a single link."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:118
+#: c5d32962199b457a8c6a5a868888fc50
+msgid "Click **OK**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:120
+#: b278f0330de645dea7c2bb9642e880b2
+msgid ""
+"![Add a menu item modal for Mega Menu showing Name input field without "
+"URL requirement](../media/037.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:120
+#: 94e45fe775244d4b86bebbcb68618401
+msgid ""
+"Add a menu item modal for Mega Menu showing Name input field without URL "
+"requirement"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:122
+#: 47688c75e6fb4c0495dd056ce1a5c707
+msgid ""
+"In the menu list, the new item appears with a blue **Mega Menu** badge "
+"pill:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:123
+#: e3ae61c858d44949abe4e7edf9ff5e90
+msgid ""
+"*Hierarchy Rule*: Mega menus must always reside at the root navigation "
+"level. They cannot be nested as submenus inside another dropdown, nor can"
+" standard menu items in the dialog be dragged inside a mega menu item. "
+"Mega menu content is designed visually on the canvas."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:124
+#: af45299afa2847689662a7851fc63d42
+msgid "Click **Save** in the **Edit Menu** dialog."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:126
+#: 016fbaf3e65f4c0f8297740e960066c1
+msgid ""
+"![Edit Menu dialog showing the newly created Sitemap item with the blue "
+"Mega Menu badge pill](../media/033.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:126
+#: 5a97540a75294a0b86551dfbfa1a74a4
+msgid ""
+"Edit Menu dialog showing the newly created Sitemap item with the blue "
+"Mega Menu badge pill"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:128
+#: 4edc82c668644aaf91a86688d3ee3fe7
+msgid ""
+"Switch to **Edit** mode by clicking the blue **Edit** button in the top "
+"bar."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:129
+#: d5a8549eb38c4115b5485a143d5f34f5
+msgid ""
+"In your website navbar, click the newly created mega menu link *(such as "
+"`Sitemap`)* to expand the mega menu canvas panel."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:131
+#: da11ca85ff204ebbb583c449041db50a
+msgid ""
+"![Live webpage canvas in edit mode displaying the expanded Sitemap mega "
+"menu with multi-column categories](../media/038.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:131
+#: 82a33976e0054b56a6be357d69d0e4b5
+msgid ""
+"Live webpage canvas in edit mode displaying the expanded Sitemap mega "
+"menu with multi-column categories"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:133
+#: 6d5e98a16bf34fbcae86bf01a00df987
+msgid ""
+"Click anywhere inside the mega menu container to activate its "
+"customization controls in the right sidebar:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:134
+#: d622cb8bcd1c4033831b48c55eb0c0fd
+msgid ""
+"**Template**: CURQ provides 9 pre-designed layout templates. Select a "
+"template from the dropdown to instantly reformat the panel:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:135
+#: e602a6c7b2a84931afc0828b383f923f
+msgid ""
+"**Multi Menus**: Categorized link columns with bold headers, ideal for "
+"large directories and resource hubs."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:136
+#: 67bd442965d74010931b0ae7e006bff4
+msgid ""
+"**Image Menu**: Structured navigation columns paired with a prominent "
+"featured image block."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:137
+#: 1e642c1d29414969aff9990313bb1d41
+msgid ""
+"**CURQ Menu**: Clean standard layout featuring categorized section "
+"headings and grouped links."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:138
+#: 7381e2fe90a7402faf9307349329b19e
+msgid ""
+"**Little Icons**: Compact link lists with small leading icons next to "
+"each navigation target."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:139
+#: 2e1dc41e21954cd48d96e207dcc97b25
+msgid ""
+"**Big Icons Subtitles**: High-impact cards with large illustrated icons, "
+"prominent titles, and explanatory subtitles."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:140
+#: 533daac74fcc4e36b20d85aaf01e26e6
+msgid ""
+"**Images Subtitles**: Rich visual cards combining thumbnail photography, "
+"titles, and brief summaries."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:141
+#: d06f39cb9945424e963044623229fecc
+msgid ""
+"**Logos**: Brand and partner layout displaying client logos and "
+"associated navigation paths."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:142
+#: 3cbf09c07f1344d48281222f65c49acf
+msgid ""
+"**Thumbnails**: Media-rich catalog view featuring rectangular category "
+"preview images."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:143
+#: e931435ed8dc4a63b8b371f4f222c995
+msgid ""
+"**Cards**: Contained cards with distinct borders, background styling, and"
+" callout buttons."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:144
+#: 93a227e167d44a00bae2c87db8f49201
+msgid ""
+"**Size**: Choose between **Full-Width** (spans across the entire browser "
+"viewport) and **Narrow** (contained within the standard page grid "
+"margins)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:145
+#: efa1034d7383406c9aa602a4a995fa32
+msgid ""
+"**Background & Colors**: Apply solid colors, gradients, or background "
+"images to the mega menu panel using the color picker."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:146
+#: fb4d8530b1ea4d8e91d212c891436115
+msgid "Customize inner content and links inline:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:147
+#: f5bbf9e140884e788e5559ec02e08d5d
+msgid ""
+"Click directly on any category headline, subtitle, link, or image inside "
+"the mega menu on the canvas to edit text."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:148
+#: 71847c815af64071b88ee700bf09690b
+msgid ""
+"When an individual menu link *(such as `Laptops`)* is selected on the "
+"canvas, the right **Customize** sidebar displays the link configuration "
+"card:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:149
+#: cb6635b86fd045f3bd41bf9c5ce94d3e
+msgid "**URL**: Set internal or anchor destinations (`#` or `/...`)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:150
+#: 15ee66b8c7d245cebd3e4f191ac52d73
+msgid "**Label**: Adjust the link text label."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:151
+#: 0264182eb27841c2bf2dc3a3ca3a2a71
+msgid "**Style**: Choose between `Link`, `Button`, or outline styling."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:152
+#: 94972b86429641fe9aa8a02d367741a5
+msgid ""
+"**Open in New Window**: Toggle whether clicking this mega menu link opens"
+" in a new browser tab."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:153
+#: d347357bb08c4ddd879d621e963416fe
+msgid ""
+"Drag additional building blocks *(such as **Buttons**, **Icons**, or "
+"**Columns**)* directly from the **Blocks** sidebar into the mega menu "
+"panel."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:155
+#: 0d9e63338dc4418489f5a6565067d04a
+msgid ""
+"![Mega menu canvas showing selected Laptops link and right Customize "
+"sidebar with URL, Label, Style, and Open in New Window "
+"options](../media/039.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:155
+#: 1da4535c53d84b8399ad942868f830de
+msgid ""
+"Mega menu canvas showing selected Laptops link and right Customize "
+"sidebar with URL, Label, Style, and Open in New Window options"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:157
+#: 2eca23a8473449bb8827abd9410438fa
+msgid "Configure conditional visibility per mega menu column or section:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:158
+#: 0b3ecb98c618492699379e30d89c18a2
+msgid "Select a section within the mega menu panel."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:159
+#: fb47c29d8e684fada0ec86a39989b246
+msgid "Under **Conditional Visibility** in the sidebar, set device filters:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:160
+#: 525457967bb5420e9354b2291f10edd6
+msgid "**Visible on all devices**"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:161
+#: d4d1a3adbaef4a269dba08720e27833a
+msgid "**Desktop only** *(No Mobile)*"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:162
+#: 6001cdf8cf434413a1e606fb12ca44c8
+msgid "**Mobile only** *(No Desktop)*"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:163
+#: 716590b7edcf48439084a596406c92bc
+msgid "Set audience visibility filters:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:164
+#: 6364749427ac47fa8369b6f958de733f
+msgid "**Visible for Everyone**"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:165
+#: f677694c2149494a8999d9b7219b6145
+msgid "**Visible for Logged In** users only *(customer portal / internal users)*"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:166
+#: cc3d8c22d67d4581b9c89a33a580dea7
+msgid "**Visible for Logged Out** visitors only *(guest prospects)*"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:167
+#: c3fd591d1de04379a13d3ddd5546571c
+msgid "Click **Save** in the top bar to publish your mega menu."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:169
+#: e595eb4122c4488399c86c42db82e361
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [eCommerce Shop and Checkout Settings"
+"](../settings-and-fields/02-ecommerce-shop-and-checkout-settings.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:173
+#: c45eb1279ead47098904e090e5c1f632
+msgid "2. Customizing Header Layout and Navbar Options"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:175
+#: 0c533345aaab4033983448b40f0d2d41
+msgid ""
+"The website header houses your main brand identity, navigation links, and"
+" primary call-to-action buttons. Customize its design system-wide:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:177
+#: 4b09046c1437448f93021c1015cb45a9
+msgid "Click the blue **Edit** button in the top bar to enter edit mode."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:178
+#: c7de01aa2bd64263b31af83bccf92284
+msgid "Click directly on the Navbar area at the top of your webpage."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:179
+#: 642385b60d7947b7b3a17abe3420729a
+msgid ""
+"In the right **Customize** sidebar, configure the header layout and "
+"navigation behavior:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:180
+#: 8ae02a3cd07846c794970f045320f20c
+msgid "**Template**: Select from 11 responsive header layouts:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:181
+#: 44628d391ed24ac8820d2be7d54ab5df
+msgid ""
+"**Default**: Standard horizontal navbar with brand logo on the left and "
+"menu links on the right."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:182
+#: afb54f9f19a3413d8586b0566844a0eb
+msgid ""
+"**Hamburger menu**: Sleek, minimalist header where navigation links "
+"collapse into a hamburger drawer on all screen sizes."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:183
+#: c32de62854f54b1185f3108e90fbee68
+msgid ""
+"**Rounded box menu**: Floating pill-shaped header container with rounded "
+"corners and elevated shadow styling."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:184
+#: 863f5ac9d1024e6594da5b816ed9ab87
+msgid "**Stretch menu**: Edge-to-edge navbar with full-width link distribution."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:185
+#: bdf1feffd30845b08bef4418c2c5e8fe
+msgid ""
+"**Vertical**: Stacked brand header with company branding on top and "
+"navigation links centered below."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:186
+#: df164a5fdaeb4dc697c06ab689256387
+msgid ""
+"**Menu with Search bar**: Prominent integrated search input placed "
+"directly alongside navigation items."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:187
+#: af66abdb2ba4495a95a36b3016cc25d2
+msgid ""
+"**Menu - Sales 1 to 4**: Commercial eCommerce headers featuring shopping "
+"cart shortcuts, product search bars, and direct contact buttons."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:188
+#: a34e2b3154c349c2be8fdea954033c2b
+msgid ""
+"**Sidebar**: Fixed vertical navigation sidebar anchored to the side of "
+"the viewport with adjustable width."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:189
+#: e90a62099d4248e79524552a1bdfd9d9
+msgid ""
+"**Scroll Effect**: Controls how the header behaves as visitors scroll "
+"down the page:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:190
+#: d3e1b2379d424822a5cccd85ee363d69
+msgid "**Standard**: Header scrolls away naturally with the page content."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:191
+#: ff441e1987d34a16ac40f5b72fdf9cf9
+msgid "**Scroll**: Sticky header remains pinned to the top of the viewport."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:192
+#: 610244620fe744458f397ad6f4fbd031
+msgid "**Fixed**: Permanently fixed at the top of the screen at all times."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:193
+#: 89fd880165764fc69e8bbf43201bd018
+msgid ""
+"**Disappears**: Automatically hides as the user scrolls down, and slides "
+"back into view when scrolling up."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:194
+#: 2c01638870b044df91826b672a647f52
+msgid "**Fade Out**: Smoothly fades away as the user scrolls down the page."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:195
+#: 4cf3fb517e844b119aef54603b8a802e
+msgid "**Header Position**:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:196
+#: 1a8b556ff35f4c64b0f731b0310c28a4
+msgid "**Regular**: Header sits squarely above the main webpage body content."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:197
+#: a6fc3d22ab324412a76ac0062b80f8f1
+msgid ""
+"**Over The Content**: Creates a transparent header that floats over the "
+"top hero banner or cover block."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:198
+#: 272d5e464e2846c4a9afa5f2389e652f
+msgid ""
+"**Hidden**: Completely hides the header for distraction-free landing "
+"pages or special campaign pages."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:200
+#: f02cabfe0625428c94e4f9f14cbf5ee1
+msgid ""
+"![Customize sidebar displaying Header options including Template "
+"selector, Scroll Effect, and Header Position](../media/040.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:200
+#: 579194f0ef8548baa771fff7ad23a19b
+msgid ""
+"Customize sidebar displaying Header options including Template selector, "
+"Scroll Effect, and Header Position"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:202
+#: 5faa282715974336945caa254f735167
+msgid ""
+"![Header Template dropdown menu expanded showing visual previews for all "
+"available header layouts](../media/041.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:202
+#: cd561efbab144d16832560680fc58aea
+msgid ""
+"Header Template dropdown menu expanded showing visual previews for all "
+"available header layouts"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:204
+#: 9234c5bda69549e0a340c0628015af7f
+msgid "Configure visible header elements:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:205
+#: c80f62f35f99444db30fa99f5bd22a2a
+msgid ""
+"Under the **Elements** panel in the sidebar, toggle one-click header "
+"components:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:206
+#: b65418ac7ad641bdab2235fc5372fc62
+msgid ""
+"**Text element**: Announcement banner or customer service phone number "
+"bar."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:207
+#: d98e6e351d6c423892ebbd7a9cf2a27b
+msgid ""
+"**Language selector**: Multi-language dropdown selector for international"
+" websites."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:208
+#: 7c93812152334e49971db4b10a6b4c7d
+msgid "**Search bar**: Instant search widget."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:209
+#: 12b1a8fe9d3e436493d17448561a3701
+msgid "**Sign in button**: Direct login and portal link for registered customers."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:210
+#: 7e9628ae79ea4e7281effbf46473d771
+msgid "**Social links**: Social media profile icons."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:211
+#: c0b1c9df87a54af9bc40e1a9c1f4ba57
+msgid ""
+"**Call to action**: Prominent button *(such as `Contact Us` or `Get a "
+"Quote`)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:212
+#: cf3381e5df8e43a19324b47e0be063c1
+msgid ""
+"**Brand Logo / Name**: Toggle display of the company logo image, text "
+"brand name, or both."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:213
+#: 66d3c041f339401084b4012f606358a8
+msgid "Configure Navbar typography and mobile alignment:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:214
+#: ae5398d4f0a7481aa53f76e3320785b9
+msgid "Under **Header > Navbar**, adjust font family and pixel font size."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:215
+#: 2f4b4076b11b4b5c965968e114722dca
+msgid ""
+"Under **Mobile Alignment**, choose how the hamburger toggle aligns on "
+"mobile devices: **Left**, **Center**, or **Right**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:217
+#: 02c377cd70194594ab54cb599316f537
+msgid ""
+"![Live page showing expanded Hamburger menu drawer with Elements toggle "
+"controls highlighted in the sidebar](../media/042.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:217
+#: 5f41e662fff54fdd96778d6f44744b6c
+msgid ""
+"Live page showing expanded Hamburger menu drawer with Elements toggle "
+"controls highlighted in the sidebar"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:221
+#: 3f42f587d6194db487cd5e059bb804f2
+msgid "3. Customizing Footer Layout and Navigation Links"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:223
+#: dd0361af2ff64090a02be9b08fa460e2
+msgid ""
+"The footer provides persistent legal information, secondary navigation "
+"links, contact details, and copyright notices across all pages:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:225
+#: 6fb1c8225672481f83aa410334a841b5
+msgid ""
+"In visual edit mode, scroll to the bottom of the page and click directly "
+"on the footer container."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:226
+#: 4eddf73c80f245359fefb705789c841f
+msgid "In the right **Customize** sidebar, configure footer layout options:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:227
+#: 24b22aac33064389ba0148169a8f91cc
+msgid "**Template**: Select from 8 pre-designed footer structures:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:228
+#: 451ffabe5b6a4f8c95d9f4cf3e66fec6
+msgid ""
+"**Default**: Multi-column layout with company summary, link columns, and "
+"social icons."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:229
+#: fda96bd9b6eb4dd2b679da1b452d9ce0
+msgid ""
+"**Descriptive**: Expanded layout with rich company description and "
+"categorized link directories."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:230
+#: 752391929312445bb1ed8d1550e01418
+msgid ""
+"**Centered**: Symmetrical layout with centered brand logo and single-line"
+" link bar."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:231
+#: c7df3a2b692a40aba201e06e7cb7ed75
+msgid ""
+"**Links**: Clean, link-focused directory grouping site pages by "
+"department or category."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:232
+#: 38e4c0b589534640b71b167cfc159aa2
+msgid "**Minimalist**: Sleek, compact single-line footer for minimalist websites."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:233
+#: d299f90b647a4462b4024a56c436a9ba
+msgid ""
+"**Contact**: Highlights physical address, email, telephone, and "
+"interactive contact details."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:234
+#: c7b649a7b57641528ffa4388eec32507
+msgid ""
+"**Call-to-action**: Includes a prominent full-width newsletter "
+"subscription or conversion banner."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:235
+#: d0b75627737e43e49bf240fe05668288
+msgid "**Headline**: Bold typographic footer with large brand headline."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:236
+#: e123ce516c4b439199c664baf98ab4cb
+msgid "**Slideout Effect**:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:237
+#: 312139f58fb24ea1ad272c3ab9f38ad6
+msgid "**Regular**: Standard static footer."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:238
+#: c21d91c5fe57478ea1c9e3cb0d87aef7
+msgid ""
+"**Slide Hover**: Footer stays pinned behind the page content and reveals "
+"smoothly on hover."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:239
+#: 83867859b21740d79f8180875cd6679d
+msgid ""
+"**Shadow**: Applies an elevated elevation shadow above the footer "
+"boundary."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:240
+#: a39bc177a3bc428897dca6405f5159fa
+msgid ""
+"**Copyright Notice**: Checkbox to enable or disable the bottom copyright "
+"statement bar."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:241
+#: f4261b825b4e4ec183337174da5f072c
+msgid ""
+"**Scroll Top Button**: Check the box to activate a floating back-to-top "
+"button, with position options for **Left**, **Center**, or **Right**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:242
+#: 0404b83a121e4b079198eb71b96d9834
+msgid ""
+"**Page Visibility**: Toggle **Page Visibility** checkbox to hide the "
+"footer on specific conversion or checkout pages while keeping it visible "
+"on the rest of the website."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:243
+#: 5aeb7dd4c8b546d3a829776061e94f69
+msgid ""
+"Edit links and footer text inline directly on the canvas, then click "
+"**Save** in the top bar."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:245
+#: 8d4c3e3f019044c29272599c9c796332
+msgid ""
+"![Page canvas showing selected footer container and right Customize "
+"sidebar with Template, Colors, Slideout Effect, Copyright, and Page "
+"Visibility options](../media/043.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:245
+#: df5ef01057964299a8997be373b57b3d
+msgid ""
+"Page canvas showing selected footer container and right Customize sidebar"
+" with Template, Colors, Slideout Effect, Copyright, and Page Visibility "
+"options"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:249
+#: b0e2c68c1c684a629e6c4c526d66482a
+msgid "4. Multi-Website Navigation Isolation"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:251
+#: 79fb676b71eb4bbea2b026c4a909ef2d
+msgid "When operating multiple brand websites within a single CURQ database:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:253
+#: eb7c2713f31342489e3234219e780ef6
+msgid ""
+"**Independent Menu Trees**: Each website has its own independent root "
+"navigation menu. Adding, reordering, or deleting a menu item on Website A"
+" does not impact Website B."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:254
+#: 8b2b47073a8841a6a4141f5590313c88
+msgid "**Contextual Menu Switching**:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:255
+#: 4f997d78d35648368e308d62c450d03b
+msgid ""
+"When using the frontend **Menu Editor** *(Site > Menu Editor)*, CURQ "
+"always edits the navigation tree for the currently active website."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:256
+#: 314ae5382ea34e23895199f18649f775
+msgid ""
+"To switch websites, use the top switcher dropdown in the administrative "
+"bar *(press hotkey `Alt + w`)* before launching the Menu Editor."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:257
+#: 2dd8e34b6c26482bb14c21a9038971f1
+msgid "**Dedicated Brand Navigation**:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:258
+#: c6c9aebdf9f346dda8e46fdad9c54e7c
+msgid ""
+"Each website maintains its own header and footer styling, brand logo, and"
+" navigation links."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:259
+#: 236b668373a7459a957490501deae0a8
+msgid ""
+"Changes made within the Menu Editor are saved strictly under the active "
+"website context."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:263
+#: 47573f259c00402e93051df966c38361
+msgid ""
+"**Tip (Advised Settings):** Maintain a concise top-level navigation "
+"hierarchy (maximum 5–7 primary links) with responsive hamburger menus for"
+" mobile screens."
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:267
+#: 169eb201d10a4f9792bb14441a5e98e1
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:269
+#: 1e338ba584804bf2b166c4decd0897f2
+msgid ""
+"[Design Pages with Building Blocks](./01-design-pages-with-building-"
+"blocks.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:270
+#: 11b4c0d2dee347bca05ea5ee1b298e9e
+msgid ""
+"[Manage Webpages and Redirections](./03-manage-webpages-and-"
+"redirections.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:271
+#: ebfb6ae97a7d4b1f95d796162902f79c
+msgid ""
+"[Understanding Website Architecture and Content Delivery](../core-"
+"concepts/01-understanding-website-architecture-and-content-delivery.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/02-configure-menus-headers-and-footers.md:272
+#: 0e17eb87a04b444da4104a0b421e800c
+msgid ""
+"[Website Configuration and Domain Settings](../settings-and-fields/01"
+"-website-configuration-and-domain-settings.md)"
+msgstr ""
+

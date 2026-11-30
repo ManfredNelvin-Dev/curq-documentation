@@ -1,0 +1,394 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:1
+#: 202e7dcfe43b49a182d95206e06db22d
+msgid "Grant and Validate Employee Allocations"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:3
+#: 887e90b1a3fd48df9980b8aafbae3ffb
+msgid ""
+"The **Management → Allocations** interface allows Time Off Officers and "
+"HR Administrators to assign leave entitlements to individual employees, "
+"configure accrual plans, and review incoming employee allocation "
+"requests. This guide explains how to create regular and accrual "
+"allocations, validate employee requests, and manage entitlement "
+"lifecycles."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:5
+#: 012b9e8c8a7d4713bdd177cf698bc677
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:6
+#: d6c79fe6febb4a21896e7f17591f21c2
+msgid "Active user account with **Time Off / User** rights."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:7
+#: 7bd8246671ca43e890976b5ba46e6ef2
+msgid "Configured employee profiles and operational time-off type structures."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:11
+#: 398e7d79cb0f4cde924ce3581332d763
+msgid "1. Create and Validate Employee Allocations"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:13
+#: 343bc79b808c4adaae243b11f2371df1
+msgid "1.1 Access the Allocations Management Interface"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:15
+#: 46bd629d7923475b8fe0958e152c5fec
+msgid "Open the administrative allocations workspace:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:17
+#: d3f33792727947b5a7c5448e818c775a
+msgid "Open the **Time Off** application."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:18
+#: a2d8c951cb1f401f80331d19cd2fa867
+msgid ""
+"In the top navigation bar, click **Management** and select "
+"**Allocations**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:20
+#: f5d392c550e94092afc6bebfb4fa1226
+msgid "![Navigating to Allocations from the Management menu](../media/023.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:20
+#: 3d232fb035ca40ecaba2a1eed8d7fdec
+msgid "Navigating to Allocations from the Management menu"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:22
+#: 94a47bd0fd0340e19140d76e45507f8e
+msgid "The **Allocations** list view opens:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:24
+#: e937c7489b0947eea6627dfadc278c04
+msgid ""
+"![Allocations list view with default filters and pending "
+"requests](../media/024.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:24
+#: c1b322e653704502873f79d6ed74ac0f
+msgid "Allocations list view with default filters and pending requests"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:26
+#: eb708faf302c4e1d807c108b2596988b
+msgid ""
+"The view applies the **First Approval** and **My Team** filters by "
+"default to highlight pending allocation requests submitted by team "
+"members you supervise."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:30
+#: ec88920aed3f498a8a836a82e5fa2219
+msgid "1.2 Create a Single Employee Allocation"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:32
+#: 3cfca10e6da04933bf4a6fa5de259b54
+msgid "To grant a new leave allowance to an employee:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:34
+#: ee4249a0665040a78e61d6eb1873681d
+msgid "In the top-left action bar, click **New**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:36
+#: 3f184b442bab42a08be848b4e723774c
+msgid "![Allocations list view with New button highlighted](../media/025.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:36
+#: b061e255fb4a4338bea9625ff516e473
+msgid "Allocations list view with New button highlighted"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:38
+#: 48c539c2e8884fa99aee165d9dd69dcb
+msgid "Complete the primary allocation fields:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:39
+#: fe36fb753a8445d580e8584ca95163ce
+msgid ""
+"**Name**: Enter a clear administrative title *(e.g., `Annual Vacation - "
+"2026` or `Compensatory Days - Event Setup`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:40
+#: 743c392a1ec942a29ef20d967b3c60b5
+msgid ""
+"**Time Off Type**: Select the leave category being granted *(e.g., **Paid"
+" Time Off**)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:41
+#: 9e397c16a40a474e9d91d6452088f223
+msgid "**Allocation Type**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:42
+#: ed6ad48b1346450a9945d55b656e0b3f
+msgid "Choose **Regular Allocation** to credit a fixed balance immediately."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:43
+#: 1034feb379ef4e4dbe97879927c1911c
+msgid ""
+"Choose **Accrual Allocation** to associate the employee with an automated"
+" accrual plan."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:44
+#: 6f183941630a4696a89807bea1ce74a5
+msgid ""
+"**Allocation Quantity**: Enter the total number of days or hours to grant"
+" *(e.g., `15.00 Days`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:45
+#: 0be39f13b3b44d9590ada5c3eee5ad1f
+msgid "**Employee**: Select the employee who will receive the balance."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:46
+#: 3e0237d51ac7431d8a24c8e6b7076d58
+msgid ""
+"**Validity Period**: For regular allocations, specify the date when the "
+"allowance becomes effective and an optional expiration date."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:47
+#: 72258c21efb044c49ab50dcbac8019d5
+msgid ""
+"**Add a reason...**: Provide operational context explaining why the "
+"allowance was granted."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:51
+#: 31b2a3b13a6f4f27a176e09027fa9a1c
+msgid "1.3 Approve and Validate the Allocation"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:53
+#: a1b586f88b50406985c894131f503498
+msgid "Finalize the allocation to activate the leave balance:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:55
+#: 1b24073e426c4991a6f8684769fd1227
+msgid "Review all form fields."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:56
+#: 06aa67d7e1ac4a45a3285529d252576b
+msgid "In the top action bar, click **Approve**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:58
+#: 0719ebcfb1d5470182f299151bdc7526
+msgid ""
+"![Allocation form view in To Approve stage with Approve button "
+"highlighted](../media/026.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:58
+#: c210e2ff13a4415093416ac5abddd999
+msgid "Allocation form view in To Approve stage with Approve button highlighted"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:60
+#: 000e1a5d1f5b40ff988f633d68cd54be
+msgid "The record status updates to **Approved**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:62
+#: d3f79c846b87473eaefcf843d93ec20d
+msgid ""
+"![Allocation record updated to Approved status with chatter "
+"history](../media/027.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:62
+#: 481f7b30b4484434bdfd4367763124b3
+msgid "Allocation record updated to Approved status with chatter history"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:64
+#: f363518fc0c6412287e9ec6532294ef5
+msgid ""
+"An automated audit log entry is posted to the record chatter, recording "
+"the authorizer's name, timestamp, and balance amount."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:65
+#: 3fdd1d1dea3d4c4cb26129a60b106cdc
+msgid ""
+"The employee can now view the approved entitlement under **My Time → My "
+"Allocations**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:67
+#: 966d9d87c53e4308835771a13746b212
+msgid ""
+"![Employee My Allocations list view displaying approved leave "
+"entitlements](../media/028.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:67
+#: 6a5a839fbea24c4ca257c82e67877773
+msgid "Employee My Allocations list view displaying approved leave entitlements"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:69
+#: cfef5e2bafba4258b07f302ab957b7f9
+msgid ""
+"For complete field definitions across **Name**, **Mode**, **Allocation "
+"Type**, **Accrual Plan**, **Validity Date From / To**, and **Status**, "
+"see [**Allocation Record Attributes**](../settings-and-fields/02-accrual-"
+"plans-and-milestone-specifications.md#3-allocation-record-attributes)."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:73
+#: 43305acf5c7443b8bd8814db7b8ec413
+msgid "2. Review Incoming Employee Allocation Requests"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:75
+#: 698779197f4a4c548ba8b8a5d998e425
+msgid ""
+"When employees submit self-service requests for additional leave "
+"allocations:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:77
+#: 9020bf64416d41b88a1efe08443bb9fa
+msgid "Open **Management → Allocations**."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:78
+#: deff70744e51447093958aaf82b9ad47
+msgid "Locate requests marked with status **To Approve**."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:79
+#: 56974c5a1f5044f0bec4b7906ce1ae05
+msgid "Inspect the requested leave type, requested amount, and employee reason."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:80
+#: ba4e3aed889d48a1b93bfa261223a6af
+msgid "Process the request:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:81
+#: f814181829ce402ea2c0211f721f72ae
+msgid "**Approve**: Click **Approve** on the row to grant the requested balance."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:82
+#: 0104116e5cce4269a87a0ba6718372e5
+msgid ""
+"**Refuse**: Click **Refuse** to reject the request. Provide feedback in "
+"the chatter explaining why the allocation could not be granted."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:86
+#: f938c8f9ea954cf09e389c5c205ff9f3
+msgid "3. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:88
+#: 93021b73a1e046ed827c8c870641c399
+msgid ""
+"**Allocation Not Visible to Employee**: Verify that the allocation record"
+" has reached **Approved** status. Allocations in **Draft** or **To "
+"Approve** do not credit the employee's active balance."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:89
+#: 7125e3df3987439795bf694e8b49134d
+msgid ""
+"**Dual Approval Required**: If the allocation status moves to **Second "
+"Approval** after clicking **Approve**, the leave type requires "
+"authorization by a Time Off Officer or HR Administrator before "
+"activation."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:90
+#: c48a81cc49744c92a4392968f496b166
+msgid ""
+"**Filter Hiding Completed Records**: By default, the Allocations catalog "
+"filters by **First Approval** (pending). Clear the filter in the search "
+"bar or select **Approved** from the left-hand status panel to audit "
+"existing grants."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:94
+#: 9d7f5cfffdda4cda936e8eecdd4239b7
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:96
+#: 0e851c98692c4ded859536410ae649d5
+msgid ""
+"[Set Up Your First Leave Allocation](../getting-started/02-set-up-your-"
+"first-leave-allocation.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:97
+#: 9e0641dec45345faa9660237dfce7dc2
+msgid ""
+"[Allocate Time Off to Multiple Employees](./06-allocate-time-off-to-"
+"multiple-employees.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:98
+#: 92b8bfdffa6a432ba1a103aa650e673c
+msgid ""
+"[Accrual Plans and Milestone Specifications](../settings-and-fields/02"
+"-accrual-plans-and-milestone-specifications.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:99
+#: 5a7b54f04bce44c9a62e6423e0ff64ba
+msgid ""
+"[Holidays, Mandatory Days, and Activity Specifications](../settings-and-"
+"fields/03-holidays-mandatory-days-and-activity-specifications.md)"
+msgstr ""
+

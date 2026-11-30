@@ -1,0 +1,343 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:1
+#: 6594cf1cd75a40d3afa660753f792da9
+msgid "Pricing, Pricelists, and Unit of Measure Specifications"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:3
+#: 52209727d6504528a5833233e287015e
+msgid ""
+"This document provides rule priority hierarchies, pricing methods, and "
+"conversion specifications for pricing in CURQ 18 Sales."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:7
+#: b4f55cdefdab4752b5e5a728b033c143
+msgid "1. Pricelist Rule Computation Methods"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: edb13959a37e4d6394921f059999f476
+msgid "Method"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: c7916d0ec70b47328d633c1c0206f9f6
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: b9801f2da3bc4a0288c6d285e10a5525
+msgid "**Fixed Price**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 8f768ceeef924846927a8d607a03eb29
+msgid "Overrides the base price with an absolute, invariant monetary value."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 46f5f23ef9984fd88ea11d5bffd1c95b
+msgid "**Percentage**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: bc347bb1b205463b81d9efb0ee46b3be
+msgid "Deducts a specified percentage discount from the baseline sales price."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 49b08ca8fa2549e49f29c93b57e1b894
+msgid "**Formula**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 4757f4d7e4ac4286ad6d28d49cb670f4
+msgid ""
+"Computes price dynamically from a chosen base (Sales Price, Cost, or "
+"Other Pricelist) with percentage discounts, fixed surcharges, and "
+"optional margin boundaries."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:15
+#: bc22aa40907e410a868f984edceb997f
+msgid "1.1 Formula Margin Boundary Enforcement"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:16
+#: 95f5a2a49e91417b8cc99ded6e039d15
+msgid ""
+"When **Formula** is used with **Min. Margin** and **Max. Margin** "
+"relative to the selected valuation baseline:"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:18
+#: 1749e586df324433b42df954427cbd60
+msgid ""
+"**Base Valuation**: Configurable as **Sales Price**, **Cost**, or **Other"
+" Pricelist**."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:19
+#: e85b750e32f142ec9e3401de723c9d90
+msgid ""
+"**Cost-Plus Profit Floor**: When the base is set to Cost, the minimum "
+"margin guarantees that unit revenue covers product cost plus an absolute "
+"monetary profit floor."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:20
+#: f055efc874e44339acfc14e1b1165dec
+msgid ""
+"**Margin Ceiling**: Prevents excessive markups or volatile supplier "
+"surcharges from exceeding the maximum margin threshold."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:21
+#: 93efe73cd1804965adb15de15e431570
+msgid ""
+"**Rounding Method**: Prices can be rounded to a defined decimal increment"
+" (such as the nearest 0.05 or 0.99) after applying discounts and "
+"surcharges."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:25
+#: 3aabb4cda60b4397b9d3335984a90746
+msgid "2. Pricelist Specificity Hierarchy"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:27
+#: d203a8e112d74fddb755d67a79c231e6
+msgid ""
+"When a single sales order line qualifies for multiple competing pricelist"
+" rules, CURQ evaluates rules in descending order of specificity:"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 9646cef01c4542639e9aad38b647b7ca
+msgid "Priority Rank"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 9f9b2b7ca33049c582a98468af15e7af
+msgid "Rule Scope"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: af44a62b8ba84effb4f28f22470e878a
+msgid "Evaluation Criteria"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 60f67ba0366b4b94b587af372346a7b1
+msgid "**1 (Highest)**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: aefc4080c17249d3ae87703b04723116
+msgid "**Product Variant**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: f674406bafb44f8db41744b8ed4e06dc
+msgid "Matches the exact SKU and attribute combination."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: e69c47de10994abdb48e34d4d00bdeac
+msgid "**2**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: ea677b5034a841bda684bc9b92d21abc
+msgid "**Product Template**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 4605c5da4fcd430a8f42f5177f89cbee
+msgid "Matches the master product across all variations."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 30c6b40fe01a439cb4ac67b9c453cea2
+msgid "**3**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 92208afbd1be47c3b24a4d8b9555626a
+msgid "**Product Category**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: f087f02c15c5433e97b407598c278617
+msgid "Matches any product assigned to this category or sub-category."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 7a6b09a13d94409c8293a17ffbcb53c9
+msgid "**4 (Lowest)**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 0c1ebfa0ccaa4d47b756181cd5a2caff
+msgid "**All Products**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 7c889217c58c40a282151110913f3bf8
+msgid "Global catalog fallback applied when no specific rule matches."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:36
+#: 33e24a39d61c4e43b1958399adfe1236
+msgid ""
+"*If two rules share the same scope, the rule with the higher **Min. "
+"Quantity** matching the order line quantity takes precedence.*"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:40
+#: 010344fce15b4040876ede08ac7a7e40
+msgid "3. Units of Measure (UoM) Conversion Ratios"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:42
+#: 1e6f6edd72ae473287e38a33e1fab375
+msgid ""
+"Units within the same category convert dynamically using the reference "
+"unit ratio:"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: c76ee68be9bc496385dbf6cb2d60fff1
+msgid "Unit Category Type"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 7e6c43f019ab4af3bc10150d5fddbb42
+msgid "Definition"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 4e84ace72a324e40975dcc006af5ee63
+msgid "Conversion Behavior"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 2c734e5ff10e4deea0c5af58f2b4e48c
+msgid "Example (Reference: 1 Unit)"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: f194d5e9f54543fb9791b836e1607216
+msgid "**Reference Unit**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 2d5426e5eeae43c2b89cda8b792e3592
+msgid "Baseline unit for the category"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 751c17011e674534a3f532fe278e4770
+msgid "Multiplier ratio of 1.00"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 78c1a0cd17ad44c8a02a2ab4c7914d59
+msgid "`Unit` (Ratio = 1.0)"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 244e4074e9e94da18f82528b927cf5a2
+msgid "**Bigger than Reference**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: b663f939871840a7a0b84bd67f4dded2
+msgid "Unit representing multiple reference units"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 6ce3f6bb692741d6822428c2c3f226b9
+msgid "Multiplies reference unit by the ratio factor"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 0d9020276320474a82a1c9135d28f229
+msgid "`Dozen` (Ratio = 12.0)"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: ca27558bdf404db8a5f56d1ce3eaeb73
+msgid "**Smaller than Reference**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: d37d520e29b94ed595072c4cdbf64517
+msgid "Fractional portion of a reference unit"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: 5a63854b2d1a4d8292f69314ab7e6602
+msgid "Divides reference unit by the ratio factor"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md
+#: d340918032c84ca5b48ba0cf567fe63e
+msgid "`Half-Dozen` (Ratio = 0.5)"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:52
+#: 124cd608016c4861a4e2fbf6a3c7e681
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:53
+#: 4d42b7ae17754dcfa6f416db1beca7a5
+msgid ""
+"[Configure Pricelists and Pricing Rules](../task-guides/08-configure-"
+"pricelists-and-pricing-rules.md)"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:54
+#: 489a507a1e20404f90148953a426ef9d
+msgid ""
+"[Configure Units of Measure](../task-guides/11-configure-units-of-"
+"measure.md)"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:55
+#: c2bb03ce191f4d728cee5f5e9956707c
+msgid ""
+"[Sales Configuration and Delivery Settings](03-sales-configuration-and-"
+"delivery-settings.md)"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:56
+#: bd188682b8744b4292539f504412ae76
+msgid ""
+"[Quotation and Sales Order Field Definitions](01-quotation-and-sales-"
+"order-field-definitions.md)"
+msgstr ""
+

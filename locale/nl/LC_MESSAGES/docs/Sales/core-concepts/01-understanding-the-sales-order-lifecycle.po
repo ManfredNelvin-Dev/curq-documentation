@@ -1,0 +1,300 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:1
+#: f9bb8d86f46c47659d9f5fdcd7124643
+msgid "Understanding the Sales Order Lifecycle and State Machine"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:3
+#: 88384c72a88543ccb5fd5641819cc98f
+msgid ""
+"This document explains the architectural state machine, legal locking "
+"mechanics, and data integrity principles governing sales contracts in "
+"CURQ 18 Sales."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:7
+#: 002673ad2d7142c6a6ab9de80bf0d951
+msgid "1. The Sales Order as an Architectural State Machine"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:9
+#: fb59f722f61040839901cf6f8e3473bd
+msgid ""
+"A commercial transaction in CURQ is governed by a deterministic finite "
+"state machine. As negotiations progress from preliminary inquiries to "
+"finalized contracts, the document transitions through formal states:"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:23
+#: 3f19bdb92b124e18b7a8d524161f0c69
+msgid "1.1 Draft Quotation (`draft`)"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:24
+#: 9ad69c8d208d4baeaefbc8268c8bc945
+msgid ""
+"The draft stage represents an exploratory estimate. Sales personnel can "
+"freely add, modify, reorder, or delete lines. In this state:"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:25
+#: ae217ba8c8744d5e820f91c7084c12a4
+msgid "No warehouse stock is reserved."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:26
+#: c99ca40dd8c14c74914a398229834534
+msgid "No revenue projections are recognized in financial ledgers."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:27
+#: 98593a1f7b474ccb906a8f88f6ea6d58
+msgid "The document carries a temporary sequence identifier *(e.g., `Q00042`)*."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:29
+#: 1b8629a883bf422290081b4c6d55c15f
+msgid "1.2 Quotation Sent (`sent`)"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:30
+#: 1fc6ca2a2c344f80a75b499260a1f80e
+msgid ""
+"When the proposal is transmitted via email or presented in the customer "
+"portal, the record enters the `sent` state. This signifies an outstanding"
+" commercial offer:"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:31
+#: e7c0c2debbc04ef792f8bab04caa70d9
+msgid ""
+"The system establishes a legal timestamp marking the start of the "
+"validity period."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:32
+#: cd9a145630604d57b85bc4bea27267e6
+msgid ""
+"The customer portal activates real-time access, logging an audit event "
+"the moment the recipient views the offer."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:33
+#: 28612a1922214f4584fc1204f06ed279
+msgid ""
+"If an expiration date is reached without client confirmation, the offer "
+"becomes invalid for digital signature."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:35
+#: 0fc8a40653634cbf852633ebc60c916d
+msgid "1.3 Sales Order (`sale`)"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:36
+#: 123e2bcadd5548b48ec0bb0ac3b32631
+msgid ""
+"Customer confirmation (via digital signature, online payment, or manual "
+"approval) converts the quotation into a legally binding sales order:"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:37
+#: 6b48f5794722480c99fca18093fe289e
+msgid "The sequence prefix permanently transforms *(e.g., to `S00042`)*."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:38
+#: 96422d1267d44716974359cc5a343d7b
+msgid ""
+"**Inventory Handshake**: CURQ automatically commits stock allocations and"
+" creates a linked warehouse delivery slip."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:39
+#: f0a8829600244237841133f640a0c959
+msgid ""
+"**Accounting Handshake**: Unbilled order balances register in operational"
+" reporting, awaiting invoice generation."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:43
+#: 0c41739825fc4dfda751a2029b2e866e
+msgid "2. Why Confirmed Orders Lock: Contractual and Ledger Integrity"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:45
+#: a124bb1bd492406091d55d20d43408bd
+msgid ""
+"In high-volume commercial operations, allowing unrestricted modifications"
+" to confirmed orders introduces severe risks across procurement, "
+"fulfillment, and accounting:"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:47
+#: 92b6bd96af9240c4a0c78de83be0f699
+msgid ""
+"**Preventing Unauthorized Tampering**: Once a customer digitally signs an"
+" agreement for 50 units at $100 each, modifying lines or prices in the "
+"backend creates a legal discrepancy between the customer's signed copy "
+"and internal records."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:48
+#: 00d51f25eb5b4fa491aef345d3c80f3b
+msgid ""
+"**Fulfillment Desynchronization**: If a salesperson increases quantities "
+"on an order after warehouse dispatchers have already packed the shipment,"
+" physical delivery slips diverge from commercial invoices."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:49
+#: 14395dfe404542e4ab749d64c517e4ca
+msgid ""
+"**Financial Reconciliation Stability**: Confirmed orders often trigger "
+"downstream accounting entries, down payment invoices, or procurement "
+"purchase orders. Locking the document guarantees data consistency across "
+"these dependent records."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:51
+#: 6779c91599d44c54a8681ed7afe6ff88
+msgid ""
+"When modifications are genuinely required, CURQ enforces an explicit "
+"**Unlock** procedure that logs the modifying user and timestamp in the "
+"document's audit trail."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:55
+#: 958c8aa82d3e40c6aad4c28856a9de14
+msgid "3. The Chatter Audit Trail and Non-Repudiation"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:57
+#: 5862e7c1d57445b3b0e37c703bf5a28b
+msgid ""
+"CURQ integrates an immutable activity stream (the **Chatter**) on every "
+"sales order to provide verifiable compliance and non-repudiation:"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:59
+#: 806c0856766f4c50900ad6beb23da9cf
+msgid "When an electronic signature is submitted, CURQ captures:"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:60
+#: 1cf2652072e44a118f5e7106b89df6d7
+msgid "The visual signature vector."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:61
+#: 1113a3d5b21b420094f9a36ffa03760f
+msgid "The signatory's printed name."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:62
+#: 325e78df93914a5c93855fe3cbcb28f0
+msgid "The precise UTC timestamp."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:63
+#: 7a53d35e79904d1e92247a111916d59b
+msgid "The client's public IP address."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:64
+#: fd77ec9c4ed04fb08379d8c83740b3f5
+msgid ""
+"An archived, unalterable PDF snapshot of the exact terms agreed to at the"
+" moment of signing."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:66
+#: a56a288e86e54b02a6aa766ddab4a1a7
+msgid ""
+"This cryptographic and operational trail satisfies commercial e-signature"
+" standards and eliminates disputed verbal agreements."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:70
+#: 676c51acd4d543198b382bcb96d56519
+msgid "4. Down Payments vs. Final Settlements"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:72
+#: 98b762e63f394e28a222c9f310c7bfd3
+msgid ""
+"In complex or high-value contracts, revenue realization is decoupled from"
+" initial cash intake through a structured two-stage accounting model:"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:85
+#: 3181bb4477a14df796d0dd4801bf60fe
+msgid ""
+"**Down Payment Invoicing**: Records an unearned revenue liability in the "
+"general ledger. The sales order remains open, tracking that physical "
+"goods are yet to be delivered."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:86
+#: 3160a60444de4dd89cc974607df55fa8
+msgid ""
+"**Final Invoice Deduction**: When delivery is validated, CURQ includes "
+"the full value of delivered products and applies an automated negative "
+"offset for the previously billed down payment, closing out the liability "
+"account and recognizing net earned revenue."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:90
+#: 189f55677f664890907da67393c325ff
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:92
+#: 54c064a10b454594bfd2c1a48cc3224a
+msgid ""
+"[Process Your First Sale from Quote to Invoice](../getting-started/01"
+"-process-your-first-sale.md)"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:93
+#: fb148d75c7c840cf82cd616ba081f21d
+msgid ""
+"[Confirm, Lock, and Unlock Sales Orders](../task-guides/03-confirm-and-"
+"lock-sales-orders.md)"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:94
+#: 9b9a63ff743c4f93984621049c9cab01
+msgid ""
+"[Generate Invoices from Sales Orders](../task-guides/04-invoice-sales-"
+"orders.md)"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:95
+#: ae4574b3835c48e78c5c9972d4848eb5
+msgid ""
+"[Quotation and Sales Order Field Definitions](../settings-and-fields/01"
+"-quotation-and-sales-order-field-definitions.md)"
+msgstr ""
+

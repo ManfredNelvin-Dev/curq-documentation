@@ -1,0 +1,474 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:1
+#: c9b416202c5140b4944367622acb40c8
+msgid "Create and Manage Pipeline Opportunities"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:3
+#: 941e615073514b2288fd5ee497434bf7
+msgid ""
+"Create commercial opportunities directly on the Kanban board or via "
+"detailed form view, assign customers and salespeople, configure win "
+"probabilities, and generate sales quotations."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:5
+#: 279b3f12d2d6418989a16a5eafc7125e
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:6
+#: 0c03508a5ae9420580be1ba0164d6ecd
+msgid "Active user account with **CRM / User** rights."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:7
+#: 6404306f309b41c095be93ba72997d08
+msgid "Active sales team and defined pipeline stages in **CRM**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:11
+#: 8a97a56ab8c4499d97cbf319eb6296e9
+msgid "1. Create and Configure Pipeline Opportunities"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:13
+#: d084411ada4d4306a3efa33f619b5db6
+msgid "1.1 Quick Creation from the Pipeline Kanban"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:15
+#: b0b75a1c6e334b6b99efbb9e32d35de3
+msgid "Open the **CRM** app from your main dashboard to access **My Pipeline**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:16
+#: 6a33f054f5444d6499589c0af3b81b64
+msgid ""
+"At the top left of the pipeline view, click the **+ New** button "
+"(highlighted in red) or click the **+** icon in the **New** stage column "
+"header."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:18
+#: a4f066d710f044f18e49d1facc699a17
+msgid "![CRM Pipeline Kanban creation buttons](../media/001.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:18
+#: 8ef3908cb1ec4b4da3b824defa01c084
+msgid "CRM Pipeline Kanban creation buttons"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:20
+#: f60f1599187849a28bc7bda140365b18
+msgid "Fill in the quick-creation fields:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:21
+#: 1c43ba4414c3404faa38afc6dd4126ab
+msgid ""
+"**Contact**: Select an existing partner (e.g., `Global Logistics Corp`) "
+"or type a new name to create one."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:22
+#: 5e3400e703304ed3a534880d2467ed38
+msgid ""
+"**Opportunity**: Enter a descriptive title (e.g., `Test Deal - Cloud "
+"Migration`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:23
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:50
+#: 6915301713b540e49b730d4e7d772bf7 9a82ca0c21e0476388585e383469370d
+msgid "**Email**: Contact email address (`corporate@globallogistics.com`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:24
+#: 27556c71c0994ac585b2781776a5bb01
+msgid "**Phone**: Direct telephone number."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:25
+#: 5eb2b50107ff466ea07405c84907005b
+msgid ""
+"**Expected Revenue**: Enter the estimated gross transaction value (e.g., "
+"`20,000.00`, which formats as `€ 20,000.00`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:26
+#: 68c9359e0d0a42139dfb959c0e599771
+msgid "**Priority**: Click stars (1 to 3) to flag high-priority deals."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:28
+#: 6b7a17629ea947cd83f049ce78d8413a
+msgid "![CRM pipeline quick creation card](../media/012.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:28
+#: 2cb4c10965374911891bd1a405378b95
+msgid "CRM pipeline quick creation card"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:30
+#: 366aada5cfdb4de8b46d02668ca37c98
+msgid ""
+"Click the **Add** button at the bottom of the card (highlighted in red) "
+"to create the card immediately in the stage column (or click **Edit** to "
+"open the full form view)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:32
+#: c40727d2170b4301ad9953d2fbde8f27
+msgid "![New opportunity card displayed in pipeline stage](../media/015.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:32
+#: 9df9d3b163454c209a0d1f89a8fb67e5
+msgid "New opportunity card displayed in pipeline stage"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:34
+#: 0bfe751f89664b4db064de58c6252483
+msgid ""
+"The `Test Deal - Cloud Migration` deal card appears directly in the "
+"**New** column with its expected revenue (`€ 20,000.00`), customer "
+"(`Global Logistics Corp`), and scheduled activity icon."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:36
+#: 09ceedacfa524f3bb1e4bc8e2b72a77f
+msgid ""
+"**Note:** For allowed formats, character constraints, and definitions of "
+"each field, see [**Opportunity Form Fields**](../settings-and-fields/01"
+"-lead-and-opportunity-field-definitions.md#1-opportunity-form-fields)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:40
+#: b3663296f1814a9090953af68ddcef20
+msgid "1.2 Configure Detailed Opportunity Properties"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:42
+#: 41d44467fcd446088a63cb868e9d781d
+msgid ""
+"Open the `Test Deal - Cloud Migration` opportunity card from your "
+"pipeline to view the full form."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:44
+#: 8282ace317eb4eb98e862e7f7283617b
+msgid "![CRM opportunity form view](../media/016.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:44
+#: ed56bc67e48249b4821001e6ec9b4867
+msgid "CRM opportunity form view"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:46
+#: 2b3536911ad14220804eae02009d6ced
+msgid "Review and configure core sales details:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:47
+#: bdaf57b89a7645f7b81bdf33422615fb
+msgid ""
+"**Expected Revenue & Recurring**: Displays `€ 20,000.00` alongside "
+"recurring plan options (`+ € 0.00 e.g. \"Monthly\"`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:48
+#: 6a9acd3ab4ca487a8b8ac18aa5487d04
+msgid ""
+"**Probability**: By default, CURQ displays the baseline stage win "
+"probability (e.g., `at 50.00 %`). To set a custom percentage, type "
+"directly into the field."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:49
+#: 665bd9813f904ed6978a1f7f74df9d92
+msgid "**Contact**: Linked commercial partner (`Global Logistics Corp`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:51
+#: fea25dcae49245f6b8802fbbe0af7769
+msgid "**Salesperson**: Assigned sales representative (`Siddharth Sathyan`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:52
+#: cb1e107593974c82b21470736680bf0d
+msgid ""
+"**Expected Closing**: Select the target date by which you expect the "
+"contract to close."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:53
+#: fd7a4178b7634deba8774aee88af6524
+msgid ""
+"**Tags**: Click into the field and select or type color-coded category "
+"labels (e.g., `Enterprise`, `Software`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:54
+#: 4ac36877edc140e894e95b75711dced8
+msgid "**Priority**: Rating stars (`☆☆☆`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:55
+#: 470400a4f00142149046c9497e9c2563
+msgid ""
+"In the **Internal Notes** tab at the bottom, type qualification "
+"background, technical specifications, or negotiation summaries."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:56
+#: 6a9b1ddcaf1842d88dc384634836a0ac
+msgid ""
+"Notice the header smart buttons (**Quotations**, **Similar Leads**), the "
+"stage status milestone bar (**New**, **Qualified**, **Proposition**, "
+"**Won**, **Technical Evaluation**), and the Chatter audit feed on the "
+"right tracking status changes. CURQ saves changes automatically."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:60
+#: 0a0c718ae1f549fc9852f51621411742
+msgid "1.3 Complete Extra Tracking and Campaign Attribution"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:62
+#: 061599b9c7eb4e21a6a7f10c38977afe
+msgid ""
+"On the opportunity form, select the **Extra Information** tab "
+"(highlighted in red)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:64
+#: 5fe3cb77349f4f75b5d324f8c73553c2
+msgid "![CRM opportunity extra information tab](../media/017.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:64
+#: 4f7855b6d4b74101aeaa4157eefba1e0
+msgid "CRM opportunity extra information tab"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:66
+#: bf7328ea68ad456fa5fcb63dc4619d6a
+msgid "Under the **Contact Information** section, review or populate:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:67
+#: 5e83e48a8d374493866661d8892da119
+msgid "**Company Name**: Legal entity name (`Global Logistics Corp`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:68
+#: e32f2e167a814347853bc02e7d93f3ff
+msgid ""
+"**Address**: Physical street address (`500 Enterprise Blvd`), postal code"
+" and city (`60601 Chicago`), and country (`United States`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:69
+#: 74ab312cfeb3411e80fd2f9fafd177ed
+msgid "**Mobile**: Direct mobile number (`+1 312-555-0180`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:70
+#: 160f51bacc4b43cc9dcfef0566098aff
+msgid "**Language**: Preferred communication language (`Dutch / Nederlands`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:71
+#: c5676a1e097a465999bb00ab4787b30f
+msgid "**Website**: Web portal URL (e.g., `https://www.globallogistics.com`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:72
+#: aef9af0bf3ae4b898ade97a9772523db
+msgid ""
+"**Contact Name** & **Job Position**: Key individual decision-maker "
+"contacts within the partner account."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:73
+#: f89fa702fe6e43cda5dac9acd60a2b76
+msgid "Under the **Marketing** section, track prospect acquisition source:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:74
+#: 4d3c6269557a4249a9e082bcb6d22e85
+msgid ""
+"**Campaign**: Select the marketing initiative that generated this lead "
+"(e.g., `Webinar 2026`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:75
+#: a582148b4d9940e7a730e9e4f78a47a6
+msgid "**Medium**: Select the delivery channel (e.g., `Email`, `Website Form`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:76
+#: c574de311b5e4883a81f4f9238c0a71f
+msgid "**Source**: Select the referral origin (e.g., `LinkedIn`, `Newsletter`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:77
+#: 4e435a40d0084e009f985c0a80cb3543
+msgid "**Referred By**: Enter the individual or partner who introduced the deal."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:78
+#: 144238b736c348a19dcb89b1e0a0f2c9
+msgid "Under the **Tracking** section, monitor velocity and team ownership:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:79
+#: 5b1d58a1a6c84ac9aff262b0d8b82064
+msgid "**Sales Team**: Assigned internal sales unit (`EU`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:80
+#: 6bed7a574296446ca3ba0a1e18c10a93
+msgid ""
+"**Days to Assign**: Automatically tracked days elapsed from lead creation"
+" to assignment (`0.00`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:81
+#: 407fe72372d044b082a564f0559651c6
+msgid ""
+"**Days to Close**: Automatically tracked days elapsed to closed deal "
+"(`0.00`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:82
+#: 626bd397a7884d268104f942ac941760
+msgid "CURQ saves your updates automatically."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:84
+#: e5c4cb3d59d04facbf342cfb8dffff02
+msgid ""
+"**Note:** For descriptions of tracking metadata and assignment duration "
+"metrics, see [**Extra Information Tab Fields**](../settings-and-fields/01"
+"-lead-and-opportunity-field-definitions.md#2-extra-information-tab-"
+"fields)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:88
+#: 6186f23a3762446d8019f8132c8e9b76
+msgid "2. Connect an Opportunity to a Sales Quotation"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:90
+#: 66e097f28b294b35a2791065bc64696b
+msgid ""
+"From the top action bar of the opportunity form, click the **New "
+"Quotation** button (highlighted in red)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:92
+#: 103360f350744f23a399f4028e3ff47a
+msgid "![CRM opportunity new quotation button](../media/018.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:92
+#: 5324c29c7b174b31ba4ab0d163b35b5a
+msgid "CRM opportunity new quotation button"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:94
+#: b8e4d8b452864ab5adc015a1499ff916
+msgid ""
+"CURQ creates a draft sales order pre-populated with the customer (`Global"
+" Logistics Corp`), salesperson (`Siddharth Sathyan`), and commercial "
+"terms."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:95
+#: d923c384ffef494f87535a5c55f0af90
+msgid "Add quotation line items and product quantities."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:96
+#: d481a8e6892d4fc0bae240de070331ab
+msgid ""
+"When you save or confirm the quotation, the opportunity displays the "
+"**Quotations** smart button in its header showing real-time quote values "
+"and order status."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:100
+#: 20afd4767ae64bc283d67ccb9516c4ab
+msgid "3. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:102
+#: 81e11ae4c88a40df8f19a0cd40d4c924
+msgid ""
+"**Resetting Overridden Probability**: If you entered a manual win "
+"probability and wish to restore the automated calculation, click the "
+"small gear icon next to the **Probability** field and select **Reset to "
+"default**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:103
+#: 4005de9c2c47428b9d50144443068415
+msgid ""
+"**Reassigning Deals**: If an opportunity needs to move to another "
+"representative, change the **Salesperson** field; the deal will "
+"automatically update in their personal pipeline."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:107
+#: 81ca20f00da5406eb996cc7d9cccddd7
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:108
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:111
+#: 69513e0797744221a881264abd93c4e7 b737c8a042ed41e49fb5285fedd198e2
+msgid ""
+"[Lead and Opportunity Form Field Definitions](../settings-and-fields/01"
+"-lead-and-opportunity-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:109
+#: 03ca25b9b8004f469585b6e27fd0ce78
+msgid ""
+"[Qualify and Convert Leads into Opportunities](./02-convert-leads-to-"
+"opportunities.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/01-create-and-manage-opportunities.md:110
+#: a4a4c90fd8724735b9186eff780a85b8
+msgid ""
+"[Manage Pipeline Stages and Won or Lost Deals](./03-manage-pipeline-"
+"stages-and-won-lost-status.md)"
+msgstr ""
+

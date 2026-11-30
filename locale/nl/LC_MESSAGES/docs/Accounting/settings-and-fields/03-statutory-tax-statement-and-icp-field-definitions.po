@@ -1,0 +1,858 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:1
+#: dda348d10cd64d7dbee746440a3653e7
+msgid "Statutory Tax Statement and ICP Field Definitions"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:3
+#: 5bee0267cd3d4ca2908d68f4749f2482
+msgid ""
+"This document provides factual technical specifications, field behaviors,"
+" column definitions, and lifecycle state machines for the Dutch VAT "
+"return (*NL BTW Statement*) and European Sales Listing (*ICP Statement*) "
+"in CURQ Accounting."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:7
+#: 31ae96bc4aeb4c81992487c9b6303608
+msgid "1. Header Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:9
+#: ee31abf0d3ad4d9e80c442d35646db80
+msgid ""
+"The header section establishes the reporting legal entity, calendar "
+"boundaries, calculation rules, and operational timestamps for the tax "
+"declaration."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:11
+#: 26d5b0d0f4b846d6a99251b6397f4807
+msgid "Navigate to: **Accounting > Reporting > NL BTW Statement**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 06c8e947bebe4e59af9e15466743cddc 49ac0568ad934132a2b6febc46e1b955
+#: 5537428c64da48bdba18f20bc7c0702f 84d875701eda4202a41f5b3c83207b0d
+#: 8ba2f4ba888c4438aa090d7388937efa c3d7aca7386c4b2c94bf7a8c7dedeb5f
+#: cf9826b71f5843c6b8b719bd61f41bde d851d08c291545859d6c98814e6e3efa
+#: dcca428c26db4525ace2d3f57431db75
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 159621da16e7464db0bb656f5004f5d8 248aaf2b529d4e29879ef5eb621a46f6
+#: 2cc7148fc9de4bc8a9e4828ebdf1b346 67d715a9b1e745b69f573192f9fd1dc9
+#: 688774aa77db46e3accc3a6585ad2404 8261e984420c41ba9b7f453fd9be8b2f
+#: 97c6cb6435ed486a9bf2b4c8cded54a7 eff1730ec0494695860cf7795a764d85
+#: fb899c57955441918a748958b15558f2
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 0b63d66001a14b38b08207d1389759f4
+msgid "**Tax Statement Title**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 9783ee77fabd479880b16d6fceee96a7
+msgid ""
+"The unique identifier and display title for the tax declaration *(e.g., "
+"`Company Name: 2026-01-01 2026-12-31` or `BTW 2026 Q3`)*. Combines "
+"company entity and date interval."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 7720072d944c44c9a25090a9ff41f73f
+msgid "**NL Tax Invoice Basis**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 30cca31cdfd840b9b034b90adfeb0749
+msgid ""
+"Checkbox governing calculation methodology. When enabled, taxes are "
+"computed based on the legal invoice date (*Factuurstelsel* / Invoice "
+"System). When disabled, transactions are calculated according to general "
+"ledger posting dates."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 71f3382f8e484aefac8c55b1971bc276
+msgid "**Date range**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: d240a1a8618e4da9b07da8cb603446cc
+msgid ""
+"Dropdown selector allowing fast configuration of standard statutory "
+"intervals *(e.g., `Quarter 1`, `Quarter 2`, `Month 10`, `Fiscal Year "
+"2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: ad34a702946849f9855d2b61e50385ed
+msgid "**Date (From / To)**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 0a016d3d2fd145c9ae4c92bf32950f2d
+msgid ""
+"Explicit calendar boundaries restricting which journal items are "
+"evaluated by the statement calculation engine *(e.g., `01/01/2026` to "
+"`12/31/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: edf3fa76fbaf468d9d8a2799be495f61
+msgid "**Date Posted**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: c214c1b574074f8b852e81d5d9518b8d
+msgid ""
+"Timestamp recorded automatically when the document is advanced to "
+"**Posted** state *(e.g., `10/29/2026 13:28:10`)*. Empty during Draft."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 436c4caf41c7427eb70d9fb482346036
+msgid "**Date Update**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 226af25e34f84ad3987ec02df84ca9f2
+msgid ""
+"Timestamp indicating the last moment the statement calculation engine was"
+" executed via the **Update** button *(e.g., `10/29/2026 13:22:12`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 1d7d6af4d54842be8f95ec8a6726e31c 8702df7beb3e441aa7bc9ef6ed4a4c42
+msgid "**Currency**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 0024a7167e3040f38d6c02da87f0ec70
+msgid ""
+"Base operational currency governing all monetary calculations on the "
+"return *(defaults to company base currency `EUR`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:25
+#: 8412bf89af2b4e129707f9ae52be47c8
+msgid "2. BTW Statement Tab Columns and Tax Box Specifications"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:27
+#: ec66256b83214b5faf85f035c3a0f9ef
+msgid ""
+"The **BTW Statement** tab displays the aggregated tax declaration matrix "
+"structured according to statutory Dutch Belastingdienst reporting "
+"categories."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:29
+#: 49345d4a4ea746c8af085496ac599705
+msgid "2.1 Table Columns"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 2c7f4ecbebfe4aa5a3eab8ddc8162d99
+msgid "**Code**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 837a8af1643546a8bc25b08fd11bf43a
+msgid ""
+"Official statutory tax box identifier defined by the Dutch Tax and "
+"Customs Administration *(e.g., `1a`, `3a`, `4a`, `5b`, `5g`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 1a56324fe6d94e6390f6fa243e1e22ca 27c04f6e5a88489399b4566ed0ca6a08
+#: bbb116d6982247ecb876901bc8327c13
+msgid "**Name**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: c55860eea2714e329a059d27a12cfec7
+msgid ""
+"Formal Dutch tax rubric title describing the legal transaction category "
+"*(e.g., `Leveringen/diensten belast met hoog tarief`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 7e7d1f098e81408ba30b67362c23cc18
+msgid "**Turnover**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 9347f73ab6ca417f8239c82161de2898
+msgid ""
+"Aggregated untaxed net revenue or procurement base amount subject to this"
+" tax category. Clicking the magnifying glass displays contributing "
+"journal items."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: eacf85e921b64c258fae720dc80e803d
+msgid "**VAT**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: fe27144bd1494f1faa49b54bc241bb41
+msgid ""
+"Calculated monetary sales tax payable or deductible for this box. "
+"Clicking the magnifying glass displays contributing journal items."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:37
+#: aa0900bf461744b9b2a4ad27b7e3bfa3
+msgid "2.2 Statutory Tax Box Definitions (Rubrieken 1 t/m 5)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 9c356ce5866c42f4badffd4d918c7232
+msgid "**`1a`** (*Leveringen/diensten belast met hoog tarief*)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: d281510d675249a088f5adf48a6b8e1f
+#, python-format
+msgid ""
+"Evaluates credit lines on income accounts with high VAT (`+1a (omzet)`) "
+"and tax account `1205010.00` (`+1a (BTW)`). Standard 21% domestic sales."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 2e82fc2675f4430cbd57905dbd91ed78
+msgid "**`1b`** (*Leveringen/diensten belast met laag tarief*)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 9fd84aba76a54369883143e41154dd9f
+#, python-format
+msgid ""
+"Evaluates reduced 9% domestic sales turnover and output VAT payable "
+"(`+1b`)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 6ce8fcb47f52459495f25cac90a41e07
+msgid "**`1c`** (*Leveringen/diensten belast met overige tarieven*)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 65f0f8da577e4da3b32ea51d43f3a8ea
+msgid ""
+"Specialized domestic commercial transactions subject to alternate non-"
+"standard tax rates."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 807643b95fd04b3693f4f9bf62b2de59
+msgid "**`1d`** (*Privé-gebruik*)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 2111f1ff197b4ad89e79145024295fa4
+msgid ""
+"Tax adjustments for personal usage of company vehicles, equipment, or "
+"assets."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 5d32ae6453294db3a894ea187186885e
+msgid "**`1e`** (*Leveringen/diensten belast met 0%*)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 341fe7a8b3154fbb809e027f7803fd43
+msgid "Domestic zero-rated sales (excluding cross-border export transactions)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: fc40da1fb050484f8cf857b12a03e430
+msgid "**`2a`** (*Verleggingsregelingen binnenland*)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 0655060b346046d0859b9b590b5ce2bf
+msgid ""
+"Domestic transactions where the VAT liability is legally shifted to the "
+"recipient."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 7ef19f560ec44c3b96bd8d0eafa78923
+msgid "**`3a`** (*Leveringen naar landen buiten de EU*)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: fa57068f400f4dd8aa1a5fa2cb29f768
+msgid ""
+"Non-EU export sales (0% VAT). Reports turnover under tax grid `+3a`. Zero"
+" output VAT accrued."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 24b6eff815d44be295dba2e34e3ca39e
+msgid "**`3b`** (*Leveringen naar landen binnen de EU*)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: eca6a5d6a2de4cfeb196fd1556b57536
+msgid ""
+"Intra-Community Deliveries (ICL) of goods and B2B services delivered to "
+"EU business customers (0% VAT). Reports turnover under tax grid `+3b`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 2debdc728adc49a98eb732e0e6776d27
+msgid "**`3c`** (*Installatie/afstandsverkopen binnen de EU*)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 931bf9a0bf1e44c2b37082d27c28f5c1
+msgid ""
+"Cross-border installation contracts and eligible EU distance sales to "
+"non-taxable persons."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 612428a15eff4845acc597dd58495265
+msgid "**`4a`** (*Verwerving uit landen buiten de EU*)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: c4fbea4508eb4a1591b2fd8cd329980b
+msgid "Reverse charge VAT payable on imports from outside the European Union."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: e5576a295a7c4e62938e411eedaf6491
+msgid "**`4b`** (*Verwerving van goederen uit landen binnen de EU*)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: f4fb62dd708b46deb27aee660b7d37b5
+msgid ""
+"Intra-Community Acquisitions (ICA) from suppliers located in other EU "
+"member states."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 5f50a75e853441c4a277f62fd774d7d1
+msgid "**`5a`** (*Verschuldigde omzetbelasting*)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: a2ab1cb81ef94f5a82cc2503c7fcd82e
+#, python-brace-format
+msgid ""
+"Aggregated gross output VAT payable: $\\text{Box 1a} + \\text{1b} + "
+"\\text{1c} + \\text{1d} + \\text{2a} + \\text{4a} + \\text{4b}$."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 5aa2f64941164992b5a8d2afd3ddd474
+msgid "**`5b`** (*Voorbelasting*)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 03355ea5c365471c804e0437a36f3ab9
+msgid ""
+"Input tax deduction: Total VAT paid on operational purchases and vendor "
+"bills (`5b`), credited against output liabilities."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: c2c2f632de014a24a3675c9f7dec32ee
+msgid "**`5c`** (*Subtotaal*)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 31602e0222094150b288c26de956bd3b
+#, python-brace-format
+msgid ""
+"Net periodic tax position before small business reductions: $\\text{Box "
+"5a} - \\text{Box 5b}$."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 9379550cfaea4e38840553c573eaa04a
+msgid "**`5d`** (*Kleineondernemersregeling (KOR)*)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 3e4522d0c34b4e90a6690ccd64280942
+msgid "Statutory tax reduction applied under the Dutch small businesses scheme."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: feb3609230ab44fd9ad9ad3336917117
+msgid "**`5g`** (*Total 5c + 5d*)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 9af73411d0514093a5f11dc32d6b4f9f
+msgid ""
+"Final monetary settlement with the Belastingdienst: Positive balance "
+"represents net tax payable; negative balance represents net tax "
+"refundable."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:59
+#: fbabd2747e5d4ebd9fdbd75a93dd08a0
+msgid "3. Past Undeclared Moves Tab Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:61
+#: 9b482e41976b4494863e2212851c2a41
+msgid ""
+"The **Past Undeclared Moves** tab enables capturing late-posted invoices "
+"from closed prior tax periods without filing an independent supplementary"
+" return (*suppletie-aangifte*)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 37ba22e386044f14ad773ea93fbdf745
+msgid "**From Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: e62618eec9f04cd695738a1710baf3a3
+msgid ""
+"Date filter defining the historical scan cutoff. CURQ queries all "
+"unfinalized moves with transaction dates between this date and the "
+"statement start date."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 1a88a02a40e54d7185e2f3e4585f316e
+msgid "**Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 211e8ad11d5e4501af5f8e16b1666f11
+msgid "Legal transaction date recorded on the late-posted invoice or vendor bill."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 18e5ce2c855040829c5385bf93b1cff1
+msgid "**Number**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 0899d1f7fe0948fe883b42fb38925d4a
+msgid ""
+"System document sequence number *(e.g., `INV/2025/00142` or "
+"`BILL/2025/11/0003`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 73c8b86ffe2043fa967fe1f54d269d7f
+msgid "**Journal**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 79c2d96414274bd2b298709e9e980218
+msgid ""
+"The financial sub-ledger where the late entry was posted *(e.g., "
+"`Customer Invoices` or `Vendor Bills`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 9ecf50304bf040a79ce3d6c560f3d1fa 9f390321ce2f4708a2a83677e6dd6ac2
+msgid "**Partner**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 467c17335e3e4da8ae7e3239f209a049
+msgid "The counterparty customer or vendor associated with the entry."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 99678fde9ac54bc49b1004855b882d8a
+msgid "**Untaxed Amount**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: a7fddb5bd39d4a3b900f40e3541ddcf2
+msgid "Net line subtotal excluding taxes."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 0e1bd532632f48729ec60357ac6e480b
+msgid "**Tax**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: a195725116374d2aa3f6719c96e46f28
+msgid "Total VAT monetary amount assigned to the late transaction."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 4811f2e45b1b413bb28a5171425b47d1
+msgid "**Include in VAT**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 58a02938d0ff4de0ae12bed965810131
+msgid ""
+"Selection checkbox. When enabled, including the transaction absorbs its "
+"turnover and VAT directly into the current period's declaration lines "
+"upon clicking **Update**."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:76
+#: 9f808ccacc4f42079b1b2823a43e090d
+msgid "4. ICP Statement Tab Columns"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:78
+#: 356e95af6c5e49c5a366db3f9e6daabb
+msgid ""
+"The **ICP Statement** tab compiles the statutory Intra-Community "
+"Transactions Declaration (*Opgaaf intracommunautaire prestaties - ICP*) "
+"for supplies to VAT-registered businesses across the European Union."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: a2ab3eaddf3d4f8da196d279b74331c2
+msgid ""
+"The legal corporate name of the EU customer receiving the cross-border "
+"goods or services."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 1b9b0c7fab954eb7a69238cce20e9eaa
+msgid "**Country Code**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 52b6d05e7a7b44369528f552a3ea87c3
+msgid ""
+"2-letter European Union member state ISO code derived from the customer's"
+" verified delivery/billing address *(e.g., `BE`, `DE`, `FR`, `IT`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 58886f453a314a4e9c270ac501e80301
+msgid "**Format Vat**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 35153f26b95447f9907948c03eac7d13
+msgid ""
+"The customer's European VAT registration number, stripped of punctuation "
+"and validated against the European VIES database."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 2ad81345e0da434abaccfaab84b3237d
+msgid "Transaction reporting currency (`EUR`)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: ead91150cfbd470a9745e744f8f8acd4
+msgid "**Amount Products**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: adcd34d86daa47878b351109f7c72422
+msgid ""
+"Total untaxed turnover from physical merchandise delivered to the "
+"customer under intra-community supply rules."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 05a55873e372466e95be68b4ceeaa552
+msgid "**Amount Services**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 281e575801fe4048909ebd9a2b4f7224
+msgid ""
+"Total untaxed turnover from cross-border professional services delivered "
+"to the customer."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: feae136b40ed4d11af7053c593351f80
+msgid "**Total ICP amount**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 16175b5d0b274b1c9b47c9d73f0ced2e
+msgid ""
+"Bottom summary row aggregating total EU cross-border turnover. Must "
+"strictly reconcile with **Box `3b`** on the main BTW Statement."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:92
+#: 2a299de1c8934f43a896466999cb852c
+msgid "5. Document Status Lifecycle"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:94
+#: 03079d41282646e3bb8b2df417a76a1a
+msgid ""
+"The NL BTW Statement progresses through three formal operational and "
+"legal states:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 0df9b0ed0e924582961c766ca8ccd963
+msgid "**Draft**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 0a6636f395a7417cb55dc1514f48fbb6
+msgid ""
+"Exploratory statement. Calculations can be freely recomputed using the "
+"**Update** button. Date boundaries, invoice basis, and included "
+"historical moves can be changed or deleted."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 68dd951cb10a46809301dd9734afe03a
+msgid "**Posted**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: ad5fbcacf449485697d7f7ec13149702
+msgid ""
+"Legally staged return. Calculations are frozen and official statutory "
+"PDF/Excel exports are enabled. Statement lines and date boundaries are "
+"locked. The **Past Undeclared Moves** tab is hidden. Can be reverted "
+"using **Reset to Draft**."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: a2e09aaa599848dd9ffbe79526843e57
+msgid "**Final**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 20732500505848528fab29e3d7bd7da7
+msgid ""
+"Period officially submitted to the Belastingdienst and closed. Completely"
+" immutable. Transactions included in this statement cannot be altered or "
+"included in future declarations."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:104
+#: 1b10f288abf34590b41142c57016f96c
+msgid "6. Statutory Export Formats"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:106
+#: 5382888b76cf4e8b9825b850afed78f0
+msgid "Generated via the **gear icon** > **Print** menu on posted statements:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 15ace69155fb40938255c32ace4aebf4
+msgid "**NL Tax Statement (PDF)**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 748d1792815b4db6a6ec97e4d788fbd1
+msgid ""
+"Official summary report matching the Dutch Belastingdienst layout for "
+"corporate archival."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 1403660849f1400d9f205dd2aeadd438
+msgid "**NL Tax Statement XLS export (XLSX)**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 1138f8e947b9410bb6c600265b3faf6e
+msgid ""
+"Comprehensive multi-tab spreadsheet containing all declaration boxes, "
+"formulas, and contributing move references for audit trails."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 2ee87dde38ee4007a0c55956f78ea88c
+msgid "**NL ICP Statement (PDF)**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 29520feecfc341f3a58143d03c538fd9
+msgid "Formal Intra-Community Transactions summary document."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: b08604477e37434287d7d181b9c06eaf
+msgid "**NL ICP Statement XLS export (XLSX)**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: d6500cfa3bbf4247ad10ee544d0d7db0
+msgid ""
+"Structured spreadsheet formatted for batch upload into the Dutch tax "
+"authority's ICP submission portal."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:117
+#: d1d2be07a379409dad3d796cf8d224bc
+msgid "7. Auditfile Export Registry Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:119
+#: ab79c9d8783d4240ad0b8f2e0a955b6a
+msgid ""
+"The Auditfile export registry lists compiled Belastingdienst XML audit "
+"files under **Reporting > OCA accounting reports > Auditfile export**."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: f62fb4d6082d4dc38c8da0d1f88df9bc
+msgid ""
+"Descriptive name of the statutory audit file *(e.g., `Statutory Auditfile"
+" FY2025`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 49f7a844db814178a4583ff4dc740be3 8b21dd32fb8b48099da464fdf1559316
+msgid "**Start date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 0c4c660f0d114ee29819349da543259e
+msgid "Earliest accounting transaction date included in the XML export."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 91a089470a3045218bc330f639d71b9c e882cf26e3b14c118fbceeb2b8af3987
+msgid "**End date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: cc25edca804a4ddeb2e5465753d2432a
+msgid "Latest accounting transaction date included in the XML export."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 70fc303dd1e0444b8d926513eb9a51d8
+msgid "**Date generated**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 34fb84610ee041f1aef592cd09e0a841
+msgid "System timestamp recording when the audit file was compiled."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:130
+#: 1d053233390e44adbc66677bdd24fd69
+msgid "8. Auditfile Export Form Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:132
+#: f85da1968c5143e1874069996fb3cf66
+msgid "Configured when clicking **+ New** on the Auditfile export registry:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 0cfc2e33544b454889bbe3bcb3ca4e56
+msgid "**Generate auditfile**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 1b227b13b20a455899235d957da3976b
+msgid ""
+"Action button in the header to compile and generate the statutory XAF 3.2"
+" XML data file."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 509351a8d9074e05ba178e881db954aa
+msgid ""
+"Descriptive name or reference for the statutory auditfile *(e.g., "
+"`Auditfile FY2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 94c3366a73394758ab0c2b7db82fd10f
+msgid ""
+"Earliest calendar date of accounting transactions to be evaluated *(e.g.,"
+" `01/01/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: ce6fc913d43b4dbbb93454631f87161f
+msgid ""
+"Closing calendar date of the accounting period included in the export "
+"*(e.g., `12/31/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 40139d326bd84f53a8c3ba2f8c5b121f
+msgid "**Unit4 ?**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md
+#: 037e435e3e1c415e93c06193ef5dcdcf
+msgid ""
+"Checkbox option to format XML elements according to Unit4 Multivers "
+"accounting integration standards."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:144
+#: a09682e16553425389e5b5a05e9ae1b5
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:146
+#: 86bac27f878c4311980657cce22ddde5
+msgid ""
+"[File Statutory VAT Returns and ICP Declaration](../task-guides/08-file-"
+"statutory-vat-returns-and-icp-declaration.md)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:147
+#: d17e7d3022e74676ad1fb16ba599eed3
+msgid ""
+"[Export Statutory Tax Auditfiles (XAF 3.2)](../task-guides/16-export-"
+"statutory-tax-auditfiles.md)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:148
+#: 4606c7d6bdb043e1b4615134a866ac37
+msgid ""
+"[Chart of Accounts, Taxes, and Journals Field Definitions](./02-chart-of-"
+"accounts-and-taxes-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:149
+#: 785f66ff28ac4604a32c991c94595a59
+msgid ""
+"[Generate Financial Reports and Trial Balance](../task-guides/07"
+"-generate-financial-reports-and-trial-balance.md)"
+msgstr ""
+

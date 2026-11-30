@@ -1,0 +1,802 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:1
+#: 019edb848849449fba9ccf74c4d8352b
+msgid "Log Expenses and Attach Receipts"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:3
+#: c53c97889eec4dea80f46ebd72e5d564
+msgid ""
+"Employees must record their expenditures in CURQ before they can be "
+"included in expense reports and processed for reimbursement. CURQ "
+"Expenses supports four flexible intake channels: manual web entry, "
+"receipt file uploads, drag-and-drop receipt scanning, and inbound email "
+"forwarding."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:5
+#: c439a88a986344ce94e28f8bdacb7967
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:6
+#: a2367eace4574d40b5073479f007faf0
+msgid "Active CURQ user account with **Expenses / User (Own Records)** rights."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:7
+#: 0731900e3a7947288b85593a70f82865
+msgid ""
+"Document scanning or camera device for capturing receipt images *(PDF, "
+"PNG, JPEG)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:8
+#: c5052dc427534de38091b6f56ab052ce
+msgid ""
+"For email ingestion: An authenticated work email address registered on "
+"your employee profile."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:12
+#: 85459cf173394ff380ae0c72e27d6f34
+msgid "1. Create and Record Individual Expenses Manually"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:14
+#: c98580e4e551470eb35abd034aaea59c
+msgid "1.1 Access the My Expenses Register"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:16
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:134
+#: 7552f59e4d244e8498c671629537b314 f91e41edb4c540599b37d10cdfc927d1
+msgid "Open the **Expenses** application."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:17
+#: 98236cc706b14060a3cf9a247f684529
+msgid "In the top navigation bar, click **My Expenses**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:18
+#: 582313a60d7e401692785422896d597d
+msgid "In the dropdown menu, select **My Expenses**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:20
+#: c8baea20f1cb408f86703ca059cf2db7
+msgid ""
+"![CURQ Expenses top navigation bar displaying My Expenses dropdown menu "
+"with My Expenses and My Reports options](../media/005.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:20
+#: c6cf53b0264d4a7aa023b5b07b1242d3
+msgid ""
+"CURQ Expenses top navigation bar displaying My Expenses dropdown menu "
+"with My Expenses and My Reports options"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:22
+#: f34958e4674d4bf1b0c0ebe0f1879ac7
+msgid "CURQ opens the **My Expenses** personal workspace."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:23
+#: 38e4b34214724408bc7c6fe19f7e7767
+msgid "**Evaluate the Personal Register Layout**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:24
+#: 8a6d5579f66c430c93950884218f56bb
+msgid ""
+"**Pipeline Status Banners**: Header metric cards summarize personal "
+"expense claims across approval stages:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:25
+#: 563525539af6445fa047e5ad332fbebb
+msgid ""
+"**to submit**: Sum of draft or recorded expenses not yet bundled into an "
+"expense report."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:26
+#: 2ee5e9ec515c4c09bd571f99d8099d75
+msgid ""
+"**under validation**: Total value of claims submitted and awaiting "
+"manager review."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:27
+#: 9e8bf9eb22a440b092781696f5367eb8
+msgid ""
+"**to be reimbursed**: Value of approved expenses awaiting accounts "
+"payable or payroll disbursement."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:28
+#: c07850a89b8641c59c421ea6c8e4707a
+msgid "**Action Controls**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:29
+#: 0900448b0a664107b1b39c4a228906bc
+msgid ""
+"**Upload**: Initiates multi-receipt upload with optical character "
+"recognition (OCR)."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:30
+#: 71cb3e6e80ca452ca3d5d77f99a6d584
+msgid "**New**: Opens a blank form for manual transactional data entry."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:31
+#: 355add6e44104ea9b7453e88df214084
+msgid ""
+"**Itemized Expense Register Columns**: Review logged expenditures, "
+"payment types, and operational statuses *(e.g., `10/30/2026 Train ticket "
+"to client headquarters`, `€ 75.00`, green `Done` status)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:33
+#: 5a9aaaf010f9418d8ebeaff6f207af22
+msgid ""
+"For more details about the columns, summary banners, and status cards on "
+"the register, see [**My Expenses Register and Pipeline Data Dictionary"
+"**](../settings-and-fields/02-expense-record-and-report-field-"
+"definitions.md#1-my-expenses-register-and-pipeline-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:37
+#: 3b2ba66167c2428fb8a498b92030e840
+msgid "1.2 Create and Configure the Expense Form"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:39
+#: cec894acfc914e7fb29780ff0286f99d
+msgid ""
+"In the upper-left action bar of the My Expenses register, click the dark "
+"blue **New** button:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:41
+#: 1b73ac77cc1c46f08d47b0dd3dc88c93
+msgid ""
+"![CURQ My Expenses register displaying pipeline cards, Upload, New, "
+"search bar, and itemized transaction lines](../media/006.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:41
+#: e69f603065d14497a0ade3631bb6cb91
+msgid ""
+"CURQ My Expenses register displaying pipeline cards, Upload, New, search "
+"bar, and itemized transaction lines"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:43
+#: 36d30f12027a42b685051934d02cb7cf
+msgid "CURQ opens the individual expense record form:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:45
+#: b3811b8f5d2848e6afa22e01542e0731
+msgid ""
+"![CURQ Expense form view for Client Lunch displaying Description, "
+"Category, Total, Included taxes, Employee, Paid By, Expense Date, "
+"Account, and Customer to Reinvoice](../media/007.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:45
+#: e58f330c28fa41a081c9fd42b773c19c
+msgid ""
+"CURQ Expense form view for Client Lunch displaying Description, Category,"
+" Total, Included taxes, Employee, Paid By, Expense Date, Account, and "
+"Customer to Reinvoice"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:47
+#: 21c69d1b1d194359bae00e4b2b0fb818
+msgid "**Configure Transaction Details**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:48
+#: 469e3a5abe1943aeaffebbc57c576755
+msgid ""
+"**Description (Mandatory)**: Enter a short description of the expense "
+"*(e.g., `Client Lunch` or `Hotel Accommodation`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:49
+#: adadc5cf8db8440da2ad7d6992aa3c54
+msgid ""
+"**Category (Mandatory)**: Select the appropriate expense category *(e.g.,"
+" `[FOOD] Meals`)*. CURQ automatically displays the associated category "
+"guideline note *(e.g., `Restaurants, business lunches, etc.`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:50
+#: 120a89c496904878a9b875ff147fc2ad
+msgid ""
+"**Total (Mandatory)**: Enter the total amount paid for the expense "
+"*(e.g., `€ 1,200.00`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:51
+#: 5fb6da9242ed47e5965df766f24659dc
+msgid ""
+"**Quantity**: Specify the number of units when the expense has a fixed "
+"unit price *(e.g., distance units or per diem days)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:52
+#: 27468bcc1206434e8bf58225d8cf55ed
+msgid ""
+"**Note:** If the selected expense category has a fixed cost, the unit "
+"price is automatically populated. The total amount is calculated based on"
+" the quantity entered."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:53
+#: 3279827a546e42e393852d37f6cf90dd
+msgid ""
+"**Included taxes**: Displays the taxes configured for the selected "
+"expense category *(e.g., `Inkopen - BTW laag (9%)`, `€ 99.08`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:54
+#: 7548ebfefc934917997281ade420ab92
+msgid ""
+"**Employee (Mandatory)**: Select the employee associated with the expense"
+" *(defaults to the active user profile, e.g., `Siddharth Sathyan`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:55
+#: 1417600707e745718320b04deb536fa2
+msgid ""
+"**Paid By**: Specify whether the expense was paid by the employee or the "
+"company:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:56
+#: 34e5a122a62248c090ad3e0622c4d545
+msgid ""
+"**Employee (to reimburse)**: For personal out-of-pocket payments "
+"requiring corporate reimbursement."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:57
+#: c27e784d662449b994fc92fe4113650e
+msgid "**Company**: For purchases settled using a corporate payment method."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:58
+#: 4d92f68a9f2e481e8222e814c003d4f0
+msgid "**Configure Accounting and Billing Linkages**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:59
+#: d1c749352c694a558e364aadc3849032
+msgid ""
+"**Expense Date (Mandatory)**: Select the date on which the expense was "
+"incurred *(e.g., `11/09/2026`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:60
+#: f8de2322494d48cabc6f1f2d393b438f
+msgid ""
+"**Account**: Select the general ledger operating expense account where "
+"the expense should be recorded *(e.g., `7001010 Kosten van grond- en "
+"hulpstoffen`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:61
+#: 5e46f20d85cf4b28a6135d0349146975
+msgid ""
+"**Customer to Reinvoice**: Select the customer sales order if the expense"
+" needs to be charged back to a client *(e.g., `S00048 - John Doe`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:62
+#: 61bce0bc09e34136b5c89ad27f76da25
+msgid ""
+"**Analytic Distribution**: Allocate the expense to relevant projects or "
+"cost centers."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:63
+#: 97ad100ea0c24dec83f3d4be6ffe427e
+msgid "**Company**: Select the operating company associated with the expense."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:64
+#: b008d086f9024686a70cac74b286ede1
+msgid ""
+"**Notes...**: Add internal itemization notes, justification comments, or "
+"client attendee lists."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:65
+#: 9e4213ed29a945f89c174770c978a338
+msgid ""
+"Review the right-hand chatter audit feed, which logs the initial creation"
+" timestamp: `Siddharth Sathyan Expense created`."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:67
+#: 7c119f847af147a2aded96333fb2598b
+msgid ""
+"For more details about transaction fields, action buttons, and audit "
+"trail attributes, see [**Individual Expense Form Fields Data Dictionary"
+"**](../settings-and-fields/02-expense-record-and-report-field-"
+"definitions.md#2-individual-expense-form-fields-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:71
+#: 62af55f87a7845389217db883b9f193e
+msgid "1.3 Attach Supporting Receipts and Documentation"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:73
+#: 6e9352c17b944b67af0ec3d0b2b5d779
+msgid ""
+"Receipts can be attached to individual expense records for verification, "
+"audit compliance, and managerial review:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:75
+#: 6ad2b49446564d71b777f391e5784eee
+msgid "Locate the top action bar on the saved expense form:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:77
+#: 22a83a269b5b47c5940d5e2596417bad
+msgid ""
+"![CURQ Expense form view highlighting the Attach Receipt action button in"
+" the upper control bar](../media/008.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:77
+#: 1b7648e6b0384f5f9597919b27abb634
+msgid ""
+"CURQ Expense form view highlighting the Attach Receipt action button in "
+"the upper control bar"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:79
+#: 17c5a590ca654bd49ad9efec7c4a1404
+msgid "Click the dark blue **Attach Receipt** button."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:80
+#: 92696c94445a4c4d96e5fe027780af1d
+msgid ""
+"In the file selection dialog, browse and select your digital receipt file"
+" *(PNG, JPEG, PDF)* from your computer."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:81
+#: 512d2b5c518549569d5307757e325f97
+msgid "Click **Open** to commit the upload:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:82
+#: d8d10b9375e141bda12d8a78082c3a6b
+msgid ""
+"The receipt file is securely stored and attached directly to the expense "
+"record."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:83
+#: b46b764f23544466ac20dd9763efb222
+msgid ""
+"The paperclip counter in the upper-right corner updates to indicate the "
+"count of attached documents *(e.g., `1` attachment)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:84
+#: 4fbd26d9b8834fed9686e348e3dd6594
+msgid ""
+"The right-hand sidebar displays the uploaded document preview under "
+"**Files** *(e.g., `Restaurant Bill [freeforonline_com].pdf`)*, complete "
+"with inline preview and download controls."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:86
+#: fb012c7399ee4cfbb235c16596576468
+msgid ""
+"![CURQ Expense form view showing the uploaded receipt in the Files "
+"sidebar and the paperclip counter displaying 1](../media/010.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:86
+#: 9800b4172de94245944c1b49d49d788b
+msgid ""
+"CURQ Expense form view showing the uploaded receipt in the Files sidebar "
+"and the paperclip counter displaying 1"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:88
+#: 68e8a38d321f405f89153d839909d237
+msgid ""
+"If an expenditure requires supplementary documentation *(such as an "
+"itemized meal bill plus a payment terminal receipt)*, click **+ Attach "
+"files** in the Files widget or click **Attach Receipt** in the top action"
+" bar to append additional files."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:89
+#: 79b9676cfd154aee977d3f06bd604a77
+msgid ""
+"If charges need to be partitioned across different categories or cost "
+"centers, click **Split Expense** in the top action bar."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:90
+#: 8953285a4778468592a55418a49991a4
+msgid ""
+"Once individual expenses and supporting receipts are verified, click the "
+"dark blue **Create Report** button in the upper-left action bar to "
+"consolidate the claim into an official expense report sheet:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:92
+#: a122075631b14e6cb8538e3440bf8f28
+msgid ""
+"![CURQ Expense form view highlighting the Create Report action button in "
+"the upper toolbar](../media/011.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:92
+#: 1dcb795799d149da9bc702caee51a43d
+msgid ""
+"CURQ Expense form view highlighting the Create Report action button in "
+"the upper toolbar"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:94
+#: 674055bac27a44caa702fd4522f59b35
+msgid ""
+"**Tip:** For the complete procedure on reviewing bundled report lines, "
+"audit checks, and managerial submission, see [**Submit and Track Expense "
+"Reports**](./03-submit-and-track-expense-reports.md)."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:98
+#: 3f9dba522bc2408c9aff3927fae3f457
+msgid "2. Alternative Automated Intake Channels"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:100
+#: 8ed01b8452eb45329ebf0ab61d62d406
+msgid ""
+"In addition to manual web entry, CURQ provides automated intake workflows"
+" to eliminate manual typing:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:102
+#: 88261ce68f3348fdbb89d653da6bab2c
+msgid "2.1 Upload and Digitize Receipts via OCR"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:104
+#: deceae48a80a4747937cfee5f9d19e38
+msgid ""
+"Open the **Expenses** application and navigate to **My Expenses > My "
+"Expenses**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:105
+#: beb3e54e80f9403db6c14cde5c21f01f
+msgid "In the upper-left action toolbar, click the dark blue **Upload** button:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:107
+#: 08b4612e386d4ce4b5e0b3942555d7be
+msgid ""
+"![CURQ My Expenses register highlighting the Upload button for optical "
+"character recognition receipt scanning](../media/013.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:107
+#: b6132a9a74ea46199af23b1bafcb17fd
+msgid ""
+"CURQ My Expenses register highlighting the Upload button for optical "
+"character recognition receipt scanning"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:109
+#: 9f4826bfa0034ea19241dc313854fd27
+msgid ""
+"In the file picker dialog, select one or more receipt files *(PNG, JPEG, "
+"PDF)* and click **Open**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:110
+#: 49747441ff46401b9e52ba6dff8ccacf
+msgid ""
+"CURQ scans the receipt and creates a new draft expense record using the "
+"information extracted from the document:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:111
+#: b36fa88feee240bbaf9b5411b5adecc7
+msgid ""
+"Automatically extracts merchant data, transaction dates, currency, and "
+"total values."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:112
+#: 79847c54418645aba2f7c9b17cc03160
+msgid ""
+"Displays the generated record in the **Generate Expenses** view *(e.g., "
+"`11/10/2026 Restaurant Bill [freeforonline_com]`, attachment count `1`, "
+"initial draft status `To Report`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:114
+#: c2e6cc670bfe45f68229c356abca6485
+msgid ""
+"![CURQ My Expenses Generate Expenses view showing the auto-generated "
+"expense draft row created from the uploaded receipt](../media/014.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:114
+#: 1ac4f393a9a248388ffe8406ac3ff45d
+msgid ""
+"CURQ My Expenses Generate Expenses view showing the auto-generated "
+"expense draft row created from the uploaded receipt"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:116
+#: 04db49a2d7d84db3bf20d5eb7360463a
+msgid ""
+"Click into the newly generated expense row to open the detailed record "
+"form:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:118
+#: ed0287b80d09492995bf7951581a687d
+msgid ""
+"![CURQ Expense form view for auto-generated Restaurant Bill draft showing"
+" Description, Category EXP_GEN Expenses, Total, Included taxes, and "
+"Expense Date](../media/015.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:118
+#: bbcc0b38a3834d8d9637148f041d6e3d
+msgid ""
+"CURQ Expense form view for auto-generated Restaurant Bill draft showing "
+"Description, Category EXP_GEN Expenses, Total, Included taxes, and "
+"Expense Date"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:120
+#: bb171c857a3248389fa4ae7036cea913
+msgid "**Review and Complete Draft Values**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:121
+#: c3c1ede1cb504e90a443205f72404de8
+msgid ""
+"**Description**: Pre-filled with the uploaded file name *(e.g., "
+"`Restaurant Bill [freeforonline_com]`)*. You can refine this to reflect "
+"the specific business event *(e.g., `Client Hospitality Dinner`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:122
+#: ad8154b81a1846bca99d4e73f9a09c3e
+msgid ""
+"**Category**: Defaults to general expenses *(e.g., `[EXP_GEN] "
+"Expenses`)*; update to the specific category *(e.g., `[FOOD] Meals`)* to "
+"apply correct policy guidelines and reinvoicing defaults."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:123
+#: 691d532aff234dd8941e9b3433b0d85f
+msgid ""
+"**Total & Taxes**: Review extracted gross amounts and input VAT "
+"deduction. If OCR captured `€ 0.00` due to scan resolution, enter the "
+"exact receipt amount from the attached bill."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:124
+#: 5ce814fb945d49bcb4160417834d613f
+msgid ""
+"**Customer to Reinvoice**: Link to an active client Sales Order if the "
+"expense is project-billable."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:125
+#: 261a03a66b9042488d180022112f0bc1
+msgid ""
+"**Create Report**: Once verified, click **Create Report** to package the "
+"claim into an expense sheet for submission."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:127
+#: e27cc05dc9c44cc4893512dbdb9f1030
+msgid ""
+"For more details about the register columns and intake status badges, see"
+" [**My Expenses Register and Pipeline Data Dictionary**](../settings-and-"
+"fields/02-expense-record-and-report-field-definitions.md#1-my-expenses-"
+"register-and-pipeline-data-dictionary). To review form field definitions "
+"and validation rules, see [**Individual Expense Form Fields Data "
+"Dictionary**](../settings-and-fields/02-expense-record-and-report-field-"
+"definitions.md#2-individual-expense-form-fields-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:129
+#: 045cbefef2754971ae4cfdb916240bfe
+msgid "2.2 Ingest Receipts via Drag and Drop"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:131
+#: f51e6db1794c4b52b12eb74a1f2074eb
+msgid ""
+"Receipts can also be uploaded by dragging and dropping files onto the "
+"Expenses dashboard:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:133
+#: 38574586e18642ff88fd96bc872d20a2
+msgid "Ensure expense digitization is enabled in Settings."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:135
+#: e2b70c9f85844585b38fde2c48aa85aa
+msgid ""
+"Drag the receipt file from your local file browser onto the dashboard "
+"workspace."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:136
+#: c2d80f80c69740f280457facd16f1197
+msgid ""
+"CURQ scans the receipt and displays the generated record on the "
+"**Generate Expenses** dashboard."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:137
+#: 317c5334b4fe4d74b5bb0e641e0f7af6
+msgid ""
+"Open the record and review or update the extracted information before "
+"submitting."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:139
+#: 351584ce18b44620ac62986eac2a8aae
+msgid "2.3 Submit Expenses Through Email Aliases"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:141
+#: fd4dc2859b9a4ab289337ac210ccb837
+msgid "Expenses can be created by sending receipts to a configured email alias:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:143
+#: 5ef4498b4cb54c89b6cd34cefb7cc9fb
+msgid "Navigate to **Expenses → Configuration → Settings**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:144
+#: 558e044914ef4262a6125842c10ebbfe
+msgid "Enable **Incoming Emails**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:145
+#: 08ade07be8324cacab72f029441faf78
+msgid "Configure the email alias *(e.g., `expenses@yourcompany.com`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:146
+#: 2b3a7d22e3f94eb99f9d520d1e04b731
+msgid "Click **Save**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:147
+#: 92cb9e0e9e6044dbb11c1deb57ebe128
+msgid "Employees send an email to the configured alias with the receipt attached:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:148
+#: 514462c1af6e4b17ae4222afc60dd782
+msgid ""
+"The email subject must contain the expense category reference followed by"
+" the expense amount."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:149
+#: c647dd7e79fa4924b50eaa09ce7965db
+msgid ""
+"CURQ matches the sender's authenticated email, creates the expense "
+"record, and attaches the receipt file."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:150
+#: 5630589eec1842078908164bd7a279b4
+msgid ""
+"**Note:** Only authenticated employee email addresses are accepted. The "
+"employee's work email address must be configured in the Work Email field "
+"of their profile in the Employees module."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:152
+#: dd298d3b99fb40bc821cc775f49a315e
+msgid ""
+"For incoming email alias and OCR configuration parameters, see [**Receipt"
+" Processing and Digitization (OCR)**](../settings-and-fields/01-expense-"
+"category-and-configuration-field-definitions.md#31-receipt-processing-"
+"and-digitization-ocr)."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:156
+#: de51c4436be24fc4a4f2fe16e59d896b
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:158
+#: 864c96bcc3d04b2abb4528a1fdd0fe71
+msgid ""
+"[Record and Submit Your First Expense](../getting-started/01-record-and-"
+"submit-your-first-expense.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:159
+#: d02adbf8611f44f1945d4c097b20d79d
+msgid ""
+"[Submit and Track Expense Reports](./03-submit-and-track-expense-"
+"reports.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:160
+#: 6941653dc3a1435fb468867902183ea1
+msgid ""
+"[Review, Approve, and Refuse Expenses](./04-review-approve-and-refuse-"
+"expenses.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:161
+#: ecbc83c47e2349e6b9fa802d008fffcf
+msgid ""
+"[Create and Manage Expense Categories](./01-create-and-manage-expense-"
+"categories.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:162
+#: 0902aa600b4f40a1a5a3ec843f38cb7b
+msgid ""
+"[Expense Record and Report Field Definitions](../settings-and-fields/02"
+"-expense-record-and-report-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:163
+#: 0754d17aa8a24794834870b8481aa05b
+msgid ""
+"[Expense Category and Configuration Field Definitions](../settings-and-"
+"fields/01-expense-category-and-configuration-field-definitions.md)"
+msgstr ""
+

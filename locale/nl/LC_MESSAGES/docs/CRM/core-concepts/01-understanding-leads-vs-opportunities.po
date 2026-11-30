@@ -1,0 +1,344 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:1
+#: 69c7d02a1f324f2b82bd585c80010584
+msgid "Understanding Leads vs. Opportunities in CURQ"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:3
+#: 7ac67ecfef0f4de2a631cf822097c601
+msgid ""
+"This document explains the commercial logic, data architecture, and "
+"pipeline mechanics that govern prospect management, revenue modeling, and"
+" deal outcomes in CURQ CRM."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:7
+#: 7405c9f35ff64f89968be9ea36d692c4
+msgid "1. The Two-Tier Commercial Intake Model"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:9
+#: fb236b7829754ee0bfe99286f00242a5
+msgid ""
+"In commercial operations, sales teams encounter two fundamentally "
+"different categories of prospects:"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:18
+#: c4801bc3e64748c2a1e1d9c762229037
+msgid "1.1 Inbound Leads (Lead Intake Stage)"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:19
+#: 39f5988030aa4bca8c2b62578a9a0bcc
+msgid ""
+"Leads represent raw, unverified inquiries. Examples include website "
+"contact form submissions, business cards gathered at trade shows, general"
+" email inquiries, or imported marketing lists."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:21
+#: c0726ae28fef42c4959cadc77678f553
+msgid ""
+"At this stage, the prospective client has expressed interest, but key "
+"commercial criteria remain unconfirmed:"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:22
+#: db565ae142b8490aa2dd97a0378e2019
+msgid "Does an authentic business need exist?"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:23
+#: 43db0741cd9c447890fe7d540f9c486f
+msgid "Does the client have an approved budget?"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:24
+#: 1d7e2de22420489d8f4aea4edd579506
+msgid "Are you speaking with a decision-maker?"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:25
+#: eb25390eaca94bf1bae493b54d457b2d
+msgid "Is the inquiry a duplicate of an existing corporate account?"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:27
+#: 742a9e442ca54ae2883082d03047a601
+msgid "1.2 Pipeline Opportunities (Active Pipeline Stage)"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:28
+#: eadc7628aad54ebba69b255bf48b82de
+msgid ""
+"An opportunity represents an active, verified commercial engagement. An "
+"opportunity possesses an assigned account executive, an estimated "
+"monetary transaction value, an expected closing date, and a specific "
+"pipeline stage."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:32
+#: 8a90dd54a80d4d2d92046dec338326c5
+msgid "2. Why Segregating Leads Protects Pipeline Velocity"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:34
+#: 01112723362344ee8d98d4c530763955
+msgid ""
+"Allowing unverified leads directly onto the active sales Kanban board "
+"introduces significant operational distortions:"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:36
+#: c34b78e7b509416bb8fff2307fc56b72
+msgid ""
+"**Pipeline Pollution**: If every spam email, student inquiry, or "
+"unqualified contact creates a pipeline deal card, sales representatives "
+"spend valuable time sorting through noise rather than closing deals."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:37
+#: 8328294b68b24120ba8e9e94b3cbfa15
+#, python-format
+msgid ""
+"**Distorted Conversion Metrics**: When 80% of inbound web inquiries are "
+"unqualified, measuring stage-by-stage pipeline conversion rates becomes "
+"meaningless."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:38
+#: a8de5d4af40444e2ab6648e2dba88de9
+msgid ""
+"**Inaccurate Revenue Forecasting**: Weighted pipeline forecasting relies "
+"on multiplying deal values by stage probabilities. Adding arbitrary "
+"numbers to unqualified inquiries inflates pipeline forecasts with phantom"
+" revenue."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:40
+#: 8c4fd7d36772462faa59db860d4620fe
+msgid ""
+"By establishing an optional qualification buffer, CURQ allows commercial "
+"teams to scrub and verify data beforehand, ensuring that only genuine "
+"sales prospects enter the active visual pipeline."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:44
+#: 9c8d0aca901b4ceeb314392001865d4e
+msgid "3. Pipeline Stage Velocity and Probability Progression"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:46
+#: 7be765fd781d4f0cb38ae25882a447bc
+msgid ""
+"The Kanban pipeline functions as an architectural state machine "
+"representing the natural evolution of a customer relationship:"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:57
+#: 1d69233df51d4e2d9c42500673ffead2
+msgid "3.1 Probability as a Weighted Metric"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:58
+#: 036649b25e7346cba32f6b4a86c3929d
+msgid ""
+"Each stage carries an architectural probability factor reflecting the "
+"historical likelihood of closure. As deals move to the right:"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:59
+#: d39d51828eca495292510598b5591880
+msgid ""
+"**Uncertainty Decreases**: Customer requirements are scoped, technical "
+"feasibility is demonstrated, and pricing agreements are submitted."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:60
+#: 759bd7e76dfb43a8b73602283bcdcd1a
+msgid ""
+"**Prorated Value Increases**: The system computes **Prorated Revenue** "
+"(calculated as Expected Revenue multiplied by Probability), allowing "
+"leadership to plan working capital and production based on statistically "
+"realistic revenue expectations."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:62
+#: 3520c57b12f64bc2b861f424bcb7a95a
+msgid "3.2 Stage Transitions and Quotation Integration"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:63
+#: eacd741efd964c3b8919c9f35fef9646
+msgid ""
+"When an opportunity reaches the proposition milestone, commercial "
+"representatives generate formal sales quotations directly from the deal "
+"record. This architectural link connects CRM data directly to inventory "
+"reserves, accounting ledgers, and delivery scheduling upon contract "
+"signature."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:67
+#: 73244abceca3427b995df4c4996d7b30
+msgid "4. Revenue Modeling: One-Off Contract Values vs. Normalized MRR"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:69
+#: e89cf6c4ce87445f975f2e3029f8545f
+msgid ""
+"Modern B2B engagements frequently combine one-off transactions with "
+"subscription-based recurring revenue contracts. Evaluating these "
+"agreements side-by-side on a raw total value basis introduces severe "
+"reporting distortions:"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:71
+#: 4cc6bc667c4449aebd6079b2f1949cb4
+msgid ""
+"A one-off hardware or consulting engagement generates an immediate EUR "
+"60,000 transaction."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:72
+#: c94a8f8f09054f3d91bcd7fa39e434e7
+msgid ""
+"A three-year enterprise software subscription generates EUR 108,000 total"
+" contract value, billed annually at EUR 36,000 (or EUR 3,000 monthly)."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:74
+#: 3f0a88c4a8694ff3ac68af2805a973be
+msgid ""
+"If a sales pipeline measures only gross contract value, multi-year "
+"recurring deals artificially overshadow high-margin immediate sales. "
+"Conversely, measuring only first-year cash flow understates the long-term"
+" enterprise value of subscription accounts."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:76
+#: 6fd2950f53a64ea8a035bf3a36e786fc
+msgid "4.1 Normalization via Monthly Recurring Revenue (MRR)"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:77
+#: ed78a9afe60d407e9c030a3211125020
+msgid ""
+"CURQ resolves this discrepancy through automated recurring plan "
+"normalization. By dividing the recurring contract value across the plan's"
+" duration in months, the system standardizes subscription commitments "
+"into a single monthly metric (Expected MRR)."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:79
+#: b5d7c044b10a400888794d14e22a37f1
+msgid ""
+"This normalization allows commercial directors to directly compare "
+"pipeline yield across diverse agreement durations alongside one-off deal "
+"values."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:83
+#: 587a438799234e06a8533ac7cef8399c
+msgid "5. Terminal Pipeline Outcomes and Closed-Lost Feedback Loops"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:85
+#: 3a780148a5cc47fdb1b5ec83c0520ebc
+msgid ""
+"In sales operations, closing a deal as **Lost** is often perceived as a "
+"failure. In data-driven organizations, however, lost deal analytics "
+"represent the primary feedback loop for continuous product, pricing, and "
+"operational refinement."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:97
+#: ce5a97dcc9a14406b0c976af114b0cc3
+msgid "5.1 Standardized Rejection Taxonomy"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:98
+#: 2ec342b6da9146ac8c4e802ac068467f
+msgid ""
+"When sales representatives record structured lost reasons rather than "
+"unstructured, subjective notes:"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:99
+#: 3e91545ee8e3475b9052b5b08c5117df
+msgid ""
+"**Product Strategy Gaps**: Repeated losses categorized under specific "
+"functional deficiencies reveal critical feature gaps for the product "
+"roadmap."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:100
+#: e9c00d4c70804b208eca1a67368e2b80
+msgid ""
+"**Pricing Elasticity**: Losses clustered under pricing objections provide"
+" finance and executive teams with quantitative evidence of market "
+"friction."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:101
+#: fa20c7f224394d2595b79e668ced175e
+msgid ""
+"**Competitor Intelligence**: Aggregating losses where specific rival "
+"vendors were selected reveals market displacement trends and equips "
+"marketing teams with competitive battlecard insights."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:105
+#: 1c9e57bfd71a4757a9301b490bd485b4
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:107
+#: 716c63179f174c86b7fa50ffdbded54c
+msgid ""
+"[Track Your First Lead from Inquiry to Won Deal](../getting-started/01"
+"-track-your-first-lead-from-inquiry-to-won-deal.md)"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:108
+#: 6d835df1d6e140d7a1f3924a943e0ee3
+msgid ""
+"[Qualify and Convert Leads into Opportunities](../task-guides/02-convert-"
+"leads-to-opportunities.md)"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:109
+#: 5da04232fe604b1d9bf7c41b25731f17
+msgid ""
+"[Understanding Lead Assignment and Predictive Scoring](./02"
+"-understanding-lead-assignment-and-predictive-scoring.md)"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:110
+#: 7af2bcadf3b3464d869ed32a2759aad3
+msgid ""
+"[Lead and Opportunity Form Field Definitions](../settings-and-fields/01"
+"-lead-and-opportunity-field-definitions.md)"
+msgstr ""
+

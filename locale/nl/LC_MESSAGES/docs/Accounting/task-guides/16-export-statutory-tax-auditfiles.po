@@ -1,0 +1,351 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:1
+#: de4ca7e8b47d423ab3b311c8c7e43095
+msgid "Export Statutory Tax Auditfiles (XAF 3.2)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:3
+#: 823705737a5047a88775d5149a1f45fd
+msgid ""
+"In the Netherlands, statutory financial audits require companies to "
+"export general ledger and journal transaction data in the standardized "
+"Auditfile Financieel format (XAF 3.2). This XML data interchange standard"
+" is mandated by the Dutch Tax and Customs Administration "
+"(*Belastingdienst*) and accepted by certified auditing firms to verify "
+"bookkeeping integrity, VAT returns, and statutory annual accounts."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:5
+#: 1f0c4908636342ad800903c623056b1f
+msgid ""
+"In CURQ, the Auditfile export tool aggregates all posted journal entries,"
+" opening balances, chart of accounts hierarchies, tax codes, and partner "
+"master data across a specified fiscal period into a compliant XAF 3.2 XML"
+" file for official submission."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:8
+#: 8f62971f978b4d01b3c7b26a005f60d5
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:9
+#: 10c210d8401e4a3e938c0678ec136243
+msgid ""
+"Ensure that all bank statements, customer invoices, and vendor bills for "
+"the reporting period are fully posted and reconciled."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:10
+#: b5f29ed765874ca5a21ccfb60a92524b
+msgid ""
+"Complete period-end accruals, depreciation entries, and VAT returns prior"
+" to compiling the final statutory auditfile."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:11
+#: 867afc65c3bb4d33a1b5e2c64bf78eed
+msgid ""
+"Verify that company statutory identification details (including Dutch "
+"Chamber of Commerce / KvK number, VAT number, and fiscal company name) "
+"are configured accurately under **Settings > Companies**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:12
+#: 67b644219865424db1e73bec43c9ed07
+msgid ""
+"Verify that user permissions grant Financial Adviser or Chief Accountant "
+"administrative access."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:16
+#: aff10d4cd71c4708a02c89d8c0abccb5
+msgid "1. Export Statutory Auditfiles"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:18
+#: b5168108304d49ba9820c21a571c395c
+msgid "1.1 Access the Auditfile Export Registry"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:20
+#: 55b2ad9a0641432b88affbc3972d6910
+msgid ""
+"In the top navigation bar, select **Accounting > Reporting > OCA "
+"accounting reports > Auditfile export**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:21
+#: b1eda0c17d8e47bfbd7bc29d896c8d6d
+msgid "Review the registry of previously compiled statutory audit files:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:23
+#: 72087aa625e7429d9748b3ddfbeda178
+msgid ""
+"![Auditfile export overview list view showing Name, Start date, End date,"
+" and Date generated columns](../media/169.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:23
+#: 3f4ddda584fa40a48778efa6f58fe58b
+msgid ""
+"Auditfile export overview list view showing Name, Start date, End date, "
+"and Date generated columns"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:25
+#: 1f3b6c359bd14bf0a841de03e218c9ff
+msgid "Examine the auditfile registry columns:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:26
+#: 517a9b8f4865413cbc50d1722b1e78d9
+msgid ""
+"**Name**: Descriptive reference identifying the fiscal year or audit "
+"period *(e.g., `Statutory Auditfile FY2025`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:27
+#: 6363cea339474090801285e95cea50d4
+msgid ""
+"**Start date**: Beginning calendar date of the audited transaction window"
+" *(e.g., `01/01/2025`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:28
+#: 9d48f2a8d1f24cc794e86044d6906772
+msgid ""
+"**End date**: Final calendar date of the audited transaction window "
+"*(e.g., `12/31/2025`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:29
+#: fe7e68b5859443a7bdf5fb6d8e598c82
+msgid ""
+"**Date generated**: System timestamp recording when the XML file was "
+"compiled and locked."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:33
+#: 8371d071a16646309c318cfc069e4ae6
+msgid "1.2 Create and Configure a New Auditfile Export"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:35
+#: 02c211e036d8416fa33a4165f64ec43e
+msgid "In the top action bar of the Auditfile export registry, click **+ New**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:36
+#: d95f3d0b96a64bcaa186f2850653bfd9
+msgid "Complete the configuration parameters on the export form:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:38
+#: d8b0b8acb0ca4ec288c07ebb2accccf6
+msgid ""
+"![Auditfile export creation form showing Name, Start date, End date, and "
+"Unit4 options](../media/179.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:38
+#: cc184ab43d6b4e8c9065973553dfda81
+msgid ""
+"Auditfile export creation form showing Name, Start date, End date, and "
+"Unit4 options"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:40
+#: 94b1f8c8a3df4ca0906dbc69f1452264
+msgid ""
+"**Name**: Enter an official auditfile reference *(e.g., `Auditfile "
+"FY2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:41
+#: 04109a27bbb444e497ad2843335d2179
+msgid ""
+"**Start date**: Beginning calendar date of the audited transaction window"
+" *(defaults to start of the calendar year, e.g., `01/01/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:42
+#: 5347e573b23748359b5f8048a46e612f
+msgid ""
+"**End date**: Final calendar date of the audited transaction window "
+"*(defaults to end of the calendar year, e.g., `12/31/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:43
+#: a08fe502df854ba282c4504e943fdd41
+msgid ""
+"**Unit4 ?**: Enable this checkbox if the exported XML must adhere to "
+"Unit4 Multivers formatting specifications."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:44
+#: d1092be260004d8bb3c62cb38d05eb2c
+msgid "Click the save icon to store the auditfile export record."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:48
+#: 057ffd1351a94798b0967612c25822af
+msgid "1.3 Generate and Download the XML Auditfile"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:50
+#: ff1d820521314cd6b9de0563cac3595a
+msgid ""
+"On the configured auditfile form, click the **Generate auditfile** button"
+" in the upper header action bar."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:51
+#: ffab74ab21a24be487fb7bbfb653ec4c
+msgid "CURQ initiates the background compilation process:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:52
+#: 2263eca6611d4166a2c6636079c6dce7
+msgid "Validates general ledger balances across the selected date range."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:53
+#: 34b236b6f50241519655897197087170
+msgid ""
+"Compiles chart of accounts, tax structures, customers, vendors, and "
+"journal entry lines into the official XAF 3.2 schema."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:54
+#: 2e598f698b514343bae0b90ac5783046
+msgid ""
+"Attaches the compiled `.xml` data document directly to the record for "
+"local download."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:55
+#: 3bf45e55fb784a719f3ff22b0c09029a
+msgid "Updates the **Date generated** timestamp in the registry."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:56
+#: bd058472beee448497d5f49fbe19a3af
+msgid ""
+"In the attachment section or download widget, click the generated file "
+"link *(e.g., `auditfile_2026.xml`)* to download the file locally."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:57
+#: b997187ab921497c931342e7be88371e
+msgid ""
+"Verify the XML file using standard Belastingdienst validation tools "
+"before submitting to statutory tax auditors."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:61
+#: d30913c9cc6b4a97885ac1ad261faf52
+msgid "2. Edge Cases and Recovery Steps"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:63
+#: 83e23969c3224530ad6cc145e5e57789
+msgid ""
+"**AttributeError on Reconciled Transactions**: If clicking **Generate "
+"auditfile** encounters a server error regarding transaction "
+"reconciliation, contact your system administrator to ensure the latest "
+"Dutch localization patch is deployed. As a temporary test or workaround, "
+"verify date ranges or isolate journals prior to running the export."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:64
+#: e9029a1357954c0b9a7d319f03c89895
+msgid ""
+"**Unbalanced Trial Balance Warning**: If CURQ detects an unposted or "
+"asymmetrical journal entry within the date range, the auditfile "
+"compilation may fail validation. Verify that all journal entries for the "
+"period are balanced and posted before re-running the export."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:65
+#: d4c23ddee0f14671a43aeba4c662e8df
+msgid ""
+"**Missing Company Tax Identifier**: If the generated XML fails "
+"Belastingdienst schema validation, check that your company record has a "
+"valid Dutch VAT number (`BTW-nummer`) and KvK number configured under "
+"**Settings > Companies**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:66
+#: 5e14b4e7fd944971924347edc71f66b3
+msgid ""
+"**Audit Request Covering Multiple Years**: The XAF 3.2 standard requires "
+"separate files for each individual fiscal year. If tax authorities "
+"request data for a multi-year inspection window, generate individual "
+"auditfiles for each consecutive calendar year."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:70
+#: adbeb08ec8cf48cf88ef75d5d7da9c1d
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Statutory Tax Statement and ICP Field "
+"Definitions](../settings-and-fields/03-statutory-tax-statement-and-icp-"
+"field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:74
+#: 40453e4a2a384c549927064cece01d9a
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:76
+#: 57481e5ccfa0481fa3c1f063b8dde4c3
+msgid ""
+"[File Statutory VAT Returns and ICP Declaration](./08-file-statutory-vat-"
+"returns-and-icp-declaration.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:77
+#: f109d2e61d1741c1ae3eb8e610f96cab
+msgid ""
+"[Statutory Tax Statement and ICP Field Definitions](../settings-and-"
+"fields/03-statutory-tax-statement-and-icp-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:78
+#: cc86073f84304229baee38938df51523
+msgid ""
+"[Generate Financial Reports and Trial Balance](./07-generate-financial-"
+"reports-and-trial-balance.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:79
+#: 4e610caac3a74b66a949be9211c8e174
+msgid ""
+"[Manage Lock Dates and Fiscal Year-End Closing](./12-manage-lock-dates-"
+"and-fiscal-year-end-closing.md)"
+msgstr ""
+

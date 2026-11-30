@@ -1,0 +1,2015 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:1
+#: 593a130bfc8a4b5eb6d307a3bbe7f3ca
+msgid "Customer Invoice, Vendor Bill, and Credit Note Field Definitions"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:3
+#: e08f582da57f4ff2be63170012c55902
+msgid ""
+"This document provides factual specifications and data tables for all "
+"header fields, line item columns, journal items, other info settings, "
+"reversal wizards, and status lifecycles across Customer Invoices, Vendor "
+"Bills, and Customer Credit Notes (*Creditfacturen*) in CURQ Accounting."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:7
+#: 360148c5323c4998bd48514aa0045a71
+msgid "1. Header Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:9
+#: f180df13b79d40f38d89e43a07892440
+msgid ""
+"The header section records the primary commercial counterparty, billing "
+"dates, financial journals, and payment terms for the transaction."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 040edb68c38a4f2aa98a912cb5cdc676 0fff46ca7aa049e493b583fe5a4dd66e
+#: 282fdf165a8446edb209e0ed642a6169 32e6c56b0785482a885e926a740d8bcf
+#: 3bd0bdf3b6414e2d8615d169c54e6fbf 412ee6a824f7477aac714e5273940d59
+#: 6f8570f4ec39465dbafbd75055661f68 72479c89e1bd46deb98e2b6908f3bf15
+#: 7de1563cbcb742cda3ebda70f25048f0 884d34a4e3c34ec88cbfb281e365ab20
+#: 90c30881b95546fa809efb1be4eeef38 9cba4ca2df5842cabdca574d9226f0af
+#: b08051d7cbb044969f862833dd9e8cea bdb78462d98d4b06860d11b160ace8c8
+#: c313cbb730b142e58b90b3e975d892be cce2527c4f3b403fa7e3ec207e7c2d5a
+#: cfb584adf3bb4cde809b2e9d3eecbf41 d2d5ef40b5dd49e98b9e8865fd78a9d3
+#: dcfbb1923042483ab7649b1023a0ea24 e529a302871342b787ea522748e3b674
+#: e900cd4e08714b1e8eb18384abda4b5f e92c77ba0d7f473c8b1bbd529af69578
+#: f1b4f7a28da14689974783768cc615dd f424248435e245e0a373878f17fedeab
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 012b8127dd224e59aed182224ab6e9b5 0876964fa1cb4259878fc96ad2f1b58c
+#: 1ea0d17f8b484f24b935b074a76fbc5c 26b5b8d856bc4780887a27112e707673
+#: 325984831cec4ce49f062cffccbab415 3676ecad4123417487227a4ed485e93e
+#: 54e1aa27f6064d9eb4cd35c2120f679d 5c46f069e6164f86ae227510356d9657
+#: 5f4a3429ee40418a9008f2859dffbdd1 62012b71bdc2417ca481dece18998205
+#: 64624d875d3a4e71b559f1b2c6a78744 6855412b61834c118dcd8abc84dd7894
+#: 93a11cc682df4298b60d2b82fd112e23 958a840e5cdb4ac4b34e79951dead30f
+#: 9a2b8a2fa92e4b2b947d634d88790fe3 9bc90d20a737462baf521bdb311ae9cb
+#: b00a6f9d35d3428da1c9552b0987bd8c b848b4cba80c40f6adeb7aba70c6e24b
+#: bb68ddcf62b745e78539cbf85d7b23ca c800a443643a452586a17f0b4d492ecf
+#: ccb70557397e46dbbfb9f310b49a32f2 d671bc9062f54af2bf9e250aaf492544
+#: e443fdcbdacf4b01b80666b26cae94e2 f118649babfd4b1bb0c09676e3ae3adb
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: e7f4998d34d44acbb276af4a34184c8d
+msgid "**Customer / Vendor**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 4244c9e0bac240b2a62e76413fe4458b
+msgid ""
+"The registered partner entity receiving the invoice or credit note, or "
+"issuing the bill. Selecting a partner auto-populates addresses, payment "
+"terms, currency, and default fiscal positions."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 37abc48c7fbe4bce8e3ce981c372c12f
+msgid "**Delivery Address**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 5db1b87e30a2473ca80840be21434f70
+msgid ""
+"*(Customer Invoices and Credit Notes)* The destination site where goods "
+"or physical services were delivered. Automatically populated from the "
+"partner's linked delivery address."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 738d10f3cddf4f3c8f1bd8760b2c88d2
+msgid "**Invoice Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: ce28959bdf534f0ebad91530bb81deb9
+msgid ""
+"*(Customer Invoices and Credit Notes)* The official legal date of the "
+"invoice or credit note. Determines the accounting period and tax "
+"reporting date for revenue or credit recognition."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 8c32ebe0e0d94647a5ec2835d7b5ee34
+msgid "**Bill Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 8e06c1875f994ad79a23794cc286d0f4
+msgid ""
+"*(Vendor Bills only)* The issuance date printed on the vendor's original "
+"paper or digital invoice."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 4eab04c753b847778011cf8ef0859255 6d304327fcdf4e48b44e0931c1f15cd0
+msgid "**Accounting Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 239127f348ad4416913b153db1cd0e18
+msgid ""
+"*(Vendor Bills and Journal Entries only)* The date on which the "
+"transaction is officially posted to the general ledger. Allows recording "
+"a prior-month bill into the current open accounting period if previous "
+"periods are locked."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 63baa4e102db4935b1f7361c34d1489f f66c682d825e492083632c6e256b88ea
+msgid "**Payment Reference**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 1748a480e9b3420d888c9a65ea804b3a
+msgid ""
+"For customer invoices: the unique reference printed on the document for "
+"bank matching *(e.g., `INV/2026/00005`)*. For credit notes: the reference"
+" for bank disbursement matching *(e.g., `RINV/2026/00003`)*. For vendor "
+"bills: the external invoice number provided by the supplier."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 55a39a35bad947358a22cd9fafeb08a0 e9b4ffe261df44ac93b48fda46f8742d
+msgid "**Payment Terms**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 710061aace0d48af85ab025c07ed56ea
+msgid ""
+"The contractual payment schedule applied to the transaction *(e.g., "
+"`Immediate Payment`, `15 Days`, `30 Days`, `End of Following Month`)*. "
+"Automatically computes the Due Date."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 278ed59df34241eea50a86326c05d92a 87319e6abf204787a96a1a286d3aeae8
+msgid "**Due Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 048009f69b984321bd1c17fcfc8c6b57
+msgid ""
+"The legal deadline by which the balance must be settled or refunded. If "
+"Payment Terms are selected, this date is calculated automatically; "
+"otherwise, it can be set manually."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 18a75e33b7034fb8b4bf585e0413657b 54c9aebe1a7b40969ef47b549202a224
+#: 59246a39614a4fbe97f658a0824ff046 afd3a6be67e04a5f848bea8efb73442c
+msgid "**Journal**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: d819e9591a01411a9fb50d25809b6950
+msgid ""
+"The financial sub-ledger where the entry is recorded. Customer invoices "
+"and credit notes route to `Customer Invoices`; vendor bills route to "
+"`Vendor Bills`. Determines sequential numbering."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 23af5a53ccce440ea4303b2ffb9e3419 b3dd705adfec4487a987eadad24af5f0
+msgid "**Operating Unit**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 9fc8e3f8b2734f8ca8073f68d38cef6e
+msgid ""
+"The organizational branch, business division, or operational unit "
+"responsible for the commercial transaction."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 499f7c468f1241a58bf380f250b43f82
+msgid "**Currency**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 7d196067837044d1abd0d83661ac00a8
+msgid ""
+"The transaction currency *(e.g., `EUR`, `USD`, `GBP`)*. Defaults to "
+"company base currency unless a foreign currency is configured on the "
+"partner."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:27
+#: 0643d5f823a94b03a53d14809472c9d4
+msgid "2. Invoice Lines, Bill Lines, and Credit Lines Table Columns"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:29
+#: 57af3c67fe8144e7b7f78a6236552dee
+msgid ""
+"The lines table specifies the individual products, services, accounting "
+"allocations, and tax treatments that comprise the commercial document."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: feb7939594fd4d3abb472a10cafbf7c5
+msgid "**Product**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 2c6c579d6cbb4245ac8ff583e4e6cef2
+msgid ""
+"The catalog item or service being billed or credited. Selecting a product"
+" automatically loads default descriptions, ledger accounts, unit prices, "
+"and tax rules."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 4cfbe3272d674f61965a02d9c743ea36
+msgid "**Description / Label**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 4bd67c862a64438c9a4ea8989f45a81c
+msgid ""
+"The line-item text printed on customer-facing documents and vendor "
+"vouchers. Auto-filled from the product catalog but fully editable."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 45442f9c1bf546adbf972e3a1ce09e0c 6080858f70ed459cbb4a03acdf272124
+#: 6fb4dc07d36e4c3db90166b52c35c087 845774ca833b46f49c15f937cc2ab92c
+msgid "**Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 401d811a4b024cb19eaa5ab3ff946c3a
+msgid ""
+"The general ledger account affected by the line. For customer invoices: "
+"an income account *(e.g., `8001010 Netto-omzet uit leveringen "
+"geproduceerde goederen`)*. For credit notes: the credited revenue "
+"account. For vendor bills: an operational expense account or asset "
+"account."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: f24f063950094173a738499318f499d2
+msgid ""
+"The business unit or operating branch assigned to this individual line "
+"item *(labeled `Operatin...` in the UI)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 038d230b5aea425b830322e19608ed14 2af46cb61b7c49bea06af95df011f11a
+#: 7050ee9179884e76903948b47875f32f c0f65a82463d418997562deefb98ead4
+#: c47c2bcb29e24acbb4a3502c7223a61d
+msgid "**Analytic Distribution**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 6ad4cf28527349a6ac2e88a598b251b9
+msgid ""
+"Cost center allocations dividing revenues, expenses, or credits across "
+"analytic projects, departments, or contracts for managerial reporting."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 9fe06da9f437432f8d17b120b332ab24 bed3615616d3418ab2323274716ce280
+msgid "**Asset**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 2e1d7dcc9bda49bfab09cbeeca31a639
+msgid ""
+"Links the line directly to a fixed asset model when purchasing capital "
+"equipment subject to long-term depreciation."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 8cf6129664c24183b74e0b2cd631b2df
+msgid "**Quantity**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: c6c7a709166448a4b9e09ece408565fb
+msgid ""
+"The numerical units of merchandise or service hours delivered or "
+"credited. Must be entered as a positive value on credit notes."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 76af771bd98e464480398ca0105ef8d8
+msgid "**UoM**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 86f03052d2b24eb38e388176fb8dd672
+msgid ""
+"The Unit of Measure governing the line *(e.g., `Units`, `Hours`, `Days`, "
+"`kg`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 9e5e3f49908c45ef9905867e9323fcbb
+msgid "**Price**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: b3945bbffaa1459da411cf257ce110cc
+msgid ""
+"The unit selling price or unit purchase cost excluding taxes. Must be "
+"entered as a positive value on credit notes."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: bf37d7b915d94833916fe4ddfd271bb2
+msgid "**Taxes / VAT**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: b2735464b89d4885b172cffb2f3921bd
+msgid ""
+"The applicable tax codes applied to the line *(e.g., `21% VAT`, `9% VAT`,"
+" `BTW Nul (0%)`)*. Automatically determined by the customer/vendor fiscal"
+" position."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: bcebe01d90964f4899f778f2f760823d
+msgid "**Amount / Subtotal**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: b2d52c1467484fb391a90163c9cf11bf
+msgid "Net untaxed subtotal for the row: Quantity multiplied by Price."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: da24d6d5e55f4c369f31b20d1762cfc4
+msgid "**Terms and Conditions / Note**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 565dd7657e79483b9020c57f1188bb66
+msgid ""
+"Freeform commercial memorandum, bank transfer instructions, or legal "
+"terms printed at the bottom of customer-facing documents *(e.g., "
+"`Algemene voorwaarden: https://yourcompany.com/terms`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:48
+#: df45861552f34777a6e0565212f259e0
+msgid "3. Journal Items Tab Columns"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:50
+#: c0379cad558a4221b1503d3b727d91d3
+msgid ""
+"The Journal Items tab displays the underlying double-entry accounting "
+"records that are committed to the General Ledger upon posting."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 29cc7cac09cb4eb5a5fd5d7cd583ded7
+msgid ""
+"The specific general ledger balance sheet or P&L account *(e.g., `8001010"
+" Netto-omzet uit leveringen...` for revenue, or `1101010 "
+"Handelsdebiteuren nominaal` for customer receivables)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 70d17de1e51a4ee187f1d6c65a9b2cf3
+msgid "**Label**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 44ca6defbd3a4867a0f63641478124fb
+msgid ""
+"Line description or document identifier *(e.g., `Fair Phone 5 (White)` or"
+" `INV/2026/00005`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: b584d33234434df9a0d0561b682f55e6
+msgid ""
+"Cost center allocations dividing revenues or expenses across analytic "
+"projects, business units, or departments *(labeled `Analytic D...` in the"
+" UI)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: c60ddbac42c24fc5b303b17bea59e456
+msgid ""
+"Links the line directly to a fixed asset depreciation model when "
+"purchasing capital equipment."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 405bd80253d0422b92c32bf885be33d3
+msgid "**Debit**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: ac93c1ed04cb4992a8470f4499caa7a8
+msgid "The monetary value debited to the account in company currency."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 374fd1a8757f4d6aa208cd233de0be6f
+msgid "**Credit**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 931b56a07ee1424e83f10eec81ae7e4a
+msgid "The monetary value credited to the account in company currency."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: ba06df2afdaa4600b01d26d705068151
+msgid "**Tax Grids**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: a788200b30444b9db91dfc1de2df88d4
+msgid ""
+"Statutory tax declaration boxes where the transaction figures report for "
+"government VAT returns *(e.g., `+3a` for non-EU exports)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: f330108860324bc0ba215fb51a4ecdaa
+msgid "**Cut-Off**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 770b7c172f8647fe97c31bc329e2a6d4
+msgid ""
+"Action button triggering revenue or expense recognition adjustments "
+"across accounting cut-off periods."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:65
+#: 5a35cb49a30047d3afe18832ccde9f54
+msgid "4. Other Info Tab Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:67
+#: 46bb43a11ea44dd9908100991414699e
+msgid ""
+"The Other Info tab configures operational parameters, financial journal "
+"settings, and marketing attribution tags organized into three distinct "
+"sections."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:69
+#: 03c58aa96bb84ee6bba36d6de8331130
+msgid "4.1 Invoice Section"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: f14ba8d6160f4f47944db28b3d00517c
+msgid "**Customer Reference**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 98ee12ea6b9546baa958666af5cbd809
+msgid ""
+"*(Customer Invoice only)* The client's internal purchase order (PO) "
+"number or reference code, printed on the invoice for the customer's "
+"accounts payable team."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: ee212dcb01324ce88344e9506a32c04a
+msgid "**Salesperson**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 0dece7fd6e6a49e78d18f97ad7d5e129
+msgid ""
+"*(Customer Invoice only)* Internal representative credited with the sale,"
+" used for commercial analytics and commission tracking."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 3da5177627624509a4ca5a4dd80f62e0
+msgid "**Sales Team**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: eb7db948cbfa470ba437407d2ada3501
+msgid ""
+"*(Customer Invoice only)* The internal commercial group or branch "
+"associated with the revenue *(e.g., `EU`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: e012c80be1fe4237a5d4bd6c7ba5cf3f
+msgid "**Recipient Bank**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: c745f57b491b419da3db46f9683e4341
+msgid ""
+"*(Customer Invoice only)* The company bank account printed on customer "
+"invoices where remittances should be deposited, or partner bank for "
+"direct debits."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: d891fabb1aea4cdd864af3427f291a39
+msgid ""
+"The unique payment identifier printed on the invoice for automated bank "
+"statement reconciliation *(e.g., `INV/2026/00005`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 24e0c1cf68334e5d96e24d8e087e43eb
+msgid "**Delivery Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 4cf87a2642f0473d9bced992a9cce81e
+msgid ""
+"Date on which the underlying merchandise or services were physically "
+"fulfilled."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:79
+#: 5f68f48d462d400cb2cd7af27e5a45df
+msgid "4.2 Accounting Section"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 1d4338b9d3634970a7b83a1309b763f4
+msgid "**Incoterm**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 2c72426cea1843708915580f6884bab6
+msgid ""
+"International commercial trade terms *(e.g., `EXW`, `FOB`, `CIF`, `DAP`)*"
+" governing shipping risk and logistics ownership."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 84073fad55944d079ba207a13552cf30
+msgid "**Incoterm Location**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 97f9c7b22b664c6f8b30ff14b7b55cd2
+msgid ""
+"Specific physical port, facility, or terminal associated with the "
+"Incoterm agreement."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: fa2e772f352047a1af0d2ff5768afb4c
+msgid "**Fiscal Position**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: fd090e6e1a63432a8ce5258f5099a648
+msgid ""
+"Tax mapping rule that automatically adapts domestic taxes to cross-"
+"border, export, or tax-exempt rules *(e.g., `Niet-EU landen` for non-EU "
+"exports)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 3c35cad58b514fac9dc7513fa76e1fc8
+msgid "**Secured**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: e347038a8b744963a07e66b133c9ebe5
+msgid ""
+"Cryptographic audit lock indicating whether the entry is secured by an "
+"immutable hash chain according to statutory anti-fraud regulations."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 91c18d6e44f948d4958453db820d6114 c9f5fa4581f641e6a4a12836b317141e
+msgid "**Payment Method**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: f3d9a80a7f0e4342a054366b434ec089
+msgid ""
+"Expected settlement vehicle *(e.g., `Manual Payment`, `SEPA Credit "
+"Transfer`, `SEPA Direct Debit`, `Credit Card`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 707e3458ed1948bba61fd58c1fd9b33d
+msgid "**Payment Mode**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 98683cb1e3604bcba9d2c3072a2014cf
+msgid ""
+"The automated collection rule routing the invoice into electronic payment"
+" orders *(e.g., `Direct debit`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 656a96c76e0a4a04be0b537832f74c79
+msgid "**Partner Bank Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: fa81fdf240814cb7b51c623d4c32ad11
+msgid ""
+"The verified customer IBAN debited for direct debit settlements *(e.g., "
+"`BE39 1031 2345 6719 - Adyen`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 44d44a55703c4ce1b25f26e3b2ca0a59
+msgid "**Direct Debit Mandate**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: c12bdaef1b6241be9033cca984f5c29f
+msgid ""
+"The validated customer authorization reference linking the invoice to an "
+"active banking mandate *(e.g., `BM0000009 (first)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 744de1023c8c479786a5fc98f6d82487
+msgid "**Auto-post**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 59ff5b191cce498f9b5b1959c3d99123
+msgid ""
+"Configures recurring draft entries to post automatically on their "
+"scheduled date without manual intervention."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 368a48ee3bda45f2b1b9fbaa59d40d14
+msgid "**Checked**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 2fc23252a84c4a5bbfcc3a3f76ac6015
+msgid ""
+"Administrative review flag allowing accountants to verify and mark the "
+"transaction as reviewed."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:93
+#: b2808ecc5d8d449fb3e1364091f0c24a
+msgid "4.3 Marketing Section"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 30e2fe71ccc64a9280d46814581282f5
+msgid "**Campaign**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 4d6a58e08feb4bc6baa5b19092971f21
+msgid ""
+"Commercial marketing campaign that generated the underlying order or "
+"invoice *(e.g., `Fall Promotion`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 60c89bcc57604676b2a08ed6f223b375
+msgid "**Medium**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 6f3d40fc924a4a77b5e3ad4ae9fa5aab
+msgid ""
+"The communication channel through which the lead or transaction arrived "
+"*(e.g., `Email`, `Website`, `Social`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: ef629dc9736e420fa0124944f87e34c0
+msgid "**Source**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: f16654d9f40d42cd8285cf3357b2cc7e
+msgid ""
+"The specific originating link, referral partner, or search engine driving"
+" the sale *(e.g., `Newsletter`, `Google`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:102
+#: 0870870bf7454f1f9750f73fa13d2151
+msgid "5. Overdue Invoice Reminder Wizard Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:104
+#: edd47d54bc744b878a685635fb694e76
+msgid ""
+"When a customer invoice exceeds its maturity due date without full "
+"settlement, clicking **Send an overdue reminder** in the invoice header "
+"banner launches the **Overdue Invoice Remind** modal wizard:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:106
+#: 970022769696421c932e0caca001bbac
+msgid "5.1 Filter and Option Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 42d0b157a03c49938ab1b8449b9cb54e
+msgid "**Customers**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 3d4c71c954354ab08371e29aad57ef4f
+msgid ""
+"Optional partner filter restricting the dunning run to designated "
+"customer accounts. If left empty, all debtors with overdue items are "
+"evaluated."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 9b1c133104cc4119b6b3b25713f1e18d
+msgid "**Salesman**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 08756e427ba545278a9d752ed308c1e6
+msgid ""
+"Restricts reminder evaluation to invoices managed by a specific internal "
+"commercial representative."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 7db9c58834e84597bdbcfcf35780a865
+msgid "**Contact to Remind**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 8ee0b606065e409885281d542bc11bd8
+msgid ""
+"Dictates which customer contact point receives the notification "
+"*(defaults to `Last Reminder`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 881488ac32a44a0a9cacdeb19ef891dc
+msgid "**Wizard Interface**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: cb5027f72da24aa49c723ede948e780e
+msgid ""
+"Workflow execution mode: `One by One` *(presents each customer reminder "
+"draft sequentially for review and custom note editing before dispatch)* "
+"or batch execution."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: a30d4306bacc4ec1ae458166f3b6a38f
+msgid "**Trigger Delay**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: bf2dd3b30f174ccba8d965634937745f
+msgid ""
+"Grace period in days following the invoice due date before an overdue "
+"reminder triggers *(e.g., `0 days` for immediate reminder eligibility "
+"upon maturity)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 78715a52cbcc44aa83961d83c8634a35
+msgid "**Minimum Delay Since Last Reminder**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 716c9c27b0be4be0a6870225c228e132
+msgid ""
+"Minimum waiting period in days enforced between sequential follow-up "
+"reminders *(e.g., `5 days`)* to avoid duplicate dunning notices."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:116
+#: 4ec2abcc08d143f998a4b512bd0ea08d
+msgid "5.2 Payments Up-To-Date? Table Columns"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 501e16d3fef7421d9c51a31735ecf8fb
+msgid ""
+"The financial liquidity journal checked for recent entries *(e.g., `Bank`"
+" or `Cash`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: a1e7b50e36024de898ae433459a2b85b
+msgid "**Last Entry**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 971f4403f63e46f6a25b0affcc9dda3c
+msgid ""
+"Accounting date of the most recently posted payment or statement line in "
+"the journal."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 7223748017444445b1e45da84c2d845e
+msgid "**Last Entry Created on**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 72900da3226c4ebabeb2dd1875b6928d
+msgid ""
+"Exact system timestamp when the latest journal transaction was created or"
+" imported."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: e1f8542d94e44b1da255209b62d3cbac
+msgid "**Last Entry Created by**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: bc0932735e5248da8c336487780281f6
+msgid "The internal user who registered or imported the last journal entry."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:124
+#: 2c95d291482e424aa872987192ac732c
+msgid "5.3 Wizard Action Buttons"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 35108e0f33ef4ab5ad4b4c4e05d72a8c
+msgid "**Start**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 0ad808bd9ca048539aa57ff45a694790
+msgid ""
+"Initiates the reminder generation process and opens the **Overdue Invoice"
+" Step** review modal."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 0140668b1b13433c8481647746a87826 b6ccadf47241485a870b86923dbf1f90
+msgid "**Cancel**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 2dd769a8f04e4e03a177ee3b3647bddb
+msgid ""
+"Closes the wizard without generating reminders or altering invoice "
+"statuses."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:132
+#: ad8d2b68665a49dab75ceaf96c3fd32f
+msgid "6. Overdue Invoice Step Review Modal Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:134
+#: e851ed53e70140a79a5c684a89d71311
+msgid ""
+"In `One by One` mode, clicking **Start** opens the **Overdue Invoice "
+"Step** review modal to inspect, customize, and approve the reminder "
+"notice for each customer:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:136
+#: 9c543fa776684d0fb02bf9d0d0e3355d
+msgid "6.1 Customer and Contact Header Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 6687a700fbcd4cff90b4d8d10f992091
+msgid "**Customer**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: e173d1a996fe45718d572b41dda75e19
+msgid ""
+"The debtor partner entity receiving the payment reminder *(e.g., `John "
+"Doe`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 0e57ef6668b84ad9838db7f03753e4cd
+msgid "**New Remind Counter**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 1070032d2c2a4ec6aa7301f471063459
+msgid ""
+"Current escalation counter for the recipient *(e.g., `1` for first "
+"notice, `2` for formal warning, `3` for final demand)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 68489d239921470a9839190745314aff 85b4a21946fe47c795aa4c7d904d467a
+msgid "**Invoicing Contact**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: d43c60f36e3345fa8a8bb73ce5d0aa0e
+msgid "Specific individual billing contact targeted for correspondence."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 10f92b58e971450b89c34e92360aeb82
+msgid "**Phone**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 92ce5150bb134e378677d96a4541fbe6
+msgid "Primary landline phone number registered on the customer contact record."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 6eca4aa3d9404dba96ac6df2fbf1e7a6
+msgid "**Email**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: a625307d256243e7af0757d1df3b38f4
+msgid ""
+"Destination email address receiving the dunning notice and attached "
+"invoice PDFs *(e.g., `email@yourcompany.com`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 077bb3b4fd8d41079bc076bf1a468676
+msgid "**Mobile**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 4a7128d00ec94ee6869ecac47d1f5b1e
+msgid ""
+"Mobile phone number registered on the customer contact record for SMS or "
+"telephone follow-up."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:146
+#: 47459539680c47b6b63df87f1b84fe2c
+msgid "6.2 Overdue Invoices Sub-Table Columns"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 2d4d713b5b8d4043ba58901b3533f0ab
+msgid ""
+"The billing recipient designated on the specific invoice line *(labeled "
+"`Invoicing ...` in the UI)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 806fa4f1c40b403daf635c1bcbc2644e
+msgid "**Number**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: b0bdfdd573634e13af08e649903d5243
+msgid ""
+"Legal sequence reference of the overdue invoice *(e.g., "
+"`INV/2026/00001`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 9dfc77c710e24387aba546e78fda0bfe
+msgid "**Invoice/Bill Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: f6c92b84ba25477599fa6ddde70fb00b
+msgid ""
+"The calendar accounting date on which the invoice was originally posted "
+"*(labeled `Invoice/...` in the UI)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: a1fa26439aa74db696b87e8026639ccb
+msgid ""
+"Contractual credit and payment terms applied to the invoice *(labeled "
+"`Payment ...` in the UI)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: bb3ebcbe53b44be9b8ebd696fc46e316
+msgid "Statutory maturity date after which the balance became overdue."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 259db94f573f42948bc1e0998970ba4c
+msgid "**Order Ref**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 8ddea73d8ea94136b196ae4fb1b9e439
+msgid "Commercial sales order reference that originated the billing document."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 53c6efa933554b558ba21fa6a6fd4727
+msgid "**User**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: ad5552a1ab3e446fbfdc9362fd0fe96a
+msgid "Internal sales representative or account manager assigned to the invoice."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 3702e52bfe0f477080cfcf6659e6cba2
+msgid "**Tax Excluded**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: ce56b3594c374b5b8ed7072dd8d53312
+msgid "Net invoice amount excluding VAT."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 28ca45043807472db12848fb0e6932df 6df3e4e605b1443ca6c5299eda6f3542
+#: 93d66e465f954af7b4c5cef7226f51b6
+msgid "**Total**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 078a6ba736bd46508f03f9bc04da8700
+msgid "Gross total amount of the invoice including all applied taxes."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: e10912f3bd284ca299a3c8eb07cff46b
+msgid "**Amount Due**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: d1c4cb25e8964e87900bb4e8e4f01292
+msgid ""
+"Open unpaid residual balance remaining on the invoice *(labeled `Am...` "
+"in the UI)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: e9bcf092ab1b4346bfc8c54a77b006bc
+msgid "**Add a line**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 9708cc0e0838477fbef834ab3afc6621
+msgid ""
+"Action link enabling manual addition of other open customer invoices to "
+"the current dunning notice."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:161
+#: ed2713b210684e8d9d640d05098e2b28
+msgid "6.3 Reminder Message and Transmission Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 47e26566f13546eba0356e9c621bf777
+msgid "**Reminder Type**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: e572e02940a2408abc6584ba582b8e07
+msgid "Communication transmission channel *(e.g., `E-mail`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: ef7a0bae85ea42bdafec9b1459a3e364
+msgid "**Cc**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: c7c71f2726c2410e8270fc90a2a5a173
+msgid ""
+"Optional secondary email addresses carbon-copied on the outbound reminder"
+" email."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 7d3b857c25424c8b9f2c3e807579f679
+msgid "**Subject**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 89d03b398830432b9b3d5d3a13bee228
+msgid ""
+"Editable email subject line pre-filled by the reminder level *(e.g., "
+"`Company Name - Payment Reminder n°1`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 959ca3ca691e4e8fbfbd92128b6791be
+msgid "**Message Body**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 750ae2cdf9324c678a1d81fbeb281fac
+msgid ""
+"Rich text email notice containing the debtor greeting, itemized breakdown"
+" table *(listing `Invoice Number`, `Invoice Date`, `Payment Terms`, `Due "
+"Date`, `Order Ref.`, `Type`, `Total Untaxed`, `Total`, `Residual`, `Past "
+"Reminders`, and `Total Residual in EUR`)*, and remittance instructions."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:169
+#: 864267ec46594ee0b52835ae5f24883f
+msgid "6.4 Modal Action Buttons"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: bdcdb5ed1092418c9a42b4955ef53be6
+msgid "**Validate**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: c04cc7d0ed7b419ca71d123f801c8a79
+msgid ""
+"Dispatches the reminder email with attached invoice PDFs to the customer,"
+" increments their reminder counter, logs the interaction in Chatter, and "
+"advances to the next customer in the queue."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 4e5bc88b07014620a8760fe398d3f313
+msgid "**Skip**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 1900167771924be0919b106db3b48bd3
+msgid ""
+"Skips the current customer without sending an email or updating the "
+"reminder counter, immediately loading the next customer in line."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 546e6a938fd84a299c61435d55101b0d
+msgid "Dismisses the modal and terminates the remainder of the dunning batch run."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:178
+#: bdcf031db50c464b833386c535e7bc55
+msgid "7. Credit Note and Reversal Wizard Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:180
+#: 451ed72df152415496d64dc9a45ebd98
+msgid ""
+"Clicking **Credit Note** on a posted customer invoice or vendor bill "
+"launches the reversal modal wizard."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 5c1575712f6b4b978c162ef9b06fd58b
+msgid "**Credit Method**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 8dc775eeba1c4152bc38223a7a596f18
+msgid ""
+"Governs how the accounting reversal is executed: `Reverse and Create "
+"Invoice` (cancels the invoice and immediately generates an editable "
+"replacement draft invoice), `Reverse` (generates a standalone credit note"
+" cancelling the balance in full), or `Partial Refund` (generates an "
+"editable draft credit note copying invoice lines for selective line item "
+"reduction)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: e134994510c44f92bc1f93a79dc91e20
+msgid "**Reason displayed on Credit Note**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 2a9f1c05c617423d8576d037d4f21f53
+msgid ""
+"The commercial or accounting justification printed directly on the "
+"customer credit note PDF and recorded in the audit trail *(e.g., "
+"`Defective merchandise return`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: e4029a84c1774f268c7a44278f4bc565
+msgid ""
+"The financial sub-ledger where the credit note entry is posted *(defaults"
+" to `Customer Invoices` for customer credit notes or `Vendor Bills` for "
+"supplier debit notes)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 08d05778429f41feb72f49364a761846
+msgid "**Reversal date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: d177470415d84dc0a23617c2dee5b0c7
+msgid ""
+"The calendar accounting date on which the credit note registers in the "
+"general ledger and statutory tax reports *(defaults to current date)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:191
+#: 38b76542f1ef41afa49a68672cebfbd1
+msgid "8. Document Status Lifecycle"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:193
+#: ff2f6de0f9a74b7f8f7728b8089c9caa
+msgid ""
+"Customer invoices, vendor bills, and credit notes transition through "
+"formal operational and legal states:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: a04b5371103e4d1b88036e1e30b1a2cc
+msgid "**Draft**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 6af765a9fd824f9bbe63ee2253fd2ebc
+msgid ""
+"Exploratory or preliminary record with a provisional tracking code "
+"*(e.g., `*INV/2026/...` or `*RINV/2026/...`)*. Zero balance sheet or P&L "
+"impact. Lines, pricing, taxes, and dates can be freely edited or deleted."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 829a341cd77e48e1b0215c9edd3cb22f eaa4a7ae57c549689b2dde7a20d5bf37
+msgid "**Posted**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 29c0d1580ba94cb684561346c46d08ab
+msgid ""
+"Legally recognized financial document with a permanent, gapless sequence "
+"number *(e.g., `INV/2026/00005` or `RINV/2026/00003`)*. Debits and "
+"credits are posted to general ledger accounts. Core amounts and accounts "
+"are locked; corrections require Credit Notes or Reversals."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: e6db2122a16c441c84008c1645efa116
+msgid "**In Payment**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 1c9b3cd11940454d8ca1a3e5dae345a1
+msgid ""
+"Settlement initiated: For invoices, payment was registered. For credit "
+"notes, an outbound refund was dispatched via the **Pay** button, but the "
+"bank statement has not yet undergone final reconciliation. Clears the "
+"partner open balance and offsets to liquidity clearing account `1101020`."
+" Transaction is locked."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 7c7ab422424941fbbe2a93e6a1540cfc
+msgid "**Paid**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 68f7e37f4c5548fdb25bec3b2f1727e1
+msgid ""
+"Fully settled: Open receivable or payable reaches `€ 0.00`. The temporary"
+" clearing balance is cleared into the main bank account balance upon bank"
+" reconciliation. Full settlement achieved."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 70b6d7a619f040ea95eb8ab870ca78c9
+msgid "**Cancelled / Reversed**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: bf24a4ac8ef6452dbb3699aad9a70d1c
+msgid ""
+"The document has been voided (if draft) or formally neutralized by an "
+"opposing credit note / reversal entry (if posted). Zero net financial "
+"effect on the balance sheet and profit & loss statements. Preserved in "
+"audit trail for statutory compliance."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:205
+#: 51580efccf334486a6ea9e006ea0ce9c
+msgid "9. Employee Expense Report Field Definitions"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:207
+#: 99aba813d492422b87f998cd7a10b813
+msgid ""
+"Employee expenses record reimbursable out-of-pocket costs and corporate "
+"card purchases under **Accounting > Vendors > Employee Expenses**."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:209
+#: fa8dc96adc8748d4a31d7a2184a9573f
+msgid "9.1 Header Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: c900cc547ea443228471fb4293859096
+msgid "**Expense Report Summary**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: aa0bcc25dda442c8a5b2eb0028845f1b
+msgid ""
+"Commercial description or project title identifying the reimbursement "
+"batch *(e.g., `Client Meeting Travel and Subsistence Oct 2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 44ebe81d53624e228b264e82f09d58d8 82b428c7b2fb45659534d791de760695
+#: 91fb8fd80eae4f1d95cbe6f2fd9960cd
+msgid "**Employee**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: fca71894f2f84342a2b5e5878bbd9fd8
+msgid ""
+"The staff member submitting the claim and receiving personal "
+"reimbursement."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: b84fc94e757e43cc892c5fda68ce5e15
+msgid "**Manager**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: b8199e33657241f88cb43b42ecf533db
+msgid ""
+"Designated approving manager responsible for authorizing the business "
+"expenditure."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 1e8a700ad38e45e491b997292547dbb5 6a2b8596031845c496b7e021bf5fbd75
+#: c0a27aa363cf4768a3850517f3c4acd9
+msgid "**Paid By**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: f6ac4ebefd6e4098b0d3cf2b50c8c6b6
+msgid ""
+"Funding origin: `Employee (to reimburse)` (personal out-of-pocket "
+"payment) or `Company` (corporate card/account)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:217
+#: d83f03715a4c438fbbdf21500bfce7ce
+msgid "9.2 Expense Tab Line Columns"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 0048c416f91c4e6e99ad4c2bbae8267e 54b2fb7455044e1080f10eefef44fde2
+#: d57aa12a681b4006984863da6665084a
+msgid "**Expense Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: de4351c4333f40e39e6e635320c257e2
+msgid ""
+"Transaction or invoice date printed on the merchant receipt *(e.g., "
+"`10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 7edc3fb8c48d4414b55bef7c9d052a83 f135dcae7bbf4901876757e6103120c2
+#: f58d1ce2865f47e9a2f7ca23a1705452
+msgid "**Category**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 4d54a0acc9e54f1794b475c4ac4c9fc1
+msgid ""
+"Expense classification product mapping the transaction to statutory "
+"general ledger accounts."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 1476cd17ad7242baaadbfccd81331d51 d97e04ec16724bed84a857309e2e5af9
+#: e9eeb34e2ec24b239e85e88a174dd9cd
+msgid "**Description**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 002ed2146a644a2592e9f1b39a617680
+msgid ""
+"Line-item explanation of the purchase *(e.g., `Train ticket to client "
+"site`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 8313c20871cc4f0084f8760d96b9e978
+msgid "**Customer to Reinvoice**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: c6b9b902c4234ff3a735a41f83b31c05
+msgid ""
+"Optional debtor partner to whom the expense should be recharged on the "
+"next sales invoice."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 60300a5ef50a44fb8e7bdfce8f350b10 cac440e789b4401c940dd78004ed69d9
+#: f972b97106664060b20f0fa88a408d29
+msgid ""
+"Cost center allocations attributing expenses to specific analytical "
+"projects or departments."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 0c4544e458dd40db8df0f431772c4f73
+msgid "**Taxes**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 158d6fb29d2b464ab1b8b333d81f5bcd
+msgid ""
+"Applicable input VAT rate applied to the expenditure *(e.g., `21% BTW` or"
+" zero-rated)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 86f8a03e22634994be330accd8e10f91
+msgid "**Subtotal In Currency**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 6210f5d50cc14ef0a75dcd66874d609d
+msgid ""
+"Receipt amount denominated in original transaction currency if foreign "
+"exchange applies."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 1ff707ca68cd4f7c8b6bbdd669a369d7
+msgid "**Subtotal**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: e50f0f73b26140dfa33075f2cffce60d
+msgid ""
+"Net line amount before tax calculated in company base currency *(e.g., `€"
+" 75.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:229
+#: dfec2cde17cb407ba73a3b21eb8647d3
+msgid "9.3 Create Expense Lines Modal Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:231
+#: a20d6a8819324648be5f98bd16cfb17f
+msgid ""
+"Opened when clicking **Add a line** on the expense report form to encode "
+"individual receipts:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 36c7da3125fd441b88cdb1eb59319fc0 a58abe54243145498eebeb5c5c0a9175
+msgid ""
+"Operational narrative of the purchase *(e.g., `Train ticket to client "
+"headquarters`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 5334594c1f8d493dad3eb4a8b6f0174f f89272cdd1b64ae18d0dcdfdfdbfe839
+msgid ""
+"Expense classification product mapping to statutory GL accounts *(e.g., "
+"`Travel Expenses`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 26ebaf4dbfd94f79b8eb7f9e1b3dec38 b8b2e7c532944c458702eeb11bd0d779
+msgid ""
+"Calendar date recorded on the merchant receipt *(defaults to current "
+"date)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 6d525c283df94519a524c372e07db21a 7cd2c446e1d14a08870e458dc7a58e4f
+msgid "Gross receipt payment figure including taxes *(e.g., `€ 75.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: b17303d00803489c9a9e2fc73702b884 ee94e314e983433ea179297b9966ac5b
+msgid ""
+"Specific general ledger expense account debited *(e.g., `7001010 Kosten "
+"van grond- en hulpstoffen`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 1a84801ad71d42c58871fc7f711b66ca 9999fc1700514007a085dac42556026a
+msgid "**Included taxes**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: ce9f6d8f86244148a9f87e39185eaff2
+msgid ""
+"Deductible input tax codes applied to the expenditure line *(e.g., "
+"`Inkopen - BTW hoog`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 7371e8b797e3458f873a73b065d1518e
+msgid "The staff member submitting the receipt."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: e52e10af890b4aa195f192df54147b48
+msgid "Monetary source: `Employee (to reimburse)` or `Company`."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: b5143a5397b94917a96432181d499e74
+msgid "**Notes**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 76346365dbc445609bd50d07691f26c0
+msgid "Free-text field for internal remarks or receipt details."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:246
+#: f1074d51a062481c81f32386d7dd50ef
+msgid "9.4 Individual Expense Record Form Fields"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:248
+#: 7472f1b6324742eda868bd331e1e2261
+msgid ""
+"When clicking an expense line from the report, CURQ opens the individual "
+"expense record detail view:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 28473e302977464bb4be16a673cf794d
+msgid "**Attach Receipt**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 70ee39f8f0be459bbf79e561bd0edf56
+msgid ""
+"Action button to upload supporting merchant receipts, scans, or PDF "
+"vouchers directly to this expense line."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: f065e324d9e04380b4ed18787316ac21
+msgid "**View Report**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: dfa1d7deb8f642bab790b03f2ed1afb6
+msgid ""
+"Action button navigating directly to the parent expense report batch "
+"containing this expense line."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: e7167c9daa06448abcbd59796ef031d1
+msgid ""
+"Applied input VAT rates and calculated tax amounts *(e.g., `Inkopen - BTW"
+" hoog (21%) € 13.02`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 202249d8119747ee925aef50a68634e0
+msgid "The staff member who incurred the expense and receives reimbursement."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: dcd3e293deeb4362b2ecd873b67742bb
+msgid ""
+"Monetary source: `Employee (to reimburse)` (personal out-of-pocket "
+"payment) or `Company` (corporate card)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: b7a5351577fa4f9cbd0e672908b7ff35
+msgid ""
+"Effective posting date assigned to the general ledger transaction "
+"*(defaults to expense date)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:265
+#: db2bf69b408f4b879bc3daf802cd7851
+msgid "9.5 Employee Expense Reimbursement Modal Fields (Pay Dialog)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:267
+#: 10f1c0ec11a94f4982bba098d4238c8c
+msgid ""
+"Triggered by clicking **Pay** on a posted Expense Report to execute staff"
+" reimbursement:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 63255d76ca464ba4b77cb8d7a7d1511b
+msgid "Liquidity journal disbursing the reimbursement payment *(e.g., `Bank`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 75cefbe85ba24171b61d6b0d4683f100
+msgid ""
+"Disbursement mode selected for the payment transfer *(defaults to `Manual"
+" Payment`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 5275cbdde2d6419bbaf57437848fa5c2
+msgid "**Recipient Bank Account**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 25878e5de914430e8c327c0d2dac6d6b
+msgid "The claimant employee verified IBAN / bank account number."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 464695b220894fd9b972f8958519d044
+msgid "**Amount**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 60e31ae29ddc4101a50de55d84e9005d
+msgid ""
+"Total financial disbursement figure allocated to clear the expense claim "
+"*(e.g., `€ 75.00 EUR`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: c8ac059350db420ba0f9b53be6167cf6
+msgid "**Payment Date**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 04b9dc516fa445898dbef372d4b76f63
+msgid "Execution or booking date of the bank disbursement transaction."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 9ba9dd4e1fdc48de9207ee97ce4bf4e1
+msgid "**Memo**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 76eb0ead9a8443eaae37631df7afafc9
+msgid ""
+"Reference note recorded on the journal payment line *(defaults to the "
+"Expense Report Summary)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 12f5550055e54393ac1787275749f489
+msgid "**Create Payment**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 0aaee8d2e2964a3d80709e827a9cadf8
+msgid ""
+"Action button executing the payment move and advancing document status to"
+" `Done` (`In Payment`)."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 6d5d40b55bc14cc7a816aca0b8c77f22
+msgid "**Discard**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: f1cb9c995c314872899d802acab321db
+msgid ""
+"Cancels payment entry creation and returns to the posted expense voucher "
+"without changes."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:280
+#: 94dd6515072c454cb8ee8d26e25ef61f
+msgid "9.6 Expense Document Status Pipelines"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:282
+#: e03238bac564455aa79eb27250585087
+msgid "9.6.1 Expense Report Lifecycle"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 282f2c8f205440a1ab04368703d4a22c e73088c6012645e6a0cd22a28ddbbf6a
+msgid "**To Submit**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 4ea1be6901c240209b70964786b5c710
+msgid ""
+"Draft report. Receipts and line items can be freely added, modified, or "
+"removed."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 214900222fa74e8a8ee9c07c2b1fe83a 9c6e023fdc454aebb9f21386db324790
+msgid "**Submitted**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: a3691f78d4794e1bb3206ea8df4b7de1
+msgid "Staged for managerial review. Awaiting supervisor approval."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 38f5d9d1466f49c2bf07e98924498adc 608c881f7518462a9148378be9788d1f
+msgid "**Approved**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 4657b9d8f17b4cdea51a8259ea95959f
+msgid "Authorized by management. Awaiting finance team audit and GL posting."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: fb140abef79d447695fd115994390d1b
+msgid "Accounting entries posted to the general ledger; payable balance recorded."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 7edbc45c086e4cd88b18c59ec9bc277d 809a1c832f164b20bfbf97d7b6e1c21d
+msgid "**Done**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 18a5d77e9feb47a383b8800793e50b04
+msgid "Payment disbursed and settled; employee payable cleared to zero."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 5135f3e22c084c58b978fc2a66ec445c
+msgid "**Refused**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 825bdb71c68a446a86c1a493eb429164
+msgid ""
+"Rejected by management or finance. Returned to draft status for employee "
+"correction."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:292
+#: 33fcea765b5540ddb8e01cfcb3d00fff
+msgid "9.6.2 Individual Expense Line Lifecycle"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: e49780247c14444dbe02a5f006924047
+msgid "**To Report**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: a2e7da6e29784048ba254b2d6111afae
+msgid ""
+"Individual expense recorded independently but not yet attached to an "
+"Expense Report batch."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: fca875a1284d40d086a28509379953e7
+msgid "Attached to a draft Expense Report batch awaiting submission."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 4ff140852c06479885656742d45e4b96
+msgid "Included in an Expense Report currently awaiting managerial approval."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 05063ddb05084694b2496d511337e8ce
+msgid "Approved by management as part of the report batch; ready for GL posting."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 72f86f47fe644f1d90492d15ce1fd432
+msgid "The parent report has been posted and reimbursed; lifecycle complete."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:303
+#: e9d6103ae3b745f0985791d1652d252f
+msgid "10. Products Catalog List View Field Definitions"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:305
+#: 20e24ca771564d319e50a82fae60afe0
+msgid ""
+"Navigating to **Customers > Products** or **Vendors > Products** opens "
+"the central accounting product catalog:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 8d4778fce0fc455a9d0a7e39d2e03cfb
+msgid "**Internal Reference**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 6456d231fbab4cb49ccf63ad29b5c115
+msgid ""
+"Unique SKU code or internal accounting product identifier *(e.g., `COMM`,"
+" `EXP_GEN`, `GIFT`, `FOOD`, `MIL`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 604f10ba0f3e410eaa692af8c268ecc7
+msgid "**Name**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: d3543951082449ecb6bc38d3b2572b8e
+msgid ""
+"Primary commercial and legal description of the goods or services "
+"rendered."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 81a045817f6044188d1eca1c4797c5a3
+msgid "**Sales Price**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 9ca14e88cf8241b8bbeb153a5d7eb5fb
+msgid ""
+"Base unit sales price automatically loaded onto customer invoice lines "
+"before partner discounts."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: cb14e970286e4523af8263ac24610c3c
+msgid "**Sales Taxes**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 8e89854931c249e2868349ecf360dd0e
+msgid ""
+"Default output VAT rule applied when invoicing customers *(e.g., "
+"`Verkopen - BTW hoog (21%)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 38ecef2eada2410cb8bcd42648101f39
+msgid "**Purchase Taxes**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: b8dcfee040f94ead957d474509387341
+msgid ""
+"Default input VAT rule applied when receiving vendor bills *(e.g., "
+"`Inkopen - BTW hoog (21%)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:317
+#: 6b96d24865f14030b8f550d0519f2ef9
+msgid "11. Customers and Vendors Directory Field Definitions"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:319
+#: 44e2a391abbc47a29f81c4ca588737af
+msgid ""
+"Navigating to **Customers > Customers** or **Vendors > Vendors** displays"
+" counterparty ledgers filtered by commercial billing status:"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: bb7e7c1b98b847d79863bc87eb653330
+msgid "**Partner Name**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 5ec9a443e35e434baa0639a1405ced73
+msgid ""
+"Formal business name or individual counterparty identity *(e.g., `Acme "
+"Technologies`, `John Doe`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: ebf580d4ab0145a083cb0cc41ab3ed2c
+msgid "**Location & Contact**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 178e8dc0f7e945f3810a4b149e15170e
+msgid "Primary registered address and official accounting email address."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 7ee98717c4554aee85672b31c0d64c78
+msgid "**Status Tags**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: cbca03432de24ce2b06e284dafa1b607
+msgid ""
+"Operational role tags *(e.g., `Vendor`, `Customer`, `Website Form`)* "
+"identifying commercial relationships."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: d32565c228da45a5be5f2b17dd9b4316
+msgid "**Sales / Purchase Count**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 96d3f786b5054b1ba548dc0d80bb60bc
+msgid ""
+"Smart button icon indicating the volume of confirmed commercial orders "
+"for this partner."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 69c7c34ea9a84d39afdf5b171c83a510
+msgid "**Invoice / Bill Count**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 01f3b8365217480885070401bf9b56a0
+msgid ""
+"Smart button icon indicating the cumulative volume of customer invoices "
+"or vendor bills issued."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 1eadc7902fda4e41988a30e9541b42a3
+msgid "**Total Billed Balance**"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md
+#: 894222f97d4a4d3e935de1cefbd731eb
+msgid ""
+"Real-time lifetime financial value transacted with this partner *(e.g., "
+"`$ 2` or `$ 0`)*."
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:332
+#: 4a136261e48b49b9903aabba900da306
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:334
+#: c307ed0bfcd54ae380c189e5513f1539
+msgid ""
+"[Create and Validate Customer Invoices](../task-guides/01-create-and-"
+"validate-customer-invoices.md)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:335
+#: 8cd6318b342c41ff832d110a47002be3
+msgid ""
+"[Create and Process Vendor Bills](../task-guides/02-create-and-process-"
+"vendor-bills.md)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:336
+#: a4d06a5bd129413e9e84d40b6db8600d
+msgid ""
+"[Issue and Manage Customer Credit Notes](../task-guides/09-issue-and-"
+"manage-customer-credit-notes.md)"
+msgstr ""
+
+#: ../../docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:337
+#: 67238249b6014c79979ea5407218ce08
+msgid ""
+"[Understanding the Invoice and Bill Lifecycle](../core-concepts/02"
+"-understanding-the-invoice-and-bill-lifecycle.md)"
+msgstr ""
+

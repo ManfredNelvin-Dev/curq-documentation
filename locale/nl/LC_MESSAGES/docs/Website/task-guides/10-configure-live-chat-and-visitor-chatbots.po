@@ -1,0 +1,626 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:1
+#: 1a271af4f45c44c9960fcaaec7345230
+msgid "Configure Live Chat and Visitor Chatbots"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:3
+#: 42ae341e5b0545b6b56c43555c840880
+msgid ""
+"This guide details how to configure the website live chat widget, assign "
+"operators, build automated chatbot decision trees, manage display rules, "
+"and monitor visitor satisfaction in CURQ 18."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:5
+#: fc73f17dd57645249bf3e7df4c39dcb7
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:6
+#: f090f3310bef44cfa9cf6a54c71e4ae6
+msgid "Active user account with **Website / Administrator** rights."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:7
+#: 685402c860be4abdb53781e3edf72bf1
+msgid "Active enterprise user profiles configured in the corporate directory."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:9
+#: c3a2720788ef4a8f9e8075364df9c9ff
+msgid ""
+"**Warning (Configuration Advisory):** Modifying live chat and chatbots "
+"requires administrative privileges. Because misconfiguration can lead to "
+"operational disruptions or workflow errors, configuration by a user "
+"administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:14
+#: 8e44b3c51c144ccbbd9f227247704278
+msgid "1. Live Chat Widget Setup and Configuration"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:16
+#: 776f6250fc584b48919e2a5f38c593e6
+msgid "1.1 Enable the Live Chat Widget on Your Website"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:17
+#: 11ed1f5a03e24e188eda410738563150
+msgid ""
+"Checking **Allows your visitors to chat with you** injects the CURQ Live "
+"Chat widget onto the storefront:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:19
+#: 46dd894342b5429985303c9e7579bfad
+msgid ""
+"For complete field definitions, channel attributes, and operator timeout "
+"rules, see [**Website Page, Product, and Reporting Field Definitions"
+"**](../settings-and-fields/05-website-page-product-and-reporting-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:21
+#: 9e3a74c0597040a8a9a6663086c59493
+msgid ""
+"**Channel Selection**: In the **Channel** field, select the operational "
+"channel *(such as `YourWebsite.com`)* assigned to this website."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:22
+#: b0eb2b6e58e244eabac9c08050a78990
+msgid ""
+"**Operator Routing**: Incoming chats route directly to assigned staff "
+"members active in the Live Chat application."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:23
+#: 711a5eccf33e4d9499fe6f61accca783
+msgid ""
+"**Display Rules**: The selected channel governs widget visibility rules, "
+"button color palettes, automated welcome messages, and target website "
+"URLs."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:25
+#: 50ddb89c86e845a2823e23a1dda7f0e6
+msgid ""
+"Clicking the arrow icon next to the **Channel** dropdown opens the "
+"centralized Live Chat channel manager:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:27
+#: e1b0e4802c28444997ac51656bb840ce
+msgid ""
+"![Live Chat channel configuration form highlighting top header smart "
+"buttons and assigned operators](../media/138.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:27
+#: d143bc69ccdb431ba8aab927d762c480
+msgid ""
+"Live Chat channel configuration form highlighting top header smart "
+"buttons and assigned operators"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:29
+#: 47300103befb4cbba5b4f2228b6f11b6
+msgid "1.1.1 Channel Header and Analytical Smart Buttons"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:30
+#: 281a68926f244e679ba40efdc9b4b248
+msgid "**Smart Buttons**:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:31
+#: d972b53d331f423ea2ce04db2fcde7fd
+msgid ""
+"**Chatbots**: Displays linked conversational flow bots *(e.g., `Chatbots "
+"1`)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:32
+#: 06053bfc0c1d426cb965366e6630ef81
+msgid ""
+"**Sessions**: Tracks total visitor conversation sessions *(e.g., "
+"`Sessions 14`)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:33
+#: 51744bf6d616448783eb2e9bdfb63298
+msgid ""
+"**% Happy**: Aggregates visitor satisfaction percentage *(e.g., `% Happy "
+"90`)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:34
+#: 1bef01a062914eae8d2f546126984f76
+msgid ""
+"**Go to Website**: Opens the front-end website to preview the live chat "
+"widget in real time."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:35
+#: 9583ff59a5d04399a4641f7726e718b9
+msgid ""
+"**Leave Channel Button**: Allows the logged-in administrator to unassign "
+"themselves from the active operator roster."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:37
+#: 9a61c79be3a5448190d1655f41ff5027
+msgid "1.1.2 Configure Assigned Channel Operators"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:38
+#: 268b5836ef64420986d96fcd90aa1dfc
+msgid ""
+"**Operators List**: Displays active operators responding to visitor "
+"inquiries *(e.g., `Marc Demo`, `Mitchell Admin`)*. Click **Add** to "
+"assign internal users, or click the **x** icon on any operator card to "
+"unassign them."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:39
+#: d831f51ef95e4286b5b7d0aae10c563f
+msgid ""
+"**Automatic Disconnection Note**: A system notice at the bottom informs "
+"users that operators showing no activity in CURQ for more than 30 minutes"
+" are automatically treated as disconnected to prevent routing incoming "
+"chats to inactive users."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:41
+#: da1e0595b5cb43fab35de569ccbb1504
+msgid "1.2 Configure Widget Aesthetics and Greeting Options"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:42
+#: 8a8ea1996122498cae0c2c9ac874825d
+msgid ""
+"Configure customer-facing aesthetics and greeting copy for the floating "
+"widget:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:44
+#: 3adda905ce0647d0b32b987d2146cec4
+msgid ""
+"For widget styling properties, color palettes, and greeting parameters, "
+"see [**Website Page, Product, and Reporting Field Definitions"
+"**](../settings-and-fields/05-website-page-product-and-reporting-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:46
+#: 3ca0ed74f50c4d74b938d37c21851b4b
+msgid ""
+"![Live Chat channel options tab showing button styling and window "
+"greetings](../media/139.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:46
+#: 30d8d24e63e6462c91b367b60fefd153
+msgid "Live Chat channel options tab showing button styling and window greetings"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:48
+#: d5a8cde5b82246e785aba92ea51a1a72
+msgid "**Livechat Button**:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:49
+#: 9a3044ca82dd4cc7992bf95a8d77d888
+msgid ""
+"**Notification text**: Enter prompt text appearing next to the floating "
+"bubble *(default `Have a Question? Chat with us.`)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:50
+#: 022907dfb4964062a48f1a17b1f2cd3a
+msgid ""
+"**Livechat Button Color**: Use the color picker to set the background "
+"tone and icon hue of the collapsed button."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:51
+#: bf439f43b0494d98b817bf4042188887
+msgid "**Livechat Window**:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:52
+#: 44be06ffde75462db8abd2496377d1fe
+msgid ""
+"**Welcome Message**: Automated greeting displayed to the visitor upon "
+"opening the chat *(default `Hello, how may I help you?`)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:53
+#: 53e1da0cc00d4731bd5f987b30d22610
+msgid ""
+"**Chat Input Placeholder**: Optional guide text inside the composition "
+"box prompting user input."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:54
+#: b4be6a20a2ab455f9c56dc7a4004b856
+msgid ""
+"**Channel Header Color**: Sets the theme color for the title banner on "
+"the expanded chat window."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:56
+#: 2427c963afaf4975a383cc2bfa70a1da
+msgid "1.3 Define Display Rules and Geographic Targeting"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:57
+#: 5a052bda649547a8b52b9212720d90b6
+msgid ""
+"Define URL path triggers, automated popup actions, and geographic "
+"restrictions governing when the chat window displays:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:59
+#: 7d94c3245c3349c595362d32fb9f5508
+msgid ""
+"For regex trigger syntax, display actions, and GeoIP country rules, see "
+"[**Website Page, Product, and Reporting Field Definitions**](../settings-"
+"and-fields/05-website-page-product-and-reporting-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:61
+#: f34e3a422a644ea0b841d82bbd6cb9bb
+msgid ""
+"![Live Chat channel rules tab displaying URL regex triggers and automated"
+" display actions](../media/140.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:61
+#: 5b3c0e9fb12740c4a8c302fc296bc37f
+msgid ""
+"Live Chat channel rules tab displaying URL regex triggers and automated "
+"display actions"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:63
+#: 05012b6a69de4f6ba11f06cd8dd05252
+msgid ""
+"Clicking **Add a line** or selecting an existing rule row opens the "
+"**Create Rules** modal:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:65
+#: d73a09be0bcd43bc94a845332e0dd4b5
+msgid ""
+"![Create Rules modal dialog showing Live Chat Button behavior options, "
+"Chatbot selector, URL Regex, and Country filter](../media/141.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:65
+#: 17f485debff8454f81acd396e56d5e97
+msgid ""
+"Create Rules modal dialog showing Live Chat Button behavior options, "
+"Chatbot selector, URL Regex, and Country filter"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:67
+#: 2b6e30bea9f8438e82795be7c21e4a39
+msgid "Configure rule parameters across the dialog:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:68
+#: 9f34fb1642f945b2be67214dd8128a39
+msgid ""
+"**Live Chat Button**: Select the operational display behavior on matching"
+" pages:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:69
+#: 3e45d6249fa8455a949f282f4c57f9b1
+msgid ""
+"**Show**: Displays the standard collapsed floating chat button in the "
+"corner of the browser."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:70
+#: 7b7672673eff4aa5a72b7276720f6270
+msgid ""
+"**Show with notification**: Displays the chat button accompanied by a "
+"notification text prompt."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:71
+#: e539204cdda64970a6f7196f63219c68
+msgid ""
+"**Open automatically**: Automatically expands the conversational window "
+"upon page load to prompt immediate visitor interaction."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:72
+#: 018c6007d1264c3db7c82996a0b59979
+msgid "**Hide**: Completely hides the live chat button on matching pages."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:73
+#: 4e6e19b8ef964802a140aef096225967
+msgid ""
+"**Chatbot**: Optionally assign a designated automated bot *(such as "
+"`Welcome Bot`)* to engage the visitor on this route before transferring "
+"to human operators."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:74
+#: 114913be70a94f9691935044e548f7b1
+msgid ""
+"**URL Regex**: Enter the target URL path expression *(for example, "
+"`/contactus`)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:75
+#: 8b0baa7643fd4c399f472e18730b5ec5
+msgid ""
+"**Country**: Select a specific country to restrict rule execution "
+"geographically *(requires server GeoIP lookup)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:77
+#: 5aa526dd05ef48f3ad8470753150ca44
+msgid "2. Integrate the Live Chat Widget Across Domains"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:78
+#: 9b4a45dd5dab44ff95a776433b1fc793
+msgid "Review integration methods for native and third-party web properties:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:80
+#: 8cd76c374f9d4a87985ad7e81d9c7877
+msgid ""
+"![Live Chat channel widget tab displaying native setup guide, embed "
+"scripts, and direct support URL](../media/142.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:80
+#: 1d1f406fa801403d893251b076361a0e
+msgid ""
+"Live Chat channel widget tab displaying native setup guide, embed "
+"scripts, and direct support URL"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:82
+#: 9f55cb472b234080bddf2dd9f53b22d0
+msgid ""
+"**Websites Built with CURQ**: Managed directly via **Website** > "
+"**Configuration** > **Settings** under **Email & Marketing**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:83
+#: 849c200d305347dfb590bbb7609dce22
+msgid ""
+"**External Websites**: Copy the provided `<script>` embed code to deploy "
+"the live chat bubble on external non-CURQ domains."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:84
+#: 8fa2a23e4f96472992bb13b2c666eec2
+msgid ""
+"**Direct Shareable URL**: Provides a permanent web chat URL *(e.g., "
+"`https://localhost/im_livechat/support/1`)* for inclusion in email "
+"signatures or direct support correspondence."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:88
+#: 4fd3da66858942379cc6dbe19b574a9f
+msgid "3. Build Automated Chatbot Scripts and Monitor Quality"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:90
+#: 4c95a802ad514ec5a0260ec758471f5a
+msgid "3.1 Conversational Chatbot Builder"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:91
+#: 59d6f37d7a414000a03bdecf6c1a400a
+msgid ""
+"Clicking the **Chatbots** smart button on the channel form opens the "
+"linked automated conversational bot:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:93
+#: 6c04d651ee9b4866a3261e929dc99e09
+msgid ""
+"For chatbot step types, conditional branching rules, and satisfaction "
+"metrics, see [**Website Page, Product, and Reporting Field Definitions"
+"**](../settings-and-fields/05-website-page-product-and-reporting-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:95
+#: 768d92610b56435b88bd3265e5df9689
+msgid ""
+"![Chatbot script builder showing Welcome Bot decision tree, step types, "
+"and answer routing](../media/143.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:95
+#: 9a0ff335711b49689e8c38b9178a4d43
+msgid ""
+"Chatbot script builder showing Welcome Bot decision tree, step types, and"
+" answer routing"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:97
+#: 920da8b1e14a4c9aa3a117ba542f6b92
+msgid ""
+"**Test Button**: Launches an interactive preview window to validate "
+"conversational branches."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:98
+#: b7d3da8dc9d747d3840bdea62e8ce944
+msgid "**Script Structure**:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:99
+#: 47713240438946689d5b5ba78c06619d
+msgid ""
+"**Message**: Bot prompts sent to the visitor *(e.g., `Welcome to "
+"CompanyName!`, `What are you looking for?`)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:100
+#: d3c4eeedacf24d7687109be4d8e02a39
+msgid ""
+"**Step Type**: Functional behavior of the node, including **Text**, "
+"**Question**, **Email**, and **Forward to Operator**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:101
+#: 4f24e5e883704d7db23c83d99ec65774
+msgid ""
+"**Answers**: Interactive clickable choice pills presented to the visitor "
+"*(e.g., `I have a pricing question`, `I am looking for your "
+"documentation`, `I am just looking around`)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:102
+#: 6af11c8cc9054464b5984cc02380c59a
+msgid ""
+"**Only If**: Branch condition evaluating previous visitor selections to "
+"trigger relevant sub-paths."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:104
+#: b5db7de4c23447cb950ac6a1c0b739ab
+msgid "3.2 Monitoring Visitor Chat Sessions"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:105
+#: f43caa7e161d4dbebdc60ccad8d3180d
+msgid ""
+"Clicking the **Sessions** smart button displays the archive of visitor "
+"conversations:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:107
+#: 59a9e9e5dc524f489e4a303cb286ab1f
+msgid ""
+"![Live Chat sessions kanban view displaying visitor records, durations, "
+"dates, operator avatars, and satisfaction icons](../media/144.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:107
+#: 452d5be89f8f429eb0fab1de5ddd89be
+msgid ""
+"Live Chat sessions kanban view displaying visitor records, durations, "
+"dates, operator avatars, and satisfaction icons"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:109
+#: a059c7f32c1e473cbd515a8123e0d1ae
+msgid ""
+"Each session card records the visitor identifier, assigned operator, "
+"total talk duration, timestamp, customer country, and satisfaction "
+"rating."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:111
+#: 2670e12487094d7383f228eb6f477ae0
+msgid "3.3 Customer Satisfaction Ratings"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:112
+#: 7e867a901ad64d77922c003ebe4979de
+msgid ""
+"Clicking the **% Happy** smart button opens the feedback quality "
+"dashboard:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:114
+#: 52db18d39f4d405785a5b1dcb46daced
+msgid ""
+"![Customer satisfaction ratings kanban view displaying operator feedback,"
+" review comments, and sentiment ratings](../media/145.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:114
+#: 5ffae0225aee4eda8d204bf46e25ce51
+msgid ""
+"Customer satisfaction ratings kanban view displaying operator feedback, "
+"review comments, and sentiment ratings"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:116
+#: 329020ee5ad2427f8ae1aa714a393b8c
+msgid ""
+"Tracks operator ratings with positive, neutral, or negative feedback "
+"cards alongside customer feedback notes *(e.g., `Super Job`, `Good Job`, "
+"`Not so good`)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:120
+#: 067790b77aad49ce8fdf5816b02a9277
+msgid ""
+"**Tip (Advised Settings):** Configure automated welcome messages, "
+"fallback email prompts, and clear operating hours on public chat "
+"channels."
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:124
+#: 5b2cb1a85b544fa79deaff8d22d73f45
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:126
+#: 3c93130b67584f62bd8bfb37068af91a
+msgid ""
+"[Track Visitors and Analyze Web Reporting](./13-track-visitors-and-"
+"analyze-web-reporting.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:127
+#: 495505a2f65644c4b0b855c90bf49f73
+msgid ""
+"[Configure Privacy, Cookies, and Compliance Policies](./12-configure-"
+"privacy-cookies-and-compliance.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:128
+#: 7f2e43e732484a9bb90b8cb8c1571db6
+msgid ""
+"[Website Page, Product, and Reporting Field Definitions](../settings-and-"
+"fields/05-website-page-product-and-reporting-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:129
+#: f744b6c4ddd04967b125256813c2a617
+msgid ""
+"[Website Configuration and Domain Settings](../settings-and-fields/01"
+"-website-configuration-and-domain-settings.md)"
+msgstr ""
+

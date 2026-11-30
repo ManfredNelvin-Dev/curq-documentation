@@ -1,0 +1,991 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:1
+#: ce9a661dd27c4c248fff56f624d083e7
+msgid "Import and Reconcile Bank Statements"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:3
+#: f3adb55c1a584e59a0069f1775f71a4b
+msgid ""
+"Import electronic bank statements, register manual bank transaction "
+"lines, match statement transactions against open customer invoices, "
+"vendor bills, and transit payments, and finalize the transition from \"In"
+" Payment\" to \"Paid\" in CURQ Accounting."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:6
+#: 442dcef28de345519a818284a9fedc82
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:7
+#: f0819f1af53d44ee98eca908bd1835f4
+msgid ""
+"Verify that your bank account is configured with an active journal "
+"*(e.g., `Bank`)* in your Chart of Accounts."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:8
+#: d6bbf279f925407bbc12b0950fa3c3e7
+msgid ""
+"Verify that corresponding customer invoices in [**Create and Validate "
+"Customer Invoices**](./01-create-and-validate-customer-invoices.md) or "
+"vendor bills in [**Create and Process Vendor Bills**](./02-create-and-"
+"process-vendor-bills.md) are confirmed and in **Posted** or **In "
+"Payment** status."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:9
+#: 489c4100f10e437b98f3b2041c913e41
+msgid ""
+"If using automated bank synchronization *(e.g., MyPonto or direct banking"
+" feeds)*, ensure your financial institution connection is active and "
+"authorized."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:13
+#: 477bca04fe764e16bc5df7f9db350855
+msgid "1. Bank Statement Entry and Reconciliation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:15
+#: 921485d078324e2ea82c49380ad6dbff
+msgid "1.1 Import Bank Statements Electronically (CAMT, CSV, OFX)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:17
+#: e017b35845b14290a2726859412fbc8c
+msgid "When receiving electronic statement files from your banking institution:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:19
+#: 3d1dcd6f48504208a60b82ab041fc10b
+msgid ""
+"Navigate to **Accounting > Dashboard** (or navigate to **Accounting > "
+"Accounting > Import Statement** from the top navigation bar)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:20
+#: 5ed9b94bca3543ecb261b83c9a10dbcf
+msgid ""
+"If navigating from the dashboard, locate the **Bank** journal card and "
+"click **Import (OCA)**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:21
+#: cd7a3ba7258c4980b49d8ec450819bdc
+msgid "Both entry points open the statement upload wizard:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:23
+#: 3ab6637a43434369841072db9057f48d
+msgid ""
+"![Accounting dashboard showing Bank journal card with Import OCA button "
+"highlighted](../media/017.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:23
+#: 6d3c2364090c482b89b961ce25f5ef53
+msgid ""
+"Accounting dashboard showing Bank journal card with Import OCA button "
+"highlighted"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:25
+#: 20f8c67655814df79ce1381e761d7ebd
+msgid "In the **Import Bank Statement File** dialog:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:26
+#: 6f9a8048d76d422ca9dd97a399f618d9
+msgid ""
+"View the supported formats: **CAMT**, **zipped CAMT**, or select an "
+"existing mapping under **TXT/CSV/XLSX mapping**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:27
+#: c1677fc585cc40c7b4a4ab55ed80adb5
+msgid ""
+"Click **Upload your file** and select the electronic bank statement file "
+"from your workstation."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:29
+#: 7cd487f733aa43968a4f447d8feea01b
+msgid ""
+"![Import Bank Statement File dialog with supported formats and Upload "
+"your file button](../media/018.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:29
+#: f7bc2a0f3e9c482cbf9f46e69fb82f56
+msgid ""
+"Import Bank Statement File dialog with supported formats and Upload your "
+"file button"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:31
+#: a78503624a9e40908b1619657501fe69
+msgid ""
+"Click **Import and Start to Reconcile** (to import and launch the "
+"reconciliation widget immediately) or **Import and View** (to inspect "
+"imported statement records in list view)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:32
+#: 29149a1c294743e0a7029a7e3da62500
+msgid ""
+"CURQ parses the statement lines, records transaction dates, labels, "
+"amounts, and partner bank accounts, and displays the count of lines ready"
+" for reconciliation directly on the Bank dashboard card."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:36
+#: 9611403f21d04fddad40bfe47aec76dd
+msgid "1.2 Enter Bank Transactions Manually"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:38
+#: 6a422a4fd785471bac4c3411181478aa
+msgid ""
+"If electronic statement files are unavailable or you need to record "
+"individual bank adjustments directly:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:40
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:67
+#: 3dd4be9ac0a142d5b8d4575fe42c43a4 c00199eb4ee64db7be3b443d54a716c7
+msgid "Navigate to **Accounting > Dashboard**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:41
+#: 062f55f2a43a41d7948080181a5b92a7
+msgid "On the **Bank** card, click **Transactions**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:43
+#: 81ef5f02a14440d496e132ee1e817fbc
+msgid ""
+"![Accounting dashboard showing Bank journal card with Transactions button"
+" highlighted](../media/019.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:43
+#: 9a262d67fcc64906b1b5b6d1affe4b4a
+msgid ""
+"Accounting dashboard showing Bank journal card with Transactions button "
+"highlighted"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:45
+#: 72f108169415497bac4560218bee56d3
+msgid ""
+"In the **Reconcile bank statement lines** interface, click **Create** in "
+"the upper-left action bar."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:47
+#: 1b381db504f3423a8a9829fae56b9e95
+msgid ""
+"![Reconcile bank statement lines interface showing Create button "
+"highlighted](../media/020.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:47
+#: d7d4ea506ff84c4986bc18250aa3d6b5
+msgid "Reconcile bank statement lines interface showing Create button highlighted"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:49
+#: 1066edd4df9b4cc3ba54df3beb62f00e
+msgid ""
+"In the **Add Bank Statement Line** dialog, configure the transaction "
+"fields:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:50
+#: b1b2c0946e204bc79817dd9018a49b38
+msgid ""
+"**Date**: The execution date recorded on your bank statement *(e.g., "
+"`10/28/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:51
+#: b480ccf448f144469fe9b53466dfb9a3
+msgid ""
+"**Label**: Enter a descriptive memo or structured payment reference "
+"*(e.g., `Wire transfer from Acme Technologies` or `Monthly bank "
+"maintenance fee`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:52
+#: 87b26a28d59d4b5aa28624462bd1305a
+msgid "**Partner**: Select the associated customer or vendor if identified."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:53
+#: 82b91813af8e486eab7d6fa3e0caca01
+msgid ""
+"**Amount**: Enter the transaction value in your journal currency. Use "
+"**positive values** for customer receipts *(e.g., `199.00`)* and "
+"**negative values** for outgoing supplier disbursements or bank fees "
+"*(e.g., `-99.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:54
+#: 5627a939f2004fe4a6687590b9e684af
+msgid ""
+"**Foreign Currency / Amount in Currency**: Configure if recording a "
+"payment executed in a secondary currency."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:55
+#: 0dcc3194362445219e549d6f2f0199c6
+msgid ""
+"**Statement**: Optionally link this line to an existing parent bank "
+"statement batch."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:57
+#: 0a10e375421649c6b1ab47ffbc56e26e
+msgid ""
+"![Add Bank Statement Line dialog with Date, Label, Partner, and Amount "
+"fields](../media/021.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:57
+#: 07955f948ef5450ba2a880947377381e
+msgid ""
+"Add Bank Statement Line dialog with Date, Label, Partner, and Amount "
+"fields"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:59
+#: cf7fb7568a164045a124177774710674
+msgid ""
+"Click **Save**. The line is staged in the reconciliation widget and ready"
+" for matching."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:63
+#: 4211c5a0e1084a6cbe4f2428b895408e
+msgid ""
+"1.3 Reconcile Bank Lines to Transition Documents from \"In Payment\" to "
+"\"Paid\""
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:65
+#: 04275aec40834f208ce828cc7baf32af
+msgid ""
+"When payments have already been registered via the **Pay** button on "
+"invoices or vendor bills, funds sit in a transitory clearing account "
+"*(Outstanding Receipts or Outstanding Payments)* in **In Payment** "
+"status. Reconciling matches the actual bank movement against that "
+"clearing entry to officially close the transaction:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:68
+#: a431091fecdc4debbf06565354f5b8cc
+msgid ""
+"On your **Bank** journal card, click **Reconcile X Items** *(e.g., "
+"**Reconcile 1 Items**)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:70
+#: 36e05d76f6c541d2aae9f2a85d01a039
+msgid ""
+"![Accounting dashboard showing Bank card with Reconcile 1 Items button "
+"highlighted](../media/023.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:70
+#: 0f33950064ff4c9a8cba1a66a869c86c
+msgid ""
+"Accounting dashboard showing Bank card with Reconcile 1 Items button "
+"highlighted"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:72
+#: b0a3dd9ac0e84aea9c9b1d7ebacecb4f
+msgid "The reconciliation interface displays two primary panels:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:73
+#: e3928da900f14607892e70d84a9d6f4a
+msgid ""
+"**Left Panel**: The imported or entered bank statement lines *(e.g., "
+"`10/28/2026 - Acme Technologies - Fairphone Payment - $ 199.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:74
+#: a6acb422a3f24eb3800261a5b2a610e4
+msgid ""
+"**Right Panel**: Matching ledger propositions identified by CURQ, along "
+"with open payable and receivable items for the selected partner *(e.g., "
+"`BILL/2026/10/0001`, `INV/2026/00005`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:75
+#: 1c9761fe6f5a4a2ea08b035fdc5b7221
+msgid "Select the bank statement transaction line on the left."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:76
+#: 39594b8febf04aa6992635806229bddb
+msgid ""
+"In the open items list under the **Reconcile** tab, select invoice "
+"**`INV/2026/00005`**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:77
+#: e390fd3812a349ac8b1db83423d6c739
+msgid ""
+"The invoice moves into the upper counterpart pane under `1101010 "
+"Handelsdebiteuren nominaal` with a balanced credit of `€ 199.00`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:78
+#: b13e127c69e84d88851ce58076888592
+msgid "The dark blue **Validate** button activates in the top action bar."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:80
+#: b091567c48a1456aa84eb7fcf16da820
+msgid ""
+"![Bank statement reconciliation interface showing matched invoice "
+"INV/2026/00005 and Validate button](../media/024.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:80
+#: dbee94a0de8b48e9a3ef3b4a0bf9833d
+msgid ""
+"Bank statement reconciliation interface showing matched invoice "
+"INV/2026/00005 and Validate button"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:82
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:115
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:141
+#: 0061ab503cb24d85b03185954488b20c 38cb2390c2b54a6a964c332ec2c08089
+#: cfbddb5712214d1c8c6cf7c4e38bc7dc
+msgid "Click **Validate**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:83
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:116
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:142
+#: 986fdedffa6a433bb7bf798d51ae661e a939b373dd134db8a35500538fde3ffa
+#: daecf03ee14d423a8f574405ff40c264
+msgid "**Observe the result**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:84
+#: 51ad9e7ee7b048f7bfb3ac6fa51d6d7c
+msgid ""
+"In the reconciliation interface, the statement line updates with a green "
+"**Reconciled** badge in the left panel."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:85
+#: ddeff93923784e2e98737d73e06defa6
+msgid ""
+"Action buttons appear in the upper action bar: **Unreconcile** (to "
+"reverse the match if needed), **To Check** (to flag for auditor review), "
+"and **View move** (to inspect the generated journal entry)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:86
+#: a7c04cef29f84ecd8de8b35a7c0ac3a8
+msgid ""
+"The transitory clearing balance is cleared and offset against the bank "
+"account *(e.g., `1002010 Rekening-courant bank`)*, assigning a sequence "
+"number *(e.g., `BNK1/2026/00001`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:88
+#: 2776e3fbb8a94b25a4c4ca144234c257
+msgid ""
+"![Reconcile bank statement lines interface showing Reconciled badge, "
+"Unreconcile button, and View move](../media/022.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:88
+#: 3f2be47574be433baa8ba2f23fb22471
+msgid ""
+"Reconcile bank statement lines interface showing Reconciled badge, "
+"Unreconcile button, and View move"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:90
+#: 8f92c9f28e1d4eaea3c00ef9377ce84b
+msgid ""
+"Open the customer invoice *(e.g., `INV/2026/00005`)* in **Customers > "
+"Invoices** and refresh the page. The green **IN PAYMENT** banner is "
+"replaced by the green **PAID** ribbon, the **Amount Due** recalculates to"
+" `€ 0.00`, and the chatter log records the event: `Payment Status: In "
+"Payment -> Paid`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:92
+#: 56ea6abc144c41bf985b9f6d33f0099b
+msgid ""
+"![Customer invoice in Paid state showing Paid ribbon and zero amount "
+"due](../media/025.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:92
+#: 4b62f8d687a74a03830045cf880a6563
+msgid "Customer invoice in Paid state showing Paid ribbon and zero amount due"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:94
+#: 74e57259f1564873b345119b65fd6420
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Statutory Tax Statement and ICP Field "
+"Definitions](../settings-and-fields/03-statutory-tax-statement-and-icp-"
+"field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:98
+#: 7a8c6084906546f4816227344917eb98
+msgid "2. Match Bank Statement Lines Directly Without Prior Payment"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:100
+#: 0c183efc26de40ef8e86cb9ffabc1b03
+msgid ""
+"If you do not register payments in advance via the **Pay** button and "
+"prefer to settle invoices directly upon bank statement arrival:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:102
+#: 50a8b7fb6ac44e8a9aa0e0ef068c3e1f
+msgid ""
+"Create or import the incoming bank transaction line *(e.g., `€ 209.00` "
+"from `Acme Technologies`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:104
+#: 785bb8d6e89e49b9b47d1a5f1c65ed5b
+msgid ""
+"![Add Bank Statement Line dialog with Date, Partner, and "
+"Amount](../media/026.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:104
+#: e63321dd39b64c0cb5610f7370315289
+msgid "Add Bank Statement Line dialog with Date, Partner, and Amount"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:106
+#: 91513d12121f4350982e393f8d6930d9
+msgid ""
+"Open the reconciliation interface from **Accounting > Dashboard > Bank > "
+"Reconcile Items** (or via **Transactions**)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:107
+#: 681473825ead43ad9bbbed46d3acf62f
+msgid ""
+"Select the unreconciled bank transaction line on the left *(e.g., "
+"`Fairphone Black - $ 209.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:108
+#: 6334195a24f446f0850a4a4d8b8a56e6
+msgid ""
+"Under the **Reconcile** tab, CURQ displays matching open customer "
+"invoices or vendor bills for the selected partner."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:109
+#: 6a6cc3193a5f487789ccfbac8621f83f
+msgid "Select the matching open invoice *(e.g., `INV/2026/00003`)*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:110
+#: 010879a1efad47e1a33ed2588e317d52
+msgid ""
+"The invoice line is added to the counterpart proposition under `1101010 "
+"Handelsdebiteuren nominaal` with a balanced credit of `€ 209.00`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:111
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:168
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:189
+#: 3280d888c5344dc4af8e2abd70c4c4d9 33dee61ea4144369bdb07361f44d56e8
+#: a5ebf888a7444cfba45970ab56b9e7c3
+msgid "The balance difference resolves to `€ 0.00`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:113
+#: 3640c74aa81844308855000c83acd7e4
+msgid ""
+"![Reconciliation interface showing bank line matched directly against "
+"unpaid invoice INV/2026/00003](../media/027.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:113
+#: e0bd7508cd454139ab467ac3ee49c6ca
+msgid ""
+"Reconciliation interface showing bank line matched directly against "
+"unpaid invoice INV/2026/00003"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:117
+#: 921a2407fb784cbd88a9736b2a3864a0
+msgid ""
+"Open the customer invoice *(e.g., `INV/2026/00003`)* under **Customers > "
+"Invoices**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:118
+#: dbec41f43f2b4ea5ac1fd2b282d2c6dd
+msgid ""
+"The invoice displays the green **PAID** ribbon directly, with **Amount "
+"Due** reduced to `€ 0.00`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:119
+#: 5fb99c22972444bc80905683e582b08d
+msgid ""
+"In the chatter history, notice the transition: `Payment Status: Not Paid "
+"-> Paid`, confirming that the invoice was settled directly by the bank "
+"statement without passing through the transitory \"In Payment\" stage."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:121
+#: d4541aea7ecc4764a8d99a0469e97224
+msgid ""
+"![Customer invoice INV/2026/00003 settled directly to Paid status via "
+"bank statement matching](../media/028.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:121
+#: 8226dba6a58b4297bf7d8f811ceddfea
+msgid ""
+"Customer invoice INV/2026/00003 settled directly to Paid status via bank "
+"statement matching"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:125
+#: fbef24b707dc468fa8e059b4ca084cd5
+msgid "3. Reconcile Direct Expenses and Bank Fees Without Invoices"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:127
+#: ec3e79548fb944389a403f0105639b44
+msgid ""
+"For operational expenses that do not generate vendor bills *(such as "
+"monthly bank maintenance fees, interest charges, or direct debit "
+"subscriptions)*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:129
+#: 1a0448daef1f41b783ff0add7cd9c2f3
+msgid ""
+"In the bank journal, create or import the negative fee transaction line "
+"*(e.g., `-€ 15.00` for monthly account maintenance, leaving Partner and "
+"Statement blank)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:131
+#: c1115e2a6c2d4d67a85f658b741cc4ff
+msgid ""
+"![Add Bank Statement Line dialog configured for bank fee with negative "
+"amount](../media/029.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:131
+#: 5253b9c9310f4764a457e900f8e240b1
+msgid ""
+"Add Bank Statement Line dialog configured for bank fee with negative "
+"amount"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:133
+#: bf8e01abd652400786a1f9a2b31e8716
+msgid ""
+"In the reconciliation interface, select the debit transaction line on the"
+" left *(e.g., `Monthly bank fee - € 15.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:134
+#: 39fa352c93224711bac5cde62cb00dcc
+msgid "Allocate the expense using one of two methods:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:135
+#: e99260a8f8b14a4388cce06311288688
+msgid ""
+"**Preset Button (Recommended)**: Click the **Bankkosten** preset button "
+"above the tabs. CURQ instantly populates the counterpart line allocating "
+"the debit of `€ 15.00` directly to the bank charges expense account "
+"`4210040 Bankkosten`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:136
+#: 13d55dc059044c9ab0203866d3094408
+msgid ""
+"**Manual Operation**: In the right panel, select the **Manual "
+"Operations** tab. In the **Account** field, select `4210040 Bankkosten` "
+"(or another appropriate general ledger expense account). Confirm or "
+"adjust the line label and taxes."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:137
+#: c6ca1e94766b47efb0f66070f5c183fd
+msgid "Confirm that the balance difference equals zero."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:139
+#: 0b03dfbe4aef4047a49a813cffc94699
+msgid ""
+"![Bank statement reconciliation interface showing Bankkosten preset "
+"matched against account 4210040 Bankkosten](../media/030.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:139
+#: a6330b71b33846e383b5cd579b6347f1
+msgid ""
+"Bank statement reconciliation interface showing Bankkosten preset matched"
+" against account 4210040 Bankkosten"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:143
+#: 3a19f7e389ad441e9c42049822251517
+msgid ""
+"The statement line updates with a green **Reconciled** badge in the left "
+"panel."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:144
+#: f88a63b7d4e346cf89f1c8217d706aa9
+msgid ""
+"Action buttons appear in the top action bar: **Unreconcile** (to reverse "
+"the entry), **To Check** (to flag for review), and **View move** (to "
+"inspect the posted journal entry `BNK1/2026/00003`)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:145
+#: 0336e7897f53410e961e2f60f8b50245
+msgid ""
+"When all pending bank statement lines are cleared, CURQ displays the "
+"completion illustration: *Well done! Everything has been reconciled*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:147
+#: 32e58a2549d543d8956b9b45b20b6470
+msgid ""
+"![Reconciliation interface showing bank fee reconciled against Bankkosten"
+" with green Reconciled badge](../media/031.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:147
+#: 34d1f5ee023a44db9d7808f5e51eb26c
+msgid ""
+"Reconciliation interface showing bank fee reconciled against Bankkosten "
+"with green Reconciled badge"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:149
+#: e6bd989fc5704981b5ae3ca6c0382a3d
+msgid ""
+"Click **View move** to inspect the underlying journal entry *(e.g., "
+"`BNK1/2026/00003`)*. The chatter audit trail confirms CURQ cleared the "
+"temporary bank suspense item and posted a direct debit of `€ 15.00` to "
+"`4210040 Bankkosten` offset by a credit of `€ 15.00` to `1002010 "
+"Rekening-courant bank`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:151
+#: acdb535fbe1e4f439fdbf84e7c120f47
+msgid ""
+"![Posted journal entry for bank fee showing debit to Bankkosten and "
+"credit to bank account](../media/032.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:151
+#: 3b2a683a5bf04bff87d4acf4c420a59e
+msgid ""
+"Posted journal entry for bank fee showing debit to Bankkosten and credit "
+"to bank account"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:155
+#: 34f46e3093bc466f8964df035449733d
+msgid "4. Reconcile Internal Transfers Between Company Accounts"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:157
+#: 215ef8ece4244ee08cc920722044148e
+msgid ""
+"When transferring liquidity between two accounts managed within CURQ "
+"*(such as transferring funds from your Bank account to your Cash "
+"register, or between checking and savings accounts)*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:159
+#: 0254972246e84c2d8a34cdede0e0a428
+msgid "4.1 Phase 1: Reconcile the Outgoing Transaction on the Source Account"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:161
+#: faa8f980cf354d2887232965e7a60df6
+msgid ""
+"In the source account *(e.g., Bank)*, create or import the outgoing "
+"transfer line *(e.g., `-€ 50.00` with label `Transfer to Cash`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:163
+#: 7cf31fabbeed4db0b46478afa4d428ec
+msgid ""
+"![Add Bank Statement Line dialog for internal transfer "
+"withdrawal](../media/033.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:163
+#: 545ebf9ab6f24e9eb4537eac20040340
+msgid "Add Bank Statement Line dialog for internal transfer withdrawal"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:165
+#: 36971991f202430abc0f44dcd76032d5
+msgid ""
+"Open the reconciliation interface for the source journal and select the "
+"outgoing transaction line on the left."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:166
+#: 178d74337b3643dab48d8f469f0ab44b
+msgid ""
+"Click the **Kruisposten** *(or **Internal Transfers**)* preset button "
+"above the tabs."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:167
+#: 08c1d9e775c34443834400febc04b247
+msgid ""
+"CURQ automatically creates the counterpart line allocating the debit of "
+"`€ 50.00` to the transit clearing account `1003010 Stortingen onderweg`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:170
+#: 11a322bcb3644cf69d5506ba064737b4
+msgid ""
+"![Reconciliation interface showing outgoing transfer matched against "
+"transit account 1003010 Stortingen onderweg](../media/034.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:170
+#: fc5913b941604523a769b6f48dfbb79d
+msgid ""
+"Reconciliation interface showing outgoing transfer matched against "
+"transit account 1003010 Stortingen onderweg"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:172
+#: dbed101d866f48039f28251efa826113
+msgid ""
+"Click **Validate**. The source bank balance is reduced and the funds are "
+"parked in the transit clearing account."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:174
+#: 5f1a29dc48e547a8a1e18a1818d70cbc
+msgid "4.2 Phase 2: Reconcile the Incoming Transaction on the Destination Account"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:176
+#: 3e68e50d0315430d8451e2543fa2392c
+msgid ""
+"In the destination journal *(e.g., Cash)*, open or create the cash "
+"register *(e.g., `CSH/2026/0001`)*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:177
+#: 29be44c7b58b4bdd9e6a8cc2733e9d2e
+msgid "**Starting Balance**: `€ 0.00`"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:178
+#: 5ef45b768f3e494a809d05a6bd0d7236
+msgid "**Ending Balance**: `€ 50.00`"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:179
+#: 4a3efee00c0b4aa3b75d7572dc75cc5e
+msgid ""
+"**Add a line**: Date `10/28/2026`, Label `Cash received from Bank`, "
+"Amount `€ 50.00`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:180
+#: 199aa6f4b32d42f6bc6854f51a02c395
+msgid "Click **Save**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:182
+#: 7cb8be0265fa45d0a8af01d974aede2b
+msgid ""
+"![Cash Register record showing balanced 50.00 incoming transfer "
+"line](../media/035.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:182
+#: 8249e3251ca54ec480108974187882b9
+msgid "Cash Register record showing balanced 50.00 incoming transfer line"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:184
+#: a2757a922f5c44318c9446fafdb28e32
+msgid ""
+"Open the destination journal reconciliation screen *(via the "
+"**Transactions** stat button on the register or **Accounting > Dashboard "
+"> Cash > Reconcile Items**)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:185
+#: 3890931d2fe5489cb51543f48dfcd144
+msgid "Select the incoming `€ 50.00` transaction on the left."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:186
+#: a38121562f444d47b6f3630903fef581
+msgid ""
+"Under the **Reconcile** tab, CURQ automatically detects the open "
+"counterpart entry waiting in `1003010 Stortingen onderweg` *(created by "
+"Bank entry `BNK1/2026/00004`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:187
+#: e93cb13da67b4ef4994e78af5033249d
+msgid "Select the counterpart line:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:188
+#: 657b1d28f2a24ce1900fc8e22a3d957d
+msgid ""
+"The counterpart row for `1003010 Stortingen onderweg` is credited `€ "
+"50.00`, offsetting the `€ 50.00` debit on `1001010 Kas`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:191
+#: d078fcc7092344ada4b759f575d40fe3
+msgid ""
+"![Reconciliation interface showing Cash entry matched against Bank "
+"transfer clearing entry](../media/036.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:191
+#: fd51d300c6ec4fc2b2349fca13e9a547
+msgid ""
+"Reconciliation interface showing Cash entry matched against Bank transfer"
+" clearing entry"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:193
+#: 1c50afc83d784dc998bfe637a8c9cef6
+msgid ""
+"Click **Validate**. The destination account balance increases and the "
+"transit clearing account returns to zero, completing the inter-account "
+"transfer loop."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:197
+#: 159b8b79a2d642be9f82755fa4239ff8
+msgid "5. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:199
+#: dea8607c5f8645959d4d02f2aeb8395f
+msgid ""
+"**Partial Bank Reconciliation**: If a customer wire transfer covers only "
+"part of an open invoice, select the invoice in the reconciliation "
+"interface. CURQ applies the statement amount against the invoice and "
+"prompts you to choose whether to keep the remainder open as **Partial "
+"Payment** or post the difference to a designated write-off account."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:200
+#: e44ed74b12da4ec1b51157e4670130dd
+msgid ""
+"**Payment Difference Due to Bank Surcharges**: If an international wire "
+"incurs an intermediary bank charge resulting in a slight discrepancy "
+"*(e.g., invoice is `€ 100.00` but bank statement shows `€ 95.00`)*, "
+"select the invoice and use the **Manual Operations** tab to allocate the "
+"`€ 5.00` difference directly to `Bank Charges`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:201
+#: d0cde7baf014411f8c3544d19ad9ba66
+msgid ""
+"**Reversing an Erroneous Reconciliation**: If a transaction was "
+"reconciled against the wrong invoice or partner, open **Accounting > "
+"Dashboard**, click the three dots on the Bank card, and select "
+"**Transactions**. Filter by **Reconciled**, open the target transaction "
+"line, and click **Unreconcile**. The transaction returns to unreconciled "
+"status and the linked invoice reverts to **In Payment** or **Posted**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:202
+#: 9ec77fd7a96e4e7797db782e2eb05b4f
+msgid ""
+"**Marking Questionable Lines as \"To Check\"**: If an unexpected deposit "
+"or withdrawal appears without identification, select the transaction line"
+" in the reconciliation interface and click **To Check**. This flags the "
+"entry across reports and dashboards for senior auditor review without "
+"stopping other reconciliations."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:206
+#: f8c3c0bb2b64422cb74acfe22ed7f855
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:208
+#: 140381dd519c4e698d0fe6a41efa8be2
+msgid "[Register and Reconcile Payments](./03-register-and-reconcile-payments.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:209
+#: 164fb7772c5042c58bba0c97ff70c324
+msgid ""
+"[Payment, Bank, and Journal Entry Field Definitions](../settings-and-"
+"fields/04-payment-bank-and-journal-entry-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:210
+#: 8a149bde3bc9491c8b27ecabd6569eab
+msgid ""
+"[Create and Validate Customer Invoices](./01-create-and-validate-"
+"customer-invoices.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:211
+#: 1e1ea25adf154f9fb84426b18afbcdae
+msgid "[Create and Process Vendor Bills](./02-create-and-process-vendor-bills.md)"
+msgstr ""
+

@@ -1,0 +1,360 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:1
+#: 502b88c4eba04dae8bc4dfe8498d3df7
+msgid "Analyze Project Performance and Reporting"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:3
+#: 015a52d60725453f8f5d90ddeba8567f
+msgid ""
+"This guide outlines procedures for generating multi-dimensional project "
+"analytics, tracking labor capacity, auditing task distributions, and "
+"monitoring delivery schedules using the **Reporting** engine in CURQ "
+"Project."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:6
+#: 0951c84c4faa42bca81d369a6d4babd8
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:7
+#: 86f7f52697c04b65bdd5de7891d9df82
+msgid "Operational access to CURQ Project with reporting permissions."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:8
+#: 4a39c49822154396b0f7530f8bfb3d1d
+msgid ""
+"Populated project workspaces with active or completed tasks and logged "
+"timesheets."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:12
+#: c6f5cff7de2343edb7edaa10ebcc4ff3
+msgid "1. Analyze Project Performance and Reporting"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:14
+#: 589b047e6ce441c2b18e0d8c74f4428b
+msgid "1.1 Analyze Task Volume and Distribution in Graph View"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:16
+#: 793b7ebda0f640b1a470788d9709bcb1
+msgid ""
+"Graph view provides high-level visual summaries of project workload "
+"balance and stage progression:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:18
+#: d9bcb9570ffb4301a1a9f79fd17b36d5
+msgid "In the top navigation bar, click **Reporting**:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:19
+#: f2dee892befc4e84baa711ab86e56e56
+msgid "CURQ opens the **Tasks Analysis** dashboard in Graph view by default:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:21
+#: 7baa180cf7194d0f9e13d5050588b833
+msgid ""
+"![CURQ Tasks Analysis graph view displaying task counts across "
+"Development, Internal, and Website Redesign projects with "
+"trendline](../media/017.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:21
+#: 3e15aa2a36854e17b10d3ba5db416762
+msgid ""
+"CURQ Tasks Analysis graph view displaying task counts across Development,"
+" Internal, and Website Redesign projects with trendline"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:23
+#: e7ca995723434865b135e9e00113cedb
+msgid "Select presentation formats from the graph controls bar:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:24
+#: 890124ffdfe54fe297d33f76bd6eb8bf
+msgid ""
+"**Bar Chart**: Default vertical representation comparing task volumes "
+"across projects."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:25
+#: c5dc77977da148cea8741d7a9b149ce1
+msgid ""
+"**Line Chart**: Velocity trajectory visualizer highlighting task creation"
+" and completion rates over time."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:26
+#: 3895ded161c04143909e136df2c51028
+msgid ""
+"**Pie Chart**: Proportional breakdown illustrating portfolio share by "
+"project or department."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:27
+#: 94ddf14796764a62840319db6b4336ce
+msgid ""
+"**Stacked Chart**: Layers stage distributions *(e.g., `None`, `Internal`,"
+" `To Do`)* within project columns."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:28
+#: 56f77e604fac4f72845a862c4306950c
+msgid "Apply analytical sorting:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:29
+#: ab638836ad3545b29b8bb017389f92d9
+msgid ""
+"Click the **Ascending** or **Descending** sort icons to rank projects by "
+"workload volume."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:30
+#: 63aaf47215704002ad12c81abde1e8f9
+msgid "Inspect the black trendline connecting project volume nodes."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:32
+#: b8be45b6ceac45679dc7d539acf200c3
+msgid ""
+"For a detailed explanation of graph modes, pivot matrix metrics, and "
+"Gantt timeline elements, see [**Tasks Analysis Graph View Data Dictionary"
+"**](../settings-and-fields/05-project-reporting-and-analytics-field-"
+"definitions.md#2-tasks-analysis-graph-view-data-dictionary), [**Tasks "
+"Analysis Pivot Matrix Data Dictionary**](../settings-and-fields/05"
+"-project-reporting-and-analytics-field-definitions.md#3-tasks-analysis-"
+"pivot-matrix-data-dictionary), and [**Tasks Analysis Gantt Timeline Data "
+"Dictionary**](../settings-and-fields/05-project-reporting-and-analytics-"
+"field-definitions.md#4-tasks-analysis-gantt-timeline-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:36
+#: 13a8f0d920a344a0920a89e2d7d29a42
+msgid "1.2 Cross-Tabulate Capacity and Hours in Pivot View"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:38
+#: 9cc15355a416474b9eb4031595f5c0d0
+msgid ""
+"Pivot view provides multi-dimensional analytical matrixes for evaluating "
+"capacity budgets, remaining hours, and project overtimes:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:40
+#: bdf1e18245974573a27079afd7c2a82d
+msgid "In the upper-right view switcher, click the **Pivot View** icon:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:41
+#: f508131fe5b44b13b0b12e4bf214cb42
+msgid "CURQ renders the **Tasks Analysis** cross-tabulation table:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:43
+#: 62faeedcf4ee43e7a9be7c8b60b54c7b
+msgid ""
+"![CURQ Tasks Analysis pivot matrix table displaying Count, Allocated "
+"Time, Time Remaining, and Overtime across projects](../media/018.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:43
+#: 73340bad8db24bec823522e9a18fd6c8
+msgid ""
+"CURQ Tasks Analysis pivot matrix table displaying Count, Allocated Time, "
+"Time Remaining, and Overtime across projects"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:45
+#: 7961b614f1794136b47cf09964a1558f
+msgid "Configure aggregation metrics via **Measures**:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:46
+#: d059152c15ff449db56911bab0ea66db
+msgid "**Count**: Total quantity of tasks assigned to each project."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:47
+#: 9b93be5ea6004128939e7b8ea4bb22ed
+msgid "**Allocated Time**: Budgeted baseline hours planned for delivery."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:48
+#: 7fdc3d5e8d9d44898ff7236194e7b376
+msgid "**Time Remaining**: Outstanding hours before reaching budgeted capacity."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:49
+#: a059023945c04c5fbdbb14cec12a516d
+msgid "**Overtime**: Logged labor hours exceeding initial allocations."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:50
+#: 3a20294d57ee4f25a93db54cbda1756c
+msgid "Structure the matrix layout:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:51
+#: 008543bc02f1448bacca98c74df6e97b
+msgid "Click **Flip axis** to swap rows and columns."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:52
+#: 8ec34239257947b5b1c46a1ae1f8743c
+msgid ""
+"Click **Expand all** to unpack sub-groupings by department, stage, or "
+"specialist."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:53
+#: 9d951b6675544ae98d6255f7d1692c00
+msgid ""
+"Click **Download / Export** to export the pivot matrix as an XLSX "
+"spreadsheet for executive reporting."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:57
+#: 7500db9989654af9b35bf217e2ef68a5
+msgid "1.3 Track Project Milestones in Gantt Timeline View"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:59
+#: 5f8d9e13b8684213806f47e7094fe4db
+msgid ""
+"Gantt view plots task schedules on a chronological timeline to identify "
+"delivery overlaps and deadline constraints:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:61
+#: d817430285f5437ebd3912662678df28
+msgid ""
+"In the upper-right view switcher, click the **Gantt View** icon *(far "
+"right)*:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:62
+#: 5d2dc6cae365418eb0f1789d0594c251
+msgid "CURQ displays the interactive horizontal scheduling grid:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:64
+#: 4ee582882af14d8888461197ec416a7f
+msgid ""
+"![CURQ Tasks Analysis Gantt timeline view plotting project tasks across "
+"daily calendar blocks with current day red marker](../media/019.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:64
+#: 1a1a445b2bb547a1ac40b5ffeb514e5f
+msgid ""
+"CURQ Tasks Analysis Gantt timeline view plotting project tasks across "
+"daily calendar blocks with current day red marker"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:66
+#: 58fced4e059e40b485ac55505f3be443
+msgid "Adjust the temporal resolution:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:67
+#: d798e6dcd5d04d2c9ad352b638d2262a
+msgid ""
+"Toggle between **Today**, **Day**, **Week**, **Month**, and **Year** "
+"scales."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:68
+#: 91e78195163047aeb4c18e9c9fcdd2cb
+msgid "Review schedule elements:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:69
+#: bbf5e95a2f924a7d85656df3ccba1bd4
+msgid ""
+"**Project Grouping Rows**: Tasks grouped by workspace *(e.g., "
+"`Development`, `Internal`, `Website Redesign`, `UNASSIGNED`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:70
+#: 711f10707b8f426d9757e356b717ae61
+msgid ""
+"**Current Day Marker**: Vertical red guide line indicating today's "
+"operational date *(e.g., `Wed 4`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:71
+#: 8938d3bf0f014741af9c355729c55386
+msgid ""
+"**Task Delivery Blocks**: Visual bars representing scheduled durations "
+"*(e.g., `Design Responsive Homepage Layout`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:72
+#: c758bebb88b14ead947b8740da9eafb5
+msgid ""
+"Reschedule deliverables by clicking and dragging task blocks across "
+"calendar days."
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:76
+#: a76605f7d965452a96a6049bdca4dc35
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:78
+#: 60cdaa63666b43c6ab68fb09ed21c32b
+msgid ""
+"[Project Reporting and Analytics Field Definitions](../settings-and-"
+"fields/05-project-reporting-and-analytics-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:79
+#: 3dfb56f8134a42829646940eda4922a8
+msgid ""
+"[Filter and Export Cross-Project Tasks](./08-filter-and-export-cross-"
+"project-tasks.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:80
+#: c230fa2ceca34f5d9f62fa8400bb0e53
+msgid ""
+"[Track Task Time and Manage Timesheets](./06-track-task-time-and-manage-"
+"timesheets.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:81
+#: 243f275742124b958685a03c649d5e0f
+msgid ""
+"[Understanding Timesheet Costing and Project Profitability](../core-"
+"concepts/02-understanding-timesheet-costing-and-project-profitability.md)"
+msgstr ""
+

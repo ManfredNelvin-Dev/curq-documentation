@@ -1,0 +1,269 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:1
+#: 20f18e23164848438119e1c44ad7e8fb
+msgid "Understanding Reordering Rules and Lead Times"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:3
+#: 4a087a0aec014b248749c9025f04118e
+msgid ""
+"Maintaining optimal inventory requires balancing product availability "
+"against working capital expenditure. Stockouts result in missed delivery "
+"deadlines and dissatisfied customers, while excessive stock inflates "
+"storage costs and depreciation. In CURQ Inventory, replenishment is "
+"governed by automated reordering rules, safety stock thresholds, and "
+"multi-tier lead time calculations."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:5
+#: 84761f8a84be471aa6025e02564a1496
+msgid ""
+"This document explains the conceptual mechanics of minimum and maximum "
+"stock rules, replenishment scheduling triggers, and supply chain lead "
+"times."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:9
+#: 07a01f57d5b045dbab846d4f2ec2a561
+msgid "1. The Min/Max Reordering Rule Model"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:11
+#: 87f7b51db5e74c3888fa7318349d3bdd
+msgid ""
+"CURQ evaluates inventory replenishment through continuous stock level "
+"surveillance:"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:13
+#: 9232ecefe51b474785c4c0727995d463
+#, python-brace-format
+msgid ""
+"\\text{Forecasted Stock} = \\text{Quantity On Hand} + \\text{Incoming "
+"Stock} - \\text{Outgoing Stock}"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:26
+#: ca51756b491d43ac8063cba17e5afe3d
+msgid "1.1 Core Replenishment Thresholds"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:27
+#: 18c1b25266114bc5b0cfbd4e235b815e
+msgid ""
+"**Minimum Quantity (Trigger Threshold)**: The critical safety stock "
+"floor. When forecasted inventory dips below this level, CURQ "
+"automatically initiates a replenishment order."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:28
+#: 9d81d491a1de469291b198e5a0a6bf9a
+msgid ""
+"**Maximum Quantity (Target Ceiling)**: The target replenishment volume. "
+"CURQ calculates the exact order quantity necessary to bring inventory "
+"back up to this ceiling without overstocking."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:29
+#: 0e8f74ed031643798ec887c2af1fe8f2
+msgid ""
+"**Quantity Multiple (Packaging Constraint)**: Supplier packaging batch "
+"sizes *(e.g., ordering in multiples of 10 or pallet increments of 50)*. "
+"CURQ rounds calculated replenishment quantities up to the nearest valid "
+"multiple."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:33
+#: ff437b3764ad4826a1e4b7c0ee44bc58
+msgid "2. Make to Stock (MTS) versus Make to Order (MTO)"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:35
+#: 52bc3e45757e44e88c35f4bcfa9f9e7a
+msgid ""
+"Enterprises apply distinct fulfillment strategies depending on product "
+"velocity and customization requirements:"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:15
+#: 78afe4b6e362425aaa5da43576427fdc
+msgid "Dimension"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:15
+#: 3536e0c069834c7facddce3ef0742b41
+msgid "Make to Stock (MTS)"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:15
+#: bbb6f583942a4c2881d0d5805ee663db
+msgid "Make to Order (MTO)"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:15
+#: d6db8e7a35204ee28b5bf639c73b411f
+msgid "**Trigger Mechanism**"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:15
+#: 71cf923a4aed4e9f9c05a0c125c1ab4f
+msgid "Replenishment rules based on historical demand forecasts."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:15
+#: ac55c0174db04525881be3bc21b66e6e
+msgid "Direct customer sales orders generating automated procurements."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:15
+#: fbe905dcfd1545999b93538f9d15884e
+msgid "**Inventory State**"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:15
+#: 06632f3307db465d915ee154edae9582
+msgid "Products held in `WH/Stock` ready for immediate picking."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:15
+#: e1810751fd4c46e08a5179d86dcfd25e
+msgid "Products ordered or manufactured only after a sales order is confirmed."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:15
+#: da7e55e3c16a4365a30ac68b271c7fb3
+msgid "**Lead Time Impact**"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:15
+#: 8e9870d7fa374ba7be4ed9feee821996
+msgid "Immediate fulfillment; zero procurement waiting time for buyer."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:15
+#: fbb5ed6fb32240508b717a49634734f2
+msgid ""
+"Customer fulfillment timeline includes complete vendor production and "
+"transit lead times."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:15
+#: e74aee676bd545ddaf23d93324a3d3f0
+msgid "**Risk Profile**"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:15
+#: d442ccf2cae3476cab6db2d105e5d7a0
+msgid "Inventory holding costs and obsolescence risk."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:15
+#: d579faf66c5e4eb483bced613ccc8fb6
+msgid ""
+"Risk of stockout or supplier fulfillment delays impacting delivery "
+"promises."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:46
+#: 775262b88b1545369806b6f46b57ad31
+msgid "3. Cumulative Supply Chain Lead Times"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:48
+#: b924222434764fdda5fbf647c8ddbcc7
+msgid ""
+"Accurate delivery promises require cumulative calculation across each "
+"stage of procurement and physical handling:"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:63
+#: d223c337da3846d292dbfa4325880043
+msgid ""
+"**Vendor Lead Time**: Calendar days required by the supplier to "
+"manufacture and ship goods to your receiving dock."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:64
+#: e7a65f0dd2a6420e83ee8a54eb7848a2
+msgid ""
+"**Reception Lead Time (Warehouse Intake)**: Dwell time required by "
+"receiving teams to unload, inspect, barcode, and transfer goods from "
+"`WH/Input` to `WH/Stock`."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:65
+#: 8d4a7cd0ce3445878bd7a1972ea76c50
+msgid ""
+"**Customer Lead Time (Fulfillment)**: Transit duration required by "
+"freight logistics providers to deliver packaged shipments to the customer"
+" address."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:66
+#: b6a198e259af4757855de045f29a19c0
+msgid ""
+"**Security Lead Time (Safety Buffer)**: Strategic margin added to "
+"customer commitments to protect against unforeseen transit bottlenecks."
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:70
+#: 6a82e057a0ba4de3bb7434cc9dc20143
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:72
+#: f369a9af47ea4f05a67fa27ce7f620f4
+msgid ""
+"[Manage Replenishment and Automated Reordering Rules](../task-guides/09"
+"-manage-replenishment-and-automated-reordering-rules.md)"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:73
+#: 7ae6cc1b03704f539cbcfcbfac726983
+msgid ""
+"[Replenishment and Reordering Rules Field Definitions](../settings-and-"
+"fields/04-replenishment-and-reordering-rules-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:74
+#: c6e056ba598748cb919173e038bed5f6
+msgid ""
+"[Fulfill Sales Orders and Process Deliveries](../getting-started/02"
+"-fulfill-sales-orders-and-process-deliveries.md)"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:75
+#: 4fca26d906934208a03a2037a301c736
+msgid ""
+"[Process Outbound Delivery Orders and Customer Shipments](../task-"
+"guides/03-process-outbound-delivery-orders-and-customer-shipments.md)"
+msgstr ""
+
+#: ../../docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:76
+#: ea040ab46b0748e88488e453073062be
+msgid ""
+"[Understanding Double-Entry Inventory and Stock Flows](./01"
+"-understanding-double-entry-inventory-and-stock-flows.md)"
+msgstr ""
+

@@ -1,0 +1,129 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/CRM/faq.md:1 0921e42a00054c1ba49207b5ef949ddd
+msgid "CRM FAQ"
+msgstr ""
+
+#: ../../docs/CRM/faq.md:3 44c45191fb4a4191b98aaedd1bc35f7c
+msgid ""
+"1. What is the difference between a Lead and an Opportunity, and when "
+"should Leads be enabled?"
+msgstr ""
+
+#: ../../docs/CRM/faq.md:4 ac2286beb3e34029bfcf6f611d9593cd
+msgid ""
+"A **Lead** is an unverified raw inquiry (web submission, trade show "
+"scan), whereas an **Opportunity** is a qualified commercial deal actively"
+" managed in your pipeline. Enable the Leads feature in CRM Settings if "
+"your team needs a dedicated pre-qualification filter before populating "
+"pipeline forecasts."
+msgstr ""
+
+#: ../../docs/CRM/faq.md:6 5c20584a7b4e4f5bbc743d38208f2e25
+msgid "2. Why should lost deals be marked as Lost instead of being deleted?"
+msgstr ""
+
+#: ../../docs/CRM/faq.md:7 22d75dc247134727814413afb5ceaa12
+msgid ""
+"Deleting opportunities destroys sales performance history and distorts "
+"conversion metrics. Marking a deal as **Lost** archives the card while "
+"preserving communication notes and quotation history, allowing management"
+" to track lost reasons in CRM reports and launch future re-engagement "
+"campaigns."
+msgstr ""
+
+#: ../../docs/CRM/faq.md:9 d30a4d430b61493b88537bdde1278279
+msgid "3. How does Predictive Lead Scoring calculate deal win probabilities?"
+msgstr ""
+
+#: ../../docs/CRM/faq.md:10 848c7ccddc5e43e989745d21e6f96cb2
+msgid ""
+"CURQ analyzes historical won and lost deals using statistical variables "
+"such as pipeline stage, customer geography, contact data completeness, "
+"and lead source. To update predictions after process changes, navigate to"
+" CRM Settings and click **Retrain Scoring Model**."
+msgstr ""
+
+#: ../../docs/CRM/faq.md:12 ad21bb58df1f42bc822922afd3241c18
+msgid ""
+"4. How does automated, rule-based lead assignment distribute prospects to"
+" sales reps?"
+msgstr ""
+
+#: ../../docs/CRM/faq.md:13 83c46062e731468c86a4ccc507b22fb7
+msgid ""
+"Incoming leads are evaluated against team domain filters (such as country"
+" or industry) and assigned via round-robin distribution to team members. "
+"The engine checks each salesperson's monthly capacity limit to ensure "
+"leads are only routed to reps who have available capacity."
+msgstr ""
+
+#: ../../docs/CRM/faq.md:15 595b3125fd014ea1b844d98e2f259840
+msgid ""
+"5. How does creating a quotation from an Opportunity keep revenue "
+"forecasts updated?"
+msgstr ""
+
+#: ../../docs/CRM/faq.md:16 121d3700abdc4e98904e006e56d8c454
+msgid ""
+"Clicking **New Quotation** on an opportunity links commercial offer lines"
+" directly to the deal and updates the **Expected Revenue** to match the "
+"quotation value. Once the customer accepts and the order is confirmed, "
+"the linked opportunity automatically moves to the **Won** stage at 100% "
+"probability."
+msgstr ""
+
+#: ../../docs/CRM/faq.md:20 b461b8aff66540e69117da1299d33323
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/CRM/faq.md:22 2c7837100c814b1bb2ade42622f36353
+msgid ""
+"[Track Your First Lead from Inquiry to Won Deal](./getting-started/01"
+"-track-your-first-lead-from-inquiry-to-won-deal.md)"
+msgstr ""
+
+#: ../../docs/CRM/faq.md:23 17f25a8ad6c84bdbb38465d0858729e1
+msgid ""
+"[Set Up Your First Test Pipeline](./getting-started/02-set-up-your-first-"
+"test-pipeline.md)"
+msgstr ""
+
+#: ../../docs/CRM/faq.md:24 5d133c77bf3f4031853ddef564c7cfba
+msgid ""
+"[Understanding Leads vs Opportunities](./core-concepts/01-understanding-"
+"leads-vs-opportunities.md)"
+msgstr ""
+
+#: ../../docs/CRM/faq.md:25 ca80eb87d829439f90bc6db9b8d4b69b
+msgid ""
+"[Understanding Lead Assignment and Predictive Scoring](./core-concepts/02"
+"-understanding-lead-assignment-and-predictive-scoring.md)"
+msgstr ""
+
+#: ../../docs/CRM/faq.md:26 cf74d16f664d4acda9fdfa7dc9c873d4
+msgid ""
+"[Lead and Opportunity Field Definitions](./settings-and-fields/01-lead-"
+"and-opportunity-field-definitions.md)"
+msgstr ""
+

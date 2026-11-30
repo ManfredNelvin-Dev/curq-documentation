@@ -1,0 +1,459 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:1
+#: 219ff27d2cb84e098e8382287639c631
+msgid "Create and Submit Timesheet Sheets"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:3
+#: 0dbed665078f49efa86968082abcb979
+msgid ""
+"This guide covers how to create a periodic timesheet sheet, record "
+"working hours across projects and tasks using the matrix summary grid and"
+" details log, and submit the sheet for managerial review."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:5
+#: aa8b7e7f138948eca9587c25c6b08cf9
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:6
+#: 2ba13ac6c1d5408995201aa080f6391e
+msgid "Active user account with **Timesheets / User** rights."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:7
+#: 99fa7987a0004f34a50b30344f626b44
+msgid "Assigned project tasks and active analytic accounts in **Projects**."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:11
+#: f98917288375466d8d53f91abd369797
+msgid "1. Create and Record Timesheet Sheets"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:13
+#: c46dab0d0bcf49f297e585a07212ae0d
+msgid "1.1 Open My Timesheet Sheets"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:15
+#: 73fad10465cc41eba2df84bb1291db25
+msgid "Access your personal periodic timesheet sheet workspace:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:17
+#: 1004b476011040a0a7e6c28429f2a5f5
+msgid "Open the **Timesheets** application from the main CURQ menu."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:18
+#: 11d35c219805433a9de4f33e9d52a0d7
+msgid ""
+"In the top navigation bar, click the **My Timesheets** menu and select "
+"**My Timesheet Sheets**:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:20
+#: 799c3ed3df8149528143a018406e679a
+msgid ""
+"![Navigating to My Timesheets and selecting My Timesheet Sheets in the "
+"top navigation bar](../media/010.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:20
+#: a90413b314cf46cb98311f8b70c9990f
+msgid ""
+"Navigating to My Timesheets and selecting My Timesheet Sheets in the top "
+"navigation bar"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:22
+#: 385b1f2838604a109ae3effb35a6cb90
+msgid ""
+"Review the existing timesheet sheets listed in the view, including their "
+"reporting periods, assigned reviewers, current statuses *(such as `Open` "
+"or `Waiting Review`)*, and total logged hours:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:24
+#: fc61e6590aa74c5ca43b8f9e06b980f1
+msgid ""
+"![My Timesheet Sheets list view highlighting the New button in the top "
+"control panel](../media/005.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:24
+#: 5318c14a1050476480c832bffa972733
+msgid ""
+"My Timesheet Sheets list view highlighting the New button in the top "
+"control panel"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:26
+#: e4ef8694d02e48fd961ae542cee15322
+msgid ""
+"In the top-left control panel, click **New** to create a new timesheet "
+"sheet."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:30
+#: 376d0ace827d47aeb362e2c00863028d
+msgid "1.2 Create a New Timesheet Sheet"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:32
+#: cd600b46cf0f45c7a3520aac378ba123
+msgid ""
+"After clicking **New**, a blank timesheet sheet opens in the initial "
+"stage:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:34
+#: 08ca3abec83e4a3098a35084087485b9
+msgid ""
+"![New Timesheet Sheet form view in New status displaying automatically "
+"calculated period and Summary tab](../media/016.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:34
+#: 577e69995251448e9d8545f1e60c8d39
+msgid ""
+"New Timesheet Sheet form view in New status displaying automatically "
+"calculated period and Summary tab"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:36
+#: 1a985b78c54e48ebb18c78406886cc02
+msgid ""
+"**Timesheet Period**: Calculated automatically based on your "
+"organization's configuration settings *(e.g., current weekly cycle)*."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:37
+#: 4d0187a5de9f4121bd87feebec485b59
+msgid ""
+"**Company**: Displays the active company associated with your user "
+"account."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:38
+#: 92cd7d891b694981a80431b0f7b10699
+msgid ""
+"**Status Workflow**: The status bar in the upper-right tracks progress "
+"through `New` → `Open` → `Waiting Review` → `Approved`."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:39
+#: d8e5d3cb5813432ca10ddb0ebe3a1ca1
+msgid ""
+"**Summary Tab**: Selected by default, displaying a placeholder banner "
+"until your first project line is added."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:43
+#: 4faadfce6c714577a84fe5d47362e2e9
+msgid "1.3 Add Project Lines to the Sheet"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:45
+#: b9b643be146740cea85047503c15df23
+msgid "Allocate working hours to your designated projects and tasks:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:47
+#: 7ef828c0d5444b449decb13b507c4916
+msgid ""
+"Under the **Summary** tab, click the **Select Project ?** field and "
+"choose the relevant project *(e.g., `Development`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:48
+#: 5eb9f7e0e48949469a19f4b0af3455db
+msgid ""
+"In the **Select Task ?** field, select the specific task worked on "
+"*(e.g., `Backend development`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:49
+#: 462e967a7b0b4bf085c7bc733efa470c
+msgid "Click the **Add new line** button:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:51
+#: 22e0f3f059de4f9ba9eac49fbfbc2b4b
+msgid ""
+"![Selecting a project and task and highlighting the Add new line "
+"button](../media/024.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:51
+#: e540c2c5edec406a9aa781094b79f0f6
+msgid "Selecting a project and task and highlighting the Add new line button"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:53
+#: 6ac51c38ed4f4b64a4b542025c2f9423
+msgid ""
+"Selecting the correct project and task ensures that time entries are "
+"accurately tracked against the appropriate deliverables and billable "
+"accounts."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:57
+#: ed1cca0702ec4495b06bd5548cb6e71f
+msgid "1.4 Record Working Hours on the Summary Grid"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:59
+#: b749b7a113ba4e2b9945f2046ec0f2fa
+msgid "Once you add a project line, the sheet transitions to the **Open** stage:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:61
+#: b21c65b2060f427aa4ab1068a5cbfc7b
+msgid ""
+"![Timesheet summary matrix grid displaying the added project line with "
+"logged hours and the Submit to Reviewer button](../media/029.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:61
+#: 41bede62a89e4c11849a3d4ce5fee1ca
+msgid ""
+"Timesheet summary matrix grid displaying the added project line with "
+"logged hours and the Submit to Reviewer button"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:63
+#: 81c80f20ea37473dac1b26a277e55ab8
+msgid ""
+"A weekly date matrix grid displays columns for each day in the timesheet "
+"period *(e.g., `Mon, Oct 26` through `Sun, Nov 1`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:64
+#: 6101e05accb3481791d55cfb9aed707c
+msgid "Locate the row for the selected project and task deliverable."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:65
+#: bdfba67860164fe9994bd2a15d06b098
+msgid ""
+"Enter the duration worked *(in `HH:MM` format, such as `04:00`)* directly"
+" into the cell corresponding to the work date."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:66
+#: 94631411f7a3440cb5fc482860a5d87d
+msgid ""
+"The system dynamically calculates daily totals across the bottom row as "
+"well as overall total hours for the sheet."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:67
+#: f5c4d377aa514a2b96a670d9ac84f102
+msgid ""
+"To log work for additional activities within the same period, use the "
+"**Select Project ?** field beneath the table and add more lines."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:69
+#: 1c087b101a3b4c1083d70064e29d536a
+msgid ""
+"For grid dimensions, row and column calculations, and cell editing "
+"behaviors, see [**Summary Matrix Grid Specifications**](../settings-and-"
+"fields/01-timesheet-line-and-sheet-field-definitions.md#3-summary-matrix-"
+"grid-specifications)."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:73
+#: 82b124a1b7ad44858447ca8c33d9dfa9
+msgid "2. Log Detailed Entries via the Details Tab"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:75
+#: 5232bccce3064fbe8184fc2456a8bb0d
+msgid "For granular time tracking or to record individual work descriptions:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:77
+#: 00a3852717c146f2b7dc2fc150ce3632
+msgid "Switch to the **Details** tab on the sheet form."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:78
+#: 383cf645f12b4c2e9e7d07754f7aea36
+msgid "Click **Add a line** to log an individual timesheet entry:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:80
+#: 9a4046c2eacf42c3bb956f015ffa6a49
+msgid ""
+"![Details tab showing individual timesheet line entry and highlighting "
+"the Add a line button](../media/004.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:80
+#: 9f60530284bf42d9a05a660cc16e6cb8
+msgid ""
+"Details tab showing individual timesheet line entry and highlighting the "
+"Add a line button"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:82
+#: 50027481e4c24f919b31344dc7eed4c2
+msgid "Complete the details for the activity:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:83
+#: c94fdd1b75dc416cb59515817de4513b
+msgid ""
+"**Date**: The specific date on which the work was performed *(e.g., "
+"`10/26/2026`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:84
+#: e201d079106b43edb4d70de371e63f9c
+msgid "**Project**: The target project *(e.g., `Development`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:85
+#: 62fe9880af3d4293ad72297d3d5bad50
+msgid ""
+"**Task**: The individual deliverable within the project *(e.g., `Backend "
+"development`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:86
+#: f86042c2c10d4eb8b373b99e5e72b573
+msgid ""
+"**Description**: A brief explanation detailing the work completed *(e.g.,"
+" `Initial project setup`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:87
+#: e20923a4d18b4c1bb9381dd84ffe62bb
+msgid "**Hours**: The amount of time spent on the activity *(e.g., `04:00`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:89
+#: 4c84c0f1354f480e8d7c4a2cd750e650
+msgid ""
+"For complete column definitions on the **Details** tab, see [**Timesheet "
+"Sheet Details Tab Fields**](../settings-and-fields/01-timesheet-line-and-"
+"sheet-field-definitions.md#1-timesheet-sheet-details-tab-fields)."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:93
+#: 2f32a2791355437ea15cd1d26a3a71ed
+msgid "3. Verify Synchronization and Submit for Review"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:95
+#: 15bb4c00a1ff4cb0a189a8a870bce39e
+msgid ""
+"Entries recorded on the **Details** tab automatically synchronize with "
+"the **Summary** matrix:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:97
+#: 351fdbf46f7d489db3e01bc2aff89a27
+msgid ""
+"![Summary tab matrix grid displaying synchronized hours for the recorded "
+"date and updated total columns](../media/028.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:97
+#: 11ed958564764b68b86a192e766280d5
+msgid ""
+"Summary tab matrix grid displaying synchronized hours for the recorded "
+"date and updated total columns"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:99
+#: 5bcba6d822dd42dcb3d0f295a5a145d1
+msgid ""
+"Review the daily and weekly totals on the **Summary** tab to verify hours"
+" across all working days."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:100
+#: 4c25ad008cb740578dc116e967e0dd1e
+msgid "Confirm that all working hours for the period are accurately recorded."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:101
+#: 97000f564637411983ce5c0a58d54e03
+msgid "In the top action bar, click **Submit to Reviewer**."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:102
+#: 8a8ad8b78f474e5d992ad13457301241
+msgid ""
+"The timesheet sheet transitions from **Open** to **Waiting Review**, "
+"locking entries and routing the record to your designated reviewer or "
+"timesheet manager."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:106
+#: 2133e4cedff34fae9384b6f0f4da98dc
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:108
+#: 85fb5d590843446fa92ac5f118a9d665
+msgid ""
+"[Log Your First Timesheet and Submit for Approval](../getting-started/01"
+"-log-your-first-timesheet-and-submit-for-approval.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:109
+#: d4d21f5ad5cb4165b4b407aa516a53b0
+msgid ""
+"[Review, Approve, and Refuse Timesheet Sheets](./04-review-approve-and-"
+"refuse-timesheet-sheets.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:110
+#: 820b2df93a834072870cda5048147646
+msgid ""
+"[Timesheet Line and Sheet Field Definitions](../settings-and-fields/01"
+"-timesheet-line-and-sheet-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:111
+#: 8d65fe45e07e4a3c90b5b6e487bc0902
+msgid ""
+"[Timesheet Configuration and Review Specifications](../settings-and-"
+"fields/02-timesheet-configuration-and-review-specifications.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:112
+#: acdc101401bb48b3a85c1d1120886db7
+msgid ""
+"[Understanding Timesheet Sheet Approval and Billing Workflows](../core-"
+"concepts/02-understanding-timesheet-sheet-approval-and-billing-"
+"workflows.md)"
+msgstr ""
+

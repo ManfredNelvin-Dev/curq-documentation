@@ -1,0 +1,427 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:1
+#: 80d4db5bab4e4725bdf9d4a3a4a5cfe5
+msgid "Configure Sales Teams and Order Tags"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:3
+#: 7ec6a8beda794015b8a0cee47d2ab9ac
+msgid ""
+"Organize regional or product sales teams, set monthly invoicing revenue "
+"targets, and classify commercial deals using color-coded order tags in "
+"CURQ 18 Sales."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:6
+#: f0cc9443b2194587a174353bd3dab9eb
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:7
+#: 1feb8aee1e2940f88b368f1c8172e4f3
+msgid "Access permissions as Sales Administrator."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:9
+#: 2375961730494cd6a91cb16ad2ac9955
+msgid ""
+"**Warning (Configuration Advisory):** Modifying sales teams and tags "
+"requires administrative privileges. Because misconfiguration can lead to "
+"operational disruptions or workflow errors, configuration by a user "
+"administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:14
+#: dc1735e2ad464c04b0924e38f3448523
+msgid "1. Create and Assign Sales Teams"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:16
+#: cda59ef3fa7c492581f5bb9c6637888f
+msgid "1.1 Create and Structure a Sales Team"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:18
+#: 061a703c41944a629da6ed718abdc1f5
+msgid "Navigate to **Sales > Configuration > Sales Teams**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:20
+#: f85b73748a5a401ea2d4853a00d54234
+msgid "![Access sales teams menu](../media/119.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:20
+#: 45fbf113cb124c859f7ba7eedfe3d252
+msgid "Access sales teams menu"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:22
+#: 02cc3f205c35418b995db428644e08e7
+msgid "Review the list of active sales units, then click **+ New**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:24
+#: 4ae7b7fe6dd7444192dcb5d4e983fbec
+msgid "![Sales teams list view highlighting + New button](../media/120.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:24
+#: 8e34557f3e2c432d8fe7afc6c80f7f72
+msgid "Sales teams list view highlighting + New button"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:26
+#: 5c68a0dac9594769a9502cafba1770b1
+msgid "On the sales team form:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:28
+#: 4e2f2328395a44a2934d7985e74f4dee
+msgid ""
+"![Sales team form view showing team details, invoicing target, and "
+"assigned members](../media/121.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:28
+#: 4f552b2e9ada4bccb4f8590ef97ee8dc
+msgid ""
+"Sales team form view showing team details, invoicing target, and assigned"
+" members"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:30
+#: 1f851d51127145879d9c8831955c2506
+msgid "**Sales Team**: Enter an organizational unit name *(e.g., `EU`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:31
+#: f7d7623810c440238c2cd1e1f798ef62
+msgid ""
+"**Team Leader**: Select the supervising sales manager *(e.g., `Siddharth "
+"Sathyan`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:32
+#: 881abf50f3384193b069c82f00f957e7
+msgid ""
+"**Email Alias**: Assign a dedicated inbound email prefix *(e.g., "
+"`alias`)* so inbound communications route directly to this team."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:33
+#: febb3e3cec76467cab742daa6f0183eb
+msgid ""
+"**Invoicing Target**: Enter the monthly revenue quota in company currency"
+" *(e.g., `50,000.00 / Month`)* used in executive performance dashboards."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:34
+#: 01597f91ec594bf08b17aec7c0e98168
+msgid ""
+"In the **Members** tab, click **Add** to assign salespeople belonging to "
+"this unit *(e.g., `John Doe`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:35
+#: cdd9b936886e469696d66d4ab6d52b2b
+msgid ""
+"*(Optional)* Enable **Pipeline** or **Leads** checkboxes and configure "
+"automated lead assignment rules."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:36
+#: a2fa2b7a4be648529982494f55f17d0e
+msgid "Save the sales team record."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:37
+#: eb5d310167444d89a38251437d464def
+msgid "**Monitoring Sales Team Performance**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:38
+#: ef09fec0913c41a1a4af0871bd9a5f66
+msgid "Navigate to **Sales > Orders > Sales Teams**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:40
+#: a81e9a4161e340488e6fa9ffefa79b3f
+msgid "![Orders navigation dropdown showing Sales Teams](../media/122.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:40
+#: e977ed5522f8419a9c5b588c9b0452bb
+msgid "Orders navigation dropdown showing Sales Teams"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:42
+#: e04804eeb713489297851231a977d738
+msgid ""
+"View real-time graphical progress bars, deal pipelines, and target gauges"
+" in the Kanban dashboard:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:44
+#: eddb3b99ef294336b6add2384e3cc84d
+msgid ""
+"![Sales Teams Kanban dashboard showing performance charts, quotation "
+"metrics, and monthly invoicing targets](../media/123.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:44
+#: 11696771b4f74855810aeca80668b987
+msgid ""
+"Sales Teams Kanban dashboard showing performance charts, quotation "
+"metrics, and monthly invoicing targets"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:48
+#: fce9765fda664d999d179e54e5134fa3
+msgid "1.2 Assign Sales Teams to Quotations"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:50
+#: 878e4b2f35aa4ce3afb25f9b11f9b60c
+msgid "Open any draft quotation or sales order *(e.g., `S00043`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:51
+#: a73418a92d894ddf92208ad77a3d0e9a
+msgid "Click the **Other Info** tab."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:52
+#: bc90b78eff2f4fe9a014ce7e41ca81a9
+msgid ""
+"In the **Sales** section, select the assigned **Salesperson** *(e.g., "
+"`Siddharth Sathyan`)* and credited **Sales Team** *(e.g., `EU`)*:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:54
+#: 36b943f0459844a4bc9bc94459fa393f
+msgid ""
+"![Quotation Other Info tab showing Salesperson and Sales Team assignment "
+"highlighted](../media/124.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:54
+#: b2026a62d3e7454c841e322ae9d730ec
+msgid ""
+"Quotation Other Info tab showing Salesperson and Sales Team assignment "
+"highlighted"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:56
+#: 0235dd549c0343a9994a4d9e2cd95478
+msgid ""
+"If a salesperson is assigned, CURQ automatically defaults to their "
+"primary team."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:58
+#: feec31521c9d459fbb12cf68f9cb89b5
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Quotation and Sales Order Field Definitions"
+"](../settings-and-fields/01-quotation-and-sales-order-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:62
+#: 73cce9b79c2246409b17a7def32f5b93
+msgid "2. Configure and Assign Sales Order Tags"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:64
+#: b7f55be122bc4894af881abf71e5d728
+msgid ""
+"Tags allow flexible categorization of deals by industry, campaign, or "
+"strategic priority:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:66
+#: ddf2bf60f01d4cf386906940c9c51a7d
+msgid "Navigate to **Sales > Configuration > Tags** (under Sales Orders):"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:68
+#: 678df928b8694e3c92405ee61b8d3941
+msgid "![Access tags menu](../media/125.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:68
+#: 7995ae8ecd8d41a7825a27270b81496b
+msgid "Access tags menu"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:70
+#: 280a3a565699420ca21f1637234a2d1c
+msgid "Review the tags list, then click **+ New**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:72
+#: 394016d1092646de9519690443438522
+msgid "![Tags list view highlighting + New button](../media/126.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:72
+#: 681317c6eb914548832454dd2baa5b90
+msgid "Tags list view highlighting + New button"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:74
+#: e76891c792b94b70863bea5a97fe4d3a
+msgid ""
+"In the **Tag Name** field, type your category *(e.g., `Hardware`)*, then "
+"select a color from the color palette:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:76
+#: 0026ad31696d45d586c594b25f84a2e0
+msgid ""
+"![Inline tag creation showing Tag Name Hardware and color picker palette "
+"highlighted](../media/127.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:76
+#: ce8820002b434b929ff34453538b3da0
+msgid ""
+"Inline tag creation showing Tag Name Hardware and color picker palette "
+"highlighted"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:78
+#: c96ccf0852894d78907bcce02c74d14a
+msgid "Click **Save**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:79
+#: adc3032718f0444e9373dcfb80716e43
+msgid "**Assigning Tags to Orders**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:80
+#: 49cf96afa7c7439bbfe9115ea6af0180
+msgid "Open any quotation or sales order *(e.g., `S00043`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:81
+#: 89ba29fcafb04c7a8a4ad3ba4429d0bf
+msgid ""
+"In the **Other Info** tab, locate the **Tags** field and select one or "
+"more tags *(e.g., `Hardware`)*:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:83
+#: 7de6f082cf8c4f9bb86b5fe3d16954a9
+msgid ""
+"![Quotation Other Info tab showing Tags field with assigned Hardware tag "
+"highlighted](../media/128.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:83
+#: c5de5053a11b4a21bc147e4fcdf47515
+msgid ""
+"Quotation Other Info tab showing Tags field with assigned Hardware tag "
+"highlighted"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:85
+#: b4f4743d374b4d159cd0c8906fc7de8d
+msgid ""
+"To display tags in the quotation list view, click the optional column "
+"toggle icon on the top right of the table and enable **Tags**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:87
+#: a9fcb7754cd54295a5e7b25eb2f14e65
+msgid ""
+"![Quotations list view showing optional column toggle and enabled Tags "
+"column](../media/129.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:87
+#: 0fe0b6d6db5c4fccab72095353ac77ff
+msgid ""
+"Quotations list view showing optional column toggle and enabled Tags "
+"column"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:91
+#: 3303ed2673134beaa109ff47841eabf0
+msgid "3. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:93
+#: dc41f97918d64ea3a739a14bd754a5e2
+msgid ""
+"**Team Target Mismatch Across Currencies**: The invoicing target is "
+"evaluated in the company's base currency. In multi-company environments, "
+"ensure sales orders match the sales team's associated operating company "
+"to ensure dashboard calculations align."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:94
+#: 411ac4afd7b04221bc25b9d983f95b26
+msgid ""
+"**Archiving a Sales Team**: If an organizational unit merges, open the "
+"team form and select **⚙ Actions > Archive**. Historical sales orders "
+"retain their team attribution, but the team will no longer appear in "
+"selection dropdowns for new deals."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:98
+#: 41ecbcc7ee9a44ca9ebd0d7ceca38031
+msgid ""
+"**Tip (Advised Settings):** Assign dedicated team email aliases and set "
+"realistic monthly invoicing targets per representative."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:102
+#: 07a62f44deb543ee8193c648222944b5
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:103
+#: 100d7fabf6874181b67d1d04534e73b6
+msgid "[Sales Reporting and Analytics](./13-sales-reporting-and-analytics.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:104
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:106
+#: 469c9dad1b38486088ac30cd923a9c09 cb09312cba20427bb40dadb28f7eff07
+msgid ""
+"[Quotation and Sales Order Field Definitions](../settings-and-fields/01"
+"-quotation-and-sales-order-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:105
+#: 7b8839b3689b41269787a617630fafa7
+msgid ""
+"[Sales Configuration and Delivery Settings](../settings-and-fields/03"
+"-sales-configuration-and-delivery-settings.md)"
+msgstr ""
+

@@ -1,0 +1,386 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-30 12:50+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:1
+#: ae89d449cff24e748b6bd094d61510db
+msgid "Reimburse Employee Expenses"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:3
+#: eb5dd3bdf9dc46ddaaf2e4da4217aee7
+msgid ""
+"After an expense report has been approved and committed to the general "
+"ledger, organizations must disburse reimbursement funds to settle the "
+"employee payable liability. CURQ Expenses supports direct financial "
+"disbursement via bank transfer, cash, or check, processed individually or"
+" in bulk."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:5
+#: 821c89fb05d5465b9bd4a0b8e1712b2f
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:6
+#: 67987d041e2a437ebdc9f62f13c94cb8
+msgid "User access rights: **Accounting / Accountant** (or **Adviser**)."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:7
+#: e0b0312c189f459295776e6a06401ebf
+msgid "The expense report must reside in **Posted** status."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:8
+#: c61c8ef98c1d4413991c267f3e701d56
+msgid ""
+"For electronic bank disbursements: An active employee bank account "
+"configured in the employee's contact record."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:12
+#: 9207743ec56e479281a02e6fd18787f1
+msgid "1. Reimburse an Individual Expense Report"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:14
+#: b54d3d6b806a40b09e4cdd51642a8b82
+msgid "To process a direct bank or cash disbursement for a single employee claim:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:16
+#: fea614ec6a184a44be745531d6034fa5
+msgid "1.1 Open the Posted Report and Launch Payment"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:18
+#: 87cac6a000fd45b18b8fdb557468e8d2
+msgid "In the top navigation bar, navigate to **Expenses → Expense Reports**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:19
+#: 7dd1fb91ff6b4964b0740d53101de2e8
+msgid ""
+"Open the target expense report with the **Posted** status *(e.g., `Client"
+" Lunch`)*:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:21
+#: 5a14e7497f5d4a6daf42fd12098db181
+msgid ""
+"![CURQ Expense Report form view for Client Lunch in Posted stage "
+"highlighting the Pay action button in the upper "
+"toolbar](../media/028.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:21
+#: 67b85a3901d64a12a911c3ec852b3e18
+msgid ""
+"CURQ Expense Report form view for Client Lunch in Posted stage "
+"highlighting the Pay action button in the upper toolbar"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:23
+#: 3e74f61cb04543c0bb5e6f3b83a345b7
+msgid ""
+"Review the outstanding balance under **Amount Due** *(e.g., `€ "
+"1,200.00`)* and verify the claimant payment classification *(e.g., `Paid "
+"By: Employee (to reimburse)`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:24
+#: 4e72ddd51ac14cc6a61c72fd6a893281
+msgid "In the upper action bar, click the dark blue **Pay** button."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:28
+#: 26bb8b8c5de54f289bdc221288c7e9dd
+msgid "1.2 Configure Payment Modal and Confirm Settlement"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:30
+#: 05407532e37a4dbf8db2823185271232
+msgid "In the **Pay** pop-up modal, configure payment parameters:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:32
+#: 97cbdc1eada64dab9214438fdefedb7f
+msgid ""
+"![CURQ Pay pop-up modal over the Expense Report form highlighting the "
+"Create Payment action button](../media/029.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:32
+#: 346313be82a4450f8f0b976bb2e9707d
+msgid ""
+"CURQ Pay pop-up modal over the Expense Report form highlighting the "
+"Create Payment action button"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:34
+#: 6a9e21bd5639411491abddd1d168846a
+msgid "**Configure Payment Rail and Coordinates**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:35
+#: 5a0b533033e243efa4a66dad1fd2e301
+msgid "**Journal**: Select the corporate Bank or Cash journal *(e.g., `Bank`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:36
+#: 5f5546cb7a1040cbbdc66f4753398f55
+msgid ""
+"**Payment Method**: Select the applicable payment rail *(e.g., `Manual "
+"Payment`, `Manual Payment (Cash)`, `Batch Deposit (Bank)`, or `Checks "
+"(Bank)`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:37
+#: b6968a039d3a4feda273054c262cc84b
+msgid ""
+"**Recipient Bank Account**: Select the employee's verified personal bank "
+"account *(e.g., `Account Number`)* when using a Bank journal."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:38
+#: e9d13bb4e2f543a98e2ede39ec30a63f
+msgid ""
+"**Amount**: Displays the exact reimbursement amount *(e.g., `€ 1,200.00 "
+"EUR`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:39
+#: 08ba758d600948dfad9f8a051459e23f
+msgid ""
+"**Payment Date**: Specify the effective disbursement execution date "
+"*(e.g., `11/29/2026`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:40
+#: a728e0a0f2904068b13408ff4aa2b5b6
+msgid ""
+"**Memo**: Pre-populated with the expense report summary *(e.g., `Client "
+"Lunch`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:41
+#: 1202744190be4e66b24be0b46c136ff9
+msgid ""
+"Review the payment details and click the dark blue **Create Payment** "
+"button."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:42
+#: 9950d77024c546cbb5b94c6c722169ef
+msgid "**Verify Payment Registration and Lifecycle Completion**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:44
+#: 1536cc9c2bd84e9d8855f2ae31e3caf2
+msgid ""
+"![CURQ Expense Report form view displaying Done pipeline stage, green IN "
+"PAYMENT ribbon, and chatter audit trail](../media/030.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:44
+#: b987273e98c444f4a3968e1bab85a533
+msgid ""
+"CURQ Expense Report form view displaying Done pipeline stage, green IN "
+"PAYMENT ribbon, and chatter audit trail"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:46
+#: ec9d9030ef0b4b55960ad4281270c040
+msgid "**Status Progression**: The status chevron ribbon advances to **Done**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:47
+#: 0104b9465baf4a96826e4f251c321934
+msgid ""
+"**Payment Badge**: A prominent green **IN PAYMENT** ribbon appears in the"
+" upper-right corner of the expense sheet."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:48
+#: 4bed290988ad4f209acde63613e9979c
+msgid ""
+"**Audit Confirmation**: The chatter timeline logs the complete "
+"disbursement history:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:49
+#: cea3cf29734345f4ade38c89dc41409d
+msgid "`George Watson Expense report paid`"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:50
+#: 4eda53384350401fb7b3f34c3a6488f8
+msgid "`• Not Paid -> In Payment (Payment Status)`"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:51
+#: 15a629081940427494c978fd6f5d3a50
+msgid "`• Posted -> Done (Status)`"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:53
+#: 68402d00bfef4f7d8bdd7d0c26416b4a
+msgid ""
+"For complete field definitions of the payment modal, see [**Direct "
+"Reimbursement Payment Modal Fields Data Dictionary**](../settings-and-"
+"fields/03-expense-reimbursement-and-posting-field-definitions.md#1"
+"-direct-reimbursement-payment-modal-fields)."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:57
+#: c0201a10f6c243b99446a48c5d69b8d2
+msgid "2. Reimburse Multiple Expense Reports in Bulk"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:59
+#: e2dd4220c4ef43e280c38e98bd59c5a2
+msgid ""
+"Finance teams can process reimbursements across multiple employees and "
+"expense reports simultaneously:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:61
+#: bdbebe7009e64c7ca8c317bfcc969118
+msgid "2.1 Select Posted Reports and Launch Batch Payment"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:63
+#: ea381f29be314739a91e0aa013074f60
+msgid "Navigate to **Expenses → Expense Reports**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:64
+#: 59dc0ec3fce147eb91dbaa6520f681b4
+msgid "Filter the reports using the **Approved** and **Posted** status filters."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:65
+#: 9a06091d4d604bcb9a6edc169c9471f7
+msgid "Select the checkboxes next to the expense reports to be reimbursed."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:66
+#: 3fd795e702c54f31a342de767ce989b8
+msgid "In the upper toolbar, click the dark blue **Pay** button."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:70
+#: 111e9952ee304f3a8604b211e2a4c1b9
+msgid "2.2 Configure Group Payments and Disburse"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:72
+#: 5006fa576ad94d7ebdc412bebe768af2
+msgid "In the bulk payment modal, configure the parameters:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:74
+#: 90cf642cfb1c421bbdaf038c67f1aaed
+msgid "**Configure Bulk Options**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:75
+#: eb1b97a155c047ab9b0dcb67d68544c0
+msgid "**Journal**: Select the corporate Bank or Cash journal."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:76
+#: cf887ccc26b54f3dafa8fe7c4cc235d8
+msgid "**Payment Method**: Select the desired payment rail."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:77
+#: 4995adb059584eec8c81b76da1bca536
+msgid ""
+"**Group Payments**: Enable this option to consolidate multiple expense "
+"reports belonging to the same employee into a single payment transaction."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:78
+#: 4e7afc6de1da4ce480c41a6b303d48a6
+msgid "**Amount**: Displays the aggregated total reimbursement sum."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:79
+#: ed4b7e3e18be4180b1ef88b37694957e
+msgid "**Payment Date**: Specify the effective payment date."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:80
+#: 4790dd5aa7ca4e699256e09d22db84f7
+msgid "Click **Create Payments** to process all disbursements in batch."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:84
+#: a482a1c0e3074e0088ed2861594707dd
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:86
+#: 6f0c92c893e54792a860e37ea5bec709
+msgid ""
+"[Post Expenses to Accounting Journals](./05-post-expenses-to-accounting-"
+"journals.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:87
+#: a27fc2338595442d9fca5028c26e968a
+msgid ""
+"[Review, Approve, and Refuse Expenses](./04-review-approve-and-refuse-"
+"expenses.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:88
+#: b2361de6a436457bbb5004073f842f83
+msgid ""
+"[Approve, Post, and Reimburse Expenses](../getting-started/02-approve-"
+"post-and-reimburse-expenses.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:89
+#: a507a8181bcc477a9817685e148b254f
+msgid ""
+"[Understanding the Expense Lifecycle and Accounting Flow](../core-"
+"concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/06-reimburse-employee-expenses.md:90
+#: 783f84718537498390304e3f729379bc
+msgid ""
+"[Expense Reimbursement and Posting Field Definitions](../settings-and-"
+"fields/03-expense-reimbursement-and-posting-field-definitions.md)"
+msgstr ""
+
+#~ msgid ""
+#~ "**Payment Date**: Specify the effective "
+#~ "disbursement execution date *(e.g., "
+#~ "`11/26/2026`)*."
+#~ msgstr ""
+
+#~ msgid "`Siddharth Sathyan Expense report paid`"
+#~ msgstr ""
+

@@ -1,0 +1,541 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:1
+#: 9641f2a2b62f4ba2a81ad0803c236bd6
+msgid "Configure Sales Teams and Rule-Based Lead Assignment"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:3
+#: 57840a41ef9441e487dd165ea969c0ed
+msgid ""
+"Organize sales teams, set monthly invoicing targets, configure "
+"territorial assignment domains, and automate lead allocation across team "
+"members."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:5
+#: b4781ffa7c47454b8178bc3c79790de6
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:6
+#: 966f699b510141779c5cc406e63546cb
+msgid "Active user account with **CRM / Administrator** rights."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:7
+#: a351e95ca05145aa89511611a4759447
+msgid "Active sales team and defined pipeline stages in **CRM**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:9
+#: 7470d577dcf745108184d74769c23c79
+msgid ""
+"**Warning (Configuration Advisory):** Modifying sales teams and "
+"assignment rules requires administrative privileges. Because "
+"misconfiguration can lead to operational disruptions or workflow errors, "
+"configuration by a user administrator with the assistance of an "
+"authorized CURQ advisor or consultant is advised."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:14
+#: 5692db4730d64df4a7461d1f9f71f122
+msgid "1. Create and Structure Sales Teams"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:16
+#: ba1a295ad75347c5b1cdf08c47c0ff34
+msgid "1.1 Create a Sales Team"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:18
+#: f366b8ad44b44f62b1a3a7a25e0ddca6
+msgid "Open the **CRM** app from your main dashboard."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:19
+#: 6a96a9c2bd7149e882d331bac1f770c0
+msgid "In the top navigation bar, click **Configuration > Sales Teams**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:21
+#: d0f46011e90d4d75ab15f3ee09e17a6c
+msgid "![CRM Configuration menu highlighting Sales Teams](../media/046.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:21
+#: b2bc8069bfea49dba9d1468d32e3bf64
+msgid "CRM Configuration menu highlighting Sales Teams"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:23
+#: a6f399983ff34cf087d915a50af94d80
+msgid ""
+"Review the existing teams in the list view, then click **+ New** at the "
+"top left."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:25
+#: cc417ac6f0ca4584be8791081cd724e5
+msgid "![CRM sales teams list view highlighting New button](../media/047.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:25
+#: 38bbb3e495274415a0a60b8dd1528749
+msgid "CRM sales teams list view highlighting New button"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:27
+#: 6845ac09e3004dcea5186d0610459122
+msgid "On the sales team form, configure the core attributes:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:29
+#: 14da1c9f97a04a6b96495a1125b05c5c
+msgid "![CRM sales team form view](../media/048.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:29
+#: 6499631d73ec445290221be1ee91bdda
+msgid "CRM sales team form view"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:31
+#: 2206c8e54ded44898da32797a13057a1
+msgid ""
+"**Sales Team**: Enter the name of the sales unit (e.g., `North America` "
+"or `EU`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:32
+#: 4357c5b3843b4f37a91f35ece36fe7e5
+msgid ""
+"**Pipeline**: Checked by default; keeps the stage pipeline board active "
+"for this team."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:33
+#: 1e4ebc13c0ea42e2943f8997b5a5f855
+msgid "**Leads**: Check this box if the team processes unassigned incoming leads."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:34
+#: b1696fa0710b481c92c6cb66ff8e174c
+msgid "Under **TEAM DETAILS**:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:35
+#: e2311bbd99a643d484d6a70ae92a60fd
+msgid "**Team Leader**: Select the manager supervising this team."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:36
+#: d5cbbcc1a26b438baf34679635f63cee
+msgid ""
+"**Email Alias**: Enter a dedicated inbound email prefix (e.g., `sales-na`"
+" or `alias`) so messages sent to this address automatically generate "
+"opportunities."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:37
+#: 58da9949e8d34c4fb0c16abd27982fc0
+msgid ""
+"**Accept Emails From**: Set sender authorization permissions (defaults to"
+" `Everyone`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:38
+#: 15e6404b0a2648849b056bd42978c0e4
+msgid ""
+"**Invoicing Target**: Enter the monthly team revenue target in company "
+"currency (e.g., `10,000.00 / Month`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:39
+#: c148b2eeef224f89887c3b527a08a726
+msgid ""
+"CURQ auto-saves updates, or click the cloud icon in the top header to "
+"save immediately."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:41
+#: 307ac1473ed64f4182405a8e3085f11c
+msgid ""
+"**Note:** For parameter specifications and capacity definitions, see "
+"[**Sales Team Parameters**](../settings-and-fields/02-pipeline-"
+"configuration-and-assignment-settings.md#2-sales-team-parameters)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:45
+#: 9912971bc925459d8bec32cc24373016
+msgid "1.2 Add Team Members and Set Monthly Capacities"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:47
+#: ea99721597ec4830b92256e167a07d41
+msgid "On the sales team form, locate the **Members** tab at the bottom."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:48
+#: 1685d1b700574379ae0e34cf1fd174f5
+msgid "Click **Add**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:50
+#: f5f9f7746aff4a5584e1ef651a88b238
+msgid "![CRM sales team add member modal](../media/049.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:50
+#: 237059ab79ae498ebc0782b2f2af36b9
+msgid "CRM sales team add member modal"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:52
+#: 211df3a1398844ebad9455e28622b94f
+msgid "In the **Create Sales Team Members** modal dialog:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:53
+#: 9e28a7a131ec4366ae5fcd2562088a44
+msgid ""
+"**Salesperson**: Select the user from your company directory (e.g., `John"
+" Doe`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:54
+#: 723278482e0b46dc98058a1f62e95056
+msgid ""
+"**Skip auto assignment**: Leave unchecked to include this salesperson in "
+"automated lead routing, or check it if they should only receive manual "
+"assignments."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:55
+#: dde458cd31cf4f559eede57f512324ae
+msgid ""
+"**Leads (30 days)**: Set the maximum quota cap for unassigned leads this "
+"representative can receive in a rolling 30-day window (e.g., `0 / 30 "
+"(max)`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:56
+#: dc04076fe4ca44449b7ce3e221b791e7
+msgid ""
+"**Domain**: (Optional) Define member-specific routing conditions by "
+"clicking **New Rule** (e.g., specific territory, language, or lead score "
+"criteria)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:57
+#: 9ebe4b33983c4d159d404428daa30837
+msgid "Click **Save & Close** (or **Save & New** to add additional team members)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:58
+#: 69842f09886a4cb1bf3486fb7a7530b3
+msgid ""
+"Active members appear as cards with visual gauges tracking their assigned"
+" leads over the past 30 days."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:62
+#: 9b4e0d71b7ed42bfb1a03e076f43d38b
+msgid "2. Configure Rule-Based Lead Assignment"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:64
+#: c96b7067460d404890632b580d51645a
+msgid "2.1 Enable Rule-Based Assignment in Settings"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:66
+#: 4bbbde1da5404f2e8525140c34d66b1c
+msgid "In the top navigation bar, click **Configuration > Settings**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:67
+#: e9bf89f4cbcf4318a4c7ee63c0c9a1c0
+msgid "Under the **CRM** section, locate **Rule-Based Assignment**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:68
+#: 9f2234903fe54efcad464f7886f0f426
+msgid "Check the **Rule-Based Assignment** box."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:70
+#: de0f58310b9d42d6b9f969a22eab4468
+msgid "![CRM Settings page highlighting Rule-Based Assignment](../media/050.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:70
+#: c208abcfcd0342ec9f98bc1566f018fa
+msgid "CRM Settings page highlighting Rule-Based Assignment"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:72
+#: f4514f3243a043d1ba6ee4fce3dd2b15
+msgid "Configure the **Running** schedule:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:73
+#: f88b10edaf5143d395e1437c75677481
+msgid ""
+"**Manually**: Lead distribution triggers only when an authorized leader "
+"clicks **Assign Leads**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:74
+#: 3a63068584d144869c525d7c23f4308d
+msgid ""
+"**Repeatedly**: Runs an automated background job (e.g., Every `1` "
+"`Hours`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:75
+#: c4fa452a664641b68bd03f80e22d8a0d
+msgid "Click **Save** in the top action bar."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:77
+#: d62d18c5f44d40e8827f8ee555e43419
+msgid ""
+"**Note:** For cron interval options and execution descriptions, see "
+"[**Rule-Based Assignment Parameters**](../settings-and-fields/02"
+"-pipeline-configuration-and-assignment-settings.md#3-rule-based-"
+"assignment-parameters)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:81
+#: ece8b0840a7d4bfc8ded752929514f70
+msgid "2.2 Configure Assignment Domains and Territories"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:83
+#: b560c38078f545dc93da3e0c11674edc
+msgid ""
+"Return to **Configuration > Sales Teams** and select your team (e.g., "
+"`EU`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:84
+#: 903f08ec46644b93bfec796964ebb781
+msgid ""
+"Under the **ASSIGNMENT RULES** column, observe the monthly capacity "
+"summary (e.g., `0 leads assigned this month on a maximum of 30`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:85
+#: ae657205e5fb4df4878904dc4ab1cc24
+msgid ""
+"Click the purple **Edit Domain** button (highlighted in red) next to the "
+"matching record counter."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:87
+#: 07f28d19bed241f2a8af78f05c2411d4
+msgid "![CRM sales team assignment domain edit button](../media/051.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:87
+#: 357abd20f8054521a6d83b77d5725196
+msgid "CRM sales team assignment domain edit button"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:89
+#: c7579bc8d45d486cbde9c16634e1e91b
+msgid ""
+"In the **Domain** configuration modal dialog, define your territorial or "
+"qualification criteria:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:91
+#: 0dc56cf2cdf94c52976f148456860916
+msgid "![CRM sales team assignment domain modal](../media/052.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:91
+#: d9cb5f6d511a4da7a044caba11228edb
+msgid "CRM sales team assignment domain modal"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:93
+#: 100bf6eadfce4c098374f30fa5871090
+msgid ""
+"Choose the rule aggregation method from the top dropdown: **Match all of "
+"the following rules** (AND logic) or **Match any of the following rules**"
+" (OR logic)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:94
+#: a7a4f2294c66461f89888d17e94776b5
+msgid ""
+"Define territorial filter rules (e.g., `Country` `is in` `[selected "
+"countries]` or `Expected Revenue >= 50,000`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:95
+#: 122ab98f1b4f4710a3fd9cac4a2e3228
+msgid ""
+"Click the **+** button or **New Rule** to append further conditions, or "
+"use the branch icon for nested logical groups."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:96
+#: e0f8b839b1de4bd6a3b41f844d1d447d
+msgid ""
+"(Optional) Toggle **Include archived** if inactive customer records "
+"should be evaluated."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:97
+#: 42c418b597f24517ae3fa87eeeb8201a
+msgid "Click **Confirm** to save the assignment domain."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:101
+#: 14251af038cb4d949dc9391d798a64d8
+msgid "3. Execute Manual Lead Assignment"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:103
+#: c9ce0cd718bb4fec80086ff7d1651736
+msgid ""
+"On the sales team form, click the purple **Assign Leads** button in the "
+"header action bar (highlighted in red)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:105
+#: 3e3bb068a0f247e4b4acaeddb489cc9f
+msgid "![CRM sales team assign leads header button](../media/053.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:105
+#: f20384f74871404197c2408ea04e8357
+msgid "CRM sales team assign leads header button"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:107
+#: ed481a9f030e4c3789ef9c77e998a7df
+msgid ""
+"In the **Confirmation** dialog, review the prompt: *\"This will assign "
+"leads to all members. Do you want to proceed?\"*."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:109
+#: 8be077b7f20c4c7e9bedd98a565db05c
+msgid "![CRM sales team assign leads confirmation modal](../media/054.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:109
+#: cf964924eb0b43b4a1a3affb3aa07d40
+msgid "CRM sales team assign leads confirmation modal"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:111
+#: cdb70402a6cc43fbadecc8a4ff7731bd
+msgid ""
+"Click **Assign Leads** (highlighted in red). CURQ immediately evaluates "
+"unassigned leads against the team domain rules and distributes them "
+"across active team members up to their 30-day capacity limits."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:115
+#: 4d0710f650734ccea1fd152c80fd7fc2
+msgid "4. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:117
+#: 1baa11de98bd4eba873868d6d5546ab3
+msgid ""
+"**Team Member Exceeding Capacity**: If a representative reaches their "
+"rolling 30-day cap defined in **Leads (30 days)**, the assignment "
+"algorithm automatically skips them and routes subsequent leads to "
+"remaining team members with available capacity."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:118
+#: 350dfceb7d274af0b41e8f3ab8eb0dab
+msgid ""
+"**Leads Not Routing**: Verify that the lead attributes match the exact "
+"assignment domain filters configured under **ASSIGNMENT RULES**. If a "
+"domain matches zero records, click **Edit Domain** and adjust your filter"
+" criteria."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:119
+#: a6f8ca01c2704755bee5848acb39002f
+msgid ""
+"**Excluding Team Leaders from Routing**: To prevent supervisors from "
+"receiving automated lead allocations, check the **Skip auto assignment** "
+"box on their member card."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:120
+#: a0883fd8b16443769db5151a9c0ced46
+msgid ""
+"**Scheduled Cron Failures**: If scheduled lead routing stops running, "
+"verify in **Configuration > Settings** that **Rule-Based Assignment** is "
+"enabled and set to **Repeatedly**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:124
+#: 6c9538b9e27e4bf5ad4f2449f788bad0
+msgid ""
+"**Tip (Advised Settings):** Set conservative 30-day lead assignment caps."
+" Retain manual assignment methods until round-robin rules and territorial"
+" domains are fully validated."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:128
+#: d8fcebfc5a9b4226984d524b1377a179
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:129
+#: be05f7a2b8d2413dabb70bd9bba75700
+msgid ""
+"[Pipeline Configuration and Assignment Settings](../settings-and-"
+"fields/02-pipeline-configuration-and-assignment-settings.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:130
+#: dd7a928eb7bd493da64992913a879d9c
+msgid ""
+"[Understanding Lead Assignment and Predictive Scoring](../core-"
+"concepts/02-understanding-lead-assignment-and-predictive-scoring.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:131
+#: c4ef13b9b0dd4381905e495f0bc14601
+msgid "[Configure Custom Pipeline Stages](./05-configure-pipeline-stages.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:132
+#: 85e1074859e64fe086307ecac36f66a8
+msgid ""
+"[Convert Leads into Pipeline Opportunities](./02-convert-leads-to-"
+"opportunities.md)"
+msgstr ""
+

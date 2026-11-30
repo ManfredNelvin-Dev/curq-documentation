@@ -1,0 +1,390 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:1
+#: fbd7271584ef49d480f67417f4d8ca4f
+msgid "Understanding Lead Assignment and Predictive Scoring"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:3
+#: c0b4c66d0a214e2f84b36f320b1d7d6a
+msgid ""
+"This document explains the automated routing logic, business rules, and "
+"statistical classification principles underlying rule-based lead "
+"allocation and predictive win scoring in CURQ."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:7
+#: e4ba303743ab4277b7dbc968d985cec1
+msgid "1. Automated Lead Routing vs. Manual Allocation"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:9
+#: 8606744aadf14f5ab3cd60f79823559c
+msgid ""
+"In high-volume sales organizations, assigning incoming leads manually "
+"creates severe operational bottlenecks:"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:10
+#: f7f5e061a8af406abdd0dbd3cfe4a04c
+msgid ""
+"**Response Latency**: Industry research demonstrates that contacting an "
+"inbound prospect within five minutes yields significantly higher "
+"conversion rates than responding after an hour. Manual allocation "
+"introduces administrative friction and delayed follow-up."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:11
+#: eb0e48f000274b829e5d9ebfad3d92f3
+msgid ""
+"**Cherry-Picking and Sales Bias**: Representatives naturally gravitate "
+"toward recognizable brand names or high-value inquiries, leaving smaller,"
+" niche, or technically complex accounts unattended."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:12
+#: 63b50e54420f4846b8b23991c61c78ec
+msgid ""
+"**Capacity Imbalances**: Unregulated lead intake causes high-visibility "
+"representatives to become overloaded with follow-up tasks, while other "
+"qualified team members remain underutilized."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:14
+#: 3f136ee96dc748e4a850f49b542c792a
+msgid ""
+"CURQ resolves these challenges through a two-tier **Rule-Based "
+"Assignment** engine that evaluates territory boundaries, member "
+"specialization, and rolling workload limits before distributing "
+"prospects."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:18
+#: a76d20401a0b4f7bb6afe45f62cdd257
+msgid "2. Architecture of Rule-Based Lead Assignment"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:20
+#: c5d7c5dc9560487ba6805eb8d9bb826f
+msgid ""
+"The assignment workflow functions as a sequential filtering and load-"
+"balancing pipeline:"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:36
+#: 99755fa8518748e980c1a3e0b655ae68
+msgid "2.1 Two-Tier Domain Hierarchy"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:37
+#: 89720ca193f145d3b476a3240f1c1ef4
+msgid ""
+"Lead routing evaluates criteria at both the team and individual "
+"representative levels:"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:38
+#: 3c4e3e45300f4164b5ad3b95011f6459
+msgid ""
+"**Team Assignment Domains**: When an inquiry arrives (via web form, email"
+" alias, or API import), the engine matches lead properties against team-"
+"level domain filter expressions. This routes enterprise opportunities to "
+"the Enterprise Sales Team, technical inquiries to Solutions Engineering, "
+"or regional leads to localized sales units."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:39
+#: 61a2b7b829c6436aaac4e751ec60337e
+msgid ""
+"**Member Assignment Domains**: Within a team, individual sales "
+"representatives can have dedicated filtering criteria configured on their"
+" member profile. For instance, a multilingual representative can be "
+"targeted exclusively for leads originating from French- or German-"
+"speaking territories."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:41
+#: 758abb79b3e74be4b33c7d89247a464e
+msgid "2.2 Capacity Governance & Load Balancing"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:42
+#: b9b1473cc4bd4f519a98da02f8b023a6
+msgid ""
+"To maintain balanced workloads, the assignment engine enforces rolling "
+"capacity ceilings:"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:43
+#: a06a2694c398416a87bf07b9ffaeada5
+msgid ""
+"**Rolling 30-Day Capacity**: Each team member has a configurable "
+"threshold defining the maximum volume of leads they can receive in a "
+"rolling 30-day window."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:44
+#: 3865d6c2e04a4f5797c556d688cb2ca8
+msgid ""
+"**Dynamic Capacity Bypass**: If a representative reaches their 30-day "
+"quota, the distribution algorithm automatically bypasses them and routes "
+"subsequent matching prospects to eligible colleagues with available "
+"capacity."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:45
+#: 6b93fd66a4b54e159ea94c3093936930
+msgid ""
+"**Assignment Opt-Out**: Representatives on leave, supervisors, or team "
+"leaders can enable **Skip auto assignment**, exempting their profiles "
+"from automated distribution without removing them from team performance "
+"reporting."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:47
+#: c945c9738ccc4b67adf362d5658d6446
+msgid "2.3 Execution Triggers and Automatic Conversion"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:48
+#: e1b6182c4d6c415891d5901d74e7d25e
+msgid "Lead assignment operates through two complementary modes:"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:49
+#: 7b2ca84ba5c54296894571765a73d389
+msgid ""
+"**On-Demand Manual Execution**: Team leaders can trigger distribution "
+"instantly by clicking **Assign Leads** on the sales team form view."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:50
+#: 7430f36606554dfbae2b0f958f0ec516
+msgid ""
+"**Automated Scheduled Cron**: Organizations can schedule automated "
+"routing runs (e.g., every hour) via background cron automation."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:51
+#: 6d3cecccd36e4b699ee18e9d23df932b
+msgid ""
+"**Automatic Opportunity Conversion**: When rule-based assignment "
+"allocates a lead to a salesperson, CURQ automatically transitions the "
+"unscrubbed lead record into a qualified opportunity within the "
+"representative’s active pipeline board."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:55
+#: 506dd6a3e0e747328344689a204c4fe7
+msgid "3. The Mechanics of Predictive Lead Scoring"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:57
+#: f50339e2ac664d36b08083c2a944df2a
+msgid ""
+"Rather than relying on subjective intuition or static point heuristics "
+"(such as adding arbitrary points for clicking a link), CURQ implements "
+"statistical probability modeling to calculate real-time win "
+"probabilities."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:59
+#: 2b75ed719cbb4d1c891e7a8db8fb0562
+msgid "3.1 How Predictive Probability is Calculated"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:60
+#: fb4d897ee14d4f24a317d1c66d8f8c98
+msgid ""
+"The predictive scoring engine evaluates an active opportunity's chances "
+"of closing as **Won** by comparing its observed attributes against "
+"historical deal outcomes:"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:62
+#: fa94dccf7bdf460b8bd5d7d300ec8b08
+msgid ""
+"**Baseline Win Rate**: The system begins with your overall historical win"
+" rate across all past opportunities in the database."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:63
+#: bdc2eb08d2ff49a9bf781e2181eb2096
+msgid ""
+"**Attribute Impact**: It analyzes how frequently each specific attribute "
+"(for example, stage, sales team, geographic location, or email and phone "
+"completeness) appeared among past won deals compared to lost deals."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:64
+#: 73e05bf4baf74b909d559b3ddfa61e13
+msgid ""
+"**Calibrated Win Probability**: By evaluating the influence of each "
+"attribute, the algorithm produces a calibrated win probability percentage"
+" in real time without requiring external machine learning infrastructure."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:66
+#: 55722ba13fd5447e90da70f6b670cbce
+msgid "3.2 Statistical Dimensions Evaluated"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:67
+#: 0cead8a77f8b40fd8aa45a6140367a05
+msgid ""
+"The predictive engine stores frequency distributions in historical "
+"scoring frequency tables across specific deal dimensions:"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:69
+#: 1264b2a69c3e412a907ff011d21fa182
+msgid "**Mandatory Baseline Dimensions**:"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:70
+#: 09aca1cfa44544dc808ae57cd6a90b2e
+msgid ""
+"**Stage**: Stage progression serves as the structural anchor of "
+"probability. As an opportunity advances from *New* to *Qualified* to "
+"*Proposition*, its baseline probability rises to match historical stage "
+"completion rates."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:71
+#: c54b97d0b4254610b312b6c4a37c24f7
+msgid ""
+"**Sales Team**: Accounts for differing closing rates across different "
+"sales units and commercial go-to-market motions."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:72
+#: b29a313b77ee4b4b92ac0640c38c3311
+msgid "**Configurable Categorical Dimensions**:"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:73
+#: ce7e8bd8756f4c5dabcf6a11435cb0cc
+msgid ""
+"**Phone Quality**: Evaluates the completeness, format validity, and "
+"presence of direct telephone numbers."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:74
+#: 26840df30bf44760b2782be46013a663
+msgid ""
+"**Email Quality**: Evaluates deliverability, corporate domain structure, "
+"and verified sender records."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:75
+#: e8dff931b0e94011937846e4e2c24966
+msgid ""
+"**Geographical Attributes**: Factors regional conversion variances and "
+"territory-specific win rates across countries and states."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:76
+#: a7dc0d33cf294fc9a7e5d9faf8f61286
+msgid ""
+"**Marketing Attribution**: Measures historical conversion efficacy across"
+" marketing channels (e.g., organic search vs. paid advertising vs. "
+"partner referrals)."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:78
+#: a470a641363c401a95bd97727995e437
+msgid "3.3 Data Governance and Algorithmic Prerequisites"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:79
+#: a034436c8d594c769f1990aa4a620c54
+msgid ""
+"To maintain scoring accuracy and data integrity, predictive lead scoring "
+"enforces strict governance constraints:"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:81
+#: 6016c1af94de497b924b8dca6887c0dd
+msgid ""
+"**Lead Creation Cutoff Date**: Market dynamics, pricing tiers, and "
+"competitive environments evolve. Evaluating deals closed five years ago "
+"under obsolete pricing models skews modern predictions. Administrators "
+"configure a cutoff threshold (typically restricting data to the preceding"
+" 12 to 24 months) to ensure training sets reflect current commercial "
+"conditions."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:82
+#: 790099f584884935a458a7a0e4ea597b
+msgid ""
+"**Sample Size & Cold-Start Behavior**: The Naïve Bayes model requires "
+"statistical significance to make accurate predictions (a recommended "
+"baseline of at least 50 to 200+ closed won/lost opportunities). In new "
+"installations or low-volume pipelines, the engine defaults to stage "
+"baseline probabilities until sufficient throughput is achieved."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:83
+#: c6f97511d0e84e199d57dc9f530f7cc4
+msgid ""
+"**Protection of Manual Overrides**: Sales representatives frequently "
+"possess qualitative context that algorithms cannot detect (e.g., verbal "
+"executive confirmation). If a salesperson manually edits the probability "
+"percentage on an opportunity card, CURQ locks the manual value. Automated"
+" retraining passes and stage transitions **will not overwrite manual "
+"probability overrides** unless explicitly cleared."
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:87
+#: 27339d8974e54328a15e3b3d34f2d5cc
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:88
+#: b55deb40dab04591b581c95b5a405dfe
+msgid ""
+"[Understanding Leads vs. Opportunities in CURQ](./01-understanding-leads-"
+"vs-opportunities.md)"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:89
+#: 3221d9a9d2514bc495117866c18eba5f
+msgid ""
+"[Configure Sales Teams and Rule-Based Lead Assignment](../task-guides/06"
+"-configure-sales-teams-and-assignment.md)"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:90
+#: ee5663f31278402883a3c2626ddf41a7
+msgid ""
+"[Configure Predictive Lead Scoring](../task-guides/11-configure-"
+"predictive-lead-scoring.md)"
+msgstr ""
+
+#: ../../docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:91
+#: a6c75c16dd76422eab96c139c8aaa8d2
+msgid ""
+"[Pipeline Configuration and Assignment Settings](../settings-and-"
+"fields/02-pipeline-configuration-and-assignment-settings.md)"
+msgstr ""
+

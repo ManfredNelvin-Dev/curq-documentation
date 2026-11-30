@@ -1,0 +1,621 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:1
+#: 4fe143cfc8ca4d88bf41ada3656f0f0a
+msgid "Manage Webpages and Redirections"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:3
+#: 1c6563455b78466a9f6a961e14b433b4
+msgid ""
+"This guide covers how to access the central Page Manager, configure page "
+"access permissions, publish or archive pages, and set up 301/302 URL "
+"redirects."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:5
+#: 4213a7def912450a8e71a59658599864
+msgid ""
+"Organize, configure, secure, and maintain web pages across your CURQ 18 "
+"websites using the centralized Page Manager and Page Properties dialog."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:7
+#: 100a0737fb554a3ea0e83c95df57f818
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:8
+#: b7f673dacfd94eeeb19dc6a7ef991328
+msgid "Active user account with **Website / Editor** rights."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:9
+#: b1a6d72f07214e609b5b31e2cd324600
+msgid "Published website domain and access to the CURQ website builder."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:13
+#: 968a400f13b241e28a6f0e42c4e2504a
+msgid "1. Page Manager Navigation and Batch Actions"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:15
+#: 214910a053334aeea0dfdb64c102708e
+msgid "1.1 Accessing the Page Manager"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:17
+#: 85e9e5c6de054e15865354d5eefbbfa6
+msgid ""
+"The **Page Manager** provides a comprehensive control center where "
+"administrators can monitor publication status, SEO indexing, menu "
+"visibility, and website assignments across all pages."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:19
+#: 3a3492a936b2493fbdc9169f196b661b
+msgid "To open the Page Manager:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:21
+#: 2ff82d3f7f794f53b72fcb84a07f17ea
+msgid "Open your CURQ 18 website in frontend preview mode."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:22
+#: 25de02f9764049d2a85ac1dddc9940cc
+msgid "In the top administrative control bar, click **Site** > **Pages**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:24
+#: 02af5213adb84993abc32f994da4a0ff
+msgid ""
+"![CURQ Website top control bar with Site menu open highlighting the Pages"
+" option](../media/044.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:24
+#: e759b737903040c0a57ba8f21994ad9c
+msgid ""
+"CURQ Website top control bar with Site menu open highlighting the Pages "
+"option"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:26
+#: 25b511000d2c47aaa160ab698824457e
+msgid ""
+"CURQ opens the **Website Pages** manager interface with view-switching "
+"controls and filter tools:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:28
+#: a9aa406393b14f558961f4f38b2518c6
+msgid ""
+"**List View** *(Default)*: Tabular grid displaying all page attributes, "
+"ideal for comparing settings, sorting, and executing batch operations."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:30
+#: 2991995c309d4e51b4ad073f0f41e6f4
+msgid ""
+"![Website Pages manager in list view displaying Page Title, URL, Is "
+"Indexed, Is In Main Menu, and Is Published columns](../media/045.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:30
+#: 559028ce5b09438bbf1278f2a22b1855
+msgid ""
+"Website Pages manager in list view displaying Page Title, URL, Is "
+"Indexed, Is In Main Menu, and Is Published columns"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:32
+#: ca235c9e81ce470d983603d8425951b1
+msgid ""
+"**Kanban View**: Visual card layout highlighting page titles, homepage "
+"badges, URLs, and status indicators."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:34
+#: b4c1be7c805646c68b2282f2c623998a
+msgid ""
+"![Website Pages manager in kanban view showing page cards with homepage "
+"icons, main menu badges, and published toggles](../media/046.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:34
+#: b744fe5dace64926bb119d7380e12e26
+msgid ""
+"Website Pages manager in kanban view showing page cards with homepage "
+"icons, main menu badges, and published toggles"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:36
+#: 8bccf8e6da0f46cc930ba1fb65e4911c
+msgid ""
+"**Search & Filters**: Quick-filter options to isolate published, "
+"unpublished, or tracked pages."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:40
+#: d4b7698bb1d941aaa95c4291a44dd54e
+msgid "1.2 Page Manager Columns & Indicators"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:42
+#: 8140f6834c084263b6b2dd8ace768752
+msgid ""
+"In List view, the Page Manager provides an operational grid summarizing "
+"publication status, SEO indexing, menu placement, and multi-website "
+"routing for all site content."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:44
+#: 10121d569e2341e4b7d7c13b9a245faf
+msgid ""
+"For complete column definitions, indexing flags, and operational "
+"attributes, see [**Website Page, Product, and Reporting Field Definitions"
+"**](../settings-and-fields/05-website-page-product-and-reporting-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:46
+#: e61de4acd6cc420c885bab2d35cd0021
+msgid "Review your page records across the following core attributes:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:47
+#: f66be0f97efc43918d71fbefa5efa3e4
+msgid ""
+"**Page Title & URL**: Click any page title or path to launch live preview"
+" editing on the canvas."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:48
+#: 761b88613e044b329947639ab59a49df
+msgid ""
+"**Indexing & SEO**: Verify whether search engines are permitted to crawl "
+"the page and check if custom metadata has been saved."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:49
+#: 34fbd726d8d94227b5aa579f87b443b3
+msgid ""
+"**Menu & Publication Status**: Check whether the page is linked in the "
+"main navbar and toggle the **Is Published** switch to make content public"
+" or internal."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:50
+#: 8c32d506325f46838d317f1d07377ae5
+msgid ""
+"**Website Assignment**: In multi-brand databases, confirm which website "
+"domain owns the page."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:54
+#: ee7d9bfeaec342838cc5c0c6529ced17
+msgid "1.3 Searching, Filtering, and Grouping Pages"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:56
+#: 205294cf1c1d435586fa51fa262c7f6c
+msgid ""
+"When managing extensive websites with dozens or hundreds of pages, use "
+"the search and filter bar to locate specific content quickly:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:58
+#: 3228cf6910c644aaac6b05b99a65920c
+msgid ""
+"In the search box at the top of the Page Manager, type keywords to match "
+"against **Page URL** or **Page Title**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:59
+#: c5371c6e824e42f5a03040508884fcbf
+msgid "Click the search dropdown menu to apply pre-configured filters:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:60
+#: 614654d714fe44e2908c862df4873a26
+msgid "**Published**: Displays only live, publicly accessible pages."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:61
+#: 48cfb7fd69c14a0d83a6ab90ba7dc30a
+msgid ""
+"**Not published**: Isolates drafts, internal staging pages, and "
+"unreleased content."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:62
+#: a4585a370b94424898fbed76188f7f67
+msgid ""
+"**Tracked**: Filters pages where website visitor analytics tracking is "
+"explicitly enabled."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:63
+#: 97b2f53c8e3c42a79ad08806f12cd8b9
+msgid "**Not tracked**: Displays untracked pages."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:64
+#: 24564f2983fc4359b3d57b13d01466fc
+msgid ""
+"In multi-website setups, use the **Website** filter to restrict the view "
+"to pages belonging to a specific company or brand site."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:68
+#: fbf33497a8ef4b319a075ca8e518291b
+msgid "1.4 Performing Batch Actions on Pages"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:70
+#: 580a38a3195c4a0da1e57a3898b2c8c7
+msgid ""
+"The Page Manager allows administrators to perform bulk maintenance "
+"operations across multiple selected pages simultaneously:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:72
+#: 445c99de2fc7422ca67afc14634085ea
+msgid ""
+"In the Page Manager list view, select the checkboxes next to the target "
+"pages *(or check the top checkbox in the table header to select all "
+"pages)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:73
+#: 8c83bd8ccf294be6adcbed6cb35880bd
+msgid "Click the **Action** cog menu at the top of the control panel:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:74
+#: aba8c21f03b14409bdd98a4222338fc1
+msgid ""
+"**Publish**: Bulk-publishes all selected pages, making them live "
+"immediately."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:75
+#: b0c0fd93895d4e86b1c35aa5a8eb9ac2
+msgid ""
+"**Unpublish**: Bulk-unpublishes all selected pages, instantly removing "
+"them from public access."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:76
+#: fd81f3ff77a8498abd2ad3228ba533c3
+msgid ""
+"**Duplicate**: Clones the selected pages into new drafts with custom name"
+" prefixes."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:77
+#: a406b0396224476c95409902c490af55
+msgid ""
+"**Delete**: Removes selected pages after evaluating URL dependencies "
+"across the system."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:79
+#: 7aba7edc4a93437e939e85d58e5452fe
+msgid ""
+"**Warning:** When deleting pages, CURQ analyzes URL dependencies *(such "
+"as links in menu items, internal buttons, or custom views)*. A "
+"confirmation dialog will list detected references and require checking "
+"**\"I am sure about this\"** before confirming deletion."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:83
+#: d9703cc888c542c39f3691634d214435
+msgid "2. Configuring Page Properties"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:85
+#: ba1b93f5afbb4eb2973cfe05d86d20f1
+msgid ""
+"The **Page Properties** dialog allows granular control over page URLs, "
+"redirects, homepage assignment, and search engine visibility."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:87
+#: 6107e8c51ebe4cc1b76ab264005f6f92
+msgid "2.1 Opening Page Properties"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:89
+#: 71cd7c61824748a58d2935c62fbed987
+msgid "You can access Page Properties through two methods:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:91
+#: 4ae2529929fd4b0ba7e24ef0aada0d99
+msgid ""
+"**From the live page**: Navigate to the target page, then click **Site** "
+"> **This page** > **Properties** in the top administrative bar."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:93
+#: 58bdc35c8e0a438981d0e0006d73a3bf
+msgid ""
+"![CURQ Website top control bar with Site menu open highlighting This page"
+" Properties option](../media/047.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:93
+#: 8e7b355f28e540838564119b2ef351b7
+msgid ""
+"CURQ Website top control bar with Site menu open highlighting This page "
+"Properties option"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:95
+#: 9e518cdf1b4c4cf99a6ca20d48a99f97
+msgid ""
+"**From the visual editor sidebar**: Click **Page** in the editor sidebar "
+"while editing."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:97
+#: 1e1492926bf8440c953ec5fa950a22c9
+msgid "CURQ opens the **Page Properties** modal dialog:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:99
+#: 5b966f0405d445cb948e82cb0a2ef7a3
+msgid ""
+"![Page Properties modal dialog showing Page Title, Page URL, In Menu, Is "
+"Homepage, Published, Publishing Date, Indexed, Visibility, and Is a "
+"Template options](../media/048.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:99
+#: 3682d61de0eb421f9a0b5605f3353a27
+msgid ""
+"Page Properties modal dialog showing Page Title, Page URL, In Menu, Is "
+"Homepage, Published, Publishing Date, Indexed, Visibility, and Is a "
+"Template options"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:101
+#: f4526745f247409f9868e28f99c76b50
+msgid "2.2 Core Page Properties"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:103
+#: 0e15838439444c9aa33fb65a4a8b96c3
+msgid ""
+"For technical specifications of page attributes, redirection codes (301 "
+"vs 302), and template behaviors, see [**Website Page, Product, and "
+"Reporting Field Definitions**](../settings-and-fields/05-website-page-"
+"product-and-reporting-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:105
+#: 5fa576716caa47c587dc51131a5d8157
+msgid ""
+"**Page Title**: The human-readable name of the webpage, displayed in "
+"browser title bars and search results."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:106
+#: c3961713a865453e8556831bb2195ed3
+msgid "**Page URL**: The route path of the page *(e.g., `/our-mission`)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:107
+#: a1d75acfb3ff463fb1ac841d467e4be7
+msgid ""
+"**Redirect Old URL**: When modifying an existing page URL, toggle this "
+"option to automatically create an HTTP redirect from the old URL to the "
+"new URL:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:108
+#: 1da2cbaffc6d44dfa0d225fee8c45976
+msgid ""
+"**301 Moved permanently**: Recommended for permanent URL migrations to "
+"preserve search engine rankings and backlinks."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:109
+#: 10213a27bc0b4954b6edf81bfc951449
+msgid ""
+"**302 Moved temporarily**: Used for temporary rerouting without altering "
+"canonical search engine indexes."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:110
+#: 667cff8cb2154f0aa503c0acdd19a8c1
+msgid ""
+"**Dependencies**: Click the **Dependencies** helper link to inspect any "
+"internal blocks, menus, or records referencing the old URL."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:111
+#: 716a0084cab648768d003f70fdb52e49
+msgid ""
+"**In Menu**: Toggle whether this page is included in the website header "
+"navigation menu. Clicking the **Edit Menu** arrow jumps directly to the "
+"Menu Editor modal."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:112
+#: 6f28c74434e9426c9339d7cb36a92f89
+msgid ""
+"**Is Homepage**: Toggle switch to designate this page as the root "
+"homepage (`/`) for the active website."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:113
+#: f577e80078e84b348f56b7cc3d06e6b0
+msgid "**Published**: Quick toggle to switch between draft and live status."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:114
+#: befcd32d360b4ee68bd71a81a390351f
+msgid ""
+"**Publishing Date**: Set an optional scheduled date and time when the "
+"page should automatically become published."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:118
+#: c19e44058fe4439b9f687f037c524e83
+msgid "3. Page Visibility & Access Security"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:120
+#: a2d1b69d3945429b8e8a12ddc1de3634
+msgid ""
+"Control visitor access to individual pages using the **Visibility** "
+"setting in Page Properties:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:122
+#: 496e0b4211ef4a9b91eef461a2606837
+msgid ""
+"For detailed security group parameters, password protection constraints, "
+"and access rules, see [**Website Page, Product, and Reporting Field "
+"Definitions**](../settings-and-fields/05-website-page-product-and-"
+"reporting-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:124
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:139
+#: ae0ce15c71914e2a9b107891b5f98681 ec285dc8d38c4ab5aa81f3d6e702d173
+msgid "Open **Site** > **This page** > **Properties**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:125
+#: 0107b9feba9c42138885c10d985c81a1
+msgid ""
+"Locate the **Visibility** dropdown field and select the desired security "
+"rule:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:126
+#: 5e9b56c25e2643c5be789563d234f882
+msgid ""
+"**Public**: Default setting. Anyone visiting the website can view the "
+"page."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:127
+#: a6c0c8a9a24c4546aff83c2aafd8daee
+msgid ""
+"**Signed In**: Restricts page access to authenticated portal users and "
+"internal employees. Anonymous visitors are prompted to log in."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:128
+#: 4137dcfaa6604fa7ac59959fb57a9ee4
+msgid ""
+"**Restricted Group**: Restricts page access to users belonging to "
+"specific security user groups *(e.g., Portal, Editor, Sales / User)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:129
+#: b60c842873b34e8fbca5eda8daf8bfdd
+msgid ""
+"**With Password**: Protects the page behind a direct access code that "
+"visitors must supply."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:130
+#: 5cce7614771f429aacf68584f59861f9
+msgid "Click **Save** to enforce access restrictions immediately."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:134
+#: e196fea550de4d45b643fd5aa8dcceb5
+msgid "4. Creating and Managing Page Templates"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:136
+#: c7f9f3bc5107442ab90057d3e2a1d80d
+msgid ""
+"Standardize brand layout designs by converting custom pages into reusable"
+" templates:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:138
+#: d5628805b1ca443e9a80c6a2dfa42281
+msgid "Design and build a page layout using the drag-and-drop editor."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:140
+#: bde0189bf9824e949bf173bb6cc472e3
+msgid "Toggle the **Is a Template** switch to enabled."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:141
+#: ee2dad73771c46b4935a80b6fe9cf00c
+msgid "Click **Save**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:142
+#: 387a31f2f173431b868ec5127e9b10d1
+msgid ""
+"When any team member clicks **+ New** > **Page**, this custom layout will"
+" now appear as an available template option under the page selector "
+"library, allowing instant replication of standard company page layouts."
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:146
+#: e3e6183011ed43169adaadc59f8625e5
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:148
+#: 6130f78914644597b9e38322efa2800b
+msgid ""
+"[Design Pages with Building Blocks](./01-design-pages-with-building-"
+"blocks.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:149
+#: 1e6f58a8bd2e436baf018ebf06d80336
+msgid ""
+"[Optimize SEO and Search Metadata](./04-optimize-seo-and-search-"
+"metadata.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:150
+#: a2c76f88d7484c85b98e7e33eb65f0b4
+msgid ""
+"[Website Page, Product, and Reporting Field Definitions](../settings-and-"
+"fields/05-website-page-product-and-reporting-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/03-manage-webpages-and-redirections.md:151
+#: bd83f1333b5b4c28bb7e510099c30752
+msgid ""
+"[Website Configuration and Domain Settings](../settings-and-fields/01"
+"-website-configuration-and-domain-settings.md)"
+msgstr ""
+

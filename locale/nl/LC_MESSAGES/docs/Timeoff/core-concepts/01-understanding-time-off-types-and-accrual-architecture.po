@@ -1,0 +1,465 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:1
+#: cefa981a406f40c3a9cb1558986ad7eb
+msgid "Understanding Time Off Types and Accrual Architecture"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:3
+#: a3fd3eb7067f488ba57004e55eb65b08
+msgid ""
+"This document explores the architectural models, underlying data "
+"pipelines, accrual calculation engines, and balance governance rules that"
+" power CURQ Time Off. Understanding these principles allows HR directors "
+"and system administrators to design equitable, legally compliant leave "
+"policies that balance organizational agility with automated workforce "
+"accounting."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:7
+#: e1c18effd9dd48d782998b796f9df9d3
+msgid "1. The Dual Entitlement Model: Fixed Allocations vs. Dynamic Accruals"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:9
+#: 8d8647643aef472f9cd4e8c857ccf8ec
+msgid "Managing employee leave requires two distinct entitlement structures:"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:11
+#: c82956d5bb684796a565d9a7cd7db80b
+msgid "**Fixed (Lump-Sum) Allocations**:"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:12
+#: 67f0d30691a94dac8237deb18fd715e8
+msgid ""
+"Entitlements granted all at once—such as 15 days of annual vacation "
+"credited on January 1st, or 3 compensatory days awarded after weekend "
+"event coverage."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:13
+#: 176dc459e8b249cd86860e943739e883
+msgid ""
+"Balances remain static until consumed by approved leave requests or "
+"expired via configured validity deadlines."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:15
+#: 6be50bc4802045759863ef4a5f9ff75c
+msgid "**Dynamic Accrual Plans**:"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:16
+#: 6c099b9b24a94479acf6d9f26d231b57
+msgid ""
+"Entitlements earned progressively over time based on service "
+"milestones—such as accumulating 1.75 days per month of active employment,"
+" or 1 hour of paid leave for every 30 hours worked."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:17
+#: 1ed89bb8e69340df95b2085e04526d2d
+msgid ""
+"Balances recalculate continuously according to scheduled batch routines, "
+"tenure tiers, and work schedules."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:36
+#: 2f51f68243104edea4f7a4e6c2ad8879
+msgid "2. Architectural Comparison of Entitlement Models"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:38
+#: ac82e25b247e4621a8c4c964aaacf3a1
+msgid ""
+"The table below contrasts the three primary allocation architectures "
+"available in CURQ Time Off:"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: 889a58428a34494896e2039624e756c6
+msgid "Architectural Dimension"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: 64a16238de2e4e299a28bd0987354bb8 6905f15782f7479ea126f6a47416e0df
+msgid "Fixed Regular Allocation"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: 69d078e5059a40e3818cb7eefe36a654
+msgid "Dynamic Accrual Plan"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: f9e6bdea59c8436989c5abbce77a0e43
+msgid "No-Limit (Unallocated) Type"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: 8a6ed7383e074d5faf16a167820beda7
+msgid "**Configuration Mode**"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: b311e00e8c1b4f9da91de89efb363c73
+msgid "Dynamic Accrual Allocation linked to Accrual Plan"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: 32a0da21bf4d49b89e6f37e9303966a9
+msgid "Unallocated (No Limit Required)"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: 2dc9dd42cf8647f4bd5f0e9621575bbd
+msgid "**Balance Generation**"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: bc8a6973b0754eb4af969bbba1f63d42
+msgid "Single immediate balance credit upon manager approval."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: 7b875d0668db4bbbb0ef5e3f93d6355a
+msgid "Incremental balance increments calculated per frequency cycle."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: 9564d0796479458c878529f8ee6a97d6
+msgid "Unlimited; balance is not capped or tracked against an allocation pool."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: 6bd382393c31473bad6334e9c0b34d2e
+msgid "**Typical Use Cases**"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: db56cfc0a658410e81dea1bd05eb2f97
+msgid "Annual vacation quotas, compensatory time, executive allowances."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: 9379bb1db7af48dd8cfd948dda9e4344
+msgid ""
+"Standard earned leave, tenure-based vacation accrual, hourly part-time "
+"leave."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: ab7307706f5649f5bd946c62df040503
+msgid "Unpaid leave, bereavement, jury duty, compassionate leave."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: 743d98ceeb0a4a17a211cc410ea97be7
+msgid "**Tenure Scaling**"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: 01a6c4d662f243acb142fb94af13c306
+msgid "Manual adjustments or annual re-allocation needed per employee."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: 15af43386b774b33a2016adaede12d99
+msgid ""
+"Automated milestone transitions based on service duration (e.g., year 1 "
+"vs year 3)."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: 2e884a7bf14c4df4be5cc92467bb4a28 d875546ddf914ae3ab6ac5a8bde5a2aa
+msgid "Not applicable."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: 305f868d693149f5b3de5ed84e39794b
+msgid "**Overdraw Protection**"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: ae71d0d44e294c05a87e5394399e160c
+msgid "Enforced strictly unless negative cap is explicitly configured."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: 50e535f25ef74b8b952556c2651c8e9d
+msgid "Enforced against current accrued total or maximum annual milestone cap."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: 02b10337735e4686b0aa87d72e05321e
+msgid "Not applicable; absences are always allowed subject to approval."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: 15278b693f7f481b8ba7f7572a4d432f
+msgid "**Carry-Over Rules**"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: ec4c7778d83f40ab92c62200d026dd47
+msgid "Governed by hard validity expiration dates."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:19
+#: a7de6ccd83ed4fd09545a643de59f9f4
+msgid ""
+"Governed by carry-over rules: reset to zero, roll all over, or roll over "
+"with maximums."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:51
+#: 88f7cc17749e45f1b16b8dfd3551e0ca
+msgid "3. How the Accrual Plan Calculation Engine Operates"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:53
+#: 18cba467053b43e4b203f60186aa3abc
+msgid ""
+"Accrual plans automate complex statutory leave entitlements by evaluating"
+" sequential milestone rules against employee tenure and calendar "
+"schedules."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:55
+#: e3e87335fb2d4ecc9605fd9f6e31a0f4
+msgid "3.1 Accrued Gain Timing"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:57
+#: f0fd8ad794c44bb7bae08bada14135e9
+msgid ""
+"When an employee earns leave within a period (such as 1.5 days per "
+"month), CURQ evaluates the **Accrued Gain Time** setting:"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:59
+#: 28f8768f92ca41ff93475491e78ace38
+msgid ""
+"**At the start of the accrual period**: Leave is credited at 00:00 on the"
+" first day of the cycle *(e.g., on the 1st of each month)*. This allows "
+"employees to take leave anticipating the full month's service."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:60
+#: 4e8d4ce7ac764a3fb52209aeaba480ad
+msgid ""
+"**At the end of the accrual period**: Leave is credited only after the "
+"cycle completes *(e.g., on the last day of the month)*, ensuring "
+"employees earn time only after rendering service."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:62
+#: 35e89b9c0666402d83874f327d91f3b6
+msgid "3.2 Tenure-Based Milestone Tiers"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:64
+#: 915b017a6cef4fa19448cc68e49383a7
+msgid ""
+"Organizations often award greater leave entitlements to tenured staff. "
+"CURQ implements this through progressive milestones on a single accrual "
+"plan:"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:66
+#: cd6bebf6224e4b55b25e1f66ae794413
+msgid ""
+"**Tier 1 (Months 0–12)**: Accrue 1.25 days monthly (15 days annually), "
+"cap total balance at 20 days."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:67
+#: c1a8d259f332451fbdc39da6a4f1d9ce
+msgid ""
+"**Tier 2 (Months 13–36)**: Accrue 1.50 days monthly (18 days annually), "
+"cap total balance at 25 days."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:68
+#: 6135a3ca69b0419388dda199656de285
+msgid ""
+"**Tier 3 (Month 37+)**: Accrue 1.75 days monthly (21 days annually), cap "
+"total balance at 30 days."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:70
+#: 04206b54ed6a446ab9f5c919f3cfd217
+msgid ""
+"When an employee reaches a service milestone, the engine automatically "
+"transitions their accrual rate without requiring HR intervention."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:72
+#: b5b0425a9a384debb415a1f81d2bd972
+msgid "3.3 Carry-Over Governance and Expiration"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:74
+#: 2e33fac3cb224d82a25917d2b7486e4c
+msgid ""
+"At the conclusion of an accrual cycle (such as the end of the calendar "
+"year), the engine processes unused balances:"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:76
+#: ea967c9e9b8e42369ae52e8acd9aeec5
+msgid "**Reset to Zero**: Any unused accrued days are forfeited."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:77
+#: 6616b4af19f849cb954206f7af202580
+msgid ""
+"**Carry Over All**: Unused days carry forward unconditionally into the "
+"subsequent year."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:78
+#: ae0e7ce1fe1e494caaa830cd9700a32d
+msgid ""
+"**Carry Over with a Maximum**: A capped amount (e.g., up to 5 days) "
+"carries forward; surplus days lapse."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:79
+#: 6401e29caded4b329616d29ff7c37d8c
+msgid ""
+"**Carry-Over Validity Window**: Carried-over days can be configured to "
+"expire after a defined grace period *(e.g., must be used within 90 days "
+"of the new calendar year)*."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:83
+#: 7044e7fb3df248799e9c8d9005ec3438
+msgid "4. Worked Time vs. Absence Rules"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:85
+#: 3bfdfde2e9f041b4a73a0531e04daf03
+msgid ""
+"For hourly or part-time staff, leave accrual can be tied directly to "
+"actual hours logged in the **Timesheets** application:"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:87
+#: 7e7a01f3157d46898ad5d0c89826bb8b
+msgid ""
+"**Based on Worked Time**: When enabled on an accrual plan, CURQ "
+"calculates leave accruals as a direct percentage of validated attendance "
+"hours or timesheet entries."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:88
+#: b4eabe47256f4213be2e3863f228af29
+msgid "**Kind of Time Off Classification**:"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:89
+#: 40e9b2f0bcab47269d8a2cd71d5970c5
+msgid ""
+"**Absence**: Leaves configured as absences do not count as worked time. "
+"If an employee takes 3 days of unpaid leave, those 3 days do not generate"
+" accrual credits."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:90
+#: ec6b19ab291042f28e0755576c6981fa
+msgid ""
+"**Worked Time**: Paid holidays and training leaves can be classified as "
+"worked time, allowing accrual accumulation to continue uninterrupted "
+"during paid absences."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:94
+#: 01671f2608304d1a824888f1572bf3cf
+msgid "5. Negative Cap Mechanics and Overdraft Governance"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:96
+#: 0327581e2de74ec790e46ce1bd248baa
+msgid ""
+"Under standard rules, CURQ prevents employees from booking leave that "
+"exceeds their current available balance. However, business policies often"
+" allow borrowing against future earnings:"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:98
+#: 9d060732a61640a3812c810a7d733f5c
+msgid ""
+"**Allow Negative Cap**: When enabled on a time-off type, employees can "
+"submit requests even if their current balance is zero."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:99
+#: e27761bcc99446018617ee327359188b
+msgid ""
+"**Maximum Excess Amount**: Establishes a strict credit limit *(e.g., "
+"maximum -3.00 days)*. If an employee attempts to book -4.00 days, CURQ "
+"blocks submission."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:100
+#: a007aecf20394ff2bcb7ae4b0c873ae2
+msgid ""
+"**Automatic Recovery**: As subsequent monthly accruals execute, newly "
+"earned leave automatically offsets the negative balance until the account"
+" returns to a positive standing."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:104
+#: 279f7619184f4584b30e56c33b3480fc
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:106
+#: d0fa24386b7b4919988aa49e46ebbaeb
+msgid "[Configure Time Off Types](../task-guides/07-configure-time-off-types.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:107
+#: b63db610324f44da9ed31119d02b061f
+msgid ""
+"[Configure Accrual Plans and Milestones](../task-guides/08-configure-"
+"accrual-plans-and-milestones.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:108
+#: babe59c7350e470caa02daa3c760d414
+msgid ""
+"[Time Off Types and Request Field Definitions](../settings-and-fields/01"
+"-time-off-types-and-request-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:109
+#: 3daeba2b32cf4cebba57c71a099b28eb
+msgid ""
+"[Holidays, Mandatory Days, and Activity Specifications](../settings-and-"
+"fields/03-holidays-mandatory-days-and-activity-specifications.md)"
+msgstr ""
+

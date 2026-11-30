@@ -1,0 +1,484 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:1
+#: 67d434a11b3d4c83a54bc4d7b89b5d83
+msgid "Configure Quotation Templates and PDF Quote Builder"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:3
+#: 177afd1adcab4377960c2210729e3f63
+msgid ""
+"Create standardized quotation templates, configure default product "
+"bundles, and attach professional PDF Quote Builder header and footer "
+"cover pages in CURQ 18 Sales."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:6
+#: ff40d313ccdb419e9f6dde37811f5b78
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:7
+#: 6bb47c3c01964f24b6742ddad692b440
+msgid "Enable **Quotation Templates** in **Sales > Configuration > Settings**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:9
+#: c1c3d41fb0a84d1db66c5d4a6af4ef54
+msgid "![Enable quotation templates setting](../media/093.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:9
+#: 710497e2d6c24bd7846c5191627f40ef
+msgid "Enable quotation templates setting"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:11
+#: 35017103d5a74727b55c75bfcf124786
+msgid ""
+"**Warning (Email Template & Order Confirmation Advisory):** The "
+"**Confirmation Mail** template assigned here automatically triggers upon "
+"customer signature or payment. Modifying the underlying transactional "
+"email template or deleting dynamic placeholders (such as `{{ object.name "
+"}}` or portal payment links) will disrupt order fulfillment and client "
+"communication. Always duplicate email templates before editing and verify"
+" rendered outputs with test quotations."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:15
+#: 2e1c5915a2f4427e9111690e40e3690d
+msgid "1. Create and Design Quotation Templates"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:17
+#: c56f0b41c71848f6bb051b1cba6ffb26
+msgid "1.1 Create a Quotation Template"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:19
+#: 044006604b1e4c40958b04bd56a5235b
+msgid "Navigate to **Sales > Configuration > Quotation Templates**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:21
+#: e11919b3c34143cd84c32285d3613bde
+msgid ""
+"![Configuration navigation dropdown showing Quotation "
+"Templates](../media/094.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:21
+#: 3bdf91912f54437b8e8589a2334c3113
+msgid "Configuration navigation dropdown showing Quotation Templates"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:23
+#: ee0e127b8e5f4e99a6e7dddfc4091c3a
+msgid "![Quotation templates list](../media/095.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:23
+#: 1e6b3b02804d4a1787cc4c1288358f36
+msgid "Quotation templates list"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:25
+#: 95a4a158dc184202b77820a931afe03c
+msgid "Click **+ New**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:26
+#: 2c6cad33565948cd80979b4f617d0e9f
+msgid ""
+"In the **Quotation Template** title field, type a clear template name "
+"*(e.g., `Standard Equipment Package`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:27
+#: 981abae786fa4650856b4f160ab46dad
+msgid "Configure baseline validity and terms:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:28
+#: dac547ccc89247f38430899f4aa729b8
+msgid ""
+"**Quotation Validity**: Enter validity duration in days *(e.g., `30` "
+"days)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:29
+#: c7c806382d284d24a734fa435421a064
+msgid ""
+"**Confirmation Mail**: Select automated confirmation email template "
+"*(e.g., `Sales: Order Confirmation`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:30
+#: fefa0a8edb0d41859660e871ef531330
+msgid ""
+"**Online Signature & Online Payment**: Set default customer approval "
+"toggles."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:34
+#: 182719f4e2e741cf8904d513d26f93c3
+msgid "1.2 Populate Default Lines and Optional Items"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:36
+#: 6271253fa2914a52a5865c72b734aa77
+msgid ""
+"Under the **Lines** tab, click **Add a product** to pre-populate default "
+"catalog items *(e.g., `Fair Phone 5 (Black)` and `Fair Phone 5 "
+"(White)`)*, standard quantities, and sections:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:38
+#: dadb2cb92cdb4b4c8121a75652bfe169
+msgid ""
+"![Quotation template form Lines tab showing default product "
+"lines](../media/096.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:38
+#: 5815db794337458ba848615c666284bc
+msgid "Quotation template form Lines tab showing default product lines"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:40
+#: 5b822cca79b54676ba7316fa294b3677
+msgid ""
+"Under the **Optional Products** tab, click **Add a line** to specify "
+"recommended cross-sell add-ons *(e.g., `Event Registration`)* that sales "
+"reps can pitch alongside the core package:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:42
+#: 876341f17cc44b24bc3fff7ef2bcb3a9
+msgid ""
+"![Quotation template form Optional Products tab showing cross-sell item "
+"and online confirmation settings](../media/097.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:42
+#: cb06eb0fcd6f40b58d052e1c2b1e2860
+msgid ""
+"Quotation template form Optional Products tab showing cross-sell item and"
+" online confirmation settings"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:44
+#: 8f11500a380a402f818b3fe22c1a793b
+msgid ""
+"Under the **Terms & Conditions** tab, enter default legal stipulations, "
+"warranty policies, and payment terms:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:46
+#: ed132c98e6f64f1ca32d1537574c3326
+msgid ""
+"![Quotation template form showing Terms and Conditions tab highlighted in"
+" red box](../media/098.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:46
+#: f1c83997396e4f1695331033cd292815
+msgid ""
+"Quotation template form showing Terms and Conditions tab highlighted in "
+"red box"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:50
+#: 5e8914001c534dfe934822295dce8e79
+msgid "1.3 Attach PDF Quote Builder Headers and Footers"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:52
+#: 65c2400ddeed4a3fa3a330232201059e
+msgid ""
+"CURQ's PDF Quote Builder dynamically inserts polished cover pages, team "
+"introductions, and contract terms around your quotation PDF:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:54
+#: 811753a336944e85a21057ebf1ba65de
+msgid "On the template form, click the **Quote Builder** tab:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:55
+#: 399fb6152be54cb0b8978acaddd29aeb
+msgid "Use **Upload** or **Add** to attach header and footer documents:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:56
+#: 53201ba42c144c96b02046bf2d1f305f
+msgid ""
+"**Header**: Attach high-resolution PDF cover sheets, marketing "
+"portfolios, or executive letters."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:57
+#: 1d24aec0498b4e019ff3c3acb2d36c30
+msgid ""
+"**Footer**: Attach legal stipulations, SLA specifications, or return "
+"policy terms."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:59
+#: 4b605a1dc75b405b9359269ebe6e210b
+msgid ""
+"![Quote Builder tab highlighted in red box showing attached header and "
+"footer PDF documents](../media/099.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:59
+#: 867db52beb0540e0a521611c0822ad17
+msgid ""
+"Quote Builder tab highlighted in red box showing attached header and "
+"footer PDF documents"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:61
+#: f3feeef549474c6ea2fcea937f783088
+msgid "**Managing Global Headers & Footers**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:62
+#: c34dc0082820439fa6017f20ec84c5cd
+msgid "Navigate to **Sales > Configuration > Headers/Footers**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:64
+#: ef7e9b7ce0484757847473c914e8ee78
+msgid ""
+"![Configuration navigation dropdown with Headers and Footers highlighted "
+"in red box](../media/100.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:64
+#: b9e1167fa90f497e8586502a4027eb61
+msgid ""
+"Configuration navigation dropdown with Headers and Footers highlighted in"
+" red box"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:66
+#: a1420906a60d44dd8818fb5992a02510
+msgid "Review uploaded PDF documents in Kanban view:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:68
+#: 1167e998d79243de9e28f834dc1a9eb5
+msgid ""
+"![Headers and Footers Kanban view showing header and footer PDF "
+"cards](../media/101.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:68
+#: 5d12df2231df4ef6b397952333956db2
+msgid "Headers and Footers Kanban view showing header and footer PDF cards"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:70
+#: ec43907d7a264c59a23dc18e161dc592
+msgid ""
+"Open a document record *(e.g., `header.pdf`)* to assign quotation "
+"templates, download content, or click **Configure dynamic fields**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:72
+#: dddc3f98b2d6471f873b02339651d597
+msgid ""
+"![Headers and Footers document form view for header.pdf showing assigned "
+"quotation templates and settings](../media/102.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:72
+#: df200d0eaace4b2da67939c076ae42ae
+msgid ""
+"Headers and Footers document form view for header.pdf showing assigned "
+"quotation templates and settings"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:74
+#: cf5bad48fec145688d9766a198b54aa7
+msgid "Switch to List view and use drag handles to reorder execution priority:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:76
+#: 17e670fb93d744e499a3ddd41b4efa04
+msgid ""
+"![Headers and Footers list view showing drag handles highlighted in red "
+"box](../media/103.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:76
+#: e738aa0b4b6c416c9c48a8d31c43afa6
+msgid "Headers and Footers list view showing drag handles highlighted in red box"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:78
+#: 80db649727a84718acbff96273527aea
+msgid "Save the template."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:80
+#: 1e0e8ff2375d47f78ba1915373fb2f0d
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Quotation and Sales Order Field Definitions"
+"](../settings-and-fields/01-quotation-and-sales-order-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:84
+#: 8b81ffb40ce44124ac454e615cb09415
+msgid "2. Apply a Template to a Quotation"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:86
+#: d6783cb674e542a2b35f7f39ff959e49
+msgid "Open **Sales > Orders > Quotations** and click **+ New**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:87
+#: f34263f0a572443592a294ca6a5ac6f5
+msgid "Select your customer *(e.g., `John Doe`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:88
+#: 6f5e580b3b9a4aa7a6d60e08e2d32b58
+msgid ""
+"In the **Quotation Template** dropdown, select your configured template "
+"*(e.g., `Standard Equipment Package`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:89
+#: d5729eac67ad40dd804e7b7bce53a636
+msgid "CURQ automatically:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:90
+#: 4e83d83bdbc9460c8409f03b8754763c
+msgid ""
+"Populates all predefined order lines *(e.g., `Fair Phone 5 (Black)` and "
+"`Fair Phone 5 (White)`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:91
+#: 4cf2fe2dd86a4177a63250f9f833648b
+msgid ""
+"Calculates the expiration deadline based on the template's day duration "
+"*(e.g., `11/25/2026`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:93
+#: cd64fe83f1324b6081b803404aa58cd3
+msgid ""
+"![Quotation form with applied template showing pre-populated order lines "
+"and quotation template selection](../media/104.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:93
+#: 8b95844f9c91474a8eda36cb07aa6ed6
+msgid ""
+"Quotation form with applied template showing pre-populated order lines "
+"and quotation template selection"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:95
+#: f0cddcd5d6ae43ebac4707c645f9cdbf
+msgid ""
+"Under the quotation's **Quote Builder** tab, you can inspect active "
+"headers and footers or customize dynamic PDF form values:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:97
+#: 93c0885f087d4e469abe94311f14146e
+msgid ""
+"![Quotation form showing Quote Builder tab with active headers and "
+"footers](../media/105.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:97
+#: a810446e638d41bba3adc3ca4339d2da
+msgid "Quotation form showing Quote Builder tab with active headers and footers"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:101
+#: c280c2ecd4244dbebca111297043a7cc
+msgid "3. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:103
+#: e11456f4c31b4bc086eb79492e8666be
+msgid ""
+"**Modifying a Template Does Not Alter Existing Quotes**: Adjusting a "
+"quotation template only influences future quotes created from it. Any "
+"previously generated quotes maintain their original lines and terms."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:104
+#: c4b429cc52224baf86ee8dc2f1d8734a
+msgid ""
+"**Overriding Lines on an Individual Quote**: Sales representatives can "
+"freely add, remove, or discount individual lines on a quote without "
+"altering the master template."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:108
+#: a9a4ac7d7e8c48b6aec802c947063e93
+msgid ""
+"**Tip (Advised Settings):** Include standard commercial terms, 30-day "
+"validity expiration dates, and default signature confirmation toggles."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:112
+#: 41928b04692147d8b175d993db4340c2
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:113
+#: 578d069b5c29441fb8408c6c0bfd95d4
+msgid "[Create and Manage Quotations](./01-create-and-send-quotations.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:114
+#: e366e19b6527473e8ed5c6c771eb69c7
+msgid "[Send Quotations to Customers](./01-create-and-send-quotations.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:115
+#: a00ff472ccb4462db54059cd859c3b6a
+msgid ""
+"[Quotation and Sales Order Field Definitions](../settings-and-fields/01"
+"-quotation-and-sales-order-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/09-configure-quotation-templates.md:116
+#: 3ba3bb9b8bc64cf58b42b74281bc6528
+msgid ""
+"[Sales Configuration and Delivery Settings](../settings-and-fields/03"
+"-sales-configuration-and-delivery-settings.md)"
+msgstr ""
+

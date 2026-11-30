@@ -1,0 +1,461 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:1
+#: 91b604c4f09e44f68f71e6f80e7e9dd3
+msgid "Process Outbound Delivery Orders and Customer Shipments"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:3
+#: b6fb802b99b944c99cc23b4dab78da13
+msgid ""
+"This operational guide provides procedures for warehouse shipping teams "
+"to triage customer orders, verify product reservations, execute physical "
+"picking, validate outbound shipments, and handle reverse logistics in "
+"CURQ Inventory."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:5
+#: c930e5a03d994fbc8e9fbc710274ac68
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:6
+#: 6ff0ea2c76aa499c98ca1506c41cd9da
+msgid "Operational access to the CURQ Inventory application."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:7
+#: 5d2e323f59ad4490b0a76d59c43d4e1e
+msgid ""
+"Confirmed customer sales orders generating active outbound delivery "
+"pickings."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:11
+#: 54dac2152f304afb9921f460529abf65
+msgid "1. Pick and Validate Outbound Delivery Orders"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:13
+#: 7304670dbda54f529c2bf62195765245
+msgid "1.1 Access and Triage the Delivery Orders Queue"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:15
+#: 3ed78d77e6254ac9ae71d0c5513858f2
+msgid "Navigate to **Inventory > Overview**."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:16
+#: d279e952c423442f81e02f6af940047d
+msgid "Locate the **Delivery Orders** operational card:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:18
+#: 70791d4addb64703b75dcf21ae2c474d
+msgid ""
+"![CURQ Inventory Overview dashboard highlighting the Delivery Orders card"
+" with 6 To Deliver action button](../media/006.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:18
+#: 48697e1be81e4cae9e482898cf54596d
+msgid ""
+"CURQ Inventory Overview dashboard highlighting the Delivery Orders card "
+"with 6 To Deliver action button"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:20
+#: 9614c5bf86c642bfb3b2b8ff02464e4e
+msgid "Review the execution workload:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:21
+#: 01a27781b56542b08e354379efb22434
+msgid ""
+"**To Deliver**: Total pending outbound transfers requiring warehouse "
+"processing."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:22
+#: 827bf8269507408c9368577aedde02cd
+msgid ""
+"**Late**: Critical metric highlighting shipments that have passed "
+"scheduled delivery dates."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:23
+#: d93d84b9b76647fbaaaf4e152a698b30
+msgid "**Operations**: Quantitative summary of total planned shipping tasks."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:24
+#: 7ee9809b27e04ed39b60499428cf8465
+msgid "Click **6 To Deliver** to open the active shipping register."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:28
+#: e4f8143b50444bc2801f62861146e13b
+msgid "1.2 Filter and Prioritize Ready Shipments"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:30
+#: 33180dec1fd34c2285229ada0eb32146
+msgid ""
+"The delivery orders register organizes outbound fulfillment orders by "
+"operational priority:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:32
+#: ba1801be144b4af4bd6a1a2c0354e454
+msgid ""
+"![CURQ Delivery Orders list register displaying Reference, Contact, "
+"Scheduled Date, Source Document, and Ready status](../media/007.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:32
+#: 1019d3778ed0497b94377e7cb69ff9d7
+msgid ""
+"CURQ Delivery Orders list register displaying Reference, Contact, "
+"Scheduled Date, Source Document, and Ready status"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:34
+#: 0828f1f0071547a7b9aca0fd4e0d42cf
+msgid "**Verify Default Filters**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:35
+#: a2e8c315ad4644dfbcec476de480cfac
+msgid ""
+"Confirm the search bar applies `Operation Type: My Company: Delivery "
+"Orders` and `Ready`."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:36
+#: fad5036f18e14aa48f3c1213766d2953
+msgid ""
+"The `Ready` filter guarantees that listed transfers have complete stock "
+"reservations in warehouse storage."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:37
+#: 4ed3bc8a7ae24fadaa56ce73e8bfd5fa
+msgid "**Prioritize Overdue Shipments**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:38
+#: cb520e7c5fbe4b199fa77d7d26508368
+msgid ""
+"Scan the **Scheduled Date** column for dates highlighted in red text "
+"*(e.g., `18 days ago`, `11 days ago`)*. Expedite these orders to mitigate"
+" customer delivery delays."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:39
+#: 1499aed871524bf294c7ac179ccbf265
+msgid "**Inspect Order Origin**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:40
+#: 822ca16db2d64cdca467f7a0bbbac2c7
+msgid ""
+"Review the **Source Document** column *(e.g., `S00042`)* to confirm "
+"customer sales contract details."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:41
+#: e933328868a44651ab3f7716ebe42071
+msgid ""
+"Click any delivery order reference *(e.g., `WH/OUT/00069`)* to open the "
+"detailed fulfillment form."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:43
+#: 592de85e15634b2aa3549b47d14cc911
+msgid ""
+"For more details about the fields and controls on the delivery order "
+"register, see [**Delivery Orders List Register Data Dictionary"
+"**](../settings-and-fields/01-warehouse-operations-and-transfer-field-"
+"definitions.md#7-delivery-orders-list-register-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:47
+#: a9bded47c6f84f47bfb877d17ec8521d
+msgid "1.3 Pick Items and Confirm Product Availability"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:49
+#: 1bc2a46927f14feaa86f98c731687611
+msgid "On the delivery order form view:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:51
+#: 2c6ce389d4144c9a9b1e7e351d2c584c
+msgid ""
+"![CURQ Delivery Order form view for WH/OUT/00069 showing header fields, "
+"status chevron bar, and Operations tab](../media/008.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:51
+#: 071b7a38479a4cc48cefa47078307f3f
+msgid ""
+"CURQ Delivery Order form view for WH/OUT/00069 showing header fields, "
+"status chevron bar, and Operations tab"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:53
+#: 19f5db7e7fad4ae8bab966dce2a60c83
+msgid ""
+"**Verify Customer Address**: Ensure the **Delivery Address** matches "
+"customer shipping instructions."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:54
+#: d98649d6f39d497b82e5e2fa0a32af54
+msgid "**Review Product Lines on Operations Tab**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:55
+#: bb69d71d451544a28216793a0f4a4dcf
+msgid ""
+"**Product**: Verify the catalog item description *(e.g., `Fair Phone 5 "
+"(Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:56
+#: 64cee60a3e694572b30e6600f91cd2cf
+msgid ""
+"**Demand**: Check ordered quantities required by the customer contract "
+"*(e.g., `1.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:57
+#: 9b7de5ab311e4c16a9ccd78fd959ddb7
+msgid ""
+"**Quantity**: Confirm physical items picked and placed in the shipping "
+"staging zone *(e.g., `1.00 Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:58
+#: 57143c1cb44d434093a371b72c706c29
+msgid ""
+"If partial picking is required, adjust the **Quantity** field to match "
+"physical goods picked."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:60
+#: 6a66aac18f1d47bb8b1f9da10c95556f
+msgid ""
+"For more details about delivery header attributes and line item "
+"specifications, see [**Delivery Order Header Fields Data Dictionary"
+"**](../settings-and-fields/01-warehouse-operations-and-transfer-field-"
+"definitions.md#9-delivery-order-header-fields-data-dictionary) and "
+"[**Operations Tab Line Item Definitions**](../settings-and-fields/01"
+"-warehouse-operations-and-transfer-field-definitions.md#10-operations-"
+"tab-line-item-definitions)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:64
+#: edbaeda348e94cb3bee5455ea51fb99a
+msgid "1.4 Validate Outbound Transfer and Complete Shipment"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:66
+#: c4d2986bda104f11bfc2aa7cb812f2f4
+msgid "Once items are packed and staged at the shipping bay:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:68
+#: 0b6c3f5c97dd41b3b10a0b45f420d658
+msgid ""
+"![CURQ Delivery Order form view highlighting Product Availability "
+"Available and the Validate action button](../media/009.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:68
+#: 59f79889c055466ab0d6567f05304f02
+msgid ""
+"CURQ Delivery Order form view highlighting Product Availability Available"
+" and the Validate action button"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:70
+#: 4997c6e66329412399c6f90c6c7916ea
+msgid "**Confirm Product Availability Status**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:71
+#: 66676e8a913f47649f71d3359df8fd5f
+msgid "Verify that **Product Availability** displays **Available** in green text."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:72
+#: 6811370ee2984afa961f9449cd0a5e4e
+msgid "**Click Validate**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:73
+#: b62201235bfb4502b59fce2d5f3fcd3d
+msgid "Click the dark blue **Validate** button in the upper-left action bar."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:74
+#: 1a4a43b6b12c46c982d8a839bc91575a
+msgid "**System Execution and Form Updates**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:75
+#: 55faa9ebfbf04e53ba7f2485e228b769
+msgid "CURQ updates the status chevron from **Ready** to **Done**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:77
+#: 79ef4c0e0f4e45afa3e9ef49c2dc51d9
+msgid ""
+"![CURQ validated Delivery Order form view showing Done status chevron, "
+"Effective Date, and Valuation smart button](../media/010.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:77
+#: 79a511ce9cbc437c86c51b49b5018215
+msgid ""
+"CURQ validated Delivery Order form view showing Done status chevron, "
+"Effective Date, and Valuation smart button"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:79
+#: 251aca21091d4daea72efde46e322700
+msgid ""
+"Balanced stock moves deduct units from `WH/Stock` and credit customer "
+"partner locations."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:80
+#: 406714c759d44c129b21a19bc7d8bcdd
+msgid "The **Effective Date** timestamp is recorded automatically."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:81
+#: 5e5738665d894d3f8ced651bdfa16316
+msgid ""
+"A new **Valuation** smart button appears in the upper right, providing "
+"direct access to financial cost of goods sold (COGS) journal entries."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:82
+#: 7075fdb46bc042979e21eb8bb992c260
+msgid ""
+"Connected Sales Order lines update to `Delivered`, triggering customer "
+"invoice generation."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:83
+#: 9001d0f8fc00432f81da9ffb64dcaa8c
+msgid "**Print Shipping Documents**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:84
+#: dae05ee14948438aa6f3f76322b9c839
+msgid ""
+"Click **Print** in the top action bar to generate the Delivery Slip and "
+"shipping labels."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:86
+#: daf6de6f7e284163b19ec687a5a91d8c
+msgid ""
+"For more details about dispatch action buttons and smart controls, see "
+"[**Delivery Order Form Action Buttons and Smart Controls**](../settings-"
+"and-fields/01-warehouse-operations-and-transfer-field-definitions.md#8"
+"-delivery-order-form-action-buttons-and-smart-controls)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:90
+#: e9b1a6ff2bfe49809c7e3fce59bb05fd
+msgid "2. Handle Returns and Order Cancellations"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:92
+#: 4fb319e9991748ca8866f20d7265759a
+msgid ""
+"**Process Customer Return**: Click **Return** to initiate a reverse "
+"picking transfer routing returned units back into warehouse stock."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:93
+#: c3fa71491fd24863b6026ebfca01803b
+msgid ""
+"**Cancel Transfer**: If an order is voided before physical dispatch, "
+"click **Cancel** to release reserved inventory back to available stock."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:95
+#: b6a13eedd76b4efaa3a121acbae13d53
+msgid ""
+"For more details about return logistics and cancellation actions, see "
+"[**Delivery Order Form Action Buttons and Smart Controls**](../settings-"
+"and-fields/01-warehouse-operations-and-transfer-field-definitions.md#8"
+"-delivery-order-form-action-buttons-and-smart-controls)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:99
+#: 218899662dcd4fd8b2f49c508b2c7ccb
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:101
+#: f6e6a8c1c6f449aa81ec48097813dc84
+msgid ""
+"[Fulfill Sales Orders and Process Deliveries](../getting-started/02"
+"-fulfill-sales-orders-and-process-deliveries.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:102
+#: 2f93cd60167843da9ae112cbb90db3f3
+msgid ""
+"[Audit Stock Moves and Inventory Valuation](./04-audit-stock-moves-and-"
+"inventory-valuation.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:103
+#: 94b5df20d0a845b99b785c13aec7d112
+msgid ""
+"[Warehouse Operations and Transfer Field Definitions](../settings-and-"
+"fields/01-warehouse-operations-and-transfer-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:104
+#: 19bf3255812945baaa731af82a2e3c2f
+msgid ""
+"[Stock Moves Analysis and Valuation Field Definitions](../settings-and-"
+"fields/06-stock-moves-analysis-and-valuation-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:105
+#: 939908a9b8414f889988fc10b0738a90
+msgid ""
+"[Understanding Double-Entry Inventory and Stock Flows](../core-"
+"concepts/01-understanding-double-entry-inventory-and-stock-flows.md)"
+msgstr ""
+

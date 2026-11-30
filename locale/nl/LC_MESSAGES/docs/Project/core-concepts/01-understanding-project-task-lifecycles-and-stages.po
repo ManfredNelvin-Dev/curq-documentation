@@ -1,0 +1,199 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:1
+#: 70be96aa47f9439da5e74efe480bdc3f
+msgid "Understanding Project Task Lifecycles and Stage Workflows"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:3
+#: 602316d1c97e4204b85a0eb5d890130d
+msgid ""
+"In project management, the task lifecycle dictates how conceptual "
+"deliverables transition from intake and backlog prioritization to active "
+"development, quality verification, and terminal delivery. In CURQ "
+"Project, task progression is governed by visual Kanban pipelines, "
+"automated timesheet logging, and cross-functional linkages to customer "
+"support and commercial contracts."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:5
+#: ec61d453edb44cb2b3b0ad49a41203ca
+msgid ""
+"This document explains the conceptual mechanics of project task state "
+"machines, stage gates, and cross-module tracking."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:9
+#: c09379be51fd436bac2a9717025d9009
+msgid "1. The Task Lifecycle State Machine"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:11
+#: d6ed5243fd9d4425b8c698db09b0f159
+msgid ""
+"Each task in CURQ progresses across sequential operational stages "
+"representing distinct phases of delivery:"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:27
+#: 6c4aebf7032d46d08e34a2c423aeaa73
+msgid "1.1 Core Workflow Stages"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:28
+#: f397459128c7405a858e21da7100a2c5
+msgid ""
+"**New (Backlog / Intake)**: The initial capture stage. Tasks logged by "
+"internal managers, generated from client emails, or escalated from "
+"Helpdesk tickets enter here awaiting scoping."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:29
+#: 3f51d721486a46e6b9405fd6ffec908b
+msgid ""
+"**Assigned (Delegation & Readiness)**: The task has been reviewed and "
+"assigned to a primary specialist or engineer. Technical requirements, "
+"deadlines, and milestone linkages are finalized."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:30
+#: f12dc2fc74ad437ab2593ee08dcfacd1
+msgid ""
+"**In Progress (Active Execution)**: Work is underway. Clicking **Start "
+"work** on a task card initiates real-time working sessions and logs "
+"timesheet entries directly to the user profile."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:31
+#: 56532f0301b642d2b016c5487969ddb9
+msgid ""
+"**Done (Completion & Archival)**: The deliverable has passed functional "
+"testing and peer review. Terminal completion updates project completion "
+"percentages and triggers customer billing calculations when billable."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:35
+#: e77e7406b9ff4cc68534bb55b6481e18
+msgid "2. Stage Progression and Work-in-Progress (WIP) Control"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:37
+#: ce56f0ca64ab40938fd8219b00d07502
+msgid "CURQ Project organizes task execution through Kanban stage columns:"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:39
+#: df6042a3c08347879885f83b6e2d3433
+msgid ""
+"**Visual Stage Gates**: Each column functions as a quality gate. Moving a"
+" task from `In Progress` to `Done` signifies that all definition-of-done "
+"criteria have been satisfied."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:40
+#: e4b1d8fdfcac451f9ffa5dca22f27e24
+msgid ""
+"**Dynamic Stage Customization**: While `New`, `Assigned`, `In Progress`, "
+"and `Done` form the standard template, organizations can insert "
+"intermediate stages *(such as `Code Review`, `Staging Deployment`, or "
+"`Client Approval`)* to mirror internal operational maturity."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:41
+#: 696b77f5648140ccac357bdbdca1cf32
+msgid ""
+"**Stage Automation**: Transitions between stages can automatically update"
+" linked milestone completion, log chatter audit notes, or trigger "
+"notifications to project leads."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:45
+#: c0e4f79c1eed43819c2c7e749a27abb0
+msgid "3. Cross-Module Relational Architecture"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:47
+#: c8a9da830460451c84f916c25784d2dd
+msgid ""
+"Tasks in CURQ Project connect directly with other core enterprise "
+"applications:"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:63
+#: 9129addcd3b143baa068db78d20e0d1f
+msgid ""
+"**Helpdesk Escalations**: When a client ticket in CURQ Helpdesk *(such as"
+" `HT00065`)* requires software development, the ticket is attached to an "
+"internal task *(such as `Frontend development`)*. Changes in task status "
+"cross-post directly to the ticket chatter."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:64
+#: 69a2a1fdff0549909226005e71513664
+msgid ""
+"**Timesheet Tracking**: Tasks act as the fundamental cost-accounting "
+"object. Tracked hours feed directly into project profitability reports "
+"and payroll journals."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:65
+#: e0dd02a087814863b11c905014344a76
+msgid ""
+"**Commercial Invoicing**: For projects configured as **Billable**, "
+"completed tasks generate draft invoice lines in CURQ Accounting based on "
+"tracked timesheet hours and contract rates."
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:69
+#: 553bfd4524ca47329b631edc68990878
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:71
+#: 3e40b7e385c64a15b713d4fc7fa01174
+msgid ""
+"[Create and Manage Your First Project](../getting-started/01-create-and-"
+"manage-your-first-project.md)"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:72
+#: 6b09d1d5d61a4130a10ace6b6c5aa605
+msgid ""
+"[Navigate and Manage Projects](../task-guides/01-navigate-and-manage-"
+"projects.md)"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:73
+#: f15158b06bf24563b9040abc3a2de531
+msgid ""
+"[Create and Configure Projects](../task-guides/02-create-and-configure-"
+"projects.md)"
+msgstr ""
+
+#: ../../docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:74
+#: 3570f61ea364403f957aa34e2aeb1533
+msgid ""
+"[Project Dashboard and Kanban Card Definitions](../settings-and-fields/01"
+"-project-dashboard-and-kanban-card-definitions.md)"
+msgstr ""
+

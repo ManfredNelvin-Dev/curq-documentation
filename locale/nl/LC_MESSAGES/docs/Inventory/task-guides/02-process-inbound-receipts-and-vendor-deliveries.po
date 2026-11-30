@@ -1,0 +1,913 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:1
+#: 7656cf3b6d79467db50d2ec60d962827
+msgid "Process Inbound Receipts and Vendor Deliveries"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:3
+#: 352332f6d6b24aed91dc9a7aca2684b6
+msgid ""
+"This operational guide provides procedures for warehouse receiving "
+"specialists and dock supervisors to triage incoming supplier deliveries, "
+"verify physical product quantities against purchase orders, record "
+"logistical metadata, validate stock intake, and audit inventory valuation"
+" postings in CURQ Inventory."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:5
+#: 13f26d521c334a269e22241e356121aa
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:6
+#: b8e44dc21e3d48fa9399f01bdfbe9efd
+msgid "Operational access permissions to the CURQ Inventory application."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:7
+#: b3752c7dd87448a9988a2464f79633ab
+msgid ""
+"Confirmed vendor purchase order *(e.g., `P00093`)* generating an inbound "
+"receipt transfer."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:8
+#: dad551c37eec4dc9be6cf3dcaa561a05
+msgid "Access to physical receiving bays and inspection staging zones."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:12
+#: cc82c4a2af80414db5242ffbe2270d2f
+msgid "1. Process and Validate Inbound Receipts"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:14
+#: 13339614d3244ef8ab22e120f2a24fc8
+msgid "1.1 Access and Triage the Receipts Queue"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:16
+#: de2a19f812fc422d9fd923e10229406c
+msgid ""
+"Warehouse receiving teams monitor inbound freight arrivals directly from "
+"the central dashboard:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:18
+#: a7e5f2c47be2402f87a15b82e9e7514d
+msgid "Navigate to **Inventory > Overview**."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:19
+#: 5a2a097c57124f5f95d6de6e90bd2568
+msgid "Locate the **Receipts** operational card:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:21
+#: 9c4375b75a64458f82463cd59e9cc786
+msgid ""
+"![CURQ Inventory Overview dashboard highlighting the Receipts card with 3"
+" To Receive action button](../media/014.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:21
+#: 338f6763c28744c8903c863073cbc524
+msgid ""
+"CURQ Inventory Overview dashboard highlighting the Receipts card with 3 "
+"To Receive action button"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:23
+#: cc9631565e8947c591df35c4f000759d
+msgid "Review the receiving workload metrics:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:24
+#: 80202bddd5874842adcadf209c47adba
+msgid ""
+"**3 To Receive**: Dark blue action button displaying the total count of "
+"actionable incoming transfers."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:25
+#: fd3f1da79cb54ecebc3b4d67d81916f0
+msgid ""
+"**Late (3)**: Critical counter highlighting deliveries that have passed "
+"their scheduled arrival date."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:26
+#: 88fdc57e8afa444688555b25b68f53d2
+msgid ""
+"**Back Orders (1)**: Split shipments awaiting secondary deliveries from "
+"suppliers."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:27
+#: 18ae97e321fa48be953f88f0d186fc05
+msgid ""
+"**Operations (4)**: Total quantity of active receiving orders in the "
+"operational queue."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:28
+#: d744ae856b904cfd8d8dc04cafec527e
+msgid ""
+"Click the dark blue **3 To Receive** button to open the receiving "
+"register."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:32
+#: 137e339282504dea8a148d3c708ef99e
+msgid "1.2 Filter and Prioritize Ready Inbound Deliveries"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:34
+#: 5f52fcacb9fd476f8a24684bc570c3b9
+msgid ""
+"CURQ opens the receipts register pre-filtered to isolate actionable "
+"inbound shipments:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:36
+#: 6d988fd069db42ffa8b5cd72cf4ee248
+msgid ""
+"![CURQ Receipts list register filtered by Ready status displaying "
+"Reference, Contact, Scheduled Date, Source Document, and "
+"Status](../media/015.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:36
+#: e16adcac6d25429dbf5f29c6013749a6
+msgid ""
+"CURQ Receipts list register filtered by Ready status displaying "
+"Reference, Contact, Scheduled Date, Source Document, and Status"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:38
+#: e59180dc7de04a1680c49156f326087f
+msgid "Review the active filter tags in the search bar:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:39
+#: 2cb152d61edb424b85d01e181e865a29
+msgid ""
+"`Operation Type: My Company: Receipts`: Isolates vendor-to-warehouse "
+"inbound transfer routes."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:40
+#: 1bb4b938b56b4a158b657dfd35c09670
+msgid "`Ready`: Isolates transfers ready for physical dock intake and counting."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:41
+#: d02d89a757b448f1a52120c2239f55b5
+msgid "Review delivery attributes across the queue:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:42
+#: 74c96a3ff3314d6c8ba4cefe5d20da3d
+msgid ""
+"**Reference**: Unique transfer tracking code *(e.g., `WH/IN/00070`, "
+"`WH/IN/00073`, `WH/IN/00076`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:43
+#: cc2a376e8fe847a28c0dcf9acb774215
+msgid ""
+"**Contact**: Supplier or vendor entity dispatching the shipment *(e.g., "
+"`Acme Technologies`, `Global Logistics Corp`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:44
+#: 7d6665e9c978428ab64c78236aa13474
+msgid ""
+"**Scheduled Date**: Target dock arrival date, styled in red text for "
+"overdue shipments *(e.g., `6 days ago`, `4 days ago`)*. Expedite overdue "
+"transfers to prevent downstream manufacturing or fulfillment delays."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:45
+#: 3ab377f047c5498c956348bc9b00dad6
+msgid ""
+"**Source Document**: Originating Purchase Order number *(e.g., `P00093`, "
+"`P00096`, `P00099`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:46
+#: 732ea5b0d87142049775bb976c7991a8
+msgid "**Status**: Operational lifecycle stage (*Ready*)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:47
+#: 35a55df7c5e14835915f8747ebaa8f39
+msgid ""
+"If reviewing all historical or cancelled shipments, remove the `Ready` "
+"filter to inspect the complete operational log:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:49
+#: 31caa8db4c0545168246ab90232362b3
+msgid ""
+"![CURQ Receipts list register showing Reference, Contact, Scheduled Date,"
+" Source Document, and Status](../media/002.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:49
+#: cdc24e75ee7b4ae1a1cd16bb4e606f7b
+msgid ""
+"CURQ Receipts list register showing Reference, Contact, Scheduled Date, "
+"Source Document, and Status"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:51
+#: 2bde2631ae564bbead868aec9bd523c1
+msgid ""
+"Click on the reference link for **WH/IN/00070** to open the receiving "
+"transfer form."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:53
+#: 75adf00cecd640a8bff09fa317ce1f98
+msgid ""
+"For more details about the fields and columns on the receipts register, "
+"see [**Receipts List Register Data Dictionary**](../settings-and-"
+"fields/01-warehouse-operations-and-transfer-field-definitions.md#1"
+"-receipts-list-register-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:57
+#: dcc853f951ac439eb017933d0bc8340b
+msgid "1.3 Inspect Inbound Transfer Lines and Verify Received Quantities"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:59
+#: 13595ec744c64295a60f4249cc8ee050
+msgid "On the inbound receipt form view:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:61
+#: 3b759554e79b44838a0273ab13516841
+msgid ""
+"![CURQ Inbound Receipt form view for WH/IN/00070 showing header fields, "
+"Ready status chevron, and Operations tab](../media/016.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:61
+#: 296d8ae3f33a454bb29975af6b55948b
+msgid ""
+"CURQ Inbound Receipt form view for WH/IN/00070 showing header fields, "
+"Ready status chevron, and Operations tab"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:63
+#: 49ba9c0ede4b483ab8091bda2abf8d42
+msgid "**Verify Header Parameters**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:64
+#: 4c5c0a8d48f549e09e995d6fd1335bc7
+msgid ""
+"**Receive From**: Confirms the delivering supplier *(e.g., `Acme "
+"Technologies`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:65
+#: 1fb91311f7c34e6d877bdc8351f564f7
+msgid ""
+"**Operation Type**: Confirms the intake route *(e.g., `My Company: "
+"Receipts`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:66
+#: a2b14622be1c459088db264eac67d694
+msgid ""
+"**Scheduled Date & Deadline**: Confirms planned receiving thresholds "
+"*(e.g., `10/30/2026 15:07:49`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:67
+#: 74e60fa6e32b49d4bfe79e21ec0a9394
+msgid ""
+"**Source Document**: Direct cross-reference to originating purchase "
+"contract `P00093`."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:68
+#: b8b1e89b93c04c52bd863a48c8fa88b4
+msgid "**Inspect Product Lines on Operations Tab**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:69
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:120
+#: 3bfff4f55b594c6da307330136ef5c7f b0a7a3fd16b84ff19fbbb5b7b951d952
+msgid "**Product**: Catalog item description *(e.g., `Fair Phone 5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:70
+#: 1ed415e9249341ee9c8618ac187209dc
+msgid "**Demand**: Total expected units ordered from the vendor *(e.g., `4.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:71
+#: 0a2a3d5f391d455281f636b11cd5e054
+msgid ""
+"**Quantity**: Actual physically counted units received at the unloading "
+"dock *(e.g., `4.00 Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:72
+#: 2995a99a717a4100bf5276655a545a3e
+msgid ""
+"If partial delivery occurs, adjust the **Quantity** field to match "
+"physical counts. Upon validation, CURQ prompts operators to generate a "
+"Backorder for remaining units."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:74
+#: 50d0bbaea8db49d8af078f2a8574bb64
+msgid ""
+"For more details about partner fields, locations, and line item "
+"parameters, see [**Ready Inbound Receipt Form and Operations Tab "
+"Definitions**](../settings-and-fields/01-warehouse-operations-and-"
+"transfer-field-definitions.md#3-ready-inbound-receipt-form-and-"
+"operations-tab-definitions)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:78
+#: 899938b854874fde9b4248e12fe05233
+msgid "1.4 Validate Stock Intake and Commit Inventory to Storage"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:80
+#: 5a47f4ed78d641fb86d6882e978ce0b3
+msgid "Once physical counting and quality control inspections are complete:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:82
+#: 34da2811b13d4547931bb823afc6557e
+msgid ""
+"![CURQ Inbound Receipt form view highlighting the Validate action button "
+"with a red box and arrow](../media/017.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:82
+#: e25b8c5d69db4b5897d9bdf3c07ae79b
+msgid ""
+"CURQ Inbound Receipt form view highlighting the Validate action button "
+"with a red box and arrow"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:84
+#: 05bb54a1e05f41699609f3a7bb39a952
+msgid "In the upper-left action bar, click the dark blue **Validate** button."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:85
+#: 086ebcd2467e44048904575624e14006
+msgid ""
+"If quantities match total demand, CURQ immediately executes the stock "
+"move."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:86
+#: 06f6edcb20fc457a9a95c5ba78de3f27
+msgid ""
+"If quantities are zero, CURQ prompts to apply default quantities matching"
+" demand."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:88
+#: 941327b748044b10bc143ac60f0da321
+msgid ""
+"For more details about validation triggers, delivery slip generation, and"
+" cancellation controls, see [**Receipt Validation Action Controls"
+"**](../settings-and-fields/01-warehouse-operations-and-transfer-field-"
+"definitions.md#4-receipt-validation-action-controls)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:92
+#: 9d5a221ca64c4cbe8d37a235f1e34edc
+msgid "2. Audit Validated Receipts and Stock Valuation"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:94
+#: 41faed5b4fd74200995aa2c698379a47
+msgid "2.1 Review Validated Receipt State and Valuation Impact"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:96
+#: 51199b60582d46b78dc92d43f3eab84f
+msgid ""
+"Upon successful validation, CURQ updates the transfer form to its "
+"finalized state:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:98
+#: 3732c520d63a46eab6907c7a216317cf
+msgid ""
+"![CURQ validated Inbound Receipt form view showing Done status chevron, "
+"Effective Date, and Valuation smart button](../media/018.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:98
+#: 3514f4e51cf84cd3bbbff9eafd243ac4
+msgid ""
+"CURQ validated Inbound Receipt form view showing Done status chevron, "
+"Effective Date, and Valuation smart button"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:100
+#: 883c705b7601420a8db1f0dcc06eee30
+msgid "**Terminal State Transitions**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:101
+#: 58cfd97a78694bccaea1a332d8614534
+msgid "The status chevron advances from **Ready** to **Done**."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:102
+#: ed5d1e485843432e84d1588eb062b89b
+msgid ""
+"The **Validate** and **Cancel** buttons are removed. Active controls are "
+"restricted to **Print** *(to generate the receiving slip)* and **Return**"
+" *(to reject defective units back to the vendor)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:103
+#: 19a42b9d00f6498b83ea38821334ba47
+msgid "**Effective Date**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:104
+#: e00d66efcf564ccaac65471d602db917
+msgid ""
+"CURQ logs the immutable intake timestamp in **Effective Date** *(e.g., "
+"`11/05/2026 17:42:07`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:105
+#: 9e02120fd0674af09b32255ee26d4a7e
+msgid "**Smart Button Navigation**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:106
+#: 9e13a209a4d346c6856922527a3d6634
+msgid ""
+"**Moves Smart Button**: Exposes the granular stock moves transferring "
+"goods from `Partner Locations/Vendors` into `WH/Stock`."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:107
+#: d9cc19b49939488a9b7f3f76a8f39224
+msgid ""
+"**Valuation Smart Button**: Appears in the top control bar with a "
+"currency symbol. Clicking it opens the automated stock valuation register"
+" recording asset valuation debits."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:108
+#: 81221f6147174b7d822d17d99b786383
+msgid "**Audit Chatter Log**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:109
+#: 2be01cd2445844099e5d404a3d210ca7
+msgid ""
+"The chatter feed logs the state transition: `Ready -> Done (Status)` "
+"alongside automated creation timestamps."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:113
+#: e945c77e8ed749659319a7efaae183e7
+msgid "2.2 Audit Inbound Detailed Operations and Tracking Identifiers"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:115
+#: c471fbbfabcf4220b65887bd4be6b7b6
+msgid ""
+"From the validated receipt header, warehouse operators click the "
+"**Moves** smart button to inspect granular stock move lines and product "
+"identification:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:117
+#: ea4cc9e9849e47b38aadb083dc9862aa
+msgid ""
+"![CURQ Inbound Detailed Operations view displaying Product, Lot or Serial"
+" Number, Quantity 4.00, and Unit of Measure](../media/019.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:117
+#: c84894ac2e81437e87d14ad6eda343bb
+msgid ""
+"CURQ Inbound Detailed Operations view displaying Product, Lot or Serial "
+"Number, Quantity 4.00, and Unit of Measure"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:119
+#: 8c72d2af577e42d7b483d648e19a7f3b
+msgid "**Review Detailed Move Attributes**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:121
+#: 877e4f916a304ee8b0565ad278de20f0
+msgid ""
+"**Lot/Serial Number**: Serialized identifier tracking individual hardware"
+" units or production batches. For non-serialized items, this column "
+"remains blank."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:122
+#: c11a27f3b8334cca9d74aa28db8eb243
+msgid ""
+"**Quantity**: Measured quantity moved into warehouse storage *(e.g., "
+"`4.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:123
+#: 5b04956f9c6f4b1cb41f16483525cd65
+msgid "**Unit of Measure**: Standard measuring unit applied *(e.g., `Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:124
+#: d9a3bef378c446a68681b24ba9e07c90
+msgid ""
+"Navigate back to the receipt form using the breadcrumb link *(e.g., "
+"`WH/IN/00070`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:128
+#: 31302a527d0b41f791c53f3ae4cbab8b
+msgid "2.3 Audit Inbound Stock Valuation and Ledger Postings"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:130
+#: e2e5f1bfa05d4d93949462f8b567802c
+msgid ""
+"From the receipt header, click the **Valuation** smart button to audit "
+"inventory financial impacts:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:132
+#: 095e1372a88643f9bb2a2945d06b8831
+msgid ""
+"![CURQ Inbound Stock Valuation register displaying Date, Reference "
+"WH/IN/00070, Product, Quantity positive 4.00, and Total "
+"Value](../media/020.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:132
+#: 3e59e2f49afd4eb5bb34a6137208d9c6
+msgid ""
+"CURQ Inbound Stock Valuation register displaying Date, Reference "
+"WH/IN/00070, Product, Quantity positive 4.00, and Total Value"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:134
+#: 644222c006fb44adad2dcd44d994d892
+msgid "**Verify Asset Valuation Attributes**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:135
+#: 19ad3ec3b1fb4bb2a0735f5128abfdab
+msgid ""
+"**Date**: Execution timestamp *(e.g., `11/05/2026 17:42:07`)* matching "
+"the receipt effective date."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:136
+#: 163df0a9ccc94baa9cfc68e22c88b76b
+msgid "**Reference**: Inbound transfer code *(e.g., `WH/IN/00070`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:137
+#: 0c186c62037547978f2c01b577a8b836
+msgid "**Product**: Catalog product evaluated *(e.g., `Fair Phone 5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:138
+#: f6a21530e8a440ab847a51142221b830
+msgid ""
+"**Quantity**: Positive inventory delta *(e.g., `4.00`)* representing "
+"stock addition into internal warehouse storage."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:139
+#: 6fee42c523d346178657acf379f0939d
+msgid ""
+"**Total Value**: Balance sheet inventory asset value adjustment *(e.g., "
+"`€ 0.00`)* calculated from supplier cost pricing."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:140
+#: d32fb0cc220b4066a4e60a4fa4f06b02
+msgid ""
+"Confirm that positive inventory debits balance with accounts payable "
+"accruals in CURQ Accounting."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:142
+#: dbdc036db66d41c086360c635e627162
+msgid ""
+"For more details about financial stock ledger entries and quantity "
+"deltas, see [**Stock Valuation Register Data Dictionary**](../settings-"
+"and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md#4"
+"-stock-valuation-register-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:146
+#: d9103e7c521e4add9b836700d2cb4f9f
+msgid "3. Create Ad-Hoc Receipts and Logistics Notes"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:148
+#: 46cb84090b154e48843763ad3bb28c61
+msgid "3.1 Create an Ad-Hoc Receipt and Define Product Demand"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:150
+#: a4e78c01736e49c79676eb25ff0cc66d
+msgid "When receiving unannounced deliveries or manual inventory transfers:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:152
+#: 5befde9ef53045aaade559afa4ac7042
+msgid "On the receipts register, click **+ New** in the upper-left action bar:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:154
+#: 900e6184893d4928a09c8af67aa95078
+msgid ""
+"![CURQ New Receipt form view displaying header fields, status chevron "
+"bar, and Operations tab](../media/003.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:154
+#: 94e3a871187241f7b1e791454d7db2c7
+msgid ""
+"CURQ New Receipt form view displaying header fields, status chevron bar, "
+"and Operations tab"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:156
+#: 42599381f6d24c7dbd1700755038bb31
+msgid "Configure receipt parameters:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:157
+#: 8d97eaa0dec44a0b82e47d85333a5054
+msgid ""
+"**Receive From**: Select the supplier entity *(placeholder `e.g. Lumber "
+"Inc`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:158
+#: a3d2f8366ee541189d3d2fcfaf64803e
+msgid "**Operation Type**: Defaults to `My Company: Receipts`."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:159
+#: 3feabaf339d94fe59b970d06f7ee0c9e
+msgid "**Scheduled Date**: Record the expected dock intake timestamp."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:160
+#: 81988fe6dcaa4e239f657dc45379a491
+msgid ""
+"**Source Document**: Record external vendor packing slip or consignment "
+"numbers."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:161
+#: 299c1289eaf64ffe94b5b5a8cedf2c7e
+msgid "In the **Operations** tab, click **Add a line**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:162
+#: 6e17d99783de4b63b331bc9f9f8b773c
+msgid ""
+"Select the **Product**, enter the expected **Demand**, and confirm the "
+"**Unit** of measure."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:163
+#: dcc94dd27fec438781093a7e9f91362f
+msgid "Click **Mark as Todo** to advance the draft receipt to **Ready** status."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:165
+#: 8b2e2138b85a49549f4034a94ff0a4bd
+msgid ""
+"For more details about draft receipt creation controls, see [**Receipt "
+"Form Header and Action Controls**](../settings-and-fields/01-warehouse-"
+"operations-and-transfer-field-definitions.md#2-receipt-form-header-and-"
+"action-controls)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:169
+#: 0c449a4742a547b8a45e7dfcbf31641a
+msgid "3.2 Record Shipping Logistics and Ownership Metadata"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:171
+#: da0266d14ebb4284813943e1e4a2f95f
+msgid ""
+"Click the **Additional Info** tab to track logistical parameters and "
+"assign accountability:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:173
+#: e1f0d137eaef44d98fa0326f8dff2c86
+msgid ""
+"![CURQ New Receipt form view Additional Info tab showing Carrier, "
+"Tracking Reference, Weight, and Responsible fields](../media/004.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:173
+#: 9e8592f0b15448dcaeab8462abc95c2c
+msgid ""
+"CURQ New Receipt form view Additional Info tab showing Carrier, Tracking "
+"Reference, Weight, and Responsible fields"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:175
+#: d7f5305543d443989157304aeed91c65
+msgid "**Shipping Information**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:176
+#: 051f261782ef450cb10cb0629bcbfdba
+msgid "**Carrier**: Record the freight logistics provider delivering the goods."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:177
+#: fa7aea183b6447f3b2b520e884347e90
+msgid ""
+"**Tracking Reference**: Enter the bill of lading, air waybill, or "
+"consignment number."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:178
+#: a0961ce940a4434fafdb7244d2c3a060
+msgid "**Weight**: Enter measured net shipment weight in kilograms."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:179
+#: da5b95f6350644f4937e26dab85f7b9d
+msgid ""
+"**Weight for shipping**: Record gross freight weight including packaging "
+"and pallets."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:180
+#: 7e330b45a7c24b98a037741f51942312
+msgid "**Other Information**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:181
+#: 6add8b975f4f4d00b2818993479934ae
+msgid ""
+"**Responsible**: Assign the warehouse specialist or procurement lead "
+"overseeing delivery intake."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:182
+#: 7df3478ace924d8285e0158c135fe813
+msgid "**Procurement Group**: Links to multi-order supply chain groups."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:183
+#: 046825bfac3646009d82a3c055e55127
+msgid ""
+"**Sales Order**: Connects incoming stock to an active customer sales "
+"contract for direct cross-docking."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:184
+#: 9464e1edd13943ce8675e7d93da123f8
+msgid ""
+"**Project**: Designates project allocation if materials are dedicated to "
+"a specific client engagement."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:186
+#: 2c0da9fba0bd42f6add108a5b646d244
+msgid ""
+"For more details about carrier logistics, tracking numbers, and shipping "
+"weights, see [**Additional Info Tab Data Dictionary**](../settings-and-"
+"fields/01-warehouse-operations-and-transfer-field-definitions.md#5"
+"-additional-info-tab-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:190
+#: 3ee2d27883ff4471973e50ec3fb161a0
+msgid "3.3 Document Warehouse Picking Notes"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:192
+#: 2ea15a90f550469c96b54bae9a10f09a
+msgid ""
+"Click the **Note** tab to communicate specific handling instructions to "
+"dock workers:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:194
+#: c20826bfc97d49069ae4a31f7d8632b3
+msgid ""
+"![CURQ New Receipt form view Note tab showing text area for internal "
+"picking operations notes](../media/005.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:194
+#: d2c370a4c02e44d28e156ae51e9c9c0d
+msgid ""
+"CURQ New Receipt form view Note tab showing text area for internal "
+"picking operations notes"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:196
+#: 1c687b93ac7c42e0bc6eb69b29cfd67d
+msgid ""
+"In the text area, type operational instructions *(such as quarantine "
+"requirements, temperature controls, or assigned storage bins)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:197
+#: 8b91c8a4148240e0a05af0a8f1eb898f
+msgid ""
+"Notes documented here automatically print on physical Picking Operations "
+"sheets distributed to forklift operators."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:199
+#: 7c285a7cea8045eea178946513d09123
+msgid ""
+"For more details about internal note formatting and picking sheet text, "
+"see [**Note Tab Data Dictionary**](../settings-and-fields/01-warehouse-"
+"operations-and-transfer-field-definitions.md#6-note-tab-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:203
+#: 27dd9de79f804b1486d5d319107d5a47
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:205
+#: 91dac6ed6dd04b589afc338c329c77ad
+msgid ""
+"[Navigate Inventory and Manage Stock Operations](../getting-started/01"
+"-navigate-inventory-and-manage-stock-operations.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:206
+#: 95a7ff894e184449a0b79dcba7b3c454
+msgid ""
+"[Warehouse Operations and Transfer Field Definitions](../settings-and-"
+"fields/01-warehouse-operations-and-transfer-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:207
+#: 922adef33e0343698144d882e0abdd5c
+msgid ""
+"[Stock Moves Analysis and Valuation Field Definitions](../settings-and-"
+"fields/06-stock-moves-analysis-and-valuation-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:208
+#: a34f38336bd24533a40b8e9d93c46844
+msgid ""
+"[Audit Stock Moves and Inventory Valuation](./04-audit-stock-moves-and-"
+"inventory-valuation.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:209
+#: 4d6e070f4d114af5add0b73104ca3cda
+msgid ""
+"[Understanding Double-Entry Inventory and Stock Flows](../core-"
+"concepts/01-understanding-double-entry-inventory-and-stock-flows.md)"
+msgstr ""
+

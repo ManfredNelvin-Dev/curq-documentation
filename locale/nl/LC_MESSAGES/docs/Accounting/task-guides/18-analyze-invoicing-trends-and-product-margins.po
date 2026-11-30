@@ -1,0 +1,740 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:1
+#: 8a49eaaa743e40999b1b30217dfa16e2
+msgid "Analyze Invoicing Trends and Product Margins"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:3
+#: 4176d242b0bd4218b10f6f34173bd216
+msgid ""
+"Management reporting in CURQ provides financial directors, commercial "
+"controllers, and business owners with analytical insight into sales "
+"revenue, procurement volume, and gross profit margins. Unlike statutory "
+"reports that focus strictly on compliance and balance sheet accuracy, "
+"management reports evaluate operational performance across products, "
+"commercial categories, partner accounts, and temporal dimensions."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:5
+#: ba3d9696190f42a9836b2bb874c9ba12
+msgid ""
+"CURQ delivers three complementary managerial accounting tools under "
+"**Reporting > Management**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:6
+#: 0b96ffc02a8d4b36a280505d9277f806
+msgid ""
+"**Invoices Analysis**: A dynamic graphical and multidimensional OLAP cube"
+" that evaluates customer invoicing and vendor billing volume across "
+"custom metrics *(e.g., untaxed revenue, total billing, margin, and "
+"product quantities)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:7
+#: e02dc9e31ac54501b2c4e1015b99b06b
+msgid ""
+"**Product Margins**: A specialized analytical engine calculating "
+"turnover, cost of goods sold, and gross margin percentages per product "
+"over specified accounting periods."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:8
+#: 585445e4d1604a7a82c82658e8544ac3
+msgid ""
+"**Analytic Report**: An operational cost ledger tracking project "
+"timesheets, labor duration, billable task allocations, and sales order "
+"links across personnel."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:11
+#: 7673da868e654a5ca1be7e6b68834ab6
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:12
+#: 34e582638e9c47ddbe73b1972c419a8e
+msgid ""
+"Ensure customer invoices and vendor bills are validated and posted so "
+"their financial figures populate analytical cubes."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:13
+#: b39da1a64de242448b4351b3c87826a6
+msgid ""
+"Verify that sales products have accurate cost prices (*Cost*) configured "
+"under **Products** to ensure gross margin calculations reflect actual "
+"procurement costs."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:14
+#: 92f558bc1c344b238c5d75d4891d199c
+msgid ""
+"Verify that user permissions grant Financial Adviser, Billing Manager, or"
+" Chief Accountant administrative access."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:18
+#: f7fffd6a24e8428abbb0451a8379ba3b
+msgid "1. Invoicing Trends and Visual Analysis"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:20
+#: 8e7ab51870c04db9b7922b05de060d41
+msgid "1.1 Access the Invoices Analysis Dashboard"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:22
+#: a011798dec6e4f199f5cc8475453bc92
+msgid ""
+"In the top navigation bar, select **Accounting > Reporting > Management >"
+" Invoice Analysis**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:23
+#: 31b9f8a273604169b35f2d144d86faf2
+msgid ""
+"By default, CURQ opens the analytical dashboard with standard pre-"
+"configured filters:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:24
+#: 709cdd4347e545d49c6c1a8927ff06c8
+msgid ""
+"**Invoiced**: Restricts calculations to validated and posted invoices, "
+"excluding draft entries."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:25
+#: 73a48a2c08d54333a62c67523f144f66
+msgid ""
+"**Customers**: Filters transactions to customer sales invoices, isolating"
+" revenue from supplier bills."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:29
+#: 1cb7d742f1094c1aa303606d6536343f
+msgid "1.2 Configure Chart Types and Graphical Dimensions"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:31
+#: 4728956d4443466f8985fc1648c6a0de
+msgid ""
+"The graphical view visualizes sales revenue trajectories and dimensional "
+"distributions over time:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:33
+#: 57dd49537d764ab1ab30d7755f6c4b88
+msgid ""
+"![Invoices Analysis graph view displaying monthly untaxed amount bar "
+"chart and measure controls](../media/182.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:33
+#: 75b0bad3a7bd4e8590dbeebb12dea573
+msgid ""
+"Invoices Analysis graph view displaying monthly untaxed amount bar chart "
+"and measure controls"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:35
+#: 8a0a176954dd4610b8a9322ed599f102
+msgid "Select your evaluation metric using the **Measures** dropdown:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:36
+#: c6e108de516540bd8f60154d120faf01
+msgid ""
+"**Untaxed Amount**: Evaluates net commercial turnover before value-added "
+"tax *(default metric, e.g., `€ 725.00` in October 2026)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:37
+#: 263a77ba1d734b64b6c1f9b295c6f43e
+msgid "**Total**: Gross invoice amount including statutory VAT."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:38
+#: ef3b732fb5ad48f5bba832d1fd74ae7d
+msgid ""
+"**Margin**: Net profit contribution calculated as `Untaxed Amount - Cost "
+"of Goods Sold`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:39
+#: 784d417382034f6389a398f920849bd8
+msgid "**Quantity**: Total physical or service units invoiced."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:40
+#: f21c2e8d4b2648d5a703017b9e8f17d4
+msgid "**Average Price**: Computed mean selling price per product unit."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:41
+#: f6d627c6812a413f89999d1f01fda82b
+msgid "**Count**: Total volume of invoice records processed."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:42
+#: 4eda659af6f949f99c38a429f5e8a8c6
+msgid "Toggle the presentation format using the chart buttons:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:43
+#: 6f332077180c430590782063ee5229bd
+msgid ""
+"**Bar Chart** *(first icon)*: Displays discrete rectangular columns "
+"grouped by period *(e.g., monthly columns)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:44
+#: 143e153c4816488baf2faa30fad50fde
+msgid ""
+"**Line Chart** *(second icon)*: Renders continuous line plots to identify"
+" seasonal growth trajectories or cyclical patterns."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:45
+#: 0b8b0ff4b6f64dfebf43d28cd9ddcb1a
+msgid ""
+"**Pie Chart** *(third icon)*: Illustrates proportional revenue "
+"distribution across categories or partners."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:46
+#: b9edb86d549a47e5bcc8dbd0fa7df1f2
+msgid "Apply advanced visual toggles:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:47
+#: c16758b6ea784851a798eb8086e7cb4a
+msgid ""
+"**Stacked**: Stacks multi-category values inside a single bar to compare "
+"dimensional composition."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:48
+#: 9b9f105b75584d51b995a79c7a99240c
+msgid ""
+"**Cumulative**: Accumulates periodic values continuously to track year-"
+"to-date trajectory against budgetary targets."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:49
+#: c4870c520a0a48f784311f963d303a27
+msgid ""
+"**Ascending / Descending Sort**: Reorders columns from highest to lowest "
+"revenue contributors."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:53
+#: 2a56e9605ac6427b8b690d649ec860ff
+msgid "1.3 Cross-Tabulate Data with Multidimensional Pivot Cubes"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:55
+#: aa303e155ed74b32a259b8f11a6f6094
+msgid ""
+"While charts highlight visual trends, the **Pivot View** enables cross-"
+"tabulation across multiple business dimensions:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:57
+#: bdec827741274fb3a59fbfbc93e42e38
+msgid ""
+"In the upper-right view switcher, click the **Pivot** icon *(grid "
+"symbol)* next to the graph icon:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:59
+#: 235d077fba964d3fae832b71a19af77b
+msgid ""
+"![Invoices Analysis multidimensional pivot matrix showing product "
+"categories and monthly untaxed revenue](../media/183.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:59
+#: 3b7d25d64c7c4d36be17337c966268f0
+msgid ""
+"Invoices Analysis multidimensional pivot matrix showing product "
+"categories and monthly untaxed revenue"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:61
+#: 078a32598325478ab49d86983080c866
+msgid "Utilize matrix navigation controls:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:62
+#: c902a205f08448a89a766b88074b370f
+msgid ""
+"**Flip Axis** *(two opposing arrows)*: Swaps horizontal columns with "
+"vertical rows to invert perspective."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:63
+#: 81a405a74d9042ebbfb7344f2e671a4e
+msgid ""
+"**Expand All** *(four outward arrows)*: Expands all dimensional sub-"
+"levels simultaneously."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:64
+#: a8c858a4ef4a4d37901c1e562801b3ba
+msgid ""
+"**Download XLSX** *(download icon)*: Exports the current pivot layout "
+"into an Excel spreadsheet."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:65
+#: de0f451d788a4fa5a3341f6cf7b9ce89
+msgid ""
+"**Insert in Spreadsheet** *(table icon with plus)*: Saves the dynamic "
+"matrix into CURQ Documents spreadsheet."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:66
+#: 817b0d2687594b7ba06bd8dba4b85879
+msgid "Segment and drill down:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:67
+#: 37fb0c2140a04b52afa31f82ab71aa1b
+msgid ""
+"Click the **+** icon on row headers to segment data by **Customer**, "
+"**Product Category**, **Salesperson**, or **Invoice Date**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:68
+#: 97ae023145c749a389e73025162960bf
+msgid ""
+"Click the **+** icon on column headers to cross-reference dimensions "
+"*(e.g., categories `Software` and `All` versus `October 2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:72
+#: ba71755c99844fc884d0c129dabc1417
+msgid "1.4 Evaluate Product Margins and Profitability"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:74
+#: 903d63de3a214638948975def41fc6fb
+msgid "To analyze commercial product margins across inventory turnover:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:76
+#: e3286085146d46c99894be07f2c84a44
+msgid ""
+"In the top navigation bar, select **Accounting > Reporting > Management >"
+" Product Margins**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:77
+#: 1c22a87b59464eda9f3b94629d51ff73
+msgid "Configure the evaluation criteria in the selection dialog:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:79
+#: 4b5101e571bb4ea4b0bf5a5471a430b5
+msgid ""
+"![Product Margins dialog showing From, To, and Invoice State "
+"parameters](../media/184.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:79
+#: 42a1c68fa06d4792b2beb652487453c6
+msgid "Product Margins dialog showing From, To, and Invoice State parameters"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:81
+#: 80709bd73ef94f4b909eed868a1e3f1d
+msgid ""
+"**From**: Earliest customer invoice date included in the margin analysis "
+"*(e.g., `01/01/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:82
+#: 57917222f20d484bab8120cdad15ee51
+msgid ""
+"**To**: Closing calendar date of the analytical period *(e.g., "
+"`12/31/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:83
+#: 71381e17491f485d83053eb29354fd95
+msgid "**Invoice State**: Transaction status criteria evaluated:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:84
+#: c038941a57a44ddda16e29d1811b2a13
+msgid ""
+"`Open and Paid`: Includes both posted outstanding invoices and settled "
+"invoices *(recommended standard)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:85
+#: 0fc3d59aeb2345fb8d85540066f427ca
+msgid "`Paid`: Restricts margin analysis strictly to settled receipts."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:86
+#: 00588a2d56924d258c3eaeba1964f350
+msgid ""
+"`Draft, Open and Paid`: Includes provisional unposted draft documents for"
+" forward margin forecasting."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:87
+#: 57157e84a61e400eb07b05e149535cbb
+msgid "Click the **Open Margins** button in the lower action bar:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:88
+#: 5372eb5efff04039895ea51d7766ae5e
+msgid "CURQ computes commercial profitability metrics across all products:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:90
+#: 6071ed7a09eb4e54b1f7b8b7d5704625
+msgid ""
+"![Product Margins table view showing turnover, costs, margins, and margin"
+" percentage progress bars](../media/185.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:90
+#: 056027e486df44b3b8abdf4c0086d489
+msgid ""
+"Product Margins table view showing turnover, costs, margins, and margin "
+"percentage progress bars"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:92
+#: 9320943820524fe18a3770d6ea1d1583
+msgid "Review the analytical margin columns:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:93
+#: 32653f2d50b54b9fb6d8c321cbfca70b
+msgid ""
+"**Name**: Commercial product title *(e.g., `Cloud Hosting Standard`, "
+"`Fair Phone 5`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:94
+#: 2b5e2f09a79e410f8bfe4e54737a731f
+msgid "**Internal Reference**: Product SKU code *(e.g., `COMM`, `EXP_GEN`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:95
+#: 8736ad70745243e68481817d84a34ee0
+msgid ""
+"**Avg. Sale Unit Price**: Computed arithmetic mean selling price per unit"
+" *(e.g., `€ 99.00`, `€ 209.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:96
+#: 7ed709586d8f4ec3ad72a4c6fffd957b
+msgid ""
+"**# Invoiced in Sale**: Total units billed to customers within the "
+"evaluation window *(e.g., `1.00`, `2.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:97
+#: a467d7a2672e4f168e5ce1be6bc34670
+msgid ""
+"**Turnover**: Cumulative net sales invoice turnover generated *(e.g., `€ "
+"418.00`, `€ 716.00 total`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:98
+#: 9cdc89c23e0640e68bc6801f98ed3c72
+msgid ""
+"**Sales Gap**: Pricing variance between standard catalog price and "
+"negotiated invoice price *(e.g., `-€ 20.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:99
+#: 1957e74cbf7849d0a4e21581714e3f57
+msgid ""
+"**Total Cost**: Total purchase or manufacturing procurement costs "
+"attributed to goods sold *(e.g., `€ 99.00`, `€ 1,360.98 total`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:100
+#: a233363bf8e541a4881b3bb9bb6e5bb0
+msgid "**# Purchased**: Total supplier units acquired."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:101
+#: 07bf119b7e1640b7a9e306e4f93897db
+msgid ""
+"**Total Margin**: Absolute monetary margin contribution (`Turnover - "
+"Total Cost`, e.g., `€ 99.00`, `€ 418.00`)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:102
+#: 806cce8e1b3d486780540173bc1d3ae4
+msgid ""
+"**Expected Margin**: Standard projected profit margin calculated from "
+"base catalog pricing *(e.g., `€ 398.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:103
+#: b61cae22966b472dbe095b70c3f45728
+msgid ""
+"**Total Margin Rate(%)**: Visual progress bar and percentage of net "
+"margin realized *(e.g., `100%`, `50%`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:104
+#: 13dd1661994a43db9cd779901676a921
+msgid "**Expected Margin (%)**: Target list-price profit margin percentage."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:105
+#: df560244366f49f783c60d252f6b5228
+msgid ""
+"Sort product rows by **Total Margin** or **Total Margin Rate(%)** "
+"descending to identify your most profitable offerings."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:107
+#: 6f48e62f3852449ea7f0d5220dd747a0
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Contract and Recurring Invoicing Field "
+"Definitions (Customer and Supplier)](../settings-and-fields/06-customer-"
+"contract-and-recurring-invoicing-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:111
+#: 0c5c3adda75a4c5c98265c5596f7f890
+msgid "2. Audit Operational Time and Project Costs via Analytic Reporting"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:113
+#: c1f42c69ba79492fa91b22f2e600defc
+msgid ""
+"Beyond commercial invoices and product margins, financial controllers "
+"must audit internal operational labor, billable service hours, and "
+"project cost allocations before issuing customer invoices:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:115
+#: d0f383c5ecee43889588a70265532d9f
+msgid ""
+"In the top navigation bar, select **Accounting > Reporting > Management >"
+" Analytic Report**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:116
+#: 41619cba2db04912ac97aac089e175b6
+msgid "CURQ opens the **Analytic Reporting** operational ledger:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:118
+#: 3537dde8f2db44a9be10f60a0f78dae5
+msgid ""
+"![Analytic Reporting list view displaying start time, employee, project, "
+"task, description, and time spent](../media/198.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:118
+#: cdcea7fc419d422dbcd589704806b4a5
+msgid ""
+"Analytic Reporting list view displaying start time, employee, project, "
+"task, description, and time spent"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:120
+#: 9096174a135a48409f04654fe3f6421f
+msgid "Review the active search bar filters and controls:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:121
+#: 075948b2c8024b5cba549092437517f4
+msgid ""
+"**Filter Tag (`From last fiscal year`)**: Defaults to current and "
+"preceding fiscal periods, capturing ongoing project hours."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:122
+#: 81aee854233741ae8dc19ecd5e977d6b
+msgid ""
+"**Search Bar**: Allows instant filtering by project name *(e.g., "
+"`Development`, `Internal`)*, task title, or employee name."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:123
+#: 1b3888ec23ec4ce4b796ba1bfff998c8
+msgid ""
+"**Navigation and Volume Pager**: Shows record position *(e.g., "
+"`1-71/71`)* with immediate pagination and refresh controls."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:124
+#: 9c1736803c9d48e7ac3a26d31163a88f
+msgid ""
+"**View Switchers**: Toggle between List view *(table of individual "
+"timesheets)*, Pivot view *(cross-tabulating project hours by month)*, "
+"Graph view *(bar and line charts of team workload)*, and Activity view."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:125
+#: b643faeb50b54d52b3418ae06e4891dd
+msgid "Audit key operational column metrics:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:126
+#: c7f723fc2a8347fa8f79c8852054b389
+msgid ""
+"**Start Time**: Timestamp recording when work was logged or timer "
+"commenced *(e.g., `10/28/2026 07:41:51`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:127
+#: 2c719c1cf2d54a04a9bddf4154531a37
+msgid ""
+"**Employee**: Staff member or consultant delivering the service *(e.g., "
+"`George Watson`, generic roles)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:128
+#: dce8ef3353954087bc601c031888bbfc
+msgid ""
+"**Project**: Operational initiative or client project receiving the labor"
+" allocation *(e.g., `Development`, `Internal`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:129
+#: 8396e69c1f184fa3b497d82739e2e3a8
+msgid ""
+"**Task**: Specific work package or milestone *(e.g., `Server setup`, "
+"`Frontend development`, `Time Off`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:130
+#: e69e4d87b95a4ded9d3088071801b4d9
+msgid ""
+"**Description**: Detailed timesheet memorandum *(e.g., `Server setup`, "
+"`Frontend project setup`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:131
+#: 050b33ace00b474799535da5c6031121
+msgid ""
+"**Sales Order Item**: Linked billable contract or sales order line, "
+"establishing the commercial billing rate when recharging costs to "
+"clients."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:132
+#: 892d8212ab554c768f0cd230a246bfdb
+msgid ""
+"**Time Spent**: Recorded labor duration formatted in hours and minutes "
+"*(e.g., `04:00`, `08:00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:133
+#: 7329e0dd02c04c3aa247f8f57fbc4e08
+msgid "Inspect the bottom-right footer:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:134
+#: fc13b75475ef4be398f8218fdf2c574e
+msgid ""
+"CURQ calculates the aggregate cumulative time across all filtered records"
+" *(e.g., `521:30` total recorded hours)*, providing immediate validation "
+"of labor capacity and unbilled project investment."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:138
+#: a175f2e022e842e38f2ad88b5956f083
+msgid "3. Edge Cases and Recovery Steps"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:140
+#: 2095b9765318423c8358e743bd7c5b57
+#, python-format
+msgid ""
+"**Zero or Negative Margin on Product Sales**: If the analysis displays a "
+"0% or negative margin for a product, check the product master record "
+"under **Accounting > Customers > Products**. Ensure the **Cost** field "
+"reflects actual purchase prices. If cost was set to zero when invoices "
+"were generated, update the cost price and recalculate margins."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:141
+#: 2d3a6c3ccb7b4a16aa883dbc947db1ff
+msgid ""
+"**Vendor Bills Included in Sales Figures**: If revenue figures appear "
+"unexpectedly low or distorted, check the search bar filters. If the "
+"default **Customers** filter is cleared, CURQ aggregates both customer "
+"invoices and vendor bills into a net figure. Re-apply the **Customers** "
+"filter to isolate sales."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:142
+#: 67b9e5dc1b15422daf86a2fd775b42b9
+msgid ""
+"**Credit Notes Reducing Turnover**: Customer credit notes automatically "
+"post as negative values in the Invoice Analysis cube. This accurately "
+"reflects net revenue after returns and price adjustments."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:146
+#: 10938b880a5a445897a8b721d653f498
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:148
+#: ba395b3567e74ba0a866723b5a856a0d
+msgid ""
+"[Generate Financial Reports and Trial Balance](./07-generate-financial-"
+"reports-and-trial-balance.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:149
+#: b6e62b174b2d427082e752dd893cd8d5
+msgid ""
+"[Fixed Assets and Financial Reports Field Definitions](../settings-and-"
+"fields/05-fixed-assets-and-financial-reports-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:150
+#: afb4b7dbf00749499ce9d53141064c6c
+msgid ""
+"[Create and Validate Customer Invoices](./01-create-and-validate-"
+"customer-invoices.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:151
+#: fc757ca6e09341478175641c2a12d21a
+msgid ""
+"[Create Manual Journal Entries and Manage Analytic Items](./05-create-"
+"manual-journal-entries.md)"
+msgstr ""
+

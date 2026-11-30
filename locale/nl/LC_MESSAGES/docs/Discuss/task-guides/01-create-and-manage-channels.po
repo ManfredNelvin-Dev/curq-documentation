@@ -1,0 +1,492 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:1
+#: b6eba3446cd34517b8e32c297da4a051
+msgid "Create and Manage Channels"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:3
+#: e7e818d684694425ad8b8ee6c6505203
+msgid ""
+"Create public and private communication rooms, configure channel access "
+"permissions, invite coworkers, search existing channels, and manage group"
+" membership in CURQ Discuss."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:5
+#: 5f7ba18c25c2418e9192e2a7261b8f97
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:6
+#: 07109935cd6940788eb196ebd759e5cc
+msgid "Active user account with **Discuss / User** rights."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:7
+#: 19348485785440af866ea63447f6e38d
+msgid "Active enterprise user profiles configured in the corporate directory."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:11
+#: be23ad17ed054b70bfe94a0e8a98bcc0
+msgid "1. Create and Configure Channels"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:13
+#: c9765c2cdccd4a718c1964caa8c6ead6
+msgid "1.1 Create a Public Channel"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:15
+#: 65cddc0f3f14406788f21f12d5702553
+msgid ""
+"Public channels are open to all internal employees and serve as "
+"transparent communication spaces for company-wide announcements, general "
+"discussions, or cross-functional interest groups."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:17
+#: 652ef1da5996454a8d5825cbadb370ce
+msgid ""
+"Navigate to the **Discuss** app from your main dashboard (or open the "
+"top-right chat menu)."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:18
+#: daa1da4e77bc42ba8f2e92234718a376
+msgid "In the left navigation sidebar, locate the **Channels** heading."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:19
+#: 8751e830036e45b3b45f10eda9c9fa31
+msgid "Click the **+** (plus) icon next to **Channels**:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:21
+#: 83a7447784024d1e9a0e877e8dc8ecf6
+msgid "![Create channel inline input](../media/003.png)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:21
+#: 07eecee58d8541b6871a92f1caaf16a4
+msgid "Create channel inline input"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:23
+#: 01e4351c2219408e9372eeb2311e45a4
+msgid ""
+"Type a **Group Name** (e.g., `company-news` or `sales-leads`). Channel "
+"names automatically lowercase and prefix with `#`."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:24
+#: 96488700af994ebd95707ea97937889e
+msgid "Click **Create: #channel-name** (or press **Enter**)."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:25
+#: b975e0d7d26c46a39386d568d8a481e7
+msgid ""
+"The newly created channel opens immediately in your main chat window and "
+"appears in your personal sidebar list:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:27
+#: a9ca64469eba4b768a6eafae743fcf49
+msgid "![Created channel view](../media/004.png)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:27
+#: c28b94e8de0341ceadbab0b393af96d4
+msgid "Created channel view"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:29
+#: 2e26c355f30d4598a16004c4941aed81
+msgid ""
+"For technical definitions of **Group Name**, **Channel Type**, **Parent "
+"Channel**, **Sub Channels**, **From Message**, **Sfu Channel Uuid**, and "
+"**Sfu Server Url**, see [**General and Technical Channel Fields"
+"**](../settings-and-fields/01-channel-and-chat-settings-definitions.md#11"
+"-general-and-technical-channel-fields)."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:33
+#: 13b6d3eaa9754a6c82d2ea3a439b39ca
+msgid "1.2 Create a Private Restricted Channel"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:35
+#: 274029a25db5421685c15a2820ae92e2
+msgid ""
+"Private channels restrict access to authorized groups or explicitly "
+"invited participants. They keep sensitive executive discussions, HR "
+"reviews, or private project pods isolated from general staff:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:37
+#: 8497a0c8dca74fec92efb934f7569f3d
+msgid "In the left sidebar, click the **+** (plus) icon next to **Channels**."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:38
+#: 511e32debe1c4f23bf37dbae0092814d
+msgid "Type the desired **Group Name** (e.g., `management-review`)."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:39
+#: 1638fbdcee864f91ab941c0dd1bf32b9
+msgid "Click **Create: #management-review**."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:40
+#: a438fd7f11394bd1989720214f7016d7
+msgid ""
+"Once the channel opens, click the **Gear** (Settings) icon next to the "
+"channel name in the left sidebar."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:41
+#: 71fcf27896bd49deb8b94b783e9e17eb
+msgid "In the channel form view, select the **Privacy** tab."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:42
+#: d641f749fd4f4852aea079c67fca05fc
+msgid ""
+"In the **Authorized Group** field, assign the specific security group "
+"permitted to view the room (or restrict to invited members only via the "
+"**Members** tab rather than `User types / Internal User`):"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:44
+#: 564e871751644d88887fec06ba7ce12c
+msgid "![Channel privacy settings](../media/014.png)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:44
+#: 8c02d9ab5acb4a49b2ae6aa8b3a54ece
+msgid "Channel privacy settings"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:46
+#: 510370d135a045f185eaf92524e8a995
+msgid ""
+"Click the cloud icon (or navigate away) to save. Access is now strictly "
+"restricted."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:50
+#: 7308db8683a64cb48ac2926d3c446ea3
+msgid "1.3 Configure Channel Descriptions and Auto-Subscribe Rules"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:52
+#: abd39c88cbcb46acb6fbf031aa03a1b2
+msgid ""
+"To provide clear guidance to participants and automate enrollment for "
+"departments or roles:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:54
+#: 7806f3638da240d4b5feeac4e5306a68
+msgid ""
+"Hover over the channel name in the sidebar and click the **Gear** icon to"
+" open the configuration form."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:55
+#: ed84cc4999d840a5a626270eaa9bda61
+msgid ""
+"Optionally upload a **Channel Image / Avatar** and enter a "
+"**Description** outlining the channel's purpose, response expectations, "
+"and acceptable topics."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:56
+#: 03eef6d263ae4a2f8d3830df1d3ba25c
+msgid "Optionally link a **Parent Channel** (or add nested **Sub Channels**)."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:57
+#: b6bfa73abc8a458f8d1711369fccfb18
+msgid "Under the **Privacy** tab, configure automated enrollment options:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:58
+#: f54a6d2cd2b64469a5314c16f6840a2c
+msgid ""
+"**Authorized Group**: Controls the user security group permitted to "
+"access the room *(e.g., `User types / Internal User`)*."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:59
+#: 362236b9f04f4b4aabb4623f5c11b443
+msgid ""
+"**Auto Subscribe Groups**: Select one or more user groups (e.g., `Sales /"
+" User` or `Accounting / Accountant`). Existing and newly created users in"
+" those groups are enrolled automatically."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:60
+#: e902ffe5cfa7402989f46ff0314c113f
+msgid ""
+"**Auto Subscribe Departments**: Select HR departments so all employees in"
+" those divisions are automatically subscribed."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:61
+#: 10d9e5d7effe4d58aeb741a6fa9f85b1
+msgid "Click the cloud icon in the top-left toolbar to save changes."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:63
+#: 5252d62b41e64569bcbdb61f5c068ae8
+msgid ""
+"For definitions of **Authorized Group**, **Auto Subscribe Groups**, and "
+"**Auto Subscribe Departments**, see [**Privacy Tab**](../settings-and-"
+"fields/01-channel-and-chat-settings-definitions.md#12-privacy-tab)."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:65
+#: 01eea9ad99f4496a9a18f02d75cbf2b8
+msgid ""
+"**Tip:** Use **Auto Subscribe Groups** and **Auto Subscribe Departments**"
+" for vital operational rooms (such as `#finance-ops` or `#operations`) so"
+" new hires are automatically placed into relevant channels upon "
+"onboarding."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:69
+#: 0ccffa2275454f448d9710f3c49fafb7
+msgid "2. Add or Remove Channel Members"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:71
+#: d00940e0e39a418bb8339f42ffa82a86
+msgid "2.1 Add Teammates to a Channel"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:72
+#: cb80320baf134a079cf13284d4d66ac1
+msgid "Open the target channel in Discuss."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:73
+#: 41e441022d404646875c17ee5af32cc7
+msgid ""
+"In the top-right header toolbar, click the **People** icon to expand the "
+"members drawer:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:75
+#: 08f4c1f5b4304ea7991979a0226110fa
+msgid "![Conversation members drawer invite](../media/020.png)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:75
+#: 226538ecf9d34f8eb61eb975a31e082e
+msgid "Conversation members drawer invite"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:77
+#: f6fbb9609a024a41abb3ede3126e6e50
+msgid "Click **Invite a User**."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:78
+#: 07514dca73744e74962d771a33917a6b
+msgid "In the search box, select the colleague you wish to add."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:79
+#: faa4bab2ab36440bac6214a3d981b55f
+msgid ""
+"Alternatively, open the channel settings form (Gear icon), select the "
+"**Members** tab, click **Add a line**, and select the **Partner** (or "
+"external **Guest**) from the list:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:81
+#: fb6c8a6f30a14dc7883a64e4a28c94ec
+msgid "![Channel members tab](../media/015.png)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:81
+#: 75292632eff744b4bb61a9620e8dd599
+msgid "Channel members tab"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:83
+#: bed6c1396b7e478a87f0f2d9b9ff6486
+msgid "2.2 Remove Members from a Channel"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:84
+#: faed666c4f69481e985cdade8bbbfecb
+msgid ""
+"Open the channel settings form (Gear icon) and navigate to the "
+"**Members** tab."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:85
+#: f4201f3adcae4e9f9e5dd9d7e6638291
+msgid "Locate the target **Partner** or **Guest** row in the list."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:86
+#: 9f77e1c9708d45e2b93317b4db22abf4
+msgid "Click the **Trash Can** (Delete) icon on the right end of their row."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:87
+#: 07d928074e5e49919336c7fab42a7cef
+msgid ""
+"Click the cloud icon to confirm removal. The user loses immediate access "
+"to the channel feed."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:89
+#: d7c11cee4cd2420882517256447544cb
+msgid ""
+"For details on **Partner**, **Guest**, and member removal controls, see "
+"[**Members Tab**](../settings-and-fields/01-channel-and-chat-settings-"
+"definitions.md#13-members-tab)."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:93
+#: 4d2cdbb0aedf414eaf2ffc56cbf26d12
+msgid "3. Search and Join an Existing Channel"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:95
+#: 5f0b27accfbd4d5b8593130f54a4aa15
+msgid ""
+"If a colleague has already created a public channel and you want to "
+"participate:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:97
+#: 9187a08fe2364032bd1367d5259e3468
+msgid "Click the **+** (plus) icon next to **Channels** in the sidebar."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:98
+#: 7ff8e62a3f094da19b8475a0f954bfb5
+msgid "Begin typing keywords matching the channel name (e.g., `operations`):"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:100
+#: 4b7bd7c0baf4409fb119b5ccf8deee53
+msgid "![Join existing channel search](../media/021.png)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:100
+#: c4a2c42e63154ad4b00dadbe19e50e5c
+msgid "Join existing channel search"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:102
+#: f44166cf86e7405681c6051f4f9db4fc
+msgid "When the matching channel appears in the suggestion dropdown, click on it."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:103
+#: 0a85ee4de76d4e998cf8927e9c43182a
+msgid ""
+"CURQ adds the channel to your sidebar and displays the message history "
+"immediately."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:107
+#: 67d966b9b185439f9fe4bd78ca90371f
+msgid "4. Leave or Unsubscribe from a Channel"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:109
+#: 88eaab63d37943a7b806791650508146
+msgid ""
+"When a project concludes or you no longer require updates from a specific"
+" room:"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:111
+#: e4a44b0d1f134d27abbd57f72e4de8b5
+msgid "Locate the channel under your **Channels** list in the left sidebar."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:112
+#: d433aae80a144328adc531552733fe3f
+msgid ""
+"Hover over the channel name and click the **X** (Leave) icon that appears"
+" beside it."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:113
+#: 99501c1e812844e5b76d3070be3242b8
+msgid ""
+"A confirmation modal appears asking if you want to leave `#channel-name`."
+" Click **Leave Channel**."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:114
+#: a7a905c6b9f542acb4e3486756b0d91a
+msgid ""
+"The channel is removed from your sidebar. For public channels, you can "
+"rejoin at any time using the search tool; for private channels, an "
+"existing member must reinvite you."
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:118
+#: 2322f321f6c8456297a83c6bf84bb4b1
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:119
+#: 3210e3549d264be7a231fb45e9b368c5
+msgid "[Send Direct and Group Messages](02-send-direct-and-group-messages.md)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:120
+#: c5194f34728a451bac821288a32f6e50
+msgid ""
+"[Collaborate with Mentions, Reactions, and Attachments](03-collaborate-"
+"with-mentions-reactions-and-attachments.md)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:121
+#: ab5d5dd2a76e434fbfc7b686f5ecc82c
+msgid ""
+"[Channel and Chat Settings Definitions](../settings-and-fields/01"
+"-channel-and-chat-settings-definitions.md)"
+msgstr ""
+
+#: ../../docs/Discuss/task-guides/01-create-and-manage-channels.md:122
+#: aec7e919ee2c44579174c515a2d817c1
+msgid ""
+"[Understanding Channels, Collaboration, and WebRTC Architecture](../core-"
+"concepts/02-understanding-channels-collaboration-and-webrtc-"
+"architecture.md)"
+msgstr ""
+

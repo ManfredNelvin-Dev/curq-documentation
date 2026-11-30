@@ -1,0 +1,570 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:1
+#: cbe8e2ba06ff4faa81de45e48561ac7d
+msgid "Configure Time Off Types"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:3
+#: 4d9afaa029484427be3bec19c6a4e040
+msgid ""
+"Time Off Types define the leave categories employees can request—such as "
+"Paid Vacation, Sick Leave, Unpaid Leave, Compensatory Days, and "
+"Sabbatical. Each leave type governs its own approval workflows, "
+"allocation requirements, negative overdraft allowances, calendar color "
+"swatches, and timesheet integration rules."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:5
+#: 933c4a582edd4b5c85fcb6b5ebf2824a
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:6
+#: 90e92de4703c43b1925a137ab26b9f42
+msgid "Active user account with **Time Off / Administrator** rights."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:7
+#: 44ee23ca83ce42a39718cb5661b137ad
+msgid "Configured employee profiles and operational time-off type structures."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:9
+#: 7c2d525bf59040e99d555bb34cb588a8
+msgid ""
+"**Warning (Configuration Advisory):** Modifying time off types requires "
+"administrative privileges. Because misconfiguration can lead to "
+"operational disruptions or workflow errors, configuration by a user "
+"administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:14
+#: cc950967dd324c39bed5a48ce9c5052e
+msgid "1. Create and Configure Time Off Types"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:16
+#: 913f53fc54604068bedc90345afe65b7
+msgid "1.1 Access the Time Off Types Catalog"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:18
+#: 08d7a17fff204a5988c7ce42f6f57354
+msgid "Access the administrative leave type configuration workspace:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:20
+#: eb98dec67cc14d039d5a3c6d75633b62
+msgid "Open the **Time Off** application."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:21
+#: 09cc3451148f42818d55fcc9ea8865ac
+msgid ""
+"In the top navigation bar, click **Configuration** and select **Time Off "
+"Types**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:23
+#: 1d36949325954cb4890306b41aab822a
+msgid ""
+"![Navigating to Time Off Types from the Configuration "
+"menu](../media/037.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:23
+#: afd6f35e0fdb4df99d3237f155e7fc57
+msgid "Navigating to Time Off Types from the Configuration menu"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:25
+#: 3888cbfae7714ca0a1664b1a54e6895a
+msgid ""
+"The **Time Off Types** list view displays all existing leave categories "
+"along with their allocation approval methods:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:27
+#: 4fb4a54e6c26485d81fce2056544227e
+msgid ""
+"![Time Off Types list view displaying existing leave "
+"categories](../media/038.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:27
+#: 1c21f12a861641898d3d1c9b03c79e15
+msgid "Time Off Types list view displaying existing leave categories"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:29
+#: c68a172fb0f24c6fbfb7fca9e38b6ee0
+msgid ""
+"The catalog displays the **Display Name** *(such as Paid Time Off, Sick "
+"Time Off, Unpaid, Compensatory Days, and Earned Time Off)* alongside the "
+"designated **Allocation Approval** method *(such as `By Time Off "
+"Officer`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:33
+#: ad7f5184d9744d799b9ec64cba46d547
+msgid "1.2 Create a New Time Off Type"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:35
+#: b0b508c11e144ac3a64abd6bb510643b
+msgid "Initialize and configure a new leave category:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:37
+#: 391061ff6ed2406c86291883d153a97a
+msgid "In the top action bar, click **+ New** (highlighted in red):"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:39
+#: fb6af862a88b467b95bdcc76fc7fb5e3
+msgid "![Time Off Types list view with New button highlighted](../media/039.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:39
+#: 3d2aed96ff6a4f19825ef10df5d0243b
+msgid "Time Off Types list view with New button highlighted"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:41
+#: 47c1f436963c483090d308573db2a4d6
+msgid "The leave type configuration form opens:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:43
+#: 3451518e27ef4cd187d6a1ae076f8c48
+msgid ""
+"![Time off type form view showing Time Off Requests, Allocation Requests,"
+" Configuration, and Negative Cap sections](../media/040.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:43
+#: 9a87a758af224f4a817a5b4096a96ea0
+msgid ""
+"Time off type form view showing Time Off Requests, Allocation Requests, "
+"Configuration, and Negative Cap sections"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:45
+#: 7ec6b8b0d4944b81a861e6757426a1b5
+msgid ""
+"In the **Name** field, enter the client-facing title of the leave type "
+"*(for example, `Earned leave`, `Annual Vacation`, or `Medical Leave`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:49
+#: 0cb61a4fc54c4c1bbfe2df1d6f80c588
+msgid "1.3 Configure Leave Request Approval Rules"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:51
+#: 2150074f2aec48ddafe3e07a8bf8716f
+msgid ""
+"Under the **Time Off Requests** section, define who must authorize "
+"employee leave submissions:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:53
+#: 926dcf3cdf04413bae401a33cb0334fe
+msgid ""
+"**No Validation**: Requests are automatically approved immediately upon "
+"submission without supervisor review. Best for informal notifications or "
+"unpaid leave."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:54
+#: e3740fe1d9f44a7e92d2ed9fc34b558e
+msgid ""
+"**By Employee's Approver**: Routed directly to the manager specified on "
+"the employee profile. Recommended for standard casual absences."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:55
+#: 31a173bd15d645e6806385d3ead3adaf
+msgid ""
+"**By Time Off Officer**: Routed directly to the human resources officer "
+"specified on this leave type. Best for statutory parental or military "
+"leaves."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:56
+#: 7fa4c8c12f4a46cfb4fe5a02f78cea20
+msgid ""
+"**By Employee's Approver and Time Off Officer**: Requires **Dual "
+"Validation**. The team manager approves first, followed by final HR "
+"Officer validation. Recommended for long-term vacation leaves (>10 days) "
+"or medical leaves."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:60
+#: 85d38fc9015449ff8774e4c5717c73e2
+msgid "1.4 Configure Allocation Governance Rules"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:62
+#: 971082afe68d4f9a9345e2b0028bdcf5
+msgid ""
+"Under the **Allocation Requests** section, specify how entitlements are "
+"provisioned:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:64
+#: 7798347d94fd434bbe2553400750a573
+msgid "**Requires allocation?**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:65
+#: 2f369f74a7584d7aac1e0adff0dbcfc9
+msgid ""
+"**Yes**: Employees must hold an active, approved allocation before they "
+"can book leave under this category."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:66
+#: 81cffb5c55fe4e5eb5d695562ebfc2a3
+msgid ""
+"**No Limit**: Employees can request leave freely without an allocation "
+"pool *(ideal for Unpaid Leave or Compassionate Leave)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:67
+#: f47690a22f3c4ef4ac19b714294ca3ba
+msgid "**Employee Requests**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:68
+#: 56848009283e414380cb9a06df2d9ddc
+msgid ""
+"**Extra Days Requests Allowed**: Employees who have consumed their quota "
+"can submit requests for additional allocation."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:69
+#: f9db39a17853429582b61a8c148160bd
+msgid ""
+"**Not Allowed**: Employees cannot request allocations independently; HR "
+"must provision them centrally."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:70
+#: e5e5afb12a67489486734d95b9289d68
+msgid ""
+"**Approval**: Choose the approval routing for allocation grants: **No "
+"Validation**, **By Time Off Officer**, **By Employee's Approver**, or "
+"**By Employee's Approver and Time Off Officer**."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:74
+#: 731a087143324077bbbc61fc6b5d4884
+msgid "1.5 Configure Operational Settings and Negative Cap"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:76
+#: f01ed86cbf5c416e87e5e9d48cb0246d
+msgid ""
+"Under the **Configuration** and **Negative Cap** sections, establish "
+"operational parameters:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:78
+#: 43e0c03dea9743e081e45223cf2357cb
+msgid ""
+"**Notified Time Off Officer**: Select specific HR personnel to receive "
+"email notifications when leave is requested, or leave as `Nobody will be "
+"notified`."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:79
+#: 931208453b844053ab8701a77835e4a3
+msgid "**Take Time Off in**: Choose the booking unit:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:80
+#: 16ed37ac58b247828ccecaf50689e2b6
+msgid "**Day**: Booked in full-day blocks."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:81
+#: ee71f4189e1045ac9a953300afda39e5
+msgid "**Half Day**: Supports morning or afternoon partial absences."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:82
+#: 909b541f85e44179875d143136d2bd25
+msgid "**Hours**: Supports granular hourly increments."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:83
+#: 75f9fb61d4ea4c3dacfd9a5f1114efaa
+msgid ""
+"**Public Holiday Included?**: When checked, public holidays that fall "
+"during the leave period are deducted from the employee's balance. When "
+"unchecked (default), public holidays are non-working days and are "
+"excluded from deductions."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:84
+#: a3846201dd9a495fa170bcaee0c95765
+msgid ""
+"**Show On Dashboard?**: Controls whether this leave type displays a "
+"balance summary card on the employee dashboard."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:85
+#: 5a4672e54ed345989854fd620dd76efd
+msgid ""
+"**Allow To Attach Supporting Document**: Toggles the file upload field on"
+" employee request forms *(such as a doctor's medical note)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:86
+#: 8b4aa060d6304e6a92384d2d8c51fdfa
+msgid "**Kind of Time Off**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:87
+#: fb29ffaf1fb747aa914eb5cd109d66b2
+msgid ""
+"**Absence**: Standard non-working absence; does not count toward worked-"
+"time accrual formulas."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:88
+#: 508cbeb3b92941488114bd3bba808ac9
+msgid ""
+"**Worked Time**: Paid absence that qualifies as worked time for payroll "
+"or bonus accrual plans."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:89
+#: 62df3f8246604f7b9098eed75aae8ddf
+msgid ""
+"**Display Time Off in Calendar**: Controls whether approved and pending "
+"leave requests of this type appear on calendar views."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:90
+#: a693c54a67ed4161a52f8ab6463f30dc
+msgid ""
+"**Allow Negative Cap?**: When enabled, allows employees to borrow against"
+" future accruals up to a configured overdraft limit."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:92
+#: 37b91053e03c41978c0b90dbbc0fafcf
+msgid ""
+"For complete definitions across approval rules, allocation limits, "
+"granularity, timesheet generation, and negative caps, see [**Time Off "
+"Type Configuration Fields**](../settings-and-fields/01-time-off-types-"
+"and-request-field-definitions.md#1-time-off-type-configuration-fields)."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:96
+#: 05b15331830040f49a872128fff55ce5
+msgid "2. Configure Timesheet Integration and Visual Display"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:98
+#: e1bb275545ea46da82aa7c28565ade9a
+msgid ""
+"Connect leave booking with project accounting and customize dashboard "
+"presentation:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:100
+#: d01f2f9ec67d4251b71ad5ab2d110a5c
+msgid ""
+"![Timesheets integration settings and Display Option showing color swatch"
+" and cover image icon choices](../media/041.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:100
+#: 9e6a137f037040c4b1a80c4e090a7677
+msgid ""
+"Timesheets integration settings and Display Option showing color swatch "
+"and cover image icon choices"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:102
+#: 64af35fa08d848189f0e5192cc5f267c
+msgid "**Timesheets Integration**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:103
+#: ffb0b220977549679e545eeaec2ff107
+msgid ""
+"Check **Generate timesheets when validating time off requests of this "
+"type** to record absences automatically in the **Timesheets** app."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:104
+#: 9f855f4c81044f3195128ea6d7506061
+msgid ""
+"Specify the default **Project** *(e.g., `Internal`)* and **Task** *(e.g.,"
+" `Time Off`)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:105
+#: fb17ac66392e452c97bb53d5a0b75fda
+msgid "**Display Option**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:106
+#: 3467cb46ba044ffebaec8822ff7affc0
+msgid ""
+"**Color**: Select a color palette swatch to identify this leave type "
+"across the dashboard calendar."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:107
+#: 7a343802d46c4543b6a8df1b4557013d
+msgid ""
+"**Cover Image**: Choose an illustrative icon *(e.g., umbrella, medical "
+"cross, stroller, dollar sign, graduation cap, scales, calendar)* "
+"displayed on the dashboard summary card."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:111
+#: 8737e2853c404fce8798a7ddd746da54
+msgid "3. Audit Allocations and Requests via Smart Buttons"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:113
+#: 02985e31d0b74103bcc07edc5b9563e8
+msgid "Once saved, manage associated records directly from the form header:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:115
+#: 28492c5accac4482ba926ea78ed97c50
+msgid ""
+"**Allocations Smart Button**: Click to view or create allocations "
+"specifically for this leave category:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:117
+#: a69b14b3be4240ceb700244f82eaee8c
+msgid ""
+"![Time off type form header highlighting the Allocations smart "
+"button](../media/042.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:117
+#: c3d11446951b4e6aa5792e4fbcc56e09
+msgid "Time off type form header highlighting the Allocations smart button"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:119
+#: 17534de8882245e3867c17503b292322
+msgid ""
+"**Time Off Smart Button**: Displays the cumulative days taken across the "
+"enterprise under this type. Clicking opens an audit list view of all "
+"historical and pending leave requests:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:121
+#: f241baed91514bd5bdf16a75712f0359
+msgid ""
+"![Time off type form header highlighting the Time Off smart "
+"button](../media/043.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:121
+#: 9481c3c8445e45e7815465b8c42dc646
+msgid "Time off type form header highlighting the Time Off smart button"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:125
+#: c3be1be84e054bed833953a5fc74dc5e
+msgid "4. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:127
+#: 2e9b2961859445328111688c4a2bf9c2
+msgid ""
+"**Leave Requests Rejected for Insufficient Balance**: If employees cannot"
+" book leave under an unlimited policy (such as Unpaid Leave), verify that"
+" **Requires allocation** is set to **No Limit** rather than **Yes**."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:128
+#: a90f188464794c34a6db03208686e344
+msgid ""
+"**Public Holidays Unexpectedly Deducted**: If employees report leave "
+"balances being deducted on national holidays, ensure that **Public "
+"Holiday Included** is unchecked on the leave type configuration."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:129
+#: a88890fc290747889b558d7a10146ffd
+msgid ""
+"**Timesheet Lines Not Created**: If timesheet entries do not appear after"
+" leave approval, verify that **Generate timesheets when validating time "
+"off requests of this type** is checked and both **Project** and **Task** "
+"are properly assigned."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:133
+#: 73c4fb2f61094e5dad5fd8392e96bad4
+msgid ""
+"**Tip (Advised Settings):** Require manager approval for paid vacation "
+"days and medical documentation for extended sick leaves; set payroll code"
+" mappings."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:137
+#: 5ebf46edb210442181a90e2540563ba3
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:139
+#: 2f6e57e724ab41f0a8818a07982c3f84
+msgid ""
+"[Configure Accrual Plans and Milestones](./08-configure-accrual-plans-"
+"and-milestones.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:140
+#: 6a88136f85f34d2987e54572852b4427
+msgid ""
+"[Configure Public Holidays and Mandatory Days](./09-configure-public-"
+"holidays-and-mandatory-days.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:141
+#: d121e56ab5c24d80beb44c14bdac119f
+msgid ""
+"[Time Off Types and Request Field Definitions](../settings-and-fields/01"
+"-time-off-types-and-request-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/07-configure-time-off-types.md:142
+#: 987448c39c004351bf790130eeac9d09
+msgid "[Configure Activity Types](./11-configure-activity-types.md)"
+msgstr ""
+

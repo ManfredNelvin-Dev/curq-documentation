@@ -1,0 +1,216 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:1
+#: fbd2875474e748819a2dce94fdab3f23
+msgid "Dashboard Configuration and Group Specifications"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:3
+#: 8a4647b63c3c4609a48c2267dce0cfa7
+msgid ""
+"This document provides a factual, scannable reference catalog of "
+"configuration models, fields, and security parameters governing CURQ "
+"Dashboards."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:7
+#: 9490d0dccaae42a38576922eb9fff71f
+msgid "1. Dashboard Group Configuration Fields"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:9
+#: 665b11b7000f4cd9a9e463d73790d5b2
+msgid ""
+"The following fields define dashboard groups in **Dashboards > "
+"Configuration > Dashboards**:"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
+#: 5adc986347264011b8c0387ed88fbc19 8eb172b3cc4a442f8e674a3938d519d0
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
+#: 1c92377dce154dbd9693c32af0a440c6 7ab192cf62764f04a69d25f8fed2a2e0
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
+#: d731e25a03244d84b3a877e6690ecd0a dc03b327174b4f79aa05cfbc15c50dae
+msgid "**Name**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
+#: 3174b50cc73e4d1987043551ee387621
+msgid ""
+"The unique title of the dashboard group (such as `Sales`, `Finance`, "
+"`Logistics`, or `Human Resources`). Displayed as a top-level category "
+"header in the sidebar navigation drawer."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
+#: 3471075282a2474abc6c552dd9069206
+msgid "**Sequence**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
+#: c93d2c2ccae543899f5468af5d3c777c
+msgid ""
+"Numerical integer determining the top-to-bottom sorting order of the "
+"group in the sidebar. Adjusted visually via drag-and-drop handles in the "
+"list view."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
+#: f83db839dc8a46afa9a22d5d98715a9f
+msgid "**Spreadsheets**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
+#: 9299251c35074af69e3977e1860123d3
+msgid ""
+"One-to-many relationship linking individual spreadsheet dashboards to "
+"this category group."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:19
+#: 90df0aa7431f43119a05303acbebce1d
+msgid "2. Spreadsheet Dashboard Line Attributes"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:21
+#: 372fdcd756584735807dfdd0bac42bed
+msgid ""
+"**Warning (Data Privacy & Server Performance Safeguard):** Leaving the "
+"**Group** field blank makes that dashboard accessible to all internal "
+"system users, potentially exposing confidential financial, margin, or "
+"compensation figures. Furthermore, embedding high-frequency unindexed "
+"domain queries or sub-minute auto-refresh intervals across large "
+"transaction volumes can cause severe database lock contention and system-"
+"wide slowdowns. Always restrict sensitive dashboards to designated "
+"manager roles and benchmark query performance before publishing."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:23
+#: f66776712a65436c9f6caf84e70dc91d
+msgid ""
+"The following settings are configured per dashboard line under the "
+"**Spreadsheets** tab:"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
+#: dff26f28121949fb8af1b9ec50b7357e
+msgid ""
+"The title of the individual dashboard. Displayed as a selectable sub-item"
+" under its parent category in the navigation sidebar."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
+#: 16ca530fc1b440aa99dae7bf71d13796
+msgid "**Group**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
+#: 0f21a7bbc7b44265af9ba69e7292288f
+msgid ""
+"The security access group (e.g., `Sales / Administrator`, `Human "
+"Resources / Officer`) required to view this dashboard. When left blank, "
+"all internal users can access the dashboard."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
+#: bf7108102d7a4be293ffb6fa95e231d7
+msgid "**Company**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
+#: b083e463700c46ebb3dbeede2ca141a7
+msgid ""
+"Specifies the operating company for multi-company instances. If "
+"populated, the dashboard appears exclusively when users operate within "
+"the designated company context."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
+#: 62f39016786b4ee1b0873afd438d8b93
+msgid "**Is Published**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
+#: 371eab7ec4fd4dc48b455d550bb76ae3
+msgid ""
+"Toggles public visibility for end users. When checked, the dashboard "
+"renders in the user workspace; when unchecked, it remains hidden in draft"
+" configuration."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
+#: 9ae12dffa7a44f11a32de72722980ade
+msgid "**Active**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
+#: ad80684458e64cdcb468a6b5f27b102b
+msgid ""
+"Archive toggle. Inactive dashboards are archived and excluded from both "
+"the sidebar and calculation engine."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
+#: 3f66cd52a1c84a20bfc43072ea296828
+msgid "**Data (Spreadsheet JSON)**"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
+#: 98a7949b315142e7a5eb4e56fd0d32d0
+msgid ""
+"Binary/JSON payload storing grid cell contents, calculation formulas, "
+"scorecards, chart definitions, and embedded Odoo data queries."
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:36
+#: 441241a2882b48d4a3fcfd13f15fadb2
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:38
+#: bce9cb70c03a435aad8c090855ccda1c
+msgid ""
+"[Configure Dashboard Groups and Access Rights](../task-guides/03"
+"-configure-dashboard-groups-and-access-rights.md)"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:39
+#: a68c151d3ddf47f4a04033faa15001c2
+msgid ""
+"[Dashboard Chart and Filter Definitions](./02-dashboard-chart-and-filter-"
+"definitions.md)"
+msgstr ""
+
+#: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:40
+#: 8c1be80ff8ea41c3ab9b7cf31c321feb
+msgid ""
+"[Understanding Dashboard Security and Data Aggregation](../core-"
+"concepts/02-understanding-dashboard-security-and-data-aggregation.md)"
+msgstr ""
+

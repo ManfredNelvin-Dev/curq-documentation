@@ -1,0 +1,496 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:1
+#: 6df4344795e14512b3f40ceed3069a9f
+msgid "Configure Activity Types and Automated Activity Plans"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:3
+#: f47a91025ea74590bf0b7134c4bec5be
+msgid ""
+"Standardize customer engagement actions, automate multi-step milestone "
+"task sequences, and launch activity plans on deals."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:5
+#: 4d1c124ab5d24b7192eb10ef45bb282e
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:6
+#: ffb678675c914f25b6f8a40e5beb0701
+msgid "Active user account with **CRM / Administrator** rights."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:7
+#: 250ae3437344401693e57d05c654de97
+msgid "Configured base system records and access permissions."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:9
+#: 256317d2772c4d2ca7a7a684018eb4a2
+msgid ""
+"**Warning (Configuration Advisory):** Modifying activity types and plans "
+"requires administrative privileges. Because misconfiguration can lead to "
+"operational disruptions or workflow errors, configuration by a user "
+"administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:14
+#: dfa44f217d8647e6afbc143ddc15d81d
+msgid "1. Configure Activity Types"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:16
+#: ca415004f6cd425689e9f19042499dd2
+msgid "Open the **CRM** app from your main dashboard."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:17
+#: 9e77d717bd244b889b3b5f4aa4dfd1fc
+msgid ""
+"In the top navigation bar, click **Configuration > Activities > Activity "
+"Types**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:19
+#: 263e25d38993434a937bc3b454a47b92
+msgid ""
+"![CRM Configuration menu highlighting Activities "
+"section](../media/068.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:19
+#: fa11dee02a8d4269b79b7eb9efd45e8b
+msgid "CRM Configuration menu highlighting Activities section"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:21
+#: 525c920ffe9d4774b0e8e0fbaed90653
+msgid ""
+"Review the existing categories in the list view (or switch to Kanban view"
+" using the view toggle at the top right):"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:23
+#: f57a90b96eef49ca98d0e86b885e0637
+msgid "![Activity Types list view](../media/069.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:23
+#: 2ce69f5afcb544dca2e42e0020a7dee2
+msgid "Activity Types list view"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:25
+#: 58a586301e1c45fcb7d71d97dbc0a54c
+msgid "![CRM activity types kanban view](../media/070.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:25
+#: 81d3f88a202d4dc9845bd7512ed5579d
+msgid "CRM activity types kanban view"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:27
+#: a25e898ccf6e49289ea9bdf703ba3787
+msgid ""
+"Click the purple **+ New** button at the top left to create a new type "
+"(or click an existing record such as `Call`, `Meeting`, or `Upload "
+"Document` to edit it)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:28
+#: e3c64bddc9c24810891d26226e503f43
+msgid "On the activity type configuration form, configure the core attributes:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:30
+#: d937f7daecf64c8e9eccf25d85290d6d
+msgid "![CRM activity type form view](../media/071.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:30
+#: ac8f78f037b34dc586b31b4daf22284c
+msgid "CRM activity type form view"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:32
+#: 4ac731db8c07438a85f160d9102d8706
+msgid ""
+"**Name**: Enter the descriptive activity title (e.g., `Executive "
+"Discovery Call` or `Upload Document`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:33
+#: 5752cb87f3754bb2ad20d50e668addbf
+msgid "Under **ACTIVITY SETTINGS**:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:34
+#: 39f6dce1ce8e412ca4c36ce6637c8424
+msgid ""
+"**Action**: Choose specialized behavior (e.g., `None`, `Meeting` to "
+"connect with calendar scheduling, or `Upload Document`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:35
+#: 6fb49ceb915646458791a21d0756820d
+msgid ""
+"**Default User**: (Optional) Designate a specific user automatically "
+"assigned when this activity is scheduled."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:36
+#: ffe8b0e98d264140be1c9050a61983a4
+msgid ""
+"**Model**: Constrain the activity to a specific target model (e.g., "
+"`Lead/Opportunity`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:37
+#: eaa883a7faef4bcbaf80ce40a49496cb
+msgid ""
+"**Default Summary**: Enter a default subject line or placeholder (e.g., "
+"`Discuss proposal`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:38
+#: 78a798efb4574af8927534149b593412
+msgid ""
+"**Icon**: Select an icon glyph from the FontAwesome picker (e.g., `fa-"
+"phone`, `fa-users`, `fa-upload`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:39
+#: 816a6253b01747f183cdde276d7975c9
+msgid ""
+"**Keep Done**: Check this box if completed instances should remain pinned"
+" in the Chatter stream."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:40
+#: 5effc862e06942e2b063f0e56963b896
+msgid ""
+"**Default Note**: Provide standard instructions or guidelines displayed "
+"to salespeople when executing the task."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:41
+#: 01335819a5b6473b91879d83e485ef2d
+msgid "Under **NEXT ACTIVITY**:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:42
+#: a2865731175a43d4820ccf8d1a191aa1
+msgid ""
+"**Chaining Type**: Set to **Suggest Next Activity** (prompts the rep to "
+"schedule a follow-up upon completion) or **Trigger Next Activity** "
+"(automatically schedules a sequential task)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:43
+#: 761a80119d224edab830d34b7da3eb1c
+msgid ""
+"**Suggest**: Select which activity type to recommend next in the sales "
+"workflow."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:44
+#: 9127d1890ce54341a1fb78dee48ae75e
+msgid ""
+"**Schedule**: Enter the standard due delay (e.g., `2 days after previous "
+"activity deadline` or completion date)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:45
+#: 679b1d1316414f5db3f2437af1293353
+msgid ""
+"CURQ auto-saves updates, or click the cloud icon in the top header to "
+"save immediately."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:47
+#: 07f03049729649c9bd0626304855a0ad
+msgid ""
+"**Note:** For action types, icon bindings, and chaining behaviors, see "
+"[**Activity Type Specifications**](../settings-and-fields/03-activity-"
+"types-recurring-plans-and-lost-reasons.md#1-activity-type-"
+"specifications)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:51
+#: e204476458b04ff68694b647168acd8c
+msgid "2. Automated Activity Plans Workflow"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:53
+#: e0f91cc6c5e24b9c88a6915a4271fe35
+msgid "2.1 Build a Multi-Step Activity Plan"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:55
+#: 921bf72ef41c4e6bb5767c12c80fe78e
+msgid ""
+"Activity Plans allow you to launch an entire sequence of milestone "
+"activities with a single click:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:57
+#: 2cb008dbac9a49d98d6fb5099121b21e
+msgid ""
+"In the top navigation bar, click **Configuration > Activities > Activity "
+"Plans**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:59
+#: 7e718b6c396e4039bdf21aecfa7cb815
+msgid "![CRM activity plans list view](../media/072.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:59
+#: d96c3142c3b94f6bbfb27b651c9dff51
+msgid "CRM activity plans list view"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:61
+#: 606682a3dbd44bcfb9e676831b244b01
+msgid "Click the purple **+ New** button at the top left."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:62
+#: 3294ca4b900544c9ac644bc2581eecd3
+msgid "In the blank plan form:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:64
+#: a1aac1ff9b3d432db1e24e08b9e7d16b
+msgid "![CRM activity plan blank form](../media/073.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:64
+#: d48aa31c1e144068954cfcdde38da365
+msgid "CRM activity plan blank form"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:66
+#: e47976d716424c00b3d91de8c3039177
+msgid ""
+"**Plan Name**: Enter a descriptive workflow title (e.g., `Onboarding` or "
+"`Enterprise Deal Qualification Sequence`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:67
+#: 8437b81b42f24b30881293ff7d7ce887
+msgid "**Model**: Defaults to `Lead/Opportunity`."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:68
+#: 4e83522676904aaaa41b4ee8159bc1e2
+msgid ""
+"In the **Activities To Create** tab, click **Add a line** for each "
+"sequential task:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:70
+#: 53799a06a3f448e3b4ce93ba0d46198b
+msgid "![CRM activity plan configured steps](../media/074.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:70
+#: aba471d4dd524986a2d932991ea4efb7
+msgid "CRM activity plan configured steps"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:72
+#: ebcbe3f937d14ab1ab49b244e04c733a
+msgid ""
+"**Activity Type**: Select the task action (e.g., `To-Do`, `Call`, "
+"`Meeting`, or `Email`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:73
+#: d8aabaf9a348459fbb51a2007e2f3f0f
+msgid "**Summary**: Enter the milestone title or objective."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:74
+#: 11461371e08b49c8b37d4e1ab6509263
+msgid ""
+"**Assignment**: Set who performs the task (e.g., `Ask at launch` or fixed"
+" representative)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:75
+#: 5903f9bfb4f24202ad08dd84473ccd7a
+msgid ""
+"**Interval** & **Unit**: Specify the execution timeline (e.g., `1` "
+"`days`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:76
+#: 51fd757b0978467fa73e591058eee392
+msgid ""
+"**Trigger**: Select relative scheduling timing (e.g., `Before Plan Date` "
+"or `After Plan Date`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:77
+#: 6ef5368439e64b10b18c1de0456cbb33
+msgid "Click the cloud icon to save the plan template."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:79
+#: 57b89743164d4576b44e4968de624ac2
+msgid ""
+"**Note:** For plan parameters and assignment options, see [**Activity "
+"Plan Structure**](../settings-and-fields/03-activity-types-recurring-"
+"plans-and-lost-reasons.md#2-activity-plan-structure)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:83
+#: 246ce1de221343f88ebe9c311955aed8
+msgid "2.2 Launch an Activity Plan on an Opportunity"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:85
+#: 595b053c55774f0fb14cd77207a48f68
+msgid ""
+"Open any opportunity card or form from your pipeline (e.g., `Custom "
+"Desks`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:86
+#: 2a8e56af47cd493291434a97f0bcc54d
+msgid ""
+"In the Chatter area on the right, click the **Activities** button (clock "
+"icon)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:87
+#: 0fa0f95db2914a96884da205325f87ac
+msgid "In the **Schedule Activity** modal dialog, click the **Plan** dropdown:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:89
+#: e4fff5bb960148718b26363002cf2ed8
+msgid "![CRM schedule activity plan modal](../media/075.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:89
+#: ca547f773622485b8084e3bbcd005dad
+msgid "CRM schedule activity plan modal"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:91
+#: a466ab72c7ab40c2bd1ac79d7938b09f
+msgid "Select your configured plan (e.g., `Onboarding`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:92
+#: d2e6b7abfbce4405a16f0824aaf8ccf7
+msgid "Review the scheduled task details, due date, and assigned colleague."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:93
+#: 0625e2860cb84f5fb618bcd99905cc05
+msgid "Click **Schedule** at the bottom left of the modal."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:94
+#: 035d4818999d4f8986a032ec17e03697
+msgid ""
+"CURQ instantly schedules the entire sequence of tasks in the opportunity "
+"Chatter stream."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:98
+#: 75fc5cbf47b54bc4a3e419027ca78c26
+msgid "3. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:100
+#: 3638413eb1344b7c90e717252b6b9171
+msgid ""
+"**Editing a Step on an Active Deal**: Launching a plan creates discrete "
+"scheduled tasks. To adjust a specific step on an individual deal without "
+"modifying the master template, click the pencil icon next to that "
+"scheduled activity in Chatter."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:101
+#: 4c3e70f56d164558b43701b21fd21ff5
+msgid ""
+"**Model Constraints**: If an activity type or activity plan does not "
+"appear when scheduling from a deal, ensure its **Model** is set to "
+"`Lead/Opportunity` rather than another app module."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:102
+#: 38b8847de8d542ffabf0f88a6861e9cd
+msgid ""
+"**Chaining Next Steps**: Using `Suggest Next Activity` guides reps "
+"through a consistent sales methodology by pre-filling the next logical "
+"action when they mark an activity as done."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:106
+#: f3874a5fd91841c8a524320e95ed08a5
+msgid ""
+"**Tip (Advised Settings):** Assign realistic default completion delays "
+"(e.g., 2 business days for phone calls, 5 days for proposal follow-ups) "
+"to prevent overdue backlog buildup."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:110
+#: 4c1f3d0b05bd479f89692c710e0b3dda
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:111
+#: 20133da344e0430b919f6493356d4e82
+msgid ""
+"[Activity Types, Recurring Plans, and Lost Reasons](../settings-and-"
+"fields/03-activity-types-recurring-plans-and-lost-reasons.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:112
+#: 0f96f08eb85e475b8f04d19667a83bf7
+msgid ""
+"[Schedule and Execute Sales Activities](./04-schedule-and-track-sales-"
+"activities.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:113
+#: 09ede2a8b9c543e0b5ce8ac4bb0001cf
+msgid ""
+"[Create and Manage Pipeline Opportunities](./01-create-and-manage-"
+"opportunities.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/09-configure-activity-types-and-plans.md:114
+#: 83a9505dc2cf47cc925d779c895517d4
+msgid "[Configure Custom Pipeline Stages](./05-configure-pipeline-stages.md)"
+msgstr ""
+

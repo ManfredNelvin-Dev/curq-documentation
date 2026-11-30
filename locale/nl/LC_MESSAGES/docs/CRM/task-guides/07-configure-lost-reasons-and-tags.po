@@ -1,0 +1,319 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:1
+#: 3b54eb89fce242b39e2a585c45b570cf
+msgid "Configure Standardized Lost Reasons and Deal Tags"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:3
+#: 179ccfc0725d4505806f723c33d0461e
+msgid ""
+"Configure standardized lost reason taxonomies and create color-coded deal"
+" tags to maintain structured pipeline reporting."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:5
+#: b7e1fd0124ba4a57b0f833ba5e2f2740
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:6
+#: 76a420f9680b41a1a17564b6d6dd2d0b
+msgid "Active user account with **CRM / Administrator** rights."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:7
+#: 723e66429c9a4203af36310f9be4ff15
+msgid "Partner master directory active in the **Contacts** application."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:9
+#: 2e7fcaac34ca4dc3a238f20fae681572
+msgid ""
+"**Warning (Configuration Advisory):** Modifying lost reasons and tags "
+"requires administrative privileges. Because misconfiguration can lead to "
+"operational disruptions or workflow errors, configuration by a user "
+"administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:14
+#: 79089b2e23cf4e22ba5afa51c40caab7
+msgid "1. Configure Standard Lost Reasons"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:16
+#: 6c1e6b4818a444e0ab58551eaedbf22e
+msgid "Open the **CRM** app from your main dashboard."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:17
+#: 797641e332614aad9b45465da43f9f72
+msgid ""
+"In the top navigation bar, click **Configuration > Lost Reasons** "
+"(located under the **Pipeline** section)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:19
+#: 44ad5680af5a458faccd9db68ff21704
+msgid "![CRM Configuration menu highlighting Lost Reasons](../media/055.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:19
+#: 722d89946c7e4571a491a1b66e24ee0a
+msgid "CRM Configuration menu highlighting Lost Reasons"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:21
+#: 9165b35672d84f5083e8a3ba40e8f6df
+msgid ""
+"Review the existing catalog of default reasons (`Too expensive`, `We "
+"don't have people/skills`, `Not enough stock`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:23
+#: 835dbc75a3ca45e0bfb5d1c9db2d3a87
+msgid "![CRM Lost Reasons list view highlighting New button](../media/056.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:23
+#: a4ff3f25aef84389b3d924fe9eacf2ac
+msgid "CRM Lost Reasons list view highlighting New button"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:25
+#: 3ca19fdbc880410b8748a5fb58c5252c
+msgid "Click the purple **+ New** button at the top left to append an entry."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:26
+#: 896f052d30ac464780cda265f0953216
+msgid ""
+"In the inline **Description** field, enter your standardized reason title"
+" (e.g., `Competitor Selected` or `Technical Scope Incompatibility`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:27
+#: 3202f51c49344ca5b33c42f0b706210e
+msgid ""
+"Press **Enter** or click the cloud icon at the top of the window to save "
+"the reason."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:29
+#: 31b00720cd754e998bd74717759192d0
+msgid ""
+"**Note:** For standard analytical categories and industry taxonomies, see"
+" [**Standard Lost Reasons Catalog**](../settings-and-fields/03-activity-"
+"types-recurring-plans-and-lost-reasons.md#5-standard-lost-reasons-"
+"catalog)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:33
+#: da136d41925b4d44bc3fdde33f4ba388
+msgid "2. Configure and Assign Opportunity Tags"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:35
+#: 75d4faf7cadd46949567734ff8f3f325
+msgid "2.1 Create Color-Coded Opportunity Tags"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:37
+#: f16288a772654c85add64823cbaf7f3b
+msgid ""
+"In the top navigation bar, click **Configuration > Tags** (located under "
+"the **Pipeline** section)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:39
+#: 8d5f0c223e754288aad3628decfa8d2d
+msgid "![CRM Configuration menu highlighting Tags](../media/057.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:39
+#: e9df11d1cbd54d06b5c65b80899b131d
+msgid "CRM Configuration menu highlighting Tags"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:41
+#: fe893368b28645d6ab3b17ab8adb7cd7
+msgid "Review the active tags catalog (e.g., `Product`, `Other`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:43
+#: 4cae00c165d242f48338d721300b0d12
+msgid "![CRM Tags list view highlighting New button](../media/058.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:43
+#: 9719a868b87e4f2bbfb6a271d4283408
+msgid "CRM Tags list view highlighting New button"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:45
+#: 85be03b2223f44848614e0a65d38cd54
+msgid "Click the purple **+ New** button at the top left."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:46
+#: 04011aff384d40b58a6be308e8c34bfc
+msgid ""
+"In the **Tag Name** column, type your custom tag label (e.g., "
+"`Enterprise`, `Consulting`, or `Q4 Push`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:47
+#: 8cc47840b2434cf28247ef9473f55f20
+msgid ""
+"In the **Color** column, click the color swatch box to open the swatch "
+"palette, then click a color index to visually style the tag badge."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:48
+#: 19c58ed4b119408ca7a98f6a9a8bc950
+msgid "Press **Enter** or click away to save the new tag."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:50
+#: f2826b739b524d74a0eb1cc2d8329948
+msgid ""
+"**Note:** For recommended tag taxonomies and color schemes, see "
+"[**Default Deal Tags**](../settings-and-fields/03-activity-types-"
+"recurring-plans-and-lost-reasons.md#4-default-deal-tags)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:54
+#: dbbde9ecde54480499674b1a93e22a22
+msgid "2.2 Assign Tags Directly from Deal Cards"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:56
+#: 0d8e60755343483cb19cf46f28e4035b
+msgid "Open any opportunity card or form from your Kanban pipeline or list view."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:57
+#: a826f1c1ee794e11a13fdcccc8485af2
+msgid "Locate the **Tags** field in the form details."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:58
+#: 4a1de039629b4ec9b16d4fc5fa3f5ffe
+msgid "Click into the **Tags** field:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:59
+#: cab0c1d31925475e887b49bd6e1634b1
+msgid "Select an existing tag from the dropdown list."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:60
+#: 045974f247794e44b030d5f935799135
+msgid ""
+"Or type a new tag name and click **Create \"[Tag Name]\"** to create and "
+"assign it on the fly."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:61
+#: 5f71fedbbac94f3db5ef17078b0c5022
+msgid ""
+"Assigned tags appear as colored pills on the opportunity card across "
+"Kanban boards, list views, and reporting filters."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:62
+#: d31c9679e0a04eda9c4ef07a1ec6e395
+msgid "Click the cloud icon (or navigate away) to save."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:66
+#: 736974bafc67433fbb09e1cc00a22fce
+msgid "3. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:68
+#: cda66f2350784793baac621168f2a4fc
+msgid ""
+"**Archiving Outdated Lost Reasons**: Never delete a lost reason that has "
+"historical opportunities attached. Instead, open the reason record, click"
+" the gear actions icon, and select **Archive**. This preserves historical"
+" win/loss analytics while preventing salespeople from selecting the "
+"obsolete reason on new deals."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:69
+#: 084247a47f9140caad04fc166e3ad700
+msgid ""
+"**Updating Tag Colors**: Changing a tag's color swatch from the "
+"**Configuration > Tags** list immediately updates that tag's appearance "
+"on all open and closed opportunities across the company."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:70
+#: b83f5e9d567542a2b197d1f670294ec9
+msgid ""
+"**Managing Duplicate Tags**: If users create overlapping tags (e.g., "
+"`Enterprise` and `enterprise`), reassign deals to the primary tag, then "
+"delete or archive the duplicate from the **Tags** list view."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:74
+#: 60db60a5642f4340b56be75b3d0e9b28
+msgid ""
+"**Tip (Advised Settings):** Standardize a concise core list of lost "
+"reasons (e.g., Price, Competitor, Lack of Features) to ensure actionable "
+"analytics without data fragmentation."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:78
+#: 29b729d8beef47a6800ed05c8ad91e73
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:79
+#: aebc573392ac4b7c9d6f85ecbcf0fea9
+msgid ""
+"[Activity Types, Recurring Plans, and Lost Reasons](../settings-and-"
+"fields/03-activity-types-recurring-plans-and-lost-reasons.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:80
+#: 7a6fae031a7a481cb2c0e20ddf478efb
+msgid ""
+"[Manage Pipeline Stages and Won or Lost Deals](./03-manage-pipeline-"
+"stages-and-won-lost-status.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:81
+#: 4445e3ac4371413ba955daecf673d769
+msgid ""
+"[Create and Manage Pipeline Opportunities](./01-create-and-manage-"
+"opportunities.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:82
+#: 41880c6df1964f04840b99a952089569
+msgid "[Configure Custom Pipeline Stages](./05-configure-pipeline-stages.md)"
+msgstr ""
+

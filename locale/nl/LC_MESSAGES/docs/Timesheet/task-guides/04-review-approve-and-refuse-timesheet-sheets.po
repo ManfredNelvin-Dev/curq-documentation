@@ -1,0 +1,328 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:1
+#: 3490b759f3334f1cb94d488a9cc7b713
+msgid "Review, Approve, and Refuse Timesheet Sheets"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:3
+#: 2cdccb06af4b4728af58d4e28699341d
+msgid ""
+"This guide covers how supervisors, department leads, and HR managers "
+"inspect, audit, approve, or refuse submitted employee timesheet sheets in"
+" CURQ Timesheets."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:5
+#: ea5bac49460347a4aa852a1e088eeed7
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:6
+#: 788341aecf344d9c824ed97f44f8021e
+msgid "Active user account with **Timesheets / User** rights."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:7
+#: e70dcdd43a304c2a9fbfd184f4f5ad71
+msgid "Assigned project tasks and active analytic accounts in **Projects**."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:11
+#: 4367b1e929214a4da251798465112821
+msgid "1. Review and Approve Timesheet Sheets"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:13
+#: 0ab1656fbac149838ab4e8f259cbe774
+msgid "1.1 Access the Timesheet Sheets to Review Queue"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:15
+#: 11d6713b63be40308f6fbc4396d05bab
+msgid ""
+"Submitted timesheet sheets are routed directly to the designated review "
+"workspace:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:17
+#: 729543c9756749fdb980d179ba6c1fe1
+msgid "Open the **Timesheets** application."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:18
+#: ae0ea27f4e7a4793a34142b1f6bbc2b2
+msgid "In the top navigation bar, click the **To Review** menu."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:19
+#: d44372366e194d198f59b5bc5979fd1b
+msgid "Select **Timesheet Sheets to Review**:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:21
+#: 32d4c6485bc74f15ac5da9152261f337
+msgid ""
+"![Navigating to Timesheet Sheets to Review in the top navigation "
+"bar](../media/015.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:21
+#: 03f9b5c320a444b39fac3325ad295a70
+msgid "Navigating to Timesheet Sheets to Review in the top navigation bar"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:23
+#: 1fc9f579a0f545cab8f5541f633ed019
+msgid ""
+"The queue opens, displaying all employee timesheet sheets currently in "
+"`Waiting Review` status:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:25
+#: 9a7df8f8a9224bdebe77616f42bcaf13
+msgid ""
+"![Timesheet Sheets to Review list view displaying pending employee "
+"timesheet sheets](../media/030.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:25
+#: b77fb67527a24b89a26ba777b70b4df7
+msgid ""
+"Timesheet Sheets to Review list view displaying pending employee "
+"timesheet sheets"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:29
+#: 03de14ebba18433cb2d041fa45e8ea48
+msgid "1.2 Audit Recorded Hours and Activity Details"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:31
+#: 849cec5e1f8e40149079b6a61a8134a3
+msgid "Before taking an approval action, audit the sheet's entries for accuracy:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:33
+#: d0ef776ba98044ef9bbf2bea6b52e066
+msgid "Click an employee's timesheet sheet in the list to open its form view:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:35
+#: 588326f1b5f44eae84a839bb6c576f41
+msgid ""
+"![Timesheet sheet form view highlighting the Approve and Refuse action "
+"buttons](../media/023.png)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:35
+#: b8663c0531a6469abc36dc36bc2ef3f1
+msgid ""
+"Timesheet sheet form view highlighting the Approve and Refuse action "
+"buttons"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:37
+#: 603acf4dc07c48b5a242bd90d016e337
+msgid "Inspect the **Summary** tab:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:38
+#: 83b595a0b2754f2a8e2d87e6cc41983b
+msgid ""
+"Verify daily hours distribution across the reporting cycle *(e.g., "
+"`04:00` on Monday for Backend development, `03:00` on Tuesday for "
+"Frontend development)*."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:39
+#: 9b53c1ffbe534fa38d0bb4553ea9d0b1
+msgid ""
+"Check for unexpected overtime or unexplained absences against the "
+"period's total hours *(e.g., `07:00`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:40
+#: 4cfaa625ad7445bf8755e8e849449a63
+msgid "Confirm the total period hours match the employee's work schedule."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:41
+#: 3eac162cf5ce40a2b69b28ebfddb287c
+msgid "Switch to the **Details** tab:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:42
+#: 1340d2785335428e91c22b2ec7e1d272
+msgid ""
+"Confirm task descriptions provide clear context for deliverables "
+"accomplished."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:43
+#: 31a603a821974b7bbb729b8ee6984462
+msgid ""
+"Verify that time is assigned to the correct projects and deliverable "
+"tasks."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:44
+#: 8a619b034f834da1887b2dfe261513ea
+msgid "Ensure billable client deliverables contain the correct sales order item."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:48
+#: b15b1d4a7aee4ebdae87b0a99578f88a
+msgid "1.3 Approve the Timesheet Sheet"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:50
+#: 85f8999c0a314237b465ff69b65f386a
+msgid "When all hours and deliverables are accurate and verified:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:52
+#: 58476df3bb1e40fcada6ed4d3f609a06
+msgid "In the top-left action bar, click **Approve**."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:53
+#: ab499fed663c4a6d9559e8e45b190dc7
+msgid "The sheet status advances to **Approved**."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:54
+#: 211150a9685446e3b29e58b1bb9cbdad
+msgid "The records become locked, preventing further employee modifications."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:55
+#: 98edbf00168a4896961e1822c0e4a69e
+msgid ""
+"Delivered quantities update on linked customer sales orders for billable "
+"projects, releasing hours for invoicing."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:59
+#: 4315208347cf4acfb0bcf27a03a4ec64
+msgid "2. Refuse a Sheet for Correction"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:61
+#: e5ba560907da4788b99b8c0051840b22
+msgid ""
+"If a sheet contains inaccurate hours, missing descriptions, or "
+"misallocated tasks:"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:63
+#: 82a9a46a5ce647fd9abdda15e9472a73
+msgid "In the top-left action bar, click **Refuse**."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:64
+#: ecd2e4ac5d1d48228c19afd24ddde66e
+msgid ""
+"Provide a clear explanation in the chatter specifying why the sheet is "
+"being returned and what corrections are required."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:65
+#: 7fb0bfee8b3b4914be7402d633eb5820
+msgid "The sheet status reverts from `Waiting Review` back to `Open`."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:66
+#: 7272af3fe4e54810b311d76e8ae561e7
+msgid ""
+"The record immediately reappears in the employee's **My Timesheets to "
+"Submit** queue so they can update lines and resubmit."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:70
+#: 307564d5e4fd47889e28bef6f79eda49
+msgid "3. Post-Validation Outcomes"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:72
+#: 0fb0995bd5f14c8b87883401445b07f9
+msgid ""
+"**Locked Records**: Approved entries cannot be altered, ensuring "
+"compliance for payroll calculation."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:73
+#: 36718a00f5524cd7ae600d20ad925b46
+msgid ""
+"**Analytic Ledger Updates**: Confirms labor costs against the project's "
+"analytic budget."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:74
+#: 1861a056ab774b5394903e7d7bd90b0b
+msgid ""
+"**Automated Invoicing**: Hours tagged to time-and-materials contracts "
+"become available on draft customer invoices."
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:78
+#: bfeb618a74cf44d4b7224ca504302ec6
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:80
+#: 83d3cb3f0734437c9ecd9e11c11b1429
+msgid ""
+"[Understanding Timesheet Sheet Approval and Billing Workflows](../core-"
+"concepts/02-understanding-timesheet-sheet-approval-and-billing-"
+"workflows.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:81
+#: d0166d55d13944d6a9e8de4a7c045a54
+msgid ""
+"[Audit All Timesheets and Periodic Sheets](./05-audit-all-timesheets-and-"
+"periodic-sheets.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:82
+#: 7e77ff65717f4b008eba64b7d2e713b6
+msgid ""
+"[Create and Submit Timesheet Sheets](./01-create-and-submit-timesheet-"
+"sheets.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:83
+#: 7b444f95e430419da88ca19f6ecc76f2
+msgid ""
+"[Timesheet Line and Sheet Field Definitions](../settings-and-fields/01"
+"-timesheet-line-and-sheet-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:84
+#: f7cfb52171dc4e87b1bbee84aa8b9fec
+msgid ""
+"[Timesheet Configuration and Review Specifications](../settings-and-"
+"fields/02-timesheet-configuration-and-review-specifications.md)"
+msgstr ""
+

@@ -1,0 +1,848 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:1
+#: 3d7e5bfc844045fda4ed6611c93c1a1b
+msgid "Track Visitors and Analyze Web Reporting"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:3
+#: 6668a2a30dd745b78addc0f794315e3c
+msgid ""
+"This guide covers monitoring the web analytics dashboard, evaluating "
+"online sales performance across pivot and graph views, tracking visitor "
+"sessions, and inspecting page view audit logs."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:5
+#: 0dc52f407dfe4195a716bf41579d96c0
+msgid ""
+"Monitor online store revenue, track web visitor engagement, audit "
+"granular page views, and analyze website conversion performance in CURQ "
+"18."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:7
+#: 8f0b988074f94e799480b72ed7ddde7a
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:8
+#: 12ee7dfd5ca048d382487bdac412fe4c
+msgid "Active user account with **Website / Editor** rights."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:9
+#: e8d5ac335852418ab0e5612e4d0c17e7
+msgid "Configured base system records and access permissions."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:13
+#: dfa13da6f2dc466fa728b7db121ef466
+msgid ""
+"**Note:** Website reporting features are accessible to users with the "
+"**Website / Editor and Designer** or **Sales / Administrator** access "
+"rights."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:17
+#: 300fd8ac0f494eada0c98f54cbbda4fd
+msgid "1. Access Website Reporting Menus"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:19
+#: 635986401c66418da1e799064d71935a
+msgid ""
+"All website analytics and reporting tools are consolidated in the top "
+"administrative bar under the **Reporting** menu:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:21
+#: a799ce2255d540a78b75f35a9a79a188
+msgid "In the backend, open the **Website** application."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:22
+#: 6c910545a4044c1ebe16f8d97d4d5873
+msgid ""
+"Click **Reporting** in the top navigation bar to access the active "
+"reporting submenus:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:23
+#: 2a6c994422c04cd9800445a868494562
+msgid ""
+"**Analytics**: Opens the web analytics dashboard for high-level visitor "
+"insights and traffic tracking."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:24
+#: 21e3b4fe994643bfa1b2bae7eb0ab84d
+msgid ""
+"**Online Sales**: Launches multi-dimensional pivot tables and graphical "
+"analysis for sales orders placed through the website."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:25
+#: 343a4bcff57e4d62bde231efb125a2ab
+msgid ""
+"**Visitors**: Tracks live and historical visitor sessions, customer "
+"identification, and engagement activities."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:26
+#: 2c00d13e911341aca98450b1efd592d4
+msgid ""
+"**Page Views**: Displays the granular audit log of individual URLs, "
+"pages, and products viewed across your site."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:28
+#: 1177158a8a4c4675b0205b0c9bd92142
+msgid ""
+"For reporting menu descriptions, model bindings, and security access "
+"permissions, see [**Website Page, Product, and Reporting Field "
+"Definitions**](../settings-and-fields/05-website-page-product-and-"
+"reporting-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:32
+#: 68846ca0856f4bccb01661189498124a
+msgid "2. Web Analytics Dashboard"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:34
+#: f576c473872b4eada821acac0d8218f1
+msgid ""
+"The **Analytics** view (**Reporting** > **Analytics**) serves as the "
+"central traffic monitoring dashboard for your website."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:36
+#: 8b71ecb9dca644e79faf1ab867102385
+msgid "2.1 Features and Capabilities"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:38
+#: 8e7c679900ad4065b29423cbafac1e11
+msgid ""
+"**Multi-Website Switching**: In multi-website environments, use the "
+"website selector buttons in the upper-right corner of the control panel "
+"to switch between domains and view isolated analytics per website."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:39
+#: c53fed7d7c93463e837fd588ee68e321
+msgid ""
+"**Go to Website**: Click the **Go to Website** button in the top bar to "
+"immediately navigate to the frontend of the active website."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:40
+#: c834bdf91e6949a98099d285d7f7d600
+msgid ""
+"**Web Analytics Integration**: CURQ connects natively with privacy-"
+"friendly Plausible Analytics to render real-time traffic statistics "
+"directly inside the backend dashboard:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:41
+#: 0ba4c7010c774247bf856963a2596950
+msgid "Unique visitor count and total visits."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:42
+#: 8d9ed77c30a740cbae1719451ccdbdb0
+msgid "Page bounce rate and average visit duration."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:43
+#: 51749d1bb28a49d596177846810335ec
+msgid "Top entry pages, exit pages, and referral domains."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:44
+#: ee4e4488c8c04d59aa04b3e8b83ef810
+msgid ""
+"Geographic visitor heatmaps and device breakdown *(desktop, mobile, "
+"tablet)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:48
+#: 0a590360e6764d8597c4ff8a88aaa2d6
+msgid "3. Online Sales Analysis"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:50
+#: 6111815deb524d9ea20d4869dfde9a31
+msgid ""
+"The **Online Sales Analysis** (**Reporting** > **Online Sales**) provides"
+" deep analytical reporting using CURQ's multi-dimensional reporting "
+"engine."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:52
+#: 48f8c30f0299423bbdf57ab65780964e
+msgid ""
+"The report automatically filters to show only orders placed through the "
+"website, isolating online transactions from direct backend sales or "
+"point-of-sale orders."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:54
+#: 38c3da369ad3408a95da217f4bc83c5e
+msgid "3.1 Default View and Filters"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:56
+#: dd49ac0aeb8d4cc6aba9532d7782c1ac
+msgid ""
+"**Default Filter**: Pre-filtered with **Confirmed Orders**, focusing "
+"exclusively on validated customer purchases."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:57
+#: ebb1f45ce4ae4bdaa64b1d60cc3dae25
+msgid ""
+"**Default Display**: Opens in a **Pivot** view with **Order Date** "
+"grouped along rows, **Status** across columns, and **Untaxed Amount** as "
+"the initial measure."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:58
+#: b6c72501c2e04f34b7777606c697e5db
+msgid ""
+"**Toggle View**: Switch between **Pivot** and **Graph** views using the "
+"view icons in the upper-right corner."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:60
+#: cbe4a753cbeb48ea940aab6dfa689f66
+msgid ""
+"![Online Sales Analysis opened in pivot view highlighting Confirmed "
+"Orders filter and view switchers](../media/115.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:60
+#: 57e08062541542929a659e288272640f
+msgid ""
+"Online Sales Analysis opened in pivot view highlighting Confirmed Orders "
+"filter and view switchers"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:62
+#: 3ad10f0e6b464d188cfc837671529038
+msgid "3.2 Available Measures"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:64
+#: 98313147fd694b30892e8432febb6044
+msgid ""
+"Click the **Measures** dropdown in the top-left corner of the view to "
+"plot or calculate analytical metrics across your confirmed online sales "
+"orders:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:66
+#: 1a5fc07000f04bdeb40abc3eda0cf8a6
+msgid ""
+"For mathematical calculation methods, tax handling, and measure "
+"definitions, see [**Website Page, Product, and Reporting Field "
+"Definitions**](../settings-and-fields/05-website-page-product-and-"
+"reporting-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:68
+#: d8f31a40f2c646269d880b1f8ab73db5
+msgid ""
+"**Revenue Measures**: Plot **Untaxed Amount** *(net revenue)*, **Total** "
+"*(gross amount)*, or cumulative **Discount Amount**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:69
+#: 55a0c114cd9c48a3bcf90aab1223a5fe
+msgid ""
+"**Volume Measures**: Analyze units via **Qty Ordered**, **Qty "
+"Delivered**, **Qty Invoiced**, and **Qty to Invoice**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:70
+#: bee7ab6811874b54aceb27b24e035d6a
+msgid ""
+"**Logistics & Activity**: Track freight impact via **Gross Weight**, "
+"cubic **Volume**, and order line **Count**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:72
+#: c95ffb1f27d5410c9acf1c42de5f1a09
+msgid "3.3 Grouping and Dimension Breakdown"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:74
+#: 32d322bbcc3c4ff7b755d03b9a7c7f79
+msgid ""
+"Expand rows and columns in the Pivot table or group data points in the "
+"Graph view using standard dimensions:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:76
+#: 066b89381b5d479dbd00a297bcf9c7f4
+msgid ""
+"**Website**: Segment sales across different websites in multi-website "
+"setups."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:77
+#: 071092927711426a96b9c0db5767de82
+msgid "**Product**: Analyze revenue and volume generated by specific items."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:78
+#: 444a04f37f2c4dc087c2154ca733e1db
+msgid "**Product Category**: Group revenue by catalog classification."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:79
+#: 2e82f4ead6774795a55b053e064b2c1e
+msgid "**Customer**: Inspect top online purchasers and customer account totals."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:80
+#: a40cfd2848d7447393475cdfa0f6ff76
+msgid ""
+"**Customer Country**: Track geographic origin of online orders based on "
+"shipping or billing addresses."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:81
+#: d032cf997f994800a8f72d98d5663d8c
+msgid "**Status**: Compare confirmed orders against cancelled or draft orders."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:82
+#: 8a209b0465ea40d6b7f8b3d16a5057a8
+msgid "**Order Date**: Aggregate sales by Year, Quarter, Month, Week, or Day."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:84
+#: aa2c31d45615471db5de4dd7ada171cc
+msgid ""
+"![Online Sales Analysis pivot table breakdown menu showing grouping "
+"dimensions](../media/116.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:84
+#: 1dfae476f3f742b1abe9f6912ca444f0
+msgid ""
+"Online Sales Analysis pivot table breakdown menu showing grouping "
+"dimensions"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:86
+#: 87ba85326b9b4442b9fdec1d0060da7b
+msgid "3.4 Graph View Customization"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:88
+#: 26c0726ff5c9499b8fe583ed9099bccb
+msgid "When switching to **Graph** view, select between:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:90
+#: 95e507b90b1c4859a6e5a145c012163e
+msgid ""
+"**Bar Chart**: Compare discrete categories or products side by side "
+"(supports stacked or grouped presentation)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:91
+#: cdba276488c440c0a045eab66e90f9dd
+msgid ""
+"**Line Chart**: Track revenue or quantity progression continuously over "
+"time."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:92
+#: bdc29c4f76e34dbeb3f54dcbfeeab1ee
+msgid "**Pie Chart**: Visualize proportional category or geographic market share."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:93
+#: 79893961a750462eb40f8cdffedefb5c
+msgid ""
+"**Sorting**: Sort data in ascending or descending order directly from the"
+" graph control bar."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:95
+#: f04367f1c93940688e6400b7307f01a5
+msgid ""
+"![Online Sales Analysis displayed in bar chart graph view tracking "
+"untaxed total by month](../media/117.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:95
+#: 3c6730ba506e4b19bf5b8fe48ea9b742
+msgid ""
+"Online Sales Analysis displayed in bar chart graph view tracking untaxed "
+"total by month"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:99
+#: 32379d85c9c5451680fa077664aa1551
+msgid "4. Website Visitors Tracking"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:101
+#: 7c13905d6b9140819e7422630ddb2993
+msgid ""
+"The **Visitors** menu (**Reporting** > **Visitors**) tracks individual "
+"web sessions, providing real-time audience intelligence, browsing "
+"history, and lead generation tools."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:103
+#: 0c4a40a499f343ff91b6f5953405eec1
+msgid "4.1 View Modes and Filters"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:105
+#: 944271cf85c947ca8848a3ec41d232d9
+msgid ""
+"**Default Filter**: Automatically filters for activity within the **Last "
+"7 Days**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:106
+#: 0301d002bd0f4b5bbf474244524e60ab
+msgid "**Supported Views**: **Kanban**, **List**, **Form**, and **Graph**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:107
+#: eb225a3f2ae748cf95c706849900ccd7
+msgid ""
+"**Visual Status**: In List and Kanban views, visitors currently browsing "
+"the site display a green presence indicator, while inactive visitors "
+"display an offline indicator."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:109
+#: 09d252492a6d4bcf9497f6c33a1305b9
+msgid ""
+"![Website visitors kanban view displaying visitor presence indicators, "
+"visits count, and outreach actions](../media/118.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:109
+#: 8fab9cec0b1c4b139b4b724612ebaa61
+msgid ""
+"Website visitors kanban view displaying visitor presence indicators, "
+"visits count, and outreach actions"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:111
+#: 5320171fce2545c782ce74974615e096
+msgid "4.2 Visitor List View"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:113
+#: be690a0c81b64e13b50d4f8fd08651b4
+msgid ""
+"For visitor tracking columns, presence indicators, and outreach action "
+"specifications, see [**Website Page, Product, and Reporting Field "
+"Definitions**](../settings-and-fields/05-website-page-product-and-"
+"reporting-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:115
+#: 8fd6d34b9bce4974909e5ce3d01b2771
+msgid ""
+"The List view organizes active and historical web sessions, displaying "
+"GeoIP country flags, contact names or auto-assigned visitor IDs, last "
+"connection timestamps, preferred languages, cumulative visit counts, "
+"visited page and product tags, linked CRM lead counts, and direct "
+"outreach shortcuts *(Email, SMS, Livechat)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:117
+#: 27b2629cef444ba29b5eb219e2d2b371
+msgid "4.3 Visitor Form View and Smart Buttons"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:119
+#: 4ea8af299b6e43f5ab52ebd990cd4d0c
+msgid ""
+"Clicking any visitor opens the detailed **Visitor Form**, displaying "
+"browsing history and related records:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:121
+#: d1d3a2ecb45c4021b98770274fac551d
+msgid ""
+"![Website visitor form view showing presence badge, visits counter, page "
+"views, and product views buttons](../media/119.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:121
+#: fc3c7c8ecd41402b9e3d17d307d74739
+msgid ""
+"Website visitor form view showing presence badge, visits counter, page "
+"views, and product views buttons"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:123
+#: 3620c9be560346a7b0443eed17e6508a
+msgid ""
+"**Connected / Offline Badge**: Real-time presence indicator showing "
+"whether the visitor is currently browsing."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:124
+#: cf8d0f68613b423caf96068fe42153cf
+msgid "**Visits Counter**: Total visits logged for the visitor profile."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:125
+#: cb9c3bf0400f43c99da9ec363469f686
+msgid ""
+"**Page Views Smart Button**: Opens the full list of URL tracks and "
+"timestamps recorded for this individual."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:126
+#: 128cf803168044e183cf95632790097e
+msgid ""
+"**Product Views Smart Button**: Displays catalog items browsed by the "
+"user along with view frequencies."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:127
+#: 4aa5939bf4ee4808b6fe902fda01e8d0
+msgid ""
+"**Leads Smart Button**: Dynamic button that appears once the visitor has "
+"at least one linked CRM opportunity (requires the **CRM** application)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:128
+#: 4d5c21e1344b442ebd00a2588fe0ca63
+msgid ""
+"**Chats Smart Button**: Dynamic button that appears once the visitor has "
+"at least one recorded live chat conversation (requires the **Live Chat** "
+"application)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:130
+#: cfb3d0b596574832b84d4dc916f9777f
+msgid "**Note (Application Requirements for Visitor Actions):**"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:131
+#: 92e965e221974c58b04681aeccaa06c5
+msgid ""
+"**Live Chat Application**: Required for the **Chats** smart button and "
+"the **Send chat request** button in the form header. If the Live Chat app"
+" is not installed, these controls do not appear on the visitor form."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:132
+#: 09e5dd6ab4264e81b2259bec51b864e0
+msgid ""
+"**CRM Application**: Required for the **Leads** smart button. If the CRM "
+"app is not installed, lead tracking controls do not appear on the visitor"
+" form."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:134
+#: a55b340665234aa8bedba8649dbcaba5
+msgid ""
+"When a visitor submits an inquiry through a website form configured to "
+"create opportunities, the **Leads** smart button displays the count of "
+"linked opportunities:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:136
+#: f2b72d4ceb444854b1530c450be381f6
+msgid ""
+"![Website visitor form view highlighting the dynamic Leads smart "
+"button](../media/120.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:136
+#: ac3528c02166443ebca74fcb562d9202
+msgid "Website visitor form view highlighting the dynamic Leads smart button"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:138
+#: 76483b4c1dbe4392811eee22e6483fae
+msgid ""
+"Clicking the **Leads** smart button opens the list of CRM opportunities "
+"associated with that visitor:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:140
+#: a84eea214f5242d68bc7ea4d1f96eeec
+msgid ""
+"![CRM opportunities list view filtered for the selected website "
+"visitor](../media/121.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:140
+#: 82e8cdec010741c2b2dc07f63269c45e
+msgid "CRM opportunities list view filtered for the selected website visitor"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:142
+#: d5730c2296ec4d9c8d4f9d1f05149867
+msgid "4.4 Direct Visitor Engagement"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:144
+#: fff084f740024423a3aeb21e6d157b02
+msgid ""
+"Operators can initiate outbound communication directly from the visitor "
+"form header:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:146
+#: a205fb12f8d44b149049f75ffa005ee4
+msgid ""
+"**Send Email**: Click **Send Email** in the form header to dispatch an "
+"email to known contacts."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:147
+#: 932e97ea680348a1a69bf2678b7be494
+msgid ""
+"**Send SMS**: If a mobile phone number has been captured, click **Send "
+"SMS** to transmit a targeted text message."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:148
+#: f0e9e9560e4e481495d7b600ed1797f1
+msgid ""
+"**Send Chat Request**: If the visitor is actively browsing online, click "
+"**Send chat request** to open a proactive live chat prompt on the "
+"visitor's screen (requires the **Live Chat** application)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:150
+#: eb770c6882ba474bbdb1c12c2a63be76
+msgid ""
+"![Operator initiating live chat request from visitor form "
+"header](../media/122.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:150
+#: 79dbb2c52a1542fca3e921422de1bf84
+msgid "Operator initiating live chat request from visitor form header"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:152
+#: 439444d9306841ab85c446403d715e52
+msgid ""
+"Once a message is exchanged, the conversation is permanently logged and "
+"the **Chats** smart button appears on the visitor profile:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:154
+#: aa72c89df2674001b43e51330a9b00f2
+msgid ""
+"![Active chat conversation showing visitor response and the dynamic Chats"
+" smart button displayed](../media/123.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:154
+#: 7cc580bf227a4609a9399bbdb159485f
+msgid ""
+"Active chat conversation showing visitor response and the dynamic Chats "
+"smart button displayed"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:158
+#: 5d41e9f5829747108cb4450135a6fcee
+msgid "5. Page Views Audit Log"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:160
+#: c0f36f15f30044e1af02563f741255ee
+msgid ""
+"The **Page Views** view (**Reporting** > **Page Views**) provides a "
+"granular log of page impressions across the site."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:162
+#: 59c591dd8a744c9994061f7902e1bd07
+msgid ""
+"![Page views audit log in list view displaying visitors, visited URLs, "
+"and timestamps](../media/124.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:162
+#: 1e8c4ba7461e4951b44402f7ce94c98c
+msgid ""
+"Page views audit log in list view displaying visitors, visited URLs, and "
+"timestamps"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:164
+#: d72cb432991546bfafa20d285444b1c0
+msgid "5.1 Event Logging and Search Filters"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:166
+#: 6ec1ec2479e24f54a14e0342ac71ed8f
+msgid ""
+"Every time a visitor navigates to a URL, CURQ records an entry capturing "
+"the destination and session:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:168
+#: b271baed507741b095dfa768aa74d8e3
+msgid ""
+"**Default Filter**: Pre-filtered with **Urls & Pages**, displaying all "
+"tracked web visits."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:169
+#: d7ab407200454624b7ae1fbc26942afa
+msgid "**Available Filters**:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:170
+#: 0dea81cedaf44a9cae9feff73fdff869
+msgid "**Pages**: Filters exclusively for managed website pages."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:171
+#: d199e3c19ed94cb789e075639db87c2b
+msgid ""
+"**Urls & Pages**: Displays all tracked URLs including dynamic system "
+"routes."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:172
+#: 330ea9bace8944748b68adb8a2bb5a81
+msgid ""
+"**Products**: Filters for impressions on published eCommerce product "
+"pages."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:174
+#: 0dd9e6fd6c6d468bb3aa78644b1c721a
+msgid "5.2 Page View Data Fields"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:176
+#: 683c2346be1e4451840411dfc06041ab
+msgid ""
+"For audit logging columns, visitor session parameters, and page tracking "
+"attributes, see [**Website Page, Product, and Reporting Field Definitions"
+"**](../settings-and-fields/05-website-page-product-and-reporting-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:178
+#: 9e1cd00fe8a2491d978e63f03daad118
+msgid ""
+"The audit log captures granular web impression attributes including the "
+"visitor profile reference, managed page title, exact relative URL path "
+"route, linked catalog product, and the precise HTTP request timestamp."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:180
+#: af28c07bef004a05a587188c1b641302
+msgid "5.3 Grouping and Traffic Analysis"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:182
+#: 8ccdbb438ad047cdbb8cc58af35a478d
+msgid "Use the **Group By** menu to aggregate traffic patterns:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:184
+#: 32d362ff581940f69f67c8b5c28033af
+msgid ""
+"**Group by Visitor**: Review the complete navigation sequence of "
+"individual shoppers."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:185
+#: f34a8e0524b44793aefc108229793ea5
+msgid ""
+"**Group by Page / URL**: Identify the most visited web pages and discover"
+" traffic concentration."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:186
+#: a0b8f176fcff4716be69abb757c2dbf8
+msgid ""
+"**Group by Product**: Discover which products attract the highest shopper"
+" attention regardless of sales conversions."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:187
+#: 9ce3a1e005944a32bce184fecdb7ff48
+msgid ""
+"**Group by Date**: Analyze daily, weekly, or hourly traffic distribution "
+"to spot browsing surges."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:189
+#: 4538f7a3eec341ceaa2fede960771d97
+msgid ""
+"Switch to **Graph** view to plot URL impression volumes over time or "
+"compare product page popularity using bar and line charts."
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:193
+#: 8e0d0ca859484680bce399f93a188ec0
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:195
+#: f40e472721484cb5ad9e1ecadc9fabbf
+msgid ""
+"[Manage Online Orders and Abandoned Carts](./07-manage-online-orders-and-"
+"abandoned-carts.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:196
+#: c423939ce6b94a589d7e9aef8cd26223
+msgid ""
+"[Optimize SEO and Search Metadata](./04-optimize-seo-and-search-"
+"metadata.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:197
+#: 0d76adc219314e248e1f4ca6ad95cfbe
+msgid ""
+"[Website Page, Product, and Reporting Field Definitions](../settings-and-"
+"fields/05-website-page-product-and-reporting-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:198
+#: c9e2c2aaf01c411c83958ddb23e0fc83
+msgid ""
+"[Website Configuration and Domain Settings](../settings-and-fields/01"
+"-website-configuration-and-domain-settings.md)"
+msgstr ""
+

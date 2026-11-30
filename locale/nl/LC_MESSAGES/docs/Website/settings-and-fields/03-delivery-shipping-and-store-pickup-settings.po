@@ -1,0 +1,435 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:1
+#: 1a4433afa59746b8be5ff999286c3f99
+msgid "Delivery, Shipping, and Store Pickup Settings"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:3
+#: ded07c39fe0641a5a0eeceeb2e856098
+msgid ""
+"This document details the configuration parameters, delivery calculation "
+"rules, carrier method specifications, Click & Collect parameters, and "
+"shipping availability restrictions for CURQ 18 Website and eCommerce."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:7
+#: 4b3effac854740d89130e5c9be1f3093
+msgid "1. Overview of Website Delivery Settings"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:9
+#: c86527e3660546ff9e3f7eaff8fd94a1
+msgid ""
+"Under the **Delivery** configuration section, parameters control how "
+"customer addresses are captured, how shipping charges are computed, and "
+"how local collection is handled:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 53a477299ed0415aa7138ba3b60ea559 ab132426547a48f080ad656c1297c516
+#: c61bb15ef1934ab2b6596ea5d8544696 e09e4545301f436f8435b4fe1d925eb3
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 130c1afcbba44ce5b78716a247dadc1c 195aedaff3274b148161258ce048d349
+#: 3086852ef360469d9eeebf5475a39937 44425db8f827464c9fea1728c9325611
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 7116b9c63c98468d9ac2edf7e7341865
+msgid "**Shipping Address**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 27635d871c474c468dbc993c5d498cfa
+msgid ""
+"Allows customers to enter an independent delivery address during checkout"
+" when shipping differs from their invoicing address."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: e617223702d7416793b88ae3eee7385f
+msgid "**Shipping Costs**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 7995c6fabc31404dbf4265dc866ccd96
+msgid ""
+"Enables automated shipping cost calculation on online carts and provides "
+"access to configure delivery methods."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 1ae8ab6be2094aceab457bdada778ba9
+msgid "**Click & Collect**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: c57e36924b704f0aa9364d3673e8618f
+msgid ""
+"Allows customers to select store pickup during checkout and collect "
+"online purchases in person with on-site payment."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:19
+#: 5a34933db91040ac8776abd764c55e00
+msgid "2. Delivery Methods Specification"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:21
+#: 45fba447f736451a8809eb2262c22457
+msgid ""
+"In the Delivery Methods manager, shipping carriers define pricing rules, "
+"weight ceilings, and publication status:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:23
+#: 72035be82ec94efea5ba770ab76098c2
+msgid "2.1 Delivery Methods List View Columns"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 737b88263e0c4993b514950f765c8268
+msgid "**Delivery Method**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: f2d6b2c0a3ca42758c994abae1392ad4
+msgid ""
+"The customer-facing title of the shipping option displayed during online "
+"checkout."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 46c8f5ddc43a4005add0de5313dd0bb1
+msgid "**Provider**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 9e698ed526034d3891df48cded8b7194
+msgid ""
+"Calculation engine driving the shipping fee *(Fixed Price, Based on "
+"Rules, Sendcloud, or Pick up in store)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 61105f424e344a9d9971f76d184c71b3
+msgid "**Is Published**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: d53d51e98f36412baf8aba0d08454033
+msgid ""
+"Controls online visibility in the checkout shipping selector. Unpublished"
+" carriers remain hidden from visitors."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 68f6c5ef258141a196f8591564f049ff
+msgid "**Website**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 456e6bdcb33e4ff496048359ec30a22e
+msgid ""
+"Restricts the carrier to a specific website *(e.g., `My Website`)* or "
+"makes it available across all websites."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 1f70f1b8a14945cfabfccafddb27559c 8f26d64dcfc1454abf98b82521d7aafc
+msgid "**Company**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: f198de795c8b4b7abac13e3deeef9591
+msgid "Limits carrier availability to a specific multi-company operating unit."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: df7f72be31ba4dd4b8b5f9b3303447e5
+msgid "**Max Weight**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: b04ffc500fca45678324d17f3afc8061
+msgid ""
+"Enforces an upper weight limit on the shipment before the method is "
+"hidden from checkout."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:34
+#: 2d435c14491749928d2aaa89cad5a56c
+msgid "2.2 Carrier Provider Modes"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:36
+#: 8f9d35b24cfc4c3196249dfb82fd3d95
+msgid ""
+"**Fixed Price**: Flat-rate shipping fee added to order subtotals "
+"regardless of parcel dimensions."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:37
+#: 156efe73e4c9423c928d61fcf50b5c3b
+msgid ""
+"**Based on Rules**: Tiered pricing computed dynamically using conditional"
+" criteria:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:38
+#: 69c04a08687e46328d6965609afc2f6b
+#, python-brace-format
+msgid ""
+"Weight thresholds *(e.g., $ 5.00 for $\\le 2\\text{ kg}$, $ 10.00 for $> "
+"2\\text{ kg}$)*"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:39
+#: 6134af6f5f934dcf8782bf16e43886ab
+msgid "Volume thresholds *(in cubic meters)*"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:40
+#: da1ee6d3a5bf4ff2afb57e858d9e968e
+msgid "Order price subtotal thresholds"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:41
+#: 403e2d035a974e5daacb715727431b1d
+msgid ""
+"**Sendcloud Integration**: Automated real-time shipping rate computation "
+"and parcel label generation connected directly with European logistics "
+"carriers."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:42
+#: 17441696d79b4e29bf93e82a4a501e94
+msgid ""
+"**Free Shipping Threshold**: Available across Fixed Price and Based on "
+"Rules. Checking **Free if order amount is above** waives shipping charges"
+" when the cart subtotal satisfies the qualifying minimum *(e.g., free "
+"shipping on orders above $ 100.00)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:46
+#: 38bef6638c434261b29b8dfe4b8e9ed8
+msgid "3. Click & Collect and Store Pickup Parameters"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:48
+#: cedced494553447f8ecc01cc266786dd
+msgid ""
+"Enabling Click & Collect provides physical in-store collection at "
+"designated warehouses:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:50
+#: 6275d1e6f67d454698a990225f45b653
+msgid "3.1 Stores Tab Specifications"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:52
+#: b473961992224a1a8b83a0f61937ad1c
+msgid "Defines retail branch collection points and physical fulfillment outlets:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 142b6763162742e2a996b81b5f754adf
+msgid "**Warehouse**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 24c65fd5909442faa7773046b45c2a14
+msgid ""
+"Designates the active database stock warehouse handling fulfillment for "
+"store pickups."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 9d56d041860e4043ad4ad9a8cc7d93b0
+msgid "**Opening Hours**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 8eebe8d85ed5452287a02e24552f99c0
+msgid ""
+"Public operational schedule displayed to customers selecting this store "
+"during checkout."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: e21ca2024fe7487a80673b5e0b07445e
+msgid "**Address**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 53e69d78c23b45f4a895b64cd29226a7
+msgid ""
+"Physical street address, map coordinates, and contact details of the "
+"pickup location."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 7a15a75ca5324deab94d090727d5685d
+msgid "Operating company entity responsible for store collection orders."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:61
+#: df8b2a90e4604da7a8ea5bb5ce88e591
+msgid "3.2 Availability Tab Specifications"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:63
+#: 6cb5eda260da4b68b722094a9424ef03
+msgid ""
+"Defines geographic eligibility, parcel dimension limits, and product "
+"tagging restrictions for store collection:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 55fa8afdbc7b4103b268d19f231d7643
+msgid "**Countries**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: f4184ed240f1454d836507371aff66db
+msgid ""
+"Restricts store pickup eligibility to customer addresses within specific "
+"designated countries."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: d965691ec5da402f8d4664170871b81e
+msgid "**States**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: aaf1e8982ff7482bb7e995111f7cfe62
+msgid ""
+"Restricts store pickup eligibility to specific regional states or "
+"provinces."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 62d277d33ed04238aecbb11fff891555
+msgid "**Zip Prefixes**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: a2d1d600ad254e3f82a647ab21587d4e
+msgid ""
+"Comma-separated postal code prefixes *(e.g., `1011, 1012, 1013`)* "
+"permitted to choose store collection."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 51446de38edd456599a88786aa0d26a1
+msgid "**Max Weight (kg)**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: ba33625974cc4284b6eeac6504bee2ef
+msgid ""
+"Sets the maximum allowable package weight ceiling for store collection "
+"orders."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 404b0abe6adf46bb9e2e353ad1587292
+msgid "**Max Volume (m³)**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: aca80df8f5e64b3da4f4e4b73a33ff7d
+msgid "Sets the maximum allowable package volume limit in cubic meters."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 9fb0e999345f40a5939db99afde56c89
+msgid "**Must Have Tags**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 1113a20e32de4048b38157872c45b41c
+msgid ""
+"Order must contain products matching these catalog tags to qualify for "
+"store pickup."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: e82b2fa6ae11455eb2fd7ec885d23bfa
+msgid "**Excluded Tags**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md
+#: 4162cd2bb20342e8ade0ea772e9e667a
+msgid ""
+"Prevents store pickup if the customer's order contains any product with "
+"these tags."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:75
+#: 321c90394cf648dc9d707c5aff82ae12
+msgid ""
+"For step-by-step procedures on setting up shipping carriers and zone "
+"limits, see [**Configure Delivery Methods and Shipping Zones**](../task-"
+"guides/11-configure-delivery-methods-and-shipping-zones.md)."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:79
+#: c0c59b209f014858ad54febe1153a0c7
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:81
+#: 8c51d54642fd4739bb3910b1d61849e6
+msgid ""
+"[Configure Delivery Methods and Shipping Zones](../task-guides/11"
+"-configure-delivery-methods-and-shipping-zones.md)"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:82
+#: b154bea44485493ca8312d183c857105
+msgid ""
+"[Set Up an eCommerce Storefront and Checkout](../getting-started/02-set-"
+"up-an-ecommerce-storefront-and-checkout.md)"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:83
+#: 6b2ae324613246e98d59d28a7e8ddf8f
+msgid ""
+"[eCommerce Shop and Checkout Settings](./02-ecommerce-shop-and-checkout-"
+"settings.md)"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:84
+#: 22ec36c6be7a497e8ac1b4c6ede2dd77
+msgid ""
+"[Understanding eCommerce Checkout and Customer Portals](../core-"
+"concepts/02-understanding-ecommerce-checkout-and-customer-portals.md)"
+msgstr ""
+

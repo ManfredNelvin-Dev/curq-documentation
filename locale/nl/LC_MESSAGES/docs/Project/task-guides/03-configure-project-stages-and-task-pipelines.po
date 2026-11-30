@@ -1,0 +1,407 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-30 12:50+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:1
+#: dc8f4e789e724ed1b74d40d5b0db22d1
+msgid "Configure Project Stages and Task Pipelines"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:3
+#: d60c3b4a70e64cb2b7a6cf830f28f246
+msgid ""
+"This task guide provides step-by-step procedures for defining custom "
+"project stages, adopting standardized agile templates, utilizing the Open"
+" Tasks search filter, and leveraging multi-view task displays in CURQ "
+"Project."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:6
+#: d89b25cddf704e5c89f5569137589208
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:7
+#: 33e42146e19b46b09ce53bd873a1e824
+msgid "Project Manager or User permissions in CURQ Project."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:8
+#: b2757fd067114fcd981593851c305b15
+msgid "An established project workspace ready for stage pipeline configuration."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:12
+#: bddf7dcd16d34b5f8e8ba9969daed46c
+msgid "1. Configure Workflow Stages and Templates"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:14
+#: 5ad4bde261b14a128b6c82f0b34cf6c6
+msgid "1.1 Establish Project Workflow Stages"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:16
+#: a5fb4547e47a48179665c8d9cec94014
+msgid ""
+"When initializing a new project workspace or expanding existing delivery "
+"pipelines:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:18
+#: e79de7aa1e4749cabbd28b84c52b0a6b
+msgid ""
+"On the **Projects** overview dashboard, locate the target project card "
+"*(e.g., `Website Redesign`)*:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:20
+#: c4f8b98b1e1b4646941addf8298d5fb0
+msgid ""
+"![CURQ Projects overview displaying the newly created Website Redesign "
+"project card](../media/004.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:20
+#: 85deff9b7ba2407d8c4891bc73762343
+msgid ""
+"CURQ Projects overview displaying the newly created Website Redesign "
+"project card"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:22
+#: 5165fb683c9847e38022a5567a2d6bec
+msgid ""
+"Click the project card to open the workspace and view its Kanban task "
+"board:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:24
+#: d36377b9b87b400bacf6ea6180c3d49d
+msgid "Review the standard 4-stage pipeline template:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:25
+#: 6397b49c306b44a48584a646f8fb16ef
+msgid "**New**: Intake and unprioritized backlog tasks."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:26
+#: 099316d0dbb346839ac51b00aa51fe31
+msgid "**Assigned**: Tasks allocated to internal specialists awaiting kickoff."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:27
+#: f27746a4e4e4489684553ff9adefc8be
+msgid "**In Progress**: Active execution, design, and engineering work."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:28
+#: b045e2469d254b248b60356252b718ae
+msgid "**Done**: Verified deliverables meeting project completion criteria."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:29
+#: d41104e137824c83b8216cabcc1f5428
+msgid "To add custom stages:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:30
+#: efdf1dfd3977474db8d81accbc4d1e53
+msgid "Click inside the **Stage...** input box on the left."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:31
+#: 745ae6468e49437aa7166f5edfe509b7
+msgid ""
+"Type the new stage designation *(e.g., `Quality Assurance` or `Client "
+"Review`)*."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:32
+#: bc67245d702c4d78aebd6840bbceee70
+msgid "Click **Add**. CURQ appends the new column to your Kanban board."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:33
+#: ce743e36c1cf4222901ff53f923b9da5
+msgid "Review the resulting operational Kanban pipeline:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:35
+#: 848888898ece4f948535ea58ab426131
+msgid ""
+"![CURQ Project task board for Website Redesign with active stages To Do, "
+"Started, Doing, Pending, Done, and empty state](../media/005.png)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:35
+#: c24f594f13884a529ceef1c18d68fe24
+msgid ""
+"CURQ Project task board for Website Redesign with active stages To Do, "
+"Started, Doing, Pending, Done, and empty state"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:37
+#: 5d2e38b56bd4431d8fe1d312efc73633
+msgid ""
+"The active board organizes tasks across stages *(e.g., `To Do`, "
+"`Started`, `Doing`, `Pending`, `Done`)* with column counters *(initially "
+"`0`)* and quick task addition via the **`+`** icon on each column header."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:39
+#: 32f814259bdb47d08921ab6d91f5f7da
+msgid ""
+"For a detailed explanation of task board headers, stage creation "
+"controls, and active pipeline columns, see [**Task Board Header and View "
+"Controls**](../settings-and-fields/02-project-task-board-and-stage-field-"
+"definitions.md#1-task-board-header-and-view-controls), [**Stage Pipeline "
+"Configuration Controls**](../settings-and-fields/02-project-task-board-"
+"and-stage-field-definitions.md#2-stage-pipeline-configuration-controls), "
+"and [**Active Stage Pipeline Data Dictionary**](../settings-and-fields/02"
+"-project-task-board-and-stage-field-definitions.md#3-active-stage-"
+"pipeline-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:43
+#: dcab709b28cf401891b90a3bfbbb383d
+msgid "1.2 Adopt Pre-Configured Workflow Templates"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:45
+#: 6c7844072ca4458182acb7b1a7e3c747
+msgid "For teams seeking industry-standard delivery methodologies:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:47
+#: e996e1504903458f8bfb6673b85d2aa0
+msgid "Locate the **See examples** link beneath the stage input field."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:48
+#: d2c7af73802f4d4c9e4cade3387e3ce6
+msgid "Click **See examples** to view pre-configured workflow pipelines:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:49
+#: 14149d50e41e431abf24127a27b3ee4f
+msgid ""
+"**Software Development**: `Backlog` -> `Specifications` -> `Development` "
+"-> `Testing` -> `Done`."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:50
+#: bc47d9c66fe240308a07a553d52e45b3
+msgid ""
+"**Marketing & Creative**: `Idea` -> `Drafting` -> `Design` -> `Approval` "
+"-> `Published`."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:51
+#: 0a8b9cc4bd49439fa08244675705f3f2
+msgid ""
+"**Professional Services**: `Intake` -> `Consultation` -> `Delivery` -> "
+"`Invoicing` -> `Complete`."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:52
+#: 54e94b518da34d8daadb41e41066fd0f
+msgid "Select the preferred template to auto-populate the project board columns."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:56
+#: 54b5e27234364e39875e3688569a7e03
+msgid "2. Filter and Visualize Pipeline Workloads"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:58
+#: 3f250ab93abd45e2bc6dc972d70eda2d
+msgid "2.1 Filter Active Work Using the \"Open Tasks\" Tag"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:60
+#: f401453f2d2244318722073af2f8e35c
+msgid ""
+"By default, CURQ optimizes screen real estate by focusing on active "
+"deliverables:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:62
+#: 832c97b19ed34fa0b3b5f504f8127812
+msgid ""
+"Observe the top search bar: CURQ automatically maintains the **`[Open "
+"Tasks]`** filter tag."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:63
+#: 0d93cb4149f54e50bf119387c39683f1
+msgid ""
+"While **`[Open Tasks]`** is active, terminal finished tasks in the `Done`"
+" stage are filtered out of daily queue displays."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:64
+#: 028e994bf2f34ec7b856ec187b0dd160
+msgid ""
+"To view historical or completed tasks, click the `X` icon inside the "
+"**`[Open Tasks]`** tag to restore all finished deliverables to the board."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:68
+#: 900913ae0b1d420ea1977d1bdfd32d09
+msgid "2.2 Alternate Multi-View Visualizations"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:70
+#: 626aa4c2852d431a955c052f4998b132
+msgid ""
+"In the upper-right corner of the task board, toggle between seven "
+"dedicated display perspectives:"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:72
+#: 6ee07276ceea46998978dbc844eb8aa9
+msgid "**Kanban**: Drag-and-drop card columns organized by delivery stage."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:73
+#: f5c2191edbbb42e8aa93b342478e25cf
+msgid ""
+"**List**: Tabular register showing task titles, assignees, deadlines, and"
+" progress tags."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:74
+#: 1b1255917af74a7aa149a6d6c184803a
+msgid ""
+"**Calendar**: Monthly and weekly delivery calendar mapping scheduled "
+"deliverables."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:75
+#: 38e3c2b251754b6fb6c1c8fef53d2c3f
+msgid ""
+"**Pivot**: Multi-dimensional cross-tabulation table calculating hours and"
+" task counts across teams."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:76
+#: 9028dc43724f474ea54d127aca6aafcf
+msgid ""
+"**Graph**: Visual bar, line, and pie charts measuring velocity and team "
+"capacity."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:77
+#: 2034efcabaf64700b3a649f3f01e0ed3
+msgid ""
+"**Activity**: Chronological tracker organizing pending phone calls, "
+"reviews, and meetings."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:78
+#: 235fd8b2de8c45dea122383e2b051d2a
+msgid ""
+"**Gantt**: Horizontal timeline displaying task dependencies, milestones, "
+"and critical delivery paths."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:82
+#: 2be679385c754b848ce55ba248594fa8
+msgid "3. Edge Cases & Troubleshooting"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:84
+#: 5f3c00110fb44a41af254b31be789e87
+msgid ""
+"**Renaming or Deleting Stages**: Hover over any column title on the board"
+" and click the three-dots menu icon to edit stage parameters, fold the "
+"column, or delete unused stages."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:85
+#: e434de9d8a154801932a5cca88730678
+msgid ""
+"**Folded Stage Columns**: Stages without active tasks can be folded into "
+"narrow vertical headers to preserve screen space on complex multi-stage "
+"projects."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:89
+#: 51e61054a7e6477d886eb58d17e53109
+msgid ""
+"**Tip (Advised Settings):** Limit project pipeline stages to 4–6 core "
+"progression milestones (e.g., New, In Progress, In Review, Done) to avoid"
+" micro-management overhead."
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:93
+#: 639a0568fdf64a649591e3f935c78994
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:95
+#: 18837b9eb91148028c6b3e94312b3daa
+msgid ""
+"[Create and Manage Your First Project](../getting-started/01-create-and-"
+"manage-your-first-project.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:96
+#: 778eb9bafa9646a0b3c9b06eafdb287d
+msgid ""
+"[Understanding Project Task Lifecycles and Stage Workflows](../core-"
+"concepts/01-understanding-project-task-lifecycles-and-stages.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:97
+#: 1ebc3a485d7d417893e7f29003fff1b4
+msgid ""
+"[Project Task Board and Stage Field Definitions](../settings-and-"
+"fields/02-project-task-board-and-stage-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:98
+#: 5a057dbadf8940b1ad390497fbebf41c
+msgid "[Navigate and Manage Projects](./01-navigate-and-manage-projects.md)"
+msgstr ""
+
+#~ msgid "Open the project workspace *(e.g., `Projects / Website Redesign`)*."
+#~ msgstr ""
+
+#~ msgid "CURQ presents the stage setup canvas:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![CURQ Project task board showing stage"
+#~ " definition interface with New, Assigned,"
+#~ " In Progress, and Done pipeline "
+#~ "columns](../media/004.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "CURQ Project task board showing stage"
+#~ " definition interface with New, Assigned,"
+#~ " In Progress, and Done pipeline "
+#~ "columns"
+#~ msgstr ""
+

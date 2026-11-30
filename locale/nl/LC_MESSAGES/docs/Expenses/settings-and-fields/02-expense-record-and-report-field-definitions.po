@@ -1,0 +1,640 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-30 12:50+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:1
+#: c297758ec9884063a18e98ea9b6fde93
+msgid "Expense Record and Report Field Definitions"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:3
+#: 4c95a6b3f16549afaa7c264058305084
+msgid ""
+"This document provides a comprehensive data dictionary for all "
+"transaction fields, receipt attributes, analytic tags, and lifecycle "
+"stages on the My Expenses register, individual CURQ Expense form, "
+"consolidated Expense Report sheet, and refusal modal."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:7
+#: afd308af9b15435abd1f9a5b6c426f7e
+msgid "1. My Expenses Register and Pipeline Data Dictionary"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:9
+#: dddc26f229b84c3eb0bc732cd31b8798
+msgid ""
+"The My Expenses register (**Expenses > My Expenses > My Expenses**) "
+"itemizes personal expenditures, pipeline status banners, and intake "
+"shortcuts:"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:11
+#: 8a9095354bd6431896f09e80f980b359
+msgid "1.1 Register Column Fields"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 06cf6c71990c405a8a8b083ebc6df728 58a42479ba344f50997a0ae3b55a21ea
+#: b5f3563918b540a6ae1b7f7a08b49a73 d96fab3495394ffaa11345a3122295e2
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 3007463c5d0e4423b0332c245c4c421b 41bad2cedd3b448ab201043103ee7c6f
+#: a8a937458c2b4dd8b4fad2620cef3670 f90f1ae5170e4aacb6e157c321c947da
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: d0bdc6a9f5a64d25943c871eb308c980 e05296196e7a42ba92f951b05c985237
+msgid "**Expense Date**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 02397a5d546f447eb461e80667e61d36
+msgid ""
+"Calendar date when the purchase transaction occurred *(e.g., "
+"`10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 6062e651aa064c2d96033dd9fafcefdc 849f8457cb29446289368a2ebadb80cd
+msgid "**Description**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 531481f8662d47b7b7227b60ac7d1585
+msgid ""
+"Itemized summary label describing the business purpose of the purchase "
+"*(e.g., `Train ticket to client headquarters`)*."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 3c2a8d552cd2417ea08159d3180bf56f 3f550b033e0a4723a8f777406ea0c294
+#: 99ac0cf18da34d2b8cb40231ae8c5c97
+msgid "**Employee**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: f4e22157fac54b078ed283d0e1902868
+msgid ""
+"Name and profile tag of the employee who incurred the expenditure *(e.g.,"
+" `John Doe`)*."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 0cacb28bde904ea8b8bb285159c7cedc bada12457279495b84076f40df15c105
+#: f9b62371e2db45c78cb794f08e45ae5b
+msgid "**Paid By**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: b1766d19fda548d2bd8749bc6d6aef73
+msgid ""
+"Payment funding classification: `Employee (to reimburse)` for personal "
+"funds, or `Company` for corporate cards."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 74dee8b835824661adba5abfdf5b7879
+msgid "**Activities**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: f06a8918a0ba42009628607a7fd272a3
+msgid ""
+"Scheduled review tasks or audit reminders assigned to the expense line "
+"*(clock icon)*."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 0aaab6a309354262aeb29bac397ab381 0f8d38677ff149888eab6c31f144ea69
+msgid "**Analytic Distribution**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 72ef2fb952ff446788ac5d8037965a8f
+msgid ""
+"Analytical accounts or cost center dimensions assigned for departmental "
+"tracking."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 76ff59e9abc7483a87b9b8a7053fa9a6 ccd1c62037f04effa17b2deef9572d09
+msgid "**Total**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 46c23b25b312416f9e55b856186d2ef1
+msgid ""
+"Gross monetary value of the transaction in the system currency *(e.g., `€"
+" 75.00`)*."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 94691d5b5c80499ebc441c737beb1e8c
+msgid "**Status**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 4989d14880b04b7f8716470f4332341f
+msgid ""
+"Current operational lifecycle stage badge of the expense record (*To "
+"Report*, *To Submit*, *Submitted*, *Approved*, *Done*, *Refused*)."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:24
+#: 81856c3d10244b7cbee3508ef4cef3e3
+msgid "1.2 Action Buttons and Pipeline Controls"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 1365616889a1421cb280ef2074cac96a 1aa977147a3a49b68b24219a9035acad
+#: 6cbfbf78762c482ab8106f0d973e887d 7f4eea4eb9e241d6a789b42eb843bdeb
+msgid "Button"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 0992850e81c547fdb0e15195b4e56ea4 1cf1fb6796f2446480d265a6d31018a5
+#: 87208f2d256741e1a02a1cd81593e548 ea969ad1e91e4355b8ae6b6eb28628da
+msgid "Behavior"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 7d3b12dcb61a4c34953b2786d419feee
+msgid "**Upload**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 4ac100048dcf41af9e2ec3d2d3929d4f
+msgid ""
+"Primary action button (dark blue) opening a local file browser to batch "
+"upload receipts for automated OCR text extraction."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 93fbb9ab247e4e399521a27a1e06805e
+msgid "**New**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 4b33b21381474abaa521376ae2381978
+msgid ""
+"Action button opening a blank form to manually enter a new expense "
+"transaction."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:33
+#: 17633fa99ea649aead8fb05281d04dd5
+msgid "2. Individual Expense Form Fields Data Dictionary"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:35
+#: 5d36f0ca4aa649e5b0e013df66c947ad
+msgid ""
+"The individual expense form captures transactional details, tax "
+"calculations, accounting mappings, and receipt attachments for single "
+"purchases:"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:37
+#: 42452137bd894fb699213f6b6cf2988e
+msgid "2.1 Expense Detail and Accounting Fields"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 6f38b01be6b14934a0aea45b8e10ae8c
+msgid ""
+"Mandatory text field identifying the business reason for the expense "
+"*(e.g., `Client Lunch`)*."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 8d3e6ba49fd149419422e3466fb17ee0
+msgid "**Category**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 428da1cbb6d84b7b990c3e4b66e59f64
+msgid ""
+"Mandatory relational dropdown selecting the expenditure category *(e.g., "
+"`[FOOD] Meals`)* and displaying policy notes."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: c074de41c89e4f4dbe51a8e9ac3df5a5
+msgid ""
+"Mandatory numeric field capturing the gross purchase amount *(e.g., `€ "
+"1,200.00`)*, currency selector, and tax breakdown note."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 9a3e051f6afc45c988234bfb3aeef517
+msgid "**Quantity**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 1cacc8abd53942b2871746b4d7e966d1
+msgid ""
+"Number of units logged when the expense has a fixed reimbursement rate "
+"*(e.g., miles driven or per diem days)*."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: ee2a83b6683545d690cbf877f54f7ae9
+msgid "**Included Taxes**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 69aa2876648f4c2aafb0cfe868fa8409
+msgid ""
+"Relational tax tag selector and computed tax amount deducted on the "
+"purchase *(e.g., `Inkopen - BTW laag (9%)`, `€ 99.08`)*."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: e18ebce3f5e74bfa8f028d059a3fbe87
+msgid ""
+"Mandatory profile field selecting the staff member claiming reimbursement"
+" *(e.g., `John Doe`)*."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 17630ef4fec54238af0454e94d3da745
+msgid ""
+"Radio button selecting between **Employee (to reimburse)** for personal "
+"funds and **Company** for corporate payments."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 34585d5cac974973a932274f7b95d03a
+msgid ""
+"Mandatory date selector recording the purchase date *(e.g., "
+"`11/09/2026`)*."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 4c75148ee0df4904b7d0ea6d6ecc7ac2
+msgid "**Account**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 6c2795868ecc4a2aa2b361d2fd13458a
+msgid ""
+"General ledger operating expense account debited upon journal posting "
+"*(e.g., `7001010 Kosten van grond- en hulpstoffen`)*. Pre-filled "
+"automatically based on the selected **Category** to categorize "
+"expenditures (such as meals, travel, accommodation, or office supplies) "
+"in the company's accounting records."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: dcdcef7f3c4343dc94e90f049fcfad37
+msgid "**Customer to Reinvoice**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: c70f6a81dd084eb1978191028cadd59a
+msgid ""
+"Optional relational lookup linking the expense to a customer Sales Order "
+"*(e.g., `S00048 - John Doe`)* for automated client billing."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 47aa9ea8baa445789b000917bc962817
+msgid ""
+"Percentage or monetary distribution widget allocating expenditure across "
+"analytic projects and cost centers *(allocations must sum to 100%)*."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 6dcc933493b84ffaadc41c72c10ad619
+msgid "**Notes...**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: b6542210cf01448f89e466f40bcacf18
+msgid ""
+"Multi-line text field for internal explanatory comments or merchant "
+"itemization notes."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:54
+#: 57292f5017964049b56035cba05c9866
+msgid "2.2 Action Controls and Status Pipeline"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 73b3ef942d544e64b210a74d804f09e9
+msgid "**Attach Receipt**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 3cd3ef65b4ca400f8b0c3a41945ac318
+msgid ""
+"Primary execution button (dark blue) opening a local file browser to "
+"upload digital receipt files *(PNG, JPEG, PDF)*."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 202df39b155d4a40bc9ffc24f93d093a
+msgid "**Create Report**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 811cf2166a85419eaf507ab5fc551948
+msgid ""
+"Action control creating a formal consolidated expense report sheet "
+"bundling this line item for management approval."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 19299eab50a346b7a115e3026644d773
+msgid "**Split Expense**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 61451fd573d6496db44e51eba5bd6890
+msgid ""
+"Action control dividing a composite transaction across multiple dates, "
+"categories, or project cost centers."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:64
+#: cd6c1df1121b4528a8293952cb8b2154
+msgid "3. Expense Report (Sheet) Fields Data Dictionary"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:66
+#: d3deb4935ae14cfab176add12b6e9d0c
+msgid ""
+"An Expense Report groups one or more individual expense lines into a "
+"formal administrative document for batch approval, journal posting, and "
+"payment:"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:68
+#: 8f717194765e4e51bec5d84586d2e163
+msgid "3.1 Report Header and Summary Fields"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 3ccdecdf0bee471db10dafd3f8e167d3
+msgid "**Expense Report Summary**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: db0fcb6b293345649598541d6d39c1ae
+msgid ""
+"Descriptive title of the bundled expense claim *(e.g., `Client Lunch`)*. "
+"Required."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: b04026d3cf5748498215c9e7cb943706
+msgid "Staff member submitting the bundled claim *(e.g., `John Doe`)*. Required."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 16870f861ca04936970e006c2c1ecdc8
+msgid "**Manager**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 0cbf3ff092fc4fbbb3605534e225ccb4
+msgid ""
+"Department supervisor or authorized user responsible for reviewing and "
+"approving the report. Automatically populated upon approval."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 30573615f8e0431c85c92c757bbfb9b3
+msgid ""
+"Payment source: `Employee (to reimburse)` for out-of-pocket expenses or "
+"`Company` for corporate cards. Required."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 6057cacfc4ba474495b057876d2ccbf5
+msgid "**Journal**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 3f4ba455417f49e1bdba01160e29e3f5
+msgid ""
+"Target accounting journal *(e.g., `Vendor Bills` or `Expenses`)* where "
+"vouchers and general ledger entries are generated upon posting. Required."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 66843f8f82ba4ca1afe8c16d075ecf69
+msgid "**Expense Report Date**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: be606fe798bf4f37a93a9d8909e91d12
+msgid ""
+"Calendar date recording the submission or effective accounting "
+"recognition date for the consolidated report *(e.g., `11/10/2026`)*."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:79
+#: 54cc7f3ff66e4929892d7098f978153d
+msgid "3.2 Header Action and Smart Buttons"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 51138d2830714d47b04499fa410ebd59
+msgid "**Submit to Manager**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 917e0e0c595246e2ad92cdfb41db5054
+msgid "Submits draft expense report for supervisor review and approval."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: d5634e8ed505492fabf2b8e8b5123870
+msgid "**Approve**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 53d058d8cec242e6851ddf91cc14d72c
+msgid "Authorizes approved expenses and advances sheet to `Approved` stage."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 911f0b77c56c4867a7a92c17ae80a8ef f432b2c2c10a47f5a5d4db49e79d3078
+msgid "**Refuse**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: a514b65133b94575bc3b0e3ccb506973
+msgid ""
+"Opens the refusal modal to reject the claim with a required explanation "
+"note."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 782fb3ba95cb44eda945fde0a6f9d5f0
+msgid "**Post Journal Entries**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 413ada3ac9654293b09e6b3139e9fb87
+msgid "Generates double-entry accounting entries in the specified journal."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: a3450f1eb26c4091ab77dc27a1c1c785
+msgid "**Pay**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: d2a4e1af0f724f69b227738177e71a2e
+msgid "Opens the direct reimbursement modal to issue employee disbursement."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 9e841125e5914d3aaede041b0915e92c
+msgid "**Reset to Draft**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 339425f99bba484493e56278ef2dd511
+msgid "Reopens a refused or rejected report for employee correction."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:92
+#: aa09dac390ca49c4abea9d291c1122c5
+msgid "4. Expense Refusal Modal Data Dictionary"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:94
+#: 63cdf28de2724fe6813e409e31b80d7b
+msgid ""
+"When an approver or manager refuses an expense report, CURQ requires a "
+"formal explanation recorded in the record chatter:"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:96
+#: aa7f615aafea4b38be2281e6661deb9e
+msgid "4.1 Modal Form Fields"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 10e010443d3146ba9ef92eef72bdc411
+msgid "**Reason**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 6ef169b3faeb48c49670f2130241954a
+msgid ""
+"Mandatory justification note explaining why the expense report was "
+"rejected *(e.g., `• Reason: not valid`)*. Cannot be blank."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:102
+#: d184f0cdf86643ad91cc47c3dc6a98a5
+msgid "4.2 Refusal Action Controls"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 6c84d33758b94b0a99ae1bca27d62e32
+msgid ""
+"Confirms rejection, closes modal, logs justification into chatter, and "
+"moves report to `Refused`."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: 969b21d69b6e4f828f00404054c29c7d
+msgid "**Cancel**"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md
+#: cfe669ea42e147828eb2a584215274f9
+msgid "Discards modal without modifying report status."
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:111
+#: eebdcd900f8145b2ad7982e751bbfd66
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:113
+#: cf06223ea25c429f9c890a6d75f5f240
+msgid ""
+"[Log Expenses and Attach Receipts](../task-guides/02-log-expenses-and-"
+"attach-receipts.md)"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:114
+#: 403925f6d12044ed87b5b7a49329c47a
+msgid ""
+"[Submit and Track Expense Reports](../task-guides/03-submit-and-track-"
+"expense-reports.md)"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:115
+#: 5baf46cd8490459380f7a1456b93ab83
+msgid ""
+"[Review, Approve, and Refuse Expenses](../task-guides/04-review-approve-"
+"and-refuse-expenses.md)"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:116
+#: b2eec65617164e6395e31aea3fd24411
+msgid ""
+"[Expense Category and Configuration Field Definitions](./01-expense-"
+"category-and-configuration-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:117
+#: acd817700fb14768901101031dcbc4cb
+msgid ""
+"[Expense Reimbursement and Posting Field Definitions](./03-expense-"
+"reimbursement-and-posting-field-definitions.md)"
+msgstr ""
+
+#~ msgid ""
+#~ "Name and profile tag of the "
+#~ "employee who incurred the expenditure "
+#~ "*(e.g., `Siddharth Sathyan`)*."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Mandatory profile field selecting the "
+#~ "staff member claiming reimbursement *(e.g.,"
+#~ " `Siddharth Sathyan`)*."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "General ledger operating expense account "
+#~ "debited upon posting *(e.g., `7001010 "
+#~ "Kosten van grond- en hulpstoffen`)*."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Staff member submitting the bundled "
+#~ "claim *(e.g., `Siddharth Sathyan`)*. Required."
+#~ msgstr ""
+

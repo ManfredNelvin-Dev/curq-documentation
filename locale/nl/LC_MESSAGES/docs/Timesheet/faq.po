@@ -1,0 +1,148 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timesheet/faq.md:1 fd6577eaf42d4cd190792c2634316735
+msgid "Timesheet FAQ"
+msgstr ""
+
+#: ../../docs/Timesheet/faq.md:3 966348622cf04027b055afa2644ccd20
+msgid ""
+"Frequently asked questions about creating timesheet sheets, tracking "
+"working hours with the live timer, submission workflows, managerial "
+"approvals, and reporting in CURQ Timesheets."
+msgstr ""
+
+#: ../../docs/Timesheet/faq.md:7 c9f6e7a212814e18be93c8297b3fafb4
+msgid "1. How do I create and submit a timesheet sheet?"
+msgstr ""
+
+#: ../../docs/Timesheet/faq.md:8 f9474d18aa8c4783aaba1a3286a13b71
+msgid ""
+"Open the **Timesheets** application and navigate to **My Timesheets > My "
+"Timesheet Sheets**. Click **New**, select the relevant project and task "
+"deliverable, and record your working hours under the **Details** tab or "
+"directly within the weekly matrix grid. Review the recorded hours in the "
+"**Summary** tab to verify that totals align with your workweek schedule, "
+"and click **Submit to Reviewer** to lock the sheet and route it for "
+"manager validation."
+msgstr ""
+
+#: ../../docs/Timesheet/faq.md:10 eb770b60809945eba378ee37638bc863
+msgid ""
+"2. What is the difference between My Timesheets and My Timesheets to "
+"Submit?"
+msgstr ""
+
+#: ../../docs/Timesheet/faq.md:11 67085fc4166a430485f08ad6f1a7cf10
+msgid ""
+"**My Timesheets** displays all your individual, atomic timesheet records,"
+" allowing you to log, inspect, filter, and group granular time entries "
+"across dates and tasks. **My Timesheets to Submit** is an operational "
+"staging queue displaying only unsubmitted hours and periodic sheets "
+"awaiting submission. Once you click **Submit to Reviewer** on a sheet, "
+"its records automatically disappear from the submission queue. If a "
+"reviewer refuses the sheet, the records immediately reappear there for "
+"correction."
+msgstr ""
+
+#: ../../docs/Timesheet/faq.md:13 caf94834fde548aaab43575966c40614
+msgid "3. How do I track my working hours in real time?"
+msgstr ""
+
+#: ../../docs/Timesheet/faq.md:14 7ea284899a0c4c9abcd492fc016cb7a9
+msgid ""
+"Use the **Start Work** interactive timer. Open **Timesheets > Start "
+"work** from the top navigation bar, enter a brief work description, and "
+"select the target project and deliverable task. Click **Start new timer**"
+" to track elapsed time in the background while you work across CURQ "
+"applications. When the activity is complete, stop the timer; CURQ "
+"automatically converts the session duration into a verified timesheet "
+"entry and synchronizes it with your active weekly sheet."
+msgstr ""
+
+#: ../../docs/Timesheet/faq.md:16 2a843e41cecb46ebbc026d4261ef181a
+msgid "4. What happens when a reviewer approves or refuses a timesheet sheet?"
+msgstr ""
+
+#: ../../docs/Timesheet/faq.md:17 9c50e219e51742bab28bb81b0bcaf63e
+msgid ""
+"Reviewers authorized under your organization's configured review policy "
+"(*HR Officers, HR Managers, or Timesheets Managers*) inspect submitted "
+"sheets under **To Review > Timesheet Sheets to Review**. When approved, "
+"entries are permanently locked against modifications to preserve payroll "
+"integrity and labor costs are validated on project analytic accounts. "
+"When refused, the sheet status reverts to `Open`, unlocking entries and "
+"returning them to the employee's **My Timesheets to Submit** queue "
+"alongside manager feedback logged in the chatter."
+msgstr ""
+
+#: ../../docs/Timesheet/faq.md:19 e4a381e4af0144dc94a0459f7e493f2c
+msgid ""
+"5. How can managers view total hours spent across projects, employees, or"
+" tasks?"
+msgstr ""
+
+#: ../../docs/Timesheet/faq.md:20 7227ac6ae5ea43918ceba0fd433e242d
+msgid ""
+"Navigate to **Timesheets > Reporting** and select an analytical view: "
+"**By Employee**, **By Project**, **By Task**, or **By Billing Type**. Use"
+" the **Measures** selector to analyze total time spent, billable hours, "
+"non-billable time, margins, or labor costs, and utilize dynamic grouping "
+"and filters to evaluate team utilization and project burn rates."
+msgstr ""
+
+#: ../../docs/Timesheet/faq.md:24 9576895413994150a3211a5f4d75ace3
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timesheet/faq.md:26 768371db98374621a786c0e7290a7cef
+msgid ""
+"[Log Your First Timesheet and Submit for Approval](./getting-started/01"
+"-log-your-first-timesheet-and-submit-for-approval.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/faq.md:27 a1a0dc42b6714e36be5a592edf19aab8
+msgid ""
+"[Track Live Work Hours with the Timer](./getting-started/02-track-live-"
+"work-hours-with-the-timer.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/faq.md:28 374aa2372b6542a3b8d346d3a9234d11
+msgid ""
+"[Understanding Timesheet Architecture and Project Integration](./core-"
+"concepts/01-understanding-timesheet-architecture-and-project-"
+"integration.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/faq.md:29 248f38349de6476f84d3b83391fb16ff
+msgid ""
+"[Understanding Timesheet Sheet Approval and Billing Workflows](./core-"
+"concepts/02-understanding-timesheet-sheet-approval-and-billing-"
+"workflows.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/faq.md:30 3fcfbd6cef184d908027c1d5377f858f
+msgid ""
+"[Timesheet Line and Sheet Field Definitions](./settings-and-fields/01"
+"-timesheet-line-and-sheet-field-definitions.md)"
+msgstr ""
+

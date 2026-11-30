@@ -1,0 +1,132 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Sales/faq.md:1 fa58ba66034847bdb6a3510ade4af2f2
+msgid "Sales FAQ"
+msgstr ""
+
+#: ../../docs/Sales/faq.md:3 b5fdc93e42894fc69fd66bb9d8612ebb
+msgid ""
+"1. What is the difference between \"Invoice what is ordered\" and "
+"\"Invoice what is delivered\"?"
+msgstr ""
+
+#: ../../docs/Sales/faq.md:4 5adbb11f35744f94b48c2b3bec64dea3
+msgid ""
+"**Invoice what is ordered** allows immediate invoicing for the full order"
+" amount upon confirmation, which is ideal for services and subscriptions."
+" **Invoice what is delivered** restricts invoicing to quantities "
+"validated on warehouse delivery slips, preventing billing errors and "
+"disputes on physical goods."
+msgstr ""
+
+#: ../../docs/Sales/faq.md:6 7f5693a663da4005ae648944aafa2208
+msgid ""
+"2. Why are confirmed sales orders locked, and how can an authorized user "
+"edit them?"
+msgstr ""
+
+#: ../../docs/Sales/faq.md:7 59ac993d4fff4d99857e60c2b100a848
+msgid ""
+"Confirmed orders are locked to protect downstream inventory pickings, "
+"manufacturing orders, and accounting drafts from inadvertent alterations."
+" Authorized users can click **Unlock** on the order header, make "
+"necessary line or price adjustments, and click **Lock** to synchronize "
+"downstream documents."
+msgstr ""
+
+#: ../../docs/Sales/faq.md:9 b7ea2e33243c46f8a565dffba4a56d71
+msgid ""
+"3. What happens to reserved inventory and delivery pickings when a Sales "
+"Order is cancelled?"
+msgstr ""
+
+#: ../../docs/Sales/faq.md:10 5bf257124220498a98077a5b75c414c9
+msgid ""
+"Cancelling a confirmed sales order immediately cancels any unfulfilled "
+"warehouse delivery pickings and returns reserved stock to available "
+"inventory. If goods have already been shipped, an inventory return "
+"picking must be processed before the order can be cancelled."
+msgstr ""
+
+#: ../../docs/Sales/faq.md:12 02e28aaa5e8e44c89fe7ee5df7703244
+msgid ""
+"4. How do Down Payments work and how are they deducted from the final "
+"invoice?"
+msgstr ""
+
+#: ../../docs/Sales/faq.md:13 f905152c2bbf499cac7ef7a42e8747f1
+msgid ""
+"On a confirmed order, click **Create Invoice** and select **Down "
+"Payment** (percentage or fixed amount) to bill the deposit. When the "
+"final order is fulfilled, generate a **Regular Invoice** with **Deduct "
+"down payments** checked to automatically deduct the prior deposit and "
+"bill the net remaining balance."
+msgstr ""
+
+#: ../../docs/Sales/faq.md:15 2f40d2747c8a4895b5de7db6a86c6429
+msgid ""
+"5. How does CURQ determine which pricelist rule applies when multiple "
+"rules overlap?"
+msgstr ""
+
+#: ../../docs/Sales/faq.md:16 876b054f178344bf82a31d2a133ea033
+msgid ""
+"CURQ applies rules according to a strict specificity hierarchy: Product "
+"Variant takes precedence over Product Template, which takes precedence "
+"over Product Category, followed by Global rules. Within the same "
+"specificity tier, the rule with the highest applicable minimum quantity "
+"threshold is selected."
+msgstr ""
+
+#: ../../docs/Sales/faq.md:20 8848445962f4408b9939e543d760bab2
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Sales/faq.md:22 e5d7dc0e828c499ea03a6c66afdbb68f
+msgid "[Process Your First Sale](./getting-started/01-process-your-first-sale.md)"
+msgstr ""
+
+#: ../../docs/Sales/faq.md:23 452cd46b599e465eb6f3a1b91c0207f8
+msgid ""
+"[Complete a Sale with Online Signature and Payment](./getting-"
+"started/02-complete-a-sale-with-online-signature-and-payment.md)"
+msgstr ""
+
+#: ../../docs/Sales/faq.md:24 89f8c7b8692746d6ba26a5ae445ca2ad
+msgid ""
+"[Understanding the Sales Order Lifecycle](./core-concepts/01"
+"-understanding-the-sales-order-lifecycle.md)"
+msgstr ""
+
+#: ../../docs/Sales/faq.md:25 7736e5bc598d416e8a2ac8b7c20ca002
+msgid ""
+"[Understanding Invoicing and Fulfillment](./core-concepts/02"
+"-understanding-invoicing-and-fulfillment.md)"
+msgstr ""
+
+#: ../../docs/Sales/faq.md:26 10df920830294c4e8e100fa58e282bee
+msgid ""
+"[Quotation and Sales Order Field Definitions](./settings-and-fields/01"
+"-quotation-and-sales-order-field-definitions.md)"
+msgstr ""
+

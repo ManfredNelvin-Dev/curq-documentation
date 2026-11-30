@@ -1,0 +1,1791 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:1
+#: f9ce7fac836649d7a92b014ac69e61b0
+msgid "Website Page, Product, and Reporting Field Definitions"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:3
+#: c8b9bb1be28645bba5964f13ec8df673
+msgid ""
+"This catalog documents data fields, manager column specifications, "
+"technical attributes, and reporting metrics across CURQ 18 Website, "
+"eCommerce, eLearning, and Live Chat."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:7
+#: c75e0bd7110c461e9e29b56e3293acd8
+msgid "1. Page Manager and Page Properties"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:9
+#: 972f192a51514e41a6239bbafa6d36ec
+msgid "1.1 Page Manager Columns"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:10
+#: 6f02336d559c47d8a4e5ff94c6e44c04
+msgid ""
+"In **Site** > **Pages** *(List View)*, the Page Manager organizes pages "
+"with the following attributes:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 030e1fabe8a848108abe6ef2f30b9982 069edcc6f52d4e909ebacd39818752a1
+#: 113a91c970a14fd3a95cca63146e1026 24c2b36ec16e484095b175610461202d
+#: 306ddd3bd8194ad98dbe8503f8570cf1 36a366d866e74818acefd578e7bec3f8
+#: 5136bc17598549b6b86c45fb9abe8cfa 5293385eae3b4595b6e942080212b772
+#: 5b0d8d890edc49b1aabc1dcf43685b14 60d901ebbebd4bcd9d3b47d90be12469
+#: 6c4ff5266d464edfa537484aa3d28303 70145eb426584c92a0078f20a7e0dfdf
+#: 77e8d61310b84d2899926ca116b32ada 7ac4f74d997c4a288e515fa029aaf25f
+#: 875139d62c014cd7a5ec8a5aa2637dc7 93e2e0ca784b4160b52f5cfdca1e52f2
+#: 9743ff1f245542cda05fd14f91ca85ca a06354c149594cd3998abfb3cab60082
+#: a344dc1749ae46fc916d419cac8be3b9 d0a116c02e28488aaee556018a52a94f
+#: dcad2fc1fe8a4903b79e08940c3c3349 e793b52869bd4adf94e85e7022db662c
+#: f1a72f5b2ee64c80a36518d78823c146
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 067d1c69de4e44f58144aacdff747ee8 0b625d999f4248939c9e7bb66ea62775
+#: 0c0989e415054008b58c77c9f7df7feb 0e8d1a83885149e9b2cef78ff37bad15
+#: 26a60e30b9f14a468f8fb23a9af013ae 2779402d4b5646bd98a283f6b80d6923
+#: 31dc1101027d4d01808caa119dd3278c 498b2c12c30e49c18379b7b0ee47c1aa
+#: 4bff63c8e22f404dac44d0eec8ce3562 4e7fe30cc1fb40c7b5712e214681e903
+#: 59604079edc946958b875cdcafd9590e 9be623f7f9b248a7b8eeac13ded84b5e
+#: c1a210ee89d84def88cb4ac2cd6df563 c630cccc0036453aa1513c0e13feac36
+#: cd4cbf424c80423da83d26cbdc2a1915 cdc7e6d1ab734c8680716f5c149b6b77
+#: ce649056b1174b2c952d7a25c54e313e e3959b5656714d0eb8190ecf596c15f9
+#: e9038159759b4a219977d0c9810f9e42 f0dcb240c9b14be1a980a2231797ebd5
+#: f11e65a82ce54b53a88f9f2c349f30ed f5a970e172244479ba0aae05847c0481
+#: f75ddaea6949442ea8f155ac57d13828
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 004d0320b0c64b9fa97a3ebed3c2f43d 1c45168a7eb74657aa23a8e45a3e0943
+msgid "**Page Title**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 74bbfd16e8bf4685b8816a67bd508f9b
+msgid ""
+"The public or internal display name of the webpage. Clicking a page opens"
+" it in live frontend preview."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 06f9f5aa618a455fb023ee5fd351e55a 60edc6ec46a04854a407d34443b232d2
+#: 759fc6d3d2af4928b974ef9a62227c78
+msgid "**Page URL**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: d162500cb2f344119c26bf7366974977
+msgid ""
+"The relative URL path route *(e.g., `/contactus`, `/about-us`, "
+"`/services`)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 57df17a845624c15ad3fe2945cad78f2
+msgid "**Indexed**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 6f4ebc968b874f5abaa8aacd14617bf7
+msgid ""
+"Indicates whether search engine crawlers are permitted to index and "
+"surface this page in public search results."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 8f3c3434e9884ca1872c597b6eca3f94
+msgid "**Is In Main Menu**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 8bb80f6a88c740ec859dc39c759b8df3
+msgid ""
+"Confirms whether an active link pointing to this page exists in the main "
+"header navigation menu."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 93a3e0bc63354296b4d92d5f45f864b5 ab67f48a51ec4ab69d2525572cd1e59a
+#: ba7a6ed30b1d42f28d28ee0b3dfb7eef
+msgid "**SEO Optimized**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 43407ca8825c4d34b6af7e316a4a787c
+msgid ""
+"Indicates whether custom SEO metadata *(Meta Title, Meta Description, "
+"keywords)* has been configured."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 276a448a56d140519e719dab7e1080f1 784689c7963a4fcfb7bbb6a542bff105
+#: e0ac7e2a75924802a7581f9afd81af5f ea8f60bccde24fe48f88b4c73c2999e6
+msgid "**Is Published**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 71a9e831884f464e8608e050d692ddf0
+msgid ""
+"Controls online visibility. Green indicates live and visible to visitors;"
+" grey/red indicates unpublished and restricted to administrators."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 2817b272cf8b4e76836fefae07e618aa 3069dd4ab16740df9b1c1f779e511678
+#: 97a126d126b245008efead87cf495c2b e1bec2e1833c4ed6adfcefa99952ce26
+#: e21e074fbbba45a9ba6aff5409f24ee8 fcfdf94278b54e05b6aa73c364940611
+msgid "**Website**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 9edf8625b52a47d9a544290d5071c247
+msgid ""
+"In multi-website setups, identifies the website domain instance "
+"associated with the page *(empty if shared across all websites)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:22
+#: 482dca546062440f8353b36171653f91
+msgid "1.2 Page Properties Field Definitions"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:23
+#: f242b92c799346dfae2f09713bb186d9
+msgid ""
+"In **Site** > **This page** > **Properties**, the modal dialog configures"
+" underlying routing and visibility rules:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 8e97889f9dcc40a0931924cc6fd0d73c
+msgid ""
+"Human-readable title displayed in browser title bars, bookmarks, and "
+"search results."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 238b5fd46509402eb88a09d35f4de49a
+msgid ""
+"Route path of the page *(e.g., `/our-mission`)*. Modifying this updates "
+"internal links."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 1dea306ed5fc4d1a83c3b73883951594
+msgid "**Redirect Old URL**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 06118faf89494eae95378a2f126d91af
+msgid ""
+"Automatically generates an HTTP redirect when modifying an existing URL. "
+"Supports **301 Moved permanently** (preserves SEO link equity) and **302 "
+"Moved temporarily**."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 8d43b69bc80c453cbe7da209e5ff2cb7
+msgid "**Dependencies**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 7b9a8028b40b43d1b860b9bd5543b035
+msgid ""
+"Analyzes internal menus, buttons, and views referencing the old URL prior"
+" to modification."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 6a42e385dd704a638b9ceae5f2c89b90
+msgid "**In Menu**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 53396e28382741cbab288ee3a3277b6d
+msgid ""
+"Controls whether this page appears automatically in the header navigation"
+" menu."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 4d915fd4af9140c98b260ad2f249caba
+msgid "**Is Homepage**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 30110b9a369f46628df7fa6ecf7b89bc
+msgid ""
+"Designates this page as the root landing page (`/`) for the active "
+"website."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 2ffaa1c30dd240ceb064c04dac1c51cc
+msgid "**Published**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: d5a817a75c8e49db8570bc1e9aef2b51
+msgid "Switches between draft (internal) and published (public) status."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: b301723f09164941a83ce235abfca021
+msgid "**Publishing Date**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: cdf5ac0f8b85488b87dba36ece04e3d0
+msgid ""
+"Optional scheduled release timestamp when the page automatically "
+"transitions to published."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: a007188fca7c4e4db64527adc1070304
+msgid "**Is a Template**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 43b1ecce3c1f487a81818a622e6a4d70
+msgid ""
+"When enabled, converts this page into a reusable layout option selectable"
+" in **+ New** > **Page**."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:37
+#: 6a8670b7c6ab410289f894fcae8858d8
+msgid "1.3 Page Visibility and Access Security Options"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:38
+#: b11045ce82d046dc8b3b3443332f66b9
+msgid "The **Visibility** dropdown in Page Properties enforces access boundaries:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: a8c08ff051264c7fb6cf21355839b036
+msgid "**Public**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: ab29456c80f847e2b8cc78134b9ba55a
+msgid "Open to all internet visitors without restriction."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 68a1e458db7847b2a04e412825dcd223
+msgid "**Signed In**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: bb3ae972bc744df5b8b237d2c63056b7
+msgid ""
+"Restricts access to logged-in portal users and internal staff; redirects "
+"anonymous visitors to login."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 094d6412a1554312b068f3257eceefd5
+msgid "**Restricted Group**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 00fb7af358534db2a4928a9b280bf44d
+msgid ""
+"Displays an **Authorized Groups** tag field *(e.g., Portal, Editor, Sales"
+" / User)*. Access is denied to users lacking membership."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 2eb0ea231a77471a8f5d6cf62c9458f1
+msgid "**With Password**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: a8def06382ec40f3adcd334987864e7e
+msgid ""
+"Displays a **Password** input field. Visitors must enter this passcode to"
+" access page content."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:49
+#: 09aa5d12bfd34f46bd99703f2f7cecfd
+msgid "2. SEO Optimizer and Keyword Placement"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:51
+#: 27ff9a32360d41f78369c5619f040de4
+msgid ""
+"In **Site** > **This page** > **Optimize SEO**, the modal analyzes "
+"content optimization:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:53
+#: 6a11daf5d6a8477fa24c92d08d8dd892
+msgid "2.1 SEO Metadata Field Definitions"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 709a81cf579d4fa8b6e70d72cf6a5d48
+msgid "**Title**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 9ab43c113a734a0d99b34d58cb14536f
+msgid ""
+"Displayed as the primary clickable headline in search results "
+"(recommended 50–60 characters). Defaults to page name + company name."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 86a51d6676114a4db742ce08f0d5425c a9838240746d4879be05e58aac6ab9a9
+#: e0bea1e185834593886092cbbae6815f
+msgid "**Description**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 14736b69624f4b55bc28585cd6a9c234
+msgid ""
+"Displayed as the summary text snippet beneath the title in search engine "
+"result pages (recommended 150–160 characters)."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 9e033ea06711400f8540674d660ea2dc
+msgid "**Custom Url**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: ac274b62454f4fedad0412b7ff616e8b
+msgid ""
+"Editable URL slug for dynamic records *(e.g., products, blog posts, "
+"events)* while preserving backend database ID."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 47c63fcd0c514e028186f6eab6988e48
+msgid "**Social Share Image**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 1d36a8c7e681406fab78c1eb98cc3cee
+msgid ""
+"Graphic injected into Open Graph `og:image` tags for link preview cards "
+"on social networks (recommended 1200x630 px, 1.91:1 ratio)."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:62
+#: 3e6e28f99e2443e7897d0a1c7d2ed20b
+msgid "2.2 SEO Optimizer Placement Indicators"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:63
+#: 573b7fd08abe4d94b37f818457867c6e
+msgid ""
+"The **Keywords** scorecard audits target keywords across the live HTML "
+"document:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: d84807279599428083124fa6f14531e1
+msgid "**H1**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 1b16c2d856464c01928305131b86224e
+msgid ""
+"First-level page heading. Every page should include the primary keyword "
+"in its main `<h1>` banner headline."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 41d9a16f0e324e27807264a2cc153f52
+msgid "**H2**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 6f4fbd364188452195cea131c898a02e
+msgid ""
+"Second-level page heading. Secondary section titles should feature "
+"primary or supporting keywords."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 1b0cdc78c22140209c31a560c49169c3
+msgid "**T**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: a0b35cc5874a40e4bfd15d3b22a881c4
+msgid "Page Title. Ensures target keywords appear within the meta `<title>`."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 996d090d0706459e8ad49912933f9336
+msgid "**D**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 9e2b74df2b4a43748eeece0cb9a6b6e8
+msgid "Meta Description. Verifies inclusion within the meta description snippet."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: f9465cc4d3824f3f882cef9c4579d4dd
+msgid "**C**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 835b57bfef1a4e848a002b618303b01c
+msgid ""
+"Body Content. Confirms the keyword appears naturally within paragraph "
+"text and body copy."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:75
+#: f7933bb66c1844f2a18b3224518fdb27
+msgid "3. Product and Course Catalog Fields"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:77
+#: 303fc45a9ada4877b016f7a7ab96fb90
+msgid "3.1 Product Pages Field Definitions"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:78
+#: fd28f5ff7f8d469aae549ef3d10b288c
+msgid ""
+"In **Site** > **Products** *(List View)*, catalog items display the "
+"following columns:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 0f06ebd7f341494597f2175e0c05ff0b 2a884d92ccf043e39ae8acbc6811374d
+msgid "**Product Name**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 8151185cc7594aa2ac3a40d716ddcf5b
+msgid ""
+"Display name of the product. Clicking opens the live storefront product "
+"detail page."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: bb3307d9b49d4d27947c8938f44558ad e7a88271620a431eae1997ed50c4b01b
+msgid "**Website URL**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: ca0692d8239a45a3a823f394acacc711
+msgid "Public URL path to the product page *(e.g., `/shop/customizable-desk-9`)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: a16a810c06234f69bb2227c49a25928a
+msgid "**Categories**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 6d7fb23953cc4844b5c9cf8c8e3da91f
+msgid "Assigned eCommerce category aisles."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: e383178619c449018c4b440a874103e4 eccef5907feb4f469ce48afdedc3908f
+msgid "**Sales Price**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: d7edbfa6e638404db68749db4ea483a5
+msgid "Retail price configured for the active website."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 8539d5355b9542e4a5742426613c71fc
+msgid "**On Hand**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 999c24a2c8d14ba089d9648d9e332d06
+msgid "Physical inventory units available in the warehouse."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: ad57f3e3b5af4bcab473af822f34a4f7
+msgid ""
+"Indicates whether custom meta title, description, and keywords have been "
+"saved."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 88210f3c0dff4042b2c4918f0916bd53
+msgid "Read-only indicator showing online publication status."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:90
+#: eb7d729ddd1f468ba887659b291f7bcd
+msgid "3.1.1 Quick-Creation Product Fields"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:91
+#: 1f25e5b80a2b43858e3cf032f8b3e824
+msgid ""
+"Clicking **+ New** in the Product Pages manager presents the following "
+"fields:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 2c9ed8f8c3ba4e0fa450284126af6a01
+msgid "Title of the catalog item (required)."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: c801efd01cb749419b69e3b651914746
+msgid "**Photo**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: aec87d571e9f43c5bbb3fb37fb9feae8
+msgid "Square or 4:3 product thumbnail displayed in catalog grids."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 9928794f1dba4ab88feb556613357435
+msgid "**Barcode**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: b455453f0d20482c8c01dfdf7dc78ee8
+msgid "Optional EAN/UPC identifier for barcode scanning."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 1db547bdd7ce440fa940140d6629eb32
+msgid "**Track Inventory**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: dc353f87ebfb4dbb8d4e9acbda9a7052
+msgid "Controls whether stock levels and low-stock warnings apply to this item."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 9978a65917084315a69a33e656705733
+msgid "Standard retail selling price before customer discounts."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 15066d64d1e348fab307b0d06f841970
+msgid "**Sales Taxes**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: ba557c00538c408a8b9f439dff86fdfa
+msgid "Default sales tax rates applied to online purchases."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 1ea8ed5ada5f48cab93b2d06d2bcfc4d
+msgid "**Website Category**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 539b3c27dd264ddea444e446fd47e9d1
+msgid "Initial eCommerce category assignment for `/shop` navigation."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:103
+#: f4e21e91a7244f9a84753ffb2d3058a9
+msgid "3.2 Course Pages Field Definitions"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:104
+#: 66cd715e2291415f8beb1ceb34f880bc
+msgid ""
+"In **Site** > **Courses** *(List View)*, online learning programs display"
+" the following columns:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 0b76af42de4c403ab17fb27d5433e4c9 cd4bb5d88cea4800a95eb6dbcb0bc833
+#: ea04af9baba7493a9b38a219182f9f13
+msgid "**Name**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 27b9eea4f5b14f3f9d20b562057eab5a
+msgid "Course title. Clicking opens the course landing page."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: e6849a5a702e452597437019964ba44c
+msgid ""
+"Frontend URL route to the course *(e.g., `/slides/basics-of-"
+"gardening-1`)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: eefe5ffd08a64684b4059c3270c6ba2b
+msgid "**Responsible**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: f414703ba01f431d90c1592e95b7e8b5
+msgid "Instructor or internal manager accountable for course content."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 2106cab6883549bfb4b92d742e1b39cc
+msgid "**Course Type**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 36a8a01b6a4a4e7d962dd2c155440de0
+msgid "Content classification *(e.g., Training, Documentation)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 90580d3397df4b15b872b2ae1979135f
+msgid "**Show Course To**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: e6d9ffd69d6d406baa4f2780673d9a0a
+msgid "Audience visibility rules *(Everyone, Signed In, Course Attendees)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: afd583428a374dd5ba2dc1eeae5d8d0e
+msgid "Confirms search snippet configuration."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: ba564d65dddf444eba43bc101b2e6e46
+msgid "Publication state on the eLearning platform."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:116
+#: 001c1cd2b236486ea4399c794e55240f
+msgid "3.2.1 Quick-Creation Course Fields"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:117
+#: 1d7ef0bb6ad04c748dba0200803d528e
+msgid ""
+"Clicking **+ New** in the Course Pages manager presents the following "
+"fields:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: c9a4781dcdaa4b73b73a05ea0928210b
+msgid "**Course Title**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: b169470bdba845fca9dad3c9fd2aff11
+msgid "Public name of the online course (required)."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 6edc1884e8764f08a51dee52984c01fa
+msgid "**Tags**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: aa6084004f064bef93afbaedb4a3fa82
+msgid "Categorical labels for frontend search and filtering."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: becfbc3764cf45c088dba9c9072e05a0
+msgid "**Choose a layout**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: b2a88155063b4b12b71526cb6c9ebb0e
+msgid "Selects between sidebar syllabus view and card grid layout."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 519f62115f6140ad9dc5b3dc9ce221bc
+msgid "Course summary and learning objectives displayed to prospective students."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: f263c96e711b48c68d1c3ea1b1953714
+msgid "**Allow Rating**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: a1325493944246fab6617d9fbb16ef17
+msgid "Enables student star ratings and public reviews on the course page."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 3f66e5d4e9dc44cfa0a098e8198cefbb
+msgid "**Enroll Policy**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: fba1b02479ab47d0a43167fc24cb58f0
+msgid ""
+"Enrollment mechanism: **Open** (free), **On Invitation** (restricted), or"
+" **On payment** (requires purchasing associated eCommerce product)."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:130
+#: 07a9521b3fec453286490db3e29ba6ec
+msgid "4. Catalog Merchandising and Attribute Field Definitions"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:132
+#: a90065219e934870a9da8b1e3cb59271
+msgid "4.1 Product Merchandising and Upselling Fields"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:133
+#: abc24062a4bc423f88531d9b9a875ef4
+msgid "In **eCommerce** > **Products** > **Products** *(Product Form)*:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: d93953ef8d534267b8ae532af037a05c
+msgid "**Compare to Price**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 09b9395a68cc4b9291ee500e5a08f7bf
+msgid ""
+"Original baseline price displayed with a strikethrough *(e.g., ~~$120~~ "
+"$99)* to emphasize savings. Located in `General Information` tab."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 31291248043d4e8d970c9796e896ede4
+msgid "**Alternative Products**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 44eab568cd9046b6a5d60dccd74b4e64
+msgid ""
+"Recommended substitute items displayed at the bottom of the product page "
+"under *\"Alternative Products\"*. Located in `Sales` tab > Upsell & "
+"Cross-sell."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 36fdd70991924629a233b91668069194
+msgid "**Accessory Products**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 7d2825e60e9248a08d9b5c2cf437e3d4
+msgid ""
+"Add-on items suggested in the shopping cart pop-up drawer when customers "
+"add this product. Located in `Sales` tab > Upsell & Cross-sell."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 7bfda2f4f4f7486b8cefb927b92d899e
+msgid "**eCommerce Media**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 6a9280cf04d7497d8e975450b5a7a832
+msgid ""
+"Multi-image and video gallery attachments displayed on the product page. "
+"Located in `Sales` tab."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: b481adee027d4fbda42d27ed868659c7
+msgid "**eCommerce Description**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 1a1a5d45d4f44021a4ea1e2fe0d5d52d
+msgid ""
+"Formatted rich-text specifications and marketing copy displayed on the "
+"`/shop` product page. Located in `Sales` tab."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: e2c31308a12b45cbaaa063875d4000e2
+msgid ""
+"Checkbox to toggle online visibility in `/shop`. Located in `Sales` tab >"
+" Ecommerce Shop."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: c39c2a02224642e38b21f148fb854db3
+msgid ""
+"Restricts the product to a specific website domain, or blank for all "
+"sites. Located in `Sales` tab > Ecommerce Shop."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:145
+#: b88feddb534f47a78316ad285b0ab7fd
+msgid "4.2 eCommerce Pricelists and Promotional Code Fields"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:146
+#: fad11c0e22364bbfa7f16a0f794d13bb
+msgid "In **eCommerce** > **Products** > **Pricelists** > **Ecommerce** tab:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 9836e66947f44f39b9a09ef15ba89d24
+msgid ""
+"Restricts the pricelist to a specific website domain, or blank for global"
+" availability."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 45a3cd97d6a8468996224bb491ae5dff
+msgid "**Selectable**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 59d2bf65bbd04357866c5c38e0b9dbb4
+msgid ""
+"When enabled, shoppers can manually choose this pricelist from the "
+"currency/pricing dropdown on `/shop`."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: e0c5023f7a9b4a0fa2bd1e1c4350efc8
+msgid "**Code / E-commerce Promotional Code**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 96d265220f704cc4b3683143d1c49d58
+msgid ""
+"Promotional coupon code *(e.g., `EU`)* that activates the pricelist "
+"discounts when entered at checkout."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:154
+#: 5209788979e74f5bb6b3401f2472bf61
+msgid "4.3 eCommerce Category Form Fields"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:155
+#: 55b086c0dc2a452f9912cf6da8997fcc
+msgid "In **eCommerce** > **Products** > **eCommerce Categories**:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 0a84ed6b3b33434fbd856a5c4d0e1738
+msgid "**Category Image**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: c0769e7abd514ed7bdb39a0c43d96cb9
+msgid "Thumbnail graphic representing the category aisle."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: f20332d422114193b375d1592eda8ba1
+msgid ""
+"Category title displayed in navigation menus and breadcrumbs *(e.g., "
+"`Desks`)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: effa565d0f5442c0a715df648a48ff6c
+msgid "**Parent Category**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 83f5563c9e7d407eb67fa64b05db9d8a
+msgid "Parent aisle for multi-level category hierarchies."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 3c8f1feddaaf4f44a457e3158a49aa01
+msgid "Restricts category display to a specific website domain."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: ddeffcb231504864923d2e9c8f316adf
+msgid ""
+"Introductory promotional copy displayed at the top of the category "
+"browsing page."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:165
+#: 71a1ba2a7b934bbdbd5c66f4c837196a
+msgid "4.4 Product Attribute, Tag, and Ribbon Fields"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: e3e54ebb0f1f4ae39e7f57a4f45148d5
+msgid "**Attribute: eCommerce Filter**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 2352223000464304a0e3a7c2024be409
+msgid ""
+"Sets attribute visibility: `Visible` displays the attribute as a "
+"filtering facet in the `/shop` sidebar; `Hidden` keeps it selectable only"
+" on product pages."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: d1dcd7c2716c45749ae688e3c748b35a
+msgid "**Attribute: eCommerce Category**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 3d46f937b56947cead61259c29ba116c
+msgid ""
+"Groups attributes into comparison sections on `/shop/compare` and "
+"specifications tables."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: bf3a70e71cbc42eb9c7e42debe2def0c
+msgid "**Product Tag: Visible on eCommerce**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 06fd122c7a204841bf46137a8e3e1d70
+msgid "Displays the tag badge on website product cards and product pages."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 5524c3acd67a4d29b00f036969e6c141
+msgid "**Product Tag: Color / Image**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 499c2f81425c4ba5a100d220aa0f7741
+msgid "Sets badge color tone or overrides with a custom icon graphic."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 219252d497674f7fb0a7f20136fdad71
+msgid "**Product Ribbon: Ribbon Name**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 382dc4885305471c8a96e1cdc002e036
+msgid "Badge label text *(e.g., `Sale`, `New!`, `Sold out`)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 426643b118fe440cb1fcae54f84e7214
+msgid "**Product Ribbon: Position**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 26a0246e90ac4c17b3cc81b80409575f
+msgid "Corner alignment (`Left` or `Right`) of the badge on the product card."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 851f41633e5940cf9c713d320c1cafa9
+msgid "**Product Ribbon: Background Color**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: bbccbc1672864da0b6ef98126a7a27ea
+msgid "Hex background color of the ribbon badge *(defaults to `#000000`)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: ad5997269d994ff68f793b43a444a84e
+msgid "**Product Ribbon: Text Color**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: c3bd4eda95194067902bf6062172d350
+msgid "Hex text color of the ribbon badge *(defaults to `#FFFFFF`)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:180
+#: b797609143024d3c9b84c0640627c3e6
+msgid "5. Online Orders and Cart Recovery Criteria"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:182
+#: f26da40ffafe40c6b4c868d1bce222e7
+msgid "5.1 Online Sales Order Field Definitions"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:183
+#: 85016ac2f9484243811b05998431dc45
+msgid "In **eCommerce** > **Orders** > **Orders** *(List View)*:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 04efa617408c4699bd07734c4c33b086
+msgid "**Number**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: ccd343266a8e49fd8051baf62b294db3
+msgid "Unique sales order reference number *(e.g., `S00094`)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 018eb540e9e84f2bbdf22602555238e6
+msgid "**Order Date**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: e9543276083b4ce7978d06dddad1daf0
+msgid "Exact date and time the customer completed the website checkout."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 0c4f14fbe76841c38ba23493d9f23929
+msgid "**Customer**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 3578588fb0a64f318fa34141e67f9def
+msgid "Billing contact or company account name associated with the transaction."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: ff63a21200b84ec9a40142d7dd424bec
+msgid "Website domain instance where the purchase originated."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 2cad678c4cdc4cc29e3938a34ca0d91f
+msgid "**Salesperson**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: d1aec89c093447fd88e53c35a1d52781
+msgid "Assigned internal sales representative or eCommerce manager."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 9209c13e0d614a80ab625023ef87611c
+msgid "**Activities**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 8fec70520b9c430285b27a086b658791
+msgid "Follow-up activities, calls, or reminders scheduled on the order."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 59d4105570634958bbf9aaaebe30bf62
+msgid "**Company**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: eaab7b0d924d411b9f44caab0dd4f54c
+msgid "Operating company entity responsible for accounting and fulfillment."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 6b74fc1b766c472ab362c3b96f0e3f41 fee2470f2d8642c1bc174888e8bb712c
+msgid "**Total**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 1d8c53b5e3214a198616f5908829054c
+msgid "Final transaction grand total including items, shipping fees, and taxes."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 90baf589614d47c1b748fc35b04a323c
+msgid "**Invoice Status**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: a58028a622804ac583e30df79ba05ae7
+msgid ""
+"Billing state: **To Invoice** (pending customer invoice) or **Nothing to "
+"Invoice**."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:197
+#: 848f2fec0baf43dfac4a54c52db667c2
+msgid "5.2 Order Status and Cart Recovery Criteria"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:198
+#: 9083335ccdbe4d1bbf0c5ba9da0edeca
+msgid "How CURQ categorizes website purchasing journeys:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 0faed0a6c38d4727a2aafefb9ac156c1
+msgid "**Abandoned Carts**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 35293ebe78ac4a998c8a9dc89123ba61
+msgid ""
+"State `Quotation`. Shopper added items to cart and supplied contact "
+"email, but left before completing checkout. Inactivity exceeds configured"
+" delay *(default 1 hr)*. Staff can click **Send a Recovery Email** or "
+"rely on automated dispatch to send recovery link."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: b7ddf642896e445bbebdfbd189cc36ad
+msgid "**Unpaid Orders**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 583ad562dc0447e4bd51ba10b25f8549
+msgid ""
+"State `Quotation Sent`. Shopper completed checkout, but payment is "
+"pending asynchronous settlement *(e.g., Wire Transfer / SEPA)*. Staff "
+"verifies bank receipt and clicks **Confirm** to authorize the sale."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 0ffca7e6f5ca46ab9be67f8b27a37ccf
+msgid "**Confirmed Orders**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: b78dda136ac7463aa9c7a9f77f4258ff
+msgid ""
+"State `Sales Order`. Payment confirmed by gateway or manually authorized "
+"by staff. Outbound delivery is processed and customer invoice is "
+"generated."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:208
+#: 3876ae1603a9452fb6aa9bbedcc358d2
+msgid "6. Live Chat and Chatbot Field Definitions"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:210
+#: df85c31a52834cbd93652b3092a47725
+msgid "6.1 Live Chat Channel and Operator Fields"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:211
+#: 6cb3f03a5a6a4dca87dd25dd96329bbd
+msgid ""
+"In **Website** > **Configuration** > **Settings** > **Email & Marketing**"
+" > **Channel**:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: fa542cfabc944366bbc685c633771295
+msgid "**Channel Name**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 2e6c05e7190447e6880ac47ed8f0777f
+msgid "Internal title of the live chat channel *(e.g., `YourWebsite.com`)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: b9313f97f1f249f2a35e48d4d92d0620
+msgid "**Operators**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 44ad4393c1704ba28f77a1968c88e801
+msgid "Internal staff roster assigned to handle incoming chats."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 92e5b6c5ba0f4d76810c8e54a9523436
+msgid "**Operator Inactivity Timeout**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: e9ca05b9a4dd4c659dd92c386e7b68b5
+msgid ""
+"Automatic system rule where operators inactive in CURQ for more than 30 "
+"minutes are treated as disconnected."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 28909a987b0c45c8911b6a6c32adad84
+msgid "**Chatbots**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: d4f8eebf398b45838e5550dd28fcb8af
+msgid "Count of linked conversational chatbot decision trees."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 34891e2b016f4700b9c733c23e10cb22
+msgid "**Sessions**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 0711b539c2764dcbabe78081560e0ac1
+msgid "Total count of recorded visitor live chat sessions."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: c7d2946fc5b244c2a14c690a1232e67c
+msgid "**% Happy**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 2cc4cc069d2e46a7998b1ebf4f17d0a0
+msgid "Cumulative customer satisfaction rating percentage."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:222
+#: 0b53e6f99d73407b9d641db76032a4aa
+msgid "6.2 Widget Aesthetics and Greeting Options"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:223
+#: f90e01e4bfe2455d9f341a9552aa0fc5
+msgid "Under the channel **Options** tab:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 2889226b40944c6b814176e964fa5245
+msgid "**Notification text**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 17199296e61b485fbebc3117bb27e523
+msgid ""
+"Callout bubble prompt next to the collapsed launcher icon *(default: "
+"`Have a Question? Chat with us.`)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 886f1ba033ab44b18d6acab203218ead
+msgid "**Livechat Button Color**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: ed606977bf5745b4ba0909c1101568a7
+msgid ""
+"Background color of the collapsed floating bubble *(defaults to theme "
+"palette)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: d4f78bbe8de04cb6b102c53e4287701c
+msgid "**Welcome Message**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 5626a8e030bf4947861297c5eacc7105
+msgid ""
+"Automated greeting sent when the customer opens the chat window "
+"*(default: `Hello, how may I help you?`)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 14b9be38b033424c90dea2c75124d1be
+msgid "**Chat Input Placeholder**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 224c7631aef9496fbe5692f7cb3bb933
+msgid "Guide prompt text inside the message typing field *(defaults to empty)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 3cb41a4e5b774422be1cc15501cca753
+msgid "**Channel Header Color**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: add63b6218b6432789974454d8bed578
+msgid ""
+"Header banner color of the expanded chat window *(defaults to theme "
+"palette)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:233
+#: 308bdfe4b3c843b28494f1e173f8c228
+msgid "6.3 Channel Display Rule Fields"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:234
+#: e72dfb6788ab47fdb15706f20994396d
+msgid "Under the channel **Channel Rules** tab:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 8f04b65493864aedb7d9929f2096000a
+msgid "**Live Chat Button**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 51d7b98624a946a0b71cb4eb9f0a2d1c
+msgid ""
+"Display behavior of the floating bubble on matching URL routes (`Show`, "
+"`Show with notification`, `Open automatically`, or `Hide`)."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: d05ad49571684850bd63fe4705625e45
+msgid "**Chatbot**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: f9f9d9d99f5a4b15b1198059c93e1873
+msgid ""
+"Optional automated conversational bot assigned to engage visitors prior "
+"to operator transfer."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 0c67cb2e1b3b4ad0947e0a45c4c74bf7
+msgid "**URL Regex**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 1029543f211641c69efaad0ac614912a
+msgid ""
+"Regular expression pattern matching website URL routes *(e.g., "
+"`/contactus`, `/shop/.*`)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 78327cbf40024b06a8124a2d6cf6fb67
+msgid "**Country**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 04947f63cc174e639d4e2cd5f7b9e41a
+msgid ""
+"Restricts rule execution to visitors from specific countries *(requires "
+"GeoIP)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:243
+#: b4a984073b074115abc463ef6532cb97
+msgid "6.4 Chatbot Script and Visitor Tracking Fields"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:244
+#: a36f0c470f6b4be4ae0e9a70d0187bf4
+msgid "In the **Chatbot Script** builder:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 10f92926d33343c89d5145b8c18a42f1
+msgid "**Message**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: bcefbc8c08f84f2aafc28eaa07ac2d08
+msgid "Message prompt transmitted by the bot to the visitor."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 7ce54716c97f4a4a9c2220c635cf874b
+msgid "**Step Type**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: fc4326ad582a4c5880477fe60520dd84
+msgid ""
+"Behavior of the node: text announcement (`Text`), question with clickable"
+" choices (`Question`), contact input (`Email`), or human handoff "
+"(`Forward to Operator`)."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 66a89a4d11e54170a38f567ededa5ecd
+msgid "**Answers**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 8d725fd66a7a4244b4845f9655306345
+msgid "Clickable answer choices presented to the visitor."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 5f65da2c39924818978103b5631dea7f
+msgid "**Only If**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 8af1be84c946460db7c41297da9d4a96
+msgid ""
+"Branching condition executing this node only if a specific previous "
+"answer was chosen."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:255
+#: 34488a00d6a940429feed3707f0984d5
+msgid "7. Website Reporting and Analytics Field Definitions"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:257
+#: d4da6d9af6c7437c9a492c5e0247ca8f
+msgid "7.1 Reporting Menus Overview"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 5d9a5752401942f4b7f6129d1df1ab68
+msgid "**Analytics**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 5292ced49af84938829983e62d61f6f6
+msgid ""
+"Located at `Reporting` > `Analytics` (Dashboard view). Covers visitor "
+"traffic overview, bounce rates, visit durations, and Plausible Analytics."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 4bf5f1b0f08b49988cc138fc980f11de
+msgid "**Online Sales**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 196410a49ce44e9e8a611aae588c7c64
+msgid ""
+"Located at `Reporting` > `Online Sales` (Pivot and Graph views). Provides"
+" multi-dimensional analysis of confirmed web sales, product lines, and "
+"revenue."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 055f1521d90142758309e9fb1b4db831
+msgid "**Visitors**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 22b2a90f942943b7b9a6f9ecce7a090a
+msgid ""
+"Located at `Reporting` > `Visitors` (Kanban, List, Form, and Graph "
+"views). Displays real-time user tracking, connection states, browsing "
+"paths, and direct outreach."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 0aafebdcc5b149e19a7b8d818036d857
+msgid "**Page Views**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 661414d3ecc847efa81067f414e66fb5
+msgid ""
+"Located at `Reporting` > `Page Views` (List and Graph views). Provides a "
+"granular audit trail of individual URL impressions, timestamps, and "
+"sessions."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:266
+#: a391582d38db4347b021a972d4422232
+msgid "7.2 Online Sales Analysis Measures and Dimensions"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:267
+#: 3ca10ad8049c4cb58944e1c644ef32a6
+msgid "In `Reporting` > `Online Sales`:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 37b48c7600804dd7949863bc5923139a
+msgid "**Untaxed Amount**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: e11f9a1e686b442fa5e3df84dced539b
+msgid ""
+"Net item revenue before taxes *(default measure)*, representing baseline "
+"sales revenue excluding tax liabilities."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 5f1a7228c6d34aba89792db80af290e7
+msgid ""
+"Gross order total including taxes, representing total customer payment "
+"collected."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: e8d0319c80164c2e82d4d20b1f77fe79
+msgid "**Qty Ordered**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 42087ff5945f418dba093e6724555feb
+msgid "Total product units purchased for unit sales volume tracking."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 9fdc65872f8549a396485d172453b581
+msgid "**Qty Delivered**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: fb28da1a9bcb4f74800756bb74d610ab
+msgid "Units shipped and validated for fulfillment throughput monitoring."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 1faaf6d2bd7844e5a401c80ef1877df5
+msgid "**Qty Invoiced**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 84cb2adf15f3476ca7cd41a83be6bdb3
+msgid "Units billed on customer invoices for revenue recognition progress."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: a63a9f823dc247dc8975254a757f5cb6
+msgid "**Qty to Invoice**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 8e70892a134544aaafbcc1e6c9147ada
+msgid "Fulfilled units awaiting billing representing unbilled order pipeline."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 182312e160724aaaa0ea67961ef27c8c
+msgid "**Discount Amount**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 505c5e6e177541d08a6038a0af806ce0
+msgid "Total discounts deducted representing commercial promotion impact."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 8c1cc0df3fe34cca895c921fc380c9ec
+msgid "**Gross Weight**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: a2caa46c082c47f1bd426d74e593ae09
+msgid "Total shipment weight in kg for logistics and freight volume planning."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 5c75f9bf54a144f0a1a3d578a4c93392
+msgid "**Volume**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: e423c38570e444f693008c5e4861d802
+msgid "Total cubic volume in m³ for warehouse packing optimization."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 59b68c023b31466cb3d0b7f996b4bb3b
+msgid "**Count**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 6659a4c1bb4b4ceeaa0ee54e9524b7fe
+msgid "Total sales order line records representing transaction frequency."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:282
+#: e700d83e62e94b3fa025c6bd4b7ff608
+msgid "7.3 Visitor Tracking Attributes and Columns"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:283
+#: 085fecd0452b422c883d6b518440485f
+msgid "In `Reporting` > `Visitors`:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 7402c61e7df743f58830c5e44e2962ee
+msgid "**Country Flag**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: a76d057095d94e889faf7e70df4c9b03
+msgid "Icon representing the visitor's detected geographic location via GeoIP."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: c57b9666fd6348aea8ecda17d5bcf0e1
+msgid "Contact name *(if authenticated)* or system tag *(e.g., `Visitor #128`)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 9d9646ee670a41c793b2f30e16461d0e
+msgid "**Last Connection**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 4e6ed0f98fc14f358583362a5a36228d
+msgid "Timestamp of the visitor's most recent interaction."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: ed9b75e7e9a843f9a7d434e1e4a8541f
+msgid "**Language**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 1558e9a172b6415fae2bd80831500773
+msgid "Preferred browsing language detected from the client browser."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 0e17db00f3e74895841a5a1dc9d28b78
+msgid "**Visits**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: c1dedb976c7c4beeac521fd0aff541d5
+msgid "Cumulative count of distinct sessions initiated by this visitor."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 2a84b3e6cd4247a1a5840e0df13bb04d
+msgid "**Pages**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 2dd15e0a47be4cfa90e64f99205bfc54
+msgid "Badges showing specific web pages visited during the session."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 2793187a10fd4044b8e33061aef7769a 5d47b2b7f68548b09c5e1df9ba55afa5
+msgid "**Products**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 7a159797baab4dbba8f082f8ba888e2e
+msgid "Badges showing eCommerce catalog products viewed by the visitor."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 85ef225bf164430c84a2e0420e762be4
+msgid "**Leads**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 736943536bda4643a114b81ff9d367f8
+msgid "Count of CRM leads generated by or linked to this visitor."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 66f32745a86749b698db9fba6b2568bf
+msgid "**Direct Outreach**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: f1cb82b807ed4a88b40d4eaf954d31b6
+msgid ""
+"Action shortcuts to launch **Email**, **SMS**, or **Livechat** directly "
+"to the visitor."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:297
+#: 07beedcbec6a4f39b416a60c2ec62473
+msgid "7.4 Page Views Audit Log Field Definitions"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:298
+#: aede6ffe450041e3893de636147d27f4
+msgid "In `Reporting` > `Page Views`:"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 86929d278c51428299864fdc6dfc2413
+msgid "Exact relative URL route accessed *(e.g., `/shop`, `/contactus`)*."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 2cd0b6f289924f03aee128a4d1b991a8
+msgid "**Visitor**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: f52e2ff39aa34b71849a4cd0746ff478
+msgid "Linked visitor record identifier."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: cd125570b62149e5a219033dc739976a
+msgid "**Visit Date**"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: d11a69ed53a64ad9b6b8ac458446d9e4
+msgid "Precise timestamp when the HTTP request occurred."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: 73da8d041a194244adbf0e54ef991515
+msgid "Catalog item linked if the page view was a product detail view."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md
+#: c5097c9bc1e84a7eacd321ffab383cef
+msgid "Domain instance serving the page view."
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:310
+#: a529a51ca65f4f4986cab653ef725716
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:312
+#: 0af4c3a7b2534a94a7ca6a00bf37e20f
+msgid ""
+"[Website Configuration and Domain Settings](./01-website-configuration-"
+"and-domain-settings.md)"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:313
+#: 79abb150901943d082e4fc528785b2ab
+msgid ""
+"[eCommerce Shop and Checkout Settings](./02-ecommerce-shop-and-checkout-"
+"settings.md)"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:314
+#: 765159c743d04273b76aad13025f60cd
+msgid ""
+"[Manage Webpages and Redirections](../task-guides/03-manage-webpages-and-"
+"redirections.md)"
+msgstr ""
+
+#: ../../docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:315
+#: a314a2b089f448f880a5f144925c280a
+msgid ""
+"[Track Visitors and Analyze Web Reporting](../task-guides/13-track-"
+"visitors-and-analyze-web-reporting.md)"
+msgstr ""
+

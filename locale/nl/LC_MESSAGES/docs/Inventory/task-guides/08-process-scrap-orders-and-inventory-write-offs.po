@@ -1,0 +1,535 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:1
+#: db9ae5afcf384749aed099f66ae34ef6
+msgid "Process Scrap Orders and Inventory Write-Offs"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:3
+#: b14c535e14374b4bbd12266bbbd96c4b
+msgid ""
+"This operational guide provides procedures for inventory controllers, "
+"warehouse leads, and quality inspection teams to write off damaged, "
+"expired, or defective products from warehouse storage into virtual scrap "
+"locations, audit underlying stock moves, and inspect traceability records"
+" in CURQ Inventory."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:5
+#: 1adde1f8ad1d4d0e840e7af82dad3ee8
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:6
+#: aceb100e692344c8be2956496e60177b
+msgid "Operational access permissions to the CURQ Inventory application."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:7
+#: 733b4dce05f2461192489b4d5c2c6347
+msgid "Physical products identified as damaged, contaminated, or non-conforming."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:8
+#: e077c5e7432e46248537d02d05d19596
+msgid "Authorized permissions to commit inventory write-offs."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:12
+#: d39a3fffa80e4b91964f976c5a8be051
+msgid "1. Create and Validate Scrap Orders"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:14
+#: 806dc6f3d1a24ffdb77291dec816fa5c
+msgid "1.1 Access the Scrap Orders Register"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:16
+#: 1c13c59d983c44669c3b0549946f94ee
+msgid "In the top navigation bar, click the **Operations** menu."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:17
+#: b5ff052e013043938babffd33a2f4c8a
+msgid "Under the **Adjustments** section, click **Scrap**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:19
+#: 2002f894cfe146b98268421a43e5d1c0
+msgid ""
+"![CURQ Scrap Orders register displaying Reference, Date, Product, "
+"Quantity, Unit of Measure, Status, and empty state "
+"guidance](../media/034.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:19
+#: f34e4aa9d0d24f52b55402ea19883f37
+msgid ""
+"CURQ Scrap Orders register displaying Reference, Date, Product, Quantity,"
+" Unit of Measure, Status, and empty state guidance"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:21
+#: 2aa7098d2c154d03b1fa11bf939c59e0
+msgid "**Scrap Accounting Architecture**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:22
+#: b63cdb54052c448c89ae2f9463f58e10
+msgid ""
+"As indicated in the register overview, scrapping an item removes it from "
+"physical warehouse storage *(e.g., `WH/Stock`)* and transfers it to "
+"`Virtual Locations/Scrap`."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:23
+#: f6e4856f78314a88b23aeb411a81ea6c
+msgid ""
+"This preserves historical traceability and financial loss reporting "
+"without polluting active picking bins."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:25
+#: cf0a031c51c4435da88147a46992642c
+msgid ""
+"For more details about the fields and controls on the scrap orders "
+"register, see [**Scrap Orders Register Data Dictionary**](../settings-"
+"and-fields/03-physical-inventory-and-scrap-field-definitions.md#2-scrap-"
+"orders-register-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:29
+#: 72a935b1a7e54303985ed4dc3bc9c475
+msgid "1.2 Create and Configure a New Scrap Order"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:31
+#: 5004169016094ee7af23d42c58d4606a
+msgid ""
+"In the upper-left action bar of the Scrap Orders register, click **+ "
+"New**."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:32
+#: 58a044cf27b14853b509da2101711636
+msgid "CURQ opens the blank scrap order form:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:34
+#: 82e9c304a2c749b08ecbdf4793efb264
+msgid ""
+"![CURQ Scrap Order creation form view for Fair Phone 5 Black displaying "
+"Quantity, Replenish Quantities, Scrap Reason, and Validate "
+"button](../media/035.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:34
+#: 250dd3a5392d4a2a811710d7a239e9bb
+msgid ""
+"CURQ Scrap Order creation form view for Fair Phone 5 Black displaying "
+"Quantity, Replenish Quantities, Scrap Reason, and Validate button"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:36
+#: 7b4966573d9d40d59a98133b8dbb1278
+msgid "**Required Information**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:37
+#: aea7b1debf8d4f0a99e731de00d4fc7f
+msgid ""
+"**Product (Mandatory)**: Select the specific inventory item being "
+"scrapped *(e.g., `Fair Phone 5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:38
+#: 1810b758476144ec837219d6cde98943
+msgid ""
+"**Quantity (Mandatory)**: Specify the physical count of units being "
+"written off *(e.g., `2.00` `Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:39
+#: 53edaaba1e9347b5a848f90e85241fe5
+msgid "**Optional Supporting Parameters**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:40
+#: 8b8d5339ba6442fe8215ead5e41c0215
+msgid ""
+"**Replenish Quantities**: Check this box if the scrapped units must be "
+"replaced immediately. CURQ will trigger a procurement order or "
+"replenishment rule to reorder the discarded quantity."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:41
+#: bf0d7bad52d44e4a9545edc4b9fee0a6
+msgid ""
+"**Scrap Reason**: Select or type the justification for the write-off "
+"*(e.g., `Transit Damage`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:42
+#: f0205daf4cfa45618ea83942c33c4778
+msgid ""
+"**Source Document**: Record cross-module references such as the "
+"originating vendor receipt *(e.g., `WH/IN/00070`)*, delivery order, or "
+"internal quality audit ticket."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:44
+#: 5759883b0fa240a1a187cea4bd5f918f
+msgid ""
+"For more details about the fields and action controls on the scrap order "
+"form, see [**Scrap Order Form Fields and Action Controls Data Dictionary"
+"**](../settings-and-fields/03-physical-inventory-and-scrap-field-"
+"definitions.md#3-scrap-order-form-fields-and-action-controls-data-"
+"dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:48
+#: cbf2b9e08cd14e29a9b193692b57572c
+msgid "1.3 Validate and Review Completed Scrap Orders"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:50
+#: b05cdb08ef404930b8a742382fb9d832
+msgid "Once the product, quantity, and operational context are verified:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:52
+#: 9f4f7b0dbde5472fbb7e257a1a0495bd
+msgid "In the upper-left action bar, click the dark blue **Validate** button."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:53
+#: 2e905bb352eb48a183cd2995f45913d1
+msgid "CURQ updates the scrap form to its completed terminal state:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:55
+#: 3d3d11ed8d7b4f63abc7847f41903205
+msgid ""
+"![CURQ validated Scrap Order form view for SP 00001 showing Done status "
+"chevron, Transit Damage tag, and Date timestamp](../media/036.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:55
+#: 265cf87208f24de1975d8eae6f67a403
+msgid ""
+"CURQ validated Scrap Order form view for SP 00001 showing Done status "
+"chevron, Transit Damage tag, and Date timestamp"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:57
+#: 144092b2f301433f9238609b6007b5b0
+msgid "**System Execution and Form Updates**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:58
+#: 8a37958b13744970a379260a44f4ea1a
+msgid "The status chevron advances from **Draft** to **Done**."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:59
+#: fedc66d660094fa38211dce5cf0c730b
+msgid "CURQ assigns an immutable reference identifier *(e.g., `SP/00001`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:60
+#: c0c1b23a6eab4d54aff6a7d7b874012c
+msgid ""
+"The execution timestamp is recorded in **Date** *(e.g., `11/06/2026 "
+"15:15:55`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:61
+#: 8c798976455a406a93582c632a3c6dca
+msgid "The **Validate** button is removed to prevent duplicate adjustments."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:62
+#: be4861693fa44ca6be2144d192b54fa6
+msgid "The chatter feed logs the state transition: `Draft -> Done (Status)`."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:66
+#: 6f5619cb36754d5ab7469400066c8ab1
+msgid "2. Audit Scrap Stock Moves and History"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:68
+#: f223f7f675314656a9bec540be36a9b5
+msgid "2.1 Access Product Moves via Header Smart Button"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:70
+#: dac607ba5f474c108439ca376689926e
+msgid "From the validated scrap order header, locate the navigation smart button:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:72
+#: 8a97b079244e4d9596f3cfddcdba2659
+msgid ""
+"![CURQ validated Scrap Order form highlighting the Product Moves smart "
+"button with a red box and arrow](../media/037.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:72
+#: 83e2a00153ef40988b7f608396d10dea
+msgid ""
+"CURQ validated Scrap Order form highlighting the Product Moves smart "
+"button with a red box and arrow"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:74
+#: 3af340b62d0042de8012cf7458a07fed
+msgid "Click the **Product Moves** smart button in the upper control bar."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:75
+#: 63358baff9ae49b287496d60243e4a2d
+msgid ""
+"CURQ redirects to the filtered stock movement register documenting the "
+"physical transfer out of warehouse inventory."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:77
+#: 04cb764f9b814cf5809b5bb24dbac30d
+msgid ""
+"For more details about the validated scrap form and header smart buttons,"
+" see [**Validated Scrap Order and Smart Controls Data Dictionary"
+"**](../settings-and-fields/03-physical-inventory-and-scrap-field-"
+"definitions.md#4-validated-scrap-order-and-smart-controls-data-"
+"dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:81
+#: 75b3dbc2d16c41f98924fa7620834500
+msgid "2.2 Audit Stock Movements in Moves History"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:83
+#: 66c4fa6375f2492fafc7002b688f1210
+msgid ""
+"CURQ displays the **Moves History** register filtered to the active scrap"
+" reference:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:85
+#: c4cf49ad4147493ba2d7bf3565706df1
+msgid ""
+"![CURQ Moves History register displaying Date, Reference SP 00001, "
+"Product, From WH Stock, To Virtual Locations Scrap, Quantity, and Status "
+"Done](../media/038.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:85
+#: dadec93d8c404f6da69bcc1fc4df53a3
+msgid ""
+"CURQ Moves History register displaying Date, Reference SP 00001, Product,"
+" From WH Stock, To Virtual Locations Scrap, Quantity, and Status Done"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:87
+#: 21fa7a3bcf2144bd83cd1163da8ac529
+msgid "**Verify Double-Entry Movement Attributes**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:88
+#: df0fd63e15c5484eb00c626899012b02
+msgid "**Date**: Execution timestamp *(e.g., `11/06/2026 15:15:55`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:89
+#: 0606153e9a064b45ab03201d4879329e
+msgid "**Reference**: Direct link to originating scrap document `SP/00001`."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:90
+#: 7573c9fdf68743d79812eb0473fb70d5
+msgid ""
+"**Product**: Specific inventory item transferred *(e.g., `Fair Phone 5 "
+"(Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:91
+#: b864a3abccd14769a7e46a4ef998490c
+msgid "**From**: Source internal storage location *(e.g., `WH/Stock`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:92
+#: 95fc395b2110423b8ba471f797f7f980
+msgid "**To**: Destination scrap location *(e.g., `Virtual Locations/Scrap`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:93
+#: 93a793969e8f4b92abc7fc226db8d157
+msgid ""
+"**Quantity**: Displayed in red text *(e.g., `2.00 Units`)* reflecting "
+"physical inventory deduction."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:94
+#: c48a5242648942b8b39f767fb4d787f0
+msgid "**Status**: Confirms finalized execution with a green **Done** badge."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:95
+#: e1ef6b56d0c2460387e591a194b6c0b8
+msgid "Click anywhere on the table row to inspect the granular stock move record."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:97
+#: ebd7649b7de5442eb491168a17b14fac
+msgid ""
+"For more details about the columns and stock movement entries on the "
+"moves history register, see [**Scrap Moves History Register Data "
+"Dictionary**](../settings-and-fields/03-physical-inventory-and-scrap-"
+"field-definitions.md#5-scrap-moves-history-register-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:101
+#: 5c4dfbb0d0234304b3e2426c2f0e5c72
+msgid "2.3 Inspect Individual Stock Move Record Attributes"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:103
+#: 422026e1b3cc45c48fa601f1c58cedc5
+msgid "CURQ opens the individual stock move form detailing operational execution:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:105
+#: 09c26e7d7d314a678a3435ae21fb2f54
+msgid ""
+"![CURQ Stock Move form view for SP 00001 showing move status pipeline, "
+"Source, Quantity, and Done By warehouse specialist](../media/039.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:105
+#: 5c7dc9925e4149deb4a402915017fdee
+msgid ""
+"CURQ Stock Move form view for SP 00001 showing move status pipeline, "
+"Source, Quantity, and Done By warehouse specialist"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:107
+#: b6856fc4c8d74af789438605246fcfb5
+msgid "**Stock Move Lifecycle Pipeline**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:108
+#: f003565194b6413b9199b58dbc973c32
+msgid ""
+"The chevron bar tracks move progression across **New**, **Waiting "
+"Availability**, **Partially Available**, **Available**, and **Done**."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:109
+#: abf719813e2d40a9ba91758715dc2b04
+msgid "**Move Execution Details**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:110
+#: 6669de91449142839110bb1c5f37f94f
+msgid ""
+"**Date & Reference**: Confirms the execution timestamp and system code "
+"*(e.g., `SP/00001`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:111
+#: 977f4c3bf1ad438eb4913afbbb2d3c04
+msgid ""
+"**Source**: Displays originating operational document reference *(e.g., "
+"`SP/00001`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:112
+#: 72f01a996bb9410c883d659fb95f838a
+msgid "**Product**: Catalog item description *(e.g., `Fair Phone 5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:113
+#: 204cd1612feb405da8252ff3e2d4e991
+msgid ""
+"**Quantity**: Exact count of physical units transferred *(e.g., `2.00 "
+"Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:114
+#: bb08d54a993c40de831f115fd7565880
+msgid ""
+"**Done By**: User avatar logging the warehouse specialist who validated "
+"the physical movement."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:116
+#: 1ba1eb9d7d2143c4b1f5c6984433aff3
+msgid ""
+"For more details about the lifecycle pipeline and movement fields on the "
+"individual move record, see [**Stock Move Record Form Data Dictionary"
+"**](../settings-and-fields/03-physical-inventory-and-scrap-field-"
+"definitions.md#6-stock-move-record-form-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:120
+#: 2a7f926c58494d81b46ea10d8fc66afc
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:122
+#: d68c2d3333aa4b7fabaa818e964c0198
+msgid ""
+"[Physical Inventory and Scrap Field Definitions](../settings-and-"
+"fields/03-physical-inventory-and-scrap-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:123
+#: ef7591ce91c24cc088863462ab57dcc8
+msgid ""
+"[Conduct Physical Inventory Counts and Adjustments](./07-conduct-"
+"physical-inventory-counts-and-adjustments.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:124
+#: 15f9076e89124ede98d76a640d3147f2
+msgid ""
+"[Manage Replenishment and Automated Reordering Rules](./09-manage-"
+"replenishment-and-automated-reordering-rules.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:125
+#: 59a6666f998446219894855dc86d55de
+msgid ""
+"[Replenishment and Reordering Rules Field Definitions](../settings-and-"
+"fields/04-replenishment-and-reordering-rules-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:126
+#: 2f92d55ec6e64944b2b0d56a58ab4e26
+msgid ""
+"[Stock and Location Reporting Field Definitions](../settings-and-"
+"fields/05-stock-and-location-reporting-field-definitions.md)"
+msgstr ""
+

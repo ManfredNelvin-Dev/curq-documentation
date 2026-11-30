@@ -1,0 +1,797 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:1
+#: 26b6cd1d57bc4b689388f43a0745230f
+msgid "Warehouse Operations and Transfer Field Definitions"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:3
+#: b1bbd208e19544278e0a8b585a01e068
+msgid ""
+"This document provides a comprehensive data dictionary for the CURQ "
+"Inventory overview dashboard, operation cards, inbound receipts, outbound"
+" delivery orders, and detailed operations line items."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:7
+#: ab0cd4e10e1d417394097e050ee68ba3
+msgid "1. Receipts List Register Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:9
+#: 46dc306d8ec74134bc9bb6c1f3207f8f
+msgid ""
+"The receipts register aggregates all incoming warehouse transfers from "
+"suppliers, both in comprehensive views and filtered ready states:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 38a7e956241942b5ae673f2c734c4e14 3e766204fa2543138d25384f68530ecf
+#: 8323b08c682449988848244729ca9c47 85c3f2393be9453cb21198146cad95e5
+#: c338e381265d47a7ba0f4998a31ba772 fda62022056d42a991f079fdf82679c0
+#: fe7d1e4080604d038f6a4eafe2155674 ff95a3e650524ad78a741bdebdba04ce
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 5e9d0e165cda42ec8f814cbfc6e7bc22 6b85fff661614767bdad54b156fbbe23
+#: 8c49e65cf479445ea226f953eac39d6e b9b8fab54d314d4595a2ec1853ce2b39
+#: c7987959c6e641769d39fb2be7c02ad8 cf1cbd430fbb4bdb8d0a858ef1e9b4e6
+#: f33a5b4377a54d93a8d77919c83b6175 f795305e77f6416bb5078d4c92b19b07
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 32169e4bd55741c5a4a4f8b7aeaa5795 875bd2b80fac475da2a8c4e3cafb73ed
+msgid "**Reference**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: ffce373385854d7f8893c8d211cc0849
+msgid ""
+"Unique alphanumeric tracking code assigned to the transfer *(e.g., "
+"`WH/IN/00070`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: cba0f02d28e14f6c9cbe74f198287e32 ef847dce82614a32b6d947f232dc35a4
+msgid "**Contact**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 8efda8d7219a4c66b4eef9e899964e44
+msgid ""
+"Commercial entity, supplier, or specialist associated with the delivery "
+"*(e.g., `Acme Technologies`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 530fcf2b1eac4426849d3a7ec2862cbb 8ce5efa0f2114c0fa284e3b16ce9c0e0
+#: 9709b7dfa72c4686beb705dc9fb3c01d a3ea00aa43e04f72a5bd34fe36433bbb
+msgid "**Scheduled Date**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: c50a146b92ca4c7992109013498b331a
+msgid ""
+"Target arrival timestamp, styled in red text when delivery has passed due"
+" date *(e.g., `6 days ago`, `4 days ago`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 0be280cd6ab24b3b91c993dd6d84f0ea 1c39a1adb00e4ecba5091aa911f283c5
+#: 7d56c6a81062492fb5fd2b0ed4765d30 9d13c8fe5a8d429283e309ca1f0bb88a
+msgid "**Source Document**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 1dcf72c3b8bf46ae8280c468112489bd
+msgid ""
+"Originating procurement or sales document establishing the order baseline"
+" *(e.g., `P00093`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 33abbdd0afcc4281932e66948d397a17 4ecc73fe4d1744c7bed195c302f4ace9
+msgid "**Status**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: c446a41088864fa58d560b93ad5c0d4b
+msgid "Operational lifecycle stage badge (*Ready*, *Done*, *Cancelled*)."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 489ad4745287492492a5cab0f6397391 c1e934b0c0e74496bedab59ca01c4d03
+msgid "**Label Print Status**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 44806811ae6242fbaabbc8a7e65dd0b6
+msgid ""
+"Indicator tracking whether physical barcode pallet labels have been "
+"generated."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:22
+#: d182850f093247bf8ef11c168accd96c
+msgid "2. Receipt Form Header and Action Controls"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:24
+#: d76f422149464287aaaacbdb8a2a1ca2
+msgid ""
+"The receipt form view provides execution controls, status tracking, and "
+"relational smart buttons:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:26
+#: 890b2aafc6ee4cd2a91eeb0ca07cbd3b
+msgid "2.1 Receipt Header Fields"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 0cd0c227462e433fad0577752ded775d
+msgid "**Receive From**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: f0d85d975a264070b994223d99f3f9b1
+msgid ""
+"Supplier or vendor delivering products *(e.g., `Acme Technologies`, "
+"placeholder `e.g. Lumber Inc`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 88b7a8728b834532b41b390301ec37fe 95b36fcf1a814fb386c8a47b43a3dfad
+msgid "**Operation Type**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: ec2da0eb3f2945e2b7ae11136c2d5e68
+msgid ""
+"Warehouse routing pathway governing source and destination defaults "
+"*(e.g., `My Company: Receipts`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 39ec77db3c5d4910a0fd46d44dfbab30
+msgid "Planned delivery timestamp for dock scheduling."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 7940359fc4a5431da82d3cffd7274cbd
+msgid ""
+"Reference code linking this transfer to purchase orders or external "
+"shipping notes *(e.g., `P00093`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:35
+#: 311c94114f934bdba07c6b964a241b15
+msgid "2.2 Header Action and Smart Buttons"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 580c8d33b665494aa7fb0ea66f914d60 65b3a7b74ee44a619da977baa5bb5c1d
+#: 8306a3a0d5684f6f9782180b001c79f1 98e62888ae59412a9416215311707445
+msgid "Button"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 011db88254ee4e2eac24be9207f35cd9 160677e3214140c3aec5b83edecf1e3c
+#: bc793e204b474c32869b4315d69ab9cf f04da08c91e94e4094de39d4eefb1107
+msgid "Behavior"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: bcaa73f4c5e64006a45c01801eabd72c
+msgid "**Mark as Todo**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: d846200379ca43fcbb8b4d74bcbdf00b
+msgid "Advances a draft receipt to active `Ready` execution status."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 0982e2dee4c64838808c1c2e16464e75 29abddde07754266966b745aa70e9423
+#: c42c836ce1144460824f04067b3a2d7f
+msgid "**Validate**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 0f4ea69df5d848b692fc3bd3b78fc020
+msgid ""
+"Commits physical intake, updates on-hand stock balances, and finalizes "
+"stock moves."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 068b0d545ffc43f5adf4ab7c16dfc0d8 0c9bb712bc0e476c860dff6b0508c54c
+#: 85d28cb2b3d842bb805f4bfb74a78926
+msgid "**Return**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: da7ed636ddf244089d8611a2af075a7b
+msgid ""
+"Launches reverse logistics to generate an outbound return picking to the "
+"supplier."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 1320a1ad58e84ef3a061383f8f1b3124 bef90bf62991417b807da6dd4cd2683a
+#: ed53f3c3041646c89dd82e3c71b09617
+msgid "**Cancel**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: ccf4da8895ba47c4a08f9b3aec87d072
+msgid "Voids the transfer record without modifying warehouse inventory."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 343acb16aee24bec8bc7f1bf5fb81121
+msgid "**Moves Smart**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 52a2950917684e56b47ada2395e4d2f7
+msgid "Opens individual underlying stock move records linked to this receipt."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:47
+#: 556dcd0f4e8c4dfab3e247e0b34e061e
+msgid "3. Ready Inbound Receipt Form and Operations Tab Definitions"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:49
+#: dabb868fbc5e41deb98548e53091474c
+msgid ""
+"When an inbound transfer reaches the `Ready` stage, warehouse staff "
+"inspect ordered demand against physical counts:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:51
+#: 8675406f24a5408e96e07788c93b4fd7
+msgid "3.1 Operations Tab Fields"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 99bd55c5be664af286578b193a5b16f8 b470d5b628e24a7b9f8986c1b8c5c55b
+msgid "**Product**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 167c327e50594a1f88321ec82b362139
+msgid ""
+"Catalog item being received into warehouse storage *(e.g., `Fair Phone 5 "
+"(Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 4e62a653ace649b09b81434d4670dd17 a3c184f2bba44b94b188b1fb5b1ab846
+msgid "**Demand**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: ba3557d5068543f49b3f5d31fb5ad7d4
+msgid ""
+"Total expected product quantity scheduled for delivery on the purchase "
+"order *(e.g., `4.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 11321cdc4da64778954433945e08dc8f 16faf512b2f94eb9a7915d08e2a7b9a2
+msgid "**Quantity**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 6e62ea953bc34ec6b8799e45403f74fd
+msgid ""
+"Actual physical quantity counted and accepted at the dock *(e.g., `4.00 "
+"Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 0c6f7cd971fe49bfa9f8062621b77d7a ffceb696a1ca47da881e2ec8f02b4287
+msgid "**Unit**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 897cc477766249b0aacac26140b9913c
+msgid ""
+"Standard Unit of Measure applied to the product quantity *(e.g., "
+"`Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:62
+#: d4bc9e2fdd9f42e9af071507aa40eb33
+msgid "4. Receipt Validation Action Controls"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:64
+#: 0f1a71fe816246349b3ea33a591093a5
+msgid "The receipt validation control bar coordinates stock intake execution:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 42391a2738364fe5a136240687a60f9b
+msgid ""
+"Commits physical receipt, moves stock into `WH/Stock`, and posts "
+"inventory valuation."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: afa52c78703844c08287b28c6552f94c fcc25b03c069479ea8e07c345e24a137
+msgid "**Print**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: fda325ba4f76421aa6d475ed745b4ba0
+msgid "Generates and downloads the Receiving Slip and pallet barcodes."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: ca76d8cba8614b16ade96c3ddf096d0f
+msgid "Creates an outbound return picking to the supplier for rejected units."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: d0971d30e95a415ebaf8ec647653a3f1
+msgid "Cancels the transfer and releases planned receiving capacity."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:75
+#: 8bcd4bdf0b2642d186ab261aa0d359a2
+msgid "5. Additional Info Tab Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:77
+#: cf9ed09b437f48458b799bc653a0de11
+msgid ""
+"The **Additional Info** tab captures freight parameters, tracking "
+"numbers, and corporate governance:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: cf7c66c0a02947b5a07e6a9fc5c1017f
+msgid "**Carrier**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: c097c5954be74bbeadf858edaf8e3625
+msgid ""
+"Third-party freight carrier or delivery service handling physical "
+"transportation."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 51ae1ea766fc45da8babe193c678872d
+msgid "**Tracking Reference**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 7e3848f5c03e4d958b5bd3a0695a8535
+msgid "Waybill, bill of lading, or tracking number provided by the carrier."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: c9fdf70d48f943ca9b74502b858bb106
+msgid "**Weight**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 5d127dacb84649ddb42ea212f94fa397
+msgid "Measured net weight of the delivered goods in kilograms."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: c3cd234c7fb7467ba5dd292743cbe4b5
+msgid "**Weight for shipping**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: aec22a3e7b2646eb8a5a93ef3b85a46d
+msgid "Total freight gross weight including packaging and pallets."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 2d9574162b454250a1cc1d6f7974dc8a
+msgid "**Responsible**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 0957762f4e544a79936b139716eea7a9
+msgid ""
+"Assigned warehouse specialist or procurement lead overseeing delivery "
+"intake."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 78835c48088841a190fdc7ee13cbc878
+msgid "**Procurement Group**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: a771ee9f6e9f49c59fb11bddb0eced33
+msgid ""
+"Relational link coordinating multiple transfers within a shared supply "
+"group."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: a3fbe2965111432c85eeecbcd861f51c
+msgid "**Sales Order**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 032d6d23eca64517858cb90ab7007851
+msgid ""
+"Connected customer order when items are received for direct cross-docking"
+" or reserved sale."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: bfcae4592fdd418586819610d9a38408
+msgid "**Project**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 546a1b4ffca646988b3e033219f830df
+msgid ""
+"Relational link associating received stock with a specific project "
+"workspace."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:92
+#: 455d7d409ef943508015fa6e57bb58fe
+msgid "6. Note Tab Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:94
+#: ef0a8a12f8ce40e582f3cddb666e0f01
+msgid "The **Note** tab communicates internal warehouse guidance:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 17d5fdd601be456ea11aae6ed1a34354
+msgid "**Internal Note Text Area**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 118d8b439d3a41e6b7cfa20d44a609a5
+msgid ""
+"Freeform text editor for recording handling instructions printed on "
+"Picking Operations sheets."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:102
+#: 4a21fb5f076a42a4bb992924e8a8bf63
+msgid "7. Delivery Orders List Register Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:104
+#: 1016538c16a34ddf82ce9fa110df3a70
+msgid ""
+"The delivery orders register aggregates all outgoing customer shipments "
+"requiring warehouse fulfillment:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:106
+#: fe1f20c2a68f432e98863c1a3aaf3caa
+msgid "7.1 Register Columns"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 9c96e4fafb4443e193375e7e224ef608
+msgid ""
+"Unique alphanumeric tracking identifier assigned to the outbound transfer"
+" *(e.g., `WH/OUT/00069`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 7df6d4b5158a476aa7f09159322258f8
+msgid ""
+"Customer, buyer entity, or commercial partner receiving the goods *(e.g.,"
+" `John Doe`, `Acme Technologies`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 194039f87dab425293710204a8123fe5
+msgid ""
+"Target dispatch timestamp, displayed in red text when fulfillment is "
+"overdue *(e.g., `18 days ago`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: f1365f0eb5a74725bd5d01ec167b9489
+msgid ""
+"Originating customer sales order establishing the fulfillment commitment "
+"*(e.g., `S00042`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 634439400a804214852b573bc62818aa
+msgid ""
+"Operational lifecycle stage badge (*Ready*, *Waiting*, *Done*, "
+"*Cancelled*)."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 684cb16772e644cd8feb35579ec6b700
+msgid ""
+"Indicator tracking whether physical parcel or pallet shipping labels have"
+" been printed."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:119
+#: 2ceffb765009471d90cbaf32b6ec52e9
+msgid "8. Delivery Order Form Action Buttons and Smart Controls"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:121
+#: 319682fe9de74818998009340ac6d9f6
+msgid ""
+"The delivery order form view coordinates picking verification, stock "
+"validation, and shipping documents:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:123
+#: 5371bd8baa6d4b49b96ff3f9161514e4
+msgid "8.1 Delivery Action and Smart Buttons"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: d941b6dbb69141ba8691330cf114d4b8
+msgid ""
+"Commits outbound dispatch, deducts stock from inventory, and completes "
+"the stock move."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 73874746327e45e5938bd19790cee71e
+msgid ""
+"Generates and downloads the Delivery Slip, picking operations sheet, or "
+"parcel labels."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: cdba9751284744e0b3d2a61e47a9b07d
+msgid "Generates an inbound return transfer when goods are rejected or exchanged."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: f0935906a0e54b6aa273e7ad4f8df4e6
+msgid "Voids the transfer record and releases reserved warehouse inventory."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 0e216f2f78bf429ca3fafc8dcaf54adc
+msgid "**Moves**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 1c6e2d53b6e34158ae7cf2a2ae6fb649
+msgid "Opens individual underlying stock move records linked to this picking."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: e3f6c5c54e9b40bdbe237b9150e0d372
+msgid "**Valuation**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 2daa694a7baf4b0295afaed52b52fb36
+msgid ""
+"Opens automated inventory valuation and cost accounting entries for this "
+"delivery."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:136
+#: b5462ad666ae4599a5d0bec74f21206a
+msgid "9. Delivery Order Header Fields Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:138
+#: f08798e584cc4a7ca49f5299f9b0fe86
+msgid ""
+"The form header captures customer shipping destinations, operational "
+"deadlines, and stock availability metrics:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: eb80036f218543368cab780ed545730b
+msgid "**Delivery Address**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 7e77239d5e90434e9380692119917031
+msgid ""
+"Commercial destination address for the customer recipient *(e.g., `John "
+"Doe`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 77d7d9131abe45b585bc5578c918239a
+msgid ""
+"Warehouse routing pathway governing outbound fulfillment defaults *(e.g.,"
+" `My Company: Delivery Orders`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 4dbabbcf2fef48fa8147ed9b561a992b
+msgid "Planned target date and time for shipment departure."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 6a55bc95199c41949629e0e3e8da324a
+msgid "**Deadline**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: fb29ff69acc64393a3fc8929d2e3b6cd
+msgid "Hard operational delivery threshold agreed with the customer."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 974014f33be0487a9f84a3299f13aa6f
+msgid "**Effective Date**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 654d9674cddd4877a93a14c9417c1a1f
+msgid ""
+"Immutable timestamp recording the exact date and time shipment validation"
+" occurred."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 01cf574ebe1a4eeb9fb2f34f1c8194b0
+msgid "**Product Availability**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 5d6d8658b4e14becb195cb15512dcfcb
+msgid ""
+"Real-time stock reservation indicator displaying **Available** in green "
+"when stock is ready for picking."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 3ccdd49d59e549d58d60cb9f7c0dae29
+msgid ""
+"Reference code linking this transfer directly to the originating sales "
+"contract *(e.g., `S00042`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:152
+#: c0fdafe135114311a9d39bbf83656fa5
+msgid "10. Operations Tab Line Item Definitions"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:154
+#: 0ebbe2795e294d478b76892cce428a14
+msgid ""
+"The **Operations** tab captures product lines, customer demand "
+"quantities, and picked units:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:156
+#: 1f2906d97b824c7aaa527ad662a37dc9
+msgid "10.1 Operations Tab Fields"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 842ca03710c24cd7bb6951c8f3647fb2
+msgid ""
+"Catalog item description and SKU being picked for shipment *(e.g., `Fair "
+"Phone 5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 678321fae69142308e44a170346ac63e
+msgid ""
+"Total product quantity requested by the customer on the originating sales"
+" order."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: a3e7d89f78a747a1b05689569741d62c
+msgid ""
+"Actual physical quantity picked, verified, and staged for packing and "
+"dispatch."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 52a280cc874c45a28f2ff27725176931
+msgid ""
+"Standard Unit of Measure applied to the product quantity *(e.g., `Units`,"
+" `kg`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:165
+#: 2d38f1626a5340068c2229100e29a307
+msgid "10.2 Line Action Buttons"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: f07a89260b1049d0826851627a29f768
+msgid "**Delete Row Icon**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: b193aa13e829414298a0f6b1b537f566
+msgid "Clicking the trash can icon removes a product line before validation."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 2375c9850f2045868c8762e776fd73b1
+msgid "**Add a line Control**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md
+#: 52dd42c0fd0f4c10ad14d3275a2bb6cc
+msgid "Inserts a new editable product line into the shipment table."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:174
+#: 07ff1a5dd16144f0a4cc553212348491
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:176
+#: c9603d7abbb4463faff637bee2af72c8
+msgid ""
+"[Navigate Inventory and Manage Stock Operations](../getting-started/01"
+"-navigate-inventory-and-manage-stock-operations.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:177
+#: e8b17d6973f947558be79263a6b3e134
+msgid ""
+"[Fulfill Sales Orders and Process Deliveries](../getting-started/02"
+"-fulfill-sales-orders-and-process-deliveries.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:178
+#: b5f387685e404f98bbcf34a9c597075d
+msgid ""
+"[Process Inbound Receipts and Vendor Deliveries](../task-guides/02"
+"-process-inbound-receipts-and-vendor-deliveries.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:179
+#: c872170a2c02406ab83e1776f68632bc
+msgid ""
+"[Process Outbound Delivery Orders and Customer Shipments](../task-"
+"guides/03-process-outbound-delivery-orders-and-customer-shipments.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:180
+#: 54b16e4616274c8b82882566129a5e63
+msgid ""
+"[Understanding Double-Entry Inventory and Stock Flows](../core-"
+"concepts/01-understanding-double-entry-inventory-and-stock-flows.md)"
+msgstr ""
+

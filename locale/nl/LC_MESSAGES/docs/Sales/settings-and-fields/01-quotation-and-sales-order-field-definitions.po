@@ -1,0 +1,805 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md:1
+#: 74dcb9fc1ce44744a6e36b00dfde3ddf
+msgid "Quotation and Sales Order Field Definitions"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md:3
+#: 49dc9eb8aaa74ff1bf868a6550c987bd
+msgid ""
+"This document provides factual specifications and data tables for all "
+"header fields, order line columns, other info options, and status "
+"lifecycles on quotations and sales orders in CURQ 18."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md:7
+#: 2d4587cd6eeb442dbe8ccdb02ba1a6fc
+msgid "1. Quotation Header Fields"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 669a72d912d442e89c8cfcb510d01ae1 a79363287a7147ccb704ba6ec910d74b
+#: da30d3da79614f3d9954bd50ae6c0f51 e295d21836e844e2894377e86f832a15
+#: fe0196fb9c044231a837f13f8ab3ed48
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 2f8db5bd05d84897b383f0771e819d80 7bf7b404a2874dcca670bd8d9d6df72a
+#: bc8a9107c905479d8f9856a399a36378 cc0d15c6b890499c86cf7e09bf3ddb71
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: e4b85dfbb85d497881fc4fa44a527812
+msgid "**Customer**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: e6d56f6cc8b048eea10a8d883ce042f6
+msgid "The business partner or individual purchasing the goods or services."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: fbbd3415f5614e1b8b90d2e07dc49597
+msgid "**Invoice Address**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 2b49661bf88347a5a1cf0f90c3c8eaf5
+msgid "The billing entity and physical address rendered on customer invoices."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: fe537a8ae80147f390837de8f9561647
+msgid "**Delivery Address**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: d4cf7f3d49374144a2363ace017dee8f
+msgid ""
+"The physical shipping destination for warehouse dispatch and delivery "
+"slips."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 1c5dc1d7d99d4b5db4857e013fa053db
+msgid "**Quotation Template**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: bc6f4dfde25a4bddbb492ce3ea72a26b
+msgid ""
+"Preconfigured template that loads standard order lines, optional items, "
+"and expiration periods."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 0aad3d7589744404b7618411936f7ca9
+msgid "**Expiration**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 8efd0c7732d54cc3922ee914de8a2510
+msgid ""
+"Deadline after which the customer can no longer accept or sign the "
+"proposal online."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: d399584d5bcc44659f6c49e225185773 eb6ced6cfd5d4f6e8ddd77a4d6da668f
+msgid "**Pricelist**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: e6fb7a1399914afeb54443c4e3710f7e
+msgid ""
+"Currency and pricing rule schedule applied to calculate line item unit "
+"prices."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: b699e960a8f64ec1bce5f2663bea010a e65a16ad3a934faeb89889b7a459c026
+msgid "**Payment Terms**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 6c8b1a99e7ae47ed9ddf63e438f0aa1f
+msgid ""
+"Contractual payment due schedule *(e.g., `Immediate Payment`, `30 Days`, "
+"`End of Following Month`)*."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md:21
+#: e5322cbc63084553ab5b5ce39ad299a5
+msgid "2. Order Lines Table Columns"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: b45eae3f5b90400aa7d76167fcfc7074
+msgid "**Product**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 97fc6f344b294f418add213829d3f5a8
+msgid "The specific catalog item or attribute variation being sold."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 8dc05420eff14af3a426406f1a9eb5e6
+msgid "**Description**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 5f17acd99e4c48309b74be5b991b89fb
+msgid "Client-facing item name and line details printed on PDFs and portal views."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 07ed8fcd3e9e48e0bc718185f33b2b8c
+msgid "**Quantity**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 6862dd0d10ce40689a448c1df62aef48
+msgid "The number of measurement units being sold."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 9526c0e41a174d54b31bfbad135acd85
+msgid "**UoM**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: f199dbadf1d24d9a9080206e0d5565ab
+msgid "Unit of Measure for the line *(e.g., `Units`, `Hours`, `Dozen`, `kg`)*."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 371334ce53624276a15f47077865b912
+msgid "**Packaging**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: a35e8a2beaf4430c8de3590f56a02330
+msgid "Physical packaging container standard *(e.g., `Box of 10`)*."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 77bec219a86141eb80fffc0a9039c63a
+msgid "**Packaging Qty**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 616069cc63d044e8a1fb7b03235097e5
+msgid ""
+"Number of packaging lots ordered; multiplies the unit quantity "
+"accordingly."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 8a34e08d0d764a90ac6e6e461b7c6741
+msgid "**Unit Price**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 7f4db48dff7a4842bcf1269e2c73aed0
+msgid ""
+"Unit selling price excluding taxes, derived from base catalog price or "
+"pricelists."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: ddcedcf6af124fbb8a2b2613a733e6fe
+msgid "**Disc. %**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: cc386ade85f74025947ef829e48a9d88
+msgid "Percentage discount deducted directly from the unit price."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: e383c104d1a24de8a877fed66d7e074f
+msgid "**Taxes**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 8ae00c7539fc4586887bfa16a3150264
+msgid "Applicable sales taxes calculated on the line subtotal."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 80c2bcd5920a474dbff032f932fde6cf
+msgid "**Cost**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: d6238ba8ec0947d59bd2343945913d05
+msgid ""
+"Procurement or replacement cost per unit (available when Margins is "
+"enabled)."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: f92da1b74e2943dbbf5cef66c2caf199
+msgid "**Margin**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: c50114a7e48b439cb0d0db7b4d3b4675
+#, python-brace-format
+msgid ""
+"Gross profit amount per line: $(\\text{Unit Price} - \\text{Cost}) "
+"\\times \\text{Quantity}$."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: d03df62b5888445f98942d267006ef6e
+msgid "**Margin (%)**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 4366c45f50484f9da855ddb935d41fd0
+msgid ""
+"Line gross profit percentage: $\\frac{\\text{Margin}}{\\text{Line "
+"Subtotal}} \\times 100$."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 5f575ce7e1a442f5b3646e7bf0150c26
+msgid "**Amount**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: c4de9ae56270434fa249d3ac1f387a26
+msgid "Net untaxed subtotal for the line after applying discounts."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md:41
+#: 9d410e7d184e4a459100fd6753247619
+msgid "3. Other Info Tab Fields"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 29f6dad071d6464db946a0011dd667e4
+msgid "**Salesperson**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 39b82fd160884db084799a242404a688
+msgid "The commercial representative managing and credited for the transaction."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 3325b2e5e1b04c6b9fbf023faf82c0d1
+msgid "**Sales Team**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 53a57cb2ef68486aacf24d1c2731b6cd
+msgid ""
+"The organizational unit credited for the transaction in revenue "
+"dashboards."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 8e694222a2ea4d0498e95e43bb990506
+msgid "**Company**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 5656e7bced83424f8d6e312f27d8908c
+msgid "The multi-company entity legally issuing the commercial document."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: c05da0e081554c359bda9dde0e58bfe6
+msgid "**Online Signature**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 5b7aedcb55fb4c4488f27d169ad94ccf
+msgid ""
+"When enabled, requests digital client signature in portal to confirm the "
+"order."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: cd0c3bdd4e174f75ae994c0a52088405
+msgid "**Online Payment**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: e682c71d1cdd4a75a778424f2c47ec76
+msgid ""
+"When enabled, requires an online deposit or full prepayment to confirm "
+"the order."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 7d074566075648df875b091cc9ef269b
+msgid "**Prepayment Amount**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: c2dc3ebe22e846cf835e55548dc07ad2
+msgid "Required deposit percentage *(e.g., `20.00 %` or `100.00 %`)*."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: cd12d83b33be4fd39b785dc215a8b8f0
+msgid "**Customer Reference**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: e5782714ce55434eaa044a33bb96c796
+msgid "The customer's internal purchase order (PO) number or reference code."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 9d06e2162e5f47cfbd15749e5e45f1aa e0297f03fd7444bbae1ff98b45277c53
+msgid "**Fiscal Position**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 60eb3176e5c04bd28a878570260717e4
+msgid ""
+"Automatic or manual tax mapping rule for tax-exempt or international "
+"customers."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 9aeb4f7b663e4fce8a3dab0524663bba
+msgid "**Invoicing Journal**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 4a1fc526c9104018a29772bc488ebb37
+msgid "The financial journal where resulting customer invoices are posted."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: b658d03aeaf04a80bafd3fc06b2d0b7e
+msgid "**Shipping Policy**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 833d65e814134135905897d0a83a6974
+msgid ""
+"**As soon as possible** (partial deliveries allowed) or **When all "
+"products are ready**."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 99c1cbab817d48b196c106f66a116a71
+msgid "**Delivery Date**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: a7dad42d51694b3eaae925cb06668055
+msgid "Target shipment or delivery promise date."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 414f2b682aaa45f88d42154f1bdc3f2b
+msgid "**Incoterm**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 8f53930067034bd4914df09052a5d1aa
+msgid "International commercial trade terms *(e.g., `EXW`, `FOB`, `CIF`, `DAP`)*."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 5580192b3dba41379d1d7b5940536617
+msgid "**Tags**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: a5158a3bfb5f4a41aa1ead4079c049ff
+msgid "Color-coded badges for custom categorization and pipeline filtering."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md:61
+#: abe0df12ce164bbe9e1519e5ab01bc34
+msgid "4. Sales Order Status Lifecycle"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: b55f2dfe0e004756b45ae331704d8d51
+msgid "Status"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 103018df3cda4825b28d0c63fb5843e8
+msgid "Operational Meaning"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 1bbc2f52bc0741cdbd79dee822bd6476
+msgid "Allowed Actions"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: e6d0a0c90bd4409996afd0bedc0ea317
+msgid "**Quotation**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 0e86a0546ff645e7a4d7f92aefd9655c
+msgid "Draft offer under preparation by sales staff. Unconfirmed and unreserved."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 53a97e0e7c654b25a6004a5f72f4470f
+msgid "Send by Email, Confirm, Cancel, Delete"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 5e826b4de6914011b1de2daff0da0b61
+msgid "**Quotation Sent**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: d50b7fcf42ac4102b236a9fdbb30d359
+msgid "Formally delivered to the customer via email or portal invitation."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 52ec46264cb74935afebf6154487ebc8
+msgid "Send by Email, Confirm, Cancel"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 09d4e70837174f65b87f45a1d0a3e14a
+msgid "**Sales Order**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: b37df651efe24f6784b75848bcbd3924
+msgid ""
+"Legally confirmed commercial agreement. Inventory reserved and delivery "
+"created."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: badbbd3260dd4ef4ba270ba873a4f63d
+msgid "Create Invoice, Lock, Unlock, Cancel"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 0bab163b0ce845ab8506cacb42adba24
+msgid "**Locked**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 82c6b5bf2fb24dde9e364b4caa97a0f0
+msgid "Confirmed sales order protected against inadvertent price or line editing."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: c8930f6ba64e41cd9aded69bca8ff92c
+msgid "Unlock, Create Invoice"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: f5698fdc93b24129b9540daf76f9d739
+msgid "**Cancelled**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: e940bb221f424c6b9912afc623bad819
+msgid ""
+"Voided transaction. Delivery orders cancelled and stock reservations "
+"released."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: cfa6612dcc664c109c8db351748ea9f0
+msgid "Set to Quotation, Delete"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md:73
+#: 50fe5ddcb28c41afba835ae8f5dc075e
+msgid "5. Customer Commercial and Invoicing Fields"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: d32cb62ffa49414ca9c52f7955184692
+msgid "**Individual vs. Company**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 083183a16af94f729e71e811e2c277ad
+msgid ""
+"Controls contact hierarchy: Companies hold tax registrations; Individuals"
+" link to parent companies."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: dfd051e55cd54c4192dad91a1d23922b
+msgid "**Invoice / Delivery Address**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 9aa683bdb4fb4859b303887396f88bca
+msgid ""
+"Dedicated destination records for billing accounting and warehouse "
+"logistics."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 271680f40f204d87a119b9f099aa387e
+msgid "Tax mapping rules adapting domestic, foreign, and tax-exempt sales."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 00d2d217441c4ea9a490f1659bce4ce9
+msgid ""
+"Customer-specific pricing schedule, wholesale discount rules, or billing "
+"currency."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 3aedfc0c6d904d33b54b92dfb78aa729
+msgid "Contractual due dates automatically prefilled on quotations and invoices."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 87163d85fa82444cbe7835abeb9ca92d
+msgid "**Sale Warnings**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: cf05791b6b374c04bb98d8a1089c00a7
+msgid ""
+"Alert level on quotes: **No Message**, **Warning** (informative pop-up), "
+"or **Blocking Message** (blocks quote)."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: d27ef13f43674c908dc1cef688253778
+msgid "**eInvoice Format**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 0f631afa61dd4f449e6042d4cbe7ab10
+msgid "Country XML standard *(e.g., Peppol BIS 3.0, Factur-X, XRechnung)*."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: e3cb963ee51c43a0b5f280718e5b82da
+msgid "**Peppol ID**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 24815ec36e0947fd9174e0178a21ce08
+msgid "Customer electronic address on the Peppol exchange network."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 79e8ae3057d14cfebdb54eb91605f560
+msgid "**Auto-Post Bills**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 42e63824094a4373b7bc7ff2d1d80fdd
+msgid ""
+"Automated bill posting policy: *Ask after 3 validations*, *Always*, or "
+"*Never*."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: dd246ab563c144a8a7b30faf5191e7a0
+msgid "**Ignore Abnormal Invoice Amount**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 7ba39ca2175541f584666a25056b0ddd
+msgid ""
+"Bypasses unusual total verification alerts when bills have variable/high "
+"values."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 26dc22b8cebd438eb633f59f2aad5d4b
+msgid "**Ignore Abnormal Invoice Date**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: c2cf1288b2f64894bb4b2db014162c23
+msgid "Bypasses date discrepancy warnings for backdated or advance invoices."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md:91
+#: 989236b7d2a3432598b115872aaa57f5
+msgid "6. Product Master and Category Fields"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: e5495f8e238f4a4b98fe9caabf277398
+msgid "Options / Values"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 9a6520400f0b4d609b224b205cbe0e67
+msgid "Operational Effect"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 75b63f3c46c243028582feb4ed5f9d12
+msgid "**Product Type**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 1190b741793d40bf8f04d8f1f8ae2db4
+msgid "`Goods`, `Service`, `Combo`"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 34a6d644b4b84e689beca0b9273e81d8
+msgid "Governs inventory tracking and physical warehouse pickings."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: c367678ee80f4c66b263d490e64885a8
+msgid "**Invoicing Policy**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 8cfffed1562442dea699b4e42f8fef87
+msgid "`Ordered quantities`, `Delivered quantities`"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: c283ac5d79034153b7b74007c7fe5b77
+msgid "Controls whether invoices generate upfront or upon delivery validation."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 3e06eb6795644c81a865bfa78fbef9d2
+msgid "**Optional Products**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: e759f594ed7d4abd83f115656327f5f3
+msgid "Complementary product items"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 24376b98d22042ce83ef45b5d30bb46a
+msgid "Recommends upsell/cross-sell add-ons selectable on customer portal quotes."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 226cc93abb6f4042af1c23a6a8ada8af
+msgid "**Quotation Description**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 2498c9586f75463fbaf5a891fdfc2bbb
+msgid "Notes"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 914b27e28cc043988eec6a69bc169f34
+msgid ""
+"Custom marketing or technical details printed under product lines on "
+"quotes and invoices."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 4010b24d610b4a198bd1a8d3331bbb0d
+msgid "**Parent Category**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: b4df6172e5964911b7da3cf2206c4a6c
+msgid "Hierarchical tree path"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 022c7b4322294798b488365ef91fd53a
+msgid "Defines parent-child categorization and inherited pricing rules."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: c0d956e36b61477ab9c5eeb4fc4f6b22
+msgid "**Costing Method**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 0ce9a7ea7258489691b88d930e0508a4
+msgid "`Standard Price`, `AVCO`, `FIFO`"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 0e4d019d5ab44146b2b89c567198fc39
+msgid "Establishes mathematical procurement valuation for inventory assets."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 6ab8a4e2d691496b9f7a273285379a27
+msgid "**Removal Strategy**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 42a8050712914180949c173b772e64ff
+msgid "`FIFO`, `LIFO`, `Closest Location`, `Least Packages`"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: ad028233ac214fa98e09e673a5a8f228
+msgid "Dictates warehouse stock picking sequence for deliveries."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: da39c20572364d6f8c753a270cb9a0c3
+msgid "**Reserve Packagings**"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 3df60fd8a3444f0d987a0ce4396cd2a8
+msgid "`Reserve Only Full Packagings`, `Reserve Partial Packagings`"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md
+#: 6a831b4c8d8e4e208d8bbb9dcacb8b63
+msgid "Restricts or permits breaking open packaging pallets and boxes."
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md:106
+#: d8e3b4229ae54bf097e391146817f7fd
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md:107
+#: bb901963bfa7473490a992e456525e2b
+msgid ""
+"[Create and Manage Quotations](../task-guides/01-create-and-send-"
+"quotations.md)"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md:108
+#: 3ebc8b9cbe864161b031cdc5c1c2901f
+msgid ""
+"[Confirm and Lock Sales Orders](../task-guides/03-confirm-and-lock-sales-"
+"orders.md)"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md:109
+#: c47fd36efeea41ab96d854bd87df8b32
+msgid ""
+"[Understanding the Sales Order Lifecycle and State Machine](../core-"
+"concepts/01-understanding-the-sales-order-lifecycle.md)"
+msgstr ""
+
+#: ../../docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md:110
+#: c831988ab382466a9a18eef8099064e5
+msgid ""
+"[Sales Configuration and Delivery Settings](03-sales-configuration-and-"
+"delivery-settings.md)"
+msgstr ""
+

@@ -1,0 +1,310 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:1
+#: 243eae4dfc4f4cc99fc46a4e1e1105b6
+msgid "Understanding Invoicing and Fulfillment"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:3
+#: cd4e5c30df9849d2973737bcb8a416ba
+msgid ""
+"This document explains the commercial logic, financial risk models, and "
+"cross-module synchronization governing invoicing policies in CURQ 18 "
+"Sales."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:7
+#: 6b66216b5056497e914f354d8cf523ec
+msgid "1. The Operational Dilemma: When to Recognize a Billable Event"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:9
+#: 65c35be4d8fd449a9f5b67b4d941ad4a
+msgid ""
+"In commerce, determining the precise moment a quotation converts into a "
+"billable customer liability is a critical balance between cash flow "
+"optimization and operational accuracy:"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:23
+#: fb5c79397b9549ae95547deab5d0ffc2
+msgid "2. Invoicing Policy Architecture"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:25
+#: 16c7ebbbbbf54d8bbcd45d177a025325
+msgid ""
+"CURQ enforces invoicing rules at the individual product level via the "
+"**Invoicing Policy** configuration, directing how sales order lines "
+"translate into draft customer invoices:"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:27
+#: c10e5245fc9e4b4bb7b805f62dac80c0
+msgid "2.1 Ordered Quantities (`order`)"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:28
+#: 4c02532c1d5a4f38a1c4317352ddbcd7
+msgid ""
+"Under this policy, customer invoices are generated based on the agreed "
+"quantity specified in the confirmed sales order, regardless of warehouse "
+"shipment status."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:30
+#: b320a1efbba74be08a193ed51082ef77
+msgid ""
+"**Cash Flow Advantage**: Secures immediate liquidity by billing the "
+"client prior to incurring packaging, freight, or procurement costs."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:31
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:41
+#: 4d321bade79c4a2faaf70f2ee0a89198 90291d56bab04a06bd3bc0b8c16ebd8c
+msgid "**Appropriate Commercial Scenarios**:"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:32
+#: fb2d08388f334a3b93384b9fc81fddca
+msgid "Digital software licenses, recurring SaaS plans, and digital downloads."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:33
+#: f9de10ceaaa04f6e886e6b18e7d432ee
+msgid "Professional services, retainer hours, and consulting agreements."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:34
+#: bb95b445a86b483c9861f9c028ff8928
+msgid "Made-to-order manufacturing requiring upfront customer commitment."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:35
+#: aeeaf561ac504dbb92feb582aff1ad3e
+msgid ""
+"**Accounting Risk**: If supply chain bottlenecks prevent fulfillment or "
+"products are returned, accounting staff must issue credit notes and "
+"process customer refunds to clear unearned revenue balances."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:37
+#: f5524649df17453dbde8f4da8905dacd
+msgid "2.2 Delivered Quantities (`delivery`)"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:38
+#: e1130a36836d4c7dbc823ef10536741a
+msgid ""
+"Under this policy, an order line becomes invoiceable only after warehouse"
+" personnel physically dispatch goods and validate the corresponding "
+"delivery slip."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:40
+#: 30c1706341174b0c9bfda2f2212820ff
+msgid ""
+"**Operational Accuracy**: The invoice precisely mirrors what was loaded "
+"onto the delivery truck. If 100 units were ordered but only 80 were in "
+"stock, the customer is billed strictly for 80 units."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:42
+#: fd4c8036da6e4d5a86011b2deec8f82b
+msgid "Physical goods, heavy machinery, and wholesale consumables."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:43
+#: 49e79a075e06468e865e0bbc6ff4d07d
+msgid "Fragile freight subject to transit damage or warehouse stock variances."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:44
+#: 2c62f704dac948398e477321c99b4963
+msgid "Multi-stage deliveries spanning several shipments over weeks or months."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:45
+#: d89046630a3447cfa3d0b8139d74ae19
+msgid ""
+"**Operational Risk**: If shipping clerks fail to validate delivery orders"
+" in the system, billing is delayed, creating unbilled inventory "
+"liabilities."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:49
+#: 85ff82643a614c7581599c9de7564986
+msgid "3. The Three-Way Cross-Module Handshake"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:51
+#: 027febe3065e4b548fb6115e53b00e2b
+msgid ""
+"A sale does not exist in isolation; CURQ architecture binds the "
+"commercial order, warehouse dispatch, and general ledger into a "
+"synchronized tripartite workflow:"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:63
+#: 0a32814ed87e4ae9a6b2e751c4ccd2ca
+msgid ""
+"**Sales Order**: Captures commercial intent, negotiated prices, currency "
+"exchange rates, and tax jurisdictions."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:64
+#: f8a27be9d2984e85a24d4ca4f64cc6da
+msgid ""
+"**Delivery Slip**: Manages physical warehouse operations, lot/serial "
+"numbers, packaging, and stock location routing."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:65
+#: 86c9bc8205b84e4ea557b33fdee6b9ae
+msgid ""
+"**Customer Invoice**: Reconciles commercial commitments with physical "
+"fulfillment, posting journal debits to Accounts Receivable and credits to"
+" Sales Revenue."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:69
+#: 25d3c29f796b40f0bcfdfbcc18057039
+msgid "4. Handling Partial Shipments and Backorders"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:71
+#: e88212d2b6f645c29fc0a84c5813932a
+msgid ""
+"When inventory constraints necessitate splitting an order into multiple "
+"shipments:"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:73
+#: 0ad038bafd3a48e6b3c89ad12260c65c
+msgid "**First Shipment**: 100 units ordered; warehouse dispatches 60 units."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:74
+#: c9a3487fdebb47469ec0d7886d2ee119
+msgid ""
+"**Backorder Generation**: CURQ automatically splits the delivery order, "
+"fulfilling 60 units and spawning a linked backorder for the remaining 40 "
+"units."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:75
+#: c7277ac66b224d3c97ad11642b725a8f
+msgid ""
+"**Partial Billing**: Under the *Delivered quantities* policy, an invoice "
+"is generated for exactly 60 units, corresponding directly to the physical"
+" delivery."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:76
+#: 95fa83fe42314eb1bb118f6a9168325b
+msgid ""
+"**Final Fulfillment**: When the remaining 40 units arrive and ship, a "
+"second invoice is generated for the final 40 units."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:77
+#: e9c971b54e86465baa00bf86533c585e
+msgid ""
+"The sales order monitors the cumulative balance across all linked "
+"delivery slips and invoices, marking itself fully invoiced only when "
+"`Invoiced Qty == Ordered Qty`."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:81
+#: 54c5dbc9972f429da55b392baeb734f7
+msgid "5. Unbilled Revenue Governance: The \"Orders to Invoice\" Queue"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:83
+#: bd5ad62cfc904770ae965fd24c0c90c1
+msgid ""
+"In high-volume distribution centers, sales representatives should not "
+"manually check every individual order to see if warehouse dispatch has "
+"finished."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:85
+#: f4b564173cf647a99b064c50f897dfe4
+msgid ""
+"CURQ resolves this through the **Orders to Invoice** architectural filter"
+" (`To Invoice > Orders to Invoice`). The system runs an automated "
+"evaluation:"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:87
+#: 91f7f25277d944eaa072eec11fbf5dbd
+#, python-brace-format
+msgid ""
+"\\text{Invoiceable Units} = \\text{Delivered Quantity} - \\text{Invoiced "
+"Quantity}"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:89
+#: 4965e6c0b98f48cdb86ba905926d2f71
+#, python-brace-format
+msgid ""
+"Whenever $\\text{Invoiceable Units} > 0$, the sales order surfaces "
+"automatically in the queue. Finance teams can filter this list at regular"
+" intervals (daily, weekly, or monthly) and trigger batch invoice "
+"generation across hundreds of fulfilled orders simultaneously, preventing"
+" unbilled deliveries from slipping through administrative cracks."
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:93
+#: 06c2aa97b76a464c9c5f0c576e8979e5
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:94
+#: 00843bde80124d5cae35e156a589cde6
+msgid ""
+"[Generate Invoices from Sales Orders](../task-guides/04-invoice-sales-"
+"orders.md)"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:95
+#: 940c3581227043c8be0a247a9077f34f
+msgid ""
+"[Sales Configuration and Delivery Settings](../settings-and-fields/03"
+"-sales-configuration-and-delivery-settings.md)"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:96
+#: fbc57e56141543bbae262a5929dd574d
+msgid ""
+"[Quotation and Sales Order Field Definitions](../settings-and-fields/01"
+"-quotation-and-sales-order-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:97
+#: 535f7fe24c1c42038db636db37c8aa73
+msgid ""
+"[Understanding the Sales Order Lifecycle and State Machine](./01"
+"-understanding-the-sales-order-lifecycle.md)"
+msgstr ""
+

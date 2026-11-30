@@ -1,0 +1,456 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md:1
+#: 5f18f86298c044f99f7d0a90bc96a771
+msgid "Timesheet Line and Sheet Field Definitions"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md:3
+#: 6c8ccd345a3d497ab6e339bfc8626ec7
+msgid ""
+"This reference catalog provides field definitions, operational behaviors,"
+" and validation rules governing atomic Timesheet Lines and periodic "
+"Timesheet Sheets in CURQ Timesheets."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md:7
+#: 571c9042806e43a5a7b14a1f02c8afa6
+msgid "1. Timesheet Sheet Details Tab Fields"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md:9
+#: 458ae4e48753418e9088b7ce696cab14
+msgid ""
+"The following fields define the line-item columns under the **Details** "
+"tab on a periodic timesheet sheet:"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 08d963635624414d991e150d8072e6a4 78b838e23924434a83275f25a2f403b5
+#: 7de99f796ece4537b5329c0372d0f77d 9f61af29150d46c1a46fdd60f6e7f88d
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 5ad3357709584d34b6bdc1eb3371a95d 601d19ba88a64c4ea215f43823d68d04
+#: 9577dfad899d4d3dadf58c7e18587307 afbffbd3704a44a382e4ec7ba1d5629c
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: ddcf4018be4f49b98bdc99c10c3e622b
+msgid "**Date**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 433141383e61418d9dbac48c7e53eb30
+msgid ""
+"Calendar date on which the work was performed *(e.g., `10/26/2026`)*. "
+"Synchronizes with the matching date column on the **Summary** tab."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 53530b895e424283baf54ed894fb077c 8ec4f20e98a6410990e5f7a8534e4159
+#: e355392233c84734b9a60f15fada1c38
+msgid "**Project**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: e0700258a172475c85efe248d00e3bf5 f68abad9d71c47f6aab7de5e45ccd6dd
+msgid ""
+"Target customer or internal project to which the logged hours belong "
+"*(e.g., `Development`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 0a20e219f45a4ddb8e2d861eecc34e02 1a945236d7eb461da608b45005d0b0c2
+#: e6588d3add304d47bf2071909133bf5c
+msgid "**Task**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: a1ce613096b841e585cb5d68d59290e5
+msgid ""
+"Specific deliverable task within the selected project *(e.g., `Backend "
+"development`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 2e0ffe6c6c8d40fd87078290e220ec73 39ec7e8a78aa4b1887d4cc88fa0e02b8
+#: 6da8ca2ed04e4dd7a97a4f7431283faf
+msgid "**Description**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 3ab59fb638334f9f8f48a3c10ef1f8a8
+msgid ""
+"Brief operational summary describing the work completed *(e.g., `Initial "
+"project setup`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 458043a51eed40bb9e647e4f7c0fdc73
+msgid "**Hours**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: acd43bb438a841f490b096b97a8923b8
+msgid "Duration worked on the entry in `HH:MM` format *(e.g., `04:00`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md:21
+#: 491e6ba262074b0092355a5f9b113d77
+msgid "2. Periodic Timesheet Sheet Fields"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md:23
+#: d8916890b7b64e54aa149cef564c23fa
+msgid ""
+"The following fields define periodic timesheet governance containers in "
+"**My Timesheet Sheets** and **Timesheet Sheets to Review**:"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 4ec4306e6088472eb0315311089e59dc
+msgid "**Employee**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: e257bbcee6f740ecb322dd2e012e7bfb
+msgid "Employee whose time logs are aggregated within the sheet."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: b0f1018f464546cb978be094365d371c
+msgid "**Period**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 0e5adeff714b404583e6c7c1be4c0e3a
+msgid ""
+"Human-readable label indicating reporting cycle *(e.g., `Weeks 42, 2026 -"
+" 43, 2026`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 214a88b620c642a48b725cba481df036
+msgid "**Date From**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 6ab98781e4084214910a0391f9eec04f
+msgid "Beginning calendar boundary of the sheet's active cycle."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: b46a7c48b26748aaa71b4540d0424ff6
+msgid "**Date To**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: b8615c908145461a8503e82bdb77f93d
+msgid "Closing calendar boundary of the sheet's active cycle."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: b9050333ad4c41fa9d28c7e3dccd8028
+msgid "**Reviewer**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 1d596536701c44e9826cdf5f1d16f6a5
+msgid "Assigned validator responsible for evaluating and approving the sheet."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: e3c971ac052c4ddda82e9e66413fc15f
+msgid "**Total Time**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: a8e74b404d5c494a99f2c2de814282ca
+msgid ""
+"Cumulative sum of all hours recorded across projects within the sheet "
+"period."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 0e21d0c21bef4ec8a97794bc25dcb36a
+msgid "**Department**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 5689d480e76b4330836daaef2cbc695a
+msgid "Organizational department associated with the employee profile."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md:37
+#: b0ff85971b7c4f20a16704b85e626034
+msgid "3. Summary Matrix Grid Specifications"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md:39
+#: 862e7903e68a4097bb765608e72865da
+msgid ""
+"The **Summary** tab renders a dynamic matrix grid that synchronizes "
+"bidirectionally with atomic line entries:"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: f88d925c57e3498fa8f95712d2a0d8ac
+msgid "Matrix Dimension"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: d115cb97b8354d6aa1196cbbad15cf8a
+msgid "Grid Representation"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: e72e9d5e44d048358d2238a01604a4f6
+msgid "Behavior & Calculation"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 1438e36804074c3c99b8b183a6398549
+msgid "**Row Dimension**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: f55f39470cf04fdc88edd43b8fcb5ed5
+msgid "`Project` + `Task`"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 510d110630244cb6b23c5cfff3964b63
+msgid "Combines unique project and task deliverables into distinct table rows."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 6583ee0ce41948c6936a16a815322d42
+msgid "**Column Dimension**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: d7a6180ebc3644089f2e3c8cd1c510bc
+msgid "Daily Date Columns *(e.g., Mon–Sun)*"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: e77e2481c8e441ec8162d2a3b4ac7fab
+msgid ""
+"Displays individual days within the period. Editing a cell "
+"creates/updates the underlying line."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 590d6312a22549379f4be1b7737c5a46
+msgid "**Row Totals**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 62acebbd412c4ba59e7d535768f1d10e
+msgid "End-of-Row Sum"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 7f9b9dc20e3143d9b1e10a6fb3e07546
+msgid ""
+"Computes cumulative hours spent on that specific deliverable across the "
+"entire period."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 63317b0e2b0f40f4a1eb2759fa3528f3
+msgid "**Column Totals**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 95fb9ac92e2c4e519fabc13ad57e317c
+msgid "Bottom Summary Row"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: cdc113c3a0ab444b9aad2c6d938b6177
+msgid ""
+"Sums total hours logged across all projects for each individual day "
+"*(e.g., verifying 8.00 hours/day)*."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 6c832f07106c4f96867398273d383b9b
+msgid "**Sheet Total**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: cbeadce4106e41e3a7c073fa10c84a89
+msgid "Bottom-Right Cell"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: c43e593a8032496ab5010dc635314f3f
+msgid "Displays cumulative hours for the period *(e.g., `40:00`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md:51
+#: 07e7406198424b68a8bca2d3bf6d0dcc
+msgid "4. Work Timer Session Fields"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md:53
+#: 3cceaf6e4bfb4f7e83c5da640c01b0e2
+msgid ""
+"The following fields configure live tracking sessions in the **Start "
+"work** dialog:"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: f36f32974f79409b837f9d04f063008b
+msgid ""
+"Operational summary describing the work performed during the session "
+"*(e.g., `Server setup`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 9262644f23064bf69574b2d927c62649 f8fc46635d644eb197af354e6c4992d6
+msgid "**Start Time**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 3e16b0df9f4949e99f73304b4c2cbff4
+msgid ""
+"Timestamp when the work session begins *(initialized automatically to the"
+" current date and time, e.g., `10/28/2026 07:41:51`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: f1e40868bf7f4f5fadf0efe1e68b7f07
+msgid "**End Time**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 0c61e8ec4a244877942dac5da5426394
+msgid ""
+"Timestamp when the work session ends *(left blank while the timer is "
+"active and populated upon stopping)*."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: c419de947107420b9f5ee8fe6e144d1b
+msgid ""
+"Target project to which the tracked session hours are billed and "
+"allocated *(e.g., `Development`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 85fe0b9eb0c24932b05eebfe6e8e812a
+msgid ""
+"Specific deliverable task within the selected project *(e.g., `Server "
+"setup`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md:65
+#: 5f6155360b53479b85aa13bfe9d2d185
+msgid "5. My Timesheets List View Fields"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md:67
+#: 8ee88a5fdf56431dbed0fb231cf7d6ec
+msgid ""
+"The following fields define the columns in the **My Timesheets > My "
+"Timesheets** list view:"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 2e69af885b6c454f963264ee860c27bb
+msgid ""
+"Timestamp when the activity started *(defaults to the current date and "
+"time; editable inline when logging past work)*."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 75daa86454624efa85c4fac7909fb367
+msgid ""
+"Specific deliverable task within the selected project *(e.g., `Server "
+"setup`, `Frontend development`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 13d54a259c82459e93e61136aea6f08d
+msgid ""
+"Short operational summary describing the work performed *(e.g., `Initial "
+"project setup`)*."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 96f3fc5231e549768fb83afa9b720b3e
+msgid "**Sales Order Item**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: bf6586846f26471aacb046959559ce01
+msgid ""
+"Linked billable service line on a customer sales order used for time-and-"
+"materials invoicing."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: a3afac0f5fe8423eab0af3b68a0b6c09
+msgid "**Time Spent**"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md
+#: 6873b9592a2a4add806ccc065e299abd
+msgid ""
+"Logged duration for the entry in `HH:MM` format *(e.g., `03:00`, "
+"`04:00`)*, paired with a row-level timer toggle and column total at the "
+"bottom."
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md:80
+#: ff7af4de5032466c9d37ce6325a1c9a1
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md:82
+#: dbac4c27959b4a6da5ad77bd4506ea9e
+msgid ""
+"[Timesheet Configuration and Review Specifications](./02-timesheet-"
+"configuration-and-review-specifications.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md:83
+#: 8db1e77688544e23ab6b8b48c9fb8838
+msgid ""
+"[Create and Submit Timesheet Sheets](../task-guides/01-create-and-submit-"
+"timesheet-sheets.md)"
+msgstr ""
+
+#: ../../docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md:84
+#: 4e5c5d30864a475a91a1e3b8e08df9ad
+msgid ""
+"[Understanding Timesheet Architecture and Project Integration](../core-"
+"concepts/01-understanding-timesheet-architecture-and-project-"
+"integration.md)"
+msgstr ""
+

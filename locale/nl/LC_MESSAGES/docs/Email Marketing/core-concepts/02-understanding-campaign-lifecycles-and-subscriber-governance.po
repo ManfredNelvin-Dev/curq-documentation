@@ -1,0 +1,546 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Email 8fd85e1433ef4035a5aa8c2c5d14ba42
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:1
+msgid "Understanding Campaign Lifecycles and Subscriber Governance"
+msgstr ""
+
+#: ../../docs/Email 60aab76c16084b42a0b5686c01879605
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:3
+msgid ""
+"This guide examines the lifecycle stages of marketing mailings, recipient"
+" targeting models, statistical A/B testing algorithms, and subscriber "
+"compliance governance in CURQ 18 Email Marketing."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:7
+#: b9fecb0dd41b453a8a861236cdf99903
+msgid "1. Mailing Lifecycle Stages"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:9
+#: e722a1ebacde484293cceb04bef7cb9e
+msgid ""
+"Each marketing broadcast moves through a deterministic series of workflow"
+" stages governed by system validation checks and scheduler events:"
+msgstr ""
+
+#: ../../docs/Email 2aa3e62b1f7a470f85fc2d93a6291ff7
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:11
+msgid ""
+"**Draft**: The mailing is actively being authored. Headers, recipient "
+"criteria, body blocks, and A/B testing parameters can be freely modified."
+" Test emails can be dispatched repeatedly without changing the document "
+"status."
+msgstr ""
+
+#: ../../docs/Email 3060431e676b4aaf93b6deed52151c31
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:12
+msgid ""
+"**In Queue**: The user has clicked **Send** or confirmed a future "
+"scheduled time. The recipient list is locked, and the document is queued "
+"for background cron worker execution."
+msgstr ""
+
+#: ../../docs/Email 56cf162ed51943f5be3f541fe9a260eb
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:13
+msgid ""
+"**Sending**: The asynchronous worker has commenced batch transmission. "
+"Emails are currently being formatted and passed to the outgoing SMTP "
+"relay."
+msgstr ""
+
+#: ../../docs/Email 4ae439bde33d4468a8085112bb7ed279
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:14
+msgid ""
+"**Sent**: All messages in the mailing have been delivered to the outgoing"
+" mail server. Analytics smart buttons and reporting charts are populated "
+"with real-time delivery and interaction data."
+msgstr ""
+
+#: ../../docs/Email 7d559d557c6e45789e74586afbc9b5d7
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:16
+msgid ""
+"For complete stage specifications and composer field attributes, see "
+"[**Mailing Record Fields**](../settings-and-fields/01-mailing-and-"
+"campaign-field-definitions.md#1-mailing-record-fields)."
+msgstr ""
+
+#: ../../docs/Email 221eb3c7b20c4c9f9b04cb17ea7cee3d
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:20
+msgid "2. Dynamic Recipient Targeting Models"
+msgstr ""
+
+#: ../../docs/Email 7354e71a4f6a445f84dc0879fd95f065
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:22
+msgid ""
+"CURQ Email Marketing supports two distinct methods for defining recipient"
+" audiences:"
+msgstr ""
+
+#: ../../docs/Email 24d103c8a7d1475baf242d2d3d4e46b2
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:24
+msgid "2.1 Static Mailing Lists"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:26
+#: c585ef2a71b6462fbc49ed335fddffc4
+msgid ""
+"Curated groups of subscribers stored directly within the Email Marketing "
+"module."
+msgstr ""
+
+#: ../../docs/Email 5cc58cb8bd284faaa05449c6ffae417f
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:27
+msgid ""
+"Subscribers can be added manually, imported via CSV/Excel spreadsheets, "
+"or registered automatically through website newsletter forms."
+msgstr ""
+
+#: ../../docs/Email 29cdfd76726e4d2dace7504a1ffc7044
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:28
+msgid ""
+"Ideal for public newsletters, recurring product announcements, and "
+"customer loyalty programs."
+msgstr ""
+
+#: ../../docs/Email 752e661e866246e681cb89dd602b0442
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:30
+msgid "2.2 Dynamic Model Segmentation"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:32
+#: c39d71d7dca04d35a23203768a5c4aaf
+msgid ""
+"CURQ can target records directly from any enterprise business area "
+"without manually exporting contact data:"
+msgstr ""
+
+#: ../../docs/Email 42400affaf75452fb1dd0c9561663ddc
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md
+msgid "Target Business Area"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md
+#: f64066cc25cf4eada9f25e5ea95a6c7e
+msgid "Target Audience Description"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md
+#: eccfbd3ce4c44c76881178e1c34f1de2
+msgid "Common Marketing Use Cases"
+msgstr ""
+
+#: ../../docs/Email 4a752c19f62f4a879773892dce9e8d3e
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md
+msgid "**Contacts**"
+msgstr ""
+
+#: ../../docs/Email 27bc0cc0d1c741bca333fbdb9ad57cbe
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md
+msgid "Individual and corporate customer records"
+msgstr ""
+
+#: ../../docs/Email 8ace4d989d894dee819389b8d396474e
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md
+msgid "B2B vendor announcements, regional customer updates, and VIP notices."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md
+#: f6a367906628417facec50f5cfe69ab8
+msgid "**Leads & Opportunities**"
+msgstr ""
+
+#: ../../docs/Email 6b9902e838af4f69bd850b5c5785d457
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md
+msgid "Sales pipeline prospects and inquiries"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md
+#: f5afe8dbcbe14a38b443fb9e9c3d2ca3
+msgid ""
+"Nurturing unassigned leads, inactive prospect re-engagement, and sales "
+"offers."
+msgstr ""
+
+#: ../../docs/Email 7ea1aa9b6c104a32a04fa9f7b47f64ef
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md
+msgid "**Sales Orders**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md
+#: ab7e5095cc54406dab4e70031a999f73
+msgid "Customers with confirmed quotations or purchase history"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md
+#: d7c8bbbe41d848d38e7dbbb78a953e23
+msgid ""
+"Post-purchase cross-selling, warranty reminders, and repeat order "
+"promotions."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md
+#: bae25d775cc841678b9ab3dd3def6128
+msgid "**Event Attendees**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md
+#: d1f0e2e8e55747828c8f3e02517426bc
+msgid "Registered event participants and attendees"
+msgstr ""
+
+#: ../../docs/Email 77309f8a0d9f4cf689b38b3df0af73b6
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md
+msgid "Pre-event logistics, schedule announcements, and post-conference surveys."
+msgstr ""
+
+#: ../../docs/Email 74adb98b91f5417ca8bda030a5ac426a
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:41
+msgid ""
+"When a dynamic model is selected, users can build advanced search domains"
+" *(e.g., `Country is United States AND Tags contains VIP`)*. The "
+"recipient list is evaluated dynamically at the moment of dispatch, "
+"ensuring that newly qualified contacts are included automatically."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:45
+#: a8d123ad7a3b4c65935a00670677ab21
+msgid "3. A/B Testing Statistical Distribution"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:47
+#: f6ab7759dc5540a0b01dca14790e257e
+msgid ""
+"CURQ 18 provides native A/B testing to evaluate subject lines, email "
+"templates, and sender names before broadcasting to your entire audience:"
+msgstr ""
+
+#: ../../docs/Email 64cd3a27fb8c4768b7ff2d37e109a0f3
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:70
+#, python-format
+msgid ""
+"**Split Sample Allocation**: The marketer specifies a test percentage "
+"*(e.g., 20% of total recipients)*. CURQ divides this sample evenly "
+"between Version A (10%) and Version B (10%)."
+msgstr ""
+
+#: ../../docs/Email 0531184406684981985342f0c7d3a893
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:71
+msgid ""
+"**Evaluation Window**: Both sample variants are dispatched "
+"simultaneously. The system monitors recipient engagement across a defined"
+" waiting window *(e.g., 24 hours)*."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:72
+#: e9b1e62f6b59426faa28a49896acdba0
+msgid "**Winner Criteria**: The marketer configures the evaluation metric:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:73
+#: d8c3e4bf07d1453aa789289631f1fafa
+msgid ""
+"**Highest Open Rate**: Evaluates the effectiveness of subject lines and "
+"preview text."
+msgstr ""
+
+#: ../../docs/Email 90bfaa7caf6948d88db9075b95b56126
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:74
+msgid ""
+"**Highest Click Rate**: Evaluates call-to-action button placement, layout"
+" design, and offer appeal."
+msgstr ""
+
+#: ../../docs/Email 21718a522eec47b789588a2cba222d7c
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:75
+#, python-format
+msgid ""
+"**Automated Remainder Dispatch**: Once the evaluation window elapses, "
+"CURQ selects the winning version and automatically broadcasts it to the "
+"remaining 80% of the audience."
+msgstr ""
+
+#: ../../docs/Email 617a60610a374cbf82ebc445457156c3
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:79
+msgid "4. Subscriber Consent and Compliance Governance"
+msgstr ""
+
+#: ../../docs/Email 837226e793814f07804d778d56a92587
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:81
+msgid ""
+"CURQ enforces international privacy regulations *(such as GDPR and CAN-"
+"SPAM)* through a two-tiered consent model:"
+msgstr ""
+
+#: ../../docs/Email 2ed3ebe53bea4f61b193a53da6b0ba10
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:83
+msgid ""
+"**List-Level Opt-Out**: When a subscriber chooses to leave a specific "
+"publication, they are unsubscribed from that mailing list only and remain"
+" active on other company lists."
+msgstr ""
+
+#: ../../docs/Email 7cf7a30c1e324cf19f7cd0401c83a002
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:84
+msgid ""
+"**Global Blacklist**: When a subscriber requests global suppression, "
+"their email address is registered on the organizational blacklist, "
+"permanently excluding them from all present and future marketing "
+"broadcasts across all modules."
+msgstr ""
+
+#: ../../docs/Email 5cefc71464f5428c8d12b7985df5f4ad
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:86
+msgid "4.1 Hierarchy of Subscriber Filtering"
+msgstr ""
+
+#: ../../docs/Email 8179debb36bc435d8e8c20741fd002cd
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:88
+msgid ""
+"When compiling the final recipient list during dispatch, CURQ applies a "
+"strict multi-tier exclusion filter:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:90
+#: aceb1b8d0252419ba7f9249b3afd0877
+msgid "**Email Syntax Check**: Excludes malformed or empty email addresses."
+msgstr ""
+
+#: ../../docs/Email 9f812b64fdfb4ef385e8f83e8ef3350f
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:91
+msgid ""
+"**Duplicate Suppression**: Ensures an email address receives only one "
+"copy of the broadcast, even if the contact appears multiple times in the "
+"source list."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:92
+#: c83406ddd60249b292e59ee13a687abd
+msgid ""
+"**List-Specific Opt-Out**: Skips contacts marked as opted out on the "
+"target mailing list."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:93
+#: f029e7a119014192a7ad4a96b4d8f602
+msgid ""
+"**Global Blacklist Check**: Automatically drops any email address "
+"registered on the organizational blacklist. This overrides all mailing "
+"list subscriptions across all modules."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:95
+#: c0dd25e5913e4943bdd1aef4e2b4dfbf
+msgid ""
+"For complete suppression specifications and blacklist attributes, see "
+"[**Global Email Blacklist Specifications**](../settings-and-fields/01"
+"-mailing-and-campaign-field-definitions.md#6-global-email-blacklist-"
+"specifications)."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:99
+#: a7ce76a446e443aa82f89fc1acffb8de
+msgid "5. Core Engagement Metrics and Calculations"
+msgstr ""
+
+#: ../../docs/Email 213c256ba9814d339e3bfc6ed08e36d3
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+msgid "Performance Metric"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+#: cce72aa993f74ac298da99b90aaa5284
+msgid "Mathematical Formula"
+msgstr ""
+
+#: ../../docs/Email 3a40c106f30540218100db7bcf69ba9e
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+msgid "Strategic Significance"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+#: e2e65151bd464be08fda383b1089567d
+msgid "**Delivery Rate**"
+msgstr ""
+
+#: ../../docs/Email 922d1e4301b74e359f218badca69cd8f
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+msgid "`(Delivered / Sent) * 100`"
+msgstr ""
+
+#: ../../docs/Email 37ea87d1412649e9b23c630a0095cac0
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+msgid "Indicates sender IP reputation and mail server acceptance."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+#: ccc8ea15266145bead3209a1b5ded915
+msgid "**Open Rate**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+#: c3cde1b1c3ac4962a54c9d8bbfb16930
+msgid "`(Opened / Delivered) * 100`"
+msgstr ""
+
+#: ../../docs/Email 91d7189c9e6546689f7225bd38cd0855
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+msgid "Measures subject line relevance and inbox timing."
+msgstr ""
+
+#: ../../docs/Email 84647674398d4de483d488ed93802e37
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+msgid "**Click-Through Rate (CTR)**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+#: f705256f431042d29ef1cd9252790a70
+msgid "`(Clicked / Delivered) * 100`"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+#: d15642f739da4143b4fd800c9589798b
+msgid "Measures overall audience engagement with email links."
+msgstr ""
+
+#: ../../docs/Email 3296283a9be64dbfa831f0afb36f6f0d
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+msgid "**Click-to-Open Rate (CTOR)**"
+msgstr ""
+
+#: ../../docs/Email 09938af60b05481ea4f17a6529848ff8
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+msgid "`(Clicked / Opened) * 100`"
+msgstr ""
+
+#: ../../docs/Email 69e36a6f29b84b6c91b90b0359f62c19
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+msgid "Evaluates message content quality and CTA effectiveness among readers."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+#: dbe834ef82c44209b324cb2e85adcf91
+msgid "**Bounce Rate**"
+msgstr ""
+
+#: ../../docs/Email 7d70131d4ed84cb7a407648ec0ae4426
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+msgid "`(Bounced / Sent) * 100`"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+#: e1c8612bb67042f4a24fdd630089b33c
+#, python-format
+msgid "Measures list cleanliness; rates above 2% indicate outdated data."
+msgstr ""
+
+#: ../../docs/Email 7d95606f04a6480ba99b1a5cc1cc5197
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+msgid "**Unsubscribe Rate**"
+msgstr ""
+
+#: ../../docs/Email 73c563ff43384ec59aec6506bca2548a
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+msgid "`(Opted Out / Delivered) * 100`"
+msgstr ""
+
+#: ../../docs/Email 00861d7c582f47a4a61fa5555be86f68
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:49
+msgid "Monitors audience fatigue or irrelevant content frequency."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:110
+#: a833f07ea66b415b8b5fbde05c889b9f
+msgid ""
+"For complete metric definitions and calculation formulas, see "
+"[**Analytical Smart Button Metrics**](../settings-and-fields/01-mailing-"
+"and-campaign-field-definitions.md#5-analytical-smart-button-metrics)."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:114
+#: ff13338be4a440ee85992ce6f0f40f78
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:116
+#: db574b1853754124ac064fddf0b47b6b
+msgid ""
+"[Understanding Email Marketing Architecture and Delivery Mechanisms](./01"
+"-understanding-email-marketing-architecture-and-delivery-mechanisms.md)"
+msgstr ""
+
+#: ../../docs/Email 948312f2f467480dba1357ff82fd1831
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:117
+msgid ""
+"[Create and Send Your First Email Marketing Campaign](../getting-"
+"started/01-create-and-send-your-first-email-marketing-campaign.md)"
+msgstr ""
+
+#: ../../docs/Email 8e46158e7245486fb1c84d581ad3079f
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:118
+msgid ""
+"[Manage Blacklisted Emails and Opt-Out Reasons](../task-guides/05-manage-"
+"blacklisted-emails-and-opt-out-reasons.md)"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:119
+#: bd660abee62a48f38b8338a12f5f0d5f
+msgid ""
+"[Mailing and Campaign Field Definitions](../settings-and-fields/01"
+"-mailing-and-campaign-field-definitions.md)"
+msgstr ""
+

@@ -1,0 +1,460 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:1
+#: a6a0da1e913d4ac9adbf3a028e038d60
+msgid "Create and Organize Marketing Campaigns"
+msgstr ""
+
+#: ../../docs/Email 6e805276e849448ca2824f06ad374e94
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:3
+msgid ""
+"This guide covers how to access the campaigns dashboard, create marketing"
+" initiatives, manage campaign pipeline stages, assign tags, compose "
+"mailings, and track performance metrics in CURQ 18 Email Marketing."
+msgstr ""
+
+#: ../../docs/Email 657500f0dcac40058cdabbdf95bb7703
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:5
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:6
+#: acc2ad7236ff45a88f01960acf076068
+msgid "Active user account with **Email Marketing / User** rights."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:7
+#: aa1e6e57f77d4371ba7b75584539f7d3
+msgid "Configured outgoing mail server and marketing list segments."
+msgstr ""
+
+#: ../../docs/Email 0524a64495dd487fa8bde4d0f9d3ce4b
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:11
+msgid "1. Create Marketing Campaigns"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:13
+#: f7f291d79e70470b8a73b84dbbf9b93e
+msgid "1.1 Open the Campaigns Dashboard"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:15
+#: ad5e2f07623b4a8ab24d0733a91480b6
+msgid "Access the campaign management workspace:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:17
+#: cca8784361264acbbbcbaf1f9b2c93a2
+msgid "In the top navigation bar, click **Campaigns** (highlighted in red):"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:19
+#: aa6e57d6a0d34091ba4076bad45af96d
+msgid ""
+"![Navigating to the Campaigns menu from the top navigation "
+"bar](../media/009.png)"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:19
+#: d6143d9c884e4f969b292cbe90abe7c9
+msgid "Navigating to the Campaigns menu from the top navigation bar"
+msgstr ""
+
+#: ../../docs/Email 29b10ada11934985abb45ca342a625a0
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:21
+msgid ""
+"The campaigns dashboard displays active marketing initiatives across "
+"Kanban pipeline stages *(e.g., `New`)*:"
+msgstr ""
+
+#: ../../docs/Email 67726de8d3ab4c5692e40a04aaa10a57
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:23
+msgid ""
+"![Clicking the New button in the Campaigns dashboard "
+"view](../media/008.png)"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:23
+#: b02790b75ffe4d82b1f2e37a5c1a2236
+msgid "Clicking the New button in the Campaigns dashboard view"
+msgstr ""
+
+#: ../../docs/Email 31c6f3640b6d44e785aa36155179345f
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:25
+msgid ""
+"To add a new pipeline stage, click **+ Stage** (or the add column icon) "
+"in the Kanban header."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:29
+#: bf86a1690aa54c79b7af35dab7842c1a
+msgid "1.2 Create a New Marketing Campaign"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:31
+#: f550c05ec386424b8c439fb13c86efcd
+msgid ""
+"Define a new strategic marketing initiative directly from the Kanban "
+"board:"
+msgstr ""
+
+#: ../../docs/Email 2be2f3da5af24e9ab15f7155673c03ed
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:33
+msgid ""
+"Click **+ New** (highlighted in red) at the top left of the Campaigns "
+"dashboard."
+msgstr ""
+
+#: ../../docs/Email 201c64de57264eef8acc23ef34dc818f
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:34
+msgid "An inline quick-create card opens under the initial stage column:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:35
+#: ef3618bbfc1545139a0c18e716c67ab0
+msgid ""
+"**Campaign Name**: Enter a clear, descriptive campaign title *(e.g., "
+"`Black Friday` or `Newsletter`)*."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:36
+#: dd13501885114c3fbb19d0fde9523696
+msgid ""
+"**Responsible**: Assign the marketing team member overseeing campaign "
+"execution."
+msgstr ""
+
+#: ../../docs/Email 1674b13d23454aa884a374e74efbc4b2
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:37
+msgid ""
+"**Tags**: Add organizational tags for filtering and reporting "
+"classification."
+msgstr ""
+
+#: ../../docs/Email 0ee0c1aec7994b30bfa51383429ffb5b
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:39
+msgid ""
+"For complete campaign field definitions, tags, and stage attributes, see "
+"[**Campaign Header Fields**](../settings-and-fields/01-mailing-and-"
+"campaign-field-definitions.md#2-campaign-header-fields)."
+msgstr ""
+
+#: ../../docs/Email 52f49e06c14249a1ac01a1ca7791bef4
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:41
+msgid ""
+"![Entering campaign name, responsible person, and tags with Add and Edit "
+"buttons highlighted](../media/010.png)"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:41
+#: f8b165a29758470fa5d1d899b2fc0297
+msgid ""
+"Entering campaign name, responsible person, and tags with Add and Edit "
+"buttons highlighted"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:43
+#: e5a3bc0230764d7c83eaf0150075c647
+msgid ""
+"Click **Add** (highlighted in red) to immediately create the campaign "
+"card on the board, or click **Edit** (highlighted in red) to open the "
+"full campaign form for advanced configuration."
+msgstr ""
+
+#: ../../docs/Email 88e429bbb8ba432595cc8b443cc761cc
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:47
+msgid "2. Edit, Configure, or Archive Campaign Cards"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:49
+#: ac8decff94e548a0be7e9c3dfb317bb4
+msgid "Manage existing campaigns directly from the Kanban workspace:"
+msgstr ""
+
+#: ../../docs/Email 3b3e6a3dce084e888cd39bcaed904cae
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:51
+msgid "Locate the target campaign card on the Kanban board."
+msgstr ""
+
+#: ../../docs/Email 737d2647cbc04cd2ad2c6a5782e12d98
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:52
+msgid ""
+"Click the three dots menu icon (**⋮**, highlighted in red) in the top-"
+"right corner of the card:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:54
+#: a626381724884795b6de2e1d21195631
+msgid ""
+"![Accessing the campaign card context menu and selecting "
+"Edit](../media/007.png)"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:54
+#: d1e0c96fc07a4476bc9cfd3816ee1689
+msgid "Accessing the campaign card context menu and selecting Edit"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:56
+#: e5725b348c69481babdd512483c1ff0f
+msgid "Select an action from the dropdown menu:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:57
+#: ef01187b8b2148ce8e20e6164f050e18
+msgid ""
+"**Edit** (highlighted in red): Opens the full campaign form view to "
+"adjust tags, linked activities, or smart button metrics."
+msgstr ""
+
+#: ../../docs/Email 1dfedc5c642040e3a02d9b6c8070815d
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:58
+msgid "**Delete**: Removes the campaign record."
+msgstr ""
+
+#: ../../docs/Email 684fbd5cbb1d4982bb7b78b4fbbc1eff
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:59
+msgid ""
+"**Archive**: Hides completed campaigns from the active board while "
+"preserving historical analytical data."
+msgstr ""
+
+#: ../../docs/Email 387092ff05c34cd380505467e3971465
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:60
+msgid ""
+"**Color Palette**: Assign a color swatch to visually categorize cards "
+"across stages."
+msgstr ""
+
+#: ../../docs/Email 27d87d6f8630408f890bdb406380cbcf
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:64
+msgid "3. Link Mailings and Track Campaign Engagement"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:66
+#: e4d85a5f98684fc6b1aa88e748ed4355
+msgid "3.1 Create and Link Mailings to a Campaign"
+msgstr ""
+
+#: ../../docs/Email 9607bc5e304a48e6a2ad7675a439442a
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:68
+msgid "Compose email broadcasts directly within your campaign initiative:"
+msgstr ""
+
+#: ../../docs/Email 3ea8e00ef6db4292b7db39d8300e5235
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:70
+msgid ""
+"Open the target campaign record and click the **Mailings** smart button, "
+"then click **+ New** (or add a mailing directly from the campaign view)."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:71
+#: b693b6a7105d4f6aa49bfec520f64d2f
+msgid ""
+"The mailing composer opens with the campaign automatically linked in the "
+"breadcrumb hierarchy *(e.g., `Campaigns / Job Campaign / New`)*:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:73
+#: aaa5d33d4f77491f81c9a0537bae39e0
+msgid ""
+"![Composing a new email broadcast linked to the campaign with template "
+"selection](../media/011.png)"
+msgstr ""
+
+#: ../../docs/Email 9f08ddd84ca5451b9f8477e6aecac865
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:73
+msgid ""
+"Composing a new email broadcast linked to the campaign with template "
+"selection"
+msgstr ""
+
+#: ../../docs/Email 34e0c22cfe584a18a5f4e0059be071ab
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:75
+msgid ""
+"Complete the subject line, select recipients, and choose a responsive "
+"layout from the template gallery."
+msgstr ""
+
+#: ../../docs/Email 151d51c019894d93be2df5ce7810f307
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:76
+msgid ""
+"Compose, test, and dispatch the mailing according to your campaign "
+"schedule."
+msgstr ""
+
+#: ../../docs/Email 72ae76442d854dfda6e3f771b672430c
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:80
+msgid "3.2 Track Campaign Mailing Engagement and Smart Button Metrics"
+msgstr ""
+
+#: ../../docs/Email 5629bedf9f4a429d813bafd2716feb33
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:82
+msgid ""
+"Monitor real-time deliverability, engagement, and conversion metrics "
+"across linked broadcasts:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:84
+#: e3c9c3b9d7d64d41b02198f58bc7447d
+msgid "Open the target broadcast from the campaign's mailings view."
+msgstr ""
+
+#: ../../docs/Email 72e121744a524ea093fd58c54c70e424
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:85
+msgid ""
+"Review the smart buttons header bar (highlighted in red) to track live "
+"performance:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:87
+#: ab1046683b1b40f895032d637bbecb21
+msgid ""
+"![Campaign mailing form view highlighting smart buttons for opened, "
+"replied, clicked, leads, quotations, and invoiced](../media/012.png)"
+msgstr ""
+
+#: ../../docs/Email 10ff8e0b7d3840d38124c1b8fb181062
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:87
+msgid ""
+"Campaign mailing form view highlighting smart buttons for opened, "
+"replied, clicked, leads, quotations, and invoiced"
+msgstr ""
+
+#: ../../docs/Email 80234d8cb23c431cb7f4b20e4701ff68
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:89
+msgid ""
+"**Opened / Replied / Clicked**: Percentage of recipients who engaged with"
+" the broadcast content or links."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:90
+#: de570d2f6c094ba6a8b3d3e496336ca6
+msgid ""
+"**Leads**: Number of CRM pipeline opportunities generated directly from "
+"recipient responses."
+msgstr ""
+
+#: ../../docs/Email 9f3ee4bda01d423c922aacce1c80a528
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:91
+msgid ""
+"**Quotations / Invoiced**: Financial value of sales quotations and "
+"confirmed customer invoices resulting from the campaign mailing."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:92
+#: f798ff328c9541da90769849479c0cd8
+msgid ""
+"**Received / Bounced**: Percentage of successfully delivered messages "
+"versus failed email dispatches."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:94
+#: bc19dd6a61e5426c9ad2ada3f349e74a
+msgid ""
+"For smart button metrics, revenue calculation, and conversion tracking, "
+"see [**Analytical Smart Button Metrics**](../settings-and-fields/01"
+"-mailing-and-campaign-field-definitions.md#5-analytical-smart-button-"
+"metrics)."
+msgstr ""
+
+#: ../../docs/Email 027a9853c5034a4199eb9930f59de02e
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:98
+msgid "4. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Email 2f177c70e79648b69cda7175da1dcb35
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:100
+msgid ""
+"**Unlinked Mailings**: If a mailing was created outside a campaign, open "
+"the mailing form, navigate to the **Settings** tab, and assign the target"
+" campaign in the **Mailing Campaign** field."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:101
+#: aa88e42570864385b78773164d7c961b
+msgid ""
+"**Archiving Completed Campaigns**: Once all campaign activities conclude,"
+" open the card menu and select **Archive** to maintain a clean Kanban "
+"workspace while preserving analytical reports."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:105
+#: e64061ee20804aae828c120f930721e1
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Email 565dfa64292a4bf6981077287b5ed502
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:107
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:110
+#: c736c96bdba645b18e6f993b2cf40428
+msgid ""
+"[Mailing and Campaign Field Definitions](../settings-and-fields/01"
+"-mailing-and-campaign-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Email 736b9a14faff45e5809858709fe89c2f
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:108
+msgid ""
+"[Design, Schedule, and Send Email Mailings](./04-design-schedule-and-"
+"send-email-mailings.md)"
+msgstr ""
+
+#: ../../docs/Email 9e5606cd25884efda04b2ba229ea40df
+#: Marketing/task-guides/03-create-and-organize-marketing-campaigns.md:109
+msgid ""
+"[Understanding Campaign Lifecycles and Subscriber Governance](../core-"
+"concepts/02-understanding-campaign-lifecycles-and-subscriber-"
+"governance.md)"
+msgstr ""
+

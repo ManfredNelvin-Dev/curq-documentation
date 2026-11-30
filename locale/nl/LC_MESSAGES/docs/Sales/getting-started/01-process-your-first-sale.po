@@ -1,0 +1,357 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:1
+#: 22a858e7f66b4b3496e21be91146962e
+msgid "Overview & Process Your First Sale from Quote to Invoice"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:3
+#: ebbc80be88ec44f3b6c5b83d38aebfac
+msgid ""
+"Welcome to CURQ Sales. The **Sales** application acts as the central "
+"revenue engine, orchestrating the entire commercial transaction lifecycle"
+" from initial inquiry to payment reconciliation. It connects commercial "
+"negotiation, product catalog governance, warehouse fulfillment, and "
+"accounts receivable invoicing into a single, cohesive workflow."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:5
+#: d316d347f3054bed96788d46f59199ea
+msgid ""
+"In this tutorial, you will build a clear mental model of how CURQ "
+"organizes the sales cycle and complete a hands-on exercise to draft a "
+"customer quotation, confirm it into a binding sales order, generate an "
+"invoice, and record payment in 5 quick steps."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:19
+#: 78274fde3dc743cd93cd4d2dfbfbe057
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:20
+#: 4c92f65cc50c43d4bf00210049e25e3c
+msgid "Active user account with **Sales / User** rights."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:21
+#: e81ba242c5314edab38b5c58e0bd0e48
+msgid "Configured Chart of Accounts and partner records in **Contacts**."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:25
+#: 99ef1326023648a4b4a2d7725ef094ef
+msgid "1. Hands-On Exercise: Process Your First Sale from Quote to Invoice"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:27
+#: ffdd5eb97d484c339874410b710f7584
+msgid "1.1 Scenario Overview"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:29
+#: 201581eb24564634ba7a3da42d963a0a
+msgid ""
+"A prospective customer, **John Doe**, contacts your sales department "
+"requesting a quotation for mobile devices:"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:30
+#: 1bcb7aa8cdd94813b3cff4a27ad14442
+msgid "**Product**: `Fair Phone 5 (Black)`"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:31
+#: 303b0590c5f24b5492453c420890dcf7
+msgid "**Quantity**: `2`"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:32
+#: 112b6aab06434458a01a07d3f66e65c6
+msgid "**Price**: Catalog price (`€ 209.00` each)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:34
+#: d412664582644aef82dcb58e499dea7a
+msgid ""
+"You will guide this transaction through the complete commercial sales "
+"cycle:"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:43
+#: dc67f9b269d44c93b55e625fb4a74e6f
+msgid "1.2 Create a Draft Quotation"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:45
+#: 90b40745da734b5490f772cb5cb483f9
+msgid "Open the **Sales** app from your main CURQ dashboard."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:46
+#: dafe66c3a3ab47d3a837fdcd65035b5b
+msgid "In the top action bar, click **+ New** to open a blank quotation form."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:48
+#: adc0ed34658a4647ab873aad5006819a
+msgid "![Click New to create a quotation](../media/001.png)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:48
+#: 7cf9661b9c1f41bd8308fe19d3858652
+msgid "Click New to create a quotation"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:50
+#: 9d1b307d7c504abf97c71bb8672fa639
+msgid ""
+"In the **Customer** field, select `John Doe`. CURQ automatically "
+"populates default payment terms and customer address details."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:51
+#: 43254705828944ad80f7ecf85ceb6d81
+msgid ""
+"Leave the **Expiration** date and default currency settings at their "
+"system defaults."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:55
+#: 82006be3969e47d49fde9b45f1006ace
+msgid "1.3 Add Products to the Order"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:57
+#: 1ed15200ce6c4d44a29c6625bfb1edeb
+msgid "Under the **Order Lines** tab, click **Add a product**."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:58
+#: d2d9a756c7184545981586a6f0270e32
+msgid "In the **Product** column, select `Fair Phone 5 (Black)`."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:59
+#: 67f35f0d301748f3a2c483315666edda
+msgid "In the **Quantity** field, enter `2.00`."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:61
+#: 2fbb2ce077804e4cb534951de231acf6
+msgid "![Order lines with products](../media/002.png)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:61
+#: e0936201fcc346b19f292183f2722092
+msgid "Order lines with products"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:63
+#: 09340c6dba9f4d56a90a70655a6b8dc5
+msgid ""
+"Verify that CURQ calculates the line subtotal (`€ 418.00`) and adds the "
+"21% tax rate (`€ 87.78`) automatically, displaying a total of `€ 505.78` "
+"in the bottom-right summary."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:67
+#: d3404ea214bc4c3aae6ea714a2d41091
+msgid "1.4 Send the Quotation to the Customer"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:69
+#: fbd795bf80b343b38db9a48cdad39a23
+msgid "In the top-left action header, click **Send by Email**."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:71
+#: 6818efef0f794cd5a4712d8ebca9d51f
+msgid "![Send quotation by email](../media/003.png)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:71
+#: 1b6f2049d55f41b691745cdca190219e
+msgid "Send quotation by email"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:73
+#: b73a95a912ec4833a2a1dd4804091938
+msgid ""
+"A pre-formatted email composition window appears with a PDF copy of the "
+"quotation attached *(e.g., `Offerte - S00048.pdf`)*."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:74
+#: 2537480a93864d9d95cdc25ee97cf195
+msgid ""
+"Review the recipient email address and message template, then click "
+"**Send**."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:76
+#: c79abe6861d546c6b8ce382ed5cde433
+msgid "![Email composition modal with Send button](../media/004.png)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:76
+#: e547609d27a243929e502da62368317b
+msgid "Email composition modal with Send button"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:78
+#: e8f599d87bbc4abeaa58d95da4ae062d
+msgid ""
+"Observe the order status in the upper right progress bar change from "
+"**Quotation** to **Quotation Sent**."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:82
+#: adf928c13a9e44f891153324725d6f23
+msgid "1.5 Confirm the Sales Order"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:84
+#: bd1174002887436387bf9611b8896618
+msgid "When the customer agrees to the proposal:"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:86
+#: a83cf507c17940b3beae89535bdc6c36
+msgid ""
+"On the quotation screen, observe the status is now **Quotation Sent**. "
+"Click **Confirm** in the top action bar."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:88
+#: d846018aa4074801b11cb0e2f2639b8e
+msgid "![Confirm sales order button](../media/005.png)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:88
+#: a3b36c5b36b94fd589c72dc0aaaac287
+msgid "Confirm sales order button"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:90
+#: 0a075b60391640dc9934fd3795bf4070
+msgid ""
+"The status indicator advances to **Sales Order**, and CURQ automatically "
+"assigns an official sales order sequence number *(e.g., `S00048`)*."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:91
+#: dc3b0399976e449bb9f901129bf03433
+msgid ""
+"A delivery order smart button appears in the upper right corner to notify"
+" warehouse personnel."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:95
+#: c22c45ba58d54aabaae81b6e556a1770
+msgid "1.6 Create the Customer Invoice and Record Payment"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:97
+#: ba0f9dc9f44646fabe0db8628c4174f4
+msgid "With the order confirmed, click **Create Invoice** in the top action bar."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:98
+#: f1a9c4ea6d3348cfb097017c1d98163b
+msgid ""
+"In the modal dialog, ensure **Regular invoice** is selected, then click "
+"**Create Draft**."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:100
+#: aa0ce1770dcf4c5ebfb178823dd5a5d1
+msgid "![Create invoice modal](../media/006.png)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:100
+#: 80179aff648347598f14722608de28fe
+msgid "Create invoice modal"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:102
+#: 4858cb6c23cc4837a1e9c6cef02f0046
+msgid ""
+"Review the generated customer invoice, then click **Confirm** to post it "
+"to the financial ledger."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:103
+#: 1c40d6f8bdbd4735a065ecbe37c77594
+msgid ""
+"Click **Register Payment**, verify the bank journal and payment amount, "
+"and click **Create Payment**."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:104
+#: fc069b5ba7da4d20903f7b417a284ded
+msgid "The invoice status badge immediately displays a green **Paid** ribbon."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:108
+#: 3eb4d15804c34629921f7389d2c5fced
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Quotation and Sales Order Field Definitions"
+"](../settings-and-fields/01-quotation-and-sales-order-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:112
+#: 717313ca6ebb4df2a9e730d4e0bc3649
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:114
+#: b613e3fcd9264b8b854564b87b6a71a9
+msgid ""
+"[Complete a Sale with Online Signature and Payment](./02-complete-a-sale-"
+"with-online-signature-and-payment.md)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:115
+#: cd533eef55c346fbaf536f828824121d
+msgid ""
+"[Create and Send Quotations](../task-guides/01-create-and-send-"
+"quotations.md)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:116
+#: e2c434d7ffa1423f96c9524f2af5835f
+msgid ""
+"[Quotation and Sales Order Field Definitions](../settings-and-fields/01"
+"-quotation-and-sales-order-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Sales/getting-started/01-process-your-first-sale.md:117
+#: 0474983e6b214449ab51ab81059ffc5c
+msgid ""
+"[Understanding the Sales Order Lifecycle and State Machine](../core-"
+"concepts/01-understanding-the-sales-order-lifecycle.md)"
+msgstr ""
+

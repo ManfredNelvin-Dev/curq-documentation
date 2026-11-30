@@ -1,0 +1,372 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:1
+#: cb4f50f349f24b67a039fcb9888517ce
+msgid "Customize Templates with HTML and CSS"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:3
+#: ea968f518dbd4affacc44cc08f720861
+msgid ""
+"This guide covers accessing the integrated HTML/CSS code editor, "
+"inspecting QWeb XML views, applying custom SCSS styling, and injecting "
+"custom JavaScript snippets."
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:5
+#: e942c06e0f7f4949b6e39e898a5d07c6
+msgid ""
+"Edit underlying QWeb templates, customize styling rules with SCSS/CSS, "
+"and inspect website code in CURQ 18 using the built-in HTML / CSS Editor."
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:7
+#: b469e8f2c83b4bffaa8b51a5b143832e
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:8
+#: 89e3e407509f4fb89507581d9430d30b
+msgid "Active user account with **Website / Editor** rights."
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:9
+#: 53f5736f12db4c418c858970909ee13f
+msgid "Configured base system records and access permissions."
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:13
+#: bb4430d900b243b7a618bbeef8b40a55
+msgid "1. Template Customization and Live Preview"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:15
+#: d890713ba146456b9728591461d9d218
+msgid "1.1 Opening the HTML / CSS Editor"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:17
+#: bb8ae27dcae6446283844d284c463a59
+msgid ""
+"The **HTML / CSS Editor** (Resource Editor) provides a code editing "
+"sidebar directly in the live website environment:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:19
+#: 171a0d18db774451893f207e38019093
+msgid "Navigate to the webpage you want to inspect or modify."
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:20
+#: cc0e8c28822746e9b991821981f169f4
+msgid ""
+"In the top administrative control bar, click **Site** > **This page** > "
+"**HTML / CSS Editor**."
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:22
+#: 1efb8ec23d994d57a74e56ab980ba0ae
+msgid ""
+"![CURQ Website top control bar with Site menu open highlighting This page"
+" HTML / CSS Editor option](../media/051.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:22
+#: 90cf3bc267ba460eb11d7ad8bb315078
+msgid ""
+"CURQ Website top control bar with Site menu open highlighting This page "
+"HTML / CSS Editor option"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:24
+#: ca0b5c8282654cc287955466a60c44a7
+msgid ""
+"When launching the editor, CURQ displays a technical overlay warning "
+"advising caution when editing core templates directly:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:26
+#: 9006f434b27e4e878e0244b50fe33a07
+msgid ""
+"![Resource Editor technical warning overlay advising caution when "
+"modifying core templates directly](../media/052.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:26
+#: af9b1d06366c401b9a1b483c3df296b2
+msgid ""
+"Resource Editor technical warning overlay advising caution when modifying"
+" core templates directly"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:28
+#: cf8b94afe64746f8a765984019ac026d
+msgid ""
+"**Warning:** Direct template modifications may conflict with future "
+"system upgrades:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:29
+#: 8d1fbc2ff56b47b499317c81803ef7cd
+msgid ""
+"For tracking tags and analytics, use **Inject code in `<head>` or "
+"`<body>`** in website settings instead."
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:30
+#: dd7f154cc75a4248b8ae4d51eafee52c
+msgid ""
+"For isolated script snippets on a single page, use the **Embed Code** "
+"building block."
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:31
+#: b3b8b0f349064716b0c36824b2ed6180
+msgid "Click **Edit HTML anyway** to proceed into the code editor."
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:33
+#: c7cad6020509487ca819dcce4dec6e8a
+msgid ""
+"CURQ opens a resizable code editor pane on the right-hand side of your "
+"browser screen alongside the live webpage canvas:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:35
+#: 34592d5756d44d688b5defeb3c53ea7d
+msgid ""
+"![Website HTML and CSS Editor sidebar pane loaded with XML template code "
+"alongside live page preview](../media/053.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:35
+#: c29382bc98704c77af9478d579d5f635
+msgid ""
+"Website HTML and CSS Editor sidebar pane loaded with XML template code "
+"alongside live page preview"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:39
+#: 8d7d20ea08d84c2383104469da708958
+msgid "1.2 File Types & Resource Switcher"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:41
+#: e88ead0af81f4cbdab065565ed8689ea
+msgid ""
+"The top bar of the editor contains a resource type switcher allowing you "
+"to toggle between different web asset formats:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:43
+#: 289d59a4496f4f8db8640a83f4911038
+msgid ""
+"![Resource type dropdown switcher showing XML (HTML), SCSS (CSS), and JS "
+"options](../media/054.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:43
+#: 58969651eb2b4262aeaf2579a015faf5
+msgid ""
+"Resource type dropdown switcher showing XML (HTML), SCSS (CSS), and JS "
+"options"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:45
+#: 8431cfcc556742f6a082f92e37310bf4
+msgid ""
+"**XML (HTML)**: Edit the QWeb template arch powering the current webpage "
+"or its inherited layout views *(e.g., page container, custom headers, "
+"footers, building block templates)*."
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:46
+#: 06c97431102c4c38929a9ee94dab2e28
+msgid ""
+"**SCSS (CSS)**: Edit custom styling sheets and stylesheets tied to the "
+"website theme or page layout."
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:47
+#: bc530ec4895541cbba18dab1c4c6e266
+msgid ""
+"**JS**: Inspect and modify custom JavaScript files associated with "
+"frontend interactions."
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:51
+#: 3daa7f62888a4a1faf75dbba87de1a70
+msgid "1.3 Selecting and Navigating Views & Assets"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:53
+#: 730944b3b8d5473d9d8e9a24998bbf56
+msgid "Adjacent to the file type dropdown is the **Resource Selector**:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:55
+#: 0325f36aeb4c411eae6f24f7d6049b6e
+msgid ""
+"Click the resource selector dropdown to search and choose from views and "
+"stylesheets active on the current page:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:57
+#: 93b0c48724ac4cceb41265dd2b394e49
+msgid ""
+"![Resource selector dropdown menu displaying active QWeb templates and "
+"components on the page](../media/055.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:57
+#: 668f36aec68a45458b5d693998e23881
+msgid ""
+"Resource selector dropdown menu displaying active QWeb templates and "
+"components on the page"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:59
+#: 307713c2f8604d259522c45f49c4756b
+msgid "Status indicators next to resource names indicate their state:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:60
+#: 14fd6da7550c471b9ad462098ef384d3
+msgid ""
+"**Floppy disk icon with orange/warning color**: Unsaved, pending editor "
+"changes."
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:62
+#: b3d1bd176e6e4978b009df3c73b6662b
+msgid ""
+"If inspecting an XML view, clicking **Format** automatically indents and "
+"formats the XML markup cleanly."
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:66
+#: 996601cd48d34dbd9dc3e7806f3d32f8
+msgid "1.4 Editing Code & Live Preview"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:68
+#: 76a6d1f5eff240159df257171deb07b7
+msgid ""
+"The editor features full syntax highlighting directly synchronized with "
+"the live canvas:"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:70
+#: de74524c1f1c4a82b68a44d298211370
+msgid ""
+"![Editor demonstrating unsaved dirty state with floppy disk badge and "
+"inline markup edits reflected on the page canvas](../media/056.png)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:70
+#: 3842eadcac91489aa371ccad50b34c95
+msgid ""
+"Editor demonstrating unsaved dirty state with floppy disk badge and "
+"inline markup edits reflected on the page canvas"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:72
+#: 7c074667f8f5477e8dd2dd5eb883e91d
+msgid ""
+"**Real-time Synchronization**: When editing template text or markup, "
+"notice the orange floppy disk icon appears next to the template name, and"
+" corresponding elements on the canvas outline the modified area."
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:73
+#: 414e000ad8c44c50afdafec728feb29c
+msgid ""
+"**Real-time Error Detection**: Checks syntax in real time for XML and "
+"SCSS syntax violations, highlighting erroneous lines with error markers."
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:74
+#: 3328d202d6aa4c89b0761532c67add66
+msgid ""
+"**Resetting Customizations**: For modified SCSS stylesheets, a red "
+"**Reset** button appears, allowing you to discard custom CSS overrides "
+"and restore default styling."
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:75
+#: 9f777d4e803942a69e5688f2c51fe3c4
+msgid ""
+"**Saving Changes**: Click **Save** in the top bar to apply changes "
+"directly to the database. The webpage automatically re-renders with your "
+"new code."
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:76
+#: c578caab09514274bbd2cb7881f41bd8
+msgid ""
+"**Closing the Editor**: Click **Close** to dismiss the code panel and "
+"return to standard frontend preview."
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:80
+#: 9e7a3e0b8d03431db576048afe083375
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Website Page, Product, and Reporting Field "
+"Definitions](../settings-and-fields/05-website-page-product-and-"
+"reporting-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:84
+#: 542d5b5342404addbc35a25c10769323
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:86
+#: d1b134d0a5c24c07b923a9371addbb8a
+msgid ""
+"[Design Pages with Building Blocks](./01-design-pages-with-building-"
+"blocks.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:87
+#: 8acc6048655a4f06b0784f7cd88c489e
+msgid ""
+"[Manage Webpages and Redirections](./03-manage-webpages-and-"
+"redirections.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:88
+#: 12371aadfc5e472f95fb6d50a919de2f
+msgid ""
+"[Understanding Website Architecture and Content Delivery](../core-"
+"concepts/01-understanding-website-architecture-and-content-delivery.md)"
+msgstr ""
+
+#: ../../docs/Website/task-guides/05-customize-templates-with-html-and-css.md:89
+#: 031ae951667240ab9fa9e1ae20a31176
+msgid ""
+"[Website Configuration and Domain Settings](../settings-and-fields/01"
+"-website-configuration-and-domain-settings.md)"
+msgstr ""
+

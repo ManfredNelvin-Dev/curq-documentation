@@ -1,0 +1,602 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:1
+#: 4bc5c455af9b40b7bd9d647c0fcffe92
+msgid "Navigate Time Off Dashboard and Calendar"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:3
+#: d4c45daba0ef4365b6349bacdece933b
+msgid ""
+"The **Time Off Dashboard** and **All Time Off Overview** provide "
+"employees and managers with dynamic calendar visualizers, real-time "
+"entitlement scorecards, and scheduling constraint indicators. This guide "
+"explains how to navigate calendar timeframes, calculate future leave "
+"balances, filter by leave types, and audit scheduled absences across "
+"teams."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:5
+#: 1851d87e9a5145cb8a0a394184c217f5
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:6
+#: eaf409ccaf054fdfac33c94dc9d61a04
+msgid "Active user account with **Time Off / User** rights."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:7
+#: c5cd4c77d3fe406da8e5cc9391eba8c4
+msgid "Active user calendar profile with configured timezone settings."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:11
+#: 1241808eb7ee4c3cac25c886144933a2
+msgid "1. Dashboard Overview and Balance Forecasting"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:13
+#: e3c5f2fd933d4db3b5b565d8aa70eee0
+msgid "1.1 Access the Personal Time Off Dashboard"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:15
+#: 9b3f41917ae14d1c94663cd2f3310449
+msgid "Access your centralized self-service dashboard:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:17
+#: 441c2b1b112644c7bbb48b9ac04e49a2
+msgid "Open the **Time Off** application."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:18
+#: f5e3bbb396a94ce1a0e6820ee3714825
+msgid "In the navigation bar, click **My Time** and select **Dashboard**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:20
+#: 40f2ded3f0db485c98be3d9a4e1e15ec
+msgid "![Navigating to Dashboard from the My Time menu](../media/001.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:20
+#: dfa16390c0ea491dba225fb669c99afb
+msgid "Navigating to Dashboard from the My Time menu"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:22
+#: 3f7ca18a77cc4fdfbb02906ca96736e4
+msgid "The dashboard displays:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:23
+#: 223e34d493a6432a992e0d90661ce41a
+msgid ""
+"**Headline Balance Cards**: Real-time remaining balances across "
+"configured leave types *(Paid Time Off, Compensatory Days, Earned "
+"Leave)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:24
+#: 60034d515927402596827bf7a6048374
+msgid ""
+"**Absence Calendar Canvas**: Visual grid showing scheduled, approved, and"
+" pending absences."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:25
+#: a414445fe3454d96bd6a90a473cc6127
+msgid ""
+"**Right-Hand Sidebar**: Filter toggles for leave types, plus upcoming "
+"Mandatory Days and Public Holidays:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:27
+#: e9963f73bfb7435bad1d0529f1670400
+msgid ""
+"![Time Off Dashboard displaying leave balance summary cards, yearly "
+"calendar, filter panel, and holiday listings](../media/002.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:27
+#: 3fb167bb6a1a4cffb5402dc548d46c05
+msgid ""
+"Time Off Dashboard displaying leave balance summary cards, yearly "
+"calendar, filter panel, and holiday listings"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:31
+#: a6b89e8219c14bad844abf6bb3ffaf0c
+msgid "1.2 Create a Leave Request from the Dashboard"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:33
+#: 546ace9986704af397d37985ac1eb91b
+msgid "Employees can initiate a leave request directly from the dashboard:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:35
+#: 6e22b87f75574bcfab49ea7ba0785b8b
+msgid "Click the **New** button in the top-left corner:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:37
+#: 7c1849e360594a6ba04fa9bd82cfcade
+msgid "![Time Off Dashboard with New button highlighted](../media/004.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:37
+#: c61c6cc9cc314de680f6d2a5bd4e5c33
+msgid "Time Off Dashboard with New button highlighted"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:39
+#: 29d306ac0fe144c386bdaa9945d68436
+msgid "The **New Time Off** modal form appears directly over the calendar canvas:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:41
+#: 6c29fd8c09e34a8da57fa33d33d57db6
+msgid "![New Time Off modal form view over the dashboard](../media/005.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:41
+#: b4278365ff4347c99c6da853d5980e87
+msgid "New Time Off modal form view over the dashboard"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:43
+#: 6d6e4c21aea044a1b46d55fc3db9138b
+msgid ""
+"Configure your leave type, dates, and optional description, then click "
+"**Save & Close**."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:47
+#: 4f6d5a5a3bf344609fd771c4c02a0012
+msgid "1.3 Audit Leave Balances and Forecast Future Accruals"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:49
+#: 076bdafcf2a546549bda456278ea13ec
+msgid "Inspect detailed balance metrics and calculate future accrual growth:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:51
+#: a1fead7107344fbd926afd2d428fd581
+msgid "Click the question-mark (`?`) icon on any leave balance card:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:53
+#: 3684bf88c989485fae296246d99c1f0c
+msgid ""
+"![Leave balance details popover displaying allocated, future accrual, "
+"approved, planned, and available hours](../media/003.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:53
+#: f85b0982649345d98b4ebacdc4b4762d
+msgid ""
+"Leave balance details popover displaying allocated, future accrual, "
+"approved, planned, and available hours"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:55
+#: d7f800352c4d4ee8875f352b1fcda717
+msgid "Review the detailed metric components:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:56
+#: 26ed61188f2840299fd174dbbf8a1fba
+msgid "**Allocated**: Cumulative baseline entitlement granted."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:57
+#: 2b1891c8e9d2418b8ec283274796a908
+msgid ""
+"**Accrual (Future)**: Forecasted leave units expected to accrue across "
+"future pay periods."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:58
+#: 5798593a69d64f328e54132dbc3190dd
+msgid ""
+"**Approved**: Days or hours deducted for confirmed, approved leave "
+"requests."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:59
+#: 26810870e6e14aaa85f5d52d4adfedc3
+msgid "**Planned**: Days or hours held in reserve for pending or draft requests."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:60
+#: eeb4b519a743400c8ebad28aa74375b8
+msgid "**Available**: Net balance eligible for immediate booking."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:61
+#: 61610c3f320e4442b449b0301934d6af
+msgid "**Forecast Balance at a Future Date**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:62
+#: 6fcc820a9c0c4ce985b52f34c75f08aa
+msgid ""
+"For leave types using accrual plans, click the date field next to "
+"**Balance at the (date)**."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:63
+#: 11cff0179d1f47d39b4d2ffe45355241
+msgid "Select a future date *(e.g., December 31st)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:64
+#: 183b38e3e92f4f3ca3f1308a35e02057
+msgid ""
+"CURQ calculates your projected leave balance based on active accrual "
+"milestones, helping you plan end-of-year holidays with confidence."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:65
+#: 4e3c9bb8193848cfbb0483abbf33604c
+msgid "Click **Today** to reset the calculation to current date."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:69
+#: 1a9e35d8f3cf4d9a91f8afd19d719f4c
+msgid "2. Navigate and Filter the Leave Calendar"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:71
+#: 4f4d4367984245c4bdf9777838c8d35f
+msgid "2.1 Switch Calendar Timeframes and Views"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:73
+#: dae173c6ead74ccb92af51279a9168fd
+msgid "Adapt the calendar canvas to your analytical timeframe:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:75
+#: f3058c22a6834d1390c51292f52005ba
+msgid ""
+"**View Mode Selector**: In the top-right corner of the calendar, switch "
+"between:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:76
+#: 7f01a573676345d694d5526e40454ab6
+msgid "**Day**: Inspect hourly absence blocks for single-day coverage."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:77
+#: e820d46765484c9ebb29244c8e2b4124
+msgid "**Week**: Review team shifts and absences for the active week."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:78
+#: 8027177eb67d4e2388668584d67742da
+msgid "**Month**: Standard monthly planning view."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:79
+#: b0b964c2e8a44bbeb74892f372e15f69
+msgid "**Year**: Full-year overview showing total annual leave distribution."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:80
+#: f480e3d88a964f7a9e85447d889e256d
+msgid ""
+"**Period Navigation**: Use the left (`<`) and right (`>`) arrow buttons "
+"to navigate forward or backward through time. Click **Today** at any time"
+" to jump to the current date."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:84
+#: 5956cdbbc5b84f09a65b4dbe68eab414
+msgid "2.2 Interpret Calendar Visual Indicators"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:86
+#: 7605fb56a4d244e89f7cad4bce2fdc47
+msgid ""
+"CURQ uses standardized patterns and color swatches to distinguish request"
+" statuses at a glance:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md
+#: 1b0f5bd49fc744ae8b8ca579a0264adb
+msgid "Visual Style"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md
+#: f4c89eb6aad84c04bc00d0bd7d42d72f
+msgid "Operational Status"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md
+#: f0c082945fdc4eefbcfcc3c614fbc137
+msgid "System Meaning"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md
+#: ebea8df8a13445d391c18e9c91064cdf
+msgid "**Solid Colored Block**"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md
+#: c4a16ab5352a4759808bb45c8c3412ed
+msgid "**Approved / Validated**"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md
+#: 601086b289d7499baacb5c310a0575a6
+msgid "Leave request is fully authorized and deducted from balances."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md
+#: 18e27d49fee341a995ad66bfe9791e13
+msgid "**Diagonal Stripes**"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md
+#: 4497d5e618fd4a97af9acf0c9008f642
+msgid "**To Approve / Pending**"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md
+#: e23cd81606574d0288051020165116bf
+msgid "Leave request is submitted and awaiting manager review."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md
+#: 63e63ba540a74d3f994c27700c091f0c
+msgid "**Strikethrough Label**"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md
+#: 426f9d57877b4fb386a64c3e3daf23fd
+msgid "**Refused**"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md
+#: c067032abc6c408bb2ee6bb7f842e093
+msgid "Leave request was rejected by management; dates are not deducted."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:94
+#: f04fc52991a94a0497fa34ccf348039f
+msgid ""
+"The background color of each entry corresponds to the configured color of"
+" the time-off type *(e.g., green for paid vacation, red for sick leave)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:98
+#: 7bd9617e728c456cae56335c7176fa8d
+msgid "2.3 Filter Calendar by Time-Off Type"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:100
+#: 6b27e4b151e3405eb832e7f45c38f743
+msgid "To isolate specific categories on the calendar without visual clutter:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:102
+#: 3b0b9868ff3b47f7ace489e8f4c89924
+msgid ""
+"In the right-hand panel under **Time Off Type**, review the available "
+"categories."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:103
+#: c97a199138e9447c9f956508e3894d87
+msgid ""
+"Check or uncheck specific boxes *(such as checking only **Sick Time Off**"
+" or only **Paid Time Off**)*."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:104
+#: 8839a49f294c477ab7fb045c1af0c1cb
+msgid ""
+"The calendar updates instantly to display only entries matching the "
+"active selections."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:108
+#: 655d61f5615a4104af9196efca4dcf41
+msgid "2.4 Review Mandatory Days and Public Holidays"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:110
+#: 75ccd3ba7b0e4227a89338ff8579e50d
+msgid "The right-hand panel spotlights key corporate dates:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:112
+#: 69aa82bba9024aa8b8fd3ecf766bac58
+msgid ""
+"**Mandatory Days**: Company-designated dates requiring attendance *(such "
+"as annual inventory counts or executive summits)*. Time-off requests are "
+"locked and cannot be booked on these dates."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:113
+#: 03a4275d13fb4bc7b637fff3713f8039
+msgid ""
+"**Public Holidays**: Official statutory holidays configured for your "
+"working calendar. Public holidays are automatically excluded from leave "
+"deductions when the time-off type is configured accordingly."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:115
+#: adabac4c6a074f9481a93cc732df4de5
+msgid ""
+"For complete field definitions and configuration options, see [**Public "
+"Holiday Attributes**](../settings-and-fields/03-holidays-mandatory-days-"
+"and-activity-specifications.md#1-public-holiday-attributes) and "
+"[**Mandatory Day Attributes**](../settings-and-fields/03-holidays-"
+"mandatory-days-and-activity-specifications.md#2-mandatory-day-"
+"attributes)."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:119
+#: fa6cd07fb03d4ee0ac9623f0966d037d
+msgid "3. Manager All Time Off Overview"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:121
+#: 2c7f1b3cb2b64e569966efda7fc17b7f
+msgid ""
+"Managers and HR officers can inspect leave schedules across their entire "
+"department or company:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:123
+#: 9feb7d57c3ea4655af3f537a26f8ff7c
+msgid "In the top navigation bar, click **Overview**:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:125
+#: a9bb335fc334406392e03d10ab95e0fb
+msgid "![Navigating to Overview from the main menu](../media/016.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:125
+#: adc6fff89437426dbba25be870fbf3af
+msgid "Navigating to Overview from the main menu"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:127
+#: 4179d095cd8a475ea825bba51008d891
+msgid ""
+"The **All Time Off** overview canvas loads, aggregating employee "
+"schedules side-by-side:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:129
+#: ffc898e68a454dcfa94c36250a7e9206
+msgid ""
+"![All Time Off calendar overview displaying employee schedule, legend, "
+"mandatory days, and public holidays](../media/017.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:129
+#: d4e5342421a4407eb446466404be7b87
+msgid ""
+"All Time Off calendar overview displaying employee schedule, legend, "
+"mandatory days, and public holidays"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:131
+#: 4797178dbd074cb8a374b3306df0f9dc
+msgid ""
+"In the right-hand panel under **Employees**, select or deselect specific "
+"team members to filter the displayed schedule."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:132
+#: 2dea112ab8894fcc98c2d6329ee84132
+msgid ""
+"Click **New** directly from the calendar header to schedule an absence on"
+" behalf of any team member:"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:134
+#: 34bf5f0f249b4af682199a49dd68efcf
+msgid ""
+"![New Time Off modal form view on the All Time Off overview "
+"calendar](../media/018.png)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:134
+#: fd241211c52d40f588f2c7999522e373
+msgid "New Time Off modal form view on the All Time Off overview calendar"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:138
+#: 9c91d53d33334fffb6223815ba9c05a4
+msgid "4. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:140
+#: 41ce1b6bdb5140d28dbcacd3b00ef27f
+msgid ""
+"**Overview Menu Missing**: The **Overview** menu is restricted to "
+"managers and HR officers. If it does not appear in your top navigation, "
+"your user account does not have management permissions."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:141
+#: e7d4eb696d9349d8927a816fcb578782
+msgid ""
+"**Future Accrual Projections Show Zero**: If selecting a future date in "
+"the balance popover does not show incremental days, verify whether the "
+"leave category uses an active accrual plan or a fixed lump-sum "
+"allocation."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:142
+#: 4f6533430cef4d58a2c56a923fe5e2d8
+msgid ""
+"**Absences Hidden After Filter Changes**: If the calendar appears empty, "
+"check the right-hand **Time Off Type** panel to ensure the relevant "
+"categories are checked."
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:146
+#: 11c21c5f737a4a40a4a1d80a139e8f3b
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:148
+#: 9afdc1ccfc2b4d8c836f6b1fe28e676c
+msgid ""
+"[Request Time Off and Manage Leave](./01-request-time-off-and-manage-"
+"leave.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:149
+#: 327083cbec264c64ac7b813b158f92c3
+msgid ""
+"[Review, Approve, and Manage Team Time Off](./04-review-approve-and-"
+"manage-team-time-off.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:150
+#: 94ca4abad370405883818d7481037e04
+msgid ""
+"[Configure Public Holidays and Mandatory Days](./09-configure-public-"
+"holidays-and-mandatory-days.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:151
+#: 73f9a64a53594e9ea251807c4189c484
+msgid ""
+"[Holidays, Mandatory Days, and Activity Specifications](../settings-and-"
+"fields/03-holidays-mandatory-days-and-activity-specifications.md)"
+msgstr ""
+

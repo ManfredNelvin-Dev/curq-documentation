@@ -1,0 +1,452 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md:1
+#: b0a317d587e64e9d8c5849890f881e89
+msgid "Helpdesk Reporting Field Definitions"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md:3
+#: 69ed39e644d44ce1983e0299055ba0f3
+msgid ""
+"This document provides a data dictionary for all analytical controls, "
+"matrix dimensions, visualization toggles, and metrics within CURQ "
+"Helpdesk Reporting at **Helpdesk > Reporting**."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md:7
+#: ecc54df868f143889ec0ce927836bc84
+msgid "1. Pivot View Controls and Matrix Dimensions"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md:9
+#: f054410bb7304adfa77a95f46f0f0fbb
+msgid ""
+"The Pivot View provides multi-dimensional aggregation across support "
+"tickets and performance cohorts:"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md:11
+#: 7954b4807ce449c899e348280b757a31
+msgid "1.1 Pivot Action Toolbar Controls"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: bcdd59a4ce5247beb41ec78ee11d8829
+msgid "Control / Button"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 2169db7dc7ce4018b68378361dddec38 4082bc7a75824529b43a25589c5a1a8e
+#: aaaf1e21432a4fa08e8f70291697863e f90aceef26df42d698e53b6000d1c5b8
+#: f95d362c687f477f8688b3eb604d8f7c
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 61969691fbfa4376a913c9d19654c869
+msgid "**Measures**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 7aa50a6294e7464ea38a6bc62b4bfa53
+msgid ""
+"Dropdown selector choosing the aggregated computational metric *(e.g., "
+"`Count`)* calculated inside matrix cells."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 476d7157d83c4b9d96bb321b230dc269
+msgid "**Flip Axis**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: b1c70df0873f435c99bccbe10927a51a
+msgid ""
+"Inverts row and column variables instantly to alternate grouping "
+"perspectives."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 4ddb60e841a24fd2a9e1945ff6e27bde
+msgid "**Expand All**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 69435af16e9e43d3a13dc1a85d20c9fa
+msgid ""
+"Simultaneously expands every nested row and column group across all "
+"hierarchical tiers."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: df5023df55bc4730a291c037fbac4790
+msgid "**Download / Export**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 45014151bc62443693d257a63c0b18b9
+msgid ""
+"Generates and downloads an XLSX spreadsheet representation of the active "
+"matrix structure."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: d7f80a1c2a5f45819559e170671b641f
+msgid "**Table View**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 55e056a9aed748d8851d802e72465c2f
+msgid ""
+"Switches matrix formatting density between compact and standard data cell"
+" grids."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md:21
+#: e9e67656643d49548ca50d2030b5e56f
+msgid "1.2 Pivot Matrix Dimensions and Cohorts"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 1e93dfef9186482fb914baa849555f01
+msgid "Dimension / Metric"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 06eb3385ebae446a9e0d63762c6fa525
+msgid "**Total (Row/Column)**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 8a1e42d498274060a1edc2921b21fe74
+msgid ""
+"Aggregate summary summing all matching tickets across active filter "
+"parameters."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 68441bff5478486b8a1af7cee0fa2ae0
+msgid "**Period / Month**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 5b82a5090a064b598af2ada88c892857
+msgid ""
+"Temporal intake dimension grouping tickets by creation timestamp *(e.g., "
+"`November 2026`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 389512e45b21404e80d3dea85b4393e2
+msgid "**Team Dimension**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: ec6903e3d1644dafb8404e7f2701e42a
+msgid ""
+"Departmental grouping categorizing tickets by designated support unit "
+"*(e.g., `Development Team`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: eda85ebaa192492fad3fa771c083665b
+msgid "**Count**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 826631b2a1c64fae9eb1046f3cc6f0ef
+msgid ""
+"Base integer calculation representing the absolute number of tickets "
+"matching the cell coordinates."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md:32
+#: 628a42257e784b8894fa42aed943e27d
+msgid "2. Graph View Controls and Visualization Tools"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md:34
+#: ca220c0b58f04ca1a0e475114da1a786
+msgid ""
+"The Graph View visualizes ticket distributions and operational throughput"
+" trends:"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md:36
+#: 321b2d451adb4e1db67ea6a7e008c490
+msgid "2.1 Graph View Mode and Chart Selectors"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: dd7e4635752f4031bb779ef98b0f66e4
+msgid "Chart Control"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 10c71c4f60e34eecb8a2ae7f7169e033
+msgid "**Bar Chart**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: e6a6ca32c076478ab54cd7b4f17bd516
+msgid ""
+"Renders discrete vertical bars comparing ticket volumes across "
+"categories, teams, or stages."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: a94f3f2f33d2424884e4c099936cafdb
+msgid "**Line Chart**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 19f19fb3c3d047e1976142857075542e
+msgid ""
+"Draws continuous trend lines illustrating velocity changes over "
+"chronological periods."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 84a8f766f2e74af38ae27466bde40347
+msgid "**Pie Chart**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 9959324e63064f1fb2b2c645e5037ec8
+msgid ""
+"Generates circular proportional wedges showing percentage distribution of"
+" support volume."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md:44
+#: 176be86d7a4c4cc7a82fa37a11de117d
+msgid "2.2 Graph Formatting and Sorting Controls"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: ebd5512e2c8549df873bac742f6b513a
+msgid "Layout Control"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 00d711d6587844ccae737089e64d25f8
+msgid "**Stacked Bar**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 3127a59c72a64ee5aa5549edd87ce766
+msgid "Stacks multi-variable values vertically within individual category bars."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 4075b7ad93a84e128c960f5e782edb17
+msgid "**Grouped Bars**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 528438eead1d4993bc8347cde22d3d85
+msgid ""
+"Arranges discrete category bars side-by-side along the horizontal axis "
+"for direct comparison."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 979bac1596634111b4d9598c927ce4fa
+msgid "**Ascending Sort**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 5f72e24b42944b50a3e27a75e3cb7e12
+msgid "Reorders chart bars in ascending order based on the active metric values."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 5dc8864ac26547dfb5f91afeaf479f5a
+msgid "**Descending Sort**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 750c8f7f35c046bfaf3e0fb484bfe226
+msgid "Reorders chart bars in descending order from highest to lowest volume."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 0b7b128378534ff9b7c7acc922d0e758
+msgid "**Y-Axis Scale**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: c51eff1cd6144546b57905d846e53252
+msgid ""
+"Decimal value axis displaying operational measurement scale *(e.g., "
+"`0.00` to `1.00`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: a31bcd5023ca4750be4eaaec248dfd72
+msgid "**X-Axis Dimension**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 06b4d340112d4ee0aaacdb2a36ab81ef
+msgid "Discrete category or ticket reference identifier *(e.g., `HT00065`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 5d759fdd299a4d31891927a69ec881d7
+msgid "**Count Legend**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: a4e363d7a63445b2a0a512a5a507c241
+msgid ""
+"Color-coded indicator identifying the active visual metric *(e.g., blue "
+"bar indicating `Count`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md:58
+#: 689e6477c48f4630854421ae965a6e84
+msgid "3. Customer Rating Controls and Metrics Data Dictionary"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md:60
+#: 39b03d674e04424cb1ac8331496118fa
+msgid ""
+"Located at **Reporting > Customer Rating**, this view aggregates customer"
+" feedback scores submitted through automated post-closure satisfaction "
+"surveys:"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: c9e6f0fdd5d74c479f2b56ac483dd334
+msgid "Control / Metric"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 114ed0910d4c4e3f90d7f7dc9559f385
+msgid "**Customer Rating Header**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: ebecf05995564ba1ac594c6109f105cc
+msgid "Title bar identifying the customer satisfaction feedback register."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 2653e2c92a5c42c0993484b794c3ba5e
+msgid "**Kanban View**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 0529a19d1b284f7bbe42417dc31869cc
+msgid ""
+"Visual card board grouping customer survey submissions by satisfaction "
+"sentiment."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 9dc96377cbf24bd5bf34d69b1a48eae3
+msgid "**List View**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: b46b8af245474be78585fecc2406603c
+msgid ""
+"Tabular register displaying customer name, submission timestamp, rating "
+"score, and ticket link."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 06137425c3254d37884a8c64b067d3bf
+msgid "**Pivot View**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 3e596b4ada534b00a306f43526affd19
+msgid ""
+"Multidimensional aggregation matrix calculating satisfaction percentages "
+"across teams and months."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 2225d751f25948a0998158aefde5b03c
+msgid "**Graph View**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 3b0a65e251724482ba6f553310cf89e7
+msgid ""
+"Bar and pie charts displaying comparative satisfaction rating "
+"distributions."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: d8bcb31daf0d41baaa3b2b1c2d34771c
+msgid "**Empty State Notice**"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md
+#: 7055a7182f9c4cd8b8cbbe0a6cbec17d
+msgid ""
+"Informational alert displayed when no survey responses have been "
+"submitted *(e.g., `There are no rated tickets at this moment.`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md:73
+#: 67a0d47184014020b8ccba9293ff72a7
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md:75
+#: 7dd2230de5544f199d538df6e11dd2e9
+msgid ""
+"[Analyze Helpdesk Performance and Reports](../task-guides/04-analyze-"
+"helpdesk-performance-and-reports.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md:76
+#: 72acfd0aae704a0f9f42e71a216ba2f4
+msgid ""
+"[Navigate and Use the Helpdesk Dashboard](../task-guides/02-navigate-and-"
+"use-the-helpdesk-dashboard.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md:77
+#: 0987a43ea1c9488cb52417298e3530bc
+msgid ""
+"[Create and Manage Helpdesk Tickets](../task-guides/01-create-and-manage-"
+"helpdesk-tickets.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md:78
+#: 70b77facb62f4e9ba6beccb7e1c60eb9
+msgid ""
+"[Helpdesk Ticket and Register Field Definitions](./01-helpdesk-ticket-"
+"field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md:79
+#: 006e007dfab548ebada246c594062b99
+msgid "[Helpdesk Team Field Definitions](./02-helpdesk-team-field-definitions.md)"
+msgstr ""
+

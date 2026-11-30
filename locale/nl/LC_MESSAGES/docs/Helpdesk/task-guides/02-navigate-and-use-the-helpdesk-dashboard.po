@@ -1,0 +1,336 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:1
+#: 6ead9e9d639e4e4a943577f8473b1fcd
+msgid "Navigate and Use the Helpdesk Dashboard"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:3
+#: f62a522e0a494c2aafa248246e45c050
+msgid ""
+"The **Helpdesk Dashboard** serves as the central triage cockpit in CURQ "
+"Helpdesk. Accessible at **Helpdesk > Dashboard**, it monitors active "
+"workload volumes, team distribution, unassigned backlogs, and multi-view "
+"ticket queues."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:6
+#: eb8b12343b2344afb735c506b2d82745
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:7
+#: dc1e0b7fceb4420ab19520016ca610ab
+msgid "Access to the **Helpdesk** application in CURQ."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:8
+#: a8fd401435fe4e7db9508e2d44c8b517
+msgid "Active support tickets and teams configured in the database."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:12
+#: 3698833c82394ca5bd82c2cfcc09904c
+msgid "1. Dashboard Workload Metrics and Operational Cards"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:14
+#: 2e57de0a429e45d3bb0532a677aa839d
+msgid "1.1 Dashboard Overview and Operational Counters"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:16
+#: 14dad2fbf7554e018fe78a1db6e21c7d
+msgid ""
+"When tickets are logged into the system, the dashboard automatically "
+"calculates aggregate triage counters across the support operation:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:18
+#: 6923a77b51c54763b2761327899cadd8
+msgid ""
+"![Helpdesk Dashboard showing active counters for Open Tickets without "
+"team and Open Tickets](../media/007.png)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:18
+#: 6749cc3969934c0ebc118e63046f2fe1
+msgid ""
+"Helpdesk Dashboard showing active counters for Open Tickets without team "
+"and Open Tickets"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:20
+#: faa021db7625462ba3ccebd127eb34d4
+msgid ""
+"**Open Tickets without team** *(Exclamation Circle icon)* flags active "
+"tickets whose **Team** field is still unassigned *(e.g., `1`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:21
+#: 69c0f143fd1340df97cee71ef97a3103
+msgid ""
+"**Open Tickets** *(Life Ring Wheel icon)* tracks all unresolved tickets "
+"across active stages prior to terminal closure *(e.g., `1`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:23
+#: 34e4242c49c44a04a24533b4f2d09c0b
+msgid ""
+"Clicking on any counter dynamically filters the underlying ticket "
+"register to display the matching records."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:27
+#: cff84bb887924fd9a4ce0322621cd0af
+msgid "1.2 Team-Specific Workload Cards"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:29
+#: 2aacde0528c94664a51b76fded6ab1a9
+msgid ""
+"Once tickets are assigned to a support department *(e.g., `Development "
+"Team`)*, the dashboard dynamically renders functional workload cards:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:31
+#: 384a6fafba994296a2c04a7ae331c9af
+msgid ""
+"![Helpdesk Dashboard showing Development Team card with To Do button and "
+"triage breakdown](../media/011.png)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:31
+#: 351d54bc898f4c139493191d8d9cc46a
+msgid ""
+"Helpdesk Dashboard showing Development Team card with To Do button and "
+"triage breakdown"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:33
+#: 9a34b22de52e4bf9bcb1c3c3b979906d
+msgid ""
+"Each card displays the **Team Title**, a quick-access **`To Do`** button "
+"*(e.g., `1 To Do`)* that opens the filtered queue for that department, "
+"and sub-counters for **Unassigned**, **Unattended**, and **High "
+"Priority** tickets. When all active tickets reach a resolved stage "
+"*(e.g., `Done`)*, the action button transitions to **`0 To Do`**, and all"
+" sub-counters reset to `0` *(as shown in [020.png](../media/020.png))*, "
+"confirming that team queues are clear."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:35
+#: 464cc45d911b4304be24818b76ea4ce9
+msgid ""
+"For a detailed explanation of all dashboard triage counters, workload "
+"metrics, and card controls, see [**Helpdesk Dashboard Metrics Data "
+"Dictionary**](../settings-and-fields/01-helpdesk-ticket-field-"
+"definitions.md#4-helpdesk-dashboard-metrics-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:39
+#: d89efa4cbe6146f184997b82cff2ec6b
+msgid "2. Triage and Manage Ticket Workflows"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:41
+#: a6b5115c55434131890af1dc57e3e2a3
+msgid "2.1 Triage Unassigned Team Tickets"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:43
+#: 4b4d4ee412c54476a32850a71840eaf9
+msgid "In the top navigation bar, select **Helpdesk > Dashboard**."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:44
+#: f6650b471e0742d89def4feb334a1ac9
+msgid "Inspect the **Open Tickets without team** counter:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:45
+#: ab284444177847e1b08e151e21c322e2
+msgid "If the counter is greater than zero, unrouted tickets require triage."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:46
+#: a630f0f8acb447c8a048419a7a963816
+msgid ""
+"Click on **Open Tickets without team** *(or navigate to [Tickets](./01"
+"-create-and-manage-helpdesk-tickets.md))*."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:47
+#: 7c908a38ab2f4f3a86c87640f261f74d
+msgid "Open the target ticket *(e.g., `HT00065`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:48
+#: 4cf964b6f71b4f4bbf0ce510ca9a88a8
+msgid ""
+"In the **Team** field, select the appropriate functional support team "
+"*(e.g., `Development Team`)*."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:49
+#: 8238789356274ae1bddadde17371693c
+msgid ""
+"Click Save. Returning to the dashboard clears the triage alert and "
+"populates the **Development Team** workload card *(as shown in "
+"[011.png](../media/011.png))*."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:53
+#: 7123fc8dcc3747119c0535c39647a15f
+msgid "2.2 Switch Display Modes and Filter Kanban Columns"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:55
+#: d3c7b61c051044c5ad0e3ae9f243b8d4
+msgid ""
+"In the upper-right corner of the dashboard or ticket register, switch "
+"between three interactive visualization layouts:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:57
+#: b4aedb97c6e34fd182708d1dcb560389
+msgid ""
+"**Kanban View (Default)**: Visualizes tickets grouped into columns by "
+"operational stage:"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:59
+#: eae170e16e7c40e294b3936478293ecb
+msgid ""
+"![Helpdesk Dashboard filtered Kanban view showing Open tickets filter and"
+" collapsed terminal stages](../media/017.png)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:59
+#: e8cfa9e0306a4c0d89500b416dd3c29b
+msgid ""
+"Helpdesk Dashboard filtered Kanban view showing Open tickets filter and "
+"collapsed terminal stages"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:61
+#: aa70ce13b4964ede983b63c67a307eb7
+msgid ""
+"**Open Filter Tag**: By default, CURQ applies the **`[Open]`** filter in "
+"the top search bar."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:62
+#: e41dfbdf24324f2ab80d999e70a03a22
+msgid ""
+"**Active vs Collapsed Stages**: Active workflow columns *(e.g., `New`, "
+"`In Progress`, `Awaiting`)* remain expanded for ongoing work, while "
+"terminal closed columns *(e.g., `Done`, `Cancelled`, `Rejected`)* are "
+"collapsed into vertical headers with expand/collapse arrows *(two "
+"opposing horizontal arrows)* to prevent finished records from cluttering "
+"the screen."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:63
+#: dcf663d342d04082923e8fb94a0c7c2e
+msgid ""
+"**Custom Stage Addition**: Click the **`+ Stage`** button on the far "
+"right of the column headers to add custom department-specific workflow "
+"stages."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:64
+#: 6f2184ae494c439c9e03e6d0884ce3bb
+msgid ""
+"**List View**: Displays tabular records with sorting on priority stars, "
+"ticket numbers, customer partner names, and last stage update timestamps."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:65
+#: d6578e6185db47f797048c4bd386ff3e
+msgid ""
+"**Pivot View**: Launches multidimensional pivot analysis for analyzing "
+"ticket volume across teams, channels, and partners."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:69
+#: b92e9f05447c48aa86323e01f4ab3d1d
+msgid "3. Edge Cases & Dashboard Troubleshooting"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:71
+#: c5aef1ec220b484f93d4be89cc4f09ed
+msgid ""
+"**Zero Tickets Displayed**: If the dashboard shows an empty state *(as "
+"seen in initial setup [001.png](../media/001.png))*, verify that search "
+"filters or restrictive team criteria are cleared in the top search bar."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:72
+#: ae7cdd485b2b41ebb9911ddbbb56207b
+msgid ""
+"**Triage Warning Alerts**: High numbers on **Open Tickets without team** "
+"indicate that incoming automated channels *(such as email aliases or web "
+"forms)* lack default team routing rules in Helpdesk Configuration."
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:76
+#: 5b49e484cef1422db494f94829b61572
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:78
+#: 31671f9cc2dc4025bff934d07b02a59a
+msgid ""
+"[Log and Resolve Your First Helpdesk Ticket](../getting-started/01-log-"
+"and-resolve-your-first-helpdesk-ticket.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:79
+#: ff3abc9c68fe41449a0bda8a69bc3097
+msgid ""
+"[Create and Manage Helpdesk Tickets](./01-create-and-manage-helpdesk-"
+"tickets.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:80
+#: 5053693ea94143c1bc026fd0cf535e58
+msgid ""
+"[Analyze Helpdesk Performance and Reports](./04-analyze-helpdesk-"
+"performance-and-reports.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:81
+#: 4444fc1c049e4cf3ac2997d24c2cceb1
+msgid ""
+"[Helpdesk Ticket and Register Field Definitions](../settings-and-"
+"fields/01-helpdesk-ticket-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:82
+#: 6a24b8552af64152bf7d5fa6c82b8db1
+msgid ""
+"[Understanding Ticket Lifecycle and Routing](../core-concepts/01"
+"-understanding-ticket-lifecycle-and-routing.md)"
+msgstr ""
+

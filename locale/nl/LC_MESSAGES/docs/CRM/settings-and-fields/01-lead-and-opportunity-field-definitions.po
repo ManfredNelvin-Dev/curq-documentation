@@ -1,0 +1,451 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md:1
+#: b05bb998b15143fd8fbdb12bfdf7191b
+msgid "Lead and Opportunity Form Field Definitions"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md:3
+#: ea3936b219024c97bc9bdc79dba8d24c
+msgid ""
+"This document details the data fields, validation specifications, and "
+"configuration parameters used on CURQ opportunity and lead forms."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md:7
+#: 8d9b1084d1154f948b9d2d36861b3440
+msgid "1. Opportunity Form Fields"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 1b7a0d2953cd4c3cb33fd1701e55c68b c576b34924c044e18fd391ddb1c9cf52
+#: cf03caefd4144ed0b57c24b3dc082f50
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 901c5447630249d48ee3acbf438f3091 ce8db41f97404c2abd886d6cb9bb35e1
+#: e99fe5e6347c4d90a48bc17961e6ebdc ee72ce3722224675a3bc6da70319cfb7
+msgid "Description"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 23d0cafdbd594e2db015622940c45478
+msgid "**Opportunity**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: a33e73cbdd0a47d187f9995bd76a14af
+msgid ""
+"The commercial title or subject line identifying the sales deal (e.g., "
+"`NorthStar Logistics - Modernization`)."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: e8f9b865da7a4cd38afb66ff8c5f0b64
+msgid "**Expected Revenue**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: dd9a33fc7e6e456083918de91983cf76
+msgid ""
+"The estimated gross transaction amount of the opportunity in company "
+"currency."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: d3b35b2c654f46b0a0e67adee6460284
+msgid "**Prorated Revenue**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 5f954aca289a4f15a72f6c407590a621
+msgid ""
+"System-computed weighted revenue metric (`Expected Revenue * Probability "
+"/ 100`) used in commercial forecasting and pipeline reporting."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: e4e5290a34ca476d833c1155df6f830f
+msgid "**Probability**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: e2aa705683104f77bde04f8e1e943c93
+msgid ""
+"The statistical likelihood of winning the deal (0.0% to 100.0%). Updated "
+"automatically by stage or Predictive Lead Scoring, or manually "
+"overridden."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 055bedfce525411e8f131e772cfb3800 df1b9fc1cf6a4373928e0afe6d7c0a26
+msgid "**Customer**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 8d7af811a6324e92a229a8526b2e3912
+msgid "The company or individual partner associated with this commercial deal."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 9dd40f212356400bb22556bf44c729a8
+msgid "**Email**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 16b06bec908647bcbe1fea27f2b2d993
+msgid "Contact email address for quote dispatches and customer communications."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 68e2a9d7411c470493a4d6ec2f5d6257
+msgid "**Phone**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 450321c67935447098ed995b0f03617a
+msgid "Direct landline telephone number."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 2302c73a226246729bd0911d18e53904
+msgid "**Mobile**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 04dc19ce352b40b5ad67afd4391c0a5f
+msgid "Direct mobile telephone number for SMS and phone calls."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 14558c28a2f6458393f381e860e03c1d 4f341272be8f4d1f8a9c0b974e705f6e
+msgid "**Salesperson**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 7670ca29af7d4af78d25b1a94d95a79c
+msgid ""
+"The internal account executive or commercial representative managing the "
+"deal."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: b724fb8df532498aabc778aaffc74d32 f51da156e90a4cf89a179d7eba207cf8
+msgid "**Sales Team**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 7139d95904a2421bb19133c545cf6512
+msgid ""
+"The organizational sales branch or business unit responsible for the "
+"opportunity."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 274df1f48345427d972570a8c0d48850
+msgid "**Expected Closing**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 2ebcd1e076bb44fa91b8ef0362c2686d
+msgid ""
+"Target deadline date by which the sales contract is anticipated to be "
+"signed or won."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: a53b866edd274e419a52dace00ef5c76
+msgid "**Priority**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 5399ecb442834fdc82463375c9a81ce0
+msgid ""
+"Visual priority rating (0 to 3 stars) displayed on Kanban cards to "
+"highlight high-value deals."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 11416fca49134192a6bbb15a657eb2ba
+msgid "**Tags**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 848dcaa145974d2b9484a59620e9a034
+msgid ""
+"Color-coded categorization badges (e.g., `Enterprise`, `Software`, "
+"`Urgent`)."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 1b04aa6c64d742fb9e1aa4b06d2f59aa
+msgid "**Internal Notes**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 406c80e46d0c4906b69ecd8075e991e5
+msgid ""
+"Private background notes, qualification transcripts, or client "
+"requirements."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md:28
+#: ddbbd9107b8645bb83c13a1e64cab4ad
+msgid "2. Extra Information Tab Fields"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 1eb7dc38384d46a6b4dcae32518a6c10
+msgid "**Company**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 44e6796051a447688ae57f39d63eb864
+msgid ""
+"In multi-company environments, the legal operating branch owning this "
+"opportunity."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: de373bc8b6bc42598ef17c93b8dc0786
+msgid "**Campaign**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 7f15de1173a5423fb736eb39c806c6ef
+msgid ""
+"The marketing outreach initiative that generated the prospect (e.g., "
+"`Google Ads`, `Trade Show 2026`)."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: e687a16897264eb59c22a186aebc2c60
+msgid "**Medium**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 733a397b85ef4f339ac50d18ca7cd085
+msgid ""
+"The delivery channel through which the lead arrived (e.g., `Email`, "
+"`Website Form`, `Phone`)."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: a0b5d3405cb741488acedc10b50f9cc5
+msgid "**Source**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: b186ffad83cf47b5a3a14319bd9c2f5d
+msgid ""
+"The specific origin link or referral source (e.g., `LinkedIn`, "
+"`Newsletter`, `Partner Referral`)."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: f3daa2d079344de9946595092710d2a7
+msgid "**Referred By**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: b24cec523c0a4b7cb75d7f1d193c99e7
+msgid "The person, partner, or employee who introduced the prospective client."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: cf48eaa90c1b438894bdf45a74bbe487
+msgid "**Day to Assign**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 5d5302a941744c969f3d8a4460a79e39
+msgid ""
+"System-tracked duration (in days) between lead creation and assignment to"
+" a salesperson."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 915200b2257a41b5b7692d1d7cc9c8e6
+msgid "**Day to Close**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 1e4ef7949c01400abc69c9b4a17b0436
+msgid ""
+"System-tracked duration (in days) between lead creation and marking Won "
+"or Lost."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md:42
+#: eddd3578f85e4501860eeefa26f4131d
+msgid "3. Inbound Lead Form Fields"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 459d0b24fdb84036afb01aa2b372a92c
+msgid "**Lead**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 37a67f6e8f7f4351ae8e381f895c731f
+msgid "Subject title describing the unscrubbed incoming inquiry."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 23bba4956c4d478983459e3a15ba75a8
+msgid "**Contact Name**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: c421cdc0713f4b68bdeed6c89d2e5be8
+msgid "Personal name of the prospect reaching out."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 23e81ff7dc5e48f2af6d849508381563
+msgid "**Company Name**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 7cc30886cee14a44b267f1b12353a33e
+msgid "Legal organization or corporate name mentioned in the inquiry."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: b07074c7d7544ce484b3beb60874a1d1
+msgid "**Address**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 7758b5d20f3f412ab599f796fa43ad6b
+msgid ""
+"Primary street, city, state, postal code, and country of the prospective "
+"organization."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: dc1bc234c88a4ebd894833cb55967fb3
+msgid "**Website**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: bafe487617f44f2190d87627cb9f02c0
+msgid "Company corporate web address."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 027a399bd82a47278dd44bc1c1a71126
+msgid "**Job Position**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: c5766aacf02f49f79533716e9ffd96ad
+msgid "The functional role or title of the contact."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 15388768901b4bceb4abbb4e60514e4a
+msgid "**Similar Lead**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 8d5a8d6b7fce4dfcb30065b98862a6de
+msgid ""
+"Counter showing existing active leads or opportunities with matching "
+"email or phone coordinates."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md:56
+#: 08ea8779c48c43559da440c067dfd581
+msgid "4. Lead Conversion Dialog Parameters"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: feb30970ff3d47a4a7d46fe2b7afb12e
+msgid "Option"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 6f4b85f049bf49ee909f51713c2eb433
+msgid "**Conversion Action**"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 152af7d43b4b4334b57e14a2b344ad12
+msgid ""
+"Determines how the inquiry is processed: **Convert to opportunity** "
+"(creates a new deal card) or **Merge with existing opportunities** "
+"(combines duplicate deals and aggregates notes/chatter)."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: 895cf619da094fca9e931974b232be65
+msgid ""
+"Directs partner profile linking: **Link to an existing customer**, "
+"**Create a new customer**, or **Do not link to a customer**."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: f1b11e64565c4d9e9aa024523f7cb829
+msgid "Assigns commercial account ownership of the converted deal."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md
+#: a566a9977233452b8a1b402eca05d5ca
+msgid "Routes the converted deal to a designated commercial sales division."
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md:67
+#: 686650605b8147fa8ce9288ee28b9d1a
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md:68
+#: db48fb6cdc1f48079b4ec59e528aa651
+msgid ""
+"[Create and Manage Pipeline Opportunities](../task-guides/01-create-and-"
+"manage-opportunities.md)"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md:69
+#: 2f9ffc19e293405c931759b725cd81e2
+msgid ""
+"[Convert a Lead into an Opportunity](../task-guides/02-convert-leads-to-"
+"opportunities.md)"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md:70
+#: c8b49680903b4a33abc675ca11465be6
+msgid ""
+"[Understanding Leads vs. Opportunities in CURQ](../core-concepts/01"
+"-understanding-leads-vs-opportunities.md)"
+msgstr ""
+
+#: ../../docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md:71
+#: 43efaf6c741c4fedba388333a476f1e6
+msgid ""
+"[Default Deal Tags, Lost Reasons, and Activity Specifications](03"
+"-activity-types-recurring-plans-and-lost-reasons.md)"
+msgstr ""
+

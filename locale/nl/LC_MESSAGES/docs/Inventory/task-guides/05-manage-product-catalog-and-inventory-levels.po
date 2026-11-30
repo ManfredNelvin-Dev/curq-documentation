@@ -1,0 +1,1079 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:1
+#: 3076e820702c4f5c899ef672f76b812a
+msgid "Manage Product Catalog and Inventory Levels"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:3
+#: f72ede3b078f4d02b111640bbabcc8b7
+msgid ""
+"This operational guide provides procedures for inventory managers, "
+"catalog specialists, and warehouse coordinators to navigate the CURQ "
+"Inventory product catalog, toggle between visual Kanban and structured "
+"list views, filter tangible goods, inspect on-hand versus forecasted "
+"stock levels, and configure product master parameters on the product "
+"form."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:5
+#: 5680cf650d4b4bab948277ecaffb05a9
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:6
+#: 6417c210662240769acaa4b65baaa44c
+msgid "Operational access to the CURQ Inventory application."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:7
+#: 8b0251af8ecd4e489c83a5d33c73d5a3
+msgid "Product master records configured in the product database."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:11
+#: 945f26487f6c492680cfa1df0aa99dca
+msgid "1. Browse and Audit the Products Catalog"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:13
+#: 1db6edd5becc434ca5552d40c81a1b00
+msgid "1.1 Access the Products Catalog"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:15
+#: 146bb70d39284304863f2e562df581c4
+msgid ""
+"From any view in CURQ Inventory, click **Products** in the primary top "
+"navigation bar."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:16
+#: ddddbf22182e4f85b3df11beabef61ab
+msgid "Select **Products** from the dropdown menu."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:17
+#: a0092f5fa8ee4ddbbbacb614d14dd801
+msgid "CURQ opens the product catalog view pre-filtered by default criteria:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:19
+#: 41b7d967370349b290d3acba877a6318
+msgid ""
+"![CURQ Products catalog Kanban view displaying Fair Phone 5 with 3 "
+"Variants and Fair Phone 5 Black with Goods filter tag](../media/021.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:19
+#: ffb98b6295a749caab181d8740388d6a
+msgid ""
+"CURQ Products catalog Kanban view displaying Fair Phone 5 with 3 Variants"
+" and Fair Phone 5 Black with Goods filter tag"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:21
+#: ca20bf32dd2e4ac1bb66ccb50d1c46f5
+msgid "Review the search and filter bar:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:22
+#: e0e226eef9974a74a3524ad8897dded4
+msgid ""
+"**Goods Filter**: The pre-applied search tag `Goods` restricts catalog "
+"listings to physical, storable products and consumables, excluding pure "
+"service items."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:23
+#: dbad483e4e554b4fb058045b4a6a163d
+msgid ""
+"**Search Bar**: Keyword input field for searching items by name, barcode,"
+" internal reference, or supplier SKU."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:24
+#: dfe133b3f53e4e7397ac1f5d801b0f50
+msgid "Review the view controls in the upper right:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:25
+#: 658596767e8043158ce00c60820171fc
+msgid "**Refresh Button**: Reloads live inventory counters and product records."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:26
+#: d9af6399273a4da38bd86b8623ee3479
+msgid "**Pagination Counter**: Displays current record scope *(e.g., `1-2/2`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:27
+#: 6f0d1804f09448dca96837147bc6bf7a
+msgid ""
+"**View Switchers**: Toggles between visual **Kanban** view and structured"
+" **List** view."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:31
+#: 495a6e2b06f247a192ff52487138f2a2
+msgid "1.2 Navigate Products in Kanban View"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:33
+#: 52e16244008943c1852c11dc4b4e7bfd
+msgid ""
+"The Kanban view presents products as visual cards designed for fast "
+"product identification:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:35
+#: dfef6a66df60404d9455abe97bd149fa
+msgid ""
+"**Product Title**: Displays the primary catalog item name *(e.g., `Fair "
+"Phone 5`, `Fair Phone 5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:36
+#: 8a8b93d3c0c64804a5d21d5447c29c48
+msgid ""
+"**Variant Counter**: Indicates whether a product has multiple selectable "
+"attributes *(e.g., `3 Variants` on `Fair Phone 5`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:37
+#: f6697e19109b49c4a6385150853fe308
+msgid ""
+"**Sales Price**: Displays the default customer selling price *(e.g., "
+"`Price: € 199.00`, `Price: € 67.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:38
+#: 98c134d1f9034c2d8a90f5af262bf9cd
+msgid ""
+"**Favorite Star**: Click the star icon to bookmark high-volume or "
+"critical inventory items."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:39
+#: f8a63a5d172e4a68a8922d6c4a5f088c
+msgid "Click any card to drill down into the complete product configuration form."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:43
+#: e1ebdc2567c64782ad5db162dece7e4b
+msgid "1.3 Switch to Structured List View and Audit Stock Balances"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:45
+#: bd617c51e40942308f35ecc0cb046c94
+msgid "To analyze tabular stock metrics, cost values, and inventory tags:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:47
+#: 7e914af0fa4e4630907a5f349e04e5b5
+msgid "In the upper-right corner next to the pager, click the **List** view icon."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:48
+#: a54e095aa50441029e28bb7715bb60cd
+msgid "CURQ renders the structured product register:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:50
+#: 3ce3d35d7fc24c32ab0f79c27d18fa65
+msgid ""
+"![CURQ Products catalog list register displaying Product Name, Internal "
+"Reference, Tags, Sales Price, Cost, On Hand, Forecasted, and "
+"Unit](../media/022.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:50
+#: e2d406f738134d11adac203251b74583
+msgid ""
+"CURQ Products catalog list register displaying Product Name, Internal "
+"Reference, Tags, Sales Price, Cost, On Hand, Forecasted, and Unit"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:52
+#: 0ea6aeb65a3e42d6855027d284f85374
+msgid "Review the tabular product columns:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:53
+#: ada87f979e5b4d5ea897d673cede8965
+msgid ""
+"**Product Name**: Specific catalog item description *(e.g., `Fair Phone "
+"5`, `Fair Phone 5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:54
+#: e53ad3f55c424401ac9c9c4bde957838
+msgid "**Internal Reference**: Internal enterprise SKU code."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:55
+#: 30a5cd46e26f47e79c306cfa1d54d61e
+msgid "**Tags**: Category classification badges *(e.g., `Phone`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:56
+#: 26d46773b5564ec7a583e72413c57702
+msgid ""
+"**Sales Price**: Customer retail or contract price *(e.g., `€ 199.00`, `€"
+" 67.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:57
+#: 0ae3fb99fcb6456aba86e372d6e1fefc
+msgid ""
+"**Cost**: Standard or average purchase cost used for valuation "
+"calculations *(e.g., `€ 0.00`, `€ 42.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:58
+#: a7fe6fa00f5c4798937378a8f9ebd678
+msgid ""
+"**On Hand**: Physical inventory units currently present in warehouse "
+"storage."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:59
+#: 304ef917543341d4a97607054c561115
+msgid ""
+"**Forecasted**: Projected stock availability factoring in incoming "
+"receipts and reserved delivery orders."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:60
+#: 690b3f7b6ecb4f2faf27f79f3b903cfd
+msgid ""
+"**Unit**: Standard Unit of Measure applied across inventory operations "
+"*(e.g., `Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:62
+#: 7095ea4ab73e40afad1dd79d41345219
+msgid ""
+"For more details about the fields and columns on the product list "
+"register, see [**Products List Register Data Dictionary**](../settings-"
+"and-fields/02-product-catalog-and-traceability-field-definitions.md#1"
+"-products-list-register-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:66
+#: b27c92785e554a86be27c18f7aa373fb
+msgid "2. Configure Product Tracking, Routes, and Variants"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:68
+#: d25d6f25bfcf46629b8226e431de582d
+msgid "2.1 Configure Product Master Attributes on the Form View"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:70
+#: b5916196fc574c40a8bfe98419e6fdd5
+msgid ""
+"Click on any product record *(e.g., `Fair Phone 5 (Black)`)* to open the "
+"detailed product master form:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:72
+#: 93ff85b28de44b3a8974269a5ae4129e
+msgid ""
+"![CURQ Product master form view for Fair Phone 5 Black displaying smart "
+"buttons, General Information tab, pricing, and costing](../media/023.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:72
+#: 3d840f2906c246b48b8d160a0d8bfe14
+msgid ""
+"CURQ Product master form view for Fair Phone 5 Black displaying smart "
+"buttons, General Information tab, pricing, and costing"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:74
+#: f8d90a6a86794b7c97cbb5d22b11daf6
+msgid "**Header Actions and Operational Smart Buttons**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:75
+#: b21a067833e647e3a1a3ad29d2990ba0
+msgid ""
+"**Replenish Button**: Launches the manual replenishment assistant to "
+"order stock or update reordering rules."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:76
+#: 391b31173e58436693fcbf54406cd76c
+msgid ""
+"**Print Labels Button**: Generates printable product barcode and pricing "
+"shelf labels."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:77
+#: c01c047df55247de938fa4857b840a6b
+msgid ""
+"**Pricelists Smart Button**: Displays applicable customer pricing rules "
+"*(e.g., `0 Rules`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:78
+#: c2c2f54370a54dc9a335c6cc84c675b3
+msgid ""
+"**Go to Website**: Relational link opening the product page in the online"
+" eCommerce catalog."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:79
+#: b32b3f8d773b4b779a1e79cb6443797d
+msgid ""
+"**Documents**: Repository for product spec sheets, safety data sheets, "
+"and manuals *(e.g., `0`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:80
+#: a582c62dd9944c81ac974e33bd688dcb
+msgid ""
+"**Sold Counter**: Tracks cumulative sales volume delivered to customers "
+"*(e.g., `0.00 Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:81
+#: 6f556bae61e74adea982bed050f531b7
+msgid ""
+"**Purchased Counter**: Tracks cumulative purchase volume received from "
+"vendors *(e.g., `1.00 Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:82
+#: 279a6430b44f4b5fabf63a321a9c247b
+msgid ""
+"**In / Out Stock Flows Indicator**: Displays real-time flow metrics "
+"*(e.g., `In: 1 / Out: 0`)* summarizing historical intake and pending "
+"dispatch."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:83
+#: d443bb0cabd04630beef03a765cd2f91
+msgid "**Operational Scope Checkboxes**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:84
+#: 0cf0c33f29004ff9addc95a92c560907
+msgid ""
+"**Sales**: Enables the product for inclusion on customer sales quotations"
+" and sales orders."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:85
+#: c623960a743c44c08ffa5ad68cb0e62a
+msgid ""
+"**Purchase**: Enables the product for vendor purchase orders and requests"
+" for quotation (RFQs)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:86
+#: 74ecdf808bfd4a18bfd5e03ec87bff3c
+msgid ""
+"**Expenses**: Allows employees to select the item on company expense "
+"reimbursement reports."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:87
+#: dc6e519dcf3745bfacced4cb39917337
+msgid "**General Information Tab Configuration**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:88
+#: 5e645e5073ab46a280ec9878dcee36dc
+msgid ""
+"**Product Type**: Set to **Goods** for tangible physical items, "
+"**Service** for non-physical labor, or **Combo** for bundled kits."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:89
+#: c5dca935053a440f936960329c398fc5
+msgid ""
+"**Invoicing Policy**: Configured to **Delivered quantities** to ensure "
+"customers are invoiced only after physical delivery validation is "
+"confirmed in warehouse shipping."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:90
+#: 44c2f9e909474483b21fae51dd695548
+msgid ""
+"**Track Inventory**: Checkbox activating real-time stock balance tracking"
+" and warehouse move reservations."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:91
+#: a34f0e31cfed4310984110f49a4dcce2
+msgid ""
+"**Sales Price**: Base selling price *(e.g., `€ 67.00 per Units`)*, "
+"displaying computed tax inclusion *(e.g., `= € 81.07 Incl. Taxes` with "
+"`Verkopen - BTW hoog (21%)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:92
+#: 63d42b6f74ce4ba28dc4cfec4ebba4fc
+msgid ""
+"**Cost**: Standard acquisition cost *(e.g., `€ 42.00 per Units`)* with "
+"applicable purchase taxes *(e.g., `Inkopen - BTW hoog (21%)`)* used for "
+"inventory asset valuation."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:93
+#: e37d7c20c54c460abd1bc8cb2558655d
+msgid ""
+"**Category**: Broad classification group governing default accounting "
+"accounts and costing methods *(e.g., `All`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:94
+#: 586ef072ee474e488def9e465327108b
+msgid ""
+"**Reference & Barcode**: Enter internal SKU codes and EAN/UPC barcodes "
+"for optical scanner verification during picking and receiving."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:95
+#: 8adb55aa2dfe48bf95aec0a85c054f0b
+msgid ""
+"**Internal Notes**: Text area for documenting packaging guidelines or "
+"storage instructions for warehouse staff."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:97
+#: a611fca9bf884edeb1e3345048c917c2
+msgid ""
+"For more details about product general fields, pricing, and tracking "
+"parameters, see [**Product General Information Tab Data Dictionary"
+"**](../settings-and-fields/02-product-catalog-and-traceability-field-"
+"definitions.md#2-product-general-information-tab-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:101
+#: 242ff3213e2946429fcda09b024729be
+msgid "2.2 Enable Storable Product Inventory Tracking vs Consumables"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:103
+#: 39b399e3c9604f8eab07ef1524de665f
+msgid ""
+"In CURQ, the classification between **Storable Products** and "
+"**Consumable Goods** is controlled directly by the **Track Inventory** "
+"checkbox on the General Information tab:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:105
+#: e3c13ec721bc4d91857ecfe96676bb0f
+msgid ""
+"![CURQ Product form for Fair Phone 5 Black highlighting the Replenish "
+"button and the Track Inventory checkbox](../media/049.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:105
+#: bcf440094cd1482285d30959747f1681
+msgid ""
+"CURQ Product form for Fair Phone 5 Black highlighting the Replenish "
+"button and the Track Inventory checkbox"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:107
+#: ecc3905ba30442769b273234aacc7e78
+msgid "**Where Is \"Storable Product\" Located?**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:108
+#: 3caee8417fba425382602ab971ebc646
+msgid ""
+"CURQ replaces the legacy dropdown choice with a streamlined "
+"configuration: set **Product Type** to **Goods**, and check the **Track "
+"Inventory** checkbox."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:109
+#: 78a603b0e56d4daa9a31fe56d6ac8e9f
+msgid "**Behavior When Track Inventory Is Unchecked (Consumable)**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:110
+#: 00663e9649554d12a3c72a04f9e96fa1
+msgid "The product functions as a non-tracked physical good *(Consumable)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:111
+#: cefa60fa19c64c13986e025f2d5f0168
+msgid ""
+"CURQ does not maintain running physical stock balances in warehouse "
+"storage locations."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:112
+#: e5458236a8f340b39cb743320c472046
+msgid ""
+"The header smart buttons for **On Hand**, **Forecasted**, and **Min / Max"
+" Reordering Rules** remain hidden."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:113
+#: f532217dbc6a483fbe2c1882952d35f9
+msgid ""
+"The item is excluded from the **Replenishment** register and lookup "
+"dialogs because consumable items do not use safety stock rules."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:114
+#: e85508060f3b46e9a8f808baea1aa852
+msgid "**Behavior When Track Inventory Is Checked (Storable)**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:115
+#: 29b17336b5c14e12b0baecaa614a3e24
+msgid "The product becomes a fully tracked **Storable Product**."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:116
+#: 6332dd8bd65a482ba93d8106b26cdc2c
+msgid ""
+"CURQ activates real-time physical inventory ledgers, showing **On Hand** "
+"and **Forecasted** stock counters in the upper header panel."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:117
+#: 8ec3374629d348bfa86d3b38e785c9bb
+msgid "The **Min / Max** reordering rule smart button becomes available."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:118
+#: 429151f537784d6ea421bd77399dfb02
+msgid ""
+"Clicking the top **Replenish** action button *(highlighted in red)* "
+"launches the replenishment assistant to schedule purchase orders or "
+"manufacturing runs."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:122
+#: 6607e4e7cb6148f4a6c68388972a1308
+msgid "2.3 Configure Supply Chain Routes and Logistics on the Inventory Tab"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:124
+#: db7f0aa2ca6f440eaaa3b72ce6575f82
+msgid ""
+"Click the **Inventory** notebook tab to configure procurement routing, "
+"lead times, counterpart locations, and warehouse operational notes:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:126
+#: 87b48dd169fc466eb1f5f8db1281eee7
+msgid ""
+"![CURQ Product master form view for Fair Phone 5 displaying Inventory tab"
+" with Routes, Logistics, Counterpart Locations, and "
+"Descriptions](../media/024.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:126
+#: 1e28e989600b40f39fc5e0081eea454c
+msgid ""
+"CURQ Product master form view for Fair Phone 5 displaying Inventory tab "
+"with Routes, Logistics, Counterpart Locations, and Descriptions"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:128
+#: b8bf3dbf1ad146a6af6c540beabccd79
+msgid "**Operations and Supply Chain Routing**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:129
+#: b392ec2f1fa84675bf35d7185762fa4e
+msgid ""
+"**Buy Route**: Select this checkbox to enable automated procurement. When"
+" inventory dips below minimum stock rules, CURQ automatically generates "
+"purchase quotations."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:130
+#: 07e2c170738146a5b6ee7162aa193942
+msgid ""
+"**Dropship Route**: Select this checkbox if the item is fulfilled "
+"directly by third-party suppliers to customer destinations bypassing the "
+"warehouse."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:131
+#: c7154a0bf4aa428fb785249943513535
+msgid "**View Diagram Action**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:133
+#: 1cae33c8afca47f9abb07b3da499fd3b
+msgid ""
+"![CURQ Product master form view highlighting the View Diagram link on the"
+" Inventory tab with a red box and arrow](../media/030.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:133
+#: ff8e5de077564a13b59e0cc4733b4e63
+msgid ""
+"CURQ Product master form view highlighting the View Diagram link on the "
+"Inventory tab with a red box and arrow"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:135
+#: b6a80c2dba7444a1bed16ca48d7743b8
+msgid ""
+"For more details about logistics parameters, routes, and smart buttons on"
+" the Inventory tab, see [**Product Inventory Tab Data Dictionary"
+"**](../settings-and-fields/02-product-catalog-and-traceability-field-"
+"definitions.md#3-product-inventory-tab-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:137
+#: 7c6e4a149a2f4dcdb7727348906a435d
+msgid ""
+"Click **-> View Diagram** to inspect the graphical routing flowchart "
+"mapping procurement intake to dispatch destinations:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:139
+#: 9cf6a247a3b44f8fa8b0ec534c5bac23
+msgid ""
+"![CURQ Product Routes Report diagram displaying Partners Vendors, WH "
+"Stock, and Partners Customers locations with Receipts and Delivery Orders"
+" flows](../media/031.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:139
+#: d3303f9a96ac4507b957b07933440974
+msgid ""
+"CURQ Product Routes Report diagram displaying Partners Vendors, WH Stock,"
+" and Partners Customers locations with Receipts and Delivery Orders flows"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:141
+#: eb37646127b4427299e270880f6c4f24
+msgid "**Analyze Route Flow Lines**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:142
+#: acfadb9e0bdc4f5ca68889add5ef8e16
+msgid ""
+"**Inbound Receipts (Orange Arrow)**: Traces vendor intake moves from "
+"`Partners/Vendors` into `WH/Stock` governed by purchase orders."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:143
+#: 2767ec1455324450a5be4d4489613adf
+msgid ""
+"**Outbound Delivery Orders (Green Arrow)**: Traces customer fulfillment "
+"moves from `WH/Stock` into `Partners/Customers` governed by sales orders."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:144
+#: f1ff8d451c0f483382128c532c2c4d98
+msgid "**Interpret Diagram Legend**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:145
+#: 1ed5113eba2a4cc19633d513e7c9d9ee
+msgid ""
+"**Push Rule**: Automatic stock forwarder executing immediate moves upon "
+"goods arrival."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:146
+#: c846063706934ff3b7a58a205adadf1f
+msgid ""
+"**Pull Rule**: Demand-driven trigger initiating upstream transfers when "
+"downstream demand occurs."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:147
+#: 5ee2d369a6bb4bdba484e5436301d336
+msgid ""
+"**Trigger Another Rule**: Chained procurement or transfer rule linking "
+"multiple warehouse stages."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:148
+#: f4dc4b940a0b420986aeca0b64bc8ff6
+msgid ""
+"**Trigger Another Rule If No Stock**: Exception rule activating fallback "
+"procurement when source bins lack inventory."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:149
+#: 90999a0b3b8a49c897b29388a4345c45
+msgid "**Buy**: Procurement action generating vendor purchase orders."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:150
+#: 7208e48635014b308341f623e5ee7d81
+msgid ""
+"Click **Print** in the upper left to generate a physical PDF copy of the "
+"supply chain routing blueprint."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:151
+#: 6effcd314765450aaf85b450a0de74b0
+msgid "**Logistics Parameters**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:152
+#: 3bb7c37ea6fd475494f59b63e53ecca7
+msgid ""
+"**Responsible**: Assign the inventory lead or procurement specialist "
+"managing stock health for this product."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:153
+#: dee2add3d7864dbc81ada04e482a81ac
+msgid ""
+"**Customer Lead Time**: Enter the operational lead time in days *(e.g., "
+"`0 days`)* required to pick, pack, and ship the product. CURQ adds this "
+"duration to sales confirmation dates to calculate delivery deadlines."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:154
+#: 47c6b25d3d564b1ba8d5cc9ca4698a4f
+msgid ""
+"**HS Code & Origin of Goods**: Specify the Harmonized System customs "
+"classification code and country of origin for international shipping and "
+"customs declarations."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:155
+#: c47b820b8fe44909b368b431dfc7fb0f
+msgid "**Counterpart Locations**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:156
+#: 580caf9bb3cb4676a0d3c4480d42996e
+msgid ""
+"**Production Location**: Confirms the default virtual location used as "
+"counterpart for manufacturing consumption *(e.g., `Virtual "
+"Locations/Production`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:157
+#: 90238b1b6de543d38ab697a8ff5aa79c
+msgid ""
+"**Inventory Location**: Confirms the default virtual counterpart location"
+" used for physical inventory count adjustments *(e.g., `Virtual "
+"Locations/Inventory adjustment`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:158
+#: 4ac05740d61844e6977460ee9e953a4b
+msgid "**Operational Descriptions for Dock Operations**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:159
+#: 5fc4b972784c4638a3acb0ff64c95d77
+msgid ""
+"**Description for Receipts**: Enter putaway guidelines, storage bin "
+"instructions, or temperature requirements. This text automatically prints"
+" on inbound picking sheets for dock workers."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:160
+#: a09219f658f24207b9f86d42d878bb98
+msgid ""
+"**Description for Delivery Orders**: Enter fragile handling, packaging, "
+"or parcel assembly guidance. This text automatically prints on outbound "
+"picking slips and delivery sheets."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:161
+#: c76b4897e664494a8f3e9e41f0c2e62c
+msgid "**Header Variant Tracking**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:162
+#: 4d4319a4ba594c4e916e0f41130f7210
+msgid ""
+"Review the **Variants** smart button *(e.g., `3 Variants` on `Fair Phone "
+"5`)* to inspect specific SKU attribute matrices *(such as color or memory"
+" configurations)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:163
+#: b193c87229304afabada89f998d06f15
+msgid ""
+"Review cumulative operational counters *(e.g., `Sold: 11.00 Units`, "
+"`Purchased: 19.00 Units`, and `In: 6 / Out: 3`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:167
+#: a017743f051048a781c792b5b3246ea1
+msgid "2.4 Audit and Manage Product Variants"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:169
+#: a7510ea8bb784ab9bc9dd03a77d569c5
+msgid ""
+"When products feature multiple attributes *(such as colors, sizes, or "
+"storage capacities)*, inventory managers audit individual variants across"
+" list and Kanban registers:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:171
+#: 9c28a2d045e943d99eb2e8dcc78f28aa
+msgid "Navigate to **Inventory > Products > Product Variants**."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:172
+#: f5a7ac9fd70845d890cc1046ca6f659a
+msgid "CURQ renders the comprehensive variants list register:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:174
+#: 2b474f63f3264484a0e535a6dff226f5
+msgid ""
+"![CURQ Product Variants list register displaying Internal Reference, "
+"Name, Variant Values, Sales Price, Cost, and On Hand "
+"stock](../media/025.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:174
+#: 43cf2973454b43d78edac679cfe3c64e
+msgid ""
+"CURQ Product Variants list register displaying Internal Reference, Name, "
+"Variant Values, Sales Price, Cost, and On Hand stock"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:176
+#: 9c855fa11a1f4ca7a2c3bf98e68e63b1
+msgid "Review the variant columns:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:177
+#: 0fd32cd4f8ea44b0b43094b0cef67e70
+msgid ""
+"**Internal Reference**: Variant SKU identifier *(e.g., `COMM`, "
+"`Delivery_007`, `EXP_GEN`, `FOOD`, `GIFT`, `MIL`, `TRANS & ACC`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:178
+#: b4ffab14493f4c61a043302fc9421311
+msgid ""
+"**Name**: Base catalog item title *(e.g., `Fair Phone 5`, "
+"`Communication`, `Standard delivery`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:179
+#: 0d8945a048fe41dbb4f5f8ec4062d204
+msgid ""
+"**Variant Values**: Color badges or attribute tags *(e.g., `Color: "
+"Black`, `Color: White`, `Color: Orange`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:180
+#: 2f4187a9778a46b38c6600b1cbab52a9
+msgid ""
+"**Sales Price & Cost**: Specific variant pricing and unit valuation cost "
+"*(e.g., `Fair Phone 5 (Color: Black)` at `€ 209.00`, `Color: White` at `€"
+" 199.00`, `Color: Orange` at `€ 214.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:181
+#: caaa687dadcf484c87708e08bbb6ec53
+msgid ""
+"**On Hand & Forecasted**: Variant-specific physical and projected "
+"inventory balances."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:182
+#: c82811cd6f9640528550ba098e91bb8e
+msgid ""
+"Click the **Kanban** view switcher in the upper right to inspect visual "
+"cards:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:184
+#: e1ce5b1ff86c4dffbdbd68d069994187
+msgid ""
+"![CURQ Product Variants Kanban view displaying cards for individual "
+"product variants with attribute tags and prices](../media/026.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:184
+#: d36ddf2ab71d4acf9adf2f78c78e14f2
+msgid ""
+"CURQ Product Variants Kanban view displaying cards for individual product"
+" variants with attribute tags and prices"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:186
+#: 74191cbecfae4c169139b8840d745245
+msgid ""
+"Inspect card tiles to quickly verify variant retail prices and active "
+"attribute combinations."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:188
+#: 4f93fe5472984b5dae49c591102bc8d4
+msgid "**Track Real-Time Variant Stock Balances Post-Intake**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:189
+#: 342c1d668c194555b150fe2769ac3faa
+msgid ""
+"Following warehouse receipts and physical stock validation *(such as "
+"receiving 50 units on `WH/IN/00110`)*, return to **Products > Product "
+"Variants** to audit live updated inventory balances:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:191
+#: 6954d776470c4e1fa696d77784aa852f
+msgid ""
+"![CURQ Product Variants updated list register displaying 18 variants with"
+" Fairphone 5 on hand 50.00 and forecasted 50.00](../media/073.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:191
+#: 8e250c5bafe043d6ba253789a8cb23fd
+msgid ""
+"CURQ Product Variants updated list register displaying 18 variants with "
+"Fairphone 5 on hand 50.00 and forecasted 50.00"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:193
+#: 512d9009e54e44dd91ebf6b7f635c24f
+msgid ""
+"The updated list register expands to 18 records (`1-18 / 18`), displaying"
+" `Fairphone 5` with **Sales Price: 249.00**, **Cost: 99.00**, **On Hand: "
+"50.00**, and **Forecasted: 50.00 Units**. Non-tracked items and service "
+"lines remain unpopulated in the On Hand column."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:194
+#: 9fcfc1115d524de3ab8a09db7739ecc7
+msgid "Switch to Kanban view to audit the refreshed 18-card visual layout:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:196
+#: dea9dc24b4fd4a6a8b4ce6a9b0918850
+msgid ""
+"![CURQ Product Variants updated Kanban view displaying 18 product cards "
+"including Fairphone 5 with Price 249.00](../media/074.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:196
+#: a772edab48344d439fba102da3229c55
+msgid ""
+"CURQ Product Variants updated Kanban view displaying 18 product cards "
+"including Fairphone 5 with Price 249.00"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:198
+#: 65fae958b106483c8a1c40b70fb190b7
+msgid ""
+"Each visual tile highlights specific retail pricing, attribute badges "
+"*(such as `Color: Black`, `Color: White`, `Color: Orange`)*, and catalog "
+"icons."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:203
+#: e99c8f0452cd499884703474a90c4d2d
+msgid "3. Create New Products from the Catalog"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:205
+#: f87bc61898194d3e898608ade585e6a9
+msgid "In the upper-left action bar, click **+ New**."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:206
+#: c653c12725e7430ea80d90d8786bb447
+msgid "Configure product attributes:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:207
+#: c0d548d5f78f46f6a1f5b8ebc8376494
+msgid "Enter the **Product Name**."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:208
+#: 805bc92896134ad8be6dbd0a73d6587f
+msgid "Designate the **Product Type** as *Goods* to enable stock tracking."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:209
+#: 72cf6812f94e4cd481089ffed13c79fa
+msgid "Set **Sales Price** and standard **Cost**."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:210
+#: edfb410c365f4b8ea291834f294ada2e
+msgid "Define the primary **Unit of Measure**."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:211
+#: 74086e3650f042d591b726aae3d6a984
+msgid ""
+"Save the record to make the product available for purchase orders, "
+"receipts, and customer fulfillment."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:215
+#: 9c2711e28db043638e778a96ec7b027f
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:217
+#: 12a577328a8249c7a48ceb56c4cb1f6c
+msgid ""
+"[Product Catalog and Traceability Field Definitions](../settings-and-"
+"fields/02-product-catalog-and-traceability-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:218
+#: 041044aaea2d424e8686fdfa8f511594
+msgid ""
+"[Navigate Inventory and Manage Stock Operations](../getting-started/01"
+"-navigate-inventory-and-manage-stock-operations.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:219
+#: d8e86b8aaf884f7f9de8ab96620affab
+msgid ""
+"[Process Inbound Receipts and Vendor Deliveries](./02-process-inbound-"
+"receipts-and-vendor-deliveries.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:220
+#: 6c5c60c1ebea41649cf5c72558c9d7eb
+msgid ""
+"[Process Outbound Delivery Orders and Customer Shipments](./03-process-"
+"outbound-delivery-orders-and-customer-shipments.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:221
+#: fb730f4496a645c2968e394273cdb916
+msgid ""
+"[Audit Stock Moves and Inventory Valuation](./04-audit-stock-moves-and-"
+"inventory-valuation.md)"
+msgstr ""
+

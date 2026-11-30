@@ -1,0 +1,448 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:1
+#: 57e1e67b2d1d410ab4ad29690bdeb6ee
+msgid "Build and Publish Your First Web Page"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:3
+#: c3499eeed06d424399f01eb9b0be20d4
+msgid ""
+"Welcome to CURQ Website. The **Website** application provides an "
+"intuitive visual drag-and-drop page builder that enables marketing, "
+"sales, and design teams to create responsive, high-converting web pages "
+"without coding."
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:5
+#: ddcb09b6c6754a4bb688a6f4e9e67874
+msgid ""
+"In this tutorial, you will launch the website editor, initialize a new "
+"webpage, assemble content using modular building blocks, customize layout"
+" styles, and publish your live page in 5 steps."
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:20
+#: 4f7598dc74a84856a43c09a4e1296d16
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:21
+#: a273e7b1dcc840ae932679d083e663ce
+msgid ""
+"Access to a standard CURQ instance with the **Website** application "
+"installed."
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:22
+#: a622a11b18be474a93cc93f0f2e2bf9d
+msgid "Editor or administrative permissions to create and publish website pages."
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:26
+#: a3e2e78f765c49e180a8e1169a90f936
+msgid "1. Webpage Design and Publishing Workflow"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:28
+#: aed29dc3c0a0426a995a93d3b08b4943
+msgid "1.1 Open the Frontend Website Canvas"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:30
+#: ad5d9b62ffb2412aa30ca425852f2350
+msgid "Access the live website environment from the CURQ backend:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:32
+#: cef8267d642242b29747065c997e610c
+msgid ""
+"Click the main application menu at the top left of CURQ and select "
+"**Website**."
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:33
+#: ca603ad4e91449d0864ee2160a8e6005
+msgid ""
+"CURQ loads your live website frontend with the administrative control bar"
+" at the top:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:35
+#: fbbda69027b442ae837c0dec7f162331
+msgid ""
+"![CURQ Website frontend live preview showing top administrative control "
+"bar, navigation links, and edit controls](../media/001.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:35
+#: f6ec755cec4a4c58be3c93f4233e9bbd
+msgid ""
+"CURQ Website frontend live preview showing top administrative control "
+"bar, navigation links, and edit controls"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:37
+#: 8e00b484063c47d5acc53cb02912bce7
+msgid "Note the key tools in the top bar:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:38
+#: 55fcb54aee564b2a94a10c343d25e4f7
+msgid "**Edit**: Toggles the visual block editor for the currently active page."
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:39
+#: 38f3ab06dbba4aabb1e4997f0c976a34
+msgid ""
+"**+ New**: Opens the quick-creation modal to add pages, products, or "
+"posts."
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:40
+#: d9f6704f46bb451290ada4e23a66340a
+msgid ""
+"**Mobile View Icon**: Switches the viewport between desktop and mobile "
+"simulator modes."
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:41
+#: e5f6110cb9874dd2a9cb5b26918da768
+msgid ""
+"**Site Menu**: Provides access to Page Management, HTML/CSS Editor, and "
+"SEO tools."
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:45
+#: 3ff2e18ecc234e3fa41d211dcaf138b0
+msgid "1.2 Initialize a New Webpage"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:47
+#: 8da6bd255e32493d9c41adf60a517f3c
+msgid "Create a dedicated landing page for your organization:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:49
+#: 22df230bf90c4ae9ba1dbca5b259655d
+msgid ""
+"For field explanations, allowed values, and page property definitions, "
+"see [**Website Page, Product, and Reporting Field Definitions"
+"**](../settings-and-fields/05-website-page-product-and-reporting-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:51
+#: 617ae006008946079228e0d54e283085
+msgid "In the top administrative bar, click the **+ New** button:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:53
+#: a50676a253ea421c977d59cd0160122a
+msgid ""
+"![CURQ Website top control bar highlighting the + New "
+"button](../media/002.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:53
+#: 4e698c64fd3a41f3a3add0cde9255e3a
+msgid "CURQ Website top control bar highlighting the + New button"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:55
+#: b3289e1a1f834941999ede9e2d2796df
+msgid "The quick-creation modal opens, offering various web content types:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:57
+#: 5423dfa8656e4f5db65ff838d901558f
+msgid ""
+"![Quick creation modal showing Page, Product, Course, Blog Post, and "
+"Event options](../media/003.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:57
+#: cf1cc0562aec4a3a9a9662afd21ffa32
+msgid ""
+"Quick creation modal showing Page, Product, Course, Blog Post, and Event "
+"options"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:59
+#: 81c1c456a4f54808abf97ae10c5c7461
+msgid "Select **Page** to open the template selection dialog:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:61
+#: 2cdc9743eef24dae8fd66ea487bc1ee6
+msgid ""
+"![New Page template selection dialog showing template categories and pre-"
+"designed layout cards](../media/004.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:61
+#: b8638c3ec605464aaac0dfeeb6c1ac8b
+msgid ""
+"New Page template selection dialog showing template categories and pre-"
+"designed layout cards"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:63
+#: e5e9beed388c4628bf0574a9dc8c39a0
+msgid "Choose a layout template or select a blank page, then click **Select**."
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:64
+#: 9cf59e05db14453eb9a5afa841bd963a
+msgid ""
+"In the **New Page** dialog, enter a title *(e.g., `Company Services`)* "
+"and verify the **Add to menu** checkbox:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:66
+#: f7be42addfbf48e090cb2c8f10fc834b
+msgid ""
+"![New Page modal showing Page Title input field, Add to menu toggle, and "
+"Create button](../media/005.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:66
+#: 06b31f6d788148cf8c2efe2ba564d0be
+msgid ""
+"New Page modal showing Page Title input field, Add to menu toggle, and "
+"Create button"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:68
+#: 26308b961f1f4c11918d50d772b34558
+msgid ""
+"Click **Create**. CURQ automatically generates the page slug *(e.g., "
+"`/company-services`)* and opens the page directly in the visual builder:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:70
+#: 54f3989cb56144eeb69e6afe34a6c1ec
+msgid ""
+"![Newly created page loaded in the editor highlighting the new Info menu "
+"item in the navbar](../media/006.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:70
+#: caacd72c99b24d27bd9d9ec38f20dd8c
+msgid ""
+"Newly created page loaded in the editor highlighting the new Info menu "
+"item in the navbar"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:74
+#: 68ed66ec4f694219bc74b8787389aa6c
+msgid "1.3 Assemble Layout Using Building Blocks"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:76
+#: 31ba0b0302aa4e969a02ab0d3612a46c
+msgid "Populate your empty canvas with pre-built modular snippets:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:78
+#: 8b85b990c41b4c23a87bbf6284f5831e
+msgid "On the right side of the screen, browse the **Blocks** sidebar panel:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:80
+#: 0c25a73509bf48ecbf435f6d0109e382
+msgid ""
+"![Website editor blank canvas showing building block categories and inner"
+" content sidebar](../media/007.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:80
+#: b763a5d504f648d0ba7f517dc178fc13
+msgid ""
+"Website editor blank canvas showing building block categories and inner "
+"content sidebar"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:82
+#: 3c2e3ea8a7a0416da0125e8efb76d6b6
+msgid ""
+"Drag an **Intro** or **Banner** block from the sidebar and drop it onto "
+"the canvas:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:84
+#: 5fbe83b7c14a45f7b164a2fa4effc710
+msgid ""
+"![Intro building block added to the webpage canvas with headline and call"
+" to action buttons](../media/008.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:84
+#: 339c5b7a66134d269ff88b14bfc770dc
+msgid ""
+"Intro building block added to the webpage canvas with headline and call "
+"to action buttons"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:86
+#: bdf2bbb0dfc74e65ad22bd18443acb3d
+msgid "Click directly into any headline or body paragraph to edit text inline:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:88
+#: 1bf74e54a0a9453d90e542cbf71c417f
+msgid ""
+"![Headline text selected and edited inline directly on the webpage canvas"
+" with floating AI assistant pill](../media/009.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:88
+#: 1f4c68940a2443eba8ee24301ec1baba
+msgid ""
+"Headline text selected and edited inline directly on the webpage canvas "
+"with floating AI assistant pill"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:90
+#: 7530fcb184fb400882f994e0148a8311
+msgid ""
+"Drag additional functional blocks onto the page *(such as **Features**, "
+"**Team**, or **Call to Action**)* to complete the structure."
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:94
+#: 43cec26d18eb4e0f897532b3a2909504
+msgid "1.4 Preview Across Viewports"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:96
+#: 82758ea69a7c49399e2d92e4a5a5ee38
+msgid "Ensure your content renders cleanly across desktop and mobile devices:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:98
+#: bfd86a6bc34d41e3bcd18b5550450408
+msgid ""
+"With your layout customized, click the **Mobile Preview** smartphone icon"
+" in the top toolbar:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:100
+#: d392e7c0d044455489049544c6d450ad
+msgid "![Website editor in mobile viewport preview mode](../media/024.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:100
+#: 924927b945a2432bb02d6e4496c0dc09
+msgid "Website editor in mobile viewport preview mode"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:102
+#: 39f40363a1ad4cabba3348a3e5aabef8
+msgid ""
+"Verify that typography scales down legibly, buttons remain easily "
+"tappable, and multi-column rows stack vertically for mobile screens."
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:103
+#: 36abe5d3c7fb4b5ba1eaac877464df3c
+msgid "Switch back to desktop view to finalize any minor spacing adjustments."
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:107
+#: ea1bf6a494a4455f9beca69bb7ea7896
+msgid "1.5 Save and Publish Live"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:109
+#: 0f1feb77dbc242babb02d73e0195d8aa
+msgid "Commit your design changes and deploy the page to public visitors:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:111
+#: e18466cdc60f46728a53c465b4c73afd
+msgid "In the top-right corner of the editor toolbar, click **Save**:"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:113
+#: ab21fea147ab483f86a53a58ae63e495
+msgid "![Website editor top bar highlighting the Save button](../media/025.png)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:113
+#: d8ba9c6d43bc493b8373e462255079d5
+msgid "Website editor top bar highlighting the Save button"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:115
+#: 9384df6d87ae4885bf26ea5990a8e503
+msgid "The editor closes, returning you to the live frontend view."
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:116
+#: 02111d4765344f5da35bc60398f1cc03
+msgid ""
+"In the top bar, toggle the page status switch from **Unpublished** to "
+"**Published**."
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:117
+#: 9584204f56234c0a81734978bb621e46
+msgid ""
+"Your new webpage is now live, fully responsive, and accessible to website"
+" visitors at its assigned URL."
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:121
+#: 10d3829b821a4597946395b2138688f9
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:123
+#: 3c39aebf649c49ce8b45e8ba1030d02d
+msgid ""
+"[Design Pages with Building Blocks](../task-guides/01-design-pages-with-"
+"building-blocks.md)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:124
+#: b128dffb300f431b842471e0cdb95a81
+msgid ""
+"[Configure Menus, Headers, and Footers](../task-guides/02-configure-"
+"menus-headers-and-footers.md)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:125
+#: 369dd4f5912d4896aaa7ea491e8bb315
+msgid ""
+"[Optimize SEO and Search Metadata](../task-guides/04-optimize-seo-and-"
+"search-metadata.md)"
+msgstr ""
+
+#: ../../docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:126
+#: a15f0030844845b8853db562a222817f
+msgid ""
+"[Understanding Website Architecture and Content Delivery](../core-"
+"concepts/01-understanding-website-architecture-and-content-delivery.md)"
+msgstr ""
+

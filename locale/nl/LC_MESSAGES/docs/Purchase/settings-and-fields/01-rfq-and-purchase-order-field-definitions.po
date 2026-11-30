@@ -1,0 +1,967 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:1
+#: eb4adfc7ca5f4bd9b6644657ec6eaf72
+msgid "RFQ, Purchase Order, and Blanket Order Field Definitions"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:3
+#: 0e27d92eeddd4d68b3df676924646462
+msgid ""
+"This document details the header fields, order line columns, commercial "
+"parameters, status stages, list view attributes, and blanket agreement "
+"specifications across Requests for Quotation (RFQs), Purchase Orders, and"
+" Purchase Agreements in CURQ 18 Purchase."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:7
+#: cd274a93095c4bc7a163aac30c3b18b7
+msgid "1. Request for Quotation & Purchase Order Header Fields"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:9
+#: 87f0b77819db4064a3a94a2896528e65
+msgid ""
+"Defines primary vendor identity, delivery dates, commercial currency, "
+"operational references, and action controls as shown on the RFQ and "
+"Purchase Order form header:"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:11
+#: 5d961da4bdbd413fbe48ab4cd862f4cc
+msgid "1.1 Header Form Fields"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 030ed480678b476385bcd7fc00488408 16b366cfb36a44c9a90f78621d211cef
+#: 2028817d46864e58ad4c9f3b7909a4aa 230a662de710450094b6256b0b5bc7d7
+#: 3cbdf0f999f146cd8440c2edf7b1b9fd 4a68f82341324f72b07a1cc48000f2d6
+#: 4de11dca17d9468388fcdfe523e513f8 5c7e4088108e474c86b2efcc0b3b9684
+#: b9d61624680d4ea3b9012044c2e363c8 d398eb6eb138488b98e05fb5c97fcb41
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 25c9fae999ea403aaadd32c6fd3d2cc2 260756fedf094d00be803a4a70ec9571
+#: 30fcc078f28742b5a78b371c6db479d9 3be819a0805046afa697b39618e2d8f1
+#: 8bf07dfe9b714fdda0a1b72bab83eb5e 9c77cfd970144f218343acd4986c2c0b
+#: a303a5abd6834ac28c44bd65675d7254 b09a41b403d74f769af49ef80d7865f5
+#: b8301884779e469dab4cdc6d6e219d59 d528d36206ff4295b72852a812f2038a
+#: f396ba5e414746c0ac8cfe4a05c62489
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 1f988a10b2304799ad4ea6da2bd61cdf 4844ff7ae3fc4d8f947dbe59a28329cf
+#: 5186fe070cc6429f9beb2f62467b67fb 7089fb2070d943769b6bbc68932883a0
+#: c54b60e6529d49f7ba4777bf14b6c58d
+msgid "**Vendor**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: d517fb528a4c4dfa92ef126b4298a721
+msgid ""
+"Mandatory supplier selector *(placeholder: `Name, TIN, Email, or "
+"Reference`)*. Automatically populates default currency, payment terms, "
+"and fiscal positions from the partner contact record."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 01b045241a8241c6b4b95a5ace8aef28
+msgid "**Vendor Reference**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: d1192d89a34248bf915abc7be8f23497
+msgid ""
+"Supplier-issued quotation number, commercial proposal code, or external "
+"catalog reference."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 045085a59acc431685d04c1af2d15f0a
+msgid "**Currency**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 3c78a04c6d7e46318da1bed240d0397a
+msgid ""
+"Transaction currency selector *(e.g., `EUR`)* defining the pricing "
+"currency for all order lines and financial totals."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 63e79a909088460fbecc0ce143d402f3 f605a249be4a4c358ea2941d7b5dff84
+msgid "**Order Deadline**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: a86e145440ab4075a07ed5c08802488d
+msgid ""
+"Target date and time by which the vendor must confirm pricing and "
+"availability before the quote expires."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 5f6fdb0e836b4c929ac4379f04c1f709 68833da98a5946f6bda38fda6ca3e11f
+#: 99dae84ccbe9406b8e76822bd559a381
+msgid "**Expected Arrival**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: e3ca6ea277dc424e892efbaf441c4b25
+msgid ""
+"Estimated date and time when ordered items are scheduled to arrive at "
+"your facility."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: a6f5672f26e54cc58cdfd7f953e1d91a
+msgid "**On-Time Delivery**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 9763377cf95e4eca98e88e6164264e12
+msgid ""
+"Vendor fulfillment punctuality badge displayed beside Expected Arrival "
+"*(e.g., `No On-time Delivery Data` or a punctuality percentage)* tracking"
+" historical delivery reliability."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: d34f0486de7140fd9639377482ea26c6
+msgid "**Ask confirmation**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: d703effce07a4a5e9adc160d7ee3a103
+msgid ""
+"Checkbox toggle. When enabled, reveals a reminder window *(day(s) before "
+"receipt)* to automatically dispatch an email asking the vendor to confirm"
+" delivery."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 37b92b9ab90a4d8db364159add0fac37
+msgid "**Project**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 06cd46b3c4aa42fabcd92260fbcf8351
+msgid ""
+"Associated analytical or operational project tracking procurement costs "
+"and material expenses against a project budget."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:24
+#: 2cd6cce190e94165a5abe10897b4ed85
+msgid "1.2 Header Action Buttons"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 2cf53eb8be274b729ccf2128c4a020ad
+msgid "Button"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: af33c11931f84bce812cb67dec3ea54b
+msgid "**Send by Email**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: b95e83827fba48d391e2e14f96586aff
+msgid ""
+"Opens an email composer modal with a pre-configured template and PDF "
+"attachment (`Request for Quotation - [Ref].pdf`) to transmit to the "
+"supplier. Advances document status to **RFQ Sent**."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: cf3d51ceb9034e2ca4e06064e3c22c90
+msgid "**Print RFQ**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: d93ee11a00474236aeb50a6a486959e4
+msgid ""
+"Generates and downloads an official printable PDF copy of the Request for"
+" Quotation for offline distribution. Advances document status to **RFQ "
+"Sent**."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: bc36544db4e542298db949f747e2cf5a
+msgid "**Confirm Order**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 086cccbce91c4ba59ecfae6136e9c67d
+msgid ""
+"Converts the RFQ into an active, legally binding **Purchase Order**, "
+"generating incoming warehouse delivery receipts (`WH/IN`)."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: a4de7904e97d46b8892051d4c4828e85
+msgid "**Cancel**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 742215495b5a40a5b3d64c696fd86e45
+msgid ""
+"Voids the quotation or active purchase order, cancelling any linked "
+"unvalidated warehouse receipts."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:35
+#: 3306ec6a81ec44d19e8c080c5ff7cdff
+msgid "2. Products Tab Order Line Columns"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:37
+#: 989730ca144d4ecebbaa3d761660455d
+msgid ""
+"Defines ordered items, requested volumes, negotiated prices, and line "
+"amounts:"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 04b86f0197a54214b478f2fee5531e6b 0d923dbe23a44077bba23ac89ec0bfa6
+msgid "**Product**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: c948596fd46c440fa5e5406194afa9c0
+msgid ""
+"The catalog item or raw material being purchased. Populates standard "
+"purchasing descriptions and vendor codes."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 82b8cdf9f1fc4e1fa78600ced8164868 be6f73eea006453fa5f1c300f2a47bc9
+msgid "**Description**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: f931bf6bc37a4908940950fe95adb6d7
+msgid ""
+"Line item narrative displayed on vendor-facing documents, including "
+"vendor product codes and specifications."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 8df31c86d39042e5bbeceb11398363f9 e728c28f4ad0434f94bf4db079cba34b
+msgid "**Quantity**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 52060de8c9f8458ba140d038d037ec35
+msgid ""
+"Requested purchase volume expressed in the designated purchasing unit of "
+"measure."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 650818a588a54eb3b8d4e2022b5eeffc 7a69abf38ca247c79a2fb491e24c2a9a
+#: 84ab0a8881c64abcb11916ae6c6bacb0
+msgid "**Unit of Measure**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 49215f0fbd124473b34b2c3359a914e9
+msgid ""
+"Measurement unit used for procurement (e.g., Units, Dozens, kg, or "
+"Pallets)."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 3dcf8cc0433a425195304b87e75a2701 6d0f640436fa42329e4ab5e8f729fef7
+msgid "**Unit Price**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 91746fcdcb8642988dce4f5a80a89ac4
+msgid ""
+"Price per unit negotiated with the supplier. Defaults from product cost "
+"or entered manually."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: d23dd85d0992425b8ad22de77860aa6e
+msgid "**Taxes**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 28240ba496d44af4bf89c5126df010b9
+msgid "Purchase tax rates mapped automatically by the vendor's fiscal position."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: c4bfeafa53d34f73b86e3f2e65b544ed
+msgid "**Amount**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 1e8e5de612714b8395188c0541da0287
+msgid ""
+"Net monetary amount for the line item before taxes (`Quantity` $\\times$ "
+"`Unit Price`)."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:51
+#: 5952aed8556441f7a1477bf3ed223084
+msgid "3. Other Information Tab Fields"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:53
+#: b22473baf8f440c2b2348fe798673125
+msgid ""
+"Defines buyer assignments, shipping terms, billing progression, and "
+"financial rules as shown under the Other Information tab:"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 0f6ec68668b446ea8932968e750ef5ff 1c60cc82d9734932af19e4b85edb1fa7
+#: 404cc8b038664b39b5f24d12c6b8e80a fd08c4193c654185b79a758cbfdb2c58
+msgid "**Buyer**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: ecf3acb562534894bc46b5650b436146
+msgid ""
+"Internal team member responsible for managing and following up on the "
+"purchase transaction *(e.g., `George Watson`)*. Defaults to the current "
+"user."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 0303ea0ab8844c7d9e456012fa0214a6 99993b07aec74869b97ebf7da8da3099
+msgid "**Source Document**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 64ae78b3b8aa481b8845043e786fc55b
+msgid ""
+"Originating document reference (such as a sales order, maintenance "
+"request, or project code) that triggered the purchase."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 861e3ca37af04920baab4ef28c4f7168
+msgid "**Incoterm**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: d6918a7bd6994e48bf220721948e34c8
+msgid ""
+"Standardized International Commercial Terms (such as EXW, FOB, CIF, or "
+"DDP) governing freight risks and shipping obligations."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: d05af151f7db4c52b6c5b238c14b8c4c
+msgid "**Incoterm Location**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 8590e944fb4541598450d842a92f4343
+msgid ""
+"Specific port, terminal, city, or delivery destination where the selected"
+" Incoterm takes legal effect."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 8efe11e2255b47b88e4bf239beb8d7ed
+msgid "**Receipt Status**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 25eec94fc8594fe1959ddb142acd8d41
+msgid ""
+"Automated inventory intake status reflecting physical delivery progress "
+"(*Pending*, *Partially Received*, or *Fully Received*)."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 9e7bfa26fe9f466fb95d245702f98218 b22cb4d4cf694fb09b1743ab54ea696e
+msgid "**Billing Status**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 02509390dd1d4912a81ea3aab9bf97d7
+msgid ""
+"Invoicing lifecycle indicator reflecting whether the order is *Nothing to"
+" Bill*, *Waiting Bills*, or *Fully Billed*."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 2b75b61599474b0194bf6458d5d9c961
+msgid "**Payment Terms**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: a8fbebf444d5496884b71d013e9a41dd
+msgid ""
+"Agreed commercial payment schedule (such as Immediate Payment, 15 Days, "
+"or 30 Days End of Month)."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 4312e46bcd5e46cb900c8dd7a5745553
+msgid "**Payment Mode**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 7c3fe80dab344bdc86ab01fabf0523c4
+msgid ""
+"Selected payment execution method used for financial disbursements to the"
+" vendor."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: b8cc3193c1d64b78a0d5659fc67debd0
+msgid "**Supplier Bank Account**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 0c004750069044b2a038ce7e53ea02ba
+msgid "Registered bank account of the supplier used for direct payment transfers."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: b2af74857b944a5ebb80b9ee221f1130
+msgid "**Fiscal Position**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 310b11d0c13042469c57314a80df5058
+msgid ""
+"Tax mapping rule *(e.g., `Niet-EU landen`)* determining the automatic "
+"application of taxes on purchase order lines."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:70
+#: f4a50def4c3d4f3781c5ffd4f6ebfbe1
+msgid "4. Alternatives Tab Columns"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:72
+#: d2f9067ac08b48ffabae2486a192df4b
+msgid "Defines competing vendor quotes linked to the request for quotation:"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 499b4abd06244dd387411ba91e397ecd 7576002958644547a9fe83aa0edc21e9
+#: 94c96f43792e4e19be27aa671e2ae6e3 d9a5a44deb4842d0a0c59bb1bc65f8c3
+msgid "**Reference**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 89405518086e42229eba4aa9ee02e117
+msgid "Quotation sequence number of the alternative vendor request for quotation."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: f7dc1b47915f44539f95793770343b8c
+msgid "Competing supplier submitting pricing and delivery bids."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 7687fe2e65a44c408042a9322752384e
+msgid "Expiration deadline for the alternative supplier's commercial proposal."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 6d1b07810c0141438855bffe9d19f5c2
+msgid "Promised delivery date for the alternative vendor's shipment."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: b3af98bfe5ee465a89fc09f337e1f2b6
+msgid "Procurement agent administering the alternative quote."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 1e99e8c862794d16bf29e45e6b2a1937 74c550938d1d4209a377f169255f8933
+msgid "**Total**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 9d4dd934026843869756c13b366f1c13
+msgid "Total proposed monetary amount of the competing offer."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 11a1a0f38dbe4e53b98387c75b02990d f55178720b83429f94ddd0f5ba044183
+msgid "**Status**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: fd560a26827b4f6187a1b9009d6dffe0
+msgid ""
+"Current operational stage of the alternative quotation (*RFQ*, *RFQ "
+"Sent*, or *Cancelled*)."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:86
+#: 030070c072ee47948d9628f09a69f5af
+msgid "5. Purchase Orders List View Columns"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:88
+#: 78217f9681854a87baa458b135510a15
+msgid ""
+"Defines summary columns displayed on the primary Purchase Orders "
+"workspace:"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: ef77e03cc9fb4821a6ac93f11f10e230
+msgid "Unique system sequence identifier for the purchase order (e.g., `P00093`)."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 152b4496b899482bb7b9d6911220b3df
+msgid "**Confirmation Date**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 79d2736ed6f54e72b705155ef6682b56
+msgid ""
+"Official date and timestamp when the purchase order was confirmed with "
+"the supplier."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: ac96b541d09644fcb1d81b6a7e73c67a
+msgid "Name of the supplier supplying the products."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 4292178e1e2f466ba69b5eb19025b38e
+msgid ""
+"Internal purchasing agent or staff member responsible for administering "
+"the order."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 3d1f1e3e15334671b817df0043343c27
+msgid "**Activities**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: be0dc373ff204cfd95b301abbfaa1a8f
+msgid ""
+"Scheduled next actions, follow-up calls, reminders, or to-dos linked to "
+"the order."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 11117c7cb3bf4c629e703c0086d84643
+msgid "Originating sales order, project, or internal requisition reference."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 3969edb7f6f74d5e8377e4b5435cdb8d
+msgid "Final grand total monetary amount including taxes and shipping charges."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 607c4ca4a83641019b066963c6eab000
+msgid ""
+"Current invoicing state: *Nothing to Bill*, *Waiting Bills*, or *Fully "
+"Billed*."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: b0fcfd719c7141a898a971cce4a34df5
+msgid ""
+"Estimated arrival date and time when ordered goods are scheduled for "
+"delivery."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:104
+#: a796d2fa766f4ba4b97507059c5d8940
+msgid "6. Product Form Purchase Tab Fields"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:106
+#: b05d8fac03494862952cf13808a7dd69
+msgid ""
+"Defines procurement rules, billing policies, and tax specifications on "
+"product templates:"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: ada63f2d2c57441da6e1193acc62a393
+msgid "**Purchase Unit of Measure**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 7d2bc8121a244162aae6aa1a993c2240
+msgid ""
+"Measurement unit used for purchase orders (can differ from inventory "
+"storage unit, e.g., purchase in Pallets, store in Units)."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: f2948811677347a5a826f1e06aaf7312
+msgid "**Control Policy**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: d52cc88474c849ea8ae52efbe873e50b
+msgid ""
+"Dictates when purchase order lines can be invoiced: *On ordered "
+"quantities* or *On received quantities*."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 51fe0ec01a46472d92e0d273598d9a23
+msgid "**Purchase Description**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 46881a8e148443adb15c90bc9137fd34
+msgid ""
+"Default specification text printed on RFQs and purchase orders under the "
+"product line."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 845eb66f483a455a8de0b12a5521c8e3
+msgid "**Vendor Taxes**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 97c6e36d32a7427487b3eeee41585de3
+msgid ""
+"Default sales tax or value-added tax rates applied to purchases of this "
+"item."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:117
+#: f90deca6fcc2430caa5cdc44549b5f5d
+msgid "7. Units of Measure Conversion Fields"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:119
+#: e72786f6ae9342748dba3d98309b8005
+msgid ""
+"Defines conversion mathematics between purchasing units and warehouse "
+"stock units:"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 670b1ea645cb4e25a12876ed7f9720b0
+msgid "The reference unit name used for transactions."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 42654f3665d44e0d8fe02a7b0ecbb0b3
+msgid "**Category**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: cd5770b90bfa4891a763bd5499d4849a
+msgid ""
+"Grouping of units measuring the same physical dimension (e.g., Unit, "
+"Weight, Volume, Working Time, Length)."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 48d3f8a384ee4695bfddc14a7847c4eb
+msgid "**Type**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: b2fdaca5cceb45bdb95b46e0ff6196df
+msgid ""
+"Relationship to the category reference unit: *Reference Unit*, *Bigger "
+"than the reference Unit*, or *Smaller than the reference Unit*."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: f35104c469014312976cabc207b139e3
+msgid "**Ratio**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: de58b26977d447ec8c5413c68261554b
+msgid ""
+"Mathematical multiplier or divisor converting this unit into the base "
+"reference unit of the category."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: b689a9d3e8a844a7951a0de8dc71c077
+msgid "**Active**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: cea080491564438991c583e23682417f
+msgid ""
+"Toggles whether this unit of measure is available for selection in "
+"purchasing and inventory menus."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:131
+#: 16af86bd966b43e1b317eb44111ea517
+msgid "8. Purchase Agreements and Blanket Orders Header Fields"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:133
+#: 64b12fe749104b8a901b72f8a2d4ca62
+msgid ""
+"Defines master vendor contracts, blanket order commitments, and validity "
+"boundaries:"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 7e70b01aea734a0690f74ff3930ac1a4
+msgid ""
+"The agreed supplier bound to the blanket agreement terms. Mandatory on "
+"Blanket Orders."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 18768337a8584e288bfd4f0a616d54eb
+msgid ""
+"Assigned internal buyer administering the agreement. Defaults to the "
+"current user."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 7b971531cb974a36bc44102a1d50fe92 9ace99dd34b344fcaeb22d0ab55f7aaf
+msgid "**Agreement Type**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 445759afee364375ba65ff0627fb2e41
+msgid ""
+"Functional contract classification (*Blanket Order* for volume-locked "
+"commitments or *Purchase Template* for reusable shopping lists)."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 6b17f0ca3474486dac37b49c54dd6436
+msgid "**Agreement Validity**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 06af48c7b4854ed1aa4d538b82709c3a
+msgid ""
+"From and To calendar dates establishing contract start and expiration "
+"boundaries."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: d89c2e17a37d42f2944f596c499a1451
+msgid ""
+"Supplier master agreement reference, tender bid number, or legal contract"
+" identifier."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: beab554f887348f69dc45d4b8267ece6 bfd836b4721d4dc0bf11527be08f4c69
+msgid "**Company**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: ad56ee5c56504658a431192d5fdd6ccf
+msgid "Operating legal entity responsible for the agreement."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:146
+#: 5393802ca869478f94dd4fb0f25cd092
+msgid "9. Blanket Order Products Tab Line Columns"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:148
+#: 3f72be1eb72c4529bf56809f42ed5809
+msgid ""
+"Defines contracted product items, committed volumes, call-off "
+"consumption, and locked prices:"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: b47869ff37c44d39986cdce719fa55d7
+msgid "The contracted item or material governed by the agreement."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 0c83e2a6eb524e7dbddc8d633a12c51c
+msgid "Line description printed on resulting call-off purchase orders."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 37cdea2332e447469cfbff58fcf59407
+msgid "Total agreed commitment volume to be purchased over the contract duration."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: ca968897cc3f4dbaac1caf8970f553eb
+msgid "**Ordered**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 1466590ce778417eb96bb1e4b5759d6a
+msgid ""
+"Cumulative quantity already released across confirmed call-off purchase "
+"orders."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: b88d30a58b384ebbb4b1520ebb0d4b20
+msgid ""
+"Pre-negotiated locked price per unit applied to all call-off purchase "
+"orders."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: fd81fb6fcd0f44d39c0e9fcd284b0d36
+msgid "Measurement unit used for tracking commitment and release quantities."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:161
+#: f2ee6cf910a5425d936377c8bd8164db
+msgid "10. Purchase Agreements List View Columns"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:163
+#: 786d0d4ed8a4486faad2c0e5229e2ce2
+msgid ""
+"Defines summary columns displayed on the central Purchase Agreements "
+"dashboard:"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: a40e4ce6ac144832aa60c600e7cf9cf6
+msgid "**Agreement**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 93a5611f754d447bb6b4f494e5ded3d0
+msgid ""
+"Unique sequence identifier for the contract (e.g., `BO00001` for blanket "
+"orders)."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: b156c4270bc447589b3782cfacb0660b
+msgid "Contracted supplier bound to the agreement terms."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 758147ee26c4459f955162e4e1306e62
+msgid ""
+"Functional contract classification (*Blanket Order* or *Purchase "
+"Template*)."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: d6981170895f4d26b50b7591b8ded047
+msgid "**Purchase Representative**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: a4f4602bab8a4f118cca2b848be98c65
+msgid ""
+"Internal buyer responsible for administering and reviewing contract "
+"performance."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 459aca15ba584fddb89f4b09ecb1af87
+msgid "Corporate entity holding the legal agreement."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 0e59fd7499a140ab8e112638acc22bb8
+msgid "**Start Date**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 4f91e60ae0e8455e9fe59a3b4a337128
+msgid ""
+"Initial effective date from which call-off purchase orders can be "
+"released."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: fd7f3690e84644edba40c79faad55a95
+msgid "**End Date**"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 3fd8178995444161892fe9d45df6f15f
+msgid ""
+"Contract expiration deadline after which no further call-offs are "
+"permitted."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: d73625b88d634a539de9eeef9bf25ad1
+msgid ""
+"External reference code, such as the supplier's signed contract "
+"identifier."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md
+#: 11ca1424cb9e4a688635e9c8b4b2f9b1
+msgid "Contract state: *Draft*, *Confirmed*, or *Closed*."
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:179
+#: 441b32d638e94c6a85db5eda7b0ba0a4
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:181
+#: 71e812de94f9423998b85d4b43718000
+msgid ""
+"[Create and Manage Requests for Quotation](../task-guides/01-create-and-"
+"manage-requests-for-quotation.md)"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:182
+#: 99c4bdb48ac443e2a641dc8e446d2289
+msgid ""
+"[Confirm Purchase Orders and Manage Approvals](../task-guides/03-confirm-"
+"purchase-orders-and-manage-approvals.md)"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:183
+#: 4b22e5c821954f52a32214b7e99e9dad
+msgid ""
+"[Track and Manage Purchase Orders Across Views](../task-guides/04-track-"
+"and-manage-purchase-orders-across-views.md)"
+msgstr ""
+
+#: ../../docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:184
+#: 8a41045e75fe483196dc3dff73e6dc23
+msgid ""
+"[Understanding the Procurement Lifecycle and Order States](../core-"
+"concepts/01-understanding-the-procurement-lifecycle-and-order-states.md)"
+msgstr ""
+

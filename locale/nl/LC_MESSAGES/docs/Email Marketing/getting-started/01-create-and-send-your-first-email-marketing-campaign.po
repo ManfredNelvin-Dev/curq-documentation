@@ -1,0 +1,584 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:1
+#: eeccf499787b4e37bc684939ce9054b2
+msgid "Create and Send Your First Email Marketing Campaign"
+msgstr ""
+
+#: ../../docs/Email 0901de35b7cb46ed8fe03802d825f97a
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:3
+msgid ""
+"Welcome to CURQ Email Marketing. The **Email Marketing** application "
+"enables commercial teams, event organizers, and community managers to "
+"curate subscriber lists, design responsive email newsletters using "
+"modular drag-and-drop templates, execute split A/B tests, and track "
+"deliverability metrics in real time."
+msgstr ""
+
+#: ../../docs/Email 312bf5fbd3e14737a000aaa129a8b175
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:5
+msgid ""
+"In this tutorial, you will create a subscriber mailing list, design a "
+"promotional newsletter, send a test email, and dispatch your first email "
+"broadcast in 5 steps."
+msgstr ""
+
+#: ../../docs/Email 935ef444de8e42d9a8ab6efdf188d425
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:20
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Email 55f118ffe171481a96e4feb6088b3e07
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:21
+msgid ""
+"Access to a standard CURQ instance with the **Email Marketing** app "
+"installed."
+msgstr ""
+
+#: ../../docs/Email 13dc42417fcf4079be9d1caf8ab470c3
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:22
+msgid "Outgoing email server configured or active demo email credentials."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:23
+#: e17587b8b73944f583ddcaf4ba98bc82
+msgid "Basic contact permissions to create and manage mailing lists."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:27
+#: ae5923c1c2094bb6b026705875bc6d12
+msgid "1. Create and Launch an Email Campaign"
+msgstr ""
+
+#: ../../docs/Email 9463461b45cc40a59924269f94256ccc
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:29
+msgid "1.1 Open the Mailing Lists Workspace"
+msgstr ""
+
+#: ../../docs/Email 8c619bfe2b074a5b830724ec6492495e
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:31
+msgid "Access the subscriber management area in Email Marketing:"
+msgstr ""
+
+#: ../../docs/Email 25165718339047a393452f3ef0067214
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:33
+msgid ""
+"Click the main application menu at the top left of CURQ and select "
+"**Email Marketing**."
+msgstr ""
+
+#: ../../docs/Email 1b2d43186a7d47f9a8ace574ecf28767
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:34
+msgid ""
+"In the top navigation bar, click **Mailing Lists** and select **Mailing "
+"Lists** (highlighted in red):"
+msgstr ""
+
+#: ../../docs/Email 41bca01e4ed24d819534656ab121c031
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:36
+msgid ""
+"![Navigating to Mailing Lists from the top navigation "
+"bar](../media/024.png)"
+msgstr ""
+
+#: ../../docs/Email 67019a6b018d4cb28a2c2cd274a75c7b
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:36
+msgid "Navigating to Mailing Lists from the top navigation bar"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:38
+#: a14e1cff6d3747baab88bfd09ea74f54
+msgid ""
+"The **Mailing Lists** dashboard opens, displaying all configured "
+"subscriber segments and their active performance metrics *(Total "
+"Contacts, Contacts, Mailings, % Bounce, % Opt-out, and % Blacklist)*:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:40
+#: b86c7f1e29bd47f59200681b80d8f8f9
+msgid ""
+"![Mailing Lists dashboard overview displaying existing subscriber "
+"segments](../media/026.png)"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:40
+#: ad494deea1b84fa9855f5afe342a4720
+msgid "Mailing Lists dashboard overview displaying existing subscriber segments"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:44
+#: f61ef060fe264aa19e33c5da7191dc9c
+msgid "1.2 Create a New Subscriber Mailing List"
+msgstr ""
+
+#: ../../docs/Email 0b12c21438f8436bafc897908909bdc6
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:46
+msgid "Set up a dedicated subscriber container for your email broadcast:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:48
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:92
+#: d0dac20017f9434c919b8fd3767d7c5d d2d7d0fa43ef4b548a8839d3ed72773d
+msgid "In the top-left control panel, click **+ New** (highlighted in red):"
+msgstr ""
+
+#: ../../docs/Email 2a12e671ae9c446c9d869776d0e04d42
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:50
+msgid ""
+"![Clicking the New button to initialize a subscriber mailing "
+"list](../media/025.png)"
+msgstr ""
+
+#: ../../docs/Email 6c728cca922746bdb5995419df7b280d
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:50
+msgid "Clicking the New button to initialize a subscriber mailing list"
+msgstr ""
+
+#: ../../docs/Email 9a0161501a4143aea7ea9e30800d09e9
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:52
+msgid "A blank mailing list creation form opens:"
+msgstr ""
+
+#: ../../docs/Email 0ae29d2ba7014796845e986570903c54
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:54
+msgid ""
+"![Mailing List creation form view with name and partner tag "
+"configuration](../media/019.png)"
+msgstr ""
+
+#: ../../docs/Email 8aaf7d48af3549ec92db08d1712dc6cb
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:54
+msgid "Mailing List creation form view with name and partner tag configuration"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:56
+#: d93bd77c0135490492daeba124d0723f
+msgid "Configure the list parameters:"
+msgstr ""
+
+#: ../../docs/Email 35c34cecf7714d199f9af1e18a817dc0
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:57
+msgid ""
+"**Mailing List**: Enter a clear, descriptive name *(e.g., `Consumer "
+"Newsletter`)*."
+msgstr ""
+
+#: ../../docs/Email 4a148be9f12b4776b038e850866e0b60
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:58
+msgid ""
+"**Mandatory Partner**: Check this option if contacts on this list must be"
+" linked to an existing partner record in CURQ Contacts."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:59
+#: bc42a3a6f3e54ff8b751eee28faefc52
+msgid ""
+"**Partner Tag**: Optionally assign an internal partner tag to categorize "
+"subscriber contacts."
+msgstr ""
+
+#: ../../docs/Email 56bbd7600b724d30a530d97bc891d84d
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:60
+msgid ""
+"**Show In Preferences ?**: Check this option to allow contacts to "
+"subscribe or unsubscribe from this list on their customer preference "
+"portal page."
+msgstr ""
+
+#: ../../docs/Email 8e235e63772c4ccfbe1a5e312c2ad563
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:62
+msgid ""
+"For complete subscriber list properties and category options, see "
+"[**Mailing List Fields**](../settings-and-fields/01-mailing-and-campaign-"
+"field-definitions.md#3-mailing-list-fields)."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:66
+#: f9dd75d0fbc649dab5968cb69c2a481f
+msgid "1.3 Add Contacts to Your Mailing List"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:68
+#: ef04dea0cd224411bb92a6d17c5d85f1
+msgid "Populate your list with initial subscriber email addresses:"
+msgstr ""
+
+#: ../../docs/Email 1926d1da6be44e2ead7a8dcd22cb2188
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:70
+msgid ""
+"On the saved mailing list form, click **Import Contacts** (highlighted in"
+" red) to upload recipient records:"
+msgstr ""
+
+#: ../../docs/Email 8fd52d186d9a4cdba8025ed07f4c850f
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:72
+msgid ""
+"![Mailing list form displaying Send Mailing and Import Contacts "
+"buttons](../media/022.png)"
+msgstr ""
+
+#: ../../docs/Email 5661d498daae46118f28cf25837a09cb
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:72
+msgid "Mailing list form displaying Send Mailing and Import Contacts buttons"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:74
+#: c796da9f28ad4f3c83c86aeeeba59158
+msgid ""
+"The **Import Mailing Contacts** modal dialog opens directly over the "
+"record:"
+msgstr ""
+
+#: ../../docs/Email 876bac559ed34c01979b8d5a353e230e
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:76
+msgid "![Import Mailing Contacts modal dialog](../media/037.png)"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:76
+#: b4b3bdb3c3764abd99aa8c789322bb94
+msgid "Import Mailing Contacts modal dialog"
+msgstr ""
+
+#: ../../docs/Email 42776ad9ea6747e48f349a8877ee59fd
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:78
+msgid ""
+"Enter or paste subscriber email addresses *(e.g., `\"Damien Roberts\" "
+"<d.roberts@example.com>`)* into the **Contact List** field (or click "
+"**Upload a file** for bulk spreadsheet files), then click **Import** "
+"(highlighted in red):"
+msgstr ""
+
+#: ../../docs/Email 90177c96adcf49058d2c521f466ffab7
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:80
+msgid "![Clicking Import on the Import Mailing Contacts dialog](../media/038.png)"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:80
+#: bde54f4704f9413595b631220271530c
+msgid "Clicking Import on the Import Mailing Contacts dialog"
+msgstr ""
+
+#: ../../docs/Email 4ff21ab33d414e59b9f0fdbf2e264e95
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:84
+msgid "1.4 Design Your Email Mailing"
+msgstr ""
+
+#: ../../docs/Email 47f25a72c8db43d0b98bf95de7c24a7f
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:86
+msgid "Initialize and compose your email broadcast:"
+msgstr ""
+
+#: ../../docs/Email 036c5c35105b451c941c01120c935baf
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:88
+msgid ""
+"In the top navigation bar, click **Mailings** (highlighted in red) to "
+"open the broadcast list view:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:90
+#: f180ebdf174047c5a78db1302ddb03c9
+msgid "![Navigating to Mailings from the top navigation bar](../media/039.png)"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:90
+#: c54176329df84bd4ad38bed5bd485acf
+msgid "Navigating to Mailings from the top navigation bar"
+msgstr ""
+
+#: ../../docs/Email 11df5638b70b47faa845498ee972fc6d
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:94
+msgid ""
+"![Clicking New on the Mailings overview to compose an "
+"email](../media/027.png)"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:94
+#: d8040d32848f474f82cca10555eb5cdb
+msgid "Clicking New on the Mailings overview to compose an email"
+msgstr ""
+
+#: ../../docs/Email 97b81caf10354b5ba022c69237a5fedb
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:96
+msgid ""
+"The mailing composer form view opens, displaying the header fields and "
+"responsive layout template gallery:"
+msgstr ""
+
+#: ../../docs/Email 4a5c23177c8e473d91630cec16732e76
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:98
+msgid ""
+"![Mailing composer form view with Subject, Recipients, and Template "
+"selection](../media/013.png)"
+msgstr ""
+
+#: ../../docs/Email 2436970539364101866dc2b4917d80b3
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:98
+msgid ""
+"Mailing composer form view with Subject, Recipients, and Template "
+"selection"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:100
+#: b4873ad0c1044f5ca21fa5f8030b712f
+msgid "Complete the email header details:"
+msgstr ""
+
+#: ../../docs/Email 7edf3754a88346ff8145b1c0e0529aba
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:101
+msgid ""
+"**Subject**: Enter a compelling subject line *(e.g., `New Sale on all "
+"T-shirts`)*."
+msgstr ""
+
+#: ../../docs/Email 325196a9a9154c5b821e5e7768e957ff
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:102
+msgid "**Recipients**: Keep the default `Mailing List` selection."
+msgstr ""
+
+#: ../../docs/Email 271cde8fcd654692a0325ced8504f04d
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:103
+msgid ""
+"**Mailing Lists**: Select your newly created subscriber list *(e.g., "
+"`Consumer Newsletter`)*."
+msgstr ""
+
+#: ../../docs/Email 566f3497913d42e79ef902ee1c33055f
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:105
+msgid ""
+"For complete header attributes, audience filter parameters, and A/B "
+"testing rules, see [**Mailing Record Fields**](../settings-and-fields/01"
+"-mailing-and-campaign-field-definitions.md#1-mailing-record-fields)."
+msgstr ""
+
+#: ../../docs/Email 2dd2e6d4bd594c359a8da7b34a445dde
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:107
+msgid ""
+"In the **Mail Body** tab, select a pre-designed layout from the template "
+"grid *(such as `Plain Text`, `Start From Scratch`, `Welcome Message`, "
+"`Event Promo`, `Newsletter`, or `Coupon Code`)*."
+msgstr ""
+
+#: ../../docs/Email 9a3c2c8a0f7a433cbb40dd7e827b9dbf
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:108
+msgid ""
+"Use the visual drag-and-drop editor to customize headers, text blocks, "
+"call-to-action buttons, and product cards."
+msgstr ""
+
+#: ../../docs/Email 6c944532f77e41b28fb9df380abcdbda
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:110
+msgid "1.4.1 (Optional) Enable A/B Testing on a Draft Mailing"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:112
+#: bb0ee75562bf493fbf5b47c1bc603161
+msgid ""
+"To compare different subject lines or content layouts across a sample "
+"audience before broadcasting to all recipients:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:114
+#: dbd53b0e786946509b05444005881d28
+msgid ""
+"In the mailing form notebook, click the **A/B Tests** configuration tab "
+"(highlighted in red):"
+msgstr ""
+
+#: ../../docs/Email 2a0f45721f0b4d84a6ad5248a0b4fb91
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:116
+msgid ""
+"![Mailing form view displaying the A/B Tests tab highlighted in "
+"red](../media/005.png)"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:116
+#: fff1b575345948da9f990ff9d5845045
+msgid "Mailing form view displaying the A/B Tests tab highlighted in red"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:118
+#: bfc035ba8c0449ba853ca4b33cdfd3f9
+msgid "Mark the **Allow A/B Testing** checkbox."
+msgstr ""
+
+#: ../../docs/Email 07d987557e5b4d0d857386ec16d46bcb
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:119
+msgid "Configure your testing parameters:"
+msgstr ""
+
+#: ../../docs/Email 4d7710e752e64eaaa7a7e913e02c73c3
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:120
+msgid ""
+"**Percentage (%)**: Set the sample audience percentage *(e.g., `10%` or "
+"`20%`)* to receive the test."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:121
+#: ee4832426bf44638888e14d163c99ad0
+msgid ""
+"**Winner Selection**: Choose whether the winner is determined by "
+"**Highest Open Rate**, **Highest Click Rate**, or **Highest Reply Rate**."
+msgstr ""
+
+#: ../../docs/Email 96ffd9ad5de34880a8583a3783804c8d
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:122
+msgid ""
+"**Send Final On**: Set the scheduled date and time when the winning "
+"variation is automatically dispatched to the remaining recipients."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:123
+#: d66c050b2df94baaa94d7400a091de99
+msgid ""
+"Click **Create an Alternative Version** to author the contrasting variant"
+" *(such as an alternative subject line or CTA button)*."
+msgstr ""
+
+#: ../../docs/Email 00846a051a7b4719b93cbeb852f02463
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:127
+msgid "1.5 Test and Launch Your Broadcast"
+msgstr ""
+
+#: ../../docs/Email 058b6344285f494f866f2536cf0d55df
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:129
+msgid "Verify message layout before launching the broadcast to your subscribers:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:131
+#: bd067cbc7304441fbf39482d139ec38a
+msgid ""
+"In the top-left action bar of the mailing form, review the action options"
+" (highlighted in red) and click **Test**:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:133
+#: d6e4093c934d4a4898f5c16a03e350b9
+msgid ""
+"![Action buttons bar displaying Send, Schedule, and Test "
+"buttons](../media/006.png)"
+msgstr ""
+
+#: ../../docs/Email 7a28ac6f997d4d4dab2ec75349f13666
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:133
+msgid "Action buttons bar displaying Send, Schedule, and Test buttons"
+msgstr ""
+
+#: ../../docs/Email 43e93c016a0e406b833305ef5974806f
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:135
+msgid "The **Test Mailing** dialog appears"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:137
+#: aa51f571b08d43cba8f0246e1d96a985
+msgid "Enter your personal email address and click **Send Test**."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:138
+#: db292932b7d14d91a368e9fd92c1b6ba
+msgid ""
+"Review the test message in your email client to verify formatting, image "
+"resolution, and button links."
+msgstr ""
+
+#: ../../docs/Email 8ceccbbcf2634957adcc088e0fd3547c
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:139
+msgid "Return to CURQ and choose your dispatch method:"
+msgstr ""
+
+#: ../../docs/Email 86fb03a1b58c4ee2a8a9d4248f2c7599
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:140
+msgid "**Send**: Broadcasts the mailing immediately to all list subscribers."
+msgstr ""
+
+#: ../../docs/Email 5cf0e69f2afb42bc805fc46f8c627f36
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:141
+msgid ""
+"**Schedule**: Specifies a future calendar date and time for automatic "
+"dispatch."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:145
+#: ec52ea736ff34cd0b14b90c26acd15e4
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Email 0ce03776d4f84438bf4ced99ae08dce8
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:147
+msgid ""
+"[Mailing and Campaign Field Definitions](../settings-and-fields/01"
+"-mailing-and-campaign-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:148
+#: c9e416d409ae42f58dbc15d1d5831338
+msgid ""
+"[Manage Subscriber Lists and Track Campaign Engagement](./02-manage-"
+"subscriber-lists-and-track-campaign-engagement.md)"
+msgstr ""
+
+#: ../../docs/Email 62a9c20001654e4c8ca9d18371074a34
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:149
+msgid ""
+"[Design, Schedule, and Send Email Mailings](../task-guides/04-design-"
+"schedule-and-send-email-mailings.md)"
+msgstr ""
+
+#: ../../docs/Email 097d8c4dcf6e4897829be254097d8f27
+#: Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:150
+msgid ""
+"[Understanding Email Marketing Architecture and Delivery Mechanisms"
+"](../core-concepts/01-understanding-email-marketing-architecture-and-"
+"delivery-mechanisms.md)"
+msgstr ""
+

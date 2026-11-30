@@ -1,0 +1,290 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:1
+#: 923e6c048a864dac88b8baa67d2b0430
+msgid "Navigate Inventory Overview and Operation Types"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:3
+#: 4264f536ba884e92be4e21ed06d917a0
+msgid ""
+"This task guide provides operational procedures for warehouse teams to "
+"monitor warehouse queues, triage urgent shipments, launch ad-hoc "
+"transfers, and configure operation cards from the **Inventory Overview** "
+"dashboard in CURQ Inventory."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:5
+#: 668b02541c5d47f1aff4e31feaf28a1b
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:6
+#: ed0adbcadb7b4ea687d44f97a12b699b
+msgid "Operational access to the CURQ Inventory application."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:7
+#: c1028b43fd6a46b1bddadea4125d0cf3
+msgid "Configured warehouse facilities with active operation types."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:11
+#: 1d9cea3031004cf3b89a6fcb28139498
+msgid "1. Navigate the Inventory Overview Dashboard"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:13
+#: 3a0c0497b23443ea856865e24e3cf8fc
+msgid "1.1 Access and Navigate the Inventory Dashboard"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:15
+#: 334c6b44c2544cd289afb567dc62e13a
+msgid "From the top application switcher, click **Inventory**."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:16
+#: 5edad7203974417d9a40a9159571c4d8
+msgid "CURQ opens the primary **Inventory Overview** dashboard:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:18
+#: 03af4c3236584cc6afb8f59331ac9694
+msgid ""
+"![CURQ Inventory Overview dashboard displaying Receipts, Delivery Orders,"
+" and Dropship operation type cards with context flyout](../media/001.png)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:18
+#: f632e0f8b949469a8dcd43a4c5ed3cdf
+msgid ""
+"CURQ Inventory Overview dashboard displaying Receipts, Delivery Orders, "
+"and Dropship operation type cards with context flyout"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:20
+#: 000f7953f68949f083a7d233b89d4375
+msgid "Review the overview header:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:21
+#: ffc8718791094aa8a87c3df810dfe91e
+msgid ""
+"**Breadcrumb**: Displays **Inventory Overview** with a settings gear icon"
+" for administrative adjustments."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:22
+#: 5c524eec6a424c069743340577c33995
+msgid ""
+"**Search Bar**: Quickly isolate operation cards or warehouse locations by"
+" typing search keywords."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:23
+#: 01a949f87e57458ea361343c5865f7e5
+msgid ""
+"**Pagination Counter**: Displays the active range of visible operation "
+"cards *(e.g., `1-3 / 3`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:27
+#: 8362d05854e146cf8932b6a7decaf8b7
+msgid "1.2 Triage Warehouse Operational Queues"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:29
+#: 6e8b060a47b94a76898f1a191bccd049
+msgid ""
+"Operation type cards display real-time counters representing physical "
+"warehouse workload:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:31
+#: 1c945f98ec4040579c727f8b32a6c3b8
+msgid "**Inbound Intake (Receipts)**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:32
+#: 7cbeda89b6674a788a11edae04df38fb
+msgid ""
+"Click **3 To Receive** to access the register of incoming supplier "
+"shipments awaiting dock intake and inspection."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:33
+#: 1ef70ece9b614663afe12609b498fdfc
+msgid "**Outbound Fulfillment (Delivery Orders)**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:34
+#: a034b0bb87374b008528b94b2e708d98
+msgid "Click **6 To Deliver** to open the active order packing queue."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:35
+#: e712c7cccedc41348f3a37728187bf91
+msgid "Review critical operational alerts:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:36
+#: 94f2e3f7714c4125ab106e89e799674f
+msgid ""
+"**Late**: Displays transfers past their scheduled shipping dates *(e.g., "
+"`6`)*. Prioritize these orders to prevent customer SLA breaches."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:37
+#: e907cf32357147f193283faa86f96c7b
+msgid ""
+"**Operations**: Shows total pending shipments requiring warehouse "
+"execution *(e.g., `6`)*."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:38
+#: 5bd6d86ae13b4aeb93484ab160935ce6
+msgid "**Dropship Fulfillment**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:39
+#: 9525eb3ac2234d14bc3fada63c9c38b2
+msgid ""
+"Click **Open** to monitor partner dropship orders where suppliers deliver"
+" directly to clients."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:43
+#: 351380b4211d4b7498248fcd9a114362
+msgid "1.3 Use Card Context Menus for High-Velocity Execution"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:45
+#: 31615f21576842249049f9615306e716
+msgid ""
+"Click the vertical ellipsis *(three dots icon)* in the upper-right corner"
+" of any operation card to reveal advanced shortcuts:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:47
+#: 74dfa495dcd744c5b9acd0ca6bd583b3
+msgid "**Access Filtered Transfer Registers**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:48
+#: ee9654ad40c84386a57f97b14b3c922c
+msgid ""
+"Click **Ready** to view only those transfers that have full stock "
+"reservations and are ready for immediate picking."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:49
+#: a115054945d348048354287a387111b0
+msgid ""
+"Click **Waiting** to isolate transfers blocked due to unavailable "
+"components or raw materials."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:50
+#: ddf45a257d4b44f9b61e5e70d3082a9c
+msgid "Click **All** to view the comprehensive historical and active log."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:51
+#: c11ff7727f7c48dfa5f8b05f0702f1ef
+msgid "**Launch New Operations and Reports**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:52
+#: 201d5d6363ca4a209ec82b716a2b831e
+msgid ""
+"Click **New** to open a blank stock transfer form pre-configured for this"
+" operation type."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:53
+#: 3742d145cdc34b3eb4bf919d966a49ab
+msgid ""
+"Click **Reporting** to launch velocity and throughput reports filtered "
+"directly for this queue."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:54
+#: 0d04cd17a20b46869a9a7a8e8ac2992b
+msgid "**Customize Dashboard Display**:"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:55
+#: 1b52f7b383ba464b9dbba41f09fb1889
+msgid ""
+"Select a color swatch from the 12-color palette to highlight critical "
+"warehouse cards."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:56
+#: 891ab6bd6ca44fb2a3088ffd4ac69ec9
+msgid ""
+"Click **Add to Favorites** to pin high-priority operation types to the "
+"top of your dashboard."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:57
+#: c66391a4113b409ebee482273052e01d
+msgid ""
+"Click **Configuration** to adjust sequence prefixes, default "
+"source/destination locations, and barcode scanner behaviors."
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:61
+#: a791297ac5cd4715a5445d5e63e5d738
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:63
+#: a646048c6cfd4d42b7da54f577e7f01b
+msgid ""
+"[Navigate Inventory and Manage Stock Operations](../getting-started/01"
+"-navigate-inventory-and-manage-stock-operations.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:64
+#: 986fa90096da4337a0b6c0c55acbc96d
+msgid ""
+"[Warehouse Operations and Transfer Field Definitions](../settings-and-"
+"fields/01-warehouse-operations-and-transfer-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:65
+#: 8277ea83ddeb468384b75d5d20f02972
+msgid ""
+"[Understanding Double-Entry Inventory and Stock Flows](../core-"
+"concepts/01-understanding-double-entry-inventory-and-stock-flows.md)"
+msgstr ""
+
+#: ../../docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:66
+#: be70cd1c3c7346069c63ea5ee9f2dadb
+msgid ""
+"[Fulfill Sales Orders and Process Deliveries](../getting-started/02"
+"-fulfill-sales-orders-and-process-deliveries.md)"
+msgstr ""
+

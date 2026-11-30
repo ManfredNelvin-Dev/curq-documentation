@@ -1,0 +1,1042 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:1
+#: 672fc94cfe19467f86df21cc10abf8f3
+msgid "Manage Customer Contracts and Recurring Invoicing"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:3
+#: d76f67d3cd7d41df894c2c4db0e723c1
+msgid ""
+"Recurring contracts automate subscription billing for ongoing services, "
+"software licenses, maintenance retainers, and scheduled deliveries. In "
+"CURQ, the Contracts module links customer agreements directly to "
+"automated accounting entries, issuing draft or posted customer invoices "
+"on fixed recurring cycles without repetitive manual entry."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:6
+#: fd71beecef0440049b64c0f8d13654fb
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:7
+#: 94f054edd35c44ebaefeb2d86eb30c6c
+msgid ""
+"Ensure the customer partner record is created with designated billing "
+"addresses and payment terms under **Accounting > Customers > Customers**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:8
+#: 9f98b92da74f4ae7a24697211128860a
+msgid ""
+"If collecting recurring settlements electronically via SEPA Direct Debit,"
+" verify that an active banking mandate and customer IBAN are validated "
+"under **Accounting > Customers > Banking Mandates**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:9
+#: a1d4c9680a324ca38f5016dd7f5a2942
+msgid ""
+"Configure recurring service or subscription products under **Sales > "
+"Products** with the appropriate revenue accounts and VAT rates."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:10
+#: dd3b771a2da44baba0c49bce38fee134
+msgid ""
+"*(Optional)* Prepare a standard contract template under **Accounting > "
+"Configuration > Contract Templates** to pre-fill billing rules, lines, "
+"and journals for standard subscription offerings."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:14
+#: 31827deff8e74d88a95eb60d773141b5
+msgid "1. Customer Contract and Recurring Invoicing Lifecycle"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:16
+#: 0ae8e405b1ce4114bfaa498ef14916aa
+msgid "1.1 Create a Customer Contract"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:18
+#: 6deb2564efa84fd3a6341d5c4ffe7072
+msgid ""
+"A customer contract establishes the legal and operational framework for "
+"recurring billing."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:20
+#: 2a520635043b4cbf8664aead93f673f1
+msgid "Navigate to **Accounting > Customers > Customer Contracts**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:21
+#: 5c3d8104b943453aaebeb5ee2cace168
+msgid "Click **+ New** in the top action bar:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:23
+#: a1a3ea851aef44d3870e27e75f6789bc
+msgid ""
+"![Customer Contract creation form showing header fields and Recurring "
+"Invoices tab](../media/129.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:23
+#: c61bee5e23e94d9990b89caeca556826
+msgid ""
+"Customer Contract creation form showing header fields and Recurring "
+"Invoices tab"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:25
+#: 50ac2d6331eb4a1fafc4a635ec76b149
+msgid "Complete the contract header details:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:26
+#: e98b87c558d846b882a78f8dce60eb7c
+msgid ""
+"**Contract Name**: Enter a descriptive identification label *(e.g., "
+"`Cloud Hosting & Maintenance`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:27
+#: ce03fd0c79ed432e9c819d30f14904bb
+msgid ""
+"**Customer**: Select the recipient debtor entity *(e.g., `Acme "
+"Technologies`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:28
+#: 8879b5e8dca34cb2b374e84cde0588fe
+msgid ""
+"**Payment Mode**: Choose the automated collection rule or payment vehicle"
+" *(e.g., `Direct debit`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:29
+#: 0433eaafadf3459995d6f69060e1d580
+msgid ""
+"**Responsible**: Select the internal commercial representative overseeing"
+" the account *(defaults to current user)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:30
+#: 5b3050eacad24f019656063de8176a9b
+msgid ""
+"**Recurrence at line level?**: Leave unchecked if all subscription items "
+"bill on the exact same schedule. Enable this checkbox if distinct items "
+"require separate recurrence cycles."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:31
+#: 9ca024fcbbb546a5a4c4676a37aaf1a4
+msgid ""
+"**Date Start**: Select the effective commencement date of the "
+"subscription agreement *(defaults to current date, e.g., `10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:32
+#: 2b94b91fb14d46ccbaed103398d2aa08
+msgid ""
+"**Contract Template**: Select a predefined template to automatically "
+"populate default billing intervals and lines *(e.g., `Standard SaaS "
+"Monthly`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:33
+#: cecc6b5e5c99462bbc853cae8beffc8a
+msgid ""
+"**Pricelist**: Select the commercial pricing catalog governing product "
+"pricing and discounts *(e.g., `Default (EUR)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:34
+#: 8c74b8f9251a4a16a08d8c2b795657f7
+msgid "**Tags**: Add optional classification tags for managerial reporting."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:35
+#: a05f15a02d5446bc8ce9fe6d5ac46460
+msgid ""
+"**Date End**: Specify an optional expiration date. Leave blank for "
+"ongoing, evergreen subscriptions."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:36
+#: d17c820873b34c0cb3e7acc1b0f5c3f6
+msgid ""
+"**Date of Next Invoice**: Set the date for the initial billing run "
+"*(defaults to `Date Start`, e.g., `10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:37
+#: cdfa47882e0e4fb29ad6c4f5e5c07ed3
+msgid "Click the save icon to store the contract draft."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:41
+#: f3afc45b41934c69825ee204470c5ce6
+msgid "1.2 Configure Recurring Line Items and Invoicing Cadence"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:43
+#: fb4d7bd464594e888d126b577adb7076
+msgid ""
+"Configure the subscription products, pricing, and recurrence timing that "
+"govern automated invoice generation."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:45
+#: 46dc058b6b5e4d708b72594038cb6dc0
+msgid ""
+"Under the **Recurring Invoices** tab, click **Add a line** to specify the"
+" billed items:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:46
+#: 2571d6d2069f4c73b7497a52e39173b0
+msgid ""
+"**Product**: Select the recurring subscription item or service *(e.g., "
+"`Cloud Hosting Standard`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:47
+#: 03cb71059f6644b18428bbd3ac61a659
+msgid ""
+"**Description**: Enter the invoice line label. You can embed dynamic date"
+" placeholders:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:48
+#: 6e35fe812c954f2a9e1c1bc443ccaa6f
+msgid ""
+"`#START#`: Substituted with the service window opening date *(e.g., "
+"`01/01/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:49
+#: 22ccce7c29964de692df6b7175a723b1
+msgid ""
+"`#END#`: Substituted with the service window closing date *(e.g., "
+"`31/01/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:50
+#: cd5c37a5dc3a40379c874f513005e23b
+msgid ""
+"`#INVOICEMONTHNAME#`: Substituted with the name of the invoiced month "
+"*(e.g., `January`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:51
+#: 88108f31ffbf4029acbd3b9ff4b75aaf
+msgid ""
+"*Example*: `Hosting & Support Retainer (#START# - #END#)` generates on "
+"the invoice as `Hosting & Support Retainer (01/01/2026 - 31/01/2026)`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:52
+#: f0438d5ecc8f47eaac1be796d049543f
+msgid ""
+"**Analytic Distribution**: Assign analytic accounts or cost centers to "
+"track subscription revenue against specific business units."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:53
+#: ba0c80debc5949c5a40fad00b50e258d
+msgid "**Quantity**: Number of units or licenses to bill per cycle."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:54
+#: af8b5e58f5954668a746cb98e50e0bb8
+msgid ""
+"**Unit Price**: Enter the fixed periodic charge, or check **Auto-price?**"
+" to pull pricing automatically from the assigned pricelist."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:55
+#: 9a4d9bfb9f8842bab3f9d01a70108c83
+msgid "**Discount (%)**: Enter any contractual discount percentage."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:56
+#: ff351b4eb55149a38d778a18f94825c4
+msgid ""
+"**Date End**: *(Optional)* Set a termination date for this specific line "
+"item if it expires before the overall contract."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:57
+#: ff3658f19e3a4f7fbbb841c87b74d9e8
+msgid ""
+"Organise complex subscriptions using **Add a section** to group related "
+"services or **Add a note** to insert terms."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:58
+#: 95e111bff30a42feb8ab6b326a5cf977
+msgid ""
+"In the free-text area at the bottom *(labeled `Put some note here...`)*, "
+"add invoice footer terms or payment instructions."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:59
+#: 99f9dda695ec459dbb41cf504589615f
+msgid "Navigate to the **Invoicing** tab to configure scheduling mechanics:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:61
+#: e9a09273baa7480197f8d7b0f3295f8e
+msgid ""
+"![Customer Contract Invoicing Tab showing schedule and accounting "
+"rules](../media/130.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:61
+#: 40576e3c58664efe8757976d4d9e03bc
+msgid "Customer Contract Invoicing Tab showing schedule and accounting rules"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:63
+#: 4eb631d56ca247d78c4a7e0ed159c34b
+msgid ""
+"**Invoicing type**: Select `Pre-paid` *(invoices at the beginning of the "
+"service window)* or `Post-paid` *(invoices in arrears after service "
+"delivery)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:64
+#: 5fe98c8b584e4924b9d8851b2ec730f1
+msgid ""
+"**Invoice Every**: Set the numeric frequency *(e.g., `1`)* and interval "
+"unit *(e.g., `Month(s)`, `Day(s)`, `Week(s)`, `Last Day of Month`, or "
+"`Year(s)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:65
+#: 46c5931380144270a648f3a5a29810d5
+msgid ""
+"**Invoicing contact**: Choose the specific counterparty billing contact "
+"*(e.g., `Acme Technologies`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:66
+#: 996580dc8c344366921c16b0c77c97a7
+msgid ""
+"**Fiscal Position**: Select tax mapping rules for international or EU "
+"clients *(e.g., `Niet-EU landen`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:67
+#: 8971c4a15c4a48d49399c8aa3f5f554a
+msgid ""
+"**Journal**: Confirm the sales sub-ledger where recurring invoices post "
+"*(defaults to `Customer Invoices`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:68
+#: e5daf8dae0b547fcaf9945ffa4a95937
+msgid "**Payment Terms**: Select contractual credit terms *(e.g., `45 Days`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:69
+#: eb7cc141a0514c3489de5e32fbeb1ad6
+msgid "**Generation Type**: Confirm document output is set to `Invoice`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:70
+#: 8fc1684e5f0d4471a9e1bc6938a05b0c
+msgid "Under the **Other Information** tab, review administrative references:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:72
+#: 149ac58d82a549b18e70faf331fc17d6
+msgid ""
+"![Customer Contract Other Information Tab showing reference and dynamic "
+"marker legend](../media/132.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:72
+#: f3b4a008812a4d198b9fe18f775850d3
+msgid ""
+"Customer Contract Other Information Tab showing reference and dynamic "
+"marker legend"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:74
+#: 5d069230330149b09be12152e901fea4
+msgid ""
+"**Reference**: Enter external customer purchase order (PO) numbers or "
+"contract references."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:75
+#: 5d61d16dd14143e78a1ea91fe840817a
+msgid "**Group**: Assign an optional contract classification group."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:76
+#: e40a6aa452ec4f9d9e5d543b004ebc19
+msgid "**Currency**: Confirm the transaction currency *(e.g., `EUR`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:80
+#: e4bcbed5d3fb40eb967aa26d117f6fc4
+msgid "1.3 Generate Recurring Invoices"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:82
+#: 849861da01e645acadbe1bf2d24f4a9b
+msgid ""
+"CURQ supports automated scheduled execution as well as on-demand batch or"
+" individual invoice generation."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:84
+#: c9008fecb49c44d1ad9d55858d9877db
+msgid "1.3.1 Method A: Automated Daily Invoicing via System Scheduler"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:85
+#: db554fdca3324d3aab9e02050d9f15aa
+msgid ""
+"CURQ includes a built-in automated scheduled action titled **Generate "
+"Recurring Invoices from Contracts**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:86
+#: dcbdfb65d1334af88857acac5b182695
+msgid "The scheduler executes daily in the background."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:87
+#: dabf2c4b460a47cd91582876451ceca6
+msgid ""
+"The system evaluates all active contracts where `Date of Next Invoice` is"
+" equal to or earlier than the current date."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:88
+#: 6f4920b3f8334e2684fb9251b9937ec4
+msgid ""
+"Qualifying contracts automatically generate draft customer invoices "
+"matching their defined contract lines and advance `Date of Next Invoice` "
+"forward by one billing interval."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:90
+#: 905d8fd9f0124cbfa15702c16accfe6e
+msgid "1.3.2 Method B: Immediate Generation via Create Invoices Button"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:91
+#: 00eba8a85bc04967af32b692a3ef80c0
+msgid ""
+"When a new contract is signed and the initial invoice must be dispatched "
+"immediately:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:92
+#: c2c487ec02aa4d29b8e41615db074eb2
+msgid "Open the contract under **Accounting > Customers > Customer Contracts**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:93
+#: db62c95a8e784647a7fe4ea6ce99f4fa
+msgid "Click **Create invoices** in the top action bar:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:94
+#: 4541426023524d7ebb1ae9145c24b0f6
+msgid ""
+"CURQ evaluates the contract lines, generates the draft customer invoice "
+"for the current period, logs the action in Chatter *(e.g., `Contract "
+"manually invoiced: Draft Invoice`)*, and shifts `Date of Next Invoice` "
+"forward to the subsequent billing period *(e.g., `11/30/2026`)*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:96
+#: faa791b7573f41d7a76463f7ad0d9bc5
+msgid ""
+"![Customer Contract form after manual invoice generation showing Invoices"
+" 1 stat button and updated next invoice date](../media/133.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:96
+#: 9753d2345a414720981a8ec2c4b19b13
+msgid ""
+"Customer Contract form after manual invoice generation showing Invoices 1"
+" stat button and updated next invoice date"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:98
+#: 953912834d3740f0909bca0f50c3ba8f
+msgid ""
+"Notice the stat button in the top-right corner advances to **`Invoices "
+"1`**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:100
+#: 6adc24ec309e4b72b4f163c0fd37de03
+msgid "1.3.3 Method C: Batch Generation via Manually Invoice Sale Contracts"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:101
+#: 9bd64c77ca414fe4b3f3af6f13cd746e
+msgid "To process multiple recurring contracts simultaneously across the company:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:102
+#: d4f1f613043e44068739705c1fae6bfa
+msgid "Navigate to **Accounting > Customers > Manually Invoice Sale Contracts**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:103
+#: 56d905d815924e47a3a17657fb4e3e98
+msgid ""
+"In the batch generation pop-up wizard, configure the target invoicing "
+"threshold:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:105
+#: 88720516a53342c698014a10cdbd1203
+msgid ""
+"![Manually Invoice Sale Contracts pop-up dialog showing Invoice Date "
+"field and Cancel button](../media/187.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:105
+#: b7bb8b36c9d84bf2af20dcd048af6520
+msgid ""
+"Manually Invoice Sale Contracts pop-up dialog showing Invoice Date field "
+"and Cancel button"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:107
+#: 483c27fe79a340ac830a75c824cb56e6
+msgid ""
+"**Invoice Date**: Enter the target billing date *(e.g., `10/30/2026`)*. "
+"CURQ evaluates all active contracts whose `Date of Next Invoice` falls on"
+" or before this specified cutoff date."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:108
+#: cbf5a3f1c0aa47658d25f1438564db6e
+msgid ""
+"Click the primary button to create draft customer invoices in bulk for "
+"credit controller validation."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:112
+#: 573983c90b5b4fd7a9c30f314c4c2402
+msgid "1.4 Monitor Generated Invoices and Billing History"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:114
+#: e34d577394e04853a9ce1221e81a8786
+msgid ""
+"Open the customer contract under **Accounting > Customers > Customer "
+"Contracts**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:115
+#: 833a61dfe27b4013ba42f90e8c74e99b
+msgid ""
+"Click the **Invoices** stat button *(e.g., `Invoices 1`)* in the top-"
+"right corner:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:116
+#: bfb940e4e4f14335a6e6fa54ccc546b8
+msgid ""
+"CURQ opens the filtered list view showing all customer invoices generated"
+" by this specific contract:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:118
+#: 16aac82da5464d9e899102b4b6290c4b
+msgid ""
+"![Customer Invoices list view filtered by contract showing draft "
+"invoice](../media/134.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:118
+#: 39fcd8e19c51421fbae822a00290fbb5
+msgid "Customer Invoices list view filtered by contract showing draft invoice"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:120
+#: 7ed3e60a0b01440eb808db4107dc2a38
+msgid ""
+"Review the provisional draft document *(e.g., `INV/...` with status "
+"`Draft`, payment due `In 45 days`, and total `€ 99.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:121
+#: b270d86417e642cc970930c8ef895e72
+msgid "Open the draft invoice to review lines, taxes, and accounting allocations:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:123
+#: 221491f8aea6453cbb819534197f7945
+msgid ""
+"![Posted customer invoice INV/2026/00007 generated by recurring "
+"contract](../media/135.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:123
+#: c660801e8e9a44f3bf8f5274faf46442
+msgid "Posted customer invoice INV/2026/00007 generated by recurring contract"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:125
+#: b2f60e032ea34835bea2787c1be75122
+msgid ""
+"**Line Items & Period**: Verify product pricing *(e.g., `Cloud Hosting "
+"Standard` at `€ 99.00`)* and account assignments *(e.g., revenue account "
+"`8001010`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:126
+#: ab170f8c0e0d44e0b6acf0a78e2b186c
+msgid ""
+"**Credit Terms**: Verify payment terms *(e.g., `45 Days`)* and maturity "
+"schedule."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:127
+#: b62632a0110641f19798966d709d0015
+msgid ""
+"**Chatter Traceability**: Confirm the automated link logging origin "
+"contract details *(e.g., `Invoice Created by contract Cloud Hosting & "
+"Maintenance - Acme Technologies`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:128
+#: c19ff9fa1313401fad19c2cd5ae3b9a9
+msgid "Click **Confirm** in the top action bar:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:129
+#: bc84cf2383484b2a808c720694d767ba
+msgid ""
+"CURQ posts the invoice to the General Ledger, assigns the permanent "
+"gapless legal sequence number *(e.g., `INV/2026/00007`)*, and transitions"
+" status from `Draft` to `Posted`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:130
+#: 20d447eec8a843a3ac50ee026afc020c
+msgid "Use the top action buttons for external communications:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:131
+#: bdc4fa3f67ce436885dd744ecaab868d
+msgid "**Send & Print**: Transmit the official invoice PDF to the debtor."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:132
+#: 2c95bf34bdbc42cc9f32b4c595cf54df
+msgid ""
+"**Add to Debit Order**: If settled via direct debit, queue the invoice "
+"into an electronic SEPA collection order."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:133
+#: 1b329daeb2c94a46abd8e4161307b5f9
+msgid ""
+"**Preview**: Review the Customer Portal view as seen by the customer "
+"online."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:135
+#: 8eae47b29e2b4487929b9a091b3849ab
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Customer Invoice, Vendor Bill, and Credit Note "
+"Field Definitions](../settings-and-fields/01-customer-invoice-and-vendor-"
+"bill-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:139
+#: 7ae36846a2164a25b5caa3d7c7d5f0b3
+msgid "2. Log Contract Modifications and Terminate Lines"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:141
+#: 36ac01126be04fd18f18dc93eafb5aaa
+msgid ""
+"When service scopes change, customers upgrade/downgrade, or subscriptions"
+" cancel:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:143
+#: a85d31c9cf414995b8b388d772216830
+msgid "2.1 Logging a Formal Contract Modification"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:144
+#: 96337866d8e14817892841584824f8ff
+msgid "Navigate to the **Modifications** tab:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:146
+#: 59afbb94a99f4d14908cd4d5f523cbaa
+msgid ""
+"![Customer Contract Modifications Tab showing amendment "
+"log](../media/131.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:146
+#: 3cc7dd7fed0c491795c2f7d9ced5d106
+msgid "Customer Contract Modifications Tab showing amendment log"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:148
+#: 54501810f9044a229a452aba7c39cfba
+msgid "Click **Add a line**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:149
+#: 8201eb0642a04a9cbd31604eec37952d
+msgid "**Date**: Record the execution date of the amendment."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:150
+#: f25298927ffa4d73bf8e734c2a089135
+msgid ""
+"**Description**: Enter the summary of terms adjusted *(e.g., `Seat "
+"increase from 10 to 25 licenses`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:151
+#: 56da841919e740519865ca86029e5b3b
+msgid ""
+"**Sent**: Check when the formal amendment has been dispatched to the "
+"client."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:153
+#: 11d7c9792ba84410b806083413b59ad0
+msgid "2.2 Terminating a Single Contract Line"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:154
+#: dce89f36a5df4cefa5f9b9099ae5f16c
+msgid "Open the contract and locate the target line under **Recurring Invoices**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:155
+#: e231f3726c6044e687bb0f7720072ceb
+msgid ""
+"Set the **Date End** column on the specific line item to the final "
+"billing date."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:156
+#: a47cf3310ad14fffabb726e997cc5931
+msgid ""
+"CURQ stops invoicing that line once the date passes. Remaining lines "
+"continue their normal automated recurrence."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:158
+#: 3e1c5b833a024fec9e93ef2cdd76acb1
+msgid "2.3 Closing an Expired or Cancelled Contract"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:159
+#: 302bbcfb70a54e449ea93db370fba4a4
+msgid "In the contract header, enter the final cancellation date in **Date End**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:160
+#: 5239a584f5cd4d779e56a28a7bb69acb
+msgid ""
+"Once `Date of Next Invoice` exceeds `Date End`, CURQ permanently stops "
+"evaluating the contract during scheduled runs."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:161
+#: 2e10a0494c46491db8319358990fa245
+msgid ""
+"Archive the record or update internal tags to preserve audit history "
+"while removing it from active billing queues."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:165
+#: 61b10373d0de40ce998ad69082be5661
+msgid "3. Audit Customer Contract Lines Across Contracts (Reporting)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:167
+#: 69f5e398a95b45519712325b907b9c17
+msgid ""
+"To monitor all recurring revenue lines, recurrence cadences, and "
+"scheduled next invoice dates across the entire customer contract "
+"portfolio:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:169
+#: b327b9a333814a37918c43ab8b2688df
+msgid ""
+"Navigate to **Accounting > Reporting > Contracts > Customer Contract "
+"lines**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:170
+#: 94339bfc825749f7a3b41beae3b60ca8
+msgid "Review the cross-contract overview grouped by parent contract:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:172
+#: a8ab6f96fd8b4c658daa804837ba74f8
+msgid ""
+"![Customer Contract Lines list view showing grouped contracts, "
+"quantities, prices, dates, and recurrences](../media/190.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:172
+#: 1f582a5940c74165a8cb4b7a83b56b07
+msgid ""
+"Customer Contract Lines list view showing grouped contracts, quantities, "
+"prices, dates, and recurrences"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:174
+#: ca6d8d124bf84314bbb3efd5d9c66957
+msgid ""
+"**Contract Grouping**: Aggregates all individual active lines under their"
+" parent contract *(e.g., `Cloud Hosting & Maintenance - Acme Technologies"
+" (1)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:175
+#: 0476ea7f8b0f4af1b71570f490135bfb
+msgid "**Contract**: Links to the legal master agreement."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:176
+#: f5babc6bc97844af933dcbbe8db3dd13
+msgid ""
+"**Partner**: Displays the billed client debtor *(e.g., `Acme "
+"Technologies`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:177
+#: 674e6074bd9844db909463d63a80bb61
+msgid ""
+"**Product**: The recurring subscription or service item *(e.g., `Cloud "
+"Hosting Standard`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:178
+#: dc3801b3002246ad8500cfa442e8423b
+msgid "**Analytic Distribution**: Cost center and project tracking tags."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:179
+#: 112e7b91e8584a78a3c02451ed208a81
+msgid "**Quantity & UoM**: Unit volume invoiced per cycle *(e.g., `1.00 Units`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:180
+#: 452c9d7b3176436c83249a95fa35a388
+msgid ""
+"**Unit Price & Discount**: Agreed base unit rate *(e.g., `€ 99.00`)* and "
+"concession percentage *(e.g., `0.00%`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:181
+#: 1e5dfc8fb6064607a85b4ce3912e656f
+msgid "**Sub Total**: Net cycle value *(e.g., `€ 99.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:182
+#: 74f2b9cc77d042489fb6d60487b10825
+msgid ""
+"**Date Start & Date End**: Lifecycle validity dates of the line *(e.g., "
+"started `10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:183
+#: 1f6cbe18fe1a4c7a90ad7d7de8de3eb5
+msgid "**Recurrence & Interval**: Cycle frequency *(e.g., `1 Month(s)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:184
+#: fca4c673ebcd483eb57acb291ce6d9e1
+msgid ""
+"**Date of Next Invoice**: The next scheduled generation run *(e.g., "
+"`11/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:185
+#: e666a5149fd448319f60eedb81fb7ecf
+msgid ""
+"**Last Date Invoiced**: Cutoff date of the most recently generated "
+"invoice cycle *(e.g., `11/29/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:187
+#: 0c2975013ac74442a0cd792bacc96f8b
+msgid "Click on any line row to inspect the full recurring schedule form:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:189
+#: 6e5fcfc163cd41528562e471e7ff6c32
+msgid ""
+"![Customer Contract Line detail form showing product, pricing, and "
+"recurrence schedule](../media/191.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:189
+#: fe0d6db3f25c46cab527d8e0ad43f869
+msgid ""
+"Customer Contract Line detail form showing product, pricing, and "
+"recurrence schedule"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:191
+#: 1b2919455599445f832c1ce465b35300
+msgid ""
+"**Auto-price?**: When checked, dynamically fetches catalog pricing from "
+"the client pricelist on each billing run."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:192
+#: 234a9af786b8485fa359dde8ba111e00
+msgid "**Recurrence Tab**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:193
+#: 5dec800997224ad7b8c3b44a87cf9145
+msgid ""
+"**Invoice Every**: Recurrence interval value and unit *(e.g., `1 "
+"Month(s)`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:194
+#: c75b82907120470c8ce9cd1829f46017
+msgid ""
+"**Invoicing type**: Billing timing, set to `Pre-paid` *(invoiced in "
+"advance of service)* or `Post-paid` *(invoiced in arrears)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:195
+#: d3f45e5f6e95411186c46626e3c6b952
+msgid ""
+"**Contract Start & End Dates**: Bounding calendar dates for line billing "
+"eligibility."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:196
+#: 33f24db74aa34776a9a2e6157b03dc13
+msgid ""
+"**Next Period to Invoice**: Exact date window covered by the upcoming "
+"billing batch *(e.g., `Next Period Start: 10/30/2026`, `Next Period End: "
+"11/29/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:200
+#: 7161b08b42b748819d1a8b3695b31c4b
+msgid "4. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:202
+#: 58daaebdb7f94540b69a1c01540860aa
+msgid ""
+"**Invoice Generated with Incorrect Price**: If a recurring invoice "
+"generated in `Draft` state with an obsolete price, edit the draft invoice"
+" lines directly before confirming. Then update the underlying contract "
+"line price or linked pricelist so subsequent cycles generate with the "
+"correct rate."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:203
+#: 9483e8a5752e46f4a785f49cf7f88261
+msgid ""
+"**Invoice Already Confirmed Before Error Spotted**: Do not attempt to "
+"force contract edits onto posted invoices. Reverse the incorrect invoice "
+"using **Credit Note**, apply the credit, update the contract pricing, and"
+" use **Create invoices** to generate a corrected replacement invoice for "
+"the period."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:204
+#: cf77834b10f24f27bafa75287c5dad3e
+msgid ""
+"**Customer Dispute on Subscription Cancellation Date**: If a customer "
+"requests cancellation retroactively after a scheduled invoice posted, "
+"issue a partial or full credit note linked to that invoice, and set the "
+"contract line **Date End** to match the agreed cancellation date."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:205
+#: 8939049f9be84fce8029edad986ddc39
+msgid ""
+"**Failed Direct Debit on Recurring Contract**: If direct debit collection"
+" fails due to expired mandate or insufficient funds, the generated "
+"customer invoice transitions back to open status. Resolve mandate "
+"authorizations under **Accounting > Customers > Banking Mandates**, or "
+"register an alternative manual bank payment."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:209
+#: b42cce3f582b43018753dbc6799d2dcb
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:211
+#: d604a78501ef48529e4352dfbfdaa02d
+msgid ""
+"[Contract and Recurring Invoicing Field Definitions (Customer and "
+"Supplier)](../settings-and-fields/06-customer-contract-and-recurring-"
+"invoicing-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:212
+#: 4cdafe5ab34e40b8918a1043610d3465
+msgid ""
+"[Create and Validate Customer Invoices](./01-create-and-validate-"
+"customer-invoices.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:213
+#: 1089072e725c45c3aeb557b54a775d4c
+msgid ""
+"[Manage SEPA Direct Debit Orders and Mandates](./10-manage-sepa-direct-"
+"debit-orders-and-mandates.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:214
+#: b50c9e07c4764562b2562bae78b89617
+msgid ""
+"[Manage Supplier Contracts and Recurring Purchase Invoicing](./15-manage-"
+"supplier-contracts-and-purchase-invoicing.md)"
+msgstr ""
+

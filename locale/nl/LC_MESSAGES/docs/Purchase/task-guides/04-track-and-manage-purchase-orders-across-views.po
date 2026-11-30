@@ -1,0 +1,420 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:1
+#: 9320e2865bfe4ca1b5f5f6eae36b1a66
+msgid "Track and Manage Purchase Orders Across Views"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:3
+#: f2fbb06345a74ea4bab2098b9f6ab2ac
+msgid ""
+"This guide covers how to navigate the Purchase Orders workspace, browse "
+"orders across List, Kanban, Calendar, Pivot, Graph, and Activity views, "
+"apply filters and groupings, and execute batch operations in CURQ 18."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:5
+#: 36001f67800b41e991e2c6e4c2bd1807
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:6
+#: 32890480b8f64de993258cf0a1fe6d56
+msgid "Active user account with **Purchase / User** rights."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:7
+#: fe0c9e5dea5748898f35ee552bffe161
+msgid "Active vendor contacts in **Contacts** and defined catalog products."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:11
+#: 1ab637eb2cdf4d9bb848f38645c7dd8e
+msgid "1. Navigate and Analyze Purchase Orders Across Views"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:13
+#: a602d8dfcdc64bf491242bda3378297d
+msgid "1.1 Open the Purchase Orders Workspace"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:15
+#: 0048974a03004443b663b361247d0d23
+msgid "Open the **Purchase** application from the main dashboard."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:16
+#: ba9f995eb717437f8486807bc1a90810
+msgid "In the top navigation bar, select **Orders → Purchase Orders**."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:17
+#: 7f071fcdc14c429c9f8920959c22ae6f
+msgid ""
+"CURQ displays all confirmed purchase orders (records in *Purchase Order* "
+"or *Locked* status)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:19
+#: d3eae1c6955b45bab2bdffbe3cfa13ff
+msgid "![Purchase Orders Default List View and Billing Status](../media/018.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:19
+#: bad3a8463dff4744b97ff29490a7458e
+msgid "Purchase Orders Default List View and Billing Status"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:21
+#: d675c2e9506f43f6b96e7ded026ae9d5
+msgid ""
+"For definitions of all columns and billing statuses in the list view, see"
+" [**Purchase Orders List View Columns**](../settings-and-fields/01-rfq-"
+"and-purchase-order-field-definitions.md#5-purchase-orders-list-view-"
+"columns)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:25
+#: e382513c6a61456aa4bd1554c6a0d6a4
+msgid "1.2 Switch Between Operational Views"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:27
+#: 914579f961cc4a6daa66217ea553ef27
+msgid ""
+"Use the view switcher in the upper-right toolbar to examine purchase "
+"orders from different perspectives:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:29
+#: 9c4f2369ad1a4ad5b0bc9963e1a734ac
+msgid "1.2.1 Kanban View"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:30
+#: 5a4649f57a51442780351e282a037809
+msgid ""
+"Click the **Kanban** icon in the view switcher for a card-based visual "
+"overview showing vendor name, total amount, order reference, priority "
+"star, and order status badge."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:32
+#: 2d9d38e3d8a140b9bd0dcfdd7ee0f92e
+msgid "![Purchase Orders Kanban View](../media/019.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:32
+#: eaf94728e4e544a5a8bc6e283ab4ddb8
+msgid "Purchase Orders Kanban View"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:34
+#: b83f22369df34a23bd9d8f72aeae1e66
+msgid "1.2.2 Calendar View"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:35
+#: 9c2632dd51e9446b87413eed74dba8be
+msgid ""
+"Click the **Calendar** icon to inspect incoming shipments plotted across "
+"a monthly, weekly, or daily grid, color-coded by supplier."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:37
+#: 42c2ff8ddea643b09e9267f58f2dd961
+msgid "![Purchase Orders Weekly Delivery Calendar View](../media/020.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:37
+#: 374dc4d5e4ce42a09714bc7aeee729f1
+msgid "Purchase Orders Weekly Delivery Calendar View"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:39
+#: 76aa37ced4484741a231c1a65c0d67db
+msgid "1.2.3 Pivot View"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:40
+#: e37d28e0ea8a424f9d8e29619949bac5
+msgid ""
+"Click the **Pivot** icon to generate aggregation tables summarizing total"
+" procurement spend, order line counts, and average prices grouped by "
+"vendor."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:42
+#: c51b0d50d9214e159c1f608959f8ad26
+msgid "![Purchase Orders Pivot Table by Vendor](../media/021.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:42
+#: 83b83251a1cd45a6846d7773f2398218
+msgid "Purchase Orders Pivot Table by Vendor"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:44
+#: 2cc6bd5319c44c0d87ab4e7de2a194ee
+msgid "1.2.4 Graph View"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:45
+#: 6686cb6b9d5145579170be47474b3654
+msgid ""
+"Click the **Graph** icon to visualize procurement expenditure by vendor "
+"using interactive bar, line, or pie charts."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:47
+#: e688f04b0d164978a5a7e10f6b208ac4
+msgid "![Purchase Orders Graph View](../media/022.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:47
+#: 24ab3112f016438c8e96af72b0fd12a9
+msgid "Purchase Orders Graph View"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:51
+#: 3473dbcc1bbb4b63bc594706b52b72ba
+msgid "2. Filter and Group Orders"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:53
+#: 4e279647fa5e4d659a619e6dd6aec48a
+msgid ""
+"Use the search bar at the top of the workspace to filter, group, and "
+"slice procurement records:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:55
+#: afadcbe39ba44d66b16113cb21f48657
+msgid "![Purchase Orders Search Filters and Group By Options](../media/023.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:55
+#: 5827227b2bb6433f9eaf028cf2142701
+msgid "Purchase Orders Search Filters and Group By Options"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:57
+#: aa23358d79284f0ab7b68a3908cb8ba8
+msgid "**Filters**:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:58
+#: e597dce8c9f94f6fb19b43a93a7910e5
+msgid "**My Orders**: Displays purchase orders assigned to the logged-in user."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:59
+#: 1785ff8cf23740c0b417a27f1a97927a
+msgid "**Starred**: Filters for priority or flagged purchase orders."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:60
+#: 99d14d700c6b4f24b56dafda3bf4e41b
+msgid ""
+"**Waiting Bills**: Isolates orders where vendor bills have not yet been "
+"received or created."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:61
+#: 1a9e87ae21ee4675be2760ffb5ef5428
+msgid "**Bills Received**: Shows orders with received or processed vendor bills."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:62
+#: 6fc388c5c66f4a658a27394864383b23
+msgid ""
+"**Order Date**: Filters records by specific timeframes (e.g., Year, "
+"Quarter, Month)."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:63
+#: 7dda27c237ec4c0cbb9f897f85bd076e
+msgid "**Warnings**: Highlights orders flagged with system warnings or notices."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:64
+#: 8b4ba96aa6594439a86c0547295ca9dc
+msgid ""
+"**Failed sent messages**: Identifies orders where automated email "
+"notifications or messages failed to deliver."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:65
+#: 12e07537380d454db6cf94dcd382d254
+msgid ""
+"**Add Custom Filter**: Builds tailored filter conditions using any "
+"standard or custom purchase order field."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:66
+#: 66bd27e034d34d0396a7e9fd19f20e7f
+msgid "**Group By**:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:67
+#: ac041b673ac149c798143ef78c1faf01
+msgid "**Vendor**: Groups orders by supplier name."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:68
+#: dceaff5f34f74920bcabbe3323204508
+msgid "**Buyer**: Groups orders by the responsible purchasing representative."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:69
+#: 129f166b85a14a1eb899c995d7f22fa8
+msgid ""
+"**Order Date**: Groups records chronologically by Year, Quarter, Month, "
+"or Week."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:70
+#: bda8d035aadd4e8f9ff40324cab3be87
+msgid "**Add Custom Group**: Groups orders dynamically by any chosen attribute."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:71
+#: 13b4ab6c29824e3098093a29649a77fc
+msgid "**Favorites**:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:72
+#: 3b66120f9332493ebf54b22efbd39bb4
+msgid ""
+"**Save current search**: Saves the active filter and grouping criteria "
+"for one-click access or sets it as your default workspace view."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:76
+#: b94582ce1f9c4710822cf6c2f830fe71
+msgid "3. Execute Batch Operations"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:78
+#: 604004a0c5174f90b564aab247df9997
+msgid ""
+"In the **List View**, select multiple purchase orders using the "
+"checkboxes in the leftmost column."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:79
+#: 469fbbc3e1714ea6a1205426c60a18d3
+msgid ""
+"A batch action toolbar appears in the header displaying the number of "
+"selected records along with bulk operations:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:81
+#: a72730c163d148b3ab4c5eca621e1477
+msgid ""
+"![Batch Action Selection Toolbar on Purchase Orders "
+"List](../media/024.png)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:81
+#: ebd10c7b08a24db9bca42fa5824196a3
+msgid "Batch Action Selection Toolbar on Purchase Orders List"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:83
+#: 4691773b063548a6ac8d6a5c845feb22
+msgid "Perform any of the available batch operations:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:84
+#: 2221b40f03da407da3aa985ef549433c
+msgid ""
+"**Create Bills**: Generates vendor bills in bulk for all selected "
+"purchase orders that are eligible for billing."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:85
+#: 0e6cf9a3fef44fb29bd8575754ab1ae9
+msgid "**Cancel**: Cancels the selected purchase orders simultaneously."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:86
+#: a5ec39dfc1c6433bb95ad3637a3a9b27
+msgid ""
+"**Print**: Generates and downloads PDF copies (e.g., Purchase Orders or "
+"RFQs) for all selected records."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:87
+#: 92c3cf86e47f433aaf156c45bfa549d3
+msgid "**Actions (⚙)**: Opens the dropdown menu for additional batch utilities:"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:88
+#: e71e1adbc9df438a86f620bbae0bb718
+msgid "**Export**: Exports selected order data into an XLSX or CSV spreadsheet."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:89
+#: b7ffa70bfdf64af5b376f7ebf3bd2f2a
+msgid "**Duplicate**: Clones the selected purchase order records."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:90
+#: e2bc2c05fff840a79c930780e8638fbe
+msgid "**Delete**: Deletes draft or cancelled purchase orders in bulk."
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:94
+#: b9457ecd662f4be7bfd2de587a3181e2
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:96
+#: c08e6ad3fa9141c7a4bf33a6a50544e9
+msgid ""
+"[Create and Manage Requests for Quotation](./01-create-and-manage-"
+"requests-for-quotation.md)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:97
+#: b5644364d8ec4cef973ef1ef61e0c8f5
+msgid ""
+"[Confirm Purchase Orders and Manage Approvals](./03-confirm-purchase-"
+"orders-and-manage-approvals.md)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:98
+#: 05207b52599f486ca9ff304d8d0fc35a
+msgid ""
+"[Receive Products and Manage Backorders](./05-receive-products-and-"
+"manage-backorders.md)"
+msgstr ""
+
+#: ../../docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:99
+#: decd13886b094816a5c2fad4e8adc194
+msgid ""
+"[RFQ and Purchase Order Field Definitions](../settings-and-fields/01-rfq-"
+"and-purchase-order-field-definitions.md)"
+msgstr ""
+

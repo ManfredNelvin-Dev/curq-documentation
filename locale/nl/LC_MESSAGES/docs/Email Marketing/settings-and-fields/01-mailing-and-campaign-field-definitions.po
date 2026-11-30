@@ -1,0 +1,764 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Email 90cdb11d17ac402ea42e5194c405e38d
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:1
+msgid "Mailing and Campaign Field Definitions"
+msgstr ""
+
+#: ../../docs/Email 51b87091da5f411084612a0581a626b2
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:3
+msgid ""
+"This catalog documents the data fields, technical specifications, "
+"operational behaviors, and blacklist controls of core records in CURQ 18 "
+"Email Marketing, including Mailings, Campaigns, Mailing Lists, Contacts, "
+"and Global Suppression Lists."
+msgstr ""
+
+#: ../../docs/Email 78fc87dbb8944da0b6e4b8cba21c7527
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:7
+msgid "1. Mailing Record Fields"
+msgstr ""
+
+#: ../../docs/Email 3c95560b660b47b5b48326e7d0e33962
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:9
+msgid ""
+"**Warning (Email Template & Dynamic Content Advisory):** Modifications to"
+" email templates, dynamic field placeholders (`{{ ... }}`), or tracking "
+"links have direct cross-system consequences. Corrupting template syntax "
+"can cause automated delivery failures across Sales, Accounting, and CRM. "
+"Non-technical users should never edit live production templates directly;"
+" always duplicate the template first, verify placeholder resolution with "
+"test dispatches, and ensure mandatory unsubscribe links (`[[opt_out]]`) "
+"are preserved to prevent domain reputation damage and regulatory "
+"violations."
+msgstr ""
+
+#: ../../docs/Email 88bc99744e1a4dbdb7568e6b5817e5ba
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:11
+msgid ""
+"The following fields configure individual marketing broadcasts in the "
+"**Mailings** composer view:"
+msgstr ""
+
+#: ../../docs/Email 03bb6868a2084c14b4625119c943f109
+#: 5f6c198a733b460dbee0981457124308 7c56d256b9bf4e32a261f24bd2498567
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: ddc7da43724745fa8c38db49768baa15 f3fc62f81efa401592908b48c6c848b5
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Email 1092545421b74f52924ee10bfa5ba4d7
+#: 2edfc01dd82d44a9809c034d85a0ffca 4ace4546e22249dd97d40fddc34450bb
+#: 6a5e9cf4dd0e4a63a9d24be64283a039
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: d7a43cb075f94070b64709ac297e5806 e1b94cc769cf4b5bae3b702e6e8f0884
+#: e5add180c556474e8c9ea261e978bc0e
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: e250482f28904f6bb91230eeb6fa452e
+msgid "**Subject**"
+msgstr ""
+
+#: ../../docs/Email 3a719b5987a0449b8630948e43edd791
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "The email subject line visible in recipient inbox lists. Required."
+msgstr ""
+
+#: ../../docs/Email 3758a8b57dff4c6093420538e383c98d
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Preview Text**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: c08c4a0ee44a420db34eb78e826f30e2
+msgid ""
+"Short secondary snippet displayed alongside or below the subject line in "
+"supporting email clients."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: d9e11b3a47de48de85a46da8689de220
+msgid "**Recipients**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: b48372342ee44c28805a9b3517f1e09d
+msgid ""
+"Defines the audience source: Mailing List, Contacts, Lead/Opportunity, "
+"Sales Order, or custom audience."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: af72261b763a4bbebad518ce30fdf4e9
+msgid "**Select Mailing Lists**"
+msgstr ""
+
+#: ../../docs/Email 60453f6a8ee14c0c92a67bb6c4615a5d
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid ""
+"Visible when Recipients is set to Mailing List. Specifies the target "
+"subscriber lists."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: ac48e056db684cc6bebbecd992afa35b
+msgid "**Filter Domain**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: dd3c5bc33f1c484fad048a140e3926a5
+msgid ""
+"Search criteria applied when targeting business models to restrict "
+"recipient records dynamically."
+msgstr ""
+
+#: ../../docs/Email 66afbde1d9ed483eabcc0d853d4ad02a
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Mailing Campaign**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: e4733fc8fe384bfa97efdeb1cb261598
+msgid "Links the individual broadcast to a broader marketing campaign."
+msgstr ""
+
+#: ../../docs/Email 06cc1d0ea7a247eb92a143a843844da0
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: da0c9e87c00f454c997d4a05530fad22
+msgid "**Responsible**"
+msgstr ""
+
+#: ../../docs/Email 07e7034d79b5408bbe7086f73d05f36b
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid ""
+"Internal system user accountable for designing, testing, and dispatching "
+"the broadcast."
+msgstr ""
+
+#: ../../docs/Email 6c1af6000d9a4b238ad5bf1e1a569df2
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Send Date / Schedule**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: f9cbc8555b4f49288e52a7b530c22c8e
+msgid ""
+"The calendar timestamp when the mailing was dispatched or is queued for "
+"automated delivery."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: f991e5e235054ebbac2a6379e7ba5edd
+msgid "**Allow A/B Testing**"
+msgstr ""
+
+#: ../../docs/Email 990cc2bcb1cc4fc0b24c498bc2071a31
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "Enables split testing functionality between multiple content variants."
+msgstr ""
+
+#: ../../docs/Email 03b2028337134184bd2349f6ec550498
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**A/B Testing Percentage**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: db64f2867d2849548b349e2ebbf9321e
+msgid ""
+"Percentage of total recipients allocated to the initial test sample "
+"*(e.g., `20`%)*."
+msgstr ""
+
+#: ../../docs/Email 333e7190e4564da1a96bafa7f724f473
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Winner Selection**"
+msgstr ""
+
+#: ../../docs/Email 53906b8927454a06b73b5c09f32a54b9
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "Metric used to evaluate variants: Highest Open Rate or Highest Click Rate."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: a414aa649e7d48f69ff043dd08f895cc
+msgid "**Evaluation Period**"
+msgstr ""
+
+#: ../../docs/Email 422e7bdd037748e08857960448747f6a
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid ""
+"Number of hours or days to wait after test dispatch before deploying the "
+"winning version."
+msgstr ""
+
+#: ../../docs/Email 4ba44f7285324918aa757acc53a11535
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Body (HTML)**"
+msgstr ""
+
+#: ../../docs/Email 98fe3fd8e68747ae9a4dc1b8e0776372
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid ""
+"Full responsive HTML email content generated using snippets and modular "
+"layout blocks."
+msgstr ""
+
+#: ../../docs/Email 87f57979e4ef44fb9672b6209e962910
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Attachment**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: f1490fe84feb41d98a2af39735ee3137
+msgid "Optional PDF or image files transmitted alongside the email content."
+msgstr ""
+
+#: ../../docs/Email 90321803dfef4d9a9939710f8519840b
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**State**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: f894f2da731e49039f81b6927d9c67c1
+msgid "Operational state: Draft, In Queue, Sending, or Sent."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:33
+#: b9421e3fc6c9455485a170c8e4c662c1
+msgid "2. Campaign Header Fields"
+msgstr ""
+
+#: ../../docs/Email 6dadfa9d00fa449a9190f9b124573581
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:35
+msgid ""
+"The following fields define strategic marketing initiatives in the "
+"**Campaigns** view:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: e200a2fa7aae42b29ed213119549e87d
+msgid "**Campaign Name**"
+msgstr ""
+
+#: ../../docs/Email 752fa54853ca47ecb61e376da18821b4
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid ""
+"Descriptive label identifying the marketing project *(e.g., `Black Friday"
+" 2026`)*. Required."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: b5e6eed17a0b4b8784f82500dd2a0a6e
+msgid "Marketing manager overseeing campaign execution and budgetary targets."
+msgstr ""
+
+#: ../../docs/Email 67151dc689bb41baa7cdc772407c3639
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Tags**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: effd40210bbd4d8f8d98def82ef0980a
+msgid ""
+"Categorical labels used to filter and group campaigns in Kanban and "
+"reporting views."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: af53d2bf19fc4ae69ba6a7b2312171eb
+msgid "**Stage**"
+msgstr ""
+
+#: ../../docs/Email 0ebc162505f141ae8a79b0a20a516a25
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid ""
+"Pipeline phase *(e.g., `New`, `In Progress`, `Design`, `Sent`, "
+"`Completed`)*."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: f1d39d3a0f7f4b2588a4eec3d84d3a0c
+msgid "**Color**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: a4a010e2e0004af4a62ba52c50ba126c
+msgid "Color index for visual tagging on Kanban cards."
+msgstr ""
+
+#: ../../docs/Email 544adafc36534f06aa913dcca6233dc5
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:47
+msgid "3. Mailing List Fields"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:49
+#: b01bd6c39a884ec8aa1030e086217f55
+msgid "The following fields configure subscriber groupings in **Mailing Lists**:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: fa25ecaa66bd4247a2109be1f1d4bc43
+msgid "**Mailing List**"
+msgstr ""
+
+#: ../../docs/Email 1fd31ebc420549c79940773bdbe0cee1
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid ""
+"Name of the subscriber list *(e.g., `VIP Customers` or `Monthly Product "
+"Newsletter`)*."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: eabcd9b770d445b9aa6fa8f6e4842d83
+msgid "**Show in Preferences**"
+msgstr ""
+
+#: ../../docs/Email 53e62ad5dd254b9d9b4670aca8c8f3f7
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid ""
+"When checked, displays this list on subscriber self-service preference "
+"management pages."
+msgstr ""
+
+#: ../../docs/Email 11b0426433b34330b72461359562c59b
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Mandatory Partner**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: fc93b2c475864b288a2e24eeb6969cfd
+msgid ""
+"When checked, contacts added to this list must have an associated master "
+"Contact record."
+msgstr ""
+
+#: ../../docs/Email 2c6c4e75ac9b4be08ad08d004620c684
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Partner Tag**"
+msgstr ""
+
+#: ../../docs/Email 87100ae9107840a9912bee31c03a8d56
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid ""
+"Partner category automatically assigned to contacts registered on this "
+"mailing list."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: b7577edb346a449f8058ebf66900e068
+msgid "**Contact Count**"
+msgstr ""
+
+#: ../../docs/Email 0a513264fea64c87bfb0560193439f0e
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid ""
+"Read-only counter computing total active, unbounced subscribers assigned "
+"to the list."
+msgstr ""
+
+#: ../../docs/Email 8afeeebfc4b343199e0565e1f9e059fa
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:61
+msgid "4. Mailing Contact Fields"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:63
+#: b03931ca45bc4f00a8610db18060187b
+msgid ""
+"The following fields define individual subscriber records in **Mailing "
+"List Contacts**:"
+msgstr ""
+
+#: ../../docs/Email 81e02ade00924888a191e525d8b6e80c
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Name**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: a30d3a45402e4738a84d134569087398
+msgid "Subscriber display name or contact identifier."
+msgstr ""
+
+#: ../../docs/Email 225c81fbad914a3b9b30f3cae77898ad
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Email**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: b64d553f54224777815127aeba13b11f
+msgid ""
+"Primary email address for message delivery. Evaluated against global "
+"blacklist."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: fdea40f013874988982b716e76eaef86
+msgid "**Title**"
+msgstr ""
+
+#: ../../docs/Email 643e35584b7048ff93645994bfcfd384
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid ""
+"Salutation prefix *(e.g., `Mr.`, `Ms.`, `Dr.`)* used in dynamic email "
+"placeholder expressions."
+msgstr ""
+
+#: ../../docs/Email 8fb2d8223bd248cc9dd3d56190f19962
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Company Name**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: e5890b4a013f42819bc5e31cb76aa6fc
+msgid "Organization or business entity associated with the subscriber."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: bc289741d3d043e4a7650741be6deedf
+msgid "**Country**"
+msgstr ""
+
+#: ../../docs/Email 80fef3ee85874f28b82bed71d88df9ab
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid ""
+"Geographic location used for localized segmentation and timezone-based "
+"dispatch."
+msgstr ""
+
+#: ../../docs/Email 23f933aa03714f21b15c293c02aa3f92
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Mailing Lists**"
+msgstr ""
+
+#: ../../docs/Email 4dd33e30057c4c68990bd6353c41ec0b
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "Subscriptions assigned to this contact."
+msgstr ""
+
+#: ../../docs/Email 26255ef50f0b451ba95784a47a02689e
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Subscription Date**"
+msgstr ""
+
+#: ../../docs/Email 1e9106aa1b7347758423b79ec2e97b48
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid ""
+"Read-only timestamp recording when the contact joined the respective "
+"mailing list."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: f623c9775a1e4cb89524ba2211a13e40
+msgid "**Opt-Out**"
+msgstr ""
+
+#: ../../docs/Email 1567f14bf765460191938011ebc9df90
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid ""
+"Checked if the subscriber has opted out of communications for a specific "
+"mailing list."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: febaca00797b449d8b23ee484c57eb7d
+msgid "**Bounce Count**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: c4a122beb7c64c0b88367c0859c90a8e
+msgid "Cumulative count of delivery failures returned for this email address."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:79
+#: ddcfececf2b9453bb2f3c66a6f1ee8c3
+msgid "5. Analytical Smart Button Metrics"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:81
+#: e51bec9f50014fa5bc926eda0b535ac4
+msgid ""
+"Both Mailings and Campaigns feature header smart buttons that compute "
+"aggregate operational KPIs:"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: a22134e8a4624b349bbed28dc87d8c0e
+msgid "Smart Button Metric"
+msgstr ""
+
+#: ../../docs/Email 01f51955be4f4f90b52a54b10bd6b618
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Sent**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: ca786b6169c04f8291a1d3490dfd43f5
+msgid "Number of email messages dispatched through the outgoing mail relay."
+msgstr ""
+
+#: ../../docs/Email 7af3fabbb15d4669846ca4c89e21ff94
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Delivered**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: c07b16bfc6494f81bf7bc728babc1289
+msgid "Successfully received emails accepted by recipient mail servers."
+msgstr ""
+
+#: ../../docs/Email 20ba318b2e81440f8e87c92fc33c63a1
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Opened**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: b569ab1abc1a4a3393554f1cd8507efe
+msgid "Percentage and count of recipients who viewed the email body."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: b56427add61b4deb894bd8d346065770
+msgid "**Clicked**"
+msgstr ""
+
+#: ../../docs/Email 1285e6496d1a481fbc00389470fada03
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "Percentage and count of recipients who clicked a tracked link."
+msgstr ""
+
+#: ../../docs/Email 1e9f1c71ffa14a2eaba28b72a4279828
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Replied**"
+msgstr ""
+
+#: ../../docs/Email 9a73ea86225e49f8a94998f4517b7853
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "Recipients who directly replied to the broadcast message."
+msgstr ""
+
+#: ../../docs/Email 46222c163ac04c8590a6f5b93ce5477d
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Bounced**"
+msgstr ""
+
+#: ../../docs/Email 59beaea6570343358aa4088b5c711795
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid ""
+"Undelivered messages rejected by recipient mail servers (hard or soft "
+"bounces)."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:94
+#: e87df1442a6d45a8815aacdffc3cbb63
+msgid "6. Global Email Blacklist Specifications"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:96
+#: c0cf1e4f942741d487b933dee671850e
+msgid ""
+"The global blacklist provides enterprise-wide suppression of unsubscribed"
+" or delinquent email addresses:"
+msgstr ""
+
+#: ../../docs/Email 0ec1c8f75232455cb4a642990a1eb32e
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "Attribute"
+msgstr ""
+
+#: ../../docs/Email 1a12c54fa3ef437e89154239a2131374
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Email Address**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: b491d59662db43d2b870ef0daecca343
+msgid ""
+"Standardized, normalized lowercase email address *(e.g., "
+"`user@domain.com`)*."
+msgstr ""
+
+#: ../../docs/Email 9dafcc973e324bd8800b5a4b8671bdde
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Active Status**"
+msgstr ""
+
+#: ../../docs/Email 55695a8859364943b0d65e090319fccb
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid ""
+"Toggles exclusion active status. Unchecking reactivates the email address"
+" if the customer explicitly re-subscribes."
+msgstr ""
+
+#: ../../docs/Email 5772772316e444f39c06d6fdf1ade652
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Audit Chatter**"
+msgstr ""
+
+#: ../../docs/Email 12067e9f3ee04df88b1fbbd76d5840f4
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid ""
+"Logs timestamp, user, and origin mechanism *(e.g., `User unsubscribed via"
+" one-click link`)*."
+msgstr ""
+
+#: ../../docs/Email 79696bd4afc546859bf12f5144907fe6
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**System Enforcement**"
+msgstr ""
+
+#: ../../docs/Email 3b110793afa74f85acafba2dccbc560c
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid ""
+"Checked during pre-dispatch recipient compilation. Blacklisted addresses "
+"are excluded unconditionally."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:107
+#: a42f70c604d349e5b3e8697476c5414b
+msgid "7. Opt-Out Reasons Specifications"
+msgstr ""
+
+#: ../../docs/Email 67642e57f0cc46e89249534b534d2708
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:109
+msgid "Feedback reasons presented to subscribers during the unsubscribe workflow:"
+msgstr ""
+
+#: ../../docs/Email 678087f3dd784b008cac2f99be050816
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Reason**"
+msgstr ""
+
+#: ../../docs/Email 2d393b8e2aaa4fa794d285dfed3e775a
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid ""
+"Display title shown on preference forms *(e.g., `Content no longer "
+"relevant`, `Too many emails`)*."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: f9d19c2f51f74e939fb5bd4ad5ebaf1f
+msgid "**Description**"
+msgstr ""
+
+#: ../../docs/Email 638d9af2bf26451185fba96d4b70829f
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "Internal guidance on when and how to address recipient feedback."
+msgstr ""
+
+#: ../../docs/Email 30c93389184d4aac8d81c1bac30d136a
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+msgid "**Active**"
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md
+#: ddd3eedee3284451bafa2ce425deaa81
+msgid ""
+"Toggles whether the reason appears as an option on the public unsubscribe"
+" form."
+msgstr ""
+
+#: ../../docs/Email
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:119
+#: d4d68840771f44f698a636d21f3c3fb9
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Email 9014c366609445e98a43483a5d87f0b5
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:121
+msgid ""
+"[Manage Blacklisted Emails and Opt-Out Reasons](../task-guides/05-manage-"
+"blacklisted-emails-and-opt-out-reasons.md)"
+msgstr ""
+
+#: ../../docs/Email 5e5d94cc1c324053ab74e1a1d60117b4
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:122
+msgid ""
+"[Design, Schedule, and Send Email Mailings](../task-guides/04-design-"
+"schedule-and-send-email-mailings.md)"
+msgstr ""
+
+#: ../../docs/Email 4d83b436741c43f6837d30719a9f4f72
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:123
+msgid ""
+"[Understanding Campaign Lifecycles and Subscriber Governance](../core-"
+"concepts/02-understanding-campaign-lifecycles-and-subscriber-"
+"governance.md)"
+msgstr ""
+
+#: ../../docs/Email 8aa42c564b9a4d6ab49f98face7bdd62
+#: Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:124
+msgid ""
+"[Understanding Email Marketing Architecture and Delivery Mechanisms"
+"](../core-concepts/01-understanding-email-marketing-architecture-and-"
+"delivery-mechanisms.md)"
+msgstr ""
+

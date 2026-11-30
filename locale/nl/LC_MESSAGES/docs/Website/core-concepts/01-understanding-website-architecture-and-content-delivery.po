@@ -1,0 +1,326 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:1
+#: 72133ba538a246f284b49cdd7aded3fa
+msgid "Understanding Website Architecture and Content Delivery"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:3
+#: 67f6333b09e7487795d6b9a30804df66
+msgid ""
+"CURQ 18 Website provides a modern, high-performance web publishing "
+"framework designed for enterprise businesses. It unifies visual drag-and-"
+"drop page editing, responsive layout modularity, multi-website "
+"management, and search engine optimization within a single cohesive "
+"environment."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:7
+#: 0bd6cc2e6a25490a853afb911c238daf
+msgid "1. Architectural Foundation"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:9
+#: 682783dfc2414d7b96fa38c92da2ab4f
+msgid ""
+"CURQ Website is built on a decoupled, responsive rendering pipeline that "
+"bridges the backend relational database with a lightweight frontend "
+"execution environment:"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:24
+#: 269fb144758847d59776c9409b67dade
+msgid "1.1 Key Architectural Pillars"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:26
+#: f839527fc96b4b858c0594aadf8e5f32
+msgid ""
+"**Multi-Website Architecture**: CURQ supports multiple independent "
+"websites on a single database instance. Each website maintains its own "
+"domain routing, custom branding, localized languages, customer menus, "
+"product catalogs, and payment gateways while sharing shared company "
+"resources."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:27
+#: d796ecdfa2ae43e59a3a7718b5e4b851
+msgid ""
+"**QWeb Templating Engine**: Pages are rendered using QWeb, an XML-based "
+"dynamic templating language that supports conditional display, record "
+"looping, template inheritance, and translation string extraction."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:28
+#: f9153b6f8d7849e299c8bba092ce0d69
+msgid ""
+"**Building Block Snippet System**: Content is constructed using atomic "
+"building blocks (snippets) categorized into Structure, Features, Dynamic "
+"Content, and Inner Content. Snippets can be dragged and rearranged "
+"without modifying raw template source code."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:29
+#: 4489628dbc714b9aa894025d62fe0432
+msgid ""
+"**Asset Pipeline & SCSS Compilation**: Stylesheets are authored in SCSS "
+"and automatically compiled and minified into optimized CSS asset bundles."
+" Static assets (images, icons, fonts) are cached and served with HTTP "
+"cache-control headers."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:33
+#: 9449b7d62f1b4bd5b74be7592f6ad5f7
+msgid "2. The Page Lifecycle: From Editing to Publication"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:35
+#: f1f10dbef0f841feabc68dd5636bdb8d
+msgid ""
+"Every webpage in CURQ transitions through distinct lifecycle states, "
+"ensuring changes can be drafted and reviewed before going live:"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:45
+#: 73955ddb629042b8a4ef3bad1112f619
+msgid "2.1 Creation and URL Slug Definition"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:46
+#: 8b16541e30914a3bbbcf3331c0d0855d
+msgid ""
+"When a user initializes a page, CURQ prompts for a title and derives an "
+"SEO-friendly URL slug (e.g., `/about-us` or `/services/consulting`). "
+"Slugs are validated against existing routes to prevent collision."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:48
+#: 8210aa27d3434d08842c92f6b794508d
+msgid "2.2 Layout Assembly and Customization"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:49
+#: 598c5a9e997f473eb963082f182514ad
+msgid ""
+"In edit mode, authors drag modular blocks onto the canvas. The visual "
+"editor enables inline text editing, media insertion, responsive column "
+"resizing, and background styling."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:51
+#: 2dac02eb4b9a4c528b76361ca898009b
+msgid "2.3 Viewport Adaptation and Mobile Responsiveness"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:52
+#: d0ea6db43a2441d1b8203fb1830b2685
+msgid ""
+"The editor includes an instant mobile viewport simulator. Blocks "
+"automatically adapt across desktop, tablet, and mobile breakpoints using "
+"responsive flexbox and grid layouts."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:54
+#: a2bff76c48144bd9b085d7664433b080
+msgid "2.4 Publication and Redirection Management"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:55
+#: 6645903b496645b5bdafe9a71127d2ee
+msgid ""
+"Pages remain invisible to unauthenticated visitors until toggled to "
+"**Published**. If a page URL is updated, CURQ automatically creates a 301"
+" Permanent Redirect from the legacy path to preserve search engine "
+"rankings and incoming referral traffic."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:59
+#: b6b99a64e60c4389852ce9e8d544dd2e
+msgid "3. Technical Specifications"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:37
+#: dff8e3fe7c2e4bb78a2d694b1459bdb1
+msgid "Parameter"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:37
+#: 7f015ab4b9b2492bbd7651cb3b3f068a
+msgid "Specification"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:37
+#: 18ba25ccbfd14f84a1b6a3492f7db476
+msgid "Purpose"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:37
+#: e23eb35341134470b4ac6c9d1cf10fc0
+msgid "**Rendering Engine**"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:37
+#: aa56a412e0c04ef4af3682ddaf26b9f4
+msgid "QWeb XML / Python Server"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:37
+#: e25fb7cdb8d74ea7a7c913deb75451b4
+msgid "High-throughput server-side rendering with dynamic database queries."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:37
+#: 34aa29740e1f49f780876a84fe48e9de
+msgid "**CSS Framework**"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:37
+#: b4668e7afc20441f912d7f0eb6007ac3
+msgid "Custom SCSS / Bootstrap-compatible"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:37
+#: 345d4bd5aa8e4f72a30db636fb3669b4
+msgid ""
+"Responsive grid layout with variable-driven themes and dark mode "
+"capabilities."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:37
+#: c4e6cf25b37c444e87ee256d927f9252
+msgid "**Asset Compression**"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:37
+#: 07a9f730d3284ce9809b3a9da744af10
+msgid "Minified Gzip/Brotli Bundles"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:37
+#: 581fc09f9eeb4475982f78de8d7fb1db
+msgid ""
+"Combined CSS/JS assets to reduce HTTP requests and optimize Core Web "
+"Vitals."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:37
+#: e3ebb0e707ce49c3929709d9ddb5e08f
+msgid "**Caching Layer**"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:37
+#: d8a75e6bdb124e3fb90f9bc30e3f8717
+msgid "In-memory Page Cache & HTTP CDN"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:37
+#: a98565ad66ee45ab97b4816030a2f73f
+msgid ""
+"Caches static blocks and anonymous visitor responses for sub-second load "
+"times."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:37
+#: f474b472f70b4eaaa45fe16e672bbc47
+msgid "**URL Structure**"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:37
+#: 97218bb8ed134c9ab4d5ae26a9c1148f
+msgid "Hierarchical Slug-based Routing"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:37
+#: 9bd118f80a7e4da8822f0b6127216ccb
+msgid ""
+"Human-readable, keyword-rich paths with automated multi-language "
+"prefixing."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:71
+#: 42be961d1b21498fa5f50c932fbd441e
+msgid "4. Multi-Website Routing and Domain Isolation"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:73
+#: 55d673faa130443f8b279e70e5f1a660
+msgid ""
+"In enterprise environments with subsidiary brands or regional business "
+"units, CURQ routes requests dynamically based on the incoming HTTP `Host`"
+" header:"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:75
+#: e509ae205dad4a8fbf81b1973ca90f09
+msgid ""
+"**Domain Mapping**: Each website record is assigned a unique primary "
+"domain (e.g., `store.brand-a.com` vs. `wholesale.brand-b.com`)."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:76
+#: 486564458ad24715a7b6b9d1330b1d24
+msgid ""
+"**Shared vs. Isolated Catalogs**: Products and content pages can be "
+"shared across all websites or restricted to a specific website instance."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:77
+#: 97f83840e24c40209a9a1e021e6ddae3
+msgid ""
+"**Fiscal and Currency Segregation**: Independent price lists, default "
+"currencies, and tax identification numbers can be assigned per website."
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:81
+#: 2365bb69cfbd4d05b3d97a0470fec4c2
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:83
+#: 74cf76e78e5446fcbc1922ebcb97e776
+msgid ""
+"[Build and Publish Your First Web Page](../getting-started/01-build-and-"
+"publish-your-first-web-page.md)"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:84
+#: 7dd0542e93ec4dad8ba0e71d39d2290b
+msgid ""
+"[Design Pages with Building Blocks](../task-guides/01-design-pages-with-"
+"building-blocks.md)"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:85
+#: 5823291710774aad9140dd783c7b5d3c
+msgid ""
+"[Website Configuration and Domain Settings](../settings-and-fields/01"
+"-website-configuration-and-domain-settings.md)"
+msgstr ""
+
+#: ../../docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:86
+#: 3f6c466fa9b94bf0b3523c5d3a0b6343
+msgid ""
+"[Privacy, Cookie Compliance, and Account Settings](../settings-and-"
+"fields/04-privacy-cookie-compliance-and-account-settings.md)"
+msgstr ""
+

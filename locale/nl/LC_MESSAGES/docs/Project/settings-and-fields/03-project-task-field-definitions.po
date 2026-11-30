@@ -1,0 +1,619 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:1
+#: 5a9fb815c5934ed2b387f1c44c291d6d
+msgid "Project Task Field Definitions"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:3
+#: a491dc2756c741229ad26d8fab5ba988
+msgid ""
+"This document provides a comprehensive data dictionary for all header "
+"controls, primary configuration attributes, and notebook tabs within the "
+"CURQ Project task form view."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:7
+#: c4fdc7115fae4d09946c625ca84ca9fc
+msgid "1. Task Header and Primary Information Fields"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:9
+#: f2dc327ade6a49cd9b8e74146f6dca25
+msgid ""
+"The task form header captures primary identification, resource "
+"allocation, and timeline metadata:"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:11
+#: 4299b3362d2d4fbe9ee98f16f5217eaa
+msgid "Task Header Fields"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 5d874809a5fd40069f804930d471598d 5efba2410b53451db0b0570645ed7e15
+#: cb4191e8d35942138c890b2bb3428dd4 fc3866e6a4104793830dc0f29cf8338f
+#: fcba88b307514e5bab11daae3d047be0
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 5b70c39b10974b0e832d203e0c1d7065 6b07770326534a76a743fcfb5de9cf4f
+#: 769d698d96d0402bb46108702ef2b8b6 89f8956b4e7e4f0282c2449f2f077a68
+#: a9f35b513ad34d42b08f01215ef7454c f74ac7ddef41407a808b2211b4ee90de
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: ed182e0b8a2a46e993c16833c9667684
+msgid "**Task Title**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: a458729e26ae487fae13d5b82aed512a
+msgid ""
+"Primary name and description of the deliverable *(e.g., `Design "
+"Responsive Homepage Layout`)*."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: fa5a901ce81f4d57bd564684a193fd32
+msgid "**Project**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 0ab6c3c9e5b64ece8f53a36a0fd4e019
+msgid ""
+"Reference link to the parent project workspace *(e.g., `Website "
+"Redesign`)*."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: c8f78ba7736d49de8468d4bae1a4d12e
+msgid "**Milestone**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: b7018667b57a4aaa8e92ef318a6f8e6c
+msgid ""
+"Optional selection field linking the task to a broader project milestone "
+"release *(e.g., `Product Launch`)*."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: d427fb5354ef4370b94e1821fd56938e e2dffe9e710043beb37e061326c64426
+msgid "**Assignees**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 7ef715a8e1594b9fa19465c6035c6e1e
+msgid ""
+"Multi-select selector designating team members and technical specialists "
+"responsible for delivery."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 9efc6e2f50b54b5ebb879f428dc19be0
+msgid "**Tags**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: c96ac276b59f430d9e2622de6c58df15
+msgid "Categorical labels used for filtering and cross-project reporting."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 17c6c93389d446aaa3e9d0a840f5a0cf
+msgid "**Sprint**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 69e7fbca941d4108adf9ab7a91a0de60
+msgid ""
+"Agile iteration selector associating the task with a planned development "
+"sprint."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 163df51ef1c64fc49c14d9be95a2d9c8
+msgid "**Planned Dates**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: ac97a6fbff594a918d75572b8b0bfdc5
+msgid "Timestamp recording the scheduled start date and time of the task."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 43e0b5fc58534b82b02609c66ba1481a
+msgid "**Deadline**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 0cb52782ce2c4cd0ae13a16931751ccc
+msgid ""
+"Hard completion date establishing schedule constraints and escalation "
+"tracking."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 70a49a1fbf994a0f8fcf0ddc0123da8e
+msgid "**Allocated Time**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 9a0562211999449f82c4fc1e808da008
+msgid ""
+"Planned hours budgeted for the deliverable with real-time percentage "
+"completion tracking."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:25
+#: d301851586fc4914a86f65b23b43b4e4
+msgid "Task Header Buttons and Behavior"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 618c514668e04df5b931bd63f1122cfe 77453ba30f104e778b4c76947dbfa059
+#: 8ddca8951a514aa891dff1d7e3eccf1b c5712e42c11542f296023a854b41b1d1
+#: cc71f09051724dec89fd031e1e2b64d7
+msgid "Button"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 5f1f7455a7654226b76bd5c1989c5dd4 b6548fd8f44346e3a27e7aefe88d163f
+#: cc73aeb90b9548ac9a8730cd34bc93da e1e515bde7644f4cb8aefe4daf093c23
+#: e62c49c225104da59ed1849d044a2e07
+msgid "Behavior"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: e5e798637760495e97a53d05d0dec6c5
+msgid "**Tickets Smart Button**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: cd439e1b33a2462b9258b0f8f2f06d33
+msgid ""
+"Displays the count of linked Helpdesk customer support tickets and opens "
+"them directly on click."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 251a770722b84ee4a220e8b8b858fc03
+msgid "**Start Work Button**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: af5ee938f02d4ca8a8661cd246adf3f0
+msgid ""
+"Clicking the green play icon opens the work timer modal to start real-"
+"time timesheet clocking."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 65e11927216a40b08b658a00e258fef6
+msgid "**Stage Chevron Buttons**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 3b151d1204004403b65b25b9df745826
+msgid ""
+"Clicking any stage chevron on the status bar transitions the task "
+"directly to that stage and logs the duration."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:35
+#: e690bf0dc1614c06a4781586b103e3d6
+msgid "2. Sub-Tasks Tab Data Dictionary"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:37
+#: ad3c9706f8ec44ccbbae6c9843a20675
+msgid ""
+"The **Sub-tasks** tab provides a nested breakdown for dividing complex "
+"work items into manageable sub-deliverables:"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:39
+#: 03661015e07547d99343e51701c029eb
+msgid "Sub-Tasks Fields"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 5dacf832aeba4da682249ecf959cd33a
+msgid "**Title**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 0aa8b5351ee047a4833518d448ddc8e9
+msgid "Text description specifying the granular sub-task deliverable."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 06bdbc575a1d4bcba12be7da2fed72bd
+msgid "Dedicated specialist assigned to complete the specific sub-task item."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:46
+#: 9c2eadacafd445b79c81d4da106a85ad
+msgid "Sub-Tasks Buttons and Behavior"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 6314b22fd11c481194c1c8551b88c1f0 be60a2f77357427f85bf536bdf7ebca1
+msgid "**Add a line**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 327f9748c5354fcfb5f95a18a1f88190
+msgid "Inserts a new editable sub-task entry row into the table."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:54
+#: f299cb7cef244dc3b5fa6bef62e95bee
+msgid "3. Extra Info Tab Data Dictionary"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:56
+#: c51b94f8338f486487561510d573b6a1
+msgid ""
+"The **Extra Info** tab provides technical metadata, display "
+"customization, and automated audit timestamps:"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 432e0dee9eec44649fcfbdf7e72fe3b6
+msgid "**Parent Task**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 8ec491b41a184308b33021ea02c727a5
+msgid ""
+"Relational link designating the primary task when nesting this "
+"deliverable within an epic."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 3b235032f52e4b229afc30709e0be753
+msgid "**Sequence**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: d40016c7bde84e98b1078f2d6650ec89
+msgid ""
+"Integer ranking *(default `10`)* governing the manual sort order of tasks"
+" on Kanban boards and lists."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: facec738fb1f483c93b3ac386f27e439
+msgid "**Email cc**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: f4d8a68dbde245aca083a60503a7b1a6
+msgid ""
+"Notification field defining additional stakeholder email addresses to "
+"receive task updates."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 0c50bf7e76a04a66a3869a6754758e2b
+msgid "**Cover Image**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: b6d22d3dd4144b09ba1a7e8dac46e017
+msgid ""
+"Image upload field allowing users to attach visual headers displayed on "
+"the Kanban card."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 4a13bccc110640e7acaa92ca8d112583
+msgid "**Assigning Date**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: dc0181eb81df49cabbda71ee9c1174ef
+msgid ""
+"Automated read-only timestamp logging when the current assignee was "
+"delegated the task."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 8cb11af4406649ab9f8b31917d5e6e12
+msgid "**Last Stage Update**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 8840fb447b7f454b98b25c7549e529a3
+msgid ""
+"Automated read-only audit timestamp recording the most recent stage "
+"transition."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:69
+#: 8d8300f438be4640a011a360aef7a0fe
+msgid "4. Start Work Modal and Timesheets Tab Data Dictionary"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:71
+#: 0e910e7b992044debd39cf190c4f4bd7
+msgid ""
+"Clicking **Start work** on the task header opens the live work timer "
+"configuration dialog over the active Timesheets tab:"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:73
+#: ab28c9d6e4e54f3797b3bc6324f72162
+msgid "Start Work Modal Fields"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: fcbd29007bf5467daf9e8a93e040fbfd
+msgid "**Description (Modal)**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: c381e183987140f9a7d105ebd5cee0d1
+msgid ""
+"Narrative entry field defining the specific development or design "
+"activity being started."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: c975833dca2249c38199573896a6d088
+msgid "**Start Time**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 2abf3cef4586474fa36d383b01507aaf
+msgid "Automated system timestamp capturing the exact moment work commenced."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 3e32e2e7696d4431ac01b99010f8d99e
+msgid "**End Time**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 743c3664ec604532be5243e857c797b4
+msgid "Completion timestamp populated when the active timer is stopped."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: fbc7679aaf2047128f4e40d4530dba17
+msgid "**Project (Modal)**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 758a510cad32439cbeeda948c89bc9e0
+msgid "Read-only relational field verifying the target project workspace."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 97d993064242442c82c9677ebad91f8f
+msgid "**Task (Modal)**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: d06c9252e7fa4e55a8dfaf35562891ef
+msgid "Read-only relational field verifying the target deliverable."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:83
+#: 453bc755d60f4154ae08374d9825aad2
+msgid "Start Work Modal Buttons and Behavior"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 91bc54d85c2342d1a783f9dc892d2764
+msgid "**Start new timer**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 6aa2da8f3c96459b9f18804fe4428aec
+msgid ""
+"Commits the initial session parameters, closes the modal, and starts "
+"real-time clock tracking."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 09e56a8d055c4e58a5096af507929989
+msgid "**Cancel**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: eb3ad8311f9a4408bb2b516c2115ad33
+msgid ""
+"Closes the modal dialog immediately without starting a timer or recording"
+" work time."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:90
+#: b4119f9694134a4995d4f99b34bccf90
+msgid "Timesheets Tab Fields"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: d84deea734f6451eb9966e10df17842f
+msgid "**Date**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 73b126ce556d4a329d8a8c4907e6f413
+msgid "Calendar date on which timesheet hours were logged."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: a4950fadf88a4f21a798d73eb1889be9
+msgid "**Employee**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: c2aefa56c8034686ba201d12d2ea97c7
+msgid "Name or role designation of the specialist logging work hours."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 8457c9a63ec34848873a2d7e84d9c827
+msgid "**Description**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 65e00edbeb5a4f0fabefcd855cec27a6
+msgid ""
+"Detailed record of technical deliverables completed during the logged "
+"period."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: f3be811978a44295960a530e23501f3f
+msgid "**Time Spent**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: f70698f8e4f04a429104579814114ffd
+msgid "Calculated duration of logged timesheet hours against the deliverable."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:99
+#: 3d679652928645f9811aa831b38a3bef
+msgid "Timesheets Tab Buttons and Behavior"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: ba125fbb40db4bf582f5a74494dc94c8
+msgid ""
+"Inserts a new manual timesheet row so specialists can record offline or "
+"retrospective work hours."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:107
+#: 69b6314e63494cb3aabe83493cdd2714
+msgid "5. Active Work Tracking Controls"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:109
+#: e4f01739a75f4a9fb95f7d6308b1186f
+msgid ""
+"When a work timer is running, CURQ transforms header controls and "
+"provides real-time timesheet feedback:"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:111
+#: babd390941ce40279bcf65f017139ec5
+msgid "Active Tracking Indicators"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 9b3cc3101898436aa44ed9376500f6c1
+msgid "Indicator"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 3852f5924bec4849939e48ac646835be
+msgid "**Stage Duration Badge**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 36111ecab01148e5853c72e78df26ef4
+msgid ""
+"Time counter displayed on the active stage chevron *(e.g., `To Do 8m`)* "
+"measuring dwell time in the current stage."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 15c13104d7d04f8aa79f49b90cd6de9d
+msgid "**Active Timer Indicator**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: df07d5f9626249668ee238737445dd32
+msgid ""
+"Rotating ring icon and live running counter on the active timesheet row "
+"displaying real-time duration."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:118
+#: 9d824b0653b842ad94b7745796ff189d
+msgid "Active Tracking Buttons and Behavior"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 54af6935686f4a00a219c08d24bf67c9
+msgid "**Stop Work Button**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: 86b39de292c944379063282091d3843a
+msgid ""
+"Clicking the square stop icon terminates active timer tracking, populates"
+" **End Time**, and commits elapsed time to the timesheet line."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: e60357b747e44331b0153fc37994a329
+msgid "**Delete Timesheet Entry**"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md
+#: f92aa908afac4233a5f6e7ea01190cc5
+msgid "Clicking the trash bin icon removes unneeded or duplicate timesheet rows."
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:127
+#: 25fddbe82d37427b94b89cc0eb0beece
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:129
+#: da7ec2cdeac84732a3e2f5d8a42b5fda
+msgid ""
+"[Create and Manage Your First Project](../getting-started/01-create-and-"
+"manage-your-first-project.md)"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:130
+#: 722e82baae764e319bd6f3ad7aba8f4e
+msgid ""
+"[Create and Manage Project Tasks](../task-guides/04-create-and-manage-"
+"project-tasks.md)"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:131
+#: 220068fbb66c470cb1fa231882ebcc3b
+msgid ""
+"[Configure Sub-Tasks and Task Hierarchies](../task-guides/05-configure-"
+"sub-tasks-and-task-hierarchies.md)"
+msgstr ""
+
+#: ../../docs/Project/settings-and-fields/03-project-task-field-definitions.md:132
+#: a57274ca3aaa40b6a6047fe047013de8
+msgid ""
+"[Understanding Project Task Lifecycles and Stage Workflows](../core-"
+"concepts/01-understanding-project-task-lifecycles-and-stages.md)"
+msgstr ""
+

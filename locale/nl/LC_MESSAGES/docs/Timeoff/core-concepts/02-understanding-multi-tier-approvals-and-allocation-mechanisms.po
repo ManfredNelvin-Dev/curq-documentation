@@ -1,0 +1,373 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:1
+#: 40e627a306404a4fa6475c7bed6cf502
+msgid "Understanding Multi-Tier Approvals and Allocation Mechanisms"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:3
+#: 0d55c68dae7c4d849e548dbfcd541c0b
+msgid ""
+"This document explores the access control architecture, multi-tiered "
+"approval workflows, allocation distribution channels, and calendar "
+"constraint engines that govern CURQ Time Off. A thorough understanding of"
+" these systems enables enterprise human resources teams to maintain "
+"strict organizational compliance while preventing operational "
+"understaffing."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:7
+#: ced5db63c189486bb68a4dd795a8253f
+msgid "1. The Governance Paradigm: Segregation of Duties"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:9
+#: 7348d2ab169e44299e760f9cf62770c1
+msgid ""
+"Leave management requires balancing departmental operational needs with "
+"corporate human resources oversight:"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:11
+#: f8159c4be0514f3ca452c494e1c73f86
+msgid ""
+"**Frontline Managers** understand team bandwidth, project deadlines, and "
+"immediate operational coverage. They verify whether an employee's "
+"requested dates conflict with critical deliverables."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:12
+#: 0adb51594b00421995bead45e9a5defe
+msgid ""
+"**HR Officers and Administrators** oversee statutory compliance, global "
+"entitlement ceilings, labor contracts, and payroll accuracy. They ensure "
+"that leaves conform to legal frameworks and corporate benefit agreements."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:14
+#: b24efe96f92747f08036b277ad1638a0
+msgid ""
+"CURQ enforces this segregation of duties through modular approval "
+"workflows and security access tiers (**Time Off User**, **Time Off "
+"Officer**, and **Administrator**)."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:35
+#: b806c0288ce246668397d03c29fea40c
+msgid "2. The Four Leave Approval Workflows"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:37
+#: 924f2cee4f644c5098f72ea841ff859e
+msgid "Each leave category can be configured with one of four approval workflows:"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:16
+#: bf36c0df4ea548018bec554830a7709f
+msgid "Approval Configuration"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:16
+#: 76efb8c26a7f408eb0dbb5c28831d00e
+msgid "Operational Mechanism"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:16
+#: 2f5b1598788b42138d6fa56a7e4f687d
+msgid "Best-Fit Leave Scenarios"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:16
+#: 62586e899f634b76a2b21db9217b4d19
+msgid "**No Validation**"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:16
+#: ce9cf36247154cf9b8c36223393ce7d9
+msgid ""
+"Requests are immediately marked **Approved** upon employee submission. "
+"Balances deduct automatically without supervisor review."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:16
+#: 1495cbce66904676ab5072864a1998b2
+msgid ""
+"Unpaid leave, informal remote work notifications, mandatory training "
+"attendance."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:16
+#: a456b405511f4aa0969f575c1f704dc0
+msgid "**By Employee's Approver**"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:16
+#: d49c36ab1a0f4e3d83d3c0650c251537
+msgid ""
+"The request routes to the employee's direct manager as defined on their "
+"employee profile. The manager validates or refuses."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:16
+#: 3ca6d285588a4a9aaf1d7662b883ab80
+msgid "Short-term casual absences, emergency half-days, compensatory leave usage."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:16
+#: d8fae0c81c914e4f860f146f0a65d98f
+msgid "**By Time Off Officer**"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:16
+#: bb2ec2bca7524aa09fc58cc00ee28f86
+msgid ""
+"The request bypasses frontline managers and routes directly to "
+"centralized HR officers or legal compliance staff."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:16
+#: 385bd1a00d364898b40a5bc42c3acf3a
+msgid "Statutory maternity/paternity leave, jury duty, extended military service."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:16
+#: 9f8c77e35b1c4d8a9a10fb249bce6c1b
+msgid "**By Employee's Approver and Time Off Officer**"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:16
+#: e50869afe4a44f5c90e0c5ba67fa7a3e
+msgid ""
+"**Dual Validation**: The direct manager must approve first (transitioning"
+" request to **Second Approval**). The HR Officer must then validate to "
+"reach **Approved**."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:16
+#: a6d4d698775a4070b88a893623077735
+msgid ""
+"Extended annual vacation (>10 consecutive days), sabbatical leave, "
+"medical leaves requiring doctor verification."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:48
+#: 9e96f66aac014486ac4049dddf9790eb
+msgid "3. Allocation Distribution Channels"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:50
+#: 42fdd62b1e0a4e6b8d4399a4e3089a0f
+msgid ""
+"Granting leave entitlements across hundreds of employees manually is "
+"inefficient and error-prone. CURQ provides four distinct distribution "
+"modes within the **Multiple Requests** engine:"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:52
+#: de7af334baf14bb6974eec3b0e4d620d
+msgid "3.1 By Individual Employee"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:53
+#: 1c5d8a8b5e594f99998ff86ad11c989a
+msgid "**Scope**: Targeted single-employee assignments."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:54
+#: 3b046e8f01e74529a411276996becf98
+msgid ""
+"**Application**: Tailored compensatory days, special performance bonuses,"
+" or adjusted contractual allowances."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:56
+#: 1467dba1a8a24ee08c6123c72e9eadb3
+msgid "3.2 By Department"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:57
+#: cfb6efb529394e87b59fb50c7fbc02c4
+msgid ""
+"**Scope**: Evaluates department hierarchy and assigns allocations to all "
+"active members of the selected unit."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:58
+#: 822f61a2e67f4c1bb6e7a6b6b180d30b
+msgid ""
+"**Application**: Department-wide floating holidays, regional office "
+"closures, or department-specific service milestones."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:60
+#: 459d9568c3574a728f428bbc27faa1fb
+msgid "3.3 By Company"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:61
+#: 8d0f91791c80498aab0e64cfa46976fe
+msgid ""
+"**Scope**: Grants uniform leave allocations across all employees assigned"
+" to a specific legal entity in a multi-company instance."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:62
+#: ea314d38e8e9429bb38ac653efeba2f8
+msgid ""
+"**Application**: Annual company-wide vacation renewals, statutory public "
+"leave mandates, or regional corporate allowances."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:64
+#: c96afb1ca8a4401da6f4acdcd86dc5dc
+msgid "3.4 By Employee Tag"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:65
+#: eeff125425224e45a40e9506d5445d01
+msgid ""
+"**Scope**: Dynamic group assignment based on analytical employee tags "
+"(e.g., `Executive`, `Shift Worker`, `Intern`, `Night Shift`)."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:66
+#: ce92cf3a0c2047c6a0492f3702f7791f
+msgid ""
+"**Application**: Shift-differential compensatory allowances, union-"
+"negotiated benefits, or executive perk days."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:70
+#: 0809222dc6f2469191871552d4f32d78
+msgid ""
+"4. Calendar Constraint Engines: Working Hours, Public Holidays, and "
+"Mandatory Days"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:72
+#: 1ce80bf35f0245239dec7f500f8e9c34
+msgid ""
+"Accurate absence calculations require dynamic evaluation against the "
+"enterprise calendar framework:"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:81
+#: 2c081f6b1922456e9d38bb2b5a71ba7d
+msgid "4.1 Working Hours Integration"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:82
+#: dd25d9c57e7d45b78618612e1913b8f6
+msgid ""
+"CURQ never deducts standard non-working hours. If an employee on a "
+"Monday–Friday (40-hour) schedule requests leave from Friday to Monday, "
+"CURQ calculates exactly 2 working days (16 hours), ignoring Saturday and "
+"Sunday."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:84
+#: a669ae08c2b5418fb1f2afed5722240c
+msgid "4.2 Public Holiday Deductions"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:85
+#: 70799c509cca43ffad3bc0bdbf3510f1
+msgid ""
+"When a public holiday (e.g., New Year's Day) falls within a requested "
+"leave window, the **Public Holiday Included** toggle dictates behavior:"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:86
+#: 810cda18fbeb4bd8a2e263baebde993e
+msgid ""
+"**Toggle Disabled (Default)**: The public holiday is recognized as a non-"
+"working day; no vacation entitlement is deducted for that date."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:87
+#: 87bee8aeed5d4205808f5563c4cfdc91
+msgid ""
+"**Toggle Enabled**: The holiday is deducted from the employee's personal "
+"leave allowance, treating the date as a standard absence."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:89
+#: aebea44663534639b56d1659d33fb835
+msgid "4.3 Mandatory Days Lockout"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:90
+#: 71767048790f48c4b2ea2a620793b569
+msgid ""
+"Organizations can designate mandatory attendance dates (e.g., annual "
+"general meetings, retail peak season, fiscal year-end closing):"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:91
+#: 8c9b6c826f214981a5ada5df3acea66a
+msgid ""
+"When a mandatory day is defined for a company or department, CURQ "
+"displays a colored banner on the calendar."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:92
+#: ca474174cd8e414296ab1b905bd9638a
+msgid ""
+"Employee self-service time-off requests spanning mandatory days are "
+"automatically blocked, ensuring essential workforce availability during "
+"critical business periods."
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:96
+#: ff15a778b6b24bf79e1a8c9f58dde852
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:98
+#: f8c8a7fc7f064af6acabe9c28ebfe5cb
+msgid ""
+"[Review, Approve, and Manage Team Time Off](../task-guides/04-review-"
+"approve-and-manage-team-time-off.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:99
+#: bb653054c7af44d9ab3401fbcbe092df
+msgid ""
+"[Allocate Time Off to Multiple Employees](../task-guides/06-allocate-"
+"time-off-to-multiple-employees.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:100
+#: b03f2a9feb0d4bbdbca8f7b51854dd4b
+msgid ""
+"[Configure Public Holidays and Mandatory Days](../task-guides/09"
+"-configure-public-holidays-and-mandatory-days.md)"
+msgstr ""
+
+#: ../../docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:101
+#: 8565baaded13447db68c73255825f089
+msgid ""
+"[Holidays, Mandatory Days, and Activity Specifications](../settings-and-"
+"fields/03-holidays-mandatory-days-and-activity-specifications.md)"
+msgstr ""
+

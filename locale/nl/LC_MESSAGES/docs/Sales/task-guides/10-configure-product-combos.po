@@ -1,0 +1,352 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:1
+#: 986104194afb416f963b12b28c4421b0
+msgid "Configure Product Combos and Choice Bundles"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:3
+#: 27d959aa42264f0b8737c5609100b7bb
+msgid ""
+"Configure combo choices, package multi-item product bundles, and select "
+"flexible customer options in CURQ 18 Sales."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:6
+#: a45e9807fb854bff9b47bb6b7e9c2ff7
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:7
+#: 4899607be51f4e988093eb085fc9e273
+msgid ""
+"Base catalog products that will form the individual combo choices must "
+"exist in **Sales > Products > Products**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:9
+#: 6b1197a96b4e48a5b6bdfe5dc3a48812
+msgid ""
+"**Warning (Configuration Advisory):** Modifying product combos requires "
+"administrative privileges. Because misconfiguration can lead to "
+"operational disruptions or workflow errors, configuration by a user "
+"administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:14
+#: 38b8c50009bb4809972220b52613ff9f
+msgid "1. Configure Combo Choices and Master Products"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:16
+#: 817854c102b34834a05caf8a8c268348
+msgid "1.1 Create Combo Choices"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:18
+#: a7ee37c965c44fd78cd33b8d2887e579
+msgid ""
+"Combo choices define the selectable categories or subgroups from which "
+"customers or salespeople select items *(such as choosing a main item, "
+"accessory, or warranty tier)*:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:20
+#: ad0cc66b2f594216846cb53564cf1adc
+msgid ""
+"Navigate to **Sales > Configuration > Combo Choices** (under the Products"
+" section):"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:22
+#: d16d39456fdc4e9790acc5f8ff67494f
+msgid ""
+"![Configuration menu dropdown showing Combo Choices highlighted under "
+"Products](../media/106.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:22
+#: ff7e1a6d22e846ad9562a3d498b7c04c
+msgid ""
+"Configuration menu dropdown showing Combo Choices highlighted under "
+"Products"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:24
+#: 5c6624bf6be54ceca601b6fb048a68f4
+msgid "In the **Combo Choices** list view, click **+ New**:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:26
+#: b72a57fa215145bca9fd37ca94d1f212
+msgid "![Combo Choices list view highlighting + New button](../media/107.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:26
+#: 5ec89a1b48c64069830a51ae118625f9
+msgid "Combo Choices list view highlighting + New button"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:28
+#: 9e358c8a699b45dfaa25e5819eca7e6f
+msgid "On the combo choice form:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:29
+#: 5ee4020716fa477e879d7e158d63760a
+msgid "In the top title field, type a group name *(e.g., `Mobile combo`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:30
+#: c02e57e456184fcb9d2e6ca75bfdaa5a
+msgid ""
+"Under the **Product** table, click **Add a line** and select the eligible"
+" catalog items *(e.g., `Fair Phone 5 (Black)` and `Fair Phone 5 "
+"(White)`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:31
+#: aa5e67c0c2b6481dbb7efdc2409f4d1e
+msgid ""
+"*(Optional)* In the **Extra Price** column, enter any surcharge applied "
+"when selecting premium choices."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:33
+#: ff88e86bf1754071886cdf5c56ca3626
+msgid ""
+"![Combo choice form view showing product options and extra "
+"price](../media/108.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:33
+#: 3501b1d0a0b14a8cb7ce29a2e14d67a4
+msgid "Combo choice form view showing product options and extra price"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:35
+#: 6b52fba9a6144de3bb92918af035705b
+msgid "Save the record. Repeat for any additional option pools."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:39
+#: 69af7e924f194905be590a73998f41b7
+msgid "1.2 Create the Master Combo Product"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:41
+#: 1649c31149d2484d841d1098457d6350
+msgid "Navigate to **Sales > Products > Products** and click **+ New**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:42
+#: e3dbbae5e66d40648c88bdd8f3d91db5
+msgid "Enter the bundle name *(e.g., `Mobile combo`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:43
+#: 3a52459622e84364a42aa584bb511621
+msgid "In the **General Information** tab:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:44
+#: 0f2e532b803e4bf181b7f722d6e6b4c9
+msgid "Set **Product Type** to **Combo**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:45
+#: f674941cadda4e92835992a40e558df0
+msgid ""
+"In **Combo Choices**, select the option groups created in Step 1.1 "
+"*(e.g., `Mobile combo`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:46
+#: c8d37e7b944f4fe69ef2e31bc0f186d4
+msgid ""
+"In **Sales Price**, enter the base bundle package price *(e.g., `€ "
+"250.00`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:48
+#: fe8eb52f03a64d2da6287328faa041a9
+msgid ""
+"![Product template form showing Product Type set to Combo, Combo Choices "
+"tags, and Sales Price](../media/109.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:48
+#: 240959207f734781b5f24fa2a182a47e
+msgid ""
+"Product template form showing Product Type set to Combo, Combo Choices "
+"tags, and Sales Price"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:50
+#: 1103e231b4574834babc70291a233b84
+msgid "Save the product."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:52
+#: d1b1acfde88d4665a4fb63f3208a2f60
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Quotation and Sales Order Field Definitions"
+"](../settings-and-fields/01-quotation-and-sales-order-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:56
+#: 8ad9278819d24137b93b475ff66f76cc
+msgid "2. Add and Configure Combos on Quotations"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:58
+#: 5d5bee526d6742fabe8542362d344e80
+msgid "Open **Sales > Orders > Quotations** and click **+ New**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:59
+#: 59340a969a494dbc83a3e6b9a5afdd5f
+msgid ""
+"Under **Order Lines**, click **Add a product** and select your master "
+"combo product *(e.g., `Mobile combo`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:60
+#: a5ee1fda92e149cd81bdd477f2a4b37a
+msgid "CURQ automatically opens the combo configurator modal:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:61
+#: 695a5a160a7c41939cb0ebfc05540a33
+msgid ""
+"Select one item from each configured choice group *(e.g., `Fair Phone 5 "
+"(Black)` or `Fair Phone 5 (White)`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:62
+#: cd45f9618d554102b01e3377998a0206
+msgid ""
+"Adjust the bundle quantity *(e.g., `1`)* and verify the calculated total "
+"price *(e.g., `Total: € 250.00`)*."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:64
+#: 2cf75fefd1484f74949a87dbdf3fc461
+msgid ""
+"![Combo Configurator modal dialog showing choice categories, selectable "
+"product cards, and total price](../media/110.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:64
+#: af4e7bd1fe4948aab7faa4d8ad80e78e
+msgid ""
+"Combo Configurator modal dialog showing choice categories, selectable "
+"product cards, and total price"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:66
+#: b91d3474633f434caee341208c5ff12d
+msgid "Click **Confirm**."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:67
+#: 76fada0faf3445b6976cebe037ab5e45
+msgid ""
+"CURQ adds the parent bundle section along with its selected component to "
+"the sales quotation:"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:69
+#: 2c90c96e95d24a7b977b6d154b1a1f5e
+msgid ""
+"![Sales order lines showing parent combo section followed by selected "
+"Fair Phone 5 component and calculated total](../media/111.png)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:69
+#: de44c581073a4fa1a2a9878341f354e6
+msgid ""
+"Sales order lines showing parent combo section followed by selected Fair "
+"Phone 5 component and calculated total"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:73
+#: 3fcc4ed4b0dd44af9c6748e1ee51f222
+msgid "3. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:75
+#: 5a77984f03a044bfaf339e9adbce2498
+msgid ""
+"**Inventory Reservations on Combo Components**: When a sales order "
+"containing a combo is confirmed, CURQ reserves stock for the individual "
+"chosen components (Goods/Storable items) in inventory, ensuring warehouse"
+" dispatchers receive accurate picking slips."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:76
+#: 2b129a8eac90454fab57ecbdc5371c14
+msgid ""
+"**Component Out of Stock**: If one choice within a combo is depleted in "
+"the warehouse, sales reps can edit the quote line before confirmation and"
+" choose an alternative item from the combo choice pool."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:80
+#: ee6bd3b0bf0046459c2db908a8a7168f
+msgid ""
+"**Tip (Advised Settings):** Group related complementary products with "
+"clear package savings; maintain single base unit of measure for all "
+"bundled items."
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:84
+#: 56c35d7c696a4c46983530deeb6000f6
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:85
+#: ff93885f46274914acc8648127d9f566
+msgid ""
+"[Configure Products and Product Variants](./06-configure-products-and-"
+"variants.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:86
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:88
+#: 0cbb8dcba91c49b2ad8ad502aad76705 f8eb3ed67fb24ebca3369c35cfeceea5
+msgid ""
+"[Quotation and Sales Order Field Definitions](../settings-and-fields/01"
+"-quotation-and-sales-order-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Sales/task-guides/10-configure-product-combos.md:87
+#: 6ce67f14728740149fe5bcd5a968b59c
+msgid ""
+"[Sales Configuration and Delivery Settings](../settings-and-fields/03"
+"-sales-configuration-and-delivery-settings.md)"
+msgstr ""
+

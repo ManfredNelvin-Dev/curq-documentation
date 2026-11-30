@@ -1,0 +1,497 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:1
+#: b7cc66c3df8f4a2a89438a10803c5170
+msgid "Review, Approve, and Refuse Expenses"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:3
+#: bef1427d3d1b43e1be5687731a442577
+msgid ""
+"Expense reports must be reviewed and approved by authorized users before "
+"they can be posted to accounting journals. Department managers and team "
+"approvers verify that submitted claims are complete, adhere to corporate "
+"spending policies, and include valid proof of purchase."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:5
+#: 34c8bf40fda14530a1285c2d2fe77d6f
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:6
+#: b1381d646dc9422db8d128c7b56204ce
+msgid ""
+"User access rights: At least **Team Approver** rights in the Expenses "
+"module."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:7
+#: 1309976a5f8a426995d8c096d289723e
+msgid ""
+"One or more expense reports in **Submitted** status awaiting "
+"authorization."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:11
+#: ec3393bb5995495b86cf023386bc51c8
+msgid "1. Review and Approve Expense Reports"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:13
+#: d640bfe39d4343b981cbeec117f8153f
+msgid "1.1 Access the Expense Reports Management Workspace"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:15
+#: dad1bf5583ff4a3f9894a1b470b33dc9
+msgid ""
+"Authorized managers can review pending claims through the managerial "
+"navigation menu:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:17
+#: 06b665efcf914e408b94ca674fa89d1d
+msgid "Open the **Expenses** application."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:18
+#: 4973238a4ce04fa4a705afba1a36255e
+msgid "In the top navigation bar, click **Expense Reports**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:20
+#: 858af9279dad42778b9b809516e8a990
+msgid ""
+"![CURQ Expenses top navigation bar highlighting the Expense Reports menu "
+"item with personal register showing claims under "
+"validation](../media/021.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:20
+#: b35fea73ec864ada8a23de3ad601d271
+msgid ""
+"CURQ Expenses top navigation bar highlighting the Expense Reports menu "
+"item with personal register showing claims under validation"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:22
+#: 5d18583421184b45be76b7c2aea043f7
+msgid "CURQ opens the **All Reports** management dashboard:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:24
+#: afb493c668c54d02833892b64d3c67a3
+msgid ""
+"![CURQ Expense Reports All Reports dashboard displaying status filters, "
+"employee filter, itemized reports, activities, and Submitted status "
+"badge](../media/022.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:24
+#: cff0c1a32f164d4482c8290935c06634
+msgid ""
+"CURQ Expense Reports All Reports dashboard displaying status filters, "
+"employee filter, itemized reports, activities, and Submitted status badge"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:26
+#: e0dc60680ece4fb08e09233032fc8362
+msgid "**Filter and Triage Submitted Claims**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:27
+#: 0ac52757659841bebb1149f2cb1a40b7
+msgid ""
+"**Left-Hand Status Filters**: Filter by pipeline stage. Only reports with"
+" the **Submitted** status can be approved *(e.g., `Submitted: 1`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:28
+#: eb5d128862344f53916c907a31a7834f
+msgid ""
+"**Employee Filters**: Select individual team members or choose **All** to"
+" view team-wide submissions."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:29
+#: c6a5dd4452344d11b5eed9c2980713ef
+msgid ""
+"**Dashboard Columns**: Inspect claimant names, report summaries *(e.g., "
+"`Restaurant Bill [freeforonline_com]`)*, scheduled review activities "
+"*(e.g., `$ Expense Approval`)*, total amounts *(e.g., `€ 1,300.00`)*, and"
+" current lifecycle stages."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:30
+#: 7d6290acf99448698dd67770fd857002
+msgid ""
+"**My Team Filter**: In the search bar, managers can apply the **My Team**"
+" filter to isolate submissions from direct reports."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:32
+#: 0ab36a4a00284d89aba4cf15f446a7a2
+msgid ""
+"For complete descriptions of the register columns, filter options, and "
+"pipeline status banners, see [**My Expenses Register and Pipeline Data "
+"Dictionary**](../settings-and-fields/02-expense-record-and-report-field-"
+"definitions.md#1-my-expenses-register-and-pipeline-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:36
+#: 836c2ae056e74f5b8821857ecb522316
+msgid "1.2 Audit and Approve an Individual Report"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:38
+#: b713f8e688824e9094cbd6153fec6daf
+msgid ""
+"On the **All Reports** dashboard, click to open the target submitted "
+"expense report *(e.g., `Client Lunch`)*:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:40
+#: 1320a45b15444632bd6244225ab8216b
+msgid ""
+"![CURQ Expense Report form view for Client Lunch highlighting the Approve"
+" action button in the upper toolbar](../media/023.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:40
+#: 41bb214abdb4456c8d2cc52957f63bc0
+msgid ""
+"CURQ Expense Report form view for Client Lunch highlighting the Approve "
+"action button in the upper toolbar"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:42
+#: 99842d3567fc48f08fe35348ec22d899
+msgid "**Audit Claim Details**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:43
+#: f349a81508a2472db45a7885fdc03a94
+msgid ""
+"**Header Attributes**: Verify **Employee** *(e.g., `John Doe`)*, **Paid "
+"By** *(e.g., `Employee (to reimburse)`)*, and target destination "
+"**Journal** *(e.g., `Vendor Bills`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:44
+#: 2558165429354ed1914e6646fba5b9fd
+msgid ""
+"**Expense Lines Notebook**: Inspect itemized purchase dates, categories, "
+"descriptions, and subtotals *(e.g., `€ 1,200.00`)*. Click the paperclip "
+"attachment icon to verify supporting receipts."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:45
+#: 88170ecefc1b4bd782069c85548f63e8
+msgid ""
+"**Financial Summary**: Confirm Untaxed Amount (`€ 991.74`), applicable "
+"taxes (`€ 208.26`), and the final total claim (`€ 1,200.00`)."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:46
+#: 1f36cbbea6404cff95c47208dc26b488
+msgid ""
+"**Planned Activities**: Observe the scheduled approval task in the "
+"chatter *(e.g., `Today: Expense Approval for George Watson`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:47
+#: f3759ff8d42246f8884b6be9d407cfea
+msgid "In the upper-left action bar, click the dark blue **Approve** button."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:48
+#: 85f14924a1e54e1cbeab5f3547fde309
+msgid "**Confirm Approval Status Transition**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:50
+#: f391638221574dabac98e98eb3519001
+msgid ""
+"![CURQ Expense Report form view displaying Approved pipeline stage, "
+"populated Manager field, and Post Journal Entries "
+"button](../media/024.png)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:50
+#: 37d3f70d47b84d71999c1eb9ce44bc2d
+msgid ""
+"CURQ Expense Report form view displaying Approved pipeline stage, "
+"populated Manager field, and Post Journal Entries button"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:52
+#: 911f699278d8417a8567fcd51c718c79
+msgid ""
+"**Status Progression**: The status chevron ribbon advances to "
+"**Approved**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:53
+#: 5b3e242ab484401fabde6aeaabe0f632
+msgid ""
+"**Manager Assignment**: The **Manager** field automatically populates "
+"with the approving user's profile *(e.g., `George Watson`)* alongside the"
+" **Expense Report Date**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:54
+#: 25276e38d61d400585ba2b32781119dd
+msgid ""
+"**Accounting Routing**: CURQ reveals the dark blue **Post Journal "
+"Entries** action button and updates stat buttons *(displaying `Journal "
+"Entry: 1` and `Expenses: 1`)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:55
+#: d3d2686866434278998e911470279dd4
+msgid "**Chatter Audit Confirmation**: The audit feed records the approval event:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:56
+#: 19c66209430e4c49a99c2e432baa5535
+msgid "`Expense report approved, entry created for accountant`"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:57
+#: 868e8864a5f64ab085984afc4e382fc1
+msgid "`Submitted -> Approved (Status)`"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:58
+#: a1a2b71ae70b4ab0ac1b55017a6cfb7c
+msgid "`None -> George Watson (Manager)`"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:59
+#: e233fe19be2b4b519c8d5794b04c0d14
+msgid "`$ Expense Approval done`"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:61
+#: da22b45152ef4eb78197160b7b0e256d
+msgid ""
+"For details on report header fields, expense lines, and lifecycle "
+"statuses, see [**Expense Report (Sheet) Fields Data Dictionary"
+"**](../settings-and-fields/02-expense-record-and-report-field-"
+"definitions.md#3-expense-report-sheet-fields-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:65
+#: 6112f3c93b204621bdb36392788c5e34
+msgid "1.3 Approve Multiple Expense Reports in Batch"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:67
+#: 76f90bd8c0c948a083f8153537fefcb0
+msgid ""
+"Managers supervising large teams can approve multiple expense reports in "
+"a single operation:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:69
+#: d4b3c84e2baa49499e749fbde7cf0045
+msgid "Navigate to **Expenses → Expense Reports**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:70
+#: c14be8b8e4ea450b8243898c44ec8356
+msgid "Filter the reports using the **Submitted** status filter."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:71
+#: da1a24ffc6e44947a6542d510ed5436c
+msgid "Select the checkboxes next to the expense reports to be approved."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:72
+#: 2fde9ddde8bc44d593ef818731d3690d
+msgid "In the upper toolbar, click the dark blue **Approve Report** button."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:73
+#: 347beee1693046db878853d492d78e75
+msgid ""
+"All selected eligible reports advance to **Approved** status "
+"simultaneously and route to accounting for journal posting."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:77
+#: 5f5dcf18f84648d3ac24988e2ebc3af0
+msgid "2. Refuse Claims and Handle Discrepancies"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:79
+#: 998a42f8a45f4800bab7125cbae67bf8
+msgid "2.1 Refuse an Ineligible Expense Report"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:81
+#: b5ce27e7b6654307a4a6b0a5c3edc5bc
+msgid ""
+"Managers can refuse an expense report when submitted information is "
+"incomplete, incorrect, or violates corporate spending policies:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:83
+#: 5b8d69c164924900b22863cbc59106e9
+msgid "Open the individual expense report."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:84
+#: fffed083f5054d5db7538ef19fb7b891
+msgid ""
+"Review the submitted details and identify discrepancies *(such as missing"
+" VAT receipts, unauthorized personal dining, or unapproved travel "
+"upgrades)*."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:85
+#: d4073ca2996047cd9c4fd9f3b21364ab
+msgid "In the upper action bar, click **Refuse**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:86
+#: a3bbbf4e8ebf412c8fd56ea3d76829e8
+msgid ""
+"In the pop-up modal dialog, enter the mandatory reason explaining why the"
+" claim was refused."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:87
+#: c75bd4ada8e4489fbd3340da4cdc5db3
+msgid "Click **Refuse** in the pop-up window:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:88
+#: bbc5b5c710ba4ecb93d1fc8e49fbf7af
+msgid "The report status updates to **Refused**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:89
+#: aaee66d9c4c34e84a3d1e275e6ff7db3
+msgid ""
+"CURQ logs the refusal and justification explanation directly in the "
+"chatter."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:90
+#: bfbedf58827a45c39a9d0a48b60a1b30
+msgid ""
+"An automated notification is delivered to the employee detailing the "
+"reason."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:92
+#: fc689c71572a45cda92f420110e2079d
+msgid ""
+"For complete refusal modal field specifications, see [**Expense Refusal "
+"Modal Data Dictionary**](../settings-and-fields/02-expense-record-and-"
+"report-field-definitions.md#4-expense-refusal-modal-data-dictionary)."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:96
+#: aa98b720df544ae5b52acc370845ccb2
+msgid "2.2 Communicate via Chatter and Reset Refused Claims"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:98
+#: bab4039b7aa446f4bc705f201acec573
+msgid ""
+"**Collaborate via Chatter**: If additional documentation or clarification"
+" is needed before making an approval decision, managers can communicate "
+"with employees through the chatter using **Send message** or **Log "
+"note**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:99
+#: 1c4e6e4cd2f94e2f995f7e679e043d8f
+msgid ""
+"**Reset to Draft**: A refused report can be returned to editable status "
+"using **Reset to Draft**:"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:100
+#: f819d2bde31143098a900d28e107ed4d
+msgid ""
+"The employee or manager clicks **Reset to Draft** to unlock the report "
+"sheet and lines."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:101
+#: e211e53015a14858a6933c8f73013ec6
+msgid ""
+"The employee makes required corrections, amends amounts, or uploads "
+"missing receipts."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:102
+#: 1b274261af6f4cd6b3bd92cc5b608582
+msgid ""
+"The employee resubmits the report for managerial review by clicking "
+"**Submit to Manager**."
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:106
+#: c6628399919b4daa96bfe6fa52861e7f
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:108
+#: 5a508ed6e2fc48d3ab795f4ae45a7a18
+msgid ""
+"[Submit and Track Expense Reports](./03-submit-and-track-expense-"
+"reports.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:109
+#: 5bf56baebd9f4280a1b4ea1528280500
+msgid ""
+"[Post Expenses to Accounting Journals](./05-post-expenses-to-accounting-"
+"journals.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:110
+#: 4a3ae226e1bb4d858f763a3e80846325
+msgid "[Reimburse Employee Expenses](./06-reimburse-employee-expenses.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:111
+#: e90da39d2b62417cad22ac0f65ee812f
+msgid ""
+"[Approve, Post, and Reimburse Expenses](../getting-started/02-approve-"
+"post-and-reimburse-expenses.md)"
+msgstr ""
+
+#: ../../docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:112
+#: cf3a03cf842942189041c17b8697aa59
+msgid ""
+"[Expense Record and Report Field Definitions](../settings-and-fields/02"
+"-expense-record-and-report-field-definitions.md)"
+msgstr ""
+

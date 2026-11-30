@@ -1,0 +1,732 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:1
+#: ac1ad661b7354aba835c190690f1face
+msgid "Product Catalog and Traceability Field Definitions"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:3
+#: 7bcfa0b1e19648d6aecfec450f5a07f2
+msgid ""
+"This document provides a comprehensive data dictionary for product "
+"masters, variants, replenishment parameters, logistics routes, and lot "
+"and serial number traceability in CURQ Inventory."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:7
+#: 757470b4aebc4c04892bf6dae9326484
+msgid "1. Products List Register Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:9
+#: 7e1fef3b19a84c6ba875bc449947aa0d
+msgid ""
+"In List mode, CURQ formats product records into tabular columns tracking "
+"stock levels and costing metrics:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:11
+#: 6125a92d99ff463f8d8b17859f9281da
+msgid "1.1 Register Columns"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 0d37f18a0c8d4785bc1e3bc96dc35132 2cd63fe85fdd428eac09cc0bd09367b7
+#: b211c582ac264d709b4f59de8bb7adce bf015e69f3c64a0ea5139f9c879c4949
+#: ef3e5daaffe84696a34bf1d54ab9201e
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 5111451cee1c45fb80395cb3434cbbad 8fae752915394d50929d88066d7efd1e
+#: b2a511310895452ea605c591ae5a728e b45c6e3d8cca491d88b4386b0425748e
+#: eb786889fbc044a7ad476ae1f5f9efd4
+msgid "Description"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: cfe459599e544023bb1af1d78e787361
+msgid "**Product Name**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 16b8638c1f4b40bc8b4c97b651be93c3
+msgid ""
+"Catalog description and title of the inventory item *(e.g., `Fair Phone "
+"5`, `Fair Phone 5 (Black)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 726e15b9297a4b3fae9bfd72089ef833 f424eb4b470343d2abcee9c2ead321f2
+#: fa45e070295e400d930d4b731610395f
+msgid "**Internal Reference**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 0988389d7f924716b601b443aa3b2be3
+msgid ""
+"Enterprise SKU code or internal reference identifier used for scanning "
+"and logistics tracking."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 55b920be6ab446b3b058d94878727a1e
+msgid "**Tags**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 448c71ab1af2464e9dda293462a4251e
+msgid ""
+"Categorical labels applied to group products for reporting and search "
+"*(e.g., `Phone`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 39fa8f221cb144c089e93b8a96319a77 6071fb6956ec4bf6b9e986a901eec448
+msgid "**Sales Price**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 9eb397b3c9224f44b5bd0001477d4e1e
+msgid ""
+"Base customer selling price before customer-specific discounts or price "
+"lists *(e.g., `€ 199.00`, `€ 67.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 1755803536d240489f1cfba530f81ff7 760709551ed1492693ae526205a5f68b
+#: 93ecfdb1b75846869c2c2969501f5841
+msgid "**Cost**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 14912610d9b04bb1b49b350d8dadf87f
+msgid ""
+"Standard cost price or moving average cost used to compute inventory "
+"valuation *(e.g., `€ 0.00`, `€ 42.00`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: daaa6f201aff404db0292cf18beb470e
+msgid "**On Hand**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: aad866860820493588164ebf8950571b
+msgid ""
+"Total physical quantity of product units currently stored in internal "
+"warehouse locations."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 16b2e4610a24489bb453ba3470a2149f
+msgid "**Forecasted**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: dd841986053749e2807b4ad6f9146d07
+msgid ""
+"Projected inventory quantity calculating on-hand stock plus incoming "
+"receipts minus outgoing delivery reservations."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: fc2d75eae5d542aa994062febf3dd3b7
+msgid "**Unit**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: d4ac285857af4d328e863d5234124dbf
+msgid ""
+"Standard Unit of Measure applied to inventory tracking and transactions "
+"*(e.g., `Units`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:26
+#: b96ce3cfcd81448498e3c3e87eaca9b4
+msgid "2. Product General Information Tab Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:28
+#: 8ddc79392d9a4ea88a36509e12edfc73
+msgid ""
+"The General Information tab defines fundamental logistics "
+"classifications, tax profiles, valuation costs, and inventory tracking "
+"activation:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: a12c4a05281d4006b4467ef643bc2909
+msgid "**Product Type**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: b05d8c509d3e492c8dfe6542308fdc5d
+msgid ""
+"Classification selector between **Goods** *(tangible physical products)*,"
+" **Service** *(non-material labor)*, and **Combo** *(product bundles)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 02016c6df2c4401cbe4ccf840f5bec85
+msgid "**Invoicing Policy**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 65e3aedb9df14f59883099e5ce52bd50
+msgid ""
+"Billing rule governing when invoices are generated; set to **Delivered "
+"quantities** to invoice only after physical shipment validation."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 7d7137f0be75440c8fc5f31907abb280
+msgid "**Track Inventory**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 814f8d026cfb414982d151d2984a53d7
+msgid ""
+"Checkbox converting physical goods into tracked **Storable Products**. "
+"When unchecked, the product is a **Consumable**; when checked, CURQ "
+"activates on-hand balances, forecasting, and reordering rules."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: d9e69f7a1da246b182ff983514977c86
+msgid ""
+"Base customer sales price per unit *(e.g., `€ 67.00 per Units`)* before "
+"discounts or customer-specific price rules."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 581874addb1f426097d02d197606426a
+msgid "**Sales Taxes**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 841fccb9e7e942b49b86cba365125295
+msgid ""
+"Customer sales tax tags applied automatically to sales quotation lines "
+"*(e.g., `Verkopen - BTW hoog (21%)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 76a2136dc9e341ba8056fbfac76c9f19
+msgid "**Tax-Inclusive Price**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 417d680ea07c4046a8555fdd0a5dee0b
+msgid ""
+"Calculated customer price displaying total amount inclusive of sales "
+"taxes *(e.g., `= € 81.07 Incl. Taxes`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: f8c0eb78925143a9bf12d29494c117e7
+msgid ""
+"Standard unit cost price *(e.g., `€ 42.00 per Units`)* applied to "
+"calculate automated stock valuation and COGS postings."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: a50aaca5604643bfaac6f1fa0063c482
+msgid "**Purchase Taxes**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 13c8e70bf0774f48a39d6c0bba182126
+msgid ""
+"Supplier purchase tax tags applied automatically to vendor purchase order"
+" lines *(e.g., `Inkopen - BTW hoog (21%)`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 1a1c0750a895463fb6063df370293b2e
+msgid "**Category**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: cb7c163e5a00468cbb2d11ccc4fe3b28
+msgid ""
+"Product category grouping governing general ledger inventory asset "
+"accounts and costing strategies *(e.g., `All`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 118a1c044c9e490c88e25251d857547e
+msgid "**Reference**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 088491f8d4f74768b0d3ca51e0d97f45
+msgid "Enterprise SKU or unique alphanumeric product reference code."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 56b769853ca5478f80e55d44c44f6955
+msgid "**Barcode**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: f3ac3d56e159474ca6730f7a3341e129
+msgid ""
+"Standard optical barcode *(e.g., EAN-13, UPC)* scanned during barcode-"
+"assisted picking and receiving."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: c9fbdd31211741b5b23b3f66b7583987
+msgid "**Internal Notes**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 48c3cea359b947978ba8a475f4114934
+msgid ""
+"Internal memo field for recording warehouse handling guidance or special "
+"storage requirements."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:47
+#: 3a35c79f0ff24f768b59e0f5d4da18a8
+msgid "3. Product Inventory Tab Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:49
+#: 6d34bb0466804cc7906ce7fa744b49c4
+msgid ""
+"The **Inventory** tab governs procurement routing, fulfillment lead "
+"times, virtual counterpart locations, and operational dock instructions:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:51
+#: 6c40cd23b89b4600a22327b50268e794
+msgid "3.1 Inventory Tab Fields"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 3a71194fcfba456792df2c11433dd67d
+msgid "**Buy Route Checkbox**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 1dad69c0e19c4579877902f5deda50c7
+msgid ""
+"Operational route instructing replenishment rules to generate draft "
+"purchase orders when stock reaches minimum thresholds."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: c815de5122a04649a906ea3e45e03d93
+msgid "**Dropship Route Checkbox**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 3006ea79b121412ca396e23fbe391ce7
+msgid ""
+"Operational route fulfilling customer orders directly from vendor "
+"locations, bypassing warehouse receiving and putaway."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 84026c23ad564dd58c2ed665fc42d72f
+msgid "**Responsible**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 615fde4bda65420c82810b62d90cafcc
+msgid ""
+"Assigned warehouse specialist or inventory lead overseeing product "
+"availability and storage health."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 79cb891060cc49d49c4fa79bd766f0d3
+msgid "**Customer Lead Time**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 731ae267f34a49a1860b0f64111790fb
+msgid ""
+"Lead time buffer in days *(e.g., `0 days`)* added to sales order "
+"confirmation dates to determine scheduled delivery deadlines."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 6f641b6494ed4429ad9b28396a453cd0
+msgid "**HS Code**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: c64c8cb638444f579041ca685fb203df
+msgid ""
+"Harmonized System customs classification code applied to international "
+"shipping manifests and customs filings."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 2beec5d2181547c5a68e97805b1f3810
+msgid "**Origin of Goods**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 977a8dec7da54043a97be4f56727e5e0
+msgid ""
+"Country of origin designating product manufacturing location for import "
+"and export compliance."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 211d66b5def7476389f832104a59fd0f
+msgid "**Production Location**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 4b37315f3f044e09b6b305fcc3ebf2ca
+msgid ""
+"Default virtual counterpart location for manufacturing work orders "
+"*(e.g., `Virtual Locations/Production`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 198fb9fed05b4cf1892603ac9c035270
+msgid "**Inventory Location**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: aea9d8e8cc864cb68ff37a79833a148b
+msgid ""
+"Default virtual counterpart location for physical stock count adjustments"
+" *(e.g., `Virtual Locations/Inventory adjustment`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: d0b705d398ee4e8e87486506dba4c5f8
+msgid "**Description for Receipts**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 134572a1048b4d6c85d9929f35f08932
+msgid ""
+"Automated putaway instructions printed on physical receiving sheets for "
+"dock workers."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 4f683076d75142ebb3b277b3fe26a855
+msgid "**Description for Delivery Orders**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: e819880a5ce04d948c902f36aadfbe42
+msgid ""
+"Automated packaging and handling instructions printed on outbound "
+"delivery slips for shipping teams."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:66
+#: c486f1fd17124841a93f2aa493622558
+msgid "3.2 Links and Smart Buttons"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 79eac1853e294545a9a3a0838152cca3 f7a30631565d4db6a08690a4826dcb91
+msgid "Button"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 25023978452b475daff85ea6fe48f4a4 4b1156e8b23a480ea8673052a13cf321
+msgid "Behavior"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: b8fffd88ee3d4fea84a76e1f24c5a39b
+msgid "**View Diagram Link**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: afc6120a6a14468cb72e872938aa7ce0
+msgid ""
+"Opens the graphical supply chain route diagram mapping vendor intake, "
+"warehouse moves, and customer dispatch."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: c5d352b1e4c643da82d94bce751745d6
+msgid "**Variants**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: b8fc3c44dc3542d7b7706e2bf9c7eb9e
+msgid ""
+"Displays configured product attribute combinations *(e.g., `3 Variants`)*"
+" and opens the variants list on click."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: e5d89d37d47749afa3e696cab0b67a37
+msgid "**Pricelist**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 739e6fc60cbc422ba6d565872bea3e42
+msgid ""
+"Displays customer-specific pricing and discount rules *(e.g., `1 Rule`)* "
+"and opens them on click."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:76
+#: 346ae78261bd40069db121c4dde9db0f
+msgid "4. Lots / Serial Numbers Register Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:78
+#: 4475029ef31c4b13896651872e2808de
+msgid ""
+"The Lots / Serial Numbers register tracks all unique product tracking "
+"entities across the enterprise:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:80
+#: 1f5141e36e0e40389ff7f2242cb1f017
+msgid "4.1 Register Columns and Search"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: aee3adaa4e514bf9b305c52dee7583d0 e3a42640cb184ad4870da759c28d538e
+msgid "**Lot/Serial Number**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: df22b6df3e804dea8a2eb906213bd58d
+msgid ""
+"Alphanumeric code uniquely identifying the specific physical unit or "
+"production batch."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: e6900b70d0b04acfabcf96f82e76ec69
+msgid ""
+"Internal manufacturer part number, supplier batch code, or alternate SKU "
+"reference."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 1ba0aebd60ea42fa832c3eb7a277cc8b 2d55df6338764ba4a45b6e2f3d69ab0a
+msgid "**Product**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 1e569c4eb2134e8484f21fde46636094
+msgid ""
+"Relational link displaying the catalog item associated with this tracking"
+" number."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: d8caa158c10b471591cf49174b4fd873
+msgid "**Created on**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 9d5852fdce194896b0c0b3a000cdf795
+msgid ""
+"Timestamp recording when the lot or serial number record was first "
+"registered in the system."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 06fbdb9138f74a91bf3ed95f12519502
+msgid "**Activities**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: d38e5280934b430788a32a189b1ee18b
+msgid ""
+"Next planned activity, audit task, or quality inspection scheduled for "
+"this tracking record."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:92
+#: e8dc43d9239e427b89d16ddc89ba4f87
+msgid "5. Lot / Serial Number Form View Data Dictionary"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:94
+#: 3bc96cf2505443a49f7a1d17fedd12bc
+msgid ""
+"The form view defines product associations, valuation balances, location "
+"tracking, and traceability reports:"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:96
+#: abc9646b59bf4981b0df9b040bada1c0
+msgid "5.1 Lot / Serial Form Fields"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 6c483c459a0841c9abdd630fb347f7a4
+msgid ""
+"Mandatory unique string identifying the item *(e.g., `0000001`)*; must be"
+" populated to save the record."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: dff854b3ff0b42c0898ee8651037c062
+msgid ""
+"Mandatory relational field selecting the inventory item associated with "
+"this identifier *(e.g., `Fair Phone 5`)*."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: b2ec710b742b46d9b103f30e67846aa2
+msgid "**On Hand Quantity**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 01a7c7972ca14d8d9cff42daf96915d1
+msgid ""
+"Read-only inventory counter displaying the current physical units present"
+" in warehouse storage; updates automatically upon transfer validation."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: f56c73475949465885d33b8d2568d22e
+msgid ""
+"Optional secondary identification code, supplier lot number, or internal "
+"tracking label."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: ba53ebe64c7d45e19bef9b6b1e22230d
+msgid "**Total Value**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: a4b63a4068a84f3ab627f997ab4593bc
+msgid ""
+"Read-only financial metric displaying the current balance sheet valuation"
+" of on-hand units for this serial."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: bdb65c2555d9405881fe3fa8e0f14c87
+msgid "**Average Cost**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 3e5061ff1fd041d9b8c21bbcb9298a7a
+msgid ""
+"Read-only metric calculating the moving average inventory valuation cost "
+"per unit for this lot."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 8e62a588902a4b5fad02a2966770f29c
+msgid ""
+"Standard cost price per unit used for inventory asset accounting and COGS"
+" calculations."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: b4cbb6cd0da34a1d9bc6c9759ae35899
+msgid "**Description Tab**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 8d9825d7d87d41cba866699afd2aba8d
+msgid ""
+"Notebook tab containing a freeform text area for recording batch quality "
+"certificates, supplier notes, or storage instructions."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:109
+#: 26890552eba346089187fb2aedfd465d
+msgid "5.2 Form Smart Buttons"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 9489ff8020f640fdbf6f211570f19fde
+msgid "**Location**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 725d958aedad47bca94159e1973eb4ae
+msgid ""
+"Opens the specific internal warehouse storage bin or shelf location "
+"holding this unit."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 457ee09ab5b54d53a68d49bc32e62458
+msgid "**Traceability**"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md
+#: 19b169bec486434fb5408cd3920d03dc
+msgid ""
+"Generates the full upstream and downstream movement report across "
+"purchase orders, receipts, and delivery orders."
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:118
+#: 502f1b6eb21c46508fff3f45a1169933
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:120
+#: 6e0f01a490c24cd8a63ed14b865188d8
+msgid ""
+"[Manage Product Catalog and Inventory Levels](../task-guides/05-manage-"
+"product-catalog-and-inventory-levels.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:121
+#: c03331950e2b417eb92d5d50a83a83e0
+msgid ""
+"[Manage Lot and Serial Number Traceability](../task-guides/06-manage-lot-"
+"and-serial-number-traceability.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:122
+#: 5bed8b9b84a1482188522961dbf0984c
+msgid ""
+"[Warehouse Operations and Transfer Field Definitions](./01-warehouse-"
+"operations-and-transfer-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:123
+#: 92460485bb8e4c898b8f69f5ad6e74d1
+msgid ""
+"[Replenishment and Reordering Rules Field Definitions](./04"
+"-replenishment-and-reordering-rules-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:124
+#: a9ee60d204ca4ee2bec1042ae9ad7e6a
+msgid ""
+"[Understanding Double-Entry Inventory and Stock Flows](../core-"
+"concepts/01-understanding-double-entry-inventory-and-stock-flows.md)"
+msgstr ""
+

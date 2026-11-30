@@ -1,0 +1,1899 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:1
+#: 14e4f4bd6cae44289cf6881efb347a37
+msgid "Generate Financial Reports and Trial Balance"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:3
+#: 5e432db291b0483aab4982787fbf7c8c
+msgid ""
+"Generate, filter, analyze, and export core financial statements, "
+"including the Profit and Loss (P&L) Statement, Balance Sheet, Trial "
+"Balance, General Ledger, and Aged Partner Balances, in CURQ Accounting."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:6
+#: e2d50bd998834d96ab41dbe57b431030
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:7
+#: 7b00145c4e774b6385b1c345e017b291
+msgid ""
+"Ensure regular journal entries, customer invoices, vendor bills, and bank"
+" statements are posted and reconciled in your general ledger."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:8
+#: 2911498f4a214b21a6646b60feaee658
+msgid ""
+"Verify your Chart of Accounts hierarchy is properly configured with "
+"assigned account types *(Asset, Liability, Equity, Income, Expense)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:9
+#: 96819ecda26d4ff48f0d95d0b8ef0573
+msgid ""
+"Confirm periodic adjustments *(such as depreciation entries from "
+"[**Manage Fixed Assets and Depreciation**](./06-manage-fixed-assets-and-"
+"depreciation.md) and accruals from [**Create Manual Journal "
+"Entries**](./05-create-manual-journal-entries.md))* are posted for the "
+"target reporting period."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:10
+#: 8dd384f8896f40948145797e03f07016
+msgid ""
+"Check that your user account has **Billing Administrator** or "
+"**Accountant** access rights in CURQ."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:14
+#: 81c2330426804aa4aa24523413a87d2c
+msgid "1. Core Financial Statements"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:16
+#: f05b013913ec46c799f4b0019d9100b8
+msgid "1.1 Generate and Analyze the Profit and Loss (P&L) Statement"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:18
+#: 07cb705040484592b77730ae75945566
+msgid ""
+"The Profit and Loss report *(Income Statement)* evaluates your business "
+"profitability by calculating total revenues against operational costs and"
+" expenses across a specified time horizon."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:20
+#: b78369bc047b43ab9da3c84266548dcd
+msgid "Open the **Accounting** application from your main dashboard."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:21
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:58
+#: 518cb312eae244ce8e4cfac24ecfb5e5 ebdee76b7fa84046bbe4752b08518569
+msgid "In the top navigation bar, select **Reporting > MIS Reports**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:22
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:59
+#: 125c6f11a1194ac58c1a7dd074e7f598 cab1d6a9ab1b4f38abd93d8d79b283cb
+msgid "In the upper-left action bar, click **+ New**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:24
+#: 45ce37cd67a94de493cca1e5339f9988
+msgid "![Blank MIS Report creation form](../media/060.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:24
+#: 361b9e60cc8e4e919d045503f9303847
+msgid "Blank MIS Report creation form"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:26
+#: 2456f7e3c6dc409fbe8553824e50bc1b
+msgid "In the **Template** field, select **`NL RGS Profit Loss`**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:28
+#: 248a7dcf7fc748bc94c2ca7c54353b9a
+msgid ""
+"![Search Template dialog showing NL RGS Profit Loss and NL RGS Balance "
+"Sheet templates](../media/061.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:28
+#: a6f1b9ce0de14c09a1820dcbf0f507c1
+msgid ""
+"Search Template dialog showing NL RGS Profit Loss and NL RGS Balance "
+"Sheet templates"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:30
+#: 77a12f10e774433dbfe2eb47d7fcbb8b
+msgid "Configure the report parameters:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:31
+#: 9f897e4199594055996feacce34e88f1
+msgid ""
+"**Name**: Enter a clear descriptive title *(e.g., `P&L October 2026` or "
+"`Profit and Loss 2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:32
+#: eb2e2ad1ae7645b7aa0b895a822e1b61
+msgid ""
+"**From / To**: Specify the reporting boundaries *(e.g., `10/01/2026` to "
+"`10/31/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:33
+#: 71f1761f1c8740a9b406362457ef8ffc
+msgid ""
+"**Target Moves**: Ensure **All Posted Entries** is selected under the "
+"**Filters** tab to evaluate only validated legal records."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:34
+#: c50c5eb092c84c86ba4aedbcf61982ef
+msgid ""
+"**Comparison Mode**: *(Optional)* Enable this checkbox to compare against"
+" a prior financial period or budget."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:36
+#: 73f9e25644f14900aee3e78933a5eb38
+msgid ""
+"![Configured MIS Report with NL RGS Profit Loss template and October 2026"
+" date boundaries](../media/062.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:36
+#: 168d17b5c3f84fbab15b301b5bbd80f0
+msgid ""
+"Configured MIS Report with NL RGS Profit Loss template and October 2026 "
+"date boundaries"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:37
+#: 3ecf39e7c28c4fc187f1fd0d360e6a92
+msgid ""
+"In the top-right action bar, click **Preview** to render the statement on"
+" screen *(or click **Print** for a PDF and **Export** for XLSX)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:39
+#: 47bd5b214396482ca7ef6abf1930b9bd
+msgid ""
+"![Generated Profit and Loss statement showing revenue, COGS, "
+"depreciation, and net result](../media/063.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:39
+#: 72102a53e5194abf818376b6b73635bf
+msgid ""
+"Generated Profit and Loss statement showing revenue, COGS, depreciation, "
+"and net result"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:41
+#: c891e89922084f0089954a2c4a40e44f
+msgid "Analyze the core financial lines:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:42
+#: ca35f845e0a3456991f94ab2b1605851
+msgid ""
+"**Netto-omzet (Net Revenue)**: Gross sales revenue posted to income "
+"accounts *(e.g., `8001010 Netto-omzet uit leveringen geproduceerde "
+"goederen` for `€ 1,517.20`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:43
+#: 0f24b34f3242468f9341cfc6ecccb0bb
+msgid ""
+"**Kostprijs van de Omzet (COGS)**: Direct merchandise acquisition costs "
+"*(e.g., `7001010 Kosten van grond- en hulpstoffen` for `-€ 99.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:44
+#: fc3bc2c8526f435296451472d1683585
+msgid ""
+"**Totaal Bruto-bedrijfsresultaat (Gross Operating Profit)**: Total "
+"revenue minus procurement cost *(computed at `€ 1,418.20`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:45
+#: 2e994c2ffbc84872b6c1f3831b332cae
+msgid ""
+"**Afschrijvingen op materiële vaste activa (Depreciation)**: Monthly "
+"amortization charge *(e.g., `4102090 Afschrijvingen inventaris` for `-€ "
+"40.99` from voucher `DEPR/2026/10/0001`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:46
+#: 7192b66560ac46e6a7b72e64afb9c927
+msgid ""
+"**Administratieve lasten (Operating Overhead)**: Banking charges and "
+"general administrative expenses *(e.g., `4210040 Bankkosten` for `-€ "
+"15.00`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:47
+#: 3d8c770194bf4f548d219cabe31edd36
+msgid ""
+"**Bedrijfsresultaat / Resultaat na belastingen (Net Operating Profit)**: "
+"The final bottom-line earnings for the period *(computed at `€ "
+"1,362.21`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:48
+#: ce424eeb213f4e519e959bde4e950f08
+msgid ""
+"*(Optional)* Click **+ Add to dashboard** in the top action bar to pin "
+"this live reporting widget directly onto your main Accounting dashboard."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:50
+#: 657837b386f84b06870c7a944f1824c3
+msgid ""
+"**Note:** To trace any figure directly back to source documents, click on"
+" the individual ledger account row *(e.g., `4102090`)* to unfold the "
+"underlying journal entries."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:54
+#: 4cbe6455608e47b7b783298a145c94ca
+msgid "1.2 Generate and Review the Balance Sheet"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:56
+#: 9451df81c78746b1995259118dbc0dc3
+msgid ""
+"The Balance Sheet provides a cumulative snapshot of your company's "
+"financial position at a single point in time, verifying that total assets"
+" equal total liabilities and owner equity."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:60
+#: d846d72df35f47dead2dc93c0e5077e2
+msgid "In the **Template** field, select **`NL RGS Balance Sheet`**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:61
+#: 7e06d4dcc4f542b2b442f989d58bd1c6
+msgid "Configure the balance cutoff parameters:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:62
+#: f67d21b8dd694911aa10bed4d025da4f
+msgid ""
+"**Name**: Enter a descriptive title *(e.g., `Balance Sheet October 2026` "
+"or `Balans per 31-10-2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:63
+#: 7b9a9c122c64454b84704cab1629a475
+msgid ""
+"**To**: Enter the cutoff date *(e.g., `10/31/2026`)*. Leave **From** "
+"blank or set to `01/01/2026` *(because the Balance Sheet is cumulative "
+"from company inception, all historical postings up to the cutoff date are"
+" aggregated)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:64
+#: 62c7fa714e9d468682fe173f8a17f94e
+msgid "**Target Moves**: Select **All Posted Entries** under the **Filters** tab."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:66
+#: 0b1ccf6708344d6da358a9743c5f598b
+msgid ""
+"![Configuring Balance Sheet in MIS Reports with NL RGS Balance Sheet "
+"template](../media/064.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:66
+#: 2312dbf402ac41b9abc4760c8cd653bc
+msgid ""
+"Configuring Balance Sheet in MIS Reports with NL RGS Balance Sheet "
+"template"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:68
+#: 3be4185221df4109b4f03f73b59d4bd1
+msgid ""
+"In the top-right action bar, click **Preview** to render the balance "
+"sheet on screen *(or click **Print** for PDF and **Export** for XLSX)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:70
+#: 7dbb7b95ea2c4285855c63aeedd74c47
+msgid ""
+"![Generated Balance Sheet showing Activa, Passiva, and equity "
+"balances](../media/065.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:70
+#: 5efbe9efcca6440499e4844a78914822
+msgid "Generated Balance Sheet showing Activa, Passiva, and equity balances"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:72
+#: 37b590b90c3646409febe9b3cf023b16
+msgid "Inspect the fundamental accounting sections:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:73
+#: 94eb53c7ad7047b991882fd4952e8e7c
+msgid ""
+"**Materiële vaste activa (Fixed Assets)**: Total capitalized assets net "
+"of cumulative amortizations *(computed at `€ 1,159.01`)*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:74
+#: c562cefebe1b426c9402230161f8de53
+msgid ""
+"`0215010 Verkrijgings- of vervaardigingsprijs inventaris`: `€ 1,200.00` "
+"gross acquisition cost."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:75
+#: ff078390cce34ca4aa22844734836c46
+msgid ""
+"`0215020 Cumulatieve afschrijvingen en waardeverminderingen inventaris`: "
+"`-€ 40.99` contra-asset amortization."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:76
+#: d7bfe9b18d3449e3a8fa4921c6a4a2a2
+msgid ""
+"**Vorderingen (Receivables)**: Total outstanding short-term claims "
+"*(computed at `€ 1,439.36`)*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:77
+#: 1eb488756e604a008cdf6ecf89227c4d
+msgid ""
+"`1101010 Handelsdebiteuren nominaal`: `€ 1,166.57` in open customer "
+"invoices."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:78
+#: 0ad6b4a2001f4da4ae8a1bc12179351a
+msgid ""
+"`1102010.20 Voorbelasting hoog`: `€ 252.00` reclaimable purchase VAT from"
+" vendor bills."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:79
+#: 25c069dc4388490dab70b7769b497980
+msgid "`1102010.28 Voorbelasting hoog buiten EU`: `€ 20.79`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:80
+#: 8e7ba897b25e43b1af59f7fd4ee101a8
+msgid ""
+"**Liquide middelen (Liquid Assets)**: Cash and bank liquidity *(computed "
+"at `€ 8,393.00`)*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:81
+#: 7f7a30aac6524f95aa8c6beedc04bf51
+msgid "`1001010 Kas`: `€ 50.00` in petty cash."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:82
+#: 638216d6f79e4dcdbef5ece7e3556809
+msgid ""
+"`1002010 Rekening-courant bank`: `€ 8,343.00` in operating bank accounts "
+"*(reflecting the € 8,000 opening migration balance plus customer "
+"collections minus bank charges)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:83
+#: 34c3f7f3f9234eaebf95811afcc99c4b
+#, python-brace-format
+msgid ""
+"**Totaal Activa (Total Assets)**: Sum of fixed assets, receivables, and "
+"liquid funds: $$\\text{Total Activa} = € 1,159.01 + € 1,439.36 + € "
+"8,393.00 = \\mathbf{€ 10,991.37}$$"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:85
+#: b63dcd52b2c04e0ebec0258c602bc5e0
+msgid "**Passiva en Eigen vermogen (Liabilities and Equity)**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:86
+#: 771c1e97fcc24827ad70fd04679f44c9
+msgid ""
+"`Groepsvermogen - Eigen vermogen - Kapitaal`: `-€ 9,362.21` "
+"*(representing `€ 8,000.00` in common share capital `0501010` plus `€ "
+"1,362.21` in current-year net operating profit transferred dynamically "
+"from the P&L)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:87
+#: a5a70c6b40494ecaa1bd887066a74510
+msgid ""
+"Remaining liabilities balance out accounts payable and tax obligations to"
+" maintain mathematical equilibrium."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:89
+#: 83d2f2c118bb4896a695c034ba1e6c09
+#, python-brace-format
+msgid ""
+"**Important:** In Dutch RGS double-entry presentations, credit balances "
+"*(Equity and Liabilities)* appear with opposite sign convention to "
+"reflect credit polarity against debit assets, perfectly balancing "
+"$\\text{Total Activa} = \\text{Total Passiva}$."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:93
+#: 2242ffc1fc8e4eac9e3bdaa1276fe035
+msgid "1.3 Run the Trial Balance to Verify Ledger Equilibrium"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:95
+#: 99ef755972874835b3920e6d0c0c0d3c
+msgid ""
+"The Trial Balance *(Proef- en saldibalans)* lists every general ledger "
+"account that contains an opening balance or transaction activity during "
+"the selected period. It is the primary tool used by auditors to verify "
+"that total debits strictly equal total credits."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:97
+#: 4835163924e7409a825f02dd2ca08cfb
+msgid ""
+"In the top navigation bar, select **Reporting > Trial Balance** *(under "
+"the **OCA accounting reports** section)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:99
+#: 977138650f3a494d9c3310f516aab25e
+msgid "![Trial Balance setup wizard initial dialog](../media/066.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:99
+#: 87178c47c2644e1395239e293cf84d85
+msgid "Trial Balance setup wizard initial dialog"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:101
+#: 6693c53d681b4e82856667efed3e4b09
+msgid "In the report setup dialog, configure the extraction criteria:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:102
+#: 556fe6560518447493eb76f61a9d43ce
+msgid ""
+"**Date Range**: Select `Y 2026` *(or specify **Date From** `01/01/2026` "
+"to **Date To** `10/31/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:103
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:178
+#: 7686ef1910d34b2e84ef61fc98128939 ddd1d62a50b247e6b6b292640d7fd9dc
+msgid "**Target Moves**: Select **All Posted Entries**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:104
+#: 6821e79785db413d95b3f10d7e4a08b5
+msgid ""
+"**Hide accounts at 0**: Enable this checkbox to suppress dormant ledger "
+"accounts with zero activity."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:105
+#: 1946464e5e5c4abfbadd3505db69a40f
+msgid ""
+"**Show hierarchy**: Enable this checkbox to group accounts by Dutch RGS "
+"classification *(e.g., `0215 Inventaris`, `1002 Tegoeden op "
+"bankgirorekeningen`, `1101 Handelsdebiteuren`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:107
+#: 304287b1fdcf498b91c66cc7b5910fc5
+msgid ""
+"![Trial Balance setup wizard with fiscal year 2026 dates and hierarchy "
+"enabled](../media/067.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:107
+#: 64ab7e58d26e45a29baea8df2dc1712b
+msgid ""
+"Trial Balance setup wizard with fiscal year 2026 dates and hierarchy "
+"enabled"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:109
+#: a90fc77090c4454bb533503c0dc52188
+msgid ""
+"In the lower-left corner of the dialog, click the blue **View** button "
+"*(or click **Export PDF** / **Export XLSX** to generate downloadable "
+"files)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:111
+#: 0c25bd9d603e4138ae77c7a73bbe75fe
+msgid ""
+"![Generated Trial Balance report showing initial balances, period debits,"
+" credits, and ending balances](../media/068.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:111
+#: d638b51a8ba64814883049cc59ab2ed4
+msgid ""
+"Generated Trial Balance report showing initial balances, period debits, "
+"credits, and ending balances"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:113
+#: a4b6f605e713477493c915494938da2c
+msgid "Analyze the ledger account movement columns:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:114
+#: 567a05e4e63542978a7c2a469e0331d5
+msgid ""
+"**Initial balance**: Historical balance brought forward before the start "
+"date *(e.g., `1002010 Rekening-courant bank` carries `€ 8,000.00` and "
+"`0501010 Normale aandelen` carries `-€ 8,000.00` from the system opening "
+"migration entry)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:115
+#: b1facd7b27554099886ddf598d3cefd4
+msgid ""
+"**Debit**: Total debit movement posted across the period *(e.g., `€ "
+"1,200.00` in `0215010 Inventaris` for hardware additions)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:116
+#: f0b09a8f581348ebb4e4372e8107b25b
+msgid ""
+"**Credit**: Total credit movement posted across the period *(e.g., `€ "
+"40.99` in `0215020 Cumulatieve afschrijvingen` for accumulated "
+"depreciation)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:117
+#: 3d7861c3ea2046f3a4cf1f9bb6fd8b8a
+#, python-brace-format
+msgid ""
+"**Period balance**: Net movement for the selected interval "
+"($\\text{Debit} - \\text{Credit}$)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:118
+#: 600eba378d8e4fb29d699aac76a306e1
+#, python-brace-format
+msgid ""
+"**Ending balance**: Cumulative closing balance as of the cutoff date "
+"($\\text{Initial balance} + \\text{Period balance}$)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:119
+#: e776892071c8401681cf1f521c60609d
+msgid "Verify key operational reconciliation rows:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:120
+#: f9fc0bdf3845404596f5a110ebd5a649
+msgid ""
+"**Cash and Bank Liquidity**: `1002010 Rekening-courant bank` shows an "
+"ending balance of `€ 8,343.00`, and `1001010 Kas` shows `€ 50.00`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:121
+#: eda17bd57ea14fb4a0d1fc1430ab656e
+msgid ""
+"**Clearing Accounts**: Internal transfer transit account `1003010 "
+"Stortingen onderweg` shows Debit `€ 150.00` and Credit `€ 150.00` with an"
+" ending balance of `€ 0.00`, confirming complete clearing."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:122
+#: 1a04a0f7d9f6499684dd9b76e4189b40
+msgid ""
+"**Open Customer Debt**: `1101010 Handelsdebiteuren nominaal` shows an "
+"outstanding balance of `€ 1,166.57`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:123
+#: eeabcf5c69494f01924f60aab65b01a9
+msgid ""
+"**Open Supplier Liabilities**: `1203010 Handelscrediteuren nominaal` "
+"shows an outstanding liability of `-€ 1,551.00`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:124
+#: cb1027ffa0f540a087d83bd14cfcd2ea
+msgid "Inspect the grand total row at the bottom of the table:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:125
+#: b382e7e589924629ab3d35590a04d3f6
+msgid "Confirm that **Total Debits** strictly equal **Total Credits**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:126
+#: cad2f18d5555411db040b3f512a2f771
+msgid ""
+"When total debits and credits balance, double-entry equilibrium across "
+"the general ledger is verified."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:130
+#: 9482db830a0e4a7d8ae5b2a1628764a1
+msgid "2. Drill Down into Detailed Transactions Using the General Ledger"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:132
+#: a2230a19ac1545aeba64d2b1c8a33c49
+msgid ""
+"When reviewing ledger accounts or preparing for external audit inquiries,"
+" the General Ledger report reveals every individual journal entry line "
+"that contributed to an account balance."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:134
+#: 5c5a92aaab6c47109fe9c31a668aba39
+msgid ""
+"In the top navigation bar, select **Reporting > General Ledger** *(under "
+"the **OCA accounting reports** section)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:135
+#: 6737ffdd22de4890b46c1f31b8e7ea39
+msgid "In the setup dialog, configure your extraction parameters:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:136
+#: 5b5e0d4b024a4877b98f4f6145edfc9f
+msgid ""
+"**Date From / Date To**: Set boundaries covering the target audit period "
+"*(e.g., `01/01/2026` to `10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:137
+#: 2752a3ba2c354317a5f176a7bab38cf2
+msgid ""
+"**Grouped By**: Select grouping hierarchy *(e.g., `Partners` to aggregate"
+" transactions by debtor/creditor, or standard account sequence)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:138
+#: e1bff9befa114c1596a34f70c99b0d78
+msgid ""
+"**Activate centralization**: Check to summarize dense journal activity "
+"into periodic summary lines."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:139
+#: 8e182767fa8a43cdb4be686f55b545d8
+msgid ""
+"**Target Moves**: Select **All Posted Entries** *(or **All Entries** to "
+"include draft bookings)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:140
+#: 15b6c138c8dd41c9bd1b632145ebe2b9
+msgid ""
+"**Show foreign currency / Show Analytic Account**: Check to display "
+"multicurrency valuations and operational cost-center tags."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:141
+#: 862cbe5445814e3dafc63fab82ef9689
+msgid ""
+"**Filter accounts / Filter partners**: Use the filter tabs to isolate "
+"specific sub-ledgers *(e.g., `Receivable Accounts Only` or `Payable "
+"Accounts Only`)* or specific counterparties *(e.g., `Acme "
+"Technologies`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:143
+#: 901c9d57f4d04640bc5a81386b8f4e99
+msgid ""
+"![General Ledger wizard setup dialog showing partner grouping, "
+"centralization, and account filter tabs](../media/194.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:143
+#: 620ebf724e424b31bf6c3260fc074349
+msgid ""
+"General Ledger wizard setup dialog showing partner grouping, "
+"centralization, and account filter tabs"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:145
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:186
+#: 03a2475add9a4186827ffdfca709530c ee57cadb451142e58da481b94a85ad00
+msgid ""
+"In the lower-left corner of the dialog, click the blue **View** button "
+"*(or click **Export PDF** / **Export XLSX**)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:147
+#: ac59a4579e5843349f30381529824623
+msgid ""
+"![Generated General Ledger report showing chronological transaction lines"
+" and running cumulative balances](../media/070.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:147
+#: fff52afefef148aaa4ec40b45d114bd9
+msgid ""
+"Generated General Ledger report showing chronological transaction lines "
+"and running cumulative balances"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:149
+#: e30807f7ccb743d3a81d8137229d3c8c
+msgid ""
+"Unfold individual accounts to audit transactions, debit/credit totals, "
+"and running cumulative balances:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:151
+#: cde4b6053f564b818eab76c7f97e67e1
+msgid "![General Ledger parameters and account unfold](../media/069.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:151
+#: 9e3766c2b8d64d729d95d0fce797d76d
+msgid "General Ledger parameters and account unfold"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:153
+#: 865b216bb77f41c0b3b1fdfb9b0ba67d
+msgid ""
+"For detailed specifications of all report parameters and column "
+"definitions, see [**OCA General Ledger Report Wizard Field Definitions"
+"**](../settings-and-fields/05-fixed-assets-and-financial-reports-field-"
+"definitions.md#16-oca-general-ledger-report-setup-wizard-fields)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:155
+#: 6f419a2b18d24372bb6486ee7d3312fa
+msgid "Analyze the detailed transaction lines for each ledger account:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:156
+#: 42f3f4b8b32547c8b4a5e26e26b89775
+msgid "**`0215010 Verkrijgings- of vervaardigingsprijs inventaris`**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:157
+#: a7e1d8363e43493cb40bebce06a715e0
+msgid ""
+"Lists voucher `BILL/2026/10/0002` posted on `10/29/2026` for partner "
+"`Acme Technologies` (`INV-ACME-001 - Fair Phone 5 (Black)`), posting a "
+"debit of `€ 1,200.00` to establish the fixed asset acquisition cost."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:158
+#: 40f992a405194bbb932f269477cf03cb
+msgid ""
+"**`0215020 Cumulatieve afschrijvingen en waardeverminderingen "
+"inventaris`**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:159
+#: f6250289e71f4ee488ae170ca7301c9d
+msgid ""
+"Lists voucher `DEPR/2026/10/0001` posted on `10/31/2026` for `Fairphone 5"
+" Test Devices - QA Lab`, posting a credit of `€ 40.99` to record the "
+"October depreciation charge."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:160
+#: 3ef96706ddac4c639ccd3b90b5532283
+msgid "**`0501010 Normale aandelen aandelenkapitaal`**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:161
+#: 527b377e46dc459fa9f7f7230e9fc7fa
+msgid ""
+"Shows the opening migration balance of `-€ 8,000.00` in common share "
+"capital."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:162
+#: 452463dd5c3f4097974f2f8e926c59f1
+msgid "**`1001010 Kas`**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:163
+#: c087df0fc8d14f5fbc1f55c73269d81b
+msgid ""
+"Lists voucher `CSH1/2026/00001` posted on `10/28/2026` (`Cash received "
+"from Bank`), posting a debit of `€ 50.00`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:164
+#: 345d3afad02546cdb8a79a6b68a827e2
+msgid "**`1002010 Rekening-courant bank`**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:165
+#: 662e59e1d33246fbb164798549a83fff
+msgid "Shows opening balance of `€ 8,000.00`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:166
+#: 80451c07509f47e5a44059faca817fd5
+msgid ""
+"Chronologically tracks customer invoice receipts (`BNK1/2026/00001` for "
+"`+€ 199.00` and `BNK1/2026/00002` for `+€ 209.00`), monthly bank service "
+"fees (`BNK1/2026/00003` for `-€ 15.00`), and cash replenishment "
+"(`BNK1/2026/00004` for `-€ 50.00`), arriving at the final running balance"
+" of `€ 8,343.00`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:167
+#: f748e587b7734177a31e2d5ef1f76129
+msgid ""
+"Click on any entry hyperlink *(e.g., `BILL/2026/10/0002` or "
+"`DEPR/2026/10/0001`)* to open the originating source voucher directly."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:171
+#: 68102b10455b40c0b331098dc3277d35
+msgid "3. Monitor Overdue Balances with Aged Partner Balance"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:173
+#: 9ae0e20c35c8461f911c7245893bba68
+msgid ""
+"The Aged Partner Balance report categorizes unpaid customer invoices "
+"*(Aged Receivables)* and outstanding supplier bills *(Aged Payables)* "
+"into standardized aging buckets to assist with credit control and "
+"liquidity planning."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:175
+#: a7c203bf0c094d16a8312e340ceab7c7
+msgid ""
+"In the top navigation bar, select **Reporting > Aged Partner Balance** "
+"*(under the **OCA accounting reports** section)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:176
+#: 5ef2abafceb54ec6890f4e248391e4f9
+msgid "Configure aging parameters:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:177
+#: 647e7b0851d74ca1bd9fa82a90ed458f
+msgid ""
+"**Date At**: Select the cutoff evaluation date *(e.g., `10/29/2026` or "
+"`10/31/2026`)*. All overdue days are calculated relative to this date."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:179
+#: 05ea69a641344bef88ebd42106c63676
+msgid "**Filter accounts / Account Type**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:180
+#: 1f8491beddcb4ed1b628e012b6e6ad95
+msgid ""
+"Select `1101010 Handelsdebiteuren nominaal` *(or check **Receivable "
+"Accounts Only**)* to evaluate customer receivables."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:181
+#: c0d494d34a194817b8830fb037c2927e
+msgid ""
+"Select `1203010 Handelscrediteuren nominaal` *(or check **Payable "
+"Accounts Only**)* to evaluate vendor liabilities."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:182
+#: f4ea10e6375e47078525feec9be689fe
+msgid ""
+"**Show Move Line Details**: **Check this box** to expand individual open "
+"invoices and bills with their due dates and remaining balances."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:184
+#: 928c86346ab045bd9e3e2bf51aa467d3
+msgid ""
+"![Aged Partner Balance configuration dialog with customer receivable "
+"account and line details enabled](../media/071.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:184
+#: eaa7985d388f483abd8c0e179ed9a1aa
+msgid ""
+"Aged Partner Balance configuration dialog with customer receivable "
+"account and line details enabled"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:188
+#: 23769eae9c694fb8a9feb4b9d2fa62a2
+msgid ""
+"![Generated Aged Partner Balance report showing customer invoice aging "
+"brackets and residual amounts](../media/072.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:188
+#: 05db9b3821b34de88ecd79c2ade7d3ae
+msgid ""
+"Generated Aged Partner Balance report showing customer invoice aging "
+"brackets and residual amounts"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:190
+#: 91adecd6bc1e44a398362b9115f3a5ef
+msgid "Review customer exposure and aging brackets:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:191
+#: 10d6d431a5e542878ce872f679e98a34
+msgid "**Partner: `Acme Technologies`**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:192
+#: baeab2533d574c0e92f415bb5d01082a
+msgid "Open Invoice: `INV/2026/00004`"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:193
+#: ee647f4fd04d447c8de0a599498da8ff
+msgid "Due Date: `10/25/2026`"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:194
+#: f829892831b34d58a7cdf5184adb8e49
+msgid "Residual Balance: `€ 836.00`"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:195
+#: 25582fc5036149d88005e7e97378e375
+msgid ""
+"Aging Classification: Placed in the **`Age <= 30 d.`** column *(4 days "
+"overdue)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:196
+#: 650807d038fd4b2b9ae52e6f614761e6
+msgid "**Partner: `John Doe`**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:197
+#: 65046ae62b914a16b7efb757ec078632
+msgid ""
+"Open Invoice `INV/2026/00002` (Due `10/18/2026`): `€ 77.68` residual in "
+"`Age <= 30 d.`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:198
+#: 600718ebf6eb4c558d02fc370baab0ec
+msgid ""
+"Open Invoice `INV/2026/00001` (Due `10/18/2026`): `€ 252.89` residual in "
+"`Age <= 30 d.`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:199
+#: b5ccd4a9c3e349f4af922d4c4d9980ac
+msgid "Cumulative Partner Balance: `€ 330.57`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:200
+#: 60963cdf61284218a5eea3efa0d0dd4d
+msgid "**Total Accounts Receivable Exposure**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:201
+#: 52dbec8d3cdb4efab949b6d7d35eaa2f
+msgid ""
+"**`Total`**: `€ 1,166.57` (100.0% within the `Age <= 30 d.` bracket, with"
+" `€ 0.00` in older delinquency buckets)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:202
+#: b5e31275d4d34a2a91574e87927dd39c
+msgid ""
+"This total reconciles exactly against the `1101010` balance on the Trial "
+"Balance and Balance Sheet."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:206
+#: f6c52909a90943f299141fc9564d8c6b
+msgid "4. Audit Statutory Journals with the Journal Ledger (OCA)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:208
+#: 8255ff90987842ba8882b4118aff1ab5
+msgid ""
+"The Journal Ledger *(Journalenboek)* compiles a chronological register of"
+" all transactions organized by individual accounting journals *(Sales, "
+"Purchases, Bank, Cash, and Miscellaneous Operations)*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:210
+#: 1cd49ef150684bcc84c617f5d32a5379
+msgid ""
+"In the top navigation bar, select **Reporting > OCA accounting reports > "
+"Journal Ledger** *(or **Reporting > Journal Ledger**)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:211
+#: 35901ba1a58544feab6e64de079be10d
+msgid "In the setup wizard dialog, configure the journal audit parameters:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:213
+#: f5c3bacd2b6947689d861be3d1ef4783
+msgid ""
+"![Journal Ledger setup wizard dialog showing periods, move targets, entry"
+" sorting, and journal selectors](../media/195.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:213
+#: aa8e9b9df8e542488ebce239c57d8958
+msgid ""
+"Journal Ledger setup wizard dialog showing periods, move targets, entry "
+"sorting, and journal selectors"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:215
+#: 169b459597f642c197e4be9e16bb9ffc
+msgid "**Periods**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:216
+#: 1f15a262ddf4453f831cb7a8e2c09540
+msgid ""
+"**Date range**: Select a preset reporting timeframe or leave blank for "
+"custom bounds."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:217
+#: 63237d4a6cb5432c92bdb99fd25997e8
+msgid ""
+"**Start date / End date**: Specify the exact accounting dates evaluated "
+"*(e.g., `01/01/2026` to `10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:218
+#: 9434483a51a9483990d8c6697e39b7db
+msgid "**Options**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:219
+#: 54eb020908db43be9a241f4883f7d985
+msgid ""
+"**Move Target**: Restrict results by status: `Posted` *(default for "
+"audited legal reporting)*, `All`, or `Not Posted`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:220
+#: a89357ccaa374227b821b1cc5edad6b5
+msgid ""
+"**Sort entries by**: Order records by `Entry number` *(chronological "
+"sequential voucher numbering)* or date."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:221
+#: b8141e602f394116b986435806196c0a
+msgid ""
+"**Group entries by**: Organize transactions by `Journal` *(standard "
+"practice)* or period."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:222
+#: 7bfce4f4b1ee4d8883b0fb468630727f
+msgid ""
+"**Foreign Currency**: Enable to display transaction values in their "
+"original currency."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:223
+#: 987a441de1af4a1eb16c919ac81de119
+msgid ""
+"**With Account Name**: Enable to print full account descriptive titles "
+"alongside ledger codes."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:224
+#: 1f686237333a4330904673a465c49a3f
+msgid "**Show Auto Sequence**: Displays automated system-assigned sequence keys."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:225
+#: dc0fee179ab14b0184f7bb39dbb1e903
+msgid ""
+"**Label Text Limit**: Adjust label truncation threshold *(defaults to "
+"`40` characters)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:226
+#: e47d2c4c382c4908aed98760e6472649
+msgid "**Journals**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:227
+#: ada95f5e8b21432eb91580acb1f5369e
+msgid ""
+"Select specific sub-ledgers *(e.g., `Customer Invoices`, `Vendor Bills`, "
+"or `Bank`)* or leave blank to evaluate all active journals."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:228
+#: 9cd8dbfb3da94d88820d05f0a2921a7e
+msgid ""
+"In the lower-left action bar, click **View** to render the interactive "
+"on-screen report *(or click **Export PDF** / **Export XLSX**)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:232
+#: c66a4f426f484fdf95ca7ae95331f68b
+msgid "5. Audit Outstanding Receivables and Payables with Open Items (OCA)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:234
+#: 3547588360754cb2a1d6f515dddff61c
+msgid ""
+"The Open Items *(Openstaande posten)* report isolates all unreconciled "
+"journal items across receivable and payable control accounts, providing a"
+" clear list of unsettled invoices, vendor bills, and transit entries:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:236
+#: cb12da4cebaa4193b59c6180bcf4cb11
+msgid ""
+"In the top navigation bar, select **Reporting > OCA accounting reports > "
+"Open Items**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:237
+#: cdfa0d0415a54819b204ddbed2d55635
+msgid ""
+"In the setup wizard dialog, configure the open items extraction "
+"parameters:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:239
+#: eb5c803ad4ef4c87ad15b4e45b3f7f54
+msgid ""
+"![Open Items setup wizard dialog showing date cutoff, partner details "
+"toggle, and account filters](../media/196.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:239
+#: 1731f2c3f7f246b4af5a35082135d95e
+msgid ""
+"Open Items setup wizard dialog showing date cutoff, partner details "
+"toggle, and account filters"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:241
+#: b34063d4b5d449e99dc11ae7c1400657
+msgid ""
+"**Date At**: Enter the evaluation cutoff date *(defaults to current date,"
+" e.g., `11/01/2026`)*. All transactions unreconciled as of this date are "
+"evaluated."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:242
+#: 7570939c485b44a4b11b23f9927899eb
+msgid ""
+"**Date From**: Leave blank to capture all historical unsettled items from"
+" inception, or enter a beginning date to restrict items to a specific "
+"vintage."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:243
+#: 5b443a4d1fa54cdc833763871a7caf18
+msgid ""
+"**Target Moves**: Keep **All Posted Entries** selected to exclude "
+"unconfirmed draft entries."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:244
+#: a422ab6b7b2d4f7a9ba75b03e80e5a7b
+msgid ""
+"**Show Partner Details**: Check this box to display the debtor/creditor "
+"partner name on each item row."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:245
+#: 2461d957e05a46b9a6baa0e2c48bdb40
+msgid ""
+"**Grouped By**: Set to `Partners` to group open items by individual "
+"customer or vendor."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:246
+#: ba1d370e1be14134bb8f73a5d627930f
+msgid ""
+"**Hide account ending balance at 0**: Check to omit accounts that have "
+"zero net unsettled balance."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:247
+#: 9c22755784a149b5b55a1075ba97e726
+msgid ""
+"**Show foreign currency**: Check to view amounts denominated in non-base "
+"currencies."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:248
+#: 839a1725aead4559902ade2feade8ae4
+msgid ""
+"**Filter partners**: Optional filter to restrict output to a specific "
+"debtor or creditor *(e.g., `Acme Technologies`)*. Leave blank to audit "
+"all partners."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:249
+#: ea044be152984fdaad35d3f6faf8e145
+msgid "**Receivable Accounts Only / Payable Accounts Only**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:250
+#: 3a6963c3d2044c2ca71b282384e35106
+msgid ""
+"Check **Receivable Accounts Only** to inspect open customer invoices "
+"*(Account `1101010 Handelsdebiteuren`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:251
+#: 8c66f1cf6dba4562910f499eeb6a5bb5
+msgid ""
+"Check **Payable Accounts Only** to inspect open vendor bills *(Account "
+"`1203010 Handelscrediteuren`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:252
+#: 5bd5d2e9bf6b40d9ae71b38871701033
+msgid ""
+"In the lower-left action bar, click **View** to render the interactive "
+"on-screen statement *(or click **Export PDF** / **Export XLSX**)*:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:254
+#: fbb4add76ff5407b9555e8da89ecc1e3
+msgid ""
+"![Generated Open Items report showing unreconciled customer moves grouped"
+" by partner with original and residual balances](../media/197.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:254
+#: a6c16aeec83e43f78842fc68d7bc7452
+msgid ""
+"Generated Open Items report showing unreconciled customer moves grouped "
+"by partner with original and residual balances"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:256
+#: d6a44a022b614265a57a3363844471f0
+msgid "Analyze the itemized open balances:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:257
+#: beec955c8a4c45e1a83c924f682a6818
+msgid ""
+"**Header Verification**: Confirms `Date at filter` *(e.g., "
+"`01/11/2026`)*, `Target moves filter: All posted entries`, and zero-"
+"balance suppression."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:258
+#: 9f9e8e1723774caa95754a636e0f87d8
+msgid ""
+"**Control Account Grouping**: Gathers all open lines under the designated"
+" control account *(e.g., `1101010 Handelsdebiteuren nominaal`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:259
+#: 69676fab31c240bf85afc7bd1ab654f5
+msgid "**Partner Group: `Acme Technologies`**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:260
+#: c6c4c42f473d48469c86e6676e9d034e
+msgid ""
+"Credit note `RINV/2026/00003` (Dated `29/10/2026`): Open residual credit "
+"of `-€ 209.00`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:261
+#: 79dfec8a53884a7598026dd7bb3c9aad
+msgid ""
+"Recurring invoice `INV/2026/00007` (Dated `30/10/2026`, Due "
+"`14/12/2026`): Open residual debit of `€ 99.00`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:262
+#: 5c5497e1ee4046b1b7330813381f1680
+msgid ""
+"**Partner Ending Balance**: Net credit balance of `-€ 110.00` awaiting "
+"payment matching or refund reconciliation."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:263
+#: a98a01260a334393b93bd24c0e73535f
+msgid "**Partner Group: `John Doe`**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:264
+#: ee598983e2e84d24a2b708d11803001b
+msgid ""
+"Customer invoice `INV/2026/00002` (Due `18/10/2026`): Open residual "
+"balance of `€ 77.68`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:265
+#: fae6f569b77b4bbab611ef116bab45ad
+msgid ""
+"Customer invoice `INV/2026/00001` (Due `18/10/2026`): Open residual "
+"balance of `€ 252.89`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:266
+#: cd64b752f31649baa6688cd24ead9f01
+msgid ""
+"**Partner Ending Balance**: Net outstanding receivable exposure of `€ "
+"280.57`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:267
+#: 7bafbffaa0214f57be0096a0723b9138
+msgid "**Control Account Ending Balance**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:268
+#: 409ea357d2104c98995224751033ba49
+msgid ""
+"Aggregates the combined residual positions across all debtors, reaching a"
+" net ending receivable balance of `€ 170.57`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:272
+#: abecc93f55924f40812b4988f8be197f
+msgid "6. Export Financial Statements to PDF and XLSX"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:274
+#: ba47550a966f47c2ba1171bee4392e0f
+msgid ""
+"Financial statements can be extracted for external statutory filings, "
+"bank financing reviews, board presentations, or detailed analytical "
+"modeling."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:276
+#: 84282f360769430ebdedd67f2182afe1
+msgid ""
+"Open any financial report *(Profit and Loss, Balance Sheet, Trial "
+"Balance, General Ledger, Aged Partner Balance, Journal Ledger, or Open "
+"Items)* and configure your required date filters."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:277
+#: a2b7ed83c2a544168ccb3a8c19a92df3
+msgid "In the top action bar of the report, choose your export action:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:278
+#: 4fc32ca6663647299cc5185085c5877d
+msgid "**Print**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:279
+#: 19ee99c0d5b24df49c9c86f84c4ed204
+msgid ""
+"Generates a formal, printable PDF document formatted with your company "
+"header, legal name, tax registration number, page numbering, and clean "
+"subtotal lines."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:280
+#: 93c9d7dca5244a7781a85cefba3ac057
+msgid ""
+"Best suited for distribution to executive boards, commercial lenders, and"
+" tax consultants."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:281
+#: 10817b1054c94afbbec04da75ea2ddd8
+msgid "**Export**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:282
+#: 9cb2a2b0f9cd4d43b46911e5f79e0e6c
+msgid ""
+"Generates an unformatted Excel spreadsheet (`.xlsx`) preserving raw "
+"numeric figures, formulas, and tabular structures."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:283
+#: 358f4f9536034cada845ceca7dd5c467
+msgid ""
+"Best suited for financial controllers performing variance analysis, pivot"
+" modeling, or importing data into external business intelligence (BI) "
+"systems."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:284
+#: a9eeaf3a6bb8470fb786ac339c89e6c0
+msgid ""
+"Save the downloaded file to your local document management repository or "
+"share directly with your audit team."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:288
+#: 7ea14139a5de46fabf59409c53511865
+msgid "7. Audit and Retrieve Historical Statements via Last Reports Generated"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:290
+#: 4f7860d2228b47f09f70e29ab29da5dc
+msgid ""
+"CURQ automatically archives every compiled MIS report instance, providing"
+" financial controllers with a complete historical audit trail of "
+"management and statutory statements:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:292
+#: 1b9f8b94613b436b92845d7de9834757
+msgid ""
+"In the top navigation bar, select **Accounting > Reporting > MIS "
+"Reporting > Last Reports Generated** *(or **Reporting > Last Reports "
+"Generated**)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:293
+#: ca9fcf7bec3148e88350b4bd54d18b68
+msgid "CURQ displays the archive register:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:295
+#: 6771af1856384fc2924d38341b28814d
+msgid "![Last Reports Generated archive list view](../media/199.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:295
+#: 3d90b0b4c8bb4150bbf7abc608d9b613
+msgid "Last Reports Generated archive list view"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:297
+#: 157252000565482593f653292fae84a3
+msgid "**Name**: The custom identifier assigned to each generated statement."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:298
+#: 0c57c1f7733c40429674f0a5ce988654
+msgid ""
+"**Template**: The architectural reporting model evaluated *(e.g., `NL RGS"
+" Profit Loss`, `NL RGS Balance Sheet`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:299
+#: f652a9f0df6b49d58ef7a417534ef394
+msgid "**Currency**: The accounting currency of the run *(e.g., `EUR`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:300
+#: b7edfa7b7eab4dd289cee31791083aa7
+msgid ""
+"**Target Moves**: Posting status filter applied during generation *(e.g.,"
+" `All Posted Entries`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:301
+#: 0b3dbec64d1746c988480f252ab50137
+msgid "**Pivot Date**: Base evaluation date anchoring comparative periods."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:303
+#: ac8ab00f675c4958b5c12eb860013718
+msgid "To create a new statement instance from the archive, click **+ New**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:305
+#: ffb84d62fdb24bfe8f4476ce7c365fff
+msgid ""
+"![New MIS Report generation form with Filters tab "
+"active](../media/200.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:305
+#: 61a1c21c477e40b69e1602d6f49e6e12
+msgid "New MIS Report generation form with Filters tab active"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:307
+#: b881be0ca5fb4f9698d5899ac9bd8fba
+msgid "Configure the primary statement parameters:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:308
+#: 5831919253214ddab9c0c4abb4249173
+msgid ""
+"**Name**: Enter an identifying title for the report run *(e.g., `P&L "
+"October 2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:309
+#: 59795f1cab6a48ab9110d8b53d7eb6bc
+msgid ""
+"**Template**: Select the underlying financial template *(e.g., `NL RGS "
+"Profit Loss` or `NL RGS Balance Sheet`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:310
+#: 6dac0869c52d479f864619dbca2e4d9a
+msgid ""
+"**Date Range (`From` / `To`)**: Define the accounting period boundaries "
+"*(e.g., `10/01/2026` to `10/31/2026`)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:311
+#: 048c8435fd594d55a5332f3cb918c9e4
+msgid "**Currency**: Defaults to company base currency (`EUR`)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:312
+#: 9fe31b8cce36402b8023dbeac9e66585
+msgid ""
+"**Comparison Mode**: Enable this checkbox to compare against prior "
+"months, previous fiscal years, or operating budgets."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:313
+#: b31c704b57ef47f297dc3e823d9323d7
+msgid ""
+"**Target Moves**: Keep selected on **All Posted Entries** *(recommended)*"
+" to include only legally validated records, or select **All Entries** to "
+"include provisional draft vouchers."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:315
+#: b150e9652fe945379bafb129d799dc6c
+msgid ""
+"![Configured MIS Report instance with NL RGS Profit Loss and October 2026"
+" dates](../media/203.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:315
+#: aa1ba613905e46c0a303896d96c148a3
+msgid ""
+"Configured MIS Report instance with NL RGS Profit Loss and October 2026 "
+"dates"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:317
+#: edd4b4acb09245bb923dcf9a92220d63
+msgid "Select the **Layout** tab to adjust document presentation options:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:319
+#: f8ed05d8666d4a3581ef4dbe44c0f3ac
+msgid "![MIS Report Layout tab options](../media/201.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:319
+#: 170da0ea10d241e5942bddba353ebe81
+msgid "MIS Report Layout tab options"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:321
+#: 6bf807148b854d248960e4bee6b8cba3
+msgid ""
+"**Landscape PDF**: Formats exported PDF files into horizontal "
+"orientation, ensuring broad multi-column statements fit without wrapping "
+"or truncation."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:322
+#: 9181573ee9a1426b83fc4a09e6603290
+msgid ""
+"**Disable account details expansion**: Prevents viewers from unfolding "
+"individual general ledger account lines, restricting report outputs to "
+"summary KPI totals."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:323
+#: 7d370041217146cbb7624e5c814becfd
+msgid ""
+"**Display Columns Description**: Prints descriptive sub-titles beneath "
+"header columns for enhanced reader clarity."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:325
+#: 6611bc292fd14b60bc63402d6db83d1e
+msgid "Select the **Widget** tab to configure dashboard card behavior:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:327
+#: 3bddf4962f284d12b88622efa2cb96a1
+msgid "![MIS Report Widget tab options](../media/202.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:327
+#: c03f31029eb448939560a7c04ac55e03
+msgid "MIS Report Widget tab options"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:329
+#: c2807d5cd18648b9bf73afd5976b6ca3
+msgid ""
+"**Show filters box**: Displays interactive search and filter controls "
+"directly above the report card on the Accounting Dashboard *(enabled by "
+"default)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:330
+#: 1032aed14a0547dd91fd9534f08cfcfd
+msgid ""
+"**Filter box search view**: Links a specific search view definition to "
+"provide custom dimensional filters on the dashboard card."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:331
+#: d145bd4795b04b3e9b7c09d11bea51dc
+msgid ""
+"**Show settings button**: Exposes a configuration gear icon on the "
+"dashboard widget card for rapid parameter adjustments."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:332
+#: b8fdf21e38ef442d8490bb06f70e17c3
+msgid ""
+"**Show Pivot Date**: Exposes the pivot evaluation date selector on the "
+"dashboard widget."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:334
+#: c66e44d0788d43ef853851947e9cb4da
+msgid "Execute report output actions:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:335
+#: 9f20edbc94f444da9f1c9361ba3681a7
+msgid ""
+"Click the Save icon *(cloud icon next to New)* to commit the report "
+"configuration."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:336
+#: 201a08a5e6554645afabcd7d82b71561
+msgid ""
+"In the top-right toolbar, click **Preview** to render the statement "
+"interactively on screen:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:338
+#: 9ddf38123e0f4a38b077edb75bb06681
+msgid ""
+"![Generated interactive Profit and Loss report preview in Last Reports "
+"Generated](../media/204.png)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:338
+#: 4dfd37ab02d54a90a69a1d63efdcf5ff
+msgid ""
+"Generated interactive Profit and Loss report preview in Last Reports "
+"Generated"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:340
+#: f2129aa3c58144cba4d860cce7363112
+msgid "Analyze the live financial statement lines:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:341
+#: ec1f694381594bdf8e46a82d49b003a1
+msgid ""
+"**Netto-omzet (Net Revenue)**: Total net sales turnover of `€ 630.20`, "
+"comprising goods revenue (`8001010 Netto-omzet uit leveringen "
+"geproduceerde goederen` for `€ 730.20`) offset by deferred revenue "
+"amortization (`8010100 Huuropbrengsten` for `-€ 100.00`)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:342
+#: 82a3908032af4500af216ba41f849332
+msgid ""
+"**Kostprijs van de Omzet (COGS)**: Direct merchandise costs of `-€ "
+"620.98` (`7001010 Kosten van grond- en hulpstoffen`)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:343
+#: d2b3ee39fe9c4c6d8a3a9afa0409ca13
+msgid ""
+"**Totaal Bruto-bedrijfsresultaat (Gross Operating Profit)**: Evaluated at"
+" `€ 9.22`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:344
+#: 15ada0b26a4446e79dc28085fe10cb33
+msgid ""
+"**Afschrijvingen op materiële vaste activa (Depreciation)**: Periodic "
+"asset amortization of `-€ 40.99` (`4102090 Afschrijvingen inventaris`)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:345
+#: f1fd56575faf47ff9fd825d3e2d28907
+msgid ""
+"**Administratieve lasten (Overhead)**: Operational banking charges of `-€"
+" 15.00` (`4210040 Bankkosten`)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:346
+#: c7fabce33f424020890c38cc6a4c25e8
+msgid ""
+"**Bedrijfsresultaat / Resultaat na belastingen (Net Operating Result)**: "
+"Bottom-line operational profit and loss for the period computed at `-€ "
+"46.77`."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:347
+#: 91489bed13cd45c69e680c73818397a3
+msgid "Click **Print** to download a formal PDF document."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:348
+#: bc19ba81d74f40cfac24f2c341681c7f
+msgid "Click **Export** to download an editable Excel spreadsheet (`.xlsx`)."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:349
+#: 9f0b4658853e46bb840c6604066485dc
+msgid ""
+"Click **+ Add to dashboard** to pin this report directly to your "
+"Accounting Dashboard as a real-time financial monitor."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:353
+#: f6483bd03c184932b6c6340e1bec6ea6
+msgid "8. Edge Cases & Discrepancy Troubleshooting"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:355
+#: 9705b522941640a5865f4dec506d12e5
+msgid "**Discrepancy Between Trial Balance and Aged Partner Balance**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:356
+#: 87a99504f7694a14bb3017bf1fb97d19
+msgid ""
+"**Cause:** A manual journal entry was posted directly to an Accounts "
+"Receivable (`1101010 Handelsdebiteuren nominaal`) or Accounts Payable "
+"(`1203010 Handelscrediteuren nominaal`) control account without assigning"
+" a **Partner**, or without reconciling open items."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:357
+#: e77bfa697a2d4699b3e60cf95e26036b
+msgid ""
+"**Resolution:** Never post direct unlinked manual entries to control "
+"accounts. Always record customer/vendor transactions through commercial "
+"invoices, bills, or link the explicit Partner on manual entries."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:358
+#: 5855ccbca9a742e393547db12a4ba38d
+msgid "**Profit and Loss Does Not Match Balance Sheet Current Year Earnings**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:359
+#: 69fc88af1c96430bb5417fbe6c08a48b
+msgid ""
+"**Cause:** The P&L and Balance Sheet were generated using conflicting "
+"date ranges or different **Target Moves** settings *(e.g., P&L included "
+"Draft entries while Balance Sheet was restricted to Posted)*."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:360
+#: 6383b0fc75834c3fb766ac631316d95a
+msgid ""
+"**Resolution:** Align date parameters and ensure both reports use **All "
+"Posted Entries**."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:361
+#: 50d175fbe86a44c09cee7869115c9232
+msgid "**Account Balance Appears with Inverted Sign**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:362
+#: 38d76ac241664574a52c1c2b7dad6a5c
+msgid ""
+"**Cause:** Normal debit accounts *(Assets, Expenses)* show negative "
+"numbers if credit movements exceed debits, indicating unexpected credit "
+"notes, refunds, or misclassified manual postings."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:363
+#: 3fe6555343064e6c8f8e42e405955e4b
+msgid ""
+"**Resolution:** Open the General Ledger for that account, filter by "
+"Credit transactions, and identify the inverted entry."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:364
+#: 9c46986b8e3b4943b844ad134def9742
+msgid "**Unposted Depreciation or Accruals Distorting Period Results**:"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:365
+#: b48f7088afe84ae39f72bd4c9a54f26b
+msgid ""
+"**Cause:** Month-end asset depreciation was computed but not validated, "
+"or recurring prepaid expense adjustments were omitted."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:366
+#: 034e2e773bd1473fa129fdf8acda66d7
+msgid ""
+"**Resolution:** Run **Assets > Compute Assets** as documented in "
+"[**Manage Fixed Assets and Depreciation**](./06-manage-fixed-assets-and-"
+"depreciation.md) before locking the reporting period."
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:370
+#: dc744cf1de494fa9a551dbd4742d3d44
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:372
+#: a9f9376a2b4c465b9bf890898cc9666b
+msgid ""
+"[Manage Lock Dates and Fiscal Year-End Closing](./12-manage-lock-dates-"
+"and-fiscal-year-end-closing.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:373
+#: 374bd51729054da1bbb235fe56ed0a0d
+msgid "[Create Manual Journal Entries](./05-create-manual-journal-entries.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:374
+#: aac7867bc2524dd6bc405c37d63fd28f
+msgid ""
+"[Fixed Assets and Financial Reports Field Definitions](../settings-and-"
+"fields/05-fixed-assets-and-financial-reports-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:375
+#: 9d9b3a7c24134d19a7020f32b4be7d4e
+msgid ""
+"[Understanding Double-Entry Bookkeeping and Journals](../core-concepts/01"
+"-understanding-double-entry-bookkeeping-and-journals.md)"
+msgstr ""
+

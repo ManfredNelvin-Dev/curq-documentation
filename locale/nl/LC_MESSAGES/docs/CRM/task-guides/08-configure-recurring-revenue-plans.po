@@ -1,0 +1,402 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:1
+#: 4cea514f505349b6bb9f7dfddb5f31b2
+msgid "Configure Recurring Revenue Plans"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:3
+#: 917ca58ceb6a4e72b77643192e968e06
+msgid ""
+"Enable subscription tracking, configure recurring billing intervals, and "
+"apply recurring plans to commercial opportunities."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:5
+#: 3e4aae34c25f457db37db5aa3b307134
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:6
+#: 92c0c4f8027f4ceea6451362af4cb2ce
+msgid "Active user account with **CRM / Administrator** rights."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:7
+#: aed66e8f20a54fe387b72900c97c6430
+msgid "Configured base system records and access permissions."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:9
+#: fc149bb797334147b7cddb4563eb4079
+msgid ""
+"**Warning (Configuration Advisory):** Modifying recurring revenue plans "
+"requires administrative privileges. Because misconfiguration can lead to "
+"operational disruptions or workflow errors, configuration by a user "
+"administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:14
+#: 3f70704e0cee4883aa50295bb542745a
+msgid "1. Recurring Revenue Configuration and Assignment"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:16
+#: 333d2ef08d9b494eb7d8ec48f5cdd32a
+msgid "1.1 Enable Recurring Revenues in Settings"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:18
+#: a1ddab4cc1af4397a63ffd8bf6a23fd2
+msgid "Open the **CRM** app from your main dashboard."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:19
+#: bac9fac13c6146e6b2082316d11a700f
+msgid "In the top navigation bar, click **Configuration > Settings**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:20
+#: e2ba0a07171049c5b3ac08337317fd01
+msgid ""
+"Under the **CRM** section, check the box for **Recurring Revenues** "
+"(*\"Define recurring plans and revenues on Opportunities\"*)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:22
+#: 735ed68723d84c33b704d7bc2cd6045e
+msgid ""
+"![CRM settings page highlighting Recurring Revenues "
+"checkbox](../media/059.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:22
+#: 792b68c1b7224574af69cd637f82fe51
+msgid "CRM settings page highlighting Recurring Revenues checkbox"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:24
+#: c0e03341ffef4fcfb17d597e538c6abd
+msgid "Click **Save** in the top left action bar."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:25
+#: 54d9935ff77244f588af67f897469586
+msgid "Once saved, you can access your recurring plans in two ways:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:26
+#: f8fde2946dad4c4689702071e349ec36
+msgid ""
+"Click the **➜ Manage Recurring Plans** shortcut link directly beneath the"
+" setting:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:28
+#: 81b7e24a1ae74eeb9a55157c5a220eab
+msgid ""
+"![CRM settings page highlighting Manage Recurring Plans "
+"button](../media/060.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:28
+#: e5afa7dc2e1e4186a52b133b0a58e100
+msgid "CRM settings page highlighting Manage Recurring Plans button"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:30
+#: 020e1f7e4fde4eeba245f3a725ac486c
+msgid ""
+"Or navigate through the top menu via **Configuration > Recurring Plans** "
+"(located under the **Activities** section):"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:32
+#: f382e948565a4556ad6480a7ee2f7c68
+msgid "![CRM configuration recurring plans menu](../media/061.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:32
+#: ce669c19c2514c2cbf97149276c51036
+msgid "CRM configuration recurring plans menu"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:36
+#: 4787b5e3102d49c9ae700f7176601cc8
+msgid "1.2 Create and Manage Recurring Plans"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:38
+#: 7b7321c666234c87821269bf352ec8cc
+msgid ""
+"Navigate to **Configuration > Recurring Plans** (or click the shortcut "
+"from Settings)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:40
+#: 06d51acd46704a749105e88ef407b95b
+msgid "![CRM Recurring Plans list view](../media/062.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:40
+#: b1cd8dffc7314235b5b3e627aa82c4da
+msgid "CRM Recurring Plans list view"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:42
+#: 8b42d8dbf5cc40f0b3f8469ba3417ab9
+msgid "Review the existing default intervals:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:43
+#: 5162196c757c4c808bf64293c61d0985
+msgid "`Monthly`: 1 month"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:44
+#: 81a139be0b4e4d94be69ef1e771cc008
+msgid "`Yearly`: 12 months"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:45
+#: 5696e18b10274909a6a5688d2cc116cc
+msgid "`Over 3 years`: 36 months"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:46
+#: f15b32e6f05941659ed1fcaced32b7b8
+msgid "`Over 5 years`: 60 months"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:47
+#: 71fe36ea6f39412c962b4f08f1143f6b
+msgid ""
+"Click the purple **+ New** button at the top left of the list to add a "
+"plan."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:48
+#: 1fb41349d96143b1bc924ab650470c62
+msgid "An editable row appears at the bottom of the table:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:50
+#: 0e47da8ab82647ef9a32b3f3f1e54ef5
+msgid "![CRM recurring plans inline create](../media/063.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:50
+#: 3300f450905f4db181815e83cc2861f6
+msgid "CRM recurring plans inline create"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:52
+#: 35ed1c64c56e44e3a5b70cc2536eb792
+msgid ""
+"**Plan Name**: Enter the contract billing frequency (e.g., `Over 10 "
+"years`, `Quarterly Retainer`, or `Bi-annually`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:53
+#: dae66919e37c434f80accb0650933d8a
+msgid ""
+"**# Months**: Enter the number of months the contract period covers "
+"(e.g., `120` for 10 years, `3` for quarterly)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:54
+#: c0370eb8f45343368d35868b89d1efd4
+msgid "Click **Save** in the top left action bar (or press Enter)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:55
+#: c66c6a3a309a4efe85ee8fc46039a142
+msgid ""
+"Drag the 6-dot reorder handle on the far left of any row (highlighted in "
+"red) to reorder how the plans appear in opportunity selection menus."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:57
+#: 62b70b0054b74305aded206b0a99b3be
+msgid "![CRM recurring plans drag reorder handle](../media/064.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:57
+#: 4f8de257ef124b21ba0d56ac96b821b6
+msgid "CRM recurring plans drag reorder handle"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:59
+#: c994a5b2c2c04721b1dd0645e86a6f9f
+msgid ""
+"**Note:** For duration specifications and monthly normalization formulas,"
+" see [**Recurring Revenue Plan Intervals**](../settings-and-fields/03"
+"-activity-types-recurring-plans-and-lost-reasons.md#3-recurring-revenue-"
+"plan-intervals)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:63
+#: 7516cc3079c142439fc27c41bc59b298
+msgid "1.3 Apply Recurring Plans to Opportunities"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:65
+#: a7df9a91b3f24e42a7e38dc3bf9ee2a6
+msgid ""
+"Open any opportunity form in your pipeline Kanban or list view (e.g., "
+"`Custom Desks`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:66
+#: b18754fd6c284a84ab50f4bd7c21658c
+msgid "In the top revenue header, locate the recurring revenue fields:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:68
+#: 5ac0aa389afc42378d6942072963955c
+msgid "![CRM opportunity recurring revenue fields](../media/065.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:68
+#: fd7c0f61e6774dadb57aa157ea3d4ad3
+msgid "CRM opportunity recurring revenue fields"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:70
+#: 789ef31b58394555985997a5259d1991
+msgid "Review the base one-off **Expected Revenue** amount (e.g., `€ 12,500.00`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:71
+#: b4ce0bd9f63048799bae788db67da408
+msgid ""
+"In the recurring revenue amount field, enter the contract installment "
+"value (e.g., `€ 10,000.00`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:72
+#: e5e2bdcb2b4f438d84d89bde2e064996
+msgid ""
+"Click the recurring plan dropdown (highlighted in red) and select your "
+"billing interval (e.g., `Over 10 years`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:73
+#: b6e68bec491041ec9d9f2512791b7368
+msgid ""
+"Save the record. On the pipeline Kanban board, the deal card displays "
+"both one-off and recurring revenue metrics clearly:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:75
+#: bfa3ce02ffaa4b68bf9e4871e0a94f1a
+msgid "![CRM pipeline kanban recurring revenue card](../media/066.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:75
+#: 89967bd75c6e467484a797943357502f
+msgid "CRM pipeline kanban recurring revenue card"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:77
+#: fa0ab3c127d143b59ac020433a40c4ac
+msgid "Example: `€ 12,500.00 + € 10,000.00 Over 10 years`."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:81
+#: 2675052d420b4ee6baaec0da77e3836b
+msgid "2. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:83
+#: 1d8b90fa077142aa8a1e749b03321500
+msgid ""
+"**Archiving a Discontinued Plan**: If a contract duration is retired, "
+"select its row checkbox in **Configuration > Recurring Plans** (e.g., "
+"`Yearly` and `Over 3 years`), click the **⚙ Actions** dropdown menu, and "
+"select **Archive**. Existing opportunities linked to this plan maintain "
+"their historical calculations, but the plan will no longer be offered on "
+"new deals."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:85
+#: 2efe3c1f1d414b45bb9639324d84179e
+msgid "![CRM recurring plans actions archive](../media/067.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:85
+#: 8a26754231224e6e839d1bc67acc37a2
+msgid "CRM recurring plans actions archive"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:87
+#: 2bc9bf4b614a490fbe14eb63a8df515c
+msgid ""
+"**Handling Multi-Currency Contracts**: Expected MRR is computed using the"
+" active opportunity's company currency exchange rate at the time of "
+"quoting."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:91
+#: 94a2a1b2408643d39d770d995a08fbe5
+msgid ""
+"**Tip (Advised Settings):** Align recurring intervals (Monthly, "
+"Quarterly, Annually) with corporate subscription billing schedules and "
+"chart of account revenue recognition periods."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:95
+#: fdbcb42a51474651a0d933b77ed7b566
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:96
+#: 5886a1af83f74b188a185cce205fe7ae
+msgid ""
+"[Understanding Leads vs. Opportunities in CURQ](../core-concepts/01"
+"-understanding-leads-vs-opportunities.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:97
+#: 10fc88d497424f87a54446ca0ede0075
+msgid ""
+"[Default Deal Tags, Lost Reasons, and Activity Specifications"
+"](../settings-and-fields/03-activity-types-recurring-plans-and-lost-"
+"reasons.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:98
+#: cfd981b63271452882f3e0a1a390a7a3
+msgid ""
+"[Create and Manage Pipeline Opportunities](./01-create-and-manage-"
+"opportunities.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:99
+#: 7561a0e6b0c648cba62ba0daac362366
+msgid ""
+"[Configure Activity Types and Automated Activity Plans](./09-configure-"
+"activity-types-and-plans.md)"
+msgstr ""
+

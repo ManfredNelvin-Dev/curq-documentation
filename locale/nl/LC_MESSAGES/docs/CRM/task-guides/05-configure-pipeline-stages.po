@@ -1,0 +1,305 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:1
+#: d686067580b5489aaf18f23de0521901
+msgid "Configure Custom Pipeline Stages"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:3
+#: 17cd39d1b8284e39964cc74f656e0fc4
+msgid ""
+"Create custom pipeline stages, adjust stage properties, configure folded "
+"columns, and reorder stages to match your sales methodology."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:5
+#: 73fef4c15ee747f7a1790335158828b0
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:6
+#: 8b069c26c6d54ae8ac6e359aa911429e
+msgid "Active user account with **CRM / Administrator** rights."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:7
+#: 84df869a6890486db2a50dbfa4c86685
+msgid "Active sales team and defined pipeline stages in **CRM**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:9
+#: 57efe14d17b9414f9c15fdcad24649fe
+msgid ""
+"**Warning (Configuration Advisory):** Modifying pipeline stages requires "
+"administrative privileges. Because misconfiguration can lead to "
+"operational disruptions or workflow errors, configuration by a user "
+"administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:14
+#: 011713017d8b4311bb16bb39d76ebcc5
+msgid "1. Configure Custom Pipeline Stages"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:16
+#: d2f96995610d4b5e9102f3ba299f980c
+msgid "1.1 Add a New Stage on the Kanban Board"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:18
+#: ebb7756d7dd54201a2c719037d868f1b
+msgid "Open **CRM > Sales > My Pipeline**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:19
+#: 4c325cef85bd4cbb9c62bdcbca7459f9
+msgid "Scroll to the far right of the Kanban board."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:20
+#: 554c5d8936df4445b226481ead3fa8d5
+msgid "Click the **+ Stage** button located to the right of the existing columns."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:22
+#: dabea0de685546cf8da6c9b9511f8a24
+msgid "![CRM pipeline stages add stage button](../media/007.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:22
+#: d8474befaefe4d9c94242375408b0580
+msgid "CRM pipeline stages add stage button"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:24
+#: 311ae594017649309172f6ed4739cb78
+msgid ""
+"In the inline input box, enter the stage name (e.g., `Technical "
+"Evaluation`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:26
+#: e3b4291ec06b4b99a71f326ba36c47ab
+msgid "![CRM pipeline stages inline create add button](../media/008.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:26
+#: f8df13e36dca4ce98878748236072ca5
+msgid "CRM pipeline stages inline create add button"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:28
+#: 10e5e23bb3b94e30bec7f0a974dca19b
+msgid ""
+"Click **Add** (or press Enter). The new stage column appears on your "
+"board immediately."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:32
+#: b4f4dabff74d4039b700791fc20cfaa1
+msgid "1.2 Configure Stage Properties and Guidelines"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:34
+#: 328cf896b13740b0bf34c21065b8f8bc
+msgid ""
+"Hover over the title of the newly created stage column and click the gear"
+" actions icon."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:35
+#: 0e5d9061af8e4313a2d7f0259479c772
+msgid "Select **Edit** from the dropdown menu."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:37
+#: c893e6c904554bfdb13786db24d2d4ad
+msgid "![CRM pipeline stages column actions dropdown](../media/010.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:37
+#: f1c0eea92cc2467a8441c6166f409d5a
+msgid "CRM pipeline stages column actions dropdown"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:39
+#: 52945faa835c4b1d812a80d677d991d6
+msgid "In the **Edit: [Stage Name]** modal dialog:"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:41
+#: 501b8932fe6943b783fe181117a69c1a
+msgid "![CRM pipeline stages edit modal](../media/011.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:41
+#: 47fd2fa159bd43d1a5c2aab7cbec7fad
+msgid "CRM pipeline stages edit modal"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:43
+#: e861436ed2d04d62958ee21d408d5f6f
+msgid ""
+"**Stage Name**: Edit the display title of the stage (e.g., `Technical "
+"Evaluation`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:44
+#: 1c642c94c9164717ad08187d1bae1b6c
+msgid ""
+"**Is Won Stage?**: Check this box if opportunities moved to this stage "
+"should be automatically recognized as won."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:45
+#: b1f0295ce931462dae4d226b2eddd2d5
+msgid ""
+"**Folded in Pipeline**: Check this box if you want this column to stay "
+"collapsed vertically unless a deal is dragged into it."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:46
+#: 0ba14bc9437a455aba0b5bbf1f57ffc9
+msgid ""
+"**Requirements**: Enter internal criteria, guidelines, or milestone "
+"checklists displayed to salespeople to move an opportunity into this "
+"stage."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:47
+#: 9ea5c0655dea4eaa84d2167dc0d86776
+msgid "Click **Save & Close**."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:49
+#: a9222a6098544b83923a1dd1a4c01310
+msgid ""
+"**Note:** For detailed field constraints and pipeline behaviors, see "
+"[**Pipeline Stage Properties**](../settings-and-fields/02-pipeline-"
+"configuration-and-assignment-settings.md#1-pipeline-stage-properties)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:53
+#: 16a5c236f3ea46ccbefaa5004000ce1a
+msgid "1.3 Reorder Stages in the Pipeline"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:55
+#: de9227c426eb46e589b4b8e2408c677b
+msgid ""
+"Hover your cursor over the title bar of the stage column you want to move"
+" (e.g., `Technical Evaluation`)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:56
+#: 593a3a0feee8483988f832dc0d6ec181
+msgid "Click and hold the column header."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:57
+#: f47daeccd8074d4eb530781bf1bc5864
+msgid ""
+"Drag the column horizontally to its new position along your sales "
+"timeline."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:59
+#: 2862b900a086436e9adb5d841f1f157d
+msgid "![CRM pipeline stages drag reorder](../media/045.png)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:59
+#: a154e02108e74c0582c53ee4dcb026f6
+msgid "CRM pipeline stages drag reorder"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:61
+#: 920454afd2f24a179663fba48e9713de
+msgid "Release the mouse. CURQ stores the new stage order for all users."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:65
+#: bcf21d6e193d491e8a369f163468c283
+msgid "2. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:67
+#: 73853b1cde734c578141c6e964790fb7
+msgid ""
+"**Deleting vs. Folding Stages**: If you delete a stage that contains "
+"active opportunities, CURQ prompts you to move them or cancel. To keep "
+"past deal records intact without deleting them, consider checking "
+"**Folded in Pipeline** instead."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:68
+#: fa0f7a21dd014eca916b2224aca88d57
+msgid ""
+"**Column Actions Menu Options**: The gear icon on each column provides "
+"quick access to **Fold** (collapse immediately), **Edit** (open "
+"configuration modal), **Automations** (set stage trigger actions), or "
+"**Delete** (remove stage)."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:72
+#: 5e3cc8c3e7d245afa74ac9f9d5e7f4a0
+msgid ""
+"**Tip (Advised Settings):** Retain standard progressive stage "
+"probabilities (New 10%, Qualified 40%, Proposition 70%, Won 100%). Keep "
+"stages global unless dedicated team workflows are strictly necessary."
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:76
+#: ac22bea080304ac0afe174de30427139
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:77
+#: d8d0bce7821c47ae8e459684260b7981
+msgid ""
+"[Pipeline Configuration and Assignment Settings](../settings-and-"
+"fields/02-pipeline-configuration-and-assignment-settings.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:78
+#: 421cbcf754e94190bcf11f738aae4e7b
+msgid ""
+"[Manage Pipeline Stages and Won or Lost Deals](./03-manage-pipeline-"
+"stages-and-won-lost-status.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:79
+#: 5ecd4dc2883a45a7a7a4958105497e53
+msgid ""
+"[Understanding Leads vs. Opportunities in CURQ](../core-concepts/01"
+"-understanding-leads-vs-opportunities.md)"
+msgstr ""
+
+#: ../../docs/CRM/task-guides/05-configure-pipeline-stages.md:80
+#: 5fced284e69e41b399230c90dbbce417
+msgid ""
+"[Lead and Opportunity Form Field Definitions](../settings-and-fields/01"
+"-lead-and-opportunity-field-definitions.md)"
+msgstr ""
+
