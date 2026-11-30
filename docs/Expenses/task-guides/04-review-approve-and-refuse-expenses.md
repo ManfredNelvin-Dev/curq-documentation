@@ -35,27 +35,27 @@ Authorized managers can review pending claims through the managerial navigation 
 
 ### 1.2 Audit and Approve an Individual Report
 
-1. On the **All Reports** dashboard, click to open the target submitted expense report *(e.g., `Restaurant Bill [freeforonline_com]`)*:
+1. On the **All Reports** dashboard, click to open the target submitted expense report *(e.g., `Client Lunch`)*:
 
-![CURQ Expense Report form view for Restaurant Bill highlighting the Approve action button in the upper toolbar](../media/023.png)
+![CURQ Expense Report form view for Client Lunch highlighting the Approve action button in the upper toolbar](../media/023.png)
 
 2. **Audit Claim Details**:
-   * **Header Attributes**: Verify **Employee** *(e.g., `Siddharth Sathyan`)*, **Paid By** *(e.g., `Employee (to reimburse)`)*, and target destination **Journal** *(e.g., `Vendor Bills`)*.
-   * **Expense Lines Notebook**: Inspect itemized purchase dates, categories, descriptions, and subtotals *(e.g., `€ 1,300.00`)*. Click the paperclip attachment icon to verify supporting receipts.
-   * **Financial Summary**: Confirm Untaxed Amount, applicable taxes, and the final total claim.
-   * **Planned Activities**: Observe the scheduled approval task in the chatter *(e.g., `Today: Expense Approval for Siddharth Sathyan`)*.
+   * **Header Attributes**: Verify **Employee** *(e.g., `John Doe`)*, **Paid By** *(e.g., `Employee (to reimburse)`)*, and target destination **Journal** *(e.g., `Vendor Bills`)*.
+   * **Expense Lines Notebook**: Inspect itemized purchase dates, categories, descriptions, and subtotals *(e.g., `€ 1,200.00`)*. Click the paperclip attachment icon to verify supporting receipts.
+   * **Financial Summary**: Confirm Untaxed Amount (`€ 991.74`), applicable taxes (`€ 208.26`), and the final total claim (`€ 1,200.00`).
+   * **Planned Activities**: Observe the scheduled approval task in the chatter *(e.g., `Today: Expense Approval for George Watson`)*.
 3. In the upper-left action bar, click the dark blue **Approve** button.
 4. **Confirm Approval Status Transition**:
 
 ![CURQ Expense Report form view displaying Approved pipeline stage, populated Manager field, and Post Journal Entries button](../media/024.png)
 
 * **Status Progression**: The status chevron ribbon advances to **Approved**.
-* **Manager Assignment**: The **Manager** field automatically populates with the approving user's profile *(e.g., `Siddharth Sathyan`)* alongside the **Expense Report Date**.
+* **Manager Assignment**: The **Manager** field automatically populates with the approving user's profile *(e.g., `George Watson`)* alongside the **Expense Report Date**.
 * **Accounting Routing**: CURQ reveals the dark blue **Post Journal Entries** action button and updates stat buttons *(displaying `Journal Entry: 1` and `Expenses: 1`)*.
 * **Chatter Audit Confirmation**: The audit feed records the approval event:
   * `Expense report approved, entry created for accountant`
   * `Submitted -> Approved (Status)`
-  * `None -> Siddharth Sathyan (Manager)`
+  * `None -> George Watson (Manager)`
   * `$ Expense Approval done`
 
 > For details on report header fields, expense lines, and lifecycle statuses, see [**Expense Report (Sheet) Fields Data Dictionary**](../settings-and-fields/02-expense-record-and-report-field-definitions.md#3-expense-report-sheet-fields-data-dictionary).

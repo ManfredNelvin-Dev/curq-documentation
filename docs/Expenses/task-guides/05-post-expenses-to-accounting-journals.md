@@ -20,9 +20,9 @@ Accounting personnel identify validated claims ready for ledger posting through 
 ![CURQ Expense Reports All Reports dashboard filtering by Approved status showing approved claim awaiting journal posting](../media/025.png)
 
 3. CURQ filters the **All Reports** register to display approved claims awaiting general ledger commitment:
-   * **Employee**: Identifies the claimant *(e.g., `Siddharth Sathyan`)*.
+   * **Employee**: Identifies the claimant *(e.g., `John Doe`)*.
    * **Expense Report**: Title of the claim *(e.g., `Restaurant Bill [freeforonline_com]`)*.
-   * **Total**: Gross approved claim figure *(e.g., `€ 1,300.00`)*.
+   * **Total**: Gross approved claim figure *(e.g., `€ 1,200.00`)*.
    * **Status & Payment Badges**: Reflects green **Approved** operational status alongside red **Not Paid** settlement status.
 
 ---
@@ -31,14 +31,14 @@ Accounting personnel identify validated claims ready for ledger posting through 
 
 1. From the filtered list, click to open the target approved expense report:
 
-![CURQ Expense Report form view for Restaurant Bill in Approved stage highlighting the Post Journal Entries button in the action toolbar](../media/026.png)
+![CURQ Expense Report form view for Client Lunch in Approved stage highlighting the Post Journal Entries button in the action toolbar](../media/026.png)
 
 2. **Audit Report Header and Accounting Parameters**:
-   * **Employee**: Confirms claimant profile *(e.g., `Siddharth Sathyan`)*.
+   * **Employee**: Confirms claimant profile *(e.g., `John Doe`)*.
    * **Paid By**: Confirms payment classification *(e.g., `Employee (to reimburse)`)*.
    * **Journal**: Target accounting journal where vouchers will be committed *(e.g., `Vendor Bills`)*.
-   * **Manager**: Confirms the supervisor who authorized the claim *(e.g., `Siddharth Sathyan`)*.
-   * **Expense Report Date**: Records the effective accounting recognition date *(e.g., `11/10/2026`)*.
+   * **Manager**: Confirms the supervisor who authorized the claim *(e.g., `George Watson`)*.
+   * **Expense Report Date**: Records the effective accounting recognition date *(e.g., `11/29/2026`)*.
    * **Line Items & Taxes**: Review line items, categories, cost allocations, and VAT amounts.
 3. In the upper-left action bar, click the dark blue **Post Journal Entries** button.
 4. **Confirm Ledger Posting & Stage Transition**:
@@ -46,10 +46,10 @@ Accounting personnel identify validated claims ready for ledger posting through 
 ![CURQ Expense Report form view displaying Posted pipeline stage, Pay action button, Amount Due, and chatter audit trail](../media/027.png)
 
 * **Status Progression**: The pipeline chevron ribbon advances to **Posted**.
-* **Payment Readiness**: CURQ reveals the dark blue **Pay** button in the action bar and displays the outstanding **Amount Due: € 1,300.00**.
+* **Payment Readiness**: CURQ reveals the dark blue **Pay** button in the action bar and displays the outstanding **Amount Due: € 1,200.00**.
 * **Stat Navigation**: The **Journal Entry** smart button is active; click it to inspect the balanced debit/credit lines in the **Accounting** module.
 * **Chatter Audit Confirmation**: The audit feed records the status change:
-  * `Siddharth Sathyan Approved -> Posted (Status)`
+  * `George Watson Approved -> Posted (Status)`
 
 > For complete definitions of journal posting fields, accounting dates, and smart button linkages, see [**Accounting Journal Posting Fields Data Dictionary**](../settings-and-fields/03-expense-reimbursement-and-posting-field-definitions.md#3-accounting-journal-posting-fields).
 

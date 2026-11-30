@@ -61,7 +61,7 @@ The Expense Report sheet aggregates individual lines into an official claim for 
 
 2. **Verify Report Configuration**:
    * **Expense Report Summary**: Descriptive title of the claim *(e.g., `Client Lunch`)*.
-   * **Employee**: Staff member submitting the claim *(e.g., `Siddharth Sathyan`)*.
+   * **Employee**: Staff member submitting the claim *(e.g., `John Doe`)*.
    * **Paid By**: Funding classification *(e.g., `Employee (to reimburse)`)*.
    * **Journal**: Pre-configured destination accounting journal *(e.g., `Vendor Bills`)*.
    * **Smart Buttons**: Quick links displaying linked records *(e.g., `Expenses: 1` and `Sales Orders: 1`)*.

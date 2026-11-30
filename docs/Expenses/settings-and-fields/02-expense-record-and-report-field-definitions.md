@@ -14,7 +14,7 @@ The My Expenses register (**Expenses > My Expenses > My Expenses**) itemizes per
 | :--- | :--- |
 | **Expense Date** | Calendar date when the purchase transaction occurred *(e.g., `10/30/2026`)*. |
 | **Description** | Itemized summary label describing the business purpose of the purchase *(e.g., `Train ticket to client headquarters`)*. |
-| **Employee** | Name and profile tag of the employee who incurred the expenditure *(e.g., `Siddharth Sathyan`)*. |
+| **Employee** | Name and profile tag of the employee who incurred the expenditure *(e.g., `John Doe`)*. |
 | **Paid By** | Payment funding classification: `Employee (to reimburse)` for personal funds, or `Company` for corporate cards. |
 | **Activities** | Scheduled review tasks or audit reminders assigned to the expense line *(clock icon)*. |
 | **Analytic Distribution** | Analytical accounts or cost center dimensions assigned for departmental tracking. |
@@ -43,10 +43,10 @@ The individual expense form captures transactional details, tax calculations, ac
 | **Total** | Mandatory numeric field capturing the gross purchase amount *(e.g., `€ 1,200.00`)*, currency selector, and tax breakdown note. |
 | **Quantity** | Number of units logged when the expense has a fixed reimbursement rate *(e.g., miles driven or per diem days)*. |
 | **Included Taxes** | Relational tax tag selector and computed tax amount deducted on the purchase *(e.g., `Inkopen - BTW laag (9%)`, `€ 99.08`)*. |
-| **Employee** | Mandatory profile field selecting the staff member claiming reimbursement *(e.g., `Siddharth Sathyan`)*. |
+| **Employee** | Mandatory profile field selecting the staff member claiming reimbursement *(e.g., `John Doe`)*. |
 | **Paid By** | Radio button selecting between **Employee (to reimburse)** for personal funds and **Company** for corporate payments. |
 | **Expense Date** | Mandatory date selector recording the purchase date *(e.g., `11/09/2026`)*. |
-| **Account** | General ledger operating expense account debited upon posting *(e.g., `7001010 Kosten van grond- en hulpstoffen`)*. |
+| **Account** | General ledger operating expense account debited upon journal posting *(e.g., `7001010 Kosten van grond- en hulpstoffen`)*. Pre-filled automatically based on the selected **Category** to categorize expenditures (such as meals, travel, accommodation, or office supplies) in the company's accounting records. |
 | **Customer to Reinvoice** | Optional relational lookup linking the expense to a customer Sales Order *(e.g., `S00048 - John Doe`)* for automated client billing. |
 | **Analytic Distribution** | Percentage or monetary distribution widget allocating expenditure across analytic projects and cost centers *(allocations must sum to 100%)*. |
 | **Notes...** | Multi-line text field for internal explanatory comments or merchant itemization notes. |
@@ -70,7 +70,7 @@ An Expense Report groups one or more individual expense lines into a formal admi
 | Field Name | Description |
 | :--- | :--- |
 | **Expense Report Summary** | Descriptive title of the bundled expense claim *(e.g., `Client Lunch`)*. Required. |
-| **Employee** | Staff member submitting the bundled claim *(e.g., `Siddharth Sathyan`)*. Required. |
+| **Employee** | Staff member submitting the bundled claim *(e.g., `John Doe`)*. Required. |
 | **Manager** | Department supervisor or authorized user responsible for reviewing and approving the report. Automatically populated upon approval. |
 | **Paid By** | Payment source: `Employee (to reimburse)` for out-of-pocket expenses or `Company` for corporate cards. Required. |
 | **Journal** | Target accounting journal *(e.g., `Vendor Bills` or `Expenses`)* where vouchers and general ledger entries are generated upon posting. Required. |
