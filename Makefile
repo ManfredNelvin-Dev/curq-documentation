@@ -24,6 +24,7 @@ LOCALE ?= nl
 gettext:
 	@rm -rf "$(BUILDDIR)/gettext"
 	$(SPHINXBUILD) -b gettext "$(SOURCEDIR)" "$(BUILDDIR)/gettext" $(SPHINXOPTS)
+	$(VENV)python -m _ext.modules_context "$(BUILDDIR)/gettext/sphinx.pot" "$(SOURCEDIR)"
 
 update-po: gettext
 	$(SPHINXINTL) update -p "$(BUILDDIR)/gettext" -l $(LOCALE)
@@ -38,7 +39,7 @@ prod: build-po multiversion dutch
 # Build Dutch documentation
 dutch:
 	@echo "[*] Building Dutch documentation..."
-	$(SPHINXBUILD) -b html -D language=nl "$(SOURCEDIR)" "$(BUILDDIR)/html/nl" $(SPHINXOPTS)
+	$(SPHINXBUILD) -b html -a -D language=nl "$(SOURCEDIR)" "$(BUILDDIR)/html/nl" $(SPHINXOPTS)
 	@echo "[✓] Dutch documentation built at $(BUILDDIR)/html/nl"
 
 # Serve the built HTML documentation (both English root and /nl/)

@@ -100,7 +100,56 @@ body {
 .hero p {
     font-size: 18px;
     color: #545669;
-    margin-bottom: 35px;
+    margin-bottom: 24px;
+}
+
+.landing-getting-started-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 26px;
+}
+
+.landing-getting-started-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 24px;
+    background: #fed035;
+    color: #162238 !important;
+    border: 1px solid #f5c31e;
+    border-radius: 9999px;
+    font-size: 14.5px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-decoration: none !important;
+    box-shadow: 0 3px 10px rgba(245, 184, 0, 0.2);
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    cursor: pointer;
+}
+
+.landing-getting-started-btn .gs-rocket-icon,
+.landing-getting-started-btn .gs-arrow-icon {
+    flex-shrink: 0;
+    color: #162238;
+    transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.landing-getting-started-btn:hover {
+    background: #f5c31e;
+    border-color: #eab308;
+    color: #162238 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(245, 184, 0, 0.32);
+    text-decoration: none !important;
+}
+
+.landing-getting-started-btn:hover .gs-rocket-icon {
+    transform: translate(1px, -1px) scale(1.06);
+}
+
+.landing-getting-started-btn:hover .gs-arrow-icon {
+    transform: translateX(3px);
 }
 
 .search-box {

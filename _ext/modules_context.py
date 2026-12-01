@@ -91,3 +91,49 @@ def build_modules_context(sourcedir: str | Path | None = None) -> List[Dict[str,
     """
     base_dir = root_dir if sourcedir is None else Path(sourcedir).resolve()
     return _cached_build_modules_context(str(base_dir))
+
+
+def append_sidebar_strings_to_pot(pot_path: str | Path, sourcedir: str | Path | None = None) -> int:
+    """
+    Merge dynamic module names, descriptions, category headers, and sidebar page labels
+    into Sphinx's generated sphinx.pot so sphinx-intl / gettext can translate them.
+    """
+    from babel.messages import pofile
+
+    pot_file = Path(pot_path)
+    if not pot_file.is_file():
+        return 0
+
+    with pot_file.open("rb") as f:
+        catalog = pofile.read_po(f)
+
+    entries: Dict[str, List[tuple[str, int]]] = {}
+    for _, cat_display in STANDARD_CATEGORIES:
+        entries.setdefault(cat_display, []).append(("_ext/modules_context.py", 18))
+
+    for mod in build_modules_context(sourcedir):
+        entries.setdefault(mod["display_name"], []).append(("module_registry.py", 1))
+        entries.setdefault(mod["description"], []).append(("module_registry.py", 1))
+        for page in mod["pages"]:
+            entries.setdefault(page["label"], []).append((f"{page['page_path']}.md", 1))
+
+    added = 0
+    for msg_id, locs in entries.items():
+        if not msg_id:
+            continue
+        existing = catalog.get(msg_id)
+        if existing is None:
+            catalog.add(msg_id, "", locations=locs)
+            added += 1
+
+    with pot_file.open("wb") as f:
+        pofile.write_po(f, catalog, width=79)
+
+    return added
+
+
+if __name__ == "__main__":
+    pot_arg = sys.argv[1] if len(sys.argv) > 1 else "_build/gettext/sphinx.pot"
+    src_arg = sys.argv[2] if len(sys.argv) > 2 else "."
+    count = append_sidebar_strings_to_pot(pot_arg, src_arg)
+    print(f"[✓] Added {count} dynamic sidebar/module strings to {pot_arg}")
