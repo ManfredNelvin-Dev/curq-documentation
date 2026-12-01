@@ -1,0 +1,2051 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 15:07+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/General 642b2d18b88c42b28c73c5dd898dab87
+#: Settings/configurations/01-general-settings-configuration.md:1
+msgid "General Settings Configuration"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:3
+#: db4c08e88dc848218f17771e13b243a4
+msgid ""
+"Configure core system preferences, manage users and companies, set up "
+"access permissions, and manage integrations in CURQ 18."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:5
+#: f9fae4074c0b431c95b9044f33a2b1f0
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:6
+#: d9c3c39825934b7fa08dadeb5cc989d7
+msgid ""
+"Active CURQ 18 user account with **Administration / Settings** "
+"permissions."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:7
+#: f719ac2ec4de41159a68945b69d3bf07
+msgid ""
+"Company details, mail server credentials *(SMTP/IMAP)*, or integration "
+"API keys ready when configuring external connectors."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:11
+#: e497128be278443c8fbe9ff2d2c03c81
+msgid "1. Accessing the Settings Interface"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:13
+#: d84d395f60674bf183b030c384dc93ea
+msgid "To open system settings:"
+msgstr ""
+
+#: ../../docs/General 972a67f3f3a54e21ab390307355c23c7
+#: Settings/configurations/01-general-settings-configuration.md:15
+msgid "Open the CURQ 18 main dashboard and click the **Settings** app icon."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:16
+#: d1acb86b4710446ea099dec16eae05e8
+msgid "The Settings workspace displays:"
+msgstr ""
+
+#: ../../docs/General 5005e41344e5416aa3739c3d871c50b0
+#: Settings/configurations/01-general-settings-configuration.md:17
+msgid ""
+"**Left Sidebar**: Lists **General Settings** at the top, followed by "
+"installed application sections *(such as CRM, Sales, Website, Inventory, "
+"and Invoicing)*."
+msgstr ""
+
+#: ../../docs/General 2848ff9547bf4d57b0544d0c97e8e92e
+#: Settings/configurations/01-general-settings-configuration.md:18
+msgid ""
+"**Top Search Bar**: Allows administrators to filter settings instantly "
+"across all modules."
+msgstr ""
+
+#: ../../docs/General 03f161a7a80a43ce99d87843a4877e7d
+#: Settings/configurations/01-general-settings-configuration.md:19
+msgid ""
+"**Main Content Area**: Displays configuration sections, checkboxes, and "
+"setup links for the currently selected category."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:23
+#: d0b8836b5dab411b833dd9391d957e39
+msgid "2. Finding Settings Using the Search Bar"
+msgstr ""
+
+#: ../../docs/General 820134b2a76b4351abe84db655561028
+#: Settings/configurations/01-general-settings-configuration.md:25
+msgid ""
+"Instead of scrolling through multiple panels, locate settings instantly "
+"using the search tool:"
+msgstr ""
+
+#: ../../docs/General 5ef95875fe404c498cf9c9b6b0a381ed
+#: Settings/configurations/01-general-settings-configuration.md:27
+msgid "Click into the **Search...** bar at the top of the Settings window."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:28
+#: b516d0f9f87d4897a29f01b039660afc
+msgid ""
+"Type any feature keyword *(such as `email`, `reCAPTCHA`, `Language`, or "
+"`Developer`)*."
+msgstr ""
+
+#: ../../docs/General 257c28dfce5344ae82a74d2c07adb5dc
+#: Settings/configurations/01-general-settings-configuration.md:29
+msgid ""
+"The interface dynamically filters and highlights all matching settings "
+"across both General Settings and installed modules."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:31
+#: ee0a299e3abb4173a96cf9b53035889f
+msgid ""
+"![Settings search bar filtering for the keyword email and highlighting "
+"matching options](../media/029.png)"
+msgstr ""
+
+#: ../../docs/General 3953e4e0f8c9459f987365fafd3f70f3
+#: Settings/configurations/01-general-settings-configuration.md:31
+msgid ""
+"Settings search bar filtering for the keyword email and highlighting "
+"matching options"
+msgstr ""
+
+#: ../../docs/General 59883ce22d3542a9a8f27e5709bc0833
+#: Settings/configurations/01-general-settings-configuration.md:33
+msgid "Clear the search input to return to the full settings list."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:37
+#: ab7e258eef18445f86a41de04074bd56
+msgid "3. Managing Users and Invitations"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:39
+#: af2569f5a4bb47c8956078d72920d506
+msgid ""
+"The **Users** section provides immediate controls for onboarding team "
+"members:"
+msgstr ""
+
+#: ../../docs/General 7aa1e0188a3a46c98b12a86c79e7f57b
+#: Settings/configurations/01-general-settings-configuration.md:41
+msgid "Locate the **Users** section at the top of General Settings."
+msgstr ""
+
+#: ../../docs/General 5de4650a66464b20a7fb42cb478b2e69
+#: Settings/configurations/01-general-settings-configuration.md:42
+msgid "**Invite New Users**:"
+msgstr ""
+
+#: ../../docs/General 37cb3884dc134f698cfd96e4fc5dea1c
+#: Settings/configurations/01-general-settings-configuration.md:43
+msgid ""
+"In the **Enter an email** field, type the corporate email address of the "
+"new employee."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:44
+#: b4c7d02cf80a40db80e3204266dbea4a
+msgid ""
+"Click **Invite** to dispatch an automated onboarding email containing an "
+"account activation link."
+msgstr ""
+
+#: ../../docs/General 929cd38f9fe748b48c8a79ca98787177
+#: Settings/configurations/01-general-settings-configuration.md:45
+msgid ""
+"**Pending Invitations**: Review any pending user invitations that have "
+"not yet been accepted, or click a pending badge to open the draft user "
+"profile."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:46
+#: b734b6d2717242419f477cfb734c9b73
+msgid ""
+"**Manage Active Accounts**: Review the active user count *(such as `4 "
+"Active Users`)* and click **Manage Users** to open the complete user "
+"directory."
+msgstr ""
+
+#: ../../docs/General 19171c6196d04f1da32808a03a1f7ce9
+#: Settings/configurations/01-general-settings-configuration.md:48
+msgid ""
+"![General Settings Users section showing email invite input, active user "
+"count, and Manage Users button](../media/001.png)"
+msgstr ""
+
+#: ../../docs/General 7fb117d43c4941998e7541f5a607836b
+#: Settings/configurations/01-general-settings-configuration.md:48
+msgid ""
+"General Settings Users section showing email invite input, active user "
+"count, and Manage Users button"
+msgstr ""
+
+#: ../../docs/General 993107b2f35f4242be2c1f3c24b1e299
+#: Settings/configurations/01-general-settings-configuration.md:50
+msgid ""
+"In the users list, inspect account names *(such as `George Watson` or "
+"`John Doe`)*, login usernames, language preferences, latest "
+"authentication timestamps, and status badges *(such as `Confirmed` or "
+"`Never Connected`)*."
+msgstr ""
+
+#: ../../docs/General 3266e0ced55a4348be702ec9275c0557
+#: Settings/configurations/01-general-settings-configuration.md:52
+msgid ""
+"![Users list view displaying active user names, login identifiers, and "
+"connection statuses](../media/002.png)"
+msgstr ""
+
+#: ../../docs/General 6d118831b20640ee8fc9f43cf35ac0d4
+#: Settings/configurations/01-general-settings-configuration.md:52
+msgid ""
+"Users list view displaying active user names, login identifiers, and "
+"connection statuses"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:54
+#: cf3d31823ae248e281be55a5dd5b16aa
+msgid ""
+"Click on any user row *(such as `John Doe`)* to open their complete user "
+"form view:"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:55
+#: a44a4697bc03426c92107fd5b95e1a69
+msgid ""
+"**Access Rights Tab**: Define **Operating Units** *(Allowed Operating "
+"Units and Default Operating Unit)*, **User Type** *(Internal User, "
+"Portal, or Public)*, and application-level access roles across **Sales**,"
+" **Services** *(Project, Timesheets)*, **Accounting**, and **Inventory** "
+"*(Inventory, Purchase)*."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:57
+#: d6e46135513443af8eaee4dc22072a73
+msgid ""
+"![User detail form showing Operating Units, User Type, and application "
+"role assignments under the Access Rights tab](../media/003.png)"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:57
+#: afb4d399b08541dfa29e177f92bccc2a
+msgid ""
+"User detail form showing Operating Units, User Type, and application role"
+" assignments under the Access Rights tab"
+msgstr ""
+
+#: ../../docs/General 39e8561e2bd64d3d934634dd6b2ac703
+#: Settings/configurations/01-general-settings-configuration.md:59
+msgid ""
+"**Preferences Tab**: Set individual **Localization** preferences "
+"*(Language, Timezone, Onboarding, Notification delivery via Email or "
+"CURQ, CURQBot Status, Email Signature, and Calendar Default Privacy)*, "
+"**Menus Customization** *(Home Action and Redirect to Home)*, and "
+"**Maps** preferences *(Map Website, Route Map Website, and Start Address "
+"for Route Map)*."
+msgstr ""
+
+#: ../../docs/General 3f96d1974a284c87b169e1aac42c2934
+#: Settings/configurations/01-general-settings-configuration.md:61
+msgid ""
+"![User form Preferences tab with Localization, Menus Customization, and "
+"Maps options](../media/004.png)"
+msgstr ""
+
+#: ../../docs/General 2250c15df05642a5ae01fd23e17f0d3d
+#: Settings/configurations/01-general-settings-configuration.md:61
+msgid ""
+"User form Preferences tab with Localization, Menus Customization, and "
+"Maps options"
+msgstr ""
+
+#: ../../docs/General 07365b20218c4dacbe4874d7a142b8ca
+#: Settings/configurations/01-general-settings-configuration.md:63
+msgid ""
+"**Oauth Tab**: Configure external authentication bindings using **OAuth "
+"Provider**, **OAuth User ID**, and **OAuth Access Token**."
+msgstr ""
+
+#: ../../docs/General 2132ea959f9947e8a1950fddf7cf064c
+#: Settings/configurations/01-general-settings-configuration.md:65
+msgid ""
+"![User form Oauth tab showing OAuth Provider, OAuth User ID, and OAuth "
+"Access Token fields](../media/030.png)"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:65
+#: eb2761692298440593cc7a0b654465cc
+msgid ""
+"User form Oauth tab showing OAuth Provider, OAuth User ID, and OAuth "
+"Access Token fields"
+msgstr ""
+
+#: ../../docs/General 412c5a119e4443478484af015844bd9a
+#: Settings/configurations/01-general-settings-configuration.md:67
+msgid ""
+"**Account Security Tab**: Enable **Two-Factor Authentication** or click "
+"**Invite to use 2FA** to require mobile authenticator codes *(such as "
+"Authy, Google Authenticator, or Microsoft Authenticator)* on login."
+msgstr ""
+
+#: ../../docs/General 1d6dd3d75b184562a2d1dcb806d76750
+#: Settings/configurations/01-general-settings-configuration.md:69
+msgid ""
+"![Account Security tab showing Two-Factor Authentication toggle and "
+"Invite to use 2FA button](../media/005.png)"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:69
+#: eef1fedf06d0437082b61b841e9b4ce6
+msgid ""
+"Account Security tab showing Two-Factor Authentication toggle and Invite "
+"to use 2FA button"
+msgstr ""
+
+#: ../../docs/General 4d12ab0fb7f647789d9c781bbdf67106
+#: Settings/configurations/01-general-settings-configuration.md:73
+msgid "4. Setting System Languages"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:75
+#: c16e30064f164fa9b335827ab3c8926e
+msgid "Scroll to the **Languages** section in General Settings."
+msgstr ""
+
+#: ../../docs/General 95c8f77a530749799e7ad26f10258ffd
+#: Settings/configurations/01-general-settings-configuration.md:76
+msgid ""
+"View the active language count *(for example, `2 Languages`)* or click "
+"**Manage Languages** to review installed packs."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:78
+#: dacef4d9f9cb4d27a602391000e6d2c2
+msgid ""
+"![General Settings Languages section highlighting active language count "
+"and management links](../media/006.png)"
+msgstr ""
+
+#: ../../docs/General 8ec408a89cd549ffa5e731e48a2d9e33
+#: Settings/configurations/01-general-settings-configuration.md:78
+msgid ""
+"General Settings Languages section highlighting active language count and"
+" management links"
+msgstr ""
+
+#: ../../docs/General 38c850dec57d4251b5ccd75c21510912
+#: Settings/configurations/01-general-settings-configuration.md:80
+msgid "Click **Add Languages** to open the **Add Languages** dialog:"
+msgstr ""
+
+#: ../../docs/General 2f50f311a2a44c608f16ea1357719981
+#: Settings/configurations/01-general-settings-configuration.md:81
+msgid ""
+"**Languages**: Select your desired language and dialect *(such as `Dutch "
+"/ Nederlands`)* from the dropdown list."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:83
+#: c3f5ac03398049a2aeedc665a69854a1
+msgid ""
+"![Add Languages dialog showing the Languages selection dropdown "
+"list](../media/007.png)"
+msgstr ""
+
+#: ../../docs/General 38dff104b7354bfeb284ae479919ffcf
+#: Settings/configurations/01-general-settings-configuration.md:83
+msgid "Add Languages dialog showing the Languages selection dropdown list"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:85
+#: e3b54cac355c4a1a930c334f154f8c01
+msgid ""
+"**Overwrite Existing Terms**: Keep enabled if you want the imported "
+"translation pack to overwrite existing customized translations."
+msgstr ""
+
+#: ../../docs/General 1973998776284dea80dbd09dfcb50cf5
+#: Settings/configurations/01-general-settings-configuration.md:86
+msgid ""
+"**Websites to translate**: Select any active websites *(such as `My "
+"Website`)* to enable front-end translations, then click **Add** to "
+"install the language pack."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:88
+#: d8e3ee6a8fe147e1bf094026974a7928
+msgid ""
+"![Add Languages dialog with Dutch selected, Overwrite Existing Terms "
+"enabled, and Add button highlighted](../media/008.png)"
+msgstr ""
+
+#: ../../docs/General 9b3f30fb510a4f34a1966d4ba4acc169
+#: Settings/configurations/01-general-settings-configuration.md:88
+msgid ""
+"Add Languages dialog with Dutch selected, Overwrite Existing Terms "
+"enabled, and Add button highlighted"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:92
+#: ceeffd6747194969bfc81067bd29de08
+msgid "5. Configuring Company Information and Branding"
+msgstr ""
+
+#: ../../docs/General 43d98839154942a4b22f074e3a27dfd8
+#: Settings/configurations/01-general-settings-configuration.md:94
+msgid ""
+"The **Companies** section defines corporate identity, addresses, and "
+"document styling:"
+msgstr ""
+
+#: ../../docs/General 323d8ea467df4cbdb27abe59b941d27a
+#: Settings/configurations/01-general-settings-configuration.md:96
+msgid ""
+"Review the primary company summary and click **Update Info** "
+"*(highlighted below)* to edit company details."
+msgstr ""
+
+#: ../../docs/General 17e81ca912d04bfa9e1daab40ba9ecf7
+#: Settings/configurations/01-general-settings-configuration.md:98
+msgid ""
+"![General Settings Companies section highlighting the Update Info "
+"action](../media/009.png)"
+msgstr ""
+
+#: ../../docs/General 90f700a2d7674405a1c682f34da45ddd
+#: Settings/configurations/01-general-settings-configuration.md:98
+msgid "General Settings Companies section highlighting the Update Info action"
+msgstr ""
+
+#: ../../docs/General 63105f0a53b24a21a0d2c252dd957450
+#: Settings/configurations/01-general-settings-configuration.md:100
+msgid "In the company details form:"
+msgstr ""
+
+#: ../../docs/General 6cbc75ea6cfa49d0bac23dc2dbfee43d
+#: Settings/configurations/01-general-settings-configuration.md:101
+msgid ""
+"**General Information Tab**: Update **Company Name**, **Your logo**, "
+"**Contact**, **Address**, **VAT**, **Company ID**, **Currency**, "
+"**Watermark**, **Phone**, **Mobile**, **Email**, **Website**, **Parent "
+"Company**, **Email Domain** *(Bounce, Catchall, Default From)*, "
+"**Color**, **Social Media** accounts, and **Operating Units** settings."
+msgstr ""
+
+#: ../../docs/General 2d910b3149cb4b28aaf598013912faed
+#: Settings/configurations/01-general-settings-configuration.md:103
+msgid ""
+"![Company form view General Information tab showing VAT, Company ID, "
+"Currency, Watermark, Email Domain, Social Media, and Operating "
+"Units](../media/010.png)"
+msgstr ""
+
+#: ../../docs/General 8c19ba9db2bf42d683cc7889f841832b
+#: Settings/configurations/01-general-settings-configuration.md:103
+msgid ""
+"Company form view General Information tab showing VAT, Company ID, "
+"Currency, Watermark, Email Domain, Social Media, and Operating Units"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:105
+#: b833aeb5cd474418853db23e9c0afd7d
+msgid ""
+"**Branches Tab**: Manage operational branch offices linked directly under"
+" this parent entity using **Add a line** *(displaying Company Name, "
+"Partner, and Branches)*."
+msgstr ""
+
+#: ../../docs/General 1517f6311a4c46689f4fdfa37eea0392
+#: Settings/configurations/01-general-settings-configuration.md:107
+msgid ""
+"![Company form Branches tab showing Company Name, Partner, and Branches "
+"columns](../media/011.png)"
+msgstr ""
+
+#: ../../docs/General 8e9251ef4f2e4db19457b02e6b290af7
+#: Settings/configurations/01-general-settings-configuration.md:107
+msgid ""
+"Company form Branches tab showing Company Name, Partner, and Branches "
+"columns"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:109
+#: e3a72be9b5444315a683630b0b2d9c04
+msgid ""
+"**Account Spread Tab**: Define **Default Spread Accounts** *(Revenue "
+"Spread Account, Expense Spread Account, Allow Spread Planning)* and "
+"**Default Spread Journals** *(Revenue Spread Journal, Expense Spread "
+"Journal, Auto-post spread lines, Auto-archive spread)*."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:111
+#: ab2a3933d93f4dcb863f6444b8d5e83f
+msgid ""
+"![Company form Account Spread tab showing default spread accounts and "
+"journals](../media/031.png)"
+msgstr ""
+
+#: ../../docs/General 2cefbf1c03594a50b7ba68d1e1b6ecb6
+#: Settings/configurations/01-general-settings-configuration.md:111
+msgid ""
+"Company form Account Spread tab showing default spread accounts and "
+"journals"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:113
+#: c345f8929a1345df943db4ba34c91e20
+msgid "**Multi-Company Management**:"
+msgstr ""
+
+#: ../../docs/General 247c55f03aad4347a440ac46c393f0a4
+#: Settings/configurations/01-general-settings-configuration.md:114
+msgid ""
+"Click **Manage Companies** in the **Companies** section to switch to the "
+"complete company directory."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:116
+#: e056b76873a54e39853d13ae48899bfe
+msgid ""
+"![General Settings Companies section highlighting the Manage Companies "
+"action](../media/032.png)"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:116
+#: c5576f7b60a74a7983a91f251a4be3c7
+msgid ""
+"General Settings Companies section highlighting the Manage Companies "
+"action"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:118
+#: c0d6dd57f4f84cf6a97e2eba34c0a6f9
+msgid ""
+"In the **Companies** list view, review registered entities *(Company "
+"Name, Partner, Branches)* or click **New** to create additional parent or"
+" child organizations."
+msgstr ""
+
+#: ../../docs/General 1cff11c872e845b1b9fe561050ae76e0
+#: Settings/configurations/01-general-settings-configuration.md:120
+msgid ""
+"![Companies list view showing registered corporate entities and New "
+"button](../media/012.png)"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:120
+#: e793662f5556434399a4b04b6e49bcf2
+msgid "Companies list view showing registered corporate entities and New button"
+msgstr ""
+
+#: ../../docs/General 751d033302d5426fa6626af80f45ced7
+#: Settings/configurations/01-general-settings-configuration.md:122
+msgid "**Document Layout**:"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:123
+#: e95dfd625e1f4815a621382b746944b5
+msgid ""
+"Under **Document Layout**, click **Configure Document Layout** "
+"*(highlighted below)* to customize the appearance of printed quotations, "
+"invoices, and purchase orders."
+msgstr ""
+
+#: ../../docs/General 5eae486c4831417e97b535595f5d2bbb
+#: Settings/configurations/01-general-settings-configuration.md:125
+msgid ""
+"![General Settings Companies section highlighting Configure Document "
+"Layout action](../media/033.png)"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:125
+#: c7c5afd740544521bbc9f83e2a4d2eef
+msgid ""
+"General Settings Companies section highlighting Configure Document Layout"
+" action"
+msgstr ""
+
+#: ../../docs/General 435b036c2f804442bdad0fa33e199cdd
+#: Settings/configurations/01-general-settings-configuration.md:127
+msgid ""
+"Choose a **Layout** style *(Light, Boxed, Bold, Striped, Bubble, Wave, or"
+" Folder)*, **Background**, **Watermark**, **Text** font *(such as Lato)*,"
+" **Logo**, **Colors**, **Address**, **Tagline**, **Footer**, **Paper "
+"format**, **Tax ID**, **Bank Account Number**, and **QR Code** toggle, "
+"then review the live preview invoice on the right."
+msgstr ""
+
+#: ../../docs/General 915e580ec94a4efb83081e3d2ee43d8e
+#: Settings/configurations/01-general-settings-configuration.md:129
+msgid ""
+"![Configure your document layout dialog with layout styles, watermark, "
+"colors, address, bank account, and live invoice "
+"preview](../media/013.png)"
+msgstr ""
+
+#: ../../docs/General 4ef129e7e23a4b7cb3e41f37aeb1e6ed
+#: Settings/configurations/01-general-settings-configuration.md:129
+msgid ""
+"Configure your document layout dialog with layout styles, watermark, "
+"colors, address, bank account, and live invoice preview"
+msgstr ""
+
+#: ../../docs/General 5a6474d19c9442ed9cc25bdef0e577c7
+#: Settings/configurations/01-general-settings-configuration.md:131
+msgid "Click **Continue** to save the document branding settings."
+msgstr ""
+
+#: ../../docs/General 9d8c2ad29bd544e083d7f74ffccd91ac
+#: Settings/configurations/01-general-settings-configuration.md:135
+msgid "6. Managing Automated Email Templates"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:137
+#: a02c9129d52e4273b2eb40a21871aff4
+msgid ""
+"To inspect and customize the automated emails sent to customers and team "
+"members:"
+msgstr ""
+
+#: ../../docs/General 1b791f7dac934ef0ac3c73dbc2e341ee
+#: Settings/configurations/01-general-settings-configuration.md:139
+msgid ""
+"In the **Companies** section under **Email Templates**, click **Review "
+"All Templates** *(highlighted below)* to open the templates directory."
+msgstr ""
+
+#: ../../docs/General 659633b2d932412395be08872a5196cf
+#: Settings/configurations/01-general-settings-configuration.md:141
+msgid ""
+"![General Settings Companies section highlighting the Review All "
+"Templates action](../media/034.png)"
+msgstr ""
+
+#: ../../docs/General 6c929c7b43d24a7887637a872b0a28d3
+#: Settings/configurations/01-general-settings-configuration.md:141
+msgid ""
+"General Settings Companies section highlighting the Review All Templates "
+"action"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:143
+#: d240477ab21545928604b4089601ed21
+msgid ""
+"The **Email Templates** list view displays all predefined templates "
+"across calendar events, invoices, sales orders, and customer portal "
+"invites *(or click **New** to create a custom template)*."
+msgstr ""
+
+#: ../../docs/General 6175b89690d84eceaf7a9f04714c40c2
+#: Settings/configurations/01-general-settings-configuration.md:145
+msgid ""
+"![Email Templates list view highlighting the New button and displaying "
+"automated notification templates](../media/014.png)"
+msgstr ""
+
+#: ../../docs/General 6a31f18426ff4e43b1d8743035ba8118
+#: Settings/configurations/01-general-settings-configuration.md:145
+msgid ""
+"Email Templates list view highlighting the New button and displaying "
+"automated notification templates"
+msgstr ""
+
+#: ../../docs/General 1b34f1e06dbd43818cd12baf81b9cc91
+#: Settings/configurations/01-general-settings-configuration.md:147
+msgid ""
+"Click on any template *(such as `Calendar: Date Updated`)* to open the "
+"template editor:"
+msgstr ""
+
+#: ../../docs/General 52947c4b79394be3906fdbfb958e1439
+#: Settings/configurations/01-general-settings-configuration.md:148
+msgid ""
+"**Content Tab**: Edit the template **Name**, target model (**Applies "
+"to**), **Subject**, dynamic body text, interactive buttons, and "
+"**Attachments** *(type `/field` to insert dynamic placeholders)*."
+msgstr ""
+
+#: ../../docs/General 4d6cea4d0e0941e49bc5cdcbd39699da
+#: Settings/configurations/01-general-settings-configuration.md:150
+msgid ""
+"![Email Template editor Content tab showing Applies to, Subject, dynamic "
+"body text, and Attachments](../media/015.png)"
+msgstr ""
+
+#: ../../docs/General 93ae99127c22469bbf2f21f563fe06ab
+#: Settings/configurations/01-general-settings-configuration.md:150
+msgid ""
+"Email Template editor Content tab showing Applies to, Subject, dynamic "
+"body text, and Attachments"
+msgstr ""
+
+#: ../../docs/General 4f18e781526648d8867b8f6fa8d68dc3
+#: Settings/configurations/01-general-settings-configuration.md:152
+msgid ""
+"**Email Configuration Tab**: Define sender addresses (**From**), "
+"**Default recipients**, dynamic recipient expressions (**To (Emails)** "
+"and **To (Partners)**), **Cc**, **Reply To**, and **Scheduled Send "
+"Date**."
+msgstr ""
+
+#: ../../docs/General 7354d04c676b4c35bfc69d1a95d7e419
+#: Settings/configurations/01-general-settings-configuration.md:154
+msgid ""
+"![Email Configuration tab specifying From, Default recipients, To "
+"(Emails), To (Partners), Cc, Reply To, and Scheduled Send "
+"Date](../media/016.png)"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:154
+#: b69820c0f4734179bfb8ad5f72d99b3b
+msgid ""
+"Email Configuration tab specifying From, Default recipients, To (Emails),"
+" To (Partners), Cc, Reply To, and Scheduled Send Date"
+msgstr ""
+
+#: ../../docs/General 9e8b10187bd54de795891733515ef062
+#: Settings/configurations/01-general-settings-configuration.md:156
+msgid ""
+"**Settings Tab**: Specify the **Language** expression, **Outgoing Mail "
+"Server**, **Auto Delete** behavior, **Dynamic Reports**, owning **User**,"
+" and **Template Description**."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:158
+#: e25c10f40bca4bdf9a0a8730a1b217c9
+msgid ""
+"![Email Template Settings tab showing Language, Outgoing Mail Server, "
+"Auto Delete, Dynamic Reports, and Template Description](../media/017.png)"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:158
+#: e148821d60fa461fa16c438848560283
+msgid ""
+"Email Template Settings tab showing Language, Outgoing Mail Server, Auto "
+"Delete, Dynamic Reports, and Template Description"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:160
+#: b4aeed04957f4f7bb0884b5b91462cf4
+msgid ""
+"**Previewing Templates**: Click **Preview** in the top action bar to "
+"select a **Test Record**, optionally **Force a Language**, and inspect "
+"the rendered email before saving."
+msgstr ""
+
+#: ../../docs/General 10feb65aba5a48398342af4bf1fd2aa2
+#: Settings/configurations/01-general-settings-configuration.md:162
+msgid ""
+"![Template Preview dialog displaying Test Record selector, Force a "
+"Language option, and rendered email](../media/018.png)"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:162
+#: d9f3e62cb17b44ce8c271014bf299033
+msgid ""
+"Template Preview dialog displaying Test Record selector, Force a Language"
+" option, and rendered email"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:166
+#: f6b8197aa8db40a7be6fb978c742628d
+msgid "7. Defining Global Name Formatting and Units of Measure"
+msgstr ""
+
+#: ../../docs/General 52da7bb7ca01427eb89659e30b2cee7a
+#: Settings/configurations/01-general-settings-configuration.md:168
+msgid ""
+"Ensure consistency across employee directories, contact lists, inventory,"
+" and sales by configuring global naming order and measurement standards:"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:170
+#: ce138ba7edf3468f85ae0f2d0282d481
+msgid ""
+"**Employee Names Order**: Under **Employee Names Order**, choose the "
+"display order format *(for example, `Firstname Lastname`)* used across HR"
+" and employee views."
+msgstr ""
+
+#: ../../docs/General 7a5ed21eb50f482ba74c82406cb24ef2
+#: Settings/configurations/01-general-settings-configuration.md:172
+msgid ""
+"![Employee Names Order section highlighting the name format "
+"dropdown](../media/035.png)"
+msgstr ""
+
+#: ../../docs/General 2bdc3822ae334a10b09fb94e56f5cb39
+#: Settings/configurations/01-general-settings-configuration.md:172
+msgid "Employee Names Order section highlighting the name format dropdown"
+msgstr ""
+
+#: ../../docs/General 4fa60f60bcc94d91a7a455ac276138dc
+#: Settings/configurations/01-general-settings-configuration.md:174
+msgid ""
+"**Units of Measure**: Under **Units of Measure**, set company-wide "
+"measurement defaults:"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:175
+#: fd4fc6db49f4416db0d06d400160d130
+msgid ""
+"**Weight**: Select **Kilograms** or **Pounds** as the default system "
+"weight unit."
+msgstr ""
+
+#: ../../docs/General 123c7aca618749cf897f951be9e0865d
+#: Settings/configurations/01-general-settings-configuration.md:176
+msgid ""
+"**Volume**: Select **Cubic Meters** or **Cubic Feet** as the default "
+"volume packaging unit."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:178
+#: c132b617822b4cdcb9dd1fde67be0276
+msgid ""
+"![Units of Measure section showing default Weight and Volume "
+"configuration options](../media/019.png)"
+msgstr ""
+
+#: ../../docs/General 07cbad32e30a4ee185ce63e38dfc76df
+#: Settings/configurations/01-general-settings-configuration.md:178
+msgid ""
+"Units of Measure section showing default Weight and Volume configuration "
+"options"
+msgstr ""
+
+#: ../../docs/General 165253868855458c83e494e2f7da7446
+#: Settings/configurations/01-general-settings-configuration.md:180
+msgid ""
+"**Partner Names Order**: Under **Partner Names Order**, select how "
+"contact names are ordered *(for example, `Firstname Lastname`)* across "
+"customers, vendors, and contacts."
+msgstr ""
+
+#: ../../docs/General 2092edddd3ed482380fb0e3f39578351
+#: Settings/configurations/01-general-settings-configuration.md:182
+msgid ""
+"![Partner Names Order section highlighting the contact name format "
+"dropdown](../media/036.png)"
+msgstr ""
+
+#: ../../docs/General 2303f50b6ca746958fc4d723cc6fd058
+#: Settings/configurations/01-general-settings-configuration.md:182
+msgid "Partner Names Order section highlighting the contact name format dropdown"
+msgstr ""
+
+#: ../../docs/General 2048ba9b6b0846c59817f17fca984dca
+#: Settings/configurations/01-general-settings-configuration.md:186
+msgid "8. Setting Up Communication and Email Options"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:188
+#: a58bb7e930bf40f5ab8fd6fd5fc15ac7
+msgid ""
+"Manage how CURQ handles outgoing emails, notifications, and incoming "
+"message routing:"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:190
+#: eb8065109a454e3d81a1f28f3e3b205a
+msgid "Navigate to the **Emails** section in General Settings:"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:191
+#: fb27ccfe48854908a2d78fe3c316e7bb
+msgid ""
+"**Use Custom Email Servers**: Connect corporate outgoing SMTP and "
+"incoming IMAP gateways."
+msgstr ""
+
+#: ../../docs/General 98a1c415c3204d2489b15ebaebf01c2d
+#: Settings/configurations/01-general-settings-configuration.md:192
+msgid ""
+"**Alias Domain**: Define your mail alias domain *(such as "
+"`@mycompany.com`)* to route incoming emails into CRM leads or support "
+"tickets."
+msgstr ""
+
+#: ../../docs/General 6d4aa1653f9f4370b7496fbc8b7fa03f
+#: Settings/configurations/01-general-settings-configuration.md:193
+msgid "**Digest Email**: Enable periodic executive digest summaries."
+msgstr ""
+
+#: ../../docs/General 21108f6e9c89410bbcaa4921343a3ec4
+#: Settings/configurations/01-general-settings-configuration.md:194
+msgid "**Google Maps**: Enable dynamic Google Maps previews in email templates."
+msgstr ""
+
+#: ../../docs/General 6ece0e9c12fd41ae95454353021a6c28
+#: Settings/configurations/01-general-settings-configuration.md:195
+msgid ""
+"**Restrict Template Rendering**: Lock mail template edition and QWEB "
+"placeholder usage to authorized editors."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:196
+#: e03c5ecef3cb41a2b4917bc81754a4b8
+msgid ""
+"**Show Aliases in Mail Tracking**: Display aliases inside mail tracking "
+"records."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:197
+#: dcc1ac28aec34109b4486cecfc675ee7
+msgid ""
+"**Max age in days of mail tracking email records**: Set a positive "
+"integer to automatically clean up old mail tracking records and limit "
+"database size."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:199
+#: ca121e84de4b44ec9eb2620b41645b96
+msgid ""
+"![Emails section showing Custom Email Servers, Alias Domain, Digest "
+"Email, Restrict Template Rendering, and tracking "
+"retention](../media/020.png)"
+msgstr ""
+
+#: ../../docs/General 717a6cba23a2446da5801126c758e40e
+#: Settings/configurations/01-general-settings-configuration.md:199
+msgid ""
+"Emails section showing Custom Email Servers, Alias Domain, Digest Email, "
+"Restrict Template Rendering, and tracking retention"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:201
+#: ab565a8fedb7479e9601e9dfe11b8a90
+msgid "**Configuring Digest Emails**:"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:202
+#: f74861c55642417caf8af794305b2126
+msgid ""
+"Enable **Digest Email** and click **Configure Digest Emails** "
+"*(highlighted below)* to view the active periodic digest list."
+msgstr ""
+
+#: ../../docs/General 9585b728028545a1a8e652bf568668da
+#: Settings/configurations/01-general-settings-configuration.md:204
+msgid ""
+"![Emails section highlighting Configure Digest Emails under Digest "
+"Email](../media/037.png)"
+msgstr ""
+
+#: ../../docs/General 54c11b4cbe17483e8c8a049c8ce1e7a7
+#: Settings/configurations/01-general-settings-configuration.md:204
+msgid "Emails section highlighting Configure Digest Emails under Digest Email"
+msgstr ""
+
+#: ../../docs/General 16fb43cada3646b9a8f49b70527f293d
+#: Settings/configurations/01-general-settings-configuration.md:206
+msgid ""
+"In the **Digest Emails** list view, click **New** to create a digest or "
+"open an existing digest record *(such as `Your CURQ Periodic Digest`)*."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:208
+#: cefb22d8c858492d8b7eef0514430788
+msgid ""
+"![Digest Emails list view highlighting New and displaying Periodicity and"
+" Status](../media/021.png)"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:208
+#: b44fd2f646fc465dbbb5e11b0e648048
+msgid ""
+"Digest Emails list view highlighting New and displaying Periodicity and "
+"Status"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:210
+#: aaa523b5ba404461874431303abb37f6
+msgid ""
+"On the **KPIs** tab, enter a **Digest Title**, choose **Periodicity** "
+"*(Daily, Weekly, Monthly, or Quarterly)*, and check the KPI metrics to "
+"include across **General**, **Sales**, **CRM**, **Invoicing**, "
+"**Project**, **Recruitment**, and **Custom** sections."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:212
+#: c8e398a82d904a4780bafaed0ed3f8c8
+msgid ""
+"![Digest Email form KPIs tab showing KPI metric checkboxes across "
+"departments](../media/022.png)"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:212
+#: de3e0a48a58e4f009658804ce2a870c9
+msgid ""
+"Digest Email form KPIs tab showing KPI metric checkboxes across "
+"departments"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:214
+#: eb7e86ca6249428c9835dab01c285d09
+msgid ""
+"On the **Recipients** tab, click **Add a line** to add recipients and "
+"their **Email Address** values."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:216
+#: c0cd751e011c4c9f99f83dcbd54429b6
+msgid ""
+"![Digest Email form Recipients tab showing Name and Email Address "
+"lines](../media/038.png)"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:216
+#: bd9ce8d0a3f14f7eb18d4274185defc9
+msgid "Digest Email form Recipients tab showing Name and Email Address lines"
+msgstr ""
+
+#: ../../docs/General 0d34238eeb524d26a76f33026dcc983c
+#: Settings/configurations/01-general-settings-configuration.md:220
+msgid "9. Setting Up Discuss and Communication Infrastructure"
+msgstr ""
+
+#: ../../docs/General 15081889aa054f8b959f016ed9feedd0
+#: Settings/configurations/01-general-settings-configuration.md:222
+msgid ""
+"Configure team collaboration tools, video calling servers, and chat "
+"integrations:"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:224
+#: aaf5bb8b90064a4bac05d1f59c33d6fc
+msgid "Scroll to the **Discuss** section in General Settings:"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:225
+#: e23915f89c79496d839b1285d9c41d71
+msgid ""
+"**Activities**: Click **Activity Types** to configure scheduling types "
+"*(Call, Meeting, Email, To-Do)*."
+msgstr ""
+
+#: ../../docs/General 18e8141bd61a425996b4cb60b710b6d2
+#: Settings/configurations/01-general-settings-configuration.md:226
+msgid ""
+"**SFU server / Use Twilio ICE servers / Custom ICE server list**: "
+"Configure SFU **URL** and **Key**, Twilio ICE credentials, or a custom "
+"WebRTC **ICE Servers** list."
+msgstr ""
+
+#: ../../docs/General 614f9930fcc6407fa808d0f5c43705df
+#: Settings/configurations/01-general-settings-configuration.md:227
+msgid ""
+"**Klipy GIF API key / Content filter / Limits**: Enter your Klipy API "
+"key, choose the content filter level *(such as `Low`)*, and set GIF fetch"
+" limits for chat."
+msgstr ""
+
+#: ../../docs/General 6f789c82c77942a18b8a632732c5042b
+#: Settings/configurations/01-general-settings-configuration.md:228
+msgid ""
+"**Message Translation**: Paste a Google Translate API key to enable real-"
+"time message translation in channels."
+msgstr ""
+
+#: ../../docs/General 24dd63bd56ac4b0bb3fc23ef10f1eea7
+#: Settings/configurations/01-general-settings-configuration.md:230
+msgid ""
+"![Discuss section showing Activities, SFU server, ICE Servers link, Klipy"
+" GIF settings, and Message Translation](../media/023.png)"
+msgstr ""
+
+#: ../../docs/General 403b6415b1664bf282bdad630b7ba717
+#: Settings/configurations/01-general-settings-configuration.md:230
+msgid ""
+"Discuss section showing Activities, SFU server, ICE Servers link, Klipy "
+"GIF settings, and Message Translation"
+msgstr ""
+
+#: ../../docs/General 210ee6c44300418eb5e6c8fd3f130e85
+#: Settings/configurations/01-general-settings-configuration.md:232
+msgid ""
+"Click **ICE Servers** under **Custom ICE server list**, then click "
+"**New** to register a STUN or TURN endpoint:"
+msgstr ""
+
+#: ../../docs/General 449727525023410caf23d5b6ecf97106
+#: Settings/configurations/01-general-settings-configuration.md:234
+msgid "![ICE servers list view highlighting the New button](../media/039.png)"
+msgstr ""
+
+#: ../../docs/General 28a0728351e345d1ac81ef2b91e69f10
+#: Settings/configurations/01-general-settings-configuration.md:234
+msgid "ICE servers list view highlighting the New button"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:236
+#: f2c36f596d0548ec86d4a4331acc702a
+msgid ""
+"Choose the server **Type** *(such as `stun:`)*, enter the **URI**, "
+"**Username**, and **Credential**, then click **Save**."
+msgstr ""
+
+#: ../../docs/General 5b9d6eae3cb14ab0a0d584cacc8c517a
+#: Settings/configurations/01-general-settings-configuration.md:238
+msgid ""
+"![ICE servers inline creation row highlighting Type, URI, Username, and "
+"Credential](../media/024.png)"
+msgstr ""
+
+#: ../../docs/General 1f793165d8664e7fba6f3bc649a9b4de
+#: Settings/configurations/01-general-settings-configuration.md:238
+msgid ""
+"ICE servers inline creation row highlighting Type, URI, Username, and "
+"Credential"
+msgstr ""
+
+#: ../../docs/General 78c93cd723cb495cad17ab56b7efbd71
+#: Settings/configurations/01-general-settings-configuration.md:242
+msgid "10. Configuring Permissions and Security"
+msgstr ""
+
+#: ../../docs/General 7e1f4704ac5f4504a33571245c96666c
+#: Settings/configurations/01-general-settings-configuration.md:244
+msgid "Define baseline access rules and password policies:"
+msgstr ""
+
+#: ../../docs/General 06d6d73f92874a4aa5f9998fb4d91c39
+#: Settings/configurations/01-general-settings-configuration.md:246
+msgid "Navigate to the **Permissions** section:"
+msgstr ""
+
+#: ../../docs/General 1e55e5d967d14924a327e951504b8a05
+#: Settings/configurations/01-general-settings-configuration.md:247
+msgid ""
+"**Password Reset**: Check to allow users to reset their passwords "
+"directly from the login page."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:248
+#: dbcf645bd97c46a78f87285a21f2b399
+msgid ""
+"**Default Access Rights**: Automatically apply standardized access roles "
+"to newly created users, and click **Default Access Rights** *(highlighted"
+" below)* to edit the template."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:249
+#: fda4304d6ffc4f088feb5b6f80c99e44
+msgid ""
+"**API Keys / Customers can generate API Keys**: Manage personal API keys "
+"*(via **Manage API Keys**)* and optionally let portal customers generate "
+"their own API keys when 2FA is active."
+msgstr ""
+
+#: ../../docs/General 3ba7b19450014d679a70d11296a70155
+#: Settings/configurations/01-general-settings-configuration.md:250
+msgid ""
+"**Show Effect**: Enable celebratory visual feedback animations across "
+"workflows."
+msgstr ""
+
+#: ../../docs/General 762276781d084e8b80d9abcf0c79e77f
+#: Settings/configurations/01-general-settings-configuration.md:252
+msgid ""
+"![Permissions section highlighting Default Access Rights and showing "
+"Password Reset, API Keys, and Show Effect](../media/025.png)"
+msgstr ""
+
+#: ../../docs/General 5933e8a44c034cc08dabc9e1f0c368ee
+#: Settings/configurations/01-general-settings-configuration.md:252
+msgid ""
+"Permissions section highlighting Default Access Rights and showing "
+"Password Reset, API Keys, and Show Effect"
+msgstr ""
+
+#: ../../docs/General 0a96ece3784a42b2bfdc8aa548e55aae
+#: Settings/configurations/01-general-settings-configuration.md:254
+msgid ""
+"Clicking **Default Access Rights** opens the **Default User Template** "
+"form *(defining baseline Operating Units, User Type, and default roles "
+"across Sales, Services, Accounting, Inventory, Website, and Marketing)*."
+msgstr ""
+
+#: ../../docs/General 63f1baa2027542a7a876d187f2eaf9eb
+#: Settings/configurations/01-general-settings-configuration.md:256
+msgid ""
+"![Default User Template form defining baseline access rights applied to "
+"new accounts](../media/026.png)"
+msgstr ""
+
+#: ../../docs/General 154379b657834f00adf1a195c1ebfdad
+#: Settings/configurations/01-general-settings-configuration.md:256
+msgid ""
+"Default User Template form defining baseline access rights applied to new"
+" accounts"
+msgstr ""
+
+#: ../../docs/General 0845e0d76d6c47a5a01ccacdff36f4a7
+#: Settings/configurations/01-general-settings-configuration.md:260
+msgid "11. Managing Progressive Web App, Integrations, Performance, and Contacts"
+msgstr ""
+
+#: ../../docs/General 07a6a756f03e4b09956b94e51ec7aa43
+#: Settings/configurations/01-general-settings-configuration.md:262
+msgid ""
+"Configure browser app branding, authentication integrations, performance "
+"diagnostics, and contact utilities:"
+msgstr ""
+
+#: ../../docs/General 6132d900194542758f136c3c8b594c3e
+#: Settings/configurations/01-general-settings-configuration.md:264
+msgid ""
+"Scroll through **Progressive Web App**, **Integrations**, and "
+"**Performance**:"
+msgstr ""
+
+#: ../../docs/General 031f3abf62284310b371a86584c8309f
+#: Settings/configurations/01-general-settings-configuration.md:265
+msgid ""
+"**Progressive Web App — Web App Name**: Set the application name *(for "
+"example, `CURQ`)* displayed when installed through a web browser."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:266
+#: b8f19f3c817b42449a1e736801c493d5
+msgid ""
+"**Integrations — Google Authentication**: Enable sign-in with Google "
+"accounts *(additional integrations such as Mail Plugin, Unsplash, "
+"Geolocation, or CAPTCHA appear here when their modules are installed)*."
+msgstr ""
+
+#: ../../docs/General 7a1e2f4e0c1a4419a346bef7d6de2911
+#: Settings/configurations/01-general-settings-configuration.md:267
+msgid ""
+"**Performance — Profiling enabled until**: Set an expiration timestamp to"
+" temporarily enable performance profiling."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:269
+#: a3fc9e9988bc4ea7a56229e702bb64dc
+msgid ""
+"![General Settings showing Progressive Web App, Google Authentication "
+"integration, and Performance profiling options](../media/027.png)"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:269
+#: d52852e2fa854e3ea0783f45d7723cff
+msgid ""
+"General Settings showing Progressive Web App, Google Authentication "
+"integration, and Performance profiling options"
+msgstr ""
+
+#: ../../docs/General 1be585738ffe41529ceaf9103d5a27ea
+#: Settings/configurations/01-general-settings-configuration.md:271
+msgid "Scroll to the **Contacts** section:"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:272
+#: b95a3bd21d5a462ab8ff82f5d5b8754f
+msgid ""
+"**Send SMS**: Click **Manage Service & Buy Credits** to send text "
+"messages to contacts."
+msgstr ""
+
+#: ../../docs/General 2ac99e1a94b24983a9d0c86674cf6123
+#: Settings/configurations/01-general-settings-configuration.md:273
+msgid ""
+"**Default External Map**: Choose the system-wide **Map Website** and "
+"**Route Map Website** providers *(such as `OpenStreetMap`)*."
+msgstr ""
+
+#: ../../docs/General 90137b8bddfd4982a69666423867d841
+#: Settings/configurations/01-general-settings-configuration.md:274
+msgid ""
+"**CURQ IAP**: Click **View My Services** to review active In-App Purchase"
+" services and recharge credits."
+msgstr ""
+
+#: ../../docs/General 6c77416707c84d32842533c914fd6fce
+#: Settings/configurations/01-general-settings-configuration.md:276
+msgid ""
+"![Contacts section showing Send SMS, Default External Map providers, and "
+"CURQ IAP services](../media/040.png)"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:276
+#: b7ddec1f896e4c8dbac751302c6c2e3e
+msgid ""
+"Contacts section showing Send SMS, Default External Map providers, and "
+"CURQ IAP services"
+msgstr ""
+
+#: ../../docs/General 77a6f9fa3d124fe3a131fc5fa5a8bb2a
+#: Settings/configurations/01-general-settings-configuration.md:280
+msgid "12. Developer Tools and Diagnostics"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:282
+#: b7193b50b11843a199efcd328d74df6b
+msgid "For technical administrators and system developers:"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:284
+#: de272229f707488b88c9e6cfc38d819f
+msgid ""
+"Scroll to the **Developer Tools** section at the bottom of General "
+"Settings."
+msgstr ""
+
+#: ../../docs/General 82205445dc264fbba11fd1f9091de233
+#: Settings/configurations/01-general-settings-configuration.md:285
+msgid "Select your desired mode:"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:286
+#: aa13d85a3d8644d7bbd50c62022a6b6a
+msgid ""
+"**Activate the developer mode**: Enables technical debug menus, external "
+"ID inspections, and model metadata."
+msgstr ""
+
+#: ../../docs/General 004ac0c2acba4eb89cf9a13b872d360e
+#: Settings/configurations/01-general-settings-configuration.md:287
+msgid ""
+"**Activate the developer mode (with assets)**: Unminifies JavaScript and "
+"CSS for frontend debugging."
+msgstr ""
+
+#: ../../docs/General 8e8ac93f32744d98bf77c2c2c97da28d
+#: Settings/configurations/01-general-settings-configuration.md:288
+msgid ""
+"**Activate the developer mode (with tests assets)**: Loads frontend "
+"testing fixtures."
+msgstr ""
+
+#: ../../docs/General 88dee5bd2620428681f97841346fb0a0
+#: Settings/configurations/01-general-settings-configuration.md:290
+msgid ""
+"![Developer Tools section showing developer mode activation "
+"options](../media/028.png)"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:290
+#: e69711d2f0fa4925afa15a88a30fc6cd
+msgid "Developer Tools section showing developer mode activation options"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:294
+#: e9e06f39c8fb43cca22183ac9c7f833b
+msgid "13. Saving or Discarding Configuration Changes"
+msgstr ""
+
+#: ../../docs/General 50b17aa295504ecb99f1b2e725384d09
+#: Settings/configurations/01-general-settings-configuration.md:296
+msgid "After modifying checkboxes, text inputs, or color pickers:"
+msgstr ""
+
+#: ../../docs/General 8c920b08224048ae8e8cddb96b4b29f2
+#: Settings/configurations/01-general-settings-configuration.md:298
+msgid ""
+"Click the **Save** button at the top left of the Settings form to apply "
+"all changes across the database."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:299
+#: f919970601524ec1bed56eddcf23b550
+msgid ""
+"If you do not wish to keep your edits, click **Discard** to revert all "
+"inputs back to their saved state."
+msgstr ""
+
+#: ../../docs/General 50a0c3e43a70445a88048ec80fcf78ad
+#: Settings/configurations/01-general-settings-configuration.md:303
+msgid ""
+"**Tip:** For structured field-by-field explanations of every option shown"
+" above, see [Users, Companies, and Security Field Definitions"
+"](../settings-and-fields/01-users-companies-and-security-field-"
+"definitions.md) and [Email, Discuss, Integrations, and System Field "
+"Definitions](../settings-and-fields/02-email-discuss-integrations-and-"
+"system-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/General 3e9920da0e6d4fb1b7b97f23792b2a9a
+#: Settings/configurations/01-general-settings-configuration.md:307
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/General 45c45923a9d94c609ddbe42256aa3b15
+#: Settings/configurations/01-general-settings-configuration.md:309
+msgid ""
+"[Users, Companies, and Security Field Definitions](../settings-and-"
+"fields/01-users-companies-and-security-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/configurations/01-general-settings-configuration.md:310
+#: f0918d0562a641be8fd30c16b0054bb3
+msgid ""
+"[Email, Discuss, Integrations, and System Field Definitions](../settings-"
+"and-fields/02-email-discuss-integrations-and-system-field-definitions.md)"
+msgstr ""
+
+#~ msgid ""
+#~ "Type any feature keyword *(such as "
+#~ "`Email`, `reCAPTCHA`, `Language`, or "
+#~ "`Developer`)*."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Pending Invitations**: Review any pending"
+#~ " user invitations that have not yet"
+#~ " been accepted. Click any pending "
+#~ "badge to open and review the draft"
+#~ " user profile."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![General Settings Users section showing "
+#~ "email invite input and active user "
+#~ "count](../media/001.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "General Settings Users section showing "
+#~ "email invite input and active user "
+#~ "count"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Manage Active Accounts**: Click the "
+#~ "**Active Users** link *(such as `3 "
+#~ "Active Users`)* or **Manage Users** to"
+#~ " open the complete user list."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "In the users list, inspect account "
+#~ "names, login usernames, language preferences,"
+#~ " latest authentication timestamps, and "
+#~ "status badges *(such as `Confirmed` or"
+#~ " `Never Connected`)*."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click on any user row *(such as"
+#~ " `John`)* to open their complete user"
+#~ " form view:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Access Rights Tab**: Define access "
+#~ "levels across business domains *(Sales, "
+#~ "Accounting, Inventory, Human Resources, and"
+#~ " Administration)*."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![User detail form showing application "
+#~ "role assignments under the Access Rights"
+#~ " tab](../media/003.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "User detail form showing application "
+#~ "role assignments under the Access Rights"
+#~ " tab"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Preferences Tab**: Set individual "
+#~ "localization settings *(Language, Timezone)*, "
+#~ "notification delivery method *(Handle by "
+#~ "Emails vs. Handle in CURQ)*, and "
+#~ "email signature."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![User form Preferences tab with "
+#~ "language, timezone, and notification delivery"
+#~ " options](../media/004.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "User form Preferences tab with language,"
+#~ " timezone, and notification delivery "
+#~ "options"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Account Security Tab**: Configure Two-"
+#~ "Factor Authentication (2FA) or click "
+#~ "**Invite to use 2FA** to require "
+#~ "mobile authenticator codes for login."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Account Security tab showing Two-"
+#~ "Factor Authentication configuration and "
+#~ "invitation button](../media/005.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Account Security tab showing Two-Factor"
+#~ " Authentication configuration and invitation "
+#~ "button"
+#~ msgstr ""
+
+#~ msgid "View the number of currently active system languages."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![General Settings Languages section "
+#~ "displaying active language count and add"
+#~ " link](../media/006.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "General Settings Languages section displaying"
+#~ " active language count and add link"
+#~ msgstr ""
+
+#~ msgid "Click **Add Languages** to open the language installation dialog:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Languages**: Select your desired language"
+#~ " and dialect from the dropdown list."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Add Languages modal showing language "
+#~ "selection dropdown list](../media/007.png)"
+#~ msgstr ""
+
+#~ msgid "Add Languages modal showing language selection dropdown list"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Websites to translate**: If multi-"
+#~ "website features are active, check the"
+#~ " specific public websites to enable "
+#~ "front-end translations."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Add Languages modal highlighting website "
+#~ "translation options](../media/008.png)"
+#~ msgstr ""
+
+#~ msgid "Add Languages modal highlighting website translation options"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click **Add** to install the translation"
+#~ " pack and make it available across"
+#~ " user preferences and customer documents."
+#~ msgstr ""
+
+#~ msgid "Review the primary company address card and available setup actions."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![General Settings Companies section "
+#~ "highlighting actions for info, companies, "
+#~ "layout, and templates](../media/009.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "General Settings Companies section "
+#~ "highlighting actions for info, companies, "
+#~ "layout, and templates"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click **Update Info** on the company "
+#~ "card to open the company details "
+#~ "form:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**General Information Tab**: Update official"
+#~ " company name, logo, street address, "
+#~ "Tax ID, default currency, phone numbers,"
+#~ " email, website, and company color "
+#~ "tag."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Company form view General Information "
+#~ "tab showing address, tax ID, and "
+#~ "currency](../media/010.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Company form view General Information "
+#~ "tab showing address, tax ID, and "
+#~ "currency"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Branches Tab**: Manage operational branch"
+#~ " offices linked directly under this "
+#~ "parent entity."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Company form Branches tab showing "
+#~ "company hierarchy and branch "
+#~ "lines](../media/011.png)"
+#~ msgstr ""
+
+#~ msgid "Company form Branches tab showing company hierarchy and branch lines"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Multi-Company Management**: Click **Manage"
+#~ " Companies** to open the complete "
+#~ "companies list view, where administrators "
+#~ "can add new parent or child "
+#~ "organizations."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Companies list view showing registered "
+#~ "corporate entities](../media/012.png)"
+#~ msgstr ""
+
+#~ msgid "Companies list view showing registered corporate entities"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click **Configure Document Layout** to "
+#~ "customize the appearance of printed "
+#~ "quotations, invoices, and purchase orders."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Choose a layout style *(Light, Boxed,"
+#~ " Bold, Striped, Bubble, Wave, or "
+#~ "Folder)*, upload the company logo, set"
+#~ " header colors, footer text, paper "
+#~ "format, and optional payment QR code."
+#~ msgstr ""
+
+#~ msgid "Review the live preview invoice displayed on the right side."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Configure your document layout modal "
+#~ "with layout styles, logo upload, and "
+#~ "live invoice preview](../media/013.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Configure your document layout modal "
+#~ "with layout styles, logo upload, and "
+#~ "live invoice preview"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "In the **Companies** section under "
+#~ "**Email Templates**, click **Review All "
+#~ "Templates** to open the templates "
+#~ "directory."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The **Email Templates** list view "
+#~ "displays all predefined templates across "
+#~ "calendar events, invoices, sales orders, "
+#~ "and customer portal invites."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Email Templates list view displaying "
+#~ "automated notification templates across "
+#~ "apps](../media/014.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Email Templates list view displaying "
+#~ "automated notification templates across apps"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Content Tab**: Edit the email subject"
+#~ " line, body text, buttons, and "
+#~ "dynamic placeholders using the rich text"
+#~ " editor."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Email Template editor showing dynamic "
+#~ "subject and message body "
+#~ "content](../media/015.png)"
+#~ msgstr ""
+
+#~ msgid "Email Template editor showing dynamic subject and message body content"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Email Configuration Tab**: Define sender "
+#~ "addresses (**From**), automated recipient "
+#~ "routing (**To**), carbon copy (**Cc**), "
+#~ "and reply-to mailboxes."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Email Configuration tab specifying sender,"
+#~ " recipients, and carbon-copy "
+#~ "rules](../media/016.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Email Configuration tab specifying sender, "
+#~ "recipients, and carbon-copy rules"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Settings Tab**: Specify the template "
+#~ "language, linked outgoing mail server, "
+#~ "auto-delete policy, and dynamic report "
+#~ "attachments."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Email Template Settings tab with "
+#~ "outgoing mail server and auto-delete "
+#~ "settings](../media/017.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Email Template Settings tab with "
+#~ "outgoing mail server and auto-delete "
+#~ "settings"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Previewing Templates**: Click the "
+#~ "**Preview** button in the top action "
+#~ "bar to inspect how the template "
+#~ "renders with live sample data from "
+#~ "a test record."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Template Preview dialog displaying rendered"
+#~ " email with test record "
+#~ "data](../media/018.png)"
+#~ msgstr ""
+
+#~ msgid "Template Preview dialog displaying rendered email with test record data"
+#~ msgstr ""
+
+#~ msgid "7. Defining Global Units of Measure"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Ensure consistency across inventory, shipping,"
+#~ " and sales by setting company-wide"
+#~ " measurement standards:"
+#~ msgstr ""
+
+#~ msgid "Scroll to the **Units of Measure** section."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Units of Measure section showing "
+#~ "default weight and volume configuration "
+#~ "options](../media/019.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Units of Measure section showing default"
+#~ " weight and volume configuration options"
+#~ msgstr ""
+
+#~ msgid "**Google Maps**: Enable dynamic Google Maps previews in email messages."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Restrict Template Rendering**: Lock mail "
+#~ "template editing and placeholders to "
+#~ "authorized administrators."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Emails configuration section showing custom"
+#~ " mail servers, alias domains, and "
+#~ "digest email](../media/020.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Emails configuration section showing custom"
+#~ " mail servers, alias domains, and "
+#~ "digest email"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click **Configure Digest Emails** to "
+#~ "view the active periodic digest list."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Digest Emails list view showing "
+#~ "periodic digest frequency and target "
+#~ "company](../media/021.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Digest Emails list view showing periodic"
+#~ " digest frequency and target company"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Open the digest record *(such as "
+#~ "`Your CURQ Periodic Digest`)* to set "
+#~ "mailing frequency *(Daily, Weekly, Monthly,"
+#~ " or Quarterly)* and select the exact"
+#~ " KPI metrics to include across Sales,"
+#~ " CRM, Invoicing, and Project teams."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Digest Email form showing KPI metric"
+#~ " checkboxes across sales, CRM, and "
+#~ "operations](../media/022.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Digest Email form showing KPI metric "
+#~ "checkboxes across sales, CRM, and "
+#~ "operations"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**SFU and Twilio ICE servers**: Enter"
+#~ " credentials for WebRTC voice and "
+#~ "video calls."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Klipy GIF Integration**: Enter your "
+#~ "Klipy API key, content filter level, "
+#~ "and fetch limits to support GIFs "
+#~ "in chat."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Message Translation**: Connect Google "
+#~ "Translate API to enable real-time "
+#~ "message translation in international channels."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Discuss section showing activity types, "
+#~ "Twilio ICE, and GIF "
+#~ "integrations](../media/023.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Discuss section showing activity types, "
+#~ "Twilio ICE, and GIF integrations"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click **ICE Servers** under Custom ICE"
+#~ " server list to manage WebRTC STUN"
+#~ " and TURN server endpoints."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![ICE servers list view showing WebRTC"
+#~ " STUN and TURN server "
+#~ "credentials](../media/024.png)"
+#~ msgstr ""
+
+#~ msgid "ICE servers list view showing WebRTC STUN and TURN server credentials"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Default Access Rights**: Automatically apply"
+#~ " standardized access roles to new "
+#~ "users."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**API Keys**: Enable secure external API"
+#~ " authentication for integrations when 2FA"
+#~ " is active."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Permissions section showing password reset,"
+#~ " default access rights, and API "
+#~ "keys](../media/025.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Permissions section showing password reset,"
+#~ " default access rights, and API keys"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click **Default Access Rights** to "
+#~ "customize the default permission template "
+#~ "applied to newly invited accounts."
+#~ msgstr ""
+
+#~ msgid "11. Managing Integrations and Form Security"
+#~ msgstr ""
+
+#~ msgid "Connect third-party platforms and protect online forms against spam:"
+#~ msgstr ""
+
+#~ msgid "Scroll to the **Integrations** section:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Mail Plugin**: Integrate with desktop "
+#~ "email clients *(Outlook / Gmail)*."
+#~ msgstr ""
+
+#~ msgid "**Google Images**: Retrieve product imagery via barcode lookups."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**OAuth & LDAP Authentication**: Enable "
+#~ "single sign-on using Google, Microsoft,"
+#~ " or LDAP directories."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Unsplash Image Library**: Enable royalty-"
+#~ "free photo search for websites and "
+#~ "marketing."
+#~ msgstr ""
+
+#~ msgid "**Geolocation**: Geolocate customer and partner addresses on maps."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**reCAPTCHA & Cloudflare Turnstile**: Protect"
+#~ " public forms from automated bots "
+#~ "with site keys and score thresholds."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Integrations section showing third-party "
+#~ "plugins, Unsplash, and spam "
+#~ "protection](../media/027.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Integrations section showing third-party "
+#~ "plugins, Unsplash, and spam protection"
+#~ msgstr ""
+

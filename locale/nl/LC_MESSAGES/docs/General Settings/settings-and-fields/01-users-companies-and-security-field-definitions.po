@@ -1,0 +1,714 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 15:07+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/General 54ff9f511ccf4c5985993f95a2b8cfa7
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:1
+msgid "Users, Companies, and Security Field Definitions"
+msgstr ""
+
+#: ../../docs/General 78efac165b85452ab29a1f3d0279cea6
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:3
+msgid ""
+"Complete field reference for user onboarding, access rights, preferences,"
+" Two-Factor Authentication (2FA), baseline permissions, company profiles,"
+" branches, account spread, document layouts, and email styling in CURQ 18"
+" General Settings."
+msgstr ""
+
+#: ../../docs/General 165bce9802ac4fe5814ee735d1b3a4d7
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:7
+msgid "1. Users & Access Control Fields"
+msgstr ""
+
+#: ../../docs/General 04da6038f2dc4d6988f84fed706d5569
+#: 380f769f370b469e820988512781fa0a 4cd1bd54acb546fe9ffe81a3cf40ec73
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/General 83094207ea2e4be8be1dd1456c7b1f30
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: b0d1650d7d644fc4a6e4a179c6c8be6f bcbe6a503321431992cc989bc19e9f66
+msgid "Description"
+msgstr ""
+
+#: ../../docs/General 24a14e3a3e4d4798a7f7b72f9e547dc0
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Invite New Users (`Enter an email` / `Invite`)**"
+msgstr ""
+
+#: ../../docs/General 2cc600f458a14a6892c027186257cb56
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "Email address input and **Invite** action to invite a new user by email."
+msgstr ""
+
+#: ../../docs/General 6feba93d2bf24d0a8fbd485a68a42611
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Active Users / Manage Users**"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: d0a471673d8941fd94e484b40e644165
+msgid ""
+"Displays the active user count *(e.g., `4 Active Users`)* and opens the "
+"user directory."
+msgstr ""
+
+#: ../../docs/General 1ddc4e0be6c64f7f93134443604cc4d8
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Name / First name / Last name**"
+msgstr ""
+
+#: ../../docs/General 1d89ee597dfc46c2ade171c87ade594b
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "Full display name and given/family name fields shown on the user profile."
+msgstr ""
+
+#: ../../docs/General 8704d32389704e6d9ba025a35a287a6a
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Login / Email Address**"
+msgstr ""
+
+#: ../../docs/General 0e76f9bb12a94e1989eac69b1584b68a
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "Unique username or email credential used to authenticate into CURQ."
+msgstr ""
+
+#: ../../docs/General 1720a678c10044efaad2c018329d5253
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Related Partner**"
+msgstr ""
+
+#: ../../docs/General 647ac069d380404d9900ceaf2f52c9e4
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "Contact record linked to the user account."
+msgstr ""
+
+#: ../../docs/General 719f566158c54c64b971eade7468c935
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Latest authentication**"
+msgstr ""
+
+#: ../../docs/General 5ee6f5ff649e429894d224bd8efac4a9
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"Timestamp of the user's most recent sign-in *(visible in the Users list "
+"view)*."
+msgstr ""
+
+#: ../../docs/General 38f48fb4d0de4505a1586c2af7acf90e
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Status**"
+msgstr ""
+
+#: ../../docs/General 373d4c93a69b4fe88642324e26f66f14
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "Account connection state (`Confirmed` or `Never Connected`)."
+msgstr ""
+
+#: ../../docs/General 35378d9b37a34dbe9ce90d97a186cbb2
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Send Password Reset Instructions**"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: c0d2378f3fd04a6ba5d7e46c8f25f200
+msgid "Sends a password reset email directly from the user detail form."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: b2ec8c1ea4724109b061e3019e92234d
+msgid "**Allowed Operating Units / Default Operating Unit**"
+msgstr ""
+
+#: ../../docs/General 212ddd6c4b264bb1a41fb2f530639a6f
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"Assigns accessible operating units and the user's default operating unit "
+"under the **Access Rights** tab."
+msgstr ""
+
+#: ../../docs/General 3fb388735f9b4fddbba63bd821288e57
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**User types**"
+msgstr ""
+
+#: ../../docs/General 3de38dde27444abaa043c3286693e8a7
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"Sets user classification (`Internal User`, `Portal`, or `Public`) under "
+"**Access Rights**."
+msgstr ""
+
+#: ../../docs/General 4c95a7770c734a41bbad4b9e7b7901c5
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Application Roles**"
+msgstr ""
+
+#: ../../docs/General 414daf4a7a974da68e2ee9042a622bb3
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"Role assignments per business area (`Sales`, `Services` — *Project, "
+"Timesheets*, `Accounting` — *Accounting, Bank*, `Inventory` — *Inventory,"
+" Purchase*, `Website`, and `Marketing` — *Events*)."
+msgstr ""
+
+#: ../../docs/General 5687e302bb924c86822586e9528816e8
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Language**"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: f76d73c8becd4666ba99481ef08a4b4b
+msgid ""
+"Session display and document translation language *(e.g., `English "
+"(US)`)*."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: eba9966b72954e5c9d0305114f069b98
+msgid "**Timezone**"
+msgstr ""
+
+#: ../../docs/General 24122a76fbc6483aad98ad3f5f499903
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"Local timezone *(e.g., `Asia/Calcutta`)* used for calendar events and "
+"timestamps."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: c35fcd71b28046588ed70493e82bc706
+msgid "**Onboarding**"
+msgstr ""
+
+#: ../../docs/General 09b699a8faee4184813f17a3f1aa3605
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "Toggle controlling onboarding guidance prompts under **Preferences**."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ff71f3548f3a4a2596ea71a3ba907024
+msgid "**Notification**"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: b4d4374336c044d9a3508f8edf416386
+msgid "Sets message delivery mode (`Handle by Emails` or `Handle in CURQ`)."
+msgstr ""
+
+#: ../../docs/General 6746edc4f67a446c83ddad68603d3f38
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**CURQBot Status**"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ee645235ebfb4dd791017f3920791aab
+msgid "Displays the CURQBot onboarding state under **Preferences**."
+msgstr ""
+
+#: ../../docs/General 38d2e1efcfdf44839b6ed2de07d38592
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Email Signature**"
+msgstr ""
+
+#: ../../docs/General 6209c914802c4d538b3152ad8a70fde7
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "Default signature appended to outgoing emails sent by the user."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: a85a87cb6585437b9d7e211202115a2a
+msgid "**Calendar Default Privacy**"
+msgstr ""
+
+#: ../../docs/General 4e698a592e004a768d0d3134a6625fcf
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"Default visibility *(e.g., `Public`)* for calendar events created by the "
+"user."
+msgstr ""
+
+#: ../../docs/General 848d117b17a0415a9396af5e68236b6d
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Home Action / Redirect to Home**"
+msgstr ""
+
+#: ../../docs/General 9dd1b93a27aa4423ab78f4fff0ebf0e0
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"Configures landing **Home Action** and **Redirect to Home** under **Menus"
+" Customization**."
+msgstr ""
+
+#: ../../docs/General 29a58b9105334eceaeeebf2060d84553
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Map Website / Route Map Website / Start Address for Route Map**"
+msgstr ""
+
+#: ../../docs/General 08d350c0d8af4fcb9225baf70b81d38c
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"User-level map provider *(e.g., `OpenStreetMap`)* and starting route "
+"address under **Maps**."
+msgstr ""
+
+#: ../../docs/General 0977cf2cfdf0420a91a7854506b1fb0a
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**OAuth Provider / OAuth User ID / OAuth Access Token**"
+msgstr ""
+
+#: ../../docs/General 2c6d309b2c00400a835b2466bbb8f17b
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"External OAuth identity provider binding, user ID, and access token under"
+" the **Oauth** tab."
+msgstr ""
+
+#: ../../docs/General 2e154a9083a045e7b871f294fcc864ce
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**TWO-FACTOR AUTHENTICATION / Invite to use 2FA**"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: cef7944f18604884bb42170486fdfd39
+msgid ""
+"Enables mobile authenticator 2FA *(Authy, Google Authenticator, Microsoft"
+" Authenticator)* or sends a 2FA setup invite under **Account Security**."
+msgstr ""
+
+#: ../../docs/General 6e1edcc7740c4a12a546b74ca8dcd76c
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:36
+msgid "2. Permissions & Default User Template Fields"
+msgstr ""
+
+#: ../../docs/General 4bea8477741d4e9f94bd8707a574b3d2
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Password Reset**"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: fc6225ac83e74402bf890f648e72f8b3
+msgid "Enables self-service password reset links directly from the login page."
+msgstr ""
+
+#: ../../docs/General 7a1292f7c19b4449a033045cf9797a90
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Default Access Rights**"
+msgstr ""
+
+#: ../../docs/General 38d2a68a9d0945b58f11541d6da36717
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"Applies custom baseline permissions via the **Default User Template** "
+"(`Default Access Rights` link) to newly created users."
+msgstr ""
+
+#: ../../docs/General 99bbc3c69fd64c8daf309efe1015d973
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**API Keys / Manage API Keys**"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: c2b76aaac0c74625a85ebe999b10581f
+msgid ""
+"Allows users to generate API keys for external tools when multi-factor "
+"authentication is enabled, and opens key management."
+msgstr ""
+
+#: ../../docs/General 217b9960067240d0a491dc337b12a429
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Customers can generate API Keys**"
+msgstr ""
+
+#: ../../docs/General 35a4f396720148ac853f5fd9a338435d
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "Allows portal customers to generate their own personal API keys."
+msgstr ""
+
+#: ../../docs/General 94e6cc88ecd34f5cacf15364a08f0135
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Show Effect**"
+msgstr ""
+
+#: ../../docs/General 0a81d6571f2f4009b7f6b73702cdc983
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "Adds celebratory visual feedback to motivate employees."
+msgstr ""
+
+#: ../../docs/General 34f42b7cbfed4789852a2b9a7eec7075
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:48
+msgid "3. Companies, Branches, Document Layout, and Mail Styling Fields"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: e0f39e3b3dfc4309b01fb52d0952ef30
+msgid "**Company Name / Your logo**"
+msgstr ""
+
+#: ../../docs/General 0a7fcf03901e4fbd898b418f9ee9180e
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "Official legal name of the company entity and corporate logo image."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: bf653f5c02e64365a6cadd0e6ea94ca5
+msgid "**Contact / Address**"
+msgstr ""
+
+#: ../../docs/General 878c39e04d2c4a21b7ab897c1d0bd2f7
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"Linked company contact record and registered street, municipality, state,"
+" and country."
+msgstr ""
+
+#: ../../docs/General
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: e9856061d62942e389ad43c4b8461d9a
+msgid "**VAT / Company ID / Currency / Watermark**"
+msgstr ""
+
+#: ../../docs/General 46feb0fb2d6241f09119dcc3f2d8cada
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"Statutory VAT ID, company registration ID, primary currency (`EUR`, "
+"etc.), and PDF watermark file (`Upload your file`)."
+msgstr ""
+
+#: ../../docs/General 30794b81aa524888bc85f427512568fd
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Phone / Mobile / Email / Website / Parent Company**"
+msgstr ""
+
+#: ../../docs/General 44f70b17627e4095a40636543b5e3e11
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"Public corporate phone numbers, email, website URL, and parent entity "
+"link."
+msgstr ""
+
+#: ../../docs/General 1901f0b7e26a4282b8f324130bcfc5ee
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Email Domain / Bounce / Catchall / Default From / Color**"
+msgstr ""
+
+#: ../../docs/General 876cb815b4a04045afb123e2dfef89cf
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"Company email domain, routing addresses (`Bounce`, `Catchall`, `Default "
+"From`), and multi-company accent color."
+msgstr ""
+
+#: ../../docs/General 6fb9a3a9af1d498e82d3f3ceb2dc4ac1
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Social Media**"
+msgstr ""
+
+#: ../../docs/General 5b05a94dc27d48faae3fa41a51a43a3e
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"Links for `X Account`, `Facebook Account`, `GitHub Account`, `LinkedIn "
+"Account`, `Youtube Account`, `Instagram Account`, and `TikTok Account`."
+msgstr ""
+
+#: ../../docs/General 03e933064ce94a818a2f612a8afebf77
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"**Operating Units are self-balanced / Inter-operating unit clearing "
+"account**"
+msgstr ""
+
+#: ../../docs/General
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ffbb9712be8e45b9b12ab38e9eb14ba3
+msgid ""
+"Enables self-balanced operating units and sets the inter-operating unit "
+"clearing account."
+msgstr ""
+
+#: ../../docs/General 54deacd14e084b69b1710352d418676e
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Branches (`Company Name`, `Partner`, `Branches`)**"
+msgstr ""
+
+#: ../../docs/General 4ccd5326e2774e7c8147cf99ede2e181
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"Manages subsidiary branch lines under the parent company's **Branches** "
+"tab and Companies list."
+msgstr ""
+
+#: ../../docs/General 9d35cf090b1d4c3698aaf1dc77a3a050
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid "**Account Spread**"
+msgstr ""
+
+#: ../../docs/General 2e9b3403b8b445f28ebb453989f31881
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"Default **Revenue/Expense Spread Accounts**, **Allow Spread Planning**, "
+"**Revenue/Expense Spread Journals**, **Auto-post spread lines**, and "
+"**Auto-archive spread**."
+msgstr ""
+
+#: ../../docs/General 5695cf6736da4dc38d745679bacd0aa1
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"**Document Layout (`Layout`, `Background`, `Watermark`, `Text`, `Logo`, "
+"`Colors`)**"
+msgstr ""
+
+#: ../../docs/General 2574fea7f61e40418915a8b842e66dc4
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"Chooses PDF layout style (`Light`, `Boxed`, `Bold`, `Striped`, `Bubble`, "
+"`Wave`, `Folder`), background (`Blank`), watermark, font (`Lato`), logo, "
+"and theme colors *(plus **Edit Layout** / **Preview Document**)*."
+msgstr ""
+
+#: ../../docs/General 9d4580e94a1d436cb38eadc4d06a7624
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"**Address / Tagline / Footer / Paper format / Tax ID / Bank Account "
+"Number / QR Code**"
+msgstr ""
+
+#: ../../docs/General 0d5dcb9f4f524785a7038c331b41cec7
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"Sets printed document address block, slogan, footer note, page format "
+"(`A4`, etc.), Tax ID, bank IBAN, and optional payment QR code."
+msgstr ""
+
+#: ../../docs/General 6989e137b4ff49308d53a251d1d4aa91
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"**Email Templates (`Header Color`, `Button Color`, `Update Mail Layout`, "
+"`Review All Templates`)**"
+msgstr ""
+
+#: ../../docs/General 6873d11a1f13435b96111a7a90ebbb6e
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+msgid ""
+"Customizes the header/button styling and layout of automated emails "
+"directly from **Companies**."
+msgstr ""
+
+#: ../../docs/General 439bf6c3dd794e5baeea347af32b72f6
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:67
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/General 30ce6ba0b4b84d74805638e29a42da55
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:69
+msgid ""
+"[General Settings Configuration](../configurations/01-general-settings-"
+"configuration.md)"
+msgstr ""
+
+#: ../../docs/General 420e63b87e434d21ba0e0423a6c164fc
+#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:70
+msgid ""
+"[Email, Discuss, Integrations, and System Field Definitions](./02-email-"
+"discuss-integrations-and-system-field-definitions.md)"
+msgstr ""
+
+#~ msgid ""
+#~ "Complete field reference for user "
+#~ "onboarding, access rights, preferences, "
+#~ "Two-Factor Authentication (2FA), company "
+#~ "profiles, branches, document layouts, and "
+#~ "baseline security permissions in CURQ 18"
+#~ " General Settings."
+#~ msgstr ""
+
+#~ msgid "**Enter an email**"
+#~ msgstr ""
+
+#~ msgid "Corporate email address used to send an account invitation link."
+#~ msgstr ""
+
+#~ msgid "**Pending Invitations**"
+#~ msgstr ""
+
+#~ msgid "Lists invited accounts awaiting password setup and first sign-in."
+#~ msgstr ""
+
+#~ msgid "Displays active user count and opens the full user directory list."
+#~ msgstr ""
+
+#~ msgid "**Name**"
+#~ msgstr ""
+
+#~ msgid "Display name of the user shown on records, chatter, and emails."
+#~ msgstr ""
+
+#~ msgid "**Email Address (Login)**"
+#~ msgstr ""
+
+#~ msgid "Unique username / email credential required for login."
+#~ msgstr ""
+
+#~ msgid "Authentication status (`Confirmed` or `Never Connected`)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Role assignment per domain under the "
+#~ "Access Rights tab (`Sales`, `Accounting`, "
+#~ "`Inventory`, `HR`, `Administration`)."
+#~ msgstr ""
+
+#~ msgid "Interface and document translation locale applied to the user session."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Local timezone used to render calendar"
+#~ " events, timestamps, and deadlines."
+#~ msgstr ""
+
+#~ msgid "Controls notification routing (`Handle by Emails` or `Handle in CURQ`)."
+#~ msgstr ""
+
+#~ msgid "**Two-Factor Authentication**"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Enables TOTP authenticator codes or "
+#~ "triggers **Invite to use 2FA** under "
+#~ "Account Security."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Allows users to request self-service "
+#~ "password reset links from the login "
+#~ "page."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Applies the **Default User Template** "
+#~ "automatically to newly invited users."
+#~ msgstr ""
+
+#~ msgid "**API Keys**"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Enables personal API key generation for"
+#~ " external RPC/API authentication."
+#~ msgstr ""
+
+#~ msgid "3. Companies, Branches, and Document Layout Fields"
+#~ msgstr ""
+
+#~ msgid "**Company Name**"
+#~ msgstr ""
+
+#~ msgid "Official registered legal name of the company entity."
+#~ msgstr ""
+
+#~ msgid "**Logo**"
+#~ msgstr ""
+
+#~ msgid "Corporate logo displayed in headers, emails, and PDF reports."
+#~ msgstr ""
+
+#~ msgid "**Address**"
+#~ msgstr ""
+
+#~ msgid "Registered street, city, postal code, state, and country."
+#~ msgstr ""
+
+#~ msgid "**Tax ID (VAT)**"
+#~ msgstr ""
+
+#~ msgid "Official statutory VAT or corporate tax identification number."
+#~ msgstr ""
+
+#~ msgid "**Currency**"
+#~ msgstr ""
+
+#~ msgid "Primary accounting and reporting currency (e.g., `EUR`)."
+#~ msgstr ""
+
+#~ msgid "**Phone / Email / Website**"
+#~ msgstr ""
+
+#~ msgid "Public corporate contact details printed on external documents."
+#~ msgstr ""
+
+#~ msgid "**Color**"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Visual accent color tag distinguishing "
+#~ "the entity in multi-company switchers."
+#~ msgstr ""
+
+#~ msgid "**Branches**"
+#~ msgstr ""
+
+#~ msgid "Sub-entities / branch offices operating under the parent legal company."
+#~ msgstr ""
+
+#~ msgid "**Layout**"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "PDF template style (`Light`, `Boxed`, "
+#~ "`Bold`, `Striped`, `Bubble`, `Wave`, "
+#~ "`Folder`)."
+#~ msgstr ""
+
+#~ msgid "**Colors / Font / Paper Format**"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Theme colors, typography, and page size"
+#~ " (`A4`, `US Letter`) for printed "
+#~ "PDFs."
+#~ msgstr ""
+
+#~ msgid "**Footer / QR Code**"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Footer legal notes and optional "
+#~ "SEPA/payment QR code on customer "
+#~ "invoices."
+#~ msgstr ""
+

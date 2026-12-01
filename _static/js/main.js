@@ -303,6 +303,7 @@ function parseDocMetadata(docname) {
             else if (rawSec === 'task-guides' || rawSec === 'task guides') sectionName = 'Task Guides';
             else if (rawSec === 'core-concepts' || rawSec === 'core concepts') sectionName = 'Core Concepts';
             else if (rawSec === 'settings-and-fields' || rawSec === 'settings and fields') sectionName = 'Settings and Fields';
+            else if (parts.length === 3 && rawSec === 'general-settings') sectionName = 'Guide';
             else sectionName = rawSec.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
         }
     }

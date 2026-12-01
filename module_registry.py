@@ -108,4 +108,10 @@ MODULE_REGISTRY: Dict[str, Dict[str, str]] = {
         'description': 'Expense Management',
         'sidebar_key': 'expenses',
     },
+    'General Settings': {
+        'display_name': 'General Settings',
+        'icon': 'generalsettings-icon.png',
+        'description': 'System Administration',
+        'sidebar_key': 'generalsettings',
+    },
 }

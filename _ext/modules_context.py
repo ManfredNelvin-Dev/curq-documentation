@@ -17,6 +17,7 @@ LEADING_NUMBER_RE = re.compile(r"^\d+[-\s]+")
 # Standard Diátaxis module categories in canonical display order
 STANDARD_CATEGORIES = [
     ("getting-started", "Getting Started"),
+    ("configurations", "Configurations"),
     ("task-guides", "Task Guides"),
     ("settings-and-fields", "Settings and Fields"),
     ("core-concepts", "Core Concepts"),
@@ -61,7 +62,17 @@ def _cached_build_modules_context(base_dir_str: str) -> List[Dict[str, Any]]:
                             "category": cat_display,
                         })
 
-            # 2. Module FAQ (placed at bottom of submenu)
+            # 2. Standalone root-level pages (for single-page modules like General Settings)
+            for md_file in sorted(folder_path.glob("*.md")):
+                if md_file.name.lower() == "faq.md":
+                    continue
+                pages.append({
+                    "label": format_page_label(md_file.stem),
+                    "page_path": md_file.relative_to(base_dir).with_suffix("").as_posix(),
+                    "category": "",
+                })
+
+            # 3. Module FAQ (placed at bottom of submenu)
             faq_file = folder_path / "faq.md"
             if faq_file.is_file():
                 pages.append({
@@ -78,6 +89,7 @@ def _cached_build_modules_context(base_dir_str: str) -> List[Dict[str, Any]]:
             "sidebar_key": meta["sidebar_key"],
             "pages": pages,
             "has_docs": bool(pages),
+            "is_single_page": len(pages) == 1 and not pages[0]["category"],
         })
 
     modules.sort(key=lambda module: module["display_name"].lower())

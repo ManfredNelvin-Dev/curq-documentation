@@ -87,6 +87,9 @@
                 <a href="javascript:void(0)" class="current-section">{{ _('Contact & Support') }}</a>
                 {% elif ns.current_mod %}
                 <span class="separator">/</span>
+                {% if ns.current_mod.is_single_page %}
+                <a href="javascript:void(0)" class="current-section">{{ t(ns.current_mod.display_name) }}</a>
+                {% else %}
                 {% if ns.current_mod.has_docs %}
                 {% set target_path = ns.current_mod.pages[0].page_path %}
                 {% else %}
@@ -119,6 +122,7 @@
 
                 <span class="separator">/</span>
                 <a href="javascript:void(0)" class="current-section">{{ t(ns.current_page_label) }}</a>
+                {% endif %}
                 {% else %}
                 <span class="separator">/</span>
                 <a href="javascript:void(0)" class="current-section">{{ title|striptags }}</a>
@@ -159,7 +163,7 @@
 
                     {% set is_standalone = ('faq' in pagename.lower() or 'about-curq' in pagename.lower() or
                     'popular_articles' in pagename or 'landing_faq' in pagename) %}
-                    {% if not is_standalone %}
+                    {% if not is_standalone and not (ns.current_mod and ns.current_mod.is_single_page) %}
                     <div class="right-sidebar-section">
                         <div class="right-sidebar-heading">{{ _('FURTHER WITH') }}</div>
                         <ul class="right-sidebar-list">
