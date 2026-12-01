@@ -20,6 +20,7 @@ RUN make prod || (make build-po && make html && make dutch)
 FROM nginx:alpine
 
 COPY nginx/default.conf /etc/nginx/conf.d/default.conf
+RUN rm -rf /usr/share/nginx/html/*
 COPY --from=builder /app/_build/html /usr/share/nginx/html
 
 EXPOSE 8000

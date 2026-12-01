@@ -1,6 +1,8 @@
 // Language Switcher Logic
 async function switchLanguage(lang) {
-    localStorage.setItem('preferred_lang', lang);
+    try {
+        localStorage.setItem('preferred_lang', lang);
+    } catch (e) {}
 
     // If on What's New page, toggle between English (NEWS.md) and Dutch (NEWS.nl_NL.md)
     if (typeof window.setWhatsNewLanguage === 'function') {
@@ -9,29 +11,43 @@ async function switchLanguage(lang) {
     }
 
     const currentPath = window.location.pathname;
+    const isDutch = /^\/nl(\/|$)/.test(currentPath);
+    const currentLang = isDutch ? 'nl' : 'en';
 
-    const defaultLang = (window.CURQ_CONFIG && window.CURQ_CONFIG.defaultLang) ? window.CURQ_CONFIG.defaultLang : 'en';
-    const supportedLangs = (window.CURQ_CONFIG && window.CURQ_CONFIG.supportedLangs) ? window.CURQ_CONFIG.supportedLangs : [];
-    let targetPath = currentPath;
+    if (lang === currentLang) {
+        return;
+    }
 
-    let currentLangPrefix = null;
-    for (const l of supportedLangs) {
-        if (new RegExp(`^/${l}/|/${l}/`).test(currentPath)) {
-            currentLangPrefix = l;
-            break;
+    // Determine current document path without language or version prefix
+    let docPath = '';
+    if (isDutch) {
+        // e.g. /nl/docs/... or /nl/index.html
+        docPath = currentPath.replace(/^\/nl\/?/, '');
+    } else {
+        // e.g. /18.0/docs/... or /docs/... or /index.html
+        const curVer = (window.CURQ_CONFIG && window.CURQ_CONFIG.currentVersion) || '18.0';
+        const match = currentPath.match(/^\/([^\/]+)\/(.*)$/);
+        if (match && (match[1] === curVer || /^v?\d+(\.\d+)*$/.test(match[1]) || match[1] === 'main' || match[1] === 'latest')) {
+            docPath = match[2];
+        } else {
+            docPath = currentPath.replace(/^\//, '');
         }
     }
 
-    if (lang === defaultLang) {
-        if (currentLangPrefix) {
-            targetPath = currentPath.replace(`/${currentLangPrefix}/`, '/');
-        }
+    if (!docPath || docPath === '') {
+        docPath = 'index.html';
+    }
+
+    let targetPath = '';
+    let fallbackPath = '';
+
+    if (lang === 'nl') {
+        targetPath = '/nl/' + docPath;
+        fallbackPath = '/nl/index.html';
     } else {
-        if (currentLangPrefix) {
-            targetPath = currentPath.replace(`/${currentLangPrefix}/`, `/${lang}/`);
-        } else {
-            targetPath = `/${lang}` + currentPath;
-        }
+        const ver = (window.CURQ_CONFIG && window.CURQ_CONFIG.currentVersion) || localStorage.getItem('curq_doc_version') || '18.0';
+        targetPath = '/' + ver + '/' + docPath;
+        fallbackPath = '/' + ver + '/index.html';
     }
 
     if (targetPath === currentPath) {
@@ -47,15 +63,27 @@ async function switchLanguage(lang) {
         const response = await fetch(targetPath, { method: 'HEAD' });
         if (response.ok) {
             window.location.href = targetPath + window.location.search;
-        } else {
-            console.warn("Target translation not found, staying on current page.");
-            if (lang === defaultLang) {
-                window.location.href = window.CURQ_CONFIG ? window.CURQ_CONFIG.homeUrl : '/index.html';
-            }
+            return;
         }
     } catch (e) {
-        console.warn("Could not fetch target translation, bypassing check.");
         window.location.href = targetPath + window.location.search;
+        return;
+    }
+
+    // Fallback if versioned path wasn't found (e.g. non-versioned dev server)
+    if (lang === 'en') {
+        const altTargetPath = '/' + docPath;
+        try {
+            const altResp = await fetch(altTargetPath, { method: 'HEAD' });
+            if (altResp.ok) {
+                window.location.href = altTargetPath + window.location.search;
+                return;
+            }
+        } catch (e) {}
+    }
+
+    if (fallbackPath) {
+        window.location.href = fallbackPath;
     }
 }
 
@@ -154,12 +182,15 @@ function initSidebarScroll() {
 }
 
 function initSidebarMenu() {
-    const savedLang = localStorage.getItem('preferred_lang');
-    if (savedLang) {
-        document.querySelectorAll('.language-selector').forEach(sel => {
-            sel.value = savedLang;
-        });
-    }
+    const isDutch = /^\/nl(\/|$)/.test(window.location.pathname);
+    const currentLang = isDutch ? 'nl' : 'en';
+
+    document.querySelectorAll('.language-selector').forEach(sel => {
+        sel.value = currentLang;
+    });
+    try {
+        localStorage.setItem('preferred_lang', currentLang);
+    } catch (e) {}
 
     document.querySelectorAll('.nested-submenu').forEach(sub => {
         if (sub.querySelector('.submenu-item.active')) {

@@ -94,8 +94,15 @@
     transition: background-color 0.15s ease;
 }
 
-.menu-title.single-page-link {
-    text-decoration: none;
+.single-item-group a,
+.menu-title.single-page-link,
+.menu-title.single-page-link:link,
+.menu-title.single-page-link:visited,
+.menu-title.single-page-link:hover,
+.menu-title.single-page-link:focus,
+.menu-title.single-page-link:active,
+.menu-title.single-page-link span {
+    text-decoration: none !important;
     color: var(--color-primary);
 }
 
@@ -103,10 +110,12 @@
     background: #f8edb4;
     color: var(--color-primary);
     font-weight: 600;
+    text-decoration: none !important;
 }
 
 .menu-title:hover {
     background: #f2f4f7;
+    text-decoration: none !important;
 }
 
 .menu-group.open .menu-title {
@@ -239,13 +248,18 @@
     gap: 4px;
 }
 
-.sidebar-bottom-item {
+.sidebar-bottom-item,
+.sidebar-bottom-item:link,
+.sidebar-bottom-item:visited,
+.sidebar-bottom-item:hover,
+.sidebar-bottom-item:focus,
+.sidebar-bottom-item:active {
     font-size: 14px;
     font-weight: 600;
     color: var(--color-primary);
     padding: 8px 10px;
     border-radius: 6px;
-    text-decoration: none;
+    text-decoration: none !important;
     display: block;
     transition: background-color 0.15s ease;
 }
@@ -321,13 +335,18 @@
     word-break: break-word;
 }
 
-.breadcrumb a {
-    text-decoration: none;
+.breadcrumb a,
+.breadcrumb a:hover,
+.breadcrumb a:focus,
+.breadcrumb a:visited,
+.breadcrumb .current-section {
+    text-decoration: none !important;
     color: #475467;
 }
 
 .breadcrumb a:hover {
     color: var(--color-primary);
+    text-decoration: none !important;
 }
 
 .breadcrumb .separator {

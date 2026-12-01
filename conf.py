@@ -72,7 +72,7 @@ myst_heading_anchors = 3
 # Sphinx Multi-Version configuration
 # ---------------------------------------------------------
 
-smv_tag_whitelist = r"^v?\d+(\.\d+)*$"
+smv_tag_whitelist = os.getenv("SMV_TAG_WHITELIST", r"^v?\d+(\.\d+)*$")
 smv_branch_whitelist = os.getenv("SMV_BRANCH_WHITELIST", r"^$")
 smv_remote_whitelist = None
 smv_released_pattern = r"^tags/.*$"

@@ -217,7 +217,19 @@
     <script src="https://cdn.jsdelivr.net/npm/minisearch@7.1.1/dist/umd/index.min.js" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/mark.min.js" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/viewerjs/1.11.7/viewer.min.js" defer></script>
-    <script src="{{ pathto('_static/js/main.js', 1) }}" defer></script>
+    <script>
+        (function() {
+            var isDutch = /^\/nl(\/|$)/.test(window.location.pathname);
+            var lang = isDutch ? 'nl' : 'en';
+            try { localStorage.setItem('preferred_lang', lang); } catch(e) {}
+            document.addEventListener('DOMContentLoaded', function() {
+                document.querySelectorAll('.language-selector').forEach(function(s) {
+                    s.value = lang;
+                });
+            });
+        })();
+    </script>
+    <script src="{{ pathto('_static/js/main.js', 1) }}?v=20261130" defer></script>
     {%- for js in script_files %}
     {{ js_tag(js) }}
     {%- endfor %}

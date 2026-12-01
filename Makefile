@@ -34,6 +34,11 @@ build-po:
 
 # Production build: compile translation catalogs, build multiversion site, and compile Dutch documentation
 prod: build-po multiversion dutch
+	@echo "[*] Syncing latest static assets..."
+	@LATEST_TAG=$$(git tag -l --sort=-v:refname | grep -E '^v?[0-9]+(\.[0-9]+)*$$' | head -n 1); \
+	TARGET_VERSION="$${LATEST_TAG:-$(ACTIVE_BRANCH)}"; \
+	cp -rf _static/* "$(BUILDDIR)/html/$$TARGET_VERSION/_static/" 2>/dev/null || true; \
+	cp -rf _static/* "$(BUILDDIR)/html/nl/_static/" 2>/dev/null || true
 	@echo "[✓] Full production build completed successfully."
 
 # Build Dutch documentation
@@ -46,7 +51,7 @@ dutch:
 serve:
 	python3 -m http.server 8000 --directory "$(BUILDDIR)/html"
 
-# Build multi-version documentation (tags only, no branches)
+# Build multi-version documentation (tags if present, otherwise active branch)
 multiversion:
 	@echo "[*] Ensuring git safe directory..."
 	@git config --global --add safe.directory "$$(pwd)" 2>/dev/null || true
@@ -54,11 +59,22 @@ multiversion:
 	@git fetch --tags --quiet 2>/dev/null || true
 	@rm -rf "$(BUILDDIR)/html"
 	@LATEST_TAG=$$(git tag -l --sort=-v:refname | grep -E '^v?[0-9]+(\.[0-9]+)*$$' | head -n 1); \
-	TARGET_VERSION=$${LATEST_TAG:-latest}; \
-	echo "[*] Building multi-version docs (tags only, latest: $$TARGET_VERSION)..."; \
-	SMV_BRANCH_WHITELIST='^$$' SMV_LATEST_VERSION="$$TARGET_VERSION" $(SPHINXMULTIVERSION) -D smv_branch_whitelist='^$$' -D smv_latest_version="$$TARGET_VERSION" "$(SOURCEDIR)" "$(BUILDDIR)/html" $(SPHINXOPTS); \
-	echo "<!DOCTYPE html><html><head><meta http-equiv=\"refresh\" content=\"0; url=/$$TARGET_VERSION/index.html\"><script>window.location.replace(\"/$$TARGET_VERSION/index.html\" + window.location.search + window.location.hash);</script></head><body><p>Redirecting to <a href=\"/$$TARGET_VERSION/index.html\">$$TARGET_VERSION</a>...</p></body></html>" > $(BUILDDIR)/html/index.html; \
-	echo "[✓] Multi-version build complete (tags only). Root redirect -> /$$TARGET_VERSION/index.html"
+	if [ -n "$$LATEST_TAG" ]; then \
+		TARGET_VERSION="$$LATEST_TAG"; \
+		BRANCH_WHITELIST='^$$'; \
+		TAG_WHITELIST='^v?[0-9]+(\.[0-9]+)*$$'; \
+		echo "[*] Tags found. Building multi-version docs using tags (latest: $$TARGET_VERSION)..."; \
+	else \
+		TARGET_VERSION="$(ACTIVE_BRANCH)"; \
+		TARGET_ESCAPED=$$(echo "$$TARGET_VERSION" | sed 's/\./\\./g'); \
+		BRANCH_WHITELIST="^$${TARGET_ESCAPED}\$$"; \
+		TAG_WHITELIST='^$$'; \
+		echo "[*] No tags found. Using branch $$TARGET_VERSION for multi-version docs..."; \
+	fi; \
+	SMV_BRANCH_WHITELIST="$$BRANCH_WHITELIST" SMV_TAG_WHITELIST="$$TAG_WHITELIST" SMV_LATEST_VERSION="$$TARGET_VERSION" $(SPHINXMULTIVERSION) -D smv_branch_whitelist="$$BRANCH_WHITELIST" -D smv_tag_whitelist="$$TAG_WHITELIST" -D smv_latest_version="$$TARGET_VERSION" "$(SOURCEDIR)" "$(BUILDDIR)/html" $(SPHINXOPTS); \
+	mkdir -p "$(BUILDDIR)/html"; \
+	echo "<!DOCTYPE html><html><head><meta http-equiv=\"refresh\" content=\"0; url=/$$TARGET_VERSION/index.html\"><script>window.location.replace(\"/$$TARGET_VERSION/index.html\" + window.location.search + window.location.hash);</script></head><body><p>Redirecting to <a href=\"/$$TARGET_VERSION/index.html\">$$TARGET_VERSION</a>...</p></body></html>" > "$(BUILDDIR)/html/index.html"; \
+	echo "[✓] Multi-version build complete. Root redirect -> /$$TARGET_VERSION/index.html"
 
 # Live preview server with auto-rebuild (shows current working tree / uncommitted changes)
 livehtml:
