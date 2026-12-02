@@ -6,7 +6,7 @@ from pathlib import Path
 sys.path.insert(0, os.path.abspath("."))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from _ext import (
+from _ext import (  # noqa: E402
     build_modules_context,
     setup as _ext_setup,
 )
@@ -79,6 +79,7 @@ smv_released_pattern = r"^tags/.*$"
 smv_outputdir_format = "{ref.name}"
 smv_prefer_remote_refs = False
 
+
 def _get_latest_git_tag() -> str:
     """Dynamically determine the latest release tag matching smv_tag_whitelist."""
     try:
@@ -99,6 +100,7 @@ def _get_latest_git_tag() -> str:
     except Exception:
         pass
     return ""
+
 
 smv_latest_version = os.getenv("SMV_LATEST_VERSION") or _get_latest_git_tag() or ""
 
@@ -172,6 +174,7 @@ html_additional_pages = {
 # ---------------------------------------------------------
 # Sphinx Setup Hook
 # ---------------------------------------------------------
+
 
 def setup(app):
     """Delegate extension setup and context hooks to _ext package."""
