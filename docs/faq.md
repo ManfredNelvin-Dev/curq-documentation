@@ -91,8 +91,5 @@ CURQ supports both standard external integrations and bulk data migration tools:
 ## Related Documentation
 
 * [CURQ System Overview](articles/00-overview.md)
-* [System Security & Data Privacy](articles/01-system-security-and-data-privacy.md)
-* [Data Import & Export Guide](articles/02-data-import-and-export-guide.md)
-* [User Roles & Permissions Setup](articles/03-user-roles-and-permissions-setup.md)
-* [Multi-Currency & Localization Guide](articles/05-multi-currency-and-localization-guide.md)
+* [General Settings Configuration](general-settings/configurations/01-general-settings-configuration.md)
 * [Accounting FAQ](accounting/faq.md)

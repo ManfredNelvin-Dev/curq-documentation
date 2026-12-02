@@ -4,11 +4,9 @@ Directly reads from local addons-curq repository or fetches live from GitHub,
 without creating any local cached files on disk.
 """
 
-import os
 import re
 import urllib.request
 from datetime import datetime
-from pathlib import Path
 from typing import Any, Dict, List, Optional
 import markdown_it
 
@@ -120,7 +118,6 @@ def get_whats_new(app=None, lang: Optional[str] = None) -> List[Dict[str, Any]]:
     Fetch and parse NEWS.md into structured releases for specified language ('en' or 'nl').
     Cached in-memory for the duration of the Sphinx build process.
     """
-    global _WHATS_NEW_CACHE
     if not lang:
         lang = getattr(app.config, "language", "en") if app and hasattr(app, "config") else "en"
     cache_key = "nl" if lang in ("nl", "nl_NL") else "en"

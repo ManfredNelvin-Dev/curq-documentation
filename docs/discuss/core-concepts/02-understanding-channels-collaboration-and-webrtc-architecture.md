@@ -91,7 +91,7 @@ flowchart LR
 ```
 
 ## 10. Browser-Native Execution Without Third-Party Plugins
-Traditional enterprise conferencing tools require users to install heavy desktop agents or browser extensions that consume memory and present enterprise IT compliance risks. 
+Traditional enterprise conferencing tools require users to install heavy desktop agents or browser extensions that consume memory and present enterprise IT compliance risks.
 * CURQ uses the native WebRTC engine integrated directly into modern web browsers.
 * Calling is instantaneous: clicking the meeting button immediately initiates secure media streaming without software launch delays or operating system permission conflicts.
 

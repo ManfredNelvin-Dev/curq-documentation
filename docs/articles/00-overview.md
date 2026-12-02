@@ -1,30 +1,39 @@
 # Articles & Knowledge Base
 
-Explore knowledge base articles, security guidelines, and administrative best practices for the CURQ system.
+Explore end-to-end cross-module workflow guides showing how CURQ apps work together seamlessly from inquiry to billing, delivery, collaboration, and reporting.
 
 ---
 
-## [**System Security & Data Privacy**](01-system-security-and-data-privacy.md)
-Article · Settings
+## [**From Website Inquiry to Paid Invoice (Lead-to-Cash)**](01-lead-to-cash-website-crm-sales-accounting.md)
+Workflow · Website, CRM, Contacts, Sales, Accounting
 
-## [**Data Import & Export Guide**](02-data-import-and-export-guide.md)
-Article · Admin
+## [**From Support Ticket to Billable Invoice (Ticket-to-Task-to-Bill)**](02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md)
+Workflow · Website / Portal, Helpdesk, Project, Timesheets, Sales, Accounting
 
-## [**User Roles & Permissions Setup**](03-user-roles-and-permissions-setup.md)
-Article · Settings
+## [**From Online Shop Checkout to Delivery and Paid Invoice (eCommerce Order-to-Cash)**](03-ecommerce-order-to-cash-website-sales-inventory-accounting.md)
+Workflow · Website, Contacts, Sales, Inventory, Accounting
 
-## [**Audit Logs & Compliance Tracking**](04-audit-logs-and-compliance-tracking.md)
-Article · Settings
+## [**From Stockout to Replenishment, Warehouse Receipt, and Billing**](04-stockout-to-replenishment-receipt-and-billing-sales-inventory.md)
+Workflow · Sales, Inventory, Purchase, Accounting
 
-## [**Multi-Currency & Localization Guide**](05-multi-currency-and-localization-guide.md)
-Article · Accounting
+## [**From Dashboard KPI Review to Team Discussion and Calendar Planning**](05-kpi-review-to-team-discussion-and-calendar-planning.md)
+Workflow · Dashboards, Discuss, Calendar
+
+## [**Client Travel and Expense Recovery (Expense-to-Reinvoice and Reimbursement)**](06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md)
+Workflow · Expenses, Sales, Accounting
+
+## [**Partial Supplier Delivery, Backorders, and Bill Matching**](07-partial-supplier-delivery-backorder-and-bill-matching.md)
+Workflow · Purchase, Inventory, Accounting
+
+## [**Targeted Email Campaign to CRM Follow-Up and Sales**](08-targeted-email-campaign-to-crm-sales.md)
+Workflow · Contacts, Email Marketing, CRM, Sales
 
 ---
 
 ## Related Documentation
 
-* [System Security & Data Privacy](01-system-security-and-data-privacy.md)
-* [Data Import & Export Guide](02-data-import-and-export-guide.md)
-* [User Roles & Permissions Setup](03-user-roles-and-permissions-setup.md)
-* [Audit Logs & Compliance Tracking](04-audit-logs-and-compliance-tracking.md)
-* [Multi-Currency & Localization Guide](05-multi-currency-and-localization-guide.md)
+* [From Website Inquiry to Paid Invoice (Lead-to-Cash)](01-lead-to-cash-website-crm-sales-accounting.md)
+* [From Online Shop Checkout to Delivery and Paid Invoice (eCommerce Order-to-Cash)](03-ecommerce-order-to-cash-website-sales-inventory-accounting.md)
+* [From Dashboard KPI Review to Team Discussion and Calendar Planning](05-kpi-review-to-team-discussion-and-calendar-planning.md)
+* [Partial Supplier Delivery, Backorders, and Bill Matching](07-partial-supplier-delivery-backorder-and-bill-matching.md)
+* [General Settings Configuration](../general-settings/configurations/01-general-settings-configuration.md)

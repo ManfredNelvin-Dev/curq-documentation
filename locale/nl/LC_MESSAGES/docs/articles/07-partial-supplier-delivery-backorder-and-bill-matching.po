@@ -1,0 +1,503 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 11:26+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:1
+#: ea816664ec264801bbc400346194fe6e
+msgid "Partial Supplier Delivery, Backorders, and Bill Matching"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:3
+#: abe9813910d5496f802c65e22dfc7823
+msgid ""
+"When a supplier only ships part of your purchase order today and promises"
+" the rest next week, your warehouse and finance teams need to stay "
+"aligned so you never pay for goods that have not arrived yet. CURQ "
+"connects **Purchase**, **Inventory**, and **Accounting** to track partial"
+" deliveries, automatically schedule backorders, and match vendor bills "
+"against what actually reached your dock."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:5
+#: bb6e0299359e4b3ba605fb9f0e184624
+msgid ""
+"This article explains the complete functional flow across **Purchase**, "
+"**Inventory**, and **Accounting**."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:9
+#: d9323c84ab0b4c0c9e7f76b23eb89e02
+msgid "What You Need Before Starting"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:11
+#: c8739c9ed779483ca09a1ef28e2f4adf
+msgid ""
+"A supplier profile saved in **Contacts** and tracked products configured "
+"for purchasing."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:12
+#: 4862eca6842a499ba5d5b88b014dc956
+msgid "Access to **Purchase**, **Inventory**, and **Accounting**."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:16
+#: 3e1b12d961934b4596d5dcbf135215b7
+msgid "How Information Moves Across Apps"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:32
+#: 240bf858b25e4193bedb55be041d26b3
+msgid "Step 1: Confirm the Purchase Order (Purchase)"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:34
+#: 343db223126c4248a34229b341e1d912
+msgid "Suppose a buyer orders **10 units** of hardware from a supplier:"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:36
+#: 23e77de9342d4ab696234178e0d212d9
+msgid "**Create and Confirm the Order**:"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:37
+#: 85bdf7e0185c4beda9979f7daaacd690
+msgid ""
+"Open **Purchase**, prepare a Request for Quotation with the **Vendor**, "
+"**Product**, **Quantity** (`10.00`), and **Unit Price**, and click "
+"**Confirm Order**."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:38
+#: c02a0ebe31024deca6a3ced70a3a09cc
+msgid ""
+"CURQ turns the quote into a **Purchase Order** and automatically creates "
+"an incoming receipt in **Inventory**."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:39
+#: 626da6d0ee0845fb826b8acdd2aa3cca
+msgid "**Open the Warehouse Receipt**:"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:40
+#: c8d6c8c9e3374209a837e3d7b52d271d
+msgid ""
+"Click **Receive Products** *(or the **Receipt** smart button)* in the top"
+" bar of the Purchase Order."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:44
+#: bd49da6a433147c2b5d6fa0942c5f34d
+msgid "Step 2: Receive Partial Stock and Create a Backorder (Inventory)"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:46
+#: da65894391e84f60a0e37cff2a89fff3
+msgid ""
+"When the supplier's truck arrives at the warehouse dock with only **6 "
+"units** instead of 10:"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:48
+#: 4d4f03b51c5449e48df52cf4159d0b46
+msgid "**Record the Actual Quantity Received**:"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:49
+#: 713de51a6e374c81a3cc10cfcf65b832
+msgid ""
+"On the incoming receipt (`WH/IN/...`), look at the **Operations** tab "
+"where **Demand** shows `10.00`."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:50
+#: cf7f175459a84aa8b5bafb848f3e7f80
+msgid "Enter `6.00` in the **Quantity** column and click **Validate**."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:51
+#: cef04157c79e450fbe039c4b8fb0431c
+msgid "**Create the Backorder**:"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:52
+#: 3f440361a9614562b05341d759e96bd9
+msgid ""
+"Because `6.00` is less than `10.00`, CURQ pops up the **Create "
+"Backorder?** window."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:53
+#: c1ecb9da59ea49a59674bf5027fe9044
+msgid "Click **Create Backorder**."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:54
+#: 90732225037e417cbde6312bf1bd4bf0
+msgid "**What CURQ Updates Automatically**:"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:55
+#: 566166f782244d1da2053d6341751210
+msgid ""
+"The first receipt moves to **Done** for `6.00` units, adding those 6 "
+"units into `WH/Stock`."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:56
+#: f39e2c655af145509108f7ba386e0ef5
+msgid ""
+"CURQ automatically creates a second waiting receipt (`WH/IN/...`) with "
+"**Demand** set to the remaining `4.00` units so the warehouse knows "
+"another delivery is still expected."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:60
+#: da1fdb76a72e454ca73ca1792ae698e6
+msgid "Step 3: Create and Match the Vendor Bill (Purchase → Accounting)"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:62
+#: e4610f67d99f435389957f55911524ef
+msgid ""
+"Now the supplier sends their invoice, and Finance must verify it before "
+"paying:"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:64
+#: 134390ba9b1b44349069b684f031993b
+msgid "**Create the Bill from the Purchase Order**:"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:65
+#: 6ea820d0722f48cf9343df133a290f40
+msgid ""
+"Open the **Purchase Order** under **Purchase → Orders → Purchase Orders**"
+" and click **Create Bill**."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:66
+#: 95ba57a7b92445c999f836fe7e922dfb
+msgid ""
+"CURQ opens a draft **Vendor Bill** in **Accounting** pre-filled with the "
+"supplier, unit prices, taxes, and the verified received quantity (`6.00` "
+"units)."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:67
+#: 2b8108c3aa2b4751a0ea11e0a43f164d
+msgid "**Confirm and Post the Bill**:"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:68
+#: 5161577f5e984ddd9e3a3e55c003eeac
+msgid ""
+"Enter the **Bill Reference** *(the supplier's invoice number)*, check the"
+" **Bill Date** and **Payment Terms**, and click **Confirm**."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:69
+#: cb63b233dade4e8e94a5f45a05bcc97f
+msgid ""
+"The bill moves to **Posted** *(receiving an official bill number like "
+"`BILL/2026/10/0004`)*."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:70
+#: 95c78e54c2a0485eb6ae90e1281920b3
+msgid ""
+"On the Purchase Order, the **Vendor Bills** smart button updates and the "
+"**Billed** column under **Products** shows `6.00`."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:71
+#: 80e9869314474ee98d1541f184477243
+msgid "**Reconcile with Bill Matching**:"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:72
+#: 904bf7cc969b4f42b3c6db9f80374005
+msgid ""
+"Open the **Purchase Order** and click the **Bill Matching** smart button "
+"in the top-right header."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:73
+#: 5a8e0d55471a451da3685ff2901a099b
+msgid ""
+"CURQ displays the Purchase Order lines side by side with the Vendor Bill "
+"lines so Finance can spot any **Quantity Discrepancy** or **Price "
+"Variance** *(for example, if the vendor tried to bill 10 units when only "
+"6 were received)*."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:74
+#: e05c1dd0cf914bf4b8885c0a7a00bcb8
+msgid ""
+"Select the matching lines using the checkboxes on the left and click "
+"**Match** to pair and reconcile the records."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:75
+#: 601952200973437999d89281bb76faee
+msgid "**Pay the Supplier**:"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:76
+#: 62bff0e07bde4f6083640bfe401fc188
+msgid ""
+"Once matched, click **Pay** on the posted Vendor Bill in **Accounting** "
+"to register payment for the verified amount."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:80
+#: e0be483d429849ceb4debd5fae9c66da
+msgid "Step 4: Receive and Bill the Remaining Backorder (Inventory → Accounting)"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:82
+#: 8306c4c4789b422cb911eef736da11ab
+msgid "When the supplier delivers the remaining **4 units** next week:"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:84
+#: ebc5dd3cde6b45e8bd71f7ef35590f9e
+msgid "**Validate the Backorder Receipt**:"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:85
+#: 51615710a8bc44da814ab6f4b54d83c4
+msgid ""
+"Open the secondary receipt (`WH/IN/...`) from **Inventory** *(or from the"
+" **Receipt** smart button on the Purchase Order)*, confirm **Quantity** "
+"is `4.00`, and click **Validate**."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:86
+#: 44d51b3abbf84c31a8c41f750b30e388
+msgid "The backorder moves to **Done**, bringing total received stock to `10.00`."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:87
+#: 710c637ef0f341ce832b4a9dfaa846c8
+msgid "**Bill the Final Balance**:"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:88
+#: fef638ecdacc4ee89a92bfe26e200e12
+msgid ""
+"Return to the **Purchase Order** and click **Create Bill** for the newly "
+"received `4.00` units, then confirm and pay the second bill in "
+"**Accounting**."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:92
+#: 88e8ab67d0d34192b3501ce703ffb574
+msgid "What Information Carries Over Automatically"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:18
+#: b54a3ba769dd4e77bd43b3b020875f0e
+msgid "From App"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:18
+#: 756543badb954623a1037db86cfa0615
+msgid "To App"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:18
+#: 816b186c6f3f40e189f1e0ec7b734487
+msgid "What CURQ Copies for You"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:18
+#: 97c8d736ec724b3d88063a772b007a0a f49a4c57e579443282d78a197b523301
+msgid "**Purchase**"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:18
+#: 90e5ab5d35cc40c99849c688d0f1746e cdd1bd6280894a80b05e0937b6caf500
+msgid "**Inventory**"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:18
+#: 5eb0a50027ce4b4eb33b363d2410e3bd
+msgid ""
+"Vendor name, products, and expected **Demand** quantities onto the "
+"receipt."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:18
+#: 59751de7d8ae4fcba9aff953e7a9ca42
+msgid "**Inventory (Backorder)**"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:18
+#: af1900e214b345efb3f345767dbb0f66
+msgid ""
+"Unreceived balance (`4.00` units) automatically carried onto a second "
+"receipt."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:18
+#: f41eb07db5154e71980cb3674bc06bf5
+msgid "**Purchase & Inventory**"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:18
+#: 8cb8944026c54c28b9a037ea67fe576c dad123156f0c46b2b236583d72d8d862
+msgid "**Accounting**"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:18
+#: 3e6ed9fdcd9c4f43a13c1f68f523d398
+msgid ""
+"Vendor details, unit prices, taxes, and verified received quantities onto"
+" the Vendor Bill."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:18
+#: da9d07d092d54fb896db2eaf63454d4f
+msgid ""
+"**Vendor Bills** count, **Billed** quantity column, and lines for **Bill "
+"Matching**."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:103
+#: 48547bf1a4e34f95a03a80c2271a3d93
+msgid "Common Problems and How to Fix Them"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:105
+#: 1adb03b1a7e0473893126434d308e1b6
+msgid "**Create Bill Shows Zero Quantity on the Draft Bill**:"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:106
+#: b96996ebd3284a88ac569ddc484743cc
+msgid ""
+"*Why it happens*: The product's Control Policy is set to bill on received"
+" quantities, and the warehouse has not clicked **Validate** on the "
+"receipt yet."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:107
+#: b4c33b5ef17c43d48a90b61ae3775a0b
+msgid ""
+"*How to fix it*: Validate the incoming receipt (`WH/IN/...`) in "
+"**Inventory** first so the received quantity unlocks for billing."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:108
+#: 851f65d9be2d4105ba8539c8bc2be47d
+msgid "**A Supplier Invoice Shows More Units Than Delivered**:"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:109
+#: a16f994f7d2241aeab66aa5f53055ba6
+msgid ""
+"*Why it happens*: The supplier billed for the full ordered quantity "
+"(`10.00`) even though only part of it (`6.00`) arrived."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:110
+#: da4df10edad840c1a0573424f900374a
+msgid ""
+"*How to fix it*: Check the **Bill Matching** smart button on the Purchase"
+" Order to compare ordered, received, and billed quantities, and hold or "
+"adjust the bill to match what actually arrived."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:111
+#: 14d5ad12da08453fb118233c63b268ea
+msgid "**The Remaining Units Never Show Up in the Warehouse Queue**:"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:112
+#: 20c920ee572446c58550932732acee98
+msgid ""
+"*Why it happens*: Someone clicked **No Backorder** instead of **Create "
+"Backorder** when validating the partial shipment."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:113
+#: 7fb51e1ef3dc4aa0b7b5b5e4a3ac679c
+msgid ""
+"*How to fix it*: Always click **Create Backorder** on the **Create "
+"Backorder?** popup whenever the supplier still owes you the rest of the "
+"shipment."
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:117
+#: 006b77a4891845acb9067997c82b6b2f
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:119
+#: 18d372e4f1e44d7ab15e8e5d11fd3488
+msgid "[CURQ System Overview](00-overview.md)"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:120
+#: 3413b0d0eefa403a8cd6ab69004d02ce
+msgid ""
+"[Purchase: Create and Process Your First Purchase Order](../purchase"
+"/getting-started/01-create-and-process-your-first-purchase-order.md)"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:121
+#: 416c0cf082364ce69ce8af330ead1ed8
+msgid ""
+"[Purchase: Receive Products and Manage Backorders](../purchase/task-"
+"guides/05-receive-products-and-manage-backorders.md)"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:122
+#: b430eccaede44b1ea0897a11e36c3a2c
+msgid ""
+"[Purchase: Generate and Validate Vendor Bills](../purchase/task-guides/06"
+"-generate-and-validate-vendor-bills.md)"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:123
+#: 74328b4453ee4c809b028f822eb209e7
+msgid ""
+"[Purchase: Reconcile Vendor Bills with Bill Matching](../purchase/task-"
+"guides/07-reconcile-vendor-bills-with-bill-matching.md)"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:124
+#: e50b088619ff42ada72149067400861e
+msgid ""
+"[Inventory: Process Inbound Receipts and Vendor Deliveries](../inventory"
+"/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md)"
+msgstr ""
+
+#: ../../docs/articles/07-partial-supplier-delivery-backorder-and-bill-matching.md:125
+#: f9b29b4ce936413499f3667cb2962b59
+msgid ""
+"[Accounting: Create and Process Vendor Bills](../accounting/task-"
+"guides/02-create-and-process-vendor-bills.md)"
+msgstr ""

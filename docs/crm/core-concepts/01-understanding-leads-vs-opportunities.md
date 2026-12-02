@@ -16,7 +16,7 @@ flowchart LR
 ```
 
 ### 1.1 Inbound Leads (Lead Intake Stage)
-Leads represent raw, unverified inquiries. Examples include website contact form submissions, business cards gathered at trade shows, general email inquiries, or imported marketing lists. 
+Leads represent raw, unverified inquiries. Examples include website contact form submissions, business cards gathered at trade shows, general email inquiries, or imported marketing lists.
 
 At this stage, the prospective client has expressed interest, but key commercial criteria remain unconfirmed:
 * Does an authentic business need exist?

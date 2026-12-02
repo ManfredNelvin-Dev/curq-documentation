@@ -1,0 +1,595 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 11:26+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:1
+#: 6ecdc179e6934540a15a1467e6990d1b
+msgid "From Support Ticket to Billable Invoice (Ticket-to-Task-to-Bill)"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:3
+#: 1bd34fe3e6434346a1bf853a216f18c5
+msgid ""
+"When a customer reports a technical problem or asks for custom work, your"
+" support team, developers, and finance team should not have to chase "
+"updates in separate emails or spreadsheets. CURQ connects customer "
+"support directly to project tasks, employee timesheets, sales orders, and"
+" billing so every billable hour gets tracked and invoiced accurately."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:5
+#: 693a143ccd6b414b985a60ddff609dc9
+msgid ""
+"This article explains how a support request flows across **Website / "
+"Portal**, **Helpdesk**, **Project**, **Timesheets**, **Sales**, and "
+"**Accounting**."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:9
+#: 10c2a191215346d28e5c5824060b5db0
+msgid "What You Need Before Starting"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:11
+#: bffcea6ba2de4711b78addf8e13e480e
+msgid ""
+"Access to **Helpdesk**, **Project**, **Timesheets**, **Sales**, and "
+"**Accounting**."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:12
+#: efec4e8a0dd049df87d4e596b6dbd968
+msgid ""
+"A customer **Sales Order** for a service product set up to bill **Based "
+"on Timesheets**."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:13
+#: f4cd603481ec4e5585f7978aca5180dc
+msgid ""
+"A maintenance **Project** linked to that Sales Order so logged hours "
+"count as delivered work."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:17
+#: 65744f50dae34b73910d36dbd2ea09c6
+msgid "How Information Moves Across Apps"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:34
+#: b3553cf10d084026bcd5968a04367d63
+msgid "Step 1: The Customer Submits a Request (Website / Portal)"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:36
+#: 1a6d086544a34e7ea2ca69c9b81ca590
+msgid ""
+"The process starts when a client needs technical help or asks for a "
+"custom change:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:38
+#: 24d6565e165249789a9889fa92c2e360
+msgid "**Sending the Request**:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:39
+#: 40f5a48baa23452fbec5d8e268a7bdbd
+msgid ""
+"The customer logs into your **Website Customer Portal** *(or sends an "
+"email to your support address)*."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:40
+#: 5fba614f624a4cf084bea4c031f5a83c
+msgid ""
+"They fill out the support form with a clear **Subject**, a description of"
+" the problem or request, and any helpful **Screenshots or Files**."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:41
+#: 81cf71b3330341ec974d2fb09e7c9ef9
+msgid "**Ticket Created Automatically**:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:42
+#: 13e3e3a95ced41ca93b82248961ffcff
+msgid ""
+"As soon as they submit, CURQ creates a new ticket in **Helpdesk** and "
+"sends the customer an automatic email confirmation with their ticket "
+"number."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:46
+#: dfad53b70fff42cfa32926228a2d8df4
+msgid "Step 2: Support Reviews and Checks the Ticket (Helpdesk)"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:48
+#: d714d5571fe64cedaae3e3e326b905f5
+msgid "Your support team receives the ticket and decides who needs to handle it:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:50
+#: 691f8ea1d5354108896329685b69eb10
+msgid "**Ticket Lands on the Support Board**:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:51
+#: 2ab380f8a12841a1ab8309f9ec992770
+msgid ""
+"The new ticket appears in the **New** column of your **Helpdesk** "
+"pipeline."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:52
+#: a917e9024f4d4b2f9d6b8a00d692cc0e
+msgid ""
+"A support agent opens the ticket, reads the customer's message, and "
+"checks the attached files."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:53
+#: 796946c3caa44314b5e9d46ddbf153d6
+msgid "**First Check**:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:54
+#: 3611f4c116394865b2de14ba403906ef
+msgid ""
+"If it is a simple question, the support agent replies directly in the "
+"ticket and moves it to **Done**."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:55
+#: 29e674b31d47448ba01479752e4b3298
+msgid ""
+"If the issue is a software bug or a custom feature that needs a "
+"developer, the support agent moves the ticket to **In Progress** and "
+"prepares to link it to the engineering team."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:59
+#: 98310a69f91d4047a9568eab2948c670
+msgid "Step 3: Link the Ticket to Engineering (Helpdesk → Project)"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:61
+#: 29a86d7be880460482945073ce097149
+msgid ""
+"Instead of copying and pasting details into an email for developers, the "
+"support agent connects the ticket directly to a project task:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:63
+#: 56a4b2a102c74d5cb6dd70de9d24692b
+msgid "**Select the Project and Task on the Ticket**:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:64
+#: 0b778ec2bc614f48be354c9b9cd94c8d
+msgid "Open the **Helpdesk Ticket** form."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:65
+#: e2f1bb928efd4e3c9d3bae7e1d078da5
+msgid ""
+"In the **Project** field, choose the customer's workspace *(for example, "
+"`Development`)*."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:66
+#: c8acdf9476794070b543edf190e52b4c
+msgid ""
+"In the **Task** field, pick the matching engineering task *(for example, "
+"`Frontend development`)* or create a new task under that project."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:67
+#: d29df76feb174394b78e0b72d7525985
+msgid "**Everything Stays Connected**:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:68
+#: d759e8fc5e4f429b9cf48e4afae7d5a6
+msgid ""
+"On the linked **Task** in **Project**, CURQ automatically updates the "
+"**Tickets** smart button counter *(such as `1 Tickets`)*."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:69
+#: f643bf2b7995400a8f6f4f8b62b19c05
+msgid ""
+"Developers can click that **Tickets** smart button anytime to open the "
+"original Helpdesk ticket and read the customer's messages without asking "
+"support for updates."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:73
+#: c080aab0d10c4a04a6e8968642d159b6
+msgid "Step 4: Developers Fix the Issue and Log Hours (Project & Timesheets)"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:75
+#: 912d28c3eafc48b78eb20850dae17daf
+msgid ""
+"Now the engineering team takes over the task and tracks the time they "
+"spend on it:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:77
+#: 69e7fde8cf484d7aa5fb3ce50e2660bc
+msgid "**Assign and Work on the Task**:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:78
+#: 1b01d11a611e4b72b59bbb6d4876ed70
+msgid ""
+"A developer opens the **Task** in **Project**, checks the linked ticket "
+"notes, and moves the task across stages toward **Done**."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:79
+#: f37fb822007f419fa36d1f684996dce7
+msgid "**Log Time in Timesheets**:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:80
+#: 5a23fa35d8ed44a1b72c187b09272e13
+msgid ""
+"While working, the developer records their hours directly under the "
+"**Timesheets** tab inside the task *(or clicks **Start work** and **Start"
+" new timer** to track live time, then **Stop work** when finished)*."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:81
+#: bc874970abe0430d8a3ddb88ef419c8a
+msgid ""
+"For each entry, they pick the **Date**, **Employee**, a short "
+"**Description** of the work done, the **Sales Order Item**, and the "
+"**Hours Spent** *(for example, `3.50` hours)*."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:82
+#: 87132cc0399747f39c1dd1b854e4fbc6
+msgid "**Approve Timesheets**:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:83
+#: 1a47b6dbc6a24d5e8e726ada4c747fb3
+msgid ""
+"The manager reviews and approves the submitted timesheets in "
+"**Timesheets**."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:84
+#: 6ce4401b96c64807b3c9a59f24698398
+msgid ""
+"Once the fix is tested and ready, the developer moves the task to "
+"**Done** and leaves a note so the support agent can update the customer "
+"and close the Helpdesk ticket."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:88
+#: 639ecf0678b04598bfa01924a4f857e6
+msgid "Step 5: Approved Hours Update the Sales Order (Sales)"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:90
+#: 915bae8422b84badbc40e65f289a85df
+msgid ""
+"Because the maintenance **Project** and **Task** are connected to a "
+"billable **Sales Order**, no one has to manually count developer hours at"
+" the end of the month:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:92
+#: b4b3de0513fa498287009fa37a54d1a8
+msgid "**Automatic Hour Sync**:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:93
+#: 0c6b66275c7848d6a5c2fab779a2da4f
+msgid ""
+"When a manager approves hours logged on the task in **Timesheets**, CURQ "
+"updates the linked **Sales Order** in **Sales**."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:94
+#: 2562ec43f34048e6b910ccc7d375c05c
+msgid ""
+"The **Delivered** column on the service line increases automatically to "
+"match the approved hours *(for example, `3.50 Hours` delivered)*."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:95
+#: 30069bba10a64e849a045d11718fcaf3
+msgid "**Track Remaining Budget**:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:96
+#: d19fd2c65a1c443cab86814feb5ea944
+msgid ""
+"The **Project** overview and **Sales Order** both show how many hours "
+"were ordered, how many hours have been delivered so far, and how many "
+"hours are left."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:100
+#: 150ff842f64d4d4aa13039e583001374
+msgid "Step 6: Generate and Collect the Bill (Accounting)"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:102
+#: 6f10fb1cde904f679ff805b78fdcdd6a
+msgid ""
+"At the end of the week or month, the finance team bills the customer for "
+"the approved engineering time:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:104
+#: f144acd09c1d4c3e823ede0667676872
+msgid "**Create the Invoice from the Sales Order**:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:105
+#: 1ddfe0329b204eb1aff0fdedcfd37d4f
+msgid "Open the **Sales Order** in **Sales** and click **Create Invoice**."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:106
+#: 8d8e5b4e8ec3449885b3c844f3e02977
+msgid "Choose **Regular Invoice** and click **Create Draft Invoice**."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:107
+#: ad2cb8f4304140fe92d31fdcd175922d
+msgid ""
+"CURQ automatically pulls in the approved delivered hours from "
+"**Timesheets** *(such as `3.50 Hours`)* multiplied by the hourly rate on "
+"the order."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:108
+#: 8810667c6ec043cd96073e0a8d7e3ede
+msgid "**Review and Confirm**:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:109
+#: e55bc7167d8d4193b8376ba1cdc5d458
+msgid ""
+"In **Accounting**, review the draft invoice lines, check the **Invoice "
+"Date** and **Due Date**, and click **Confirm**."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:110
+#: 928bfee021c5414ab2c388ddfc583ac5
+msgid ""
+"CURQ assigns an official invoice number and posts the amount owed to your"
+" accounting books."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:111
+#: 069e9b13d8d1443aa090bdb454432ce5
+msgid "**Record Payment**:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:112
+#: 580c7f72e5f6433693def55b4b0bc458
+msgid ""
+"When the customer pays, click **Pay** on the invoice or match the payment"
+" on your bank statement to mark the invoice as **Paid**."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:116
+#: f4864e1b42bb44a9be5cb83661921d9a
+msgid "What Information Carries Over Automatically"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:19
+#: 7254b3a2c08248e087c06cf8030d4e35
+msgid "From App"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:19
+#: def0caa09ded409a90d0c20cee0f1d11
+msgid "To App"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:19
+#: c065c693b25e42258f1697da8c14a805
+msgid "What CURQ Copies for You"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:19
+#: 6801fea395424e1faec662d9c2c74e0a
+msgid "**Website / Portal**"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:19
+#: 0ebeda78d552402eb38175ebdba2912e 7857e0cdeaa64214b0b83c81814f53bc
+msgid "**Helpdesk**"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:19
+#: 442721eaff72497aad03512681e9d19d
+msgid "Customer name, email, subject, problem description, and attached files."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:19
+#: 15b93d10583f4222ad08e89f1d4bfc03
+msgid "**Project**"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:19
+#: e8f9eb6e6d044125a9a9cc436c19a038
+msgid ""
+"Ticket title, customer details, notes, and a direct link back to the "
+"ticket."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:19
+#: a0874ed3ae1d41e297c60e062fb6ffbe
+msgid "**Project / Timesheets**"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:19
+#: 02aa0395d8ea4169b1e1c0f43f1c86d9 043279210ab147f6b5c6be8bf0720bc6
+msgid "**Sales**"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:19
+#: cd377912cd174d35b4369aefb0b01d5d
+msgid ""
+"Total hours logged on tasks, updated straight into the Delivered quantity"
+" on the Sales Order."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:19
+#: 03343ce679c446d388e9868568ef3588
+msgid "**Accounting**"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:19
+#: ca59a6bb51ee4b859080918b721c45f5
+msgid ""
+"Service item, delivered hours, hourly rate, taxes, and customer billing "
+"address."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:127
+#: 35eca3b34c2a4d95866c4d77b4dfde73
+msgid "Common Problems and How to Fix Them"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:129
+#: f4bf206d3e204379b69f3393c5f747cc
+msgid "**Developer Hours Do Not Show Up on the Sales Order**:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:130
+#: 82d90f4a46704d6191cdf6249a21aea7
+msgid ""
+"*Why it happens*: The **Task** or **Project** is not linked to the "
+"**Sales Order Item** in the task settings, or the product on the Sales "
+"Order is not set to invoice **Based on Timesheets**."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:131
+#: 41d3d419d82140fc98904f5239a60d1b
+msgid ""
+"*How to fix it*: Open the **Task** (or **Project Settings**) and make "
+"sure the **Sales Order Item** field points to the right service line on "
+"the customer's Sales Order."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:132
+#: 5566250c6e004f10aa67fbc71bfee3ba
+msgid "**The Create Invoice Button Is Missing or Disabled**:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:133
+#: 73008ae788e940bba17913f08005e4ed
+msgid ""
+"*Why it happens*: All logged hours have already been invoiced on an "
+"earlier bill, or no new hours have been recorded since the last invoice."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:134
+#: a035fb858dab47e2a71eb3ffa86d7c93
+msgid ""
+"*How to fix it*: Check the **Delivered** vs **Invoiced** columns on the "
+"Sales Order to see if there are unbilled hours remaining."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:135
+#: bc784910bb11437fb508d2eb7cdcfd1d
+msgid "**The Customer Cannot See the Status of Their Request**:"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:136
+#: 049ae781ab5048608e7042e7acd3a269
+msgid ""
+"*Why it happens*: Developers wrote updates only inside the internal "
+"**Project Task**, while the customer is checking the **Helpdesk Ticket**."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:137
+#: c94302aa4c1348a09e90f9d25725bf5f
+msgid ""
+"*How to fix it*: When the task is marked **Done**, the support agent "
+"should post a clear reply in the **Helpdesk Ticket** chatter so the "
+"customer receives an email update and sees the fix in the portal."
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:141
+#: c1c0dca1fc1148afb4071dde69e9f03b
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:143
+#: 776a546b39de478098efd9a285da9201
+msgid "[CURQ System Overview](00-overview.md)"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:144
+#: cb6ff776a00b457c80c3cfc1cc49be3d
+msgid ""
+"[Lead-to-Cash: Website Inquiry to Paid Invoice](01-lead-to-cash-website-"
+"crm-sales-accounting.md)"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:145
+#: 208645be992b4956a2516b38b5116b63
+msgid ""
+"[Helpdesk: Log and Resolve Your First Helpdesk Ticket](../helpdesk"
+"/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md)"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:146
+#: 1dadbfeed82548fc97dfecda8382ea91
+msgid ""
+"[Project: Create and Manage Your First Project](../project/getting-"
+"started/01-create-and-manage-your-first-project.md)"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:147
+#: fd48aa24f3b44bd68f158dc277ec2925
+msgid ""
+"[Timesheet: Log Your First Timesheet and Submit for "
+"Approval](../timesheet/getting-started/01-log-your-first-timesheet-and-"
+"submit-for-approval.md)"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:148
+#: 525a2877fae04ef5ac42b46f95b44dd9
+msgid ""
+"[Sales: Process Your First Sale](../sales/getting-started/01-process-"
+"your-first-sale.md)"
+msgstr ""
+
+#: ../../docs/articles/02-ticket-to-task-to-bill-helpdesk-project-timesheets-sales-accounting.md:149
+#: 2c1f15b03c3b4f0b855d566a04d6d436
+msgid ""
+"[Accounting: Process Your First Customer Invoice and "
+"Payment](../accounting/getting-started/01-process-your-first-customer-"
+"invoice-and-payment.md)"
+msgstr ""

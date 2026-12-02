@@ -132,7 +132,7 @@ When payment is received in the bank, the receivable must be cleared and replace
 | **Total** | | | **`€ 199.00`** | **`€ 199.00`** | **Balanced** |
 
 ### 3.3 Stage 3: Automatic Reconciliation
-Notice line 1 from the Invoice (`Debit € 199.00` to `1101010 Handelsdebiteuren`) and line 2 from the Payment (`Credit € 199.00` to `1101010 Handelsdebiteuren`). 
+Notice line 1 from the Invoice (`Debit € 199.00` to `1101010 Handelsdebiteuren`) and line 2 from the Payment (`Credit € 199.00` to `1101010 Handelsdebiteuren`).
 
 CURQ's reconciliation engine links these two opposing journal items together. Because the open receivable balance for the customer reaches `€ 0.00`, the invoice automatically updates its status badge to **In Payment**.
 

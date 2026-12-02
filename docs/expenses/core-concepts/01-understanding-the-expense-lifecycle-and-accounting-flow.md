@@ -1,6 +1,6 @@
 # Understanding the Expense Lifecycle and Accounting Flow
 
-The Expenses module helps organizations manage employee expenditures from initial receipt capture to managerial verification, general ledger posting, customer reinvoicing, and reimbursement settlement. 
+The Expenses module helps organizations manage employee expenditures from initial receipt capture to managerial verification, general ledger posting, customer reinvoicing, and reimbursement settlement.
 
 Employees can record expenses manually, upload digital receipts, drag and drop documents for optical character recognition (OCR), or submit receipts via email aliases. Managers review submitted expense reports, approving or refusing them with audit justifications. Once approved, the finance team posts expenses to the general ledger and settles employee reimbursements through direct bank transfers, cash, or checks.
 

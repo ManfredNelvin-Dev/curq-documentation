@@ -10,7 +10,6 @@ def get_git_file_dates_for_ref(ref: str = "HEAD") -> Dict[str, str]:
     Extract and cache the exact last commit date for all repository files
     for a specific Git reference (e.g. 'main', '0.1', '0.2', or 'HEAD').
     """
-    global _GIT_FILE_DATES_CACHE
     if ref in _GIT_FILE_DATES_CACHE:
         return _GIT_FILE_DATES_CACHE[ref]
 

@@ -9,7 +9,7 @@ root_dir = Path(__file__).resolve().parent.parent
 if str(root_dir) not in sys.path:
     sys.path.insert(0, str(root_dir))
 
-from module_registry import MODULE_REGISTRY
+from module_registry import MODULE_REGISTRY  # noqa: E402
 
 # Pre-compiled regex for stripping numeric prefixes from filenames
 LEADING_NUMBER_RE = re.compile(r"^\d+[-\s]+")

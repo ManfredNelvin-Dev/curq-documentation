@@ -1,0 +1,544 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 11:26+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:1
+#: 0f65df09140e484fbded177d08f9361c
+msgid ""
+"From Online Shop Checkout to Delivery and Paid Invoice (eCommerce Order-"
+"to-Cash)"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:3
+#: 9ca447f09f964ce69eefbc86af900545
+msgid ""
+"When a customer buys from your online shop, you should not have to re-"
+"type their order, update warehouse stock by hand, or build an invoice "
+"from scratch. CURQ connects your online store directly to customer "
+"profiles, sales orders, warehouse shipping, and accounting."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:5
+#: dcd8cbf6be924739aa0a8e9320a8b6c4
+msgid ""
+"This article explains each step of an online purchase across **Website**,"
+" **Contacts**, **Sales**, **Inventory**, and **Accounting**."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:9
+#: 19754678c0b64c14a1cc27bf49845c04
+msgid "What You Need Before Starting"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:11
+#: a9b93d5f7c514997a7c82a812c70e4a7
+msgid ""
+"Products published on your `/shop` page with prices and stock tracking "
+"turned on."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:12
+#: 272724c2762c46e2b870fa2cca19079f
+msgid ""
+"At least one **Payment Provider** enabled *(such as online card payment "
+"or **Wire Transfer**)*."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:13
+#: 9f6ed91a29954521b0d8bd123eb2d102
+msgid ""
+"At least one **Shipping Method** published *(such as `Standard Delivery` "
+"or `In-Store Pickup`)*."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:14
+#: c0a71ed10eba474288ac1baf8234314d
+msgid ""
+"Access to **Website / eCommerce**, **Sales**, **Inventory**, and "
+"**Accounting**."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:18
+#: def67cf90afb4c34b48ea304d69f9586
+msgid "How Information Moves Across Apps"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:39
+#: f3b5962a11924b71b9f0bb547e7531b4
+msgid "Step 1: Shopper Buys Online (Website & Contacts)"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:41
+#: 648de421b4f4476eb044f0ea3b66ad97
+msgid "The flow starts when a visitor shops on your public `/shop` storefront:"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:43
+#: fa3bd92d246a488aa5f8c096fb82bbe7
+msgid "**Browsing and Adding to Cart**:"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:44
+#: d3afb4c4b5104a4ea39fe156dff052ab
+msgid ""
+"The shopper browses your `/shop` catalog, picks product options *(such as"
+" color or size)*, and clicks **Add to Cart**."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:45
+#: 5ce9c8063e974437914a34086cd6b14e
+msgid ""
+"If you use promotions or loyalty programs, eligible discounts apply in "
+"the cart."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:46
+#: 886fd0f4402e4c80a7027d1aea73e651
+msgid "**Entering Address Details (Contacts)**:"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:47
+#: ec09eff968034c908c3bca93165c70a8
+msgid ""
+"During checkout, the shopper enters their **Billing** and **Shipping** "
+"address."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:48
+#: caebb68083be4ecdbb69ac39032db201
+msgid ""
+"CURQ saves or updates these details on their customer profile in "
+"**Contacts**, so your shipping team and finance team both have the exact "
+"address."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:49
+#: c65eaf72f7ca483ea0a11bbe1e9363ec
+msgid "**Choosing Delivery and Payment**:"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:50
+#: ab645a3864744d34b1e271d6f9eb670f
+msgid ""
+"The shopper picks a **Delivery** option *(for example, `Standard "
+"Delivery`)* and selects a **Payment** method *(online card payment or "
+"**Wire Transfer**)*."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:51
+#: 21a3a27472a744c49901a49512952363
+msgid "They click **Pay Now** to finish checkout."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:52
+#: 21930fd720ae4fd580092d7f16a2d41f
+msgid "**If the Shopper Leaves Before Paying (Abandoned Carts)**:"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:53
+#: 9caeb6e6b66e4e59a8fa9d0171fb99d7
+msgid ""
+"If an identified shopper leaves items in their cart for longer than the "
+"configured delay *(1 hour by default)*, the session appears under "
+"**eCommerce > Orders > Abandoned Carts**."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:54
+#: 200f295710bc4ce3802360a810ea60b3
+msgid ""
+"Staff can open the cart and click **Send a Recovery Email** so the "
+"shopper gets a one-click link to finish buying."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:58
+#: 756f18419fd944e7ab9aea84cfee2bdb
+msgid "Step 2: Order Appears in Sales (Website → Sales)"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:60
+#: ab938514a4db46ed9300de6e8ab418c7
+msgid ""
+"Depending on how the shopper paid, the order enters **eCommerce** and "
+"**Sales** in one of two ways:"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:62
+#: a7b60898b65b4296b7d354365a694409
+msgid "**Instant Online Payment (Confirmed Order)**:"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:63
+#: f5ea1ea1636e4513bef17216d3f716bb
+msgid ""
+"When an online payment succeeds immediately, CURQ creates a confirmed "
+"**Sales Order** right away."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:64
+#: 772ac2020dc74513bad759ead9db3d89
+msgid ""
+"You can see it under **eCommerce > Orders > Orders** *(filtered by "
+"**Confirmed** and **From Website**)* as well as in **Sales**."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:65
+#: 3ea176aa95ab44ed96351f11ca7049a9
+msgid "**Offline Payment like Wire Transfer (Unpaid Order)**:"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:66
+#: 29f67a2f675844f7aa484bd117c3793e
+msgid ""
+"When the shopper chooses **Wire Transfer**, CURQ puts the order under "
+"**eCommerce > Orders > Unpaid Orders** with status **Quotation Sent** and"
+" emails payment instructions."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:67
+#: 4aaec0c946524803b165bbfd365dfb78
+msgid ""
+"Once the money arrives in your bank account, open the order and click "
+"**Confirm** to turn it into a confirmed **Sales Order**."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:71
+#: 2fdf71eddacf4cf19c77b1fad2732316
+msgid "Step 3: Warehouse Ships the Order (Inventory)"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:73
+#: 077bf4f18b6d440eae2f39efda51309c
+msgid ""
+"As soon as the **Sales Order** is confirmed, CURQ notifies the warehouse "
+"automatically:"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:75
+#: 0b6eefce1f3c4500b377d532e7275266
+msgid "**Delivery Order Created Automatically**:"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:76
+#: a48175da0f354d6a9c9f0e090c19ef64
+msgid ""
+"In **Inventory > Overview**, the **Delivery Orders** card increments "
+"*(for example, **To Deliver**)*."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:77
+#: c04810cf017846d2b6d50e71e1961030
+msgid ""
+"Open the **Delivery Orders** list and select the transfer linked to the "
+"Sales Order *(for example, `WH/OUT/00069`)*."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:78
+#: 9f1a60dccf1649bb909969cccfbf91fd
+msgid "**Check Stock Availability**:"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:79
+#: 8831375b297943d69b7b6d85761aedec
+msgid ""
+"On the delivery form, verify that the **Product Availability** shows "
+"**Available** in green text and that the **Delivery Address** matches "
+"what the shopper entered at checkout."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:80
+#: 8962c31cfd984c469acf404e58bafe60
+msgid "**Pack and Validate Shipment**:"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:81
+#: 24f9f3f4ba814ae5b2bf3298006984cb
+msgid ""
+"Warehouse staff picks and packs the items, confirms the **Quantity** "
+"matches **Demand**, and clicks **Validate**."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:82
+#: b5104bde32224e21a07694d52fd99044
+msgid ""
+"The delivery status moves to **Done**, and CURQ deducts the shipped items"
+" from `WH/Stock`."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:86
+#: a2b6f379cb184f20aef9b5cc3888496e
+msgid "Step 4: Invoice and Payment Reconciliation (Sales → Accounting)"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:88
+#: 6085b62b356e4eb480c7f7e45eaf5008
+msgid ""
+"With the order confirmed and shipped, **Sales** and **Accounting** "
+"finalize the financial record:"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:90
+#: 0e576e42d1e34d0ba50dbffad0532ded
+msgid "**Create the Customer Invoice**:"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:91
+#: 9cf10bd9bb3f4976b4a30ddc71f6d4ca
+msgid "Open the **Sales Order** in **Sales** and click **Create Invoice**."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:92
+#: 8ccb3b1b25ee40378f749a2a231743aa
+msgid "Choose **Regular invoice** and click **Create Draft Invoice**."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:93
+#: 73fe71b11cea4d649e708a494bfad454
+msgid ""
+"*(Note: If the product is set to bill on **Delivered quantities**, make "
+"sure Step 3 is validated first so the delivered count is ready to bill.)*"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:94
+#: 5de78b899046482d85913941e9dd0292
+msgid "**Confirm and Post the Invoice**:"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:95
+#: 1b1abe2bf9bc4e728d00f1868114494f
+msgid ""
+"CURQ opens the **Draft** invoice in **Accounting** with all products, "
+"shipping charges, prices, and taxes copied from the online order."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:96
+#: 0b6b20e3ae7f4114aa1ed429072a4fdd
+msgid ""
+"Check the **Invoice Date** and **Due Date**, then click **Confirm** to "
+"post the invoice to your accounting books."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:97
+#: 8da94594fdbc4059a7b3e6fd79399f4b
+msgid "**Match the Payment**:"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:98
+#: 65eb10e6d6f54cad832f9f9ff168d4b5
+msgid ""
+"If the customer paid online or by bank transfer, click **Pay** on the "
+"posted invoice or match the incoming bank statement line in "
+"**Accounting**."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:99
+#: 248d14ebacd4465ab94ade8fbf65ba59
+msgid ""
+"Once matched, the invoice status moves to **Paid** *(or **In Payment** "
+"while waiting for bank clearing)*."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:103
+#: 539a85bf17e24b7ab8facb64d0e492de
+msgid "What Information Carries Over Automatically"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:20
+#: b4068c3c28f74612a27f6e64aab40f2a
+msgid "From App"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:20
+#: c2087063d8044588bfccfda55bc4c1a2
+msgid "To App"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:20
+#: 40b8a31546bf495ab9256b5eba2e020d
+msgid "What CURQ Copies for You"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:20
+#: 7b6eb8468a7a4094aa40cbddf345aaa3 8a9e160725a94e4bbd050f25ef7c56a7
+msgid "**Website**"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:20
+#: a5546da1f5ce4da4a8ebe93431aa8412
+msgid "**Contacts**"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:20
+#: 170da1a68dd14948af0d3efdab27d932
+msgid "Customer name, email, phone, billing address, and shipping address."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:20
+#: 043a4f72afd04b378fdfe6fb374297df 6113f8cdba1b431c95d7b88d00103446
+#: e952f01adea446e2b4e0795cd5422ab2
+msgid "**Sales**"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:20
+#: 11f6112c18c04795b78f6e35421f621e
+msgid "Ordered products, quantities, prices, discounts, shipping fee, and taxes."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:20
+#: c583cfa79eb543dfb1b6b03c0048dd54
+msgid "**Inventory**"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:20
+#: 48f45aa89914411794ac965adb32278e
+msgid ""
+"Customer shipping address, Source Document number, products, and "
+"quantities to ship."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:20
+#: e87ec5ff5ade445fb17813e51427d38e
+msgid "**Accounting**"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:20
+#: 6217fd1add47400e8d923af2fbc9beb0
+msgid ""
+"Product lines, shipping lines, unit prices, taxes, and customer billing "
+"details."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:114
+#: 58655dd37ee944a38e3f427f410fd2dd
+msgid "Common Problems and How to Fix Them"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:116
+#: 8e3e9d8a78b2460987719366024b8dc1
+msgid "**An Online Order Is Stuck in Unpaid Orders**:"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:117
+#: dabedca9d28c467eb7ed01d3dab30312
+msgid ""
+"*Why it happens*: The shopper selected an offline method like **Wire "
+"Transfer** or their online card payment was not completed."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:118
+#: 4f36792a24eb4289b07013a423b304aa
+msgid ""
+"*How to fix it*: Check your bank account for the transfer. Once received,"
+" open the order under **eCommerce > Orders > Unpaid Orders** and click "
+"**Confirm** so the warehouse can ship it."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:119
+#: c5fe6b085d5f49ba859755953cdeafc3
+msgid "**The Warehouse Delivery Order Does Not Show Ready**:"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:120
+#: f70d267dd8f3417d9f8b3b342503736d
+msgid ""
+"*Why it happens*: There are not enough units in `WH/Stock` to cover the "
+"online order."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:121
+#: 0d37ac77dd57418d862e7131fdd6cf04
+msgid ""
+"*How to fix it*: Receive new stock via **Inventory > Operations > "
+"Receipts** or check **Inventory > Reporting > Stock** to verify available"
+" quantities."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:122
+#: 773616957b704a3c9d095e428074a0dd
+msgid "**Create Invoice Shows Zero Quantity to Bill**:"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:123
+#: 36975b6b40884cdf83595fd279dc4d23
+msgid ""
+"*Why it happens*: The product is configured to invoice based on "
+"**Delivered quantities**, and the warehouse has not clicked **Validate** "
+"on the delivery order yet."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:124
+#: 9b009e435db04723976c02a6677ad6a9
+msgid ""
+"*How to fix it*: Finish Step 3 in **Inventory** first, then return to the"
+" **Sales Order** and click **Create Invoice**."
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:128
+#: ed6780334b6744fe83d9c61306299235
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:130
+#: 0867789546ea48ce90927fc47cb08519
+msgid "[CURQ System Overview](00-overview.md)"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:131
+#: 513f946d2aac4b17871018cc27a0530c
+msgid ""
+"[Website: Set Up an eCommerce Storefront and Checkout](../website"
+"/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md)"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:132
+#: 387969ced91749ae80992f935829cd46
+msgid ""
+"[Website: Manage Online Orders and Abandoned Carts](../website/task-"
+"guides/07-manage-online-orders-and-abandoned-carts.md)"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:133
+#: 993b891c9452494c942f27a1d210bada
+msgid ""
+"[Contacts: Create Your First Contact](../contacts/getting-started/01"
+"-create-your-first-contact.md)"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:134
+#: b6502e6957f545e59f705d0640635cba
+msgid ""
+"[Sales: Process Your First Sale](../sales/getting-started/01-process-"
+"your-first-sale.md)"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:135
+#: ba90fce4a288450a90393e5f3eb7b01e
+msgid ""
+"[Inventory: Fulfill Sales Orders and Process Deliveries](../inventory"
+"/getting-started/02-fulfill-sales-orders-and-process-deliveries.md)"
+msgstr ""
+
+#: ../../docs/articles/03-ecommerce-order-to-cash-website-sales-inventory-accounting.md:136
+#: 0e147cb047de451685a639b1a7d2f45d
+msgid ""
+"[Accounting: Process Your First Customer Invoice and "
+"Payment](../accounting/getting-started/01-process-your-first-customer-"
+"invoice-and-payment.md)"
+msgstr ""

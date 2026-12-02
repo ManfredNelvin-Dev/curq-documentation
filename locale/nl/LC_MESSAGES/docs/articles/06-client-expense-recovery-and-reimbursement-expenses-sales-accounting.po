@@ -1,0 +1,538 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 11:26+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:1
+#: 09a510ae2cd84b58896d3ca19f6de372
+msgid ""
+"Client Travel and Expense Recovery (Expense-to-Reinvoice and "
+"Reimbursement)"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:3
+#: 5dc56474453340aeb494803dcf052c80
+msgid ""
+"When an engineer or consultant travels to a customer site and pays for "
+"train tickets, lodging, or client meals out of pocket, two things must "
+"happen: the employee needs to get paid back, and the company needs to "
+"bill those approved costs back to the client. CURQ connects **Expenses**,"
+" **Sales**, and **Accounting** so one expense entry handles both employee"
+" reimbursement and customer billing."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:5
+#: 4f9ab7aa017e44e495c992ee2f82c8d5
+msgid ""
+"This article explains the complete functional flow across **Expenses**, "
+"**Sales**, and **Accounting** using a real-world on-site client visit "
+"scenario."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:9
+#: c34057ac536343ccbb381f7641143516
+msgid "What You Need Before Starting"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:11
+#: cef768b10cd44ec4bfa23273c57bd607
+msgid ""
+"A confirmed customer **Sales Order** *(for example, `S00051 - Acme "
+"Technologies`)* for the client project or service."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:12
+#: 833af706445c43f3b283ddd257b1f13a
+msgid ""
+"Expense categories *(such as `Travel & Accommodation` or `Meals`)* set up"
+" to allow re-invoicing to customers."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:13
+#: 832a3a830faf43609e06d9db3ae0ab54
+msgid "Access to **Expenses**, **Sales**, and **Accounting**."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:17
+#: 9a07f8e5ef184a21ad6a683d04337be1
+msgid "How Information Moves Across Apps"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:33
+#: dc76133abe364846859ac067b6826e6b
+msgid "Step 1: Employee Logs the Client Expense and Attaches Receipts (Expenses)"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:35
+#: cbd21ea0053d4b4e92ae918f2f815e66
+msgid ""
+"Suppose a field engineer travels to `Acme Technologies` for an "
+"installation covered by Sales Order `S00051` and spends **€ 180.00** on "
+"travel and a client meal:"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:37
+#: 51a2e33438c94a048da5066a19822243
+msgid "**Create the Expense**:"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:38
+#: 1b43d55ed9db492f8cac81f84eeed2da
+msgid "Open **Expenses → My Expenses → My Expenses** and click **New**."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:39
+#: 57f6f0e6b28249e89ebd2f5e138f06e7
+msgid ""
+"Pick the **Category** *(for example, `Travel & Accommodation` or "
+"`Meals`)*."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:40
+#: d1ef0e6b6a614cee9b62f9552792c645
+msgid ""
+"Enter a clear **Description**, the **Unit Price** *(for example, `€ "
+"180.00`)*, and **Quantity** (`1.00 Units`)."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:41
+#: 07aab6f775db4ca3a5d49b69745f24e3
+msgid "Confirm **Employee** and set **Paid By** to **Employee (to reimburse)**."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:42
+#: 7ab50e2a17d4477bb96b98538500c7aa
+msgid "**Link the Customer Sales Order**:"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:43
+#: 7576789408734027b0e4d02997b5a571
+msgid ""
+"In the **Customer to Reinvoice** field, select the confirmed Sales Order "
+"*(such as `S00051 - Acme Technologies`)*."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:44
+#: 2ae06dac0b7c48ada5756ef43274cf2e
+msgid ""
+"This tells CURQ that the expense belongs to this client deal and should "
+"be billed back to them later."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:45
+#: 5f9d62a067ed4f9495817930c9a06e73
+msgid "**Attach Receipt and Submit**:"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:46
+#: 9828d7240f5e4f89bfc369b7d7d8b794
+msgid ""
+"Click **Attach Receipt** in the top toolbar to upload a photo or PDF of "
+"the receipt."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:47
+#: f2865a0da93c444cb63b2c3b99370f27
+msgid ""
+"Click **Create Report** to group the expense into a formal **Expense "
+"Report** (`To Submit` stage)."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:48
+#: 16ebb1da3a9349edbda4406694de5ff9
+msgid ""
+"Notice the **Expenses 1** and **Sales Orders 1** smart buttons at the top"
+" confirming the link."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:49
+#: 9fe29c77f7bb4a9bb2f4c5cdf8a997d9
+msgid "Click **Submit to Manager**."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:53
+#: 04ca04573ed64c859ba685f810d99d06
+msgid "Step 2: Manager Reviews and Approves the Claim (Expenses)"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:55
+#: be802b87113d418b9ff4a4705dcbfb26
+msgid ""
+"The employee's manager checks that the receipt is valid and approved "
+"under the client contract:"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:57
+#: 1082ad240e6248699ec9904327752419
+msgid "**Review the Submitted Report**:"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:58
+#: f51456e64ee94c8194c20d8850439fa1
+msgid ""
+"The manager opens the **Expense Report**, checks the **Expense Date**, "
+"**Category**, **Description**, **Subtotal**, attached receipt, and "
+"**Customer to Reinvoice** (`S00051`)."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:59
+#: 7ffaa3523cc14229ba53effd4e771376
+msgid "**Approve or Refuse**:"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:60
+#: 757911e19e2b4457afbe1a43892d9f16
+msgid ""
+"Click **Approve** to authorize both employee reimbursement and customer "
+"billing."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:61
+#: 9447737c2b6d49bc8dcc101525f9868f
+msgid ""
+"*(If a receipt is missing or the cost is not allowed, click **Refuse** so"
+" the employee can fix and resubmit it.)*"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:62
+#: c822953336f84af79751159d116bee89
+msgid ""
+"Once approved, the status moves to **Approved**, **Analytic "
+"Distribution** inherits the project tag automatically, and the **Post "
+"Journal Entries** button unlocks."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:66
+#: 24723b5220b9435c9e0353ef1c7df671
+msgid ""
+"Step 3: Post to Accounting and Reimburse the Employee (Expenses → "
+"Accounting)"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:68
+#: d1cda49994374e11ba2646c49c153987
+msgid ""
+"Now the finance team records the expense in the accounting books and pays"
+" the employee back:"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:70
+#: c8566f18e8ab466ebdb7e9472e07885d
+msgid "**Post Journal Entries**:"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:71
+#: 49ecc558f3424d8bae73df76caba4c1a
+msgid ""
+"Open the approved report under **Expenses → Expense Reports** and click "
+"**Post Journal Entries**."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:72
+#: 52e6a11f28ea40afb1f73181d367cc71
+msgid ""
+"CURQ creates the accounting entry in the **Vendor Bills** journal, moves "
+"the report status to **Posted**, and adds a **Journal Entry** smart "
+"button."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:73
+#: 366760dd447a46e39a80558aab3b063f
+msgid ""
+"At the exact same time, CURQ automatically adds the **€ 180.00** expense "
+"line to the **Order Lines** tab of the linked **Sales Order** (`S00051`)."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:74
+#: f4e46a0d3ed345e08d952cba6892f57c
+msgid "**Pay Back the Employee**:"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:75
+#: 0ecd1ddd61434c21ac25eeedcad4422e
+msgid "On the **Posted** expense report, click the dark blue **Pay** button."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:76
+#: 8151853aa74d4473bf4d8956450fe48f
+msgid ""
+"In the **Pay** window, check the **Journal** *(e.g., `Bank`)*, **Payment "
+"Method**, **Recipient Bank Account**, **Amount**, and **Payment Date**, "
+"then click **Create Payment**."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:77
+#: 8e188a2761e14108b6f73a26ac493cc6
+msgid "The report moves to **Done** and shows a green **IN PAYMENT** banner."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:81
+#: 3789bb56840f4ec88b1da73b5e9ef646
+msgid "Step 4: Invoice the Customer for the Expense (Sales → Accounting)"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:83
+#: f8da44994d2c4c5a8a1ddd593f1a219c
+msgid ""
+"With the expense posted, the linked **Sales Order** already has the "
+"billable expense line waiting:"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:85
+#: 6514b8468fee4e0cb0698f54bbc5ff5c
+msgid "**Open the Linked Sales Order**:"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:86
+#: c83874efb31943b98e3e2bf6b7daa884
+msgid ""
+"On the posted expense report, click the **Sales Orders** smart button "
+"*(or go to **Sales → Orders → Orders** and open `S00051`)*."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:87
+#: a5126b5019574f218fe56b0f1afd6a15
+msgid ""
+"Under **Order Lines**, verify the new expense line and its delivered "
+"quantity."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:88
+#: 331cf63b8fca433eb8d6c520184c2b10
+msgid "**Create and Confirm the Customer Invoice**:"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:89
+#: f31d994ac0c8454082f5baf9af557fb4
+msgid ""
+"Click **Create Invoice**, choose **Regular Invoice** *(or a down payment "
+"option)*, and click **Create Draft Invoice**."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:90
+#: df5eb7e6b23845f7906d8d91efb65db0
+msgid ""
+"Review the description, unit price, and taxes on the draft invoice, then "
+"click **Confirm** to post it."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:91
+#: 245d937495b04d29b683e3a5f46875a9
+msgid "Click **Send** to email the PDF invoice to the customer."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:92
+#: 0e6712c3ad8540aa917698370fdc23e4
+msgid "**Track Customer Payment**:"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:93
+#: a3c0cf4f28904bec9503d3e98e145a00
+msgid ""
+"Once the client pays, open the invoice *(showing **In Payment**)*, verify"
+" or validate the payment under the **Payments** smart button, and confirm"
+" the status updates to **Paid**."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:97
+#: f74045cb4cb04701b26e414580a20ad3
+msgid "What Information Carries Over Automatically"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:19
+#: ab6905b222014109af1d6aed3407a7ce
+msgid "From App"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:19
+#: b646f6f14723494cab38f83265a744cb
+msgid "To App"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:19
+#: ecea9ce4d68a4aaeb17685ce2c02a2b0
+msgid "What CURQ Copies for You"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:19
+#: 621cf499c9234f8786454b9f068da245
+msgid "**Expenses**"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:19
+#: 0f2712075b574d6596174ae45d1776c2 6e4409d56a22449f8b830a88c41e3325
+#: c890ca77718343ce95f0cbbe75d350e9
+msgid "**Expense Report**"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:19
+#: 9443501f709a4323b5b632ef7f73bfc0
+msgid ""
+"Expense date, category, description, receipt file, amount, and **Customer"
+" to Reinvoice**."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:19
+#: 5e26951ca9af477abd69c332f8f0310f
+msgid "**Accounting**"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:19
+#: ac58997104544f2ba390ca6c5ff09b15
+msgid ""
+"Expense account, taxes, analytic distribution, and amount due to the "
+"employee."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:19
+#: 57bc4fcd6a124ce7ad7efda2816ea94e f2221eb3f107466c9dbf3f6c260636cc
+msgid "**Sales Order**"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:19
+#: 903c9b2065534c3a9bb8d759dcfdbc91
+msgid ""
+"New billable expense line added automatically under **Order Lines** with "
+"delivered quantity."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:19
+#: 79c33805e6fd4451afbaa46523f528fc
+msgid "**Customer Invoice**"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:19
+#: 4cf2d3dfc35c4814881191a0fb40a9c8
+msgid ""
+"Client billing details, expense description, re-invoice price, and "
+"customer sales taxes."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:108
+#: 1133c7c992f44ea795f05a1c33f58b16
+msgid "Common Problems and How to Fix Them"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:110
+#: 60717f5d89f34032a09613248f41cb49
+msgid "**The Customer to Reinvoice Field Does Not Show the Sales Order**:"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:111
+#: cae3ad2b79a6439a8d8e84d6158320f6
+msgid ""
+"*Why it happens*: The customer's quote is still a draft **Quotation** "
+"instead of a confirmed **Sales Order**, or the selected expense category "
+"is not set to re-invoice costs."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:112
+#: d4b7263be72d4642a5826d0740d1c461
+msgid ""
+"*How to fix it*: Confirm the **Sales Order** first, and verify you picked"
+" a re-invoiceable expense category *(such as `Travel & Accommodation` or "
+"`Meals`)*."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:113
+#: 850a3ceb06df4bd8b29d5307da9cbc66
+msgid "**The Expense Line Does Not Appear on the Sales Order After Approval**:"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:114
+#: 05796eed0e444db1b754c2154d2bf516
+msgid ""
+"*Why it happens*: The manager clicked **Approve**, but finance has not "
+"clicked **Post Journal Entries** yet."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:115
+#: a74095832ba44c9583f58d3188f76789
+msgid ""
+"*How to fix it*: Open the approved Expense Report and click **Post "
+"Journal Entries**; the line appears on the Sales Order immediately after "
+"posting."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:116
+#: 2293481dbfa74583b72f163eb042dbfc
+msgid "**Create Invoice on the Sales Order Does Not Include the Expense**:"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:117
+#: 54326988a3204cbeb6381af88b33bf23
+msgid ""
+"*Why it happens*: The expense was logged with **Paid By** or a category "
+"policy that does not bill back, or **Customer to Reinvoice** was left "
+"blank."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:118
+#: 8da491e17147428f992b1019f310565f
+msgid ""
+"*How to fix it*: Check the expense line to confirm **Customer to "
+"Reinvoice** points to the right Sales Order before posting."
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:122
+#: 445ae2fe2474467391c3f171aaa7ec18
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:124
+#: a64fa389704a4dbd8885bbbb600364ba
+msgid "[CURQ System Overview](00-overview.md)"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:125
+#: 190af83cafa84371af6bdb26c673b893
+msgid ""
+"[Expenses: Record and Submit Your First Expense](../expenses/getting-"
+"started/01-record-and-submit-your-first-expense.md)"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:126
+#: 74ed9424a122474582e79d114ae5e5af
+msgid ""
+"[Expenses: Approve, Post, and Reimburse Expenses](../expenses/getting-"
+"started/02-approve-post-and-reimburse-expenses.md)"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:127
+#: 5450c1168bf84cb89ad0dac5a249d9c5
+msgid ""
+"[Expenses: Reinvoice Project Expenses to Customers](../expenses/task-"
+"guides/07-reinvoice-project-expenses-to-customers.md)"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:128
+#: e41f13a6a5cf4d20ba3438f0f8181357
+msgid ""
+"[Sales: Process Your First Sale](../sales/getting-started/01-process-"
+"your-first-sale.md)"
+msgstr ""
+
+#: ../../docs/articles/06-client-expense-recovery-and-reimbursement-expenses-sales-accounting.md:129
+#: 144ce95b796c4db680f2f9ac59493ee4
+msgid ""
+"[Accounting: Process Your First Customer Invoice and "
+"Payment](../accounting/getting-started/01-process-your-first-customer-"
+"invoice-and-payment.md)"
+msgstr ""

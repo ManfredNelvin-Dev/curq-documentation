@@ -229,7 +229,7 @@ Highlight specific items on the website with visual badge ribbons *(such as "Sal
 
 ### 4.2 Applying a Ribbon to a Product
 
-Ribbons cannot be assigned inline from backend list views (the product list view is read-only for ribbons, and the backend form view hides the field behind Developer Mode). 
+Ribbons cannot be assigned inline from backend list views (the product list view is read-only for ribbons, and the backend form view hides the field behind Developer Mode).
 
 To apply a ribbon to a product as a standard user:
 

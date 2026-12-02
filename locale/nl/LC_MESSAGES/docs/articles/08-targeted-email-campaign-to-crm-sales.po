@@ -1,0 +1,487 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 11:26+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:1
+#: bc5a3d7db1394951ade741dfdf7faf94
+msgid "Targeted Email Campaign to CRM Follow-Up and Sales"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:3
+#: 8c2e51ba46a64929bcdf7a8c33a2e80d
+msgid ""
+"Sending promotional emails without tracking who opens them or connecting "
+"interested buyers to your sales team wastes marketing effort. CURQ "
+"connects **Contacts**, **Email Marketing**, **CRM**, and **Sales** so you"
+" can build clean subscriber lists, send targeted promotions, measure "
+"engagement, and turn interested responders into closed sales orders."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:5
+#: 1beca5d3770844e0829e1539dbafea11
+msgid ""
+"This article explains the complete functional flow across **Contacts**, "
+"**Email Marketing**, **CRM**, and **Sales**."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:9
+#: bb0d6ccc58374893b9c56cc0af49edd3
+msgid "What You Need Before Starting"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:11
+#: a99a045cd4214bc6b95958fd0365a281
+msgid ""
+"Customer and prospect profiles stored in **Contacts** *(with valid email "
+"addresses)*."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:12
+#: 09a60891ac1d40c89fcfaa251e1329dd
+msgid "Products or promotional offers set up in **Sales**."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:13
+#: f542ebf101e44956a6ea3a33c1fe8b48
+msgid "Access to **Contacts**, **Email Marketing**, **CRM**, and **Sales**."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:17
+#: 3d6b1f1bad1948be84adde3236a25aa3
+msgid "How Information Moves Across Apps"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:31
+#: 83941f08739841fd962f0ecc88639e7e
+msgid "Step 1: Build a Subscriber Mailing List (Contacts & Email Marketing)"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:33
+#: 50ff3f38cb964181ab61bd6b7feb4793
+msgid ""
+"Suppose marketing wants to promote a seasonal offer to existing customers"
+" and warm prospects:"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:35
+#: 605eed6bdc1b42b5839cc3299ba21f0c
+msgid "**Create the Mailing List**:"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:36
+#: a265054c864e4042b9baf1bbad35f722
+msgid ""
+"Open **Email Marketing → Mailing Lists → Mailing Lists** and click **+ "
+"New**."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:37
+#: 03f1ba81cbda4eb2833e50ff180ad769
+msgid ""
+"Enter a **Mailing List** name *(for example, `Seasonal Offer "
+"Subscribers`)*."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:38
+#: 4fc15dc8a04d4721924204a4be49e47f
+msgid ""
+"Check **Mandatory Partner** if every subscriber must link to a record in "
+"**Contacts**, and optionally assign a **Partner Tag** or check **Show In "
+"Preferences ?** so customers can manage their own subscription "
+"preferences."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:39
+#: ccd08418b27e4e089b302199fd0912d3
+msgid "**Add Contacts to the List**:"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:40
+#: 5a7946fbfeda44f199c882a5b055a0f6
+msgid "Click **Import Contacts** on the mailing list form."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:41
+#: 9fb7fcc60352489985a7a0e6746c63ac
+msgid ""
+"Paste subscriber names and emails into **Contact List** *(or click "
+"**Upload a file** for a spreadsheet)* and click **Import**."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:42
+#: 4c6c92b12cb446f497bbf5054d5f98fc
+msgid ""
+"*(Note: You can also select **Recipients** directly from **Contacts** or "
+"**Lead/Opportunity** records when composing a mailing.)*"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:43
+#: 95692b5385b14c9eafd3d8dbefcff25b
+msgid "**Automatic Opt-Out and Blacklist Protection**:"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:44
+#: 4e20d8f3e55c45c8800aed56af4ee4fb
+msgid ""
+"On the **Mailing Lists** overview, CURQ tracks **Total Contacts**, **% "
+"Bounce**, **% Opt-out**, and **% Blacklist**, automatically excluding "
+"unsubscribed or blacklisted addresses so you stay compliant."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:48
+#: 62e68445c9ad4c81a833acfd0f99466c
+msgid "Step 2: Design, Test, and Send the Campaign (Email Marketing)"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:50
+#: eeb2a7dbdb004cbf8f0c1264f3ae17b3
+msgid ""
+"Next, build the promotional email and verify how it looks before sending "
+"it to everyone:"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:52
+#: 5c2534b75a7c49638690b1986be123c8
+msgid "**Compose the Mailing**:"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:53
+#: cd0d93d6f954411d8a17e1cf4b5edaea
+msgid "Click **Mailings** in the top bar and click **+ New**."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:54
+#: 2b0479bba8374774b8ea6f6dbfbf29e8
+msgid ""
+"Enter a clear **Subject** *(for example, `New Sale on All Hardware`)*, "
+"keep **Recipients** set to `Mailing List`, and choose your list under "
+"**Mailing Lists**."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:55
+#: 9ded7df082b34d6dbc5a85e876b2e776
+msgid ""
+"Pick a layout template under **Mail Body** *(such as `Event Promo`, "
+"`Newsletter`, or `Coupon Code`)* and customize the text and call-to-"
+"action buttons with the drag-and-drop editor."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:56
+#: adc9767d6d7045e5a17bff9e2ce3f7a5
+msgid ""
+"*(Optional: Open the **A/B Tests** tab and check **Allow A/B Testing** to"
+" test two versions on a small percentage first.)*"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:57
+#: 0ea04bf305544ec89c9cc40c168e81a8
+msgid "**Send a Test Email**:"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:58
+#: c0e55ce967ef419a909bf76b8b7c0905
+msgid ""
+"Click **Test** in the top action bar, enter your email in the **Test "
+"Mailing** window, and click **Send Test** to check formatting and links."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:59
+#: 9466f81aff344446854fec45572abaed
+msgid "**Send or Schedule**:"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:60
+#: 4996ec7897be417a84eee6db79d266c5
+msgid ""
+"Click **Send** to dispatch immediately *(or click **Schedule**, pick a "
+"date and time, and click **Confirm** to queue it)*."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:64
+#: 2862b26edee948eebd748da6ed864472
+msgid "Step 3: Monitor Engagement and Follow Up in CRM (Email Marketing → CRM)"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:66
+#: d7ff7a75e3d74ac59ba65ff7272b995c
+msgid ""
+"Once the campaign is sent, marketing and sales review who interacted with"
+" the offer:"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:68
+#: 24e949f3ea30458ba14433957c5b3821
+msgid "**Check Campaign Metrics**:"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:69
+#: e2a87e06e683482da6df30e2538a6a9c
+msgid ""
+"In **Email Marketing** reporting, review **Delivered**, **Opened** *(who "
+"viewed the email)*, **Clicked** *(who clicked a link or offer button)*, "
+"and **Bounced** *(failed deliveries)*."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:70
+#: 63ac69633c914af788642e1601262969
+msgid "**Work Interested Inquiries in CRM**:"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:71
+#: 5c3100dddc45490e8c101e89767c9942
+msgid ""
+"When recipients reply with questions or show interest, open **CRM** and "
+"create or update their **Opportunity** *(or link to an existing customer "
+"in **Contacts** via **Similar Lead** / **Convert to Opportunity**)*."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:72
+#: 41a6b82572df46468106e94619315d23
+msgid ""
+"Schedule follow-up calls using **Activities** and move the deal card "
+"across stages *(such as `New` → `Qualified` → `Proposition`)*."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:76
+#: ea08b00887de486a8442f0bbd4db211b
+msgid "Step 4: Issue the Quotation and Close the Sale (CRM → Sales)"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:78
+#: 0e97488cef20471690001a97dd3613ba
+msgid "When a campaign prospect is ready to buy:"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:80
+#: 60fad9dc28d6427ab448593ca6839d6d
+msgid "**Generate the Quote from CRM**:"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:81
+#: 369a8bced3e144f3bd6a4405dc851b32
+msgid ""
+"Open the **Opportunity** in **CRM** and click **New Quotation** in the "
+"top bar."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:82
+#: 7ee4ea04c5594db59fd14aeeed95c4ff
+msgid ""
+"CURQ opens a draft quotation in **Sales** with the customer details, "
+"salesperson, and opportunity link already filled in."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:83
+#: c0d7b28f19574b0296ef8324a296bfd9
+msgid "**Send and Confirm**:"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:84
+#: 93e79077f6134608bd6c2eb0c1622b1d
+msgid ""
+"Add the promoted products, quantities, and any campaign discount or "
+"pricelist pricing."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:85
+#: cbf705f58c5c4961bdee7e5b9efb8636
+msgid ""
+"Click **Send by Email** to send the quote, and once the customer accepts,"
+" click **Confirm** to lock it as a **Sales Order**."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:89
+#: 3a2445b97ceb483c81e961b9c9a7a292
+msgid "What Information Carries Over Automatically"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:19
+#: 84f896334786459b8181972129ec737f
+msgid "From App"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:19
+#: 1704a2ffdaed40b5815306492c57368b
+msgid "To App"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:19
+#: 70e48d32226f4c76913f6efa5caa5198
+msgid "What CURQ Carries Over"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:19
+#: 24fdcff338544e12a4a41fe5b96988b3
+msgid "**Contacts**"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:19
+#: 49938d0c95964d29bd078b96e424822e a0137741bd714702ba311e994e090203
+msgid "**Email Marketing**"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:19
+#: 332f9c2061294b5e91284ed50b3519c4
+msgid "Partner records, tags, email addresses, and opt-out / blacklist status."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:19
+#: 0cd1fb910a6f4b5c947db2f665caf213
+msgid "**CRM / Sales**"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:19
+#: 040b8331e98e4bce9934bd3991ee97e1
+msgid "Subscriber engagement and campaign context used when qualifying leads."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:19
+#: 32884ec9bfe54dd98957dd59573d4b1b
+msgid "**CRM**"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:19
+#: dc7e03f1f8ed4c00b5d7e1b0bbbe699c
+msgid "**Sales**"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:19
+#: 544a764683a145e5b23c897e09e6923e
+msgid ""
+"Customer profile, salesperson, sales team, and linked Opportunity on "
+"**New Quotation**."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:99
+#: febbb7135f6a4146a6ccd1c77b1e3487
+msgid "Common Problems and How to Fix Them"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:101
+#: edb2bbe3bf884f21b862de9ef7c15790
+msgid "**Some Contacts Did Not Receive the Campaign Email**:"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:102
+#: 8b4046c5e3024d0ca8a74f4e94644387
+msgid ""
+"*Why it happens*: Their email address previously unsubscribed (**% Opt-"
+"out**), bounced (**% Bounce**), or is marked in **% Blacklist**."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:103
+#: bd127e71b518469f898ef2580aa95692
+msgid ""
+"*How to fix it*: Check the **Mailing Lists** metrics and contact "
+"subscription status; CURQ blocks opted-out and blacklisted addresses "
+"automatically to protect your sender reputation."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:104
+#: 9d82a1746fb9439397977a7561ca3e7b
+msgid "**A Queued Scheduled Mailing Needs to Be Stopped**:"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:105
+#: 0648a9b7af874bc1b6f5cbe7a9d787b0
+msgid ""
+"*Why it happens*: A typo or wrong date was noticed while the mailing is "
+"still in **In Queue** status."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:106
+#: a20026754ca6475d8ad3cf783e35a8e4
+msgid ""
+"*How to fix it*: Open the mailing record before the scheduled time and "
+"click **Cancel** in the action bar."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:107
+#: 49e85b6329d7483f8cbdc422d6a446d1
+msgid "**A Sales Order Does Not Link Back to the CRM Deal**:"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:108
+#: 25b26636d55b4255bd7da28c238a2deb
+msgid ""
+"*Why it happens*: The salesperson created a quote directly in **Sales** "
+"instead of clicking **New Quotation** from the **CRM Opportunity**."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:109
+#: 19905bf53795408ca3cb88292fe04e56
+msgid ""
+"*How to fix it*: Always start quotes from inside the **CRM Opportunity** "
+"so marketing-driven deals are tracked in pipeline revenue."
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:113
+#: 66395fb846c949589a8bda9c0cdc6bf9
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:115
+#: 1db379701a69441794486be956821848
+msgid "[CURQ System Overview](00-overview.md)"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:116
+#: 3a73b179354a44048fde1043ce296b3c
+msgid ""
+"[Contacts: Create Your First Contact](../contacts/getting-started/01"
+"-create-your-first-contact.md)"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:117
+#: 104708c1ffb94d289899baf6228ddbbb
+msgid ""
+"[Email Marketing: Create and Send Your First Email Marketing Campaign"
+"](../email-marketing/getting-started/01-create-and-send-your-first-email-"
+"marketing-campaign.md)"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:118
+#: 61acc26d1b0f4ee2a2056ae8c85fdf03
+msgid ""
+"[Email Marketing: Design, Schedule, and Send Email Mailings](../email-"
+"marketing/task-guides/04-design-schedule-and-send-email-mailings.md)"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:119
+#: 574311d1e8914cefa10091e6d2f76bec
+msgid ""
+"[Email Marketing: Generate and Analyze Email Marketing Reports](../email-"
+"marketing/task-guides/06-generate-and-analyze-email-marketing-reports.md)"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:120
+#: 0c383a0620d946019f8987c85ad4bd99
+msgid ""
+"[CRM: Track Your First Lead from Inquiry to Won Deal](../crm/getting-"
+"started/01-track-your-first-lead-from-inquiry-to-won-deal.md)"
+msgstr ""
+
+#: ../../docs/articles/08-targeted-email-campaign-to-crm-sales.md:121
+#: f2e17d13c0bf4e8398ff2e785e79aafb
+msgid ""
+"[Sales: Process Your First Sale](../sales/getting-started/01-process-"
+"your-first-sale.md)"
+msgstr ""

@@ -79,7 +79,7 @@ flowchart LR
 ```
 
 ## 8. Log Note: Private Operational Alignment
-Internal notes provide a safe space for internal teams to debate pricing margins, assess customer creditworthiness, flag warehouse shortages, or seek management approvals. 
+Internal notes provide a safe space for internal teams to debate pricing margins, assess customer creditworthiness, flag warehouse shortages, or seek management approvals.
 * Notes are visible exclusively to internal system users.
 * External customers and portal users are completely blind to logged notes.
 * Tagging a coworker with an `@mention` inside an internal note notifies them immediately without exposing internal remarks to the customer.

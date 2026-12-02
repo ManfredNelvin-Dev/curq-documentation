@@ -12,6 +12,17 @@ from typing import Any, Dict, List
 from docutils import nodes
 import sphinx.transforms.i18n
 
+from .git_metadata import get_git_file_dates_for_ref
+from .modules_context import build_modules_context
+from .whats_new import get_whats_new_from_git
+
+# Ensure parent directory is in sys.path to import module_registry
+root_dir = Path(__file__).resolve().parent.parent
+if str(root_dir) not in sys.path:
+    sys.path.insert(0, str(root_dir))
+
+from module_registry import MODULE_REGISTRY  # noqa: E402
+
 # Patch Sphinx i18n msgstr publisher for Markdown:
 # When using myst_parser, headings starting with an integer and a period (e.g., '1. ', '2. ')
 # are parsed as CommonMark ordered list items (<enumerated_list>) instead of titles/paragraphs.
@@ -27,17 +38,6 @@ def _patched_publish_msgstr(app, source, source_path, source_line, config, setti
 
 
 sphinx.transforms.i18n.publish_msgstr = _patched_publish_msgstr
-
-from .git_metadata import get_git_file_dates_for_ref
-from .modules_context import build_modules_context
-from .whats_new import get_whats_new_from_git
-
-# Ensure parent directory is in sys.path to import module_registry
-root_dir = Path(__file__).resolve().parent.parent
-if str(root_dir) not in sys.path:
-    sys.path.insert(0, str(root_dir))
-
-from module_registry import MODULE_REGISTRY
 
 __all__ = [
     "build_modules_context",
