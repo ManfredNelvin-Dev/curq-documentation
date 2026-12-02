@@ -1,5 +1,4 @@
 repos:
-  # General file checks
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v5.0.0
     hooks:
@@ -8,7 +7,6 @@ repos:
       - id: trailing-whitespace
         args: [--markdown-linebreak-ext=md]
 
-  # Python code quality - PyCQA Flake8
   - repo: https://github.com/PyCQA/flake8
     rev: 7.3.0
     hooks:
@@ -16,10 +14,8 @@ repos:
         args: [--max-line-length=120]
         files: \.py$
 
-  # Local documentation validation
   - repo: local
     hooks:
-      # Validate documentation filenames
       - id: check-file-names
         name: Check file names
         language: python
@@ -27,14 +23,12 @@ repos:
         files: ^docs/
         exclude: ^docs/(landing_faq\.md|popular_articles\.md|crm/media/(076|077|082)_menu\.png)$
 
-      # Detect empty Markdown files
       - id: detect-empty-files
         name: Detect empty files
         language: python
         entry: python pre_commit_hooks/detect_empty_files.py
         files: ^docs/.*\.md$
 
-      # Validate brand capitalization
       - id: check-brand-names
         name: Check brand names
         language: python
@@ -44,7 +38,6 @@ repos:
           - -b
           - CURQ,GitHub
 
-      # Validate image locations
       - id: check-media-directory
         name: Check all media is in media directory
         language: python
