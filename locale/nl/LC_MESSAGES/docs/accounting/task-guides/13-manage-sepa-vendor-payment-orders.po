@@ -1,0 +1,754 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 23:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:1
+#: 0431709fd1e94694a9ca0e54cab6909b
+msgid "Manage SEPA Vendor Payment Orders"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:3
+#: bdd11ffb2b1b4d65a1c5b77e33aa49f4
+msgid ""
+"Aggregate verified supplier bills into batch payment orders, generate "
+"standardized ISO 20022 SEPA XML credit transfer files (`pain.001`), "
+"process outbound banking files, and reconcile batch disbursements in CURQ"
+" Accounting."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:6
+#: d4c6fd6b04c14337aebfa08bd46480f5
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:7
+#: c6a1727d39ec4528824c34593b4132cc
+msgid ""
+"Ensure your user account has **Billing Administrator**, **Accountant**, "
+"or **Financial Adviser** permissions."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:8
+#: 5b6da959ce5b4cc5ac9819a0056e6ea0
+msgid ""
+"Confirm that supplier bills are validated and open in [**Create and "
+"Process Vendor Bills**](./02-create-and-process-vendor-bills.md)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:9
+#: eb5bf6427e8b4f87a521cb1b47623cb1
+msgid ""
+"Verify that each vendor profile contains a valid recipient bank account "
+"(IBAN/BIC) in [**Contacts**](../../contacts/task-guides/01-create-and-"
+"manage-contacts.md)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:10
+#: 5585c490eac84fd98acc0c69986560a9
+msgid ""
+"Ensure an outbound payment mode *(e.g., `SEPA Credit Transfer` or "
+"`Manual`)* is configured under **Configuration > Payment Modes** with a "
+"linked financial **Bank Journal**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:14
+#: 0682a04b63b94d69ab14f17eec67b3fd
+msgid "1. SEPA Vendor Payment Batch Processing"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:16
+#: ff2ea204feab499a93d535e53217ea88
+msgid "1.1 Initialize an Outgoing Payment Order"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:18
+#: 2369e4286ee7471b947489fb78ee16c3
+msgid ""
+"Rather than disbursing payments individually, CURQ enables finance teams "
+"to bundle multiple approved supplier bills into a single structured "
+"payment run."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:20
+#: 65bfbc8d6a814cbca5ced10dae55107c
+msgid "Open the **Accounting** application."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:21
+#: ed7b12ad0e514cde9c70b71934894560
+msgid ""
+"In the top navigation bar, select **Vendors > Payment Orders** (or "
+"**Vendors > Payments** to review registered disbursement records):"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:23
+#: 5987fb3976924ad79c37a04a120ed782
+msgid "![Vendor Payments list view showing PAY00002](../media/139.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:23
+#: a535fed8ee15455293358a5d8dc96161
+msgid "Vendor Payments list view showing PAY00002"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:25
+#: 73efee45d2644db7845cea23eaeb0311
+msgid "![Payment Orders list view showing PAY001](../media/142.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:25
+#: 262181437f4940258c2734a5d2403bb7
+msgid "Payment Orders list view showing PAY001"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:27
+#: ac3ec630fd514dfda3c9ecc5e3b9af49
+msgid ""
+"The list view displays all recorded payment batches with **Number**, "
+"**Payment Mode**, **Bank Journal**, **File Upload Date**, "
+"**Description**, **Total Company Currency**, and **Status**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:28
+#: 2802692dd15c4f71a1d2df19c72b891f
+msgid "In the upper-left action bar, click **+ New**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:29
+#: 0e5cbbf7bd83429ba43051475f20e0f4
+msgid "CURQ opens the blank payment order creation form in **Draft** state:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:31
+#: f24dcf2421ed4118bd099e8cc80e0162
+msgid "![Draft vendor payment creation form](../media/140.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:31
+#: f0ead065096b4f9782096d5eba4a3fb9
+msgid "Draft vendor payment creation form"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:33
+#: c4ce83f7c87f4fa2bf2e3b593391f300
+msgid ""
+"![Draft Payment Order creation form with Outbound Payment "
+"Type](../media/143.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:33
+#: 23a9b54acd7d46c09e5219e5b14fe699
+msgid "Draft Payment Order creation form with Outbound Payment Type"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:35
+#: cc22c32359cf49f784f6d773416891ff
+msgid ""
+"After initial validation and processing, payments advance through "
+"operational states:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:37
+#: 82ae2105431947f3ab5d61271df83565
+msgid "![Vendor payment record in In Process state](../media/141.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:37
+#: d0d395319ed649d18624b8cc474b5342
+msgid "Vendor payment record in In Process state"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:39
+#: 51872c8711884290b071cb8bb633e771
+msgid ""
+"For full field specifications of vendor payment orders, batch headers, "
+"and XML parameters, see [**Vendor Payment Order Batch Form Fields"
+"**](../settings-and-fields/04-payment-bank-and-journal-entry-field-"
+"definitions.md#18-vendor-payment-order-batch-form-fields)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:41
+#: bc0556fb83a048e79701a318543a22fa
+msgid "Configure the payment batch header parameters:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:42
+#: 2c8f18d9068f4531a5f12d68142a72b7
+msgid ""
+"**Payment Mode**: Select your electronic disbursement mode *(e.g., "
+"`Manual` or `SEPA Credit Transfer`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:43
+#: 2b08c6559770427d9f7318907c1e05c9
+msgid "**Bank Journal**: Select your disbursement journal *(typically `Bank`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:44
+#: eeaa6fdceba247f69f1ad4c0435216c9
+msgid ""
+"**Company Bank Account**: Auto-populates your company IBAN *(e.g., `NL93 "
+"ABNA 0417 1643 00`)* upon selecting the Bank Journal."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:45
+#: 358acfa2616448c8a4646d7861289179
+msgid "**Payment Type**: Automatically fixed to `Outbound` for supplier payments."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:46
+#: 7f28a0f116dd4b578ee676cc1cbfdbc0
+msgid ""
+"**Batch Booking?**: *(Optional)* Check this box if your financial "
+"institution should present the batch as a single consolidated debit entry"
+" on your bank statement rather than individual lines."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:47
+#: b6a0b1b95b304b909a933b178c7af19b
+msgid ""
+"**Charge Bearer?**: Defaults to `Following Service Level` according to "
+"European SEPA scheme rules."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:48
+#: d79134cbbdaa415ab81442602cb231d7
+msgid ""
+"**Payment Execution Date Type**: Select `Due Date` to execute each "
+"payment according to the supplier invoice payment term, or `Immediately` "
+"for immediate processing."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:49
+#: 3095cf08541c44749887ff26e4f81199
+msgid ""
+"**Description**: Optional internal label for the payment batch *(e.g., "
+"`Weekly Vendor Payments Oct W44`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:53
+#: bd8d631848544ee4a269ffba28697f22
+msgid "1.2 Populate Supplier Invoices into the Payment Batch"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:55
+#: 57b8e13bcb054518908df225385cee2c
+msgid ""
+"CURQ provides three methods to attach approved vendor bills to a payment "
+"order:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:57
+#: 783bc7cae62546dbb2e05d69a5c39951
+msgid ""
+"1.2.1 Method A: Batch Generation via Journal Items (Recommended for High "
+"Volume)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:58
+#: 624b0987097842d6bd77659aef7847e0
+msgid ""
+"In the top-left action bar of the payment order, click **Create Payment "
+"Lines from Journal Items**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:59
+#: bbe8077f91104881bbea429c7b1372dc
+msgid "In the selection wizard:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:60
+#: 73dc4091d7174294ae4b434dd2b9f6a6
+msgid ""
+"Set the maturity date filter *(e.g., all bills due on or before "
+"`10/31/2026`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:61
+#: bec6e85c15834a6288ed14f22c7de44e
+msgid "Select target move status **All Posted Entries**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:62
+#: 25b054a2fc9946589ba4f3195a37faab
+msgid ""
+"Click **Populate** to pull all matching open vendor payables (`1203010`) "
+"into the batch automatically."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:64
+#: 270a2d0f1ecb4a4eb0cefc83b8fd0e42
+msgid "1.2.2 Method B: Manual Transaction Line Entry"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:65
+#: 15eee43cee214507803dbe2d25974c2b
+msgid "Under the **Transactions** tab, click **Add a line**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:66
+#: c4efdba97f794553bb9e996a321a9ae2
+msgid "Select the specific supplier bill or payable journal item."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:67
+#: d48c62f91b1242c8afcf3313f8bd3112
+msgid "CURQ populates counterparty, due date, open amount, and payment reference:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:69
+#: e86a5a028cdc41a8b6c69118e45a6ca7
+msgid ""
+"![Populated Payment Order PAY0001 with Acme Technologies "
+"bill](../media/144.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:69
+#: 2159cffdab4240258dde24f5517e8eff
+msgid "Populated Payment Order PAY0001 with Acme Technologies bill"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:71
+#: 5364996ff7dd4afab89d85f7c489bc91
+msgid "1.2.3 Method C: Direct Selection from Vendor Bills List"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:72
+#: 22791f47b0b0495f8baf283180f09464
+msgid "Navigate to **Vendors > Bills**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:73
+#: c71649c5a4a84f1aa6d89f0b4ea51a03
+msgid ""
+"Filter by status `To Pay` and select the checkboxes next to the bills to "
+"disburse."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:74
+#: d2feb03eee454f4b9100f6fe6b64af43
+msgid "In the **Action** menu at the top center, select **Add to Payment Order**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:78
+#: 25d4bcd6844b487cb7d8ad0698914e9a
+msgid "1.3 Verify Mandatory Remittance Information and Bank Details"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:80
+#: 0f9e52428f0e4132b50ef8328362ae34
+msgid ""
+"Before confirming any outbound payment batch, verify that every "
+"transaction line contains complete banking information:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:82
+#: 424f84acecae45b986e665be13ace34b
+msgid ""
+"![Payment order PAY0001 with Bank Journal and Communication "
+"configured](../media/145.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:82
+#: ad86aefbe3e94433b21215404af7388b
+msgid "Payment order PAY0001 with Bank Journal and Communication configured"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:84
+#: d0b3a0e0ca6540e383e5aa8c2710157c
+msgid "Review the line items in the **Transactions** table:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:85
+#: 5c3abb5d58a84cc5854ca6a25bc2f372
+msgid "**Partner**: Verified supplier name *(e.g., `Acme Technologies`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:86
+#: 287887d2ae634b90ba3072290423663b
+msgid ""
+"**Communication**: Mandatory remittance reference transmitted to the "
+"supplier bank *(e.g., `BILL/2026/10/0001`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:87
+#: 16c5a37bac8d42ccbe69755312110d98
+msgid "**Partner Bank Account**: Recipient supplier IBAN."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:88
+#: 0111b4ea8e324205ad185f73bcfab6c3
+msgid "**Due Date**: Contractual maturity date *(e.g., `10/27/2026`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:89
+#: d5c334652d33445da5bd32e80bc24084
+msgid "**Amount**: Payable figure in currency *(e.g., `€ 99.00`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:90
+#: e5f5bf30a1f44bfb9ff51b4d46ec0246
+msgid ""
+"**Payment Reference**: System-assigned transaction voucher identifier "
+"*(e.g., `PO0001`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:91
+#: e3820bc2c7d1494cb4fe009bfafd3815
+msgid ""
+"To edit or inspect a line, click the **View** button at the right end of "
+"the row."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:93
+#: 76d58ffbb105421791f123af8e9ac85b
+msgid ""
+"**Warning (Mandatory Communication Rule):** In European SEPA banking, "
+"every electronic transfer line must contain remittance information. If "
+"you attempt to confirm a payment order where **Communication** is blank, "
+"CURQ halts execution with an `Invalid Operation: There's at least one "
+"validation error: Communication is empty on payment line` error. Ensure "
+"every line has an invoice or memo reference before proceeding."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:97
+#: 3cc1ba36b1b1488cad23e0688a42eb79
+msgid "1.4 Confirm the Payment Order"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:99
+#: 1dd5d31d192b478ba5d26bbf8b43db6b
+msgid "Once all lines, journals, and communication references are validated:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:101
+#: e8d26c7ffca147979eb321e72c8ec3f7
+msgid ""
+"In the upper-left action bar, click the dark blue **Confirm Payments** "
+"button."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:102
+#: e19ea98eb077445bbb357e1be8f30f28
+msgid "Observe the document updates:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:104
+#: 3ccd06d1c3074e3fac6ca5632dbda05f
+msgid ""
+"![Confirmed payment order PAY0001 in Confirmed state with Generate "
+"Payment File button](../media/146.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:104
+#: e5d4c809377f40bb8a131743a98858d2
+msgid ""
+"Confirmed payment order PAY0001 in Confirmed state with Generate Payment "
+"File button"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:106
+#: 16d16684d95a43d5825ba278ec5c021c
+msgid "The lifecycle status advances from **Draft** to **Confirmed**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:107
+#: c547d06f3c85432a9d16eac6945fc5ab
+msgid ""
+"A new tab appears: **Payment Transactions**, displaying individual "
+"execution lines."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:108
+#: 623c46f558af49008a80c79676f7e3ff
+msgid "The **Number of Payment Transactions** counter updates *(e.g., `1`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:109
+#: 0992ae060fea4164a01f0f58da263380
+msgid "The dark blue action button transitions to **Generate Payment File**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:110
+#: 54864b7012e142c2acaa0f8af3c62cfc
+msgid "Chatter records the audit transition: `Draft -> Confirmed (Status)`."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:114
+#: d7ad77a471984ad4b40613350b52d32c
+msgid "1.5 Generate and Export the Banking File"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:116
+#: 40417abc650c465f87b304f9e9d0af19
+msgid "In the top action bar, click **Generate Payment File**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:117
+#: a37041f81327442d89103c5a86415ff6
+msgid ""
+"CURQ compiles the batch into a standardized ISO 20022 XML credit transfer"
+" file (`pain.001.001.03` for SEPA):"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:119
+#: bacdd5c85a1b430492f85956d5db545f
+msgid ""
+"![Payment order PAY0001 in File Generated state with File Successfully "
+"Uploaded button](../media/147.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:119
+#: cdd67e6107d24b6a9a42ce8cda49e9e0
+msgid ""
+"Payment order PAY0001 in File Generated state with File Successfully "
+"Uploaded button"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:121
+#: 89e171bfc1cf4ecc96e04d5c95e7aea3
+msgid "Review the status changes:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:122
+#: 1cf0f9a3afc3438f9a4ae685630499c8
+msgid "The pipeline advances from **Confirmed** to **File Generated**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:123
+#: 78b9be056a8249afa58e1df9b27d6a0f
+msgid ""
+"CURQ stamps **File Generation Date** with the current date *(e.g., "
+"`10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:124
+#: 7504ba819f7b4d5aa4bf1d70bd9da54b
+msgid "The **Generated by** field records the responsible user account."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:125
+#: 3b1d56a632ca48d78588ea780df4fe4e
+msgid "The action button updates to **File Successfully Uploaded**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:126
+#: fd6fa6d4378243a4b612e918163eff3b
+msgid ""
+"Download the generated XML payment file from the document chatter or file"
+" card to your local computer."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:130
+#: 0448a11c07494cfaa941aa6d4dc75499
+msgid "1.6 Transmit File to Bank and Finalize the Order"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:132
+#: 98d654102c7149198058cec4e6805342
+msgid ""
+"Log in to your commercial banking portal *(such as ING InsideBusiness, "
+"ABN AMRO Access Online, or Rabobank Corporate)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:133
+#: 2cbada133dbc450fb87c38a21f75fc1a
+msgid ""
+"Navigate to the batch payment or SEPA file upload section and upload the "
+"downloaded XML file."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:134
+#: 46178375e5b2445aaa77556d98c40a93
+msgid ""
+"Authorize the batch using your company banking tokens or dual-signatory "
+"approvals."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:135
+#: 494840812d1c43cfbcaf9bd47f2ac0be
+msgid "Return to CURQ and open **Vendors > Payment Orders > `PAY0001`**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:136
+#: 9b4c74b90e684300b0af3e03e5ec0702
+msgid "In the top action bar, click **File Successfully Uploaded**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:138
+#: 6eed9fdbaab94f2881a572fbdeb3e8b5
+msgid "![Final payment order PAY0001 in File Uploaded state](../media/148.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:138
+#: c78cb8f7aa53429f9d52dfa5d44d539a
+msgid "Final payment order PAY0001 in File Uploaded state"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:140
+#: 1be3ff0823c844bda5ba361d773b0db8
+msgid "Observe the finalization updates:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:141
+#: 8f69f0e63f9e49f1a0d3e130b02a1804
+msgid "The pipeline advances to **File Uploaded**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:142
+#: 941dfd08e0ba4b1fb73b58e37e79be3a
+msgid "CURQ stamps the **File Upload Date** timestamp *(e.g., `10/30/2026`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:143
+#: 5b4635431e9e41bfb54309ed56392911
+msgid ""
+"All vendor bills linked to this order transition from **Posted** to **In "
+"Payment**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:144
+#: 182addce1c1c4d6a996a96cb38cea4e8
+msgid "The payment order is finalized and locked against operational edits."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:148
+#: e6c1efdb76b64e789c817e35516eae2a
+msgid "2. Reconcile Batch Disbursements Against Bank Statements"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:150
+#: b458336911014804bff430e808010fe5
+msgid "When the actual cash disbursement is executed by your commercial bank:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:152
+#: 13721a6a3fd242bfa8e4425bfcf62b31
+msgid ""
+"Import your periodic electronic bank statement *(CAMT.053 or CSV)* via "
+"[**Import and Reconcile Bank Statements**](./04-import-and-reconcile-"
+"bank-statements.md) or automatic Ponto synchronization."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:153
+#: 693c3f9be0ef499fa63168f7fa31f7cc
+msgid "Open **Accounting > Reconcile** or the statement reconciliation widget."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:154
+#: 91ab0ace720d494d821413dc8e4b5b6a
+msgid ""
+"The bank statement will display a debit entry matching the payment order "
+"total *(e.g., `-€ 99.00`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:155
+#: 82c4b428f3ae4b4a947fe7369bff00d1
+msgid ""
+"Match the statement line against the outstanding payment order clearing "
+"lines."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:156
+#: 515c995fb09e4135a001eb8ded6aa51a
+msgid "Click **Validate**:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:157
+#: 9d52f958ad0749b382641f552a242c9d
+msgid "The transitory clearing account balance is cleared to zero."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:158
+#: a8b832613f094afcab7cc8ec3e584faa
+msgid ""
+"The vendor bills transition from **In Payment** to **Paid** (residual "
+"balance reaches `€ 0.00`)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:162
+#: 001d58fe705b4d0ebd9b87b17eb3ceac
+msgid "3. Edge Cases & Troubleshooting"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:164
+#: 82ed8ddfd2954d528e23a8b8ae1b943e
+msgid ""
+"**Missing Bank Journal Error**: If clicking Confirm Payments returns "
+"`Missing Bank Journal on payment order`, verify that your Payment Mode "
+"under **Configuration > Payment Modes** has its **Link to Bank Account?**"
+" set to `Fixed` with an assigned Bank Journal, or select `Bank` directly "
+"in the header."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:165
+#: 9d60727a3ee94784b74ccb36950a811d
+msgid ""
+"**Missing Communication on Payment Line**: If confirmation fails with "
+"`Communication is empty`, click **View** on the transaction line and "
+"enter the vendor bill number or invoice reference."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:166
+#: f3a17556cd5847f0939e59bc14402220
+msgid ""
+"**Cancelling a Payment Order**: If a payment order is rejected by your "
+"bank prior to execution, open the order and click **Cancel Payments**. "
+"CURQ releases all attached vendor bills back to their open **Posted** "
+"status so they can be re-batched into a new payment run."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:170
+#: 8067aca51df8466d9c023dd4066abff0
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:172
+#: 04e2dc21c09240318d6fd81714888bb0
+msgid "[Create and Process Vendor Bills](./02-create-and-process-vendor-bills.md)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:173
+#: d41ac116cc5c47b4b5f72741692f4fb1
+msgid "[Register and Reconcile Payments](./03-register-and-reconcile-payments.md)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:174
+#: db24431bd9ef4812bbb15bcf3370d0f2
+msgid ""
+"[Import and Reconcile Bank Statements](./04-import-and-reconcile-bank-"
+"statements.md)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:175
+#: a379d11582bf4136ab2d40c4af1b7839
+msgid ""
+"[Payment, Bank, and Journal Entry Field Definitions](../settings-and-"
+"fields/04-payment-bank-and-journal-entry-field-definitions.md)"
+msgstr ""
+
+#~ msgid ""
+#~ "Verify that each vendor profile contains"
+#~ " a valid recipient bank account "
+#~ "(IBAN/BIC) in [**Contacts**](../../Contacts/task-"
+#~ "guides/01-create-and-manage-contacts.md)."
+#~ msgstr ""
+

@@ -1,0 +1,622 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 23:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:1
+#: 5b760d5e16af49578b19a1beeeffd78d
+msgid "Create and Send Quotations"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:3
+#: 783f0bd8c5b444edb1ba00155da150ec
+msgid ""
+"Create commercial offers, organize lines with sections and notes, attach "
+"optional add-on products, deliver proposals via email, track customer "
+"views, and print formal PDF quotes in CURQ 18 Sales."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:6
+#: 7d808a4ee29e444f98780e1d527cc94a
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:7
+#: 7c4d185650524014868f9c5a8f184c7c
+msgid ""
+"Ensure customer records are registered in [**Contacts**](../../contacts"
+"/task-guides/01-create-and-manage-contacts.md) or created directly from "
+"the quotation customer dropdown."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:8
+#: a22caf12c5284346ae20630f81f61632
+msgid "Verify products are configured in **Sales > Products > Products**."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:9
+#: 503536ada1d744eb8187b2d35051665d
+msgid "Outgoing email servers must be operational in system settings."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:10
+#: 87e233bba9cb445abceffc1aaf3a4c24
+msgid ""
+"*(Optional)* To use quotation templates, ensure they are enabled in "
+"**Sales > Configuration > Settings**:"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:12
+#: 5de1c89c1298463aa477918ae079cf02
+msgid "![Enable Quotation Templates in Sales settings](../media/014.png)"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:12
+#: 54e514b4f1034902a441e19906a5687b
+msgid "Enable Quotation Templates in Sales settings"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:16
+#: 96126ddf200840178b93bae6247c226f
+msgid "1. Create and Configure Sales Quotations"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:18
+#: b7f058f046514f27bccd79548d0615eb
+msgid "1.1 Create a Blank Quotation and Select Customer"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:20
+#: c68e3ad9af7e4120ab1fea5e2045f044
+msgid "Open the **Sales** app."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:21
+#: 04447b8e14c8413cbc2f17ee94dc5dbb
+msgid "In the top action bar, click **+ New**."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:23
+#: d53584d87d4b4786b5d57daa924b703c
+msgid "![Click New to create a quotation](../media/015.png)"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:23
+#: caf1cea4275a44e185b4e0600c1a73c6
+msgid "Click New to create a quotation"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:25
+#: cb643ed0889f48fe9b50419b046e86d5
+msgid ""
+"In the **Customer** field, select an existing contact *(e.g., `Acme "
+"Technologies`)* or type a new company name and click **Create and "
+"edit...**."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:26
+#: 07c3c92ff9764e05821a8ba69d4d0a05
+msgid "Review the auto-populated addresses:"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:27
+#: 11cf9999e4e44ade83b241d96708167b
+msgid "**Invoice Address**: The legal billing destination."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:28
+#: dfed6e2470dd4abbb884b71abc16db99
+msgid ""
+"**Delivery Address**: The destination warehouse or physical delivery "
+"location."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:29
+#: 8fc231ee5c6f4fc18ee2f12bea6f032c
+msgid ""
+"In the **Expiration** field, choose a validity deadline. After this date,"
+" the customer cannot confirm the quotation online."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:30
+#: d855fca523fb4f3e8676e3a7af11d009
+msgid ""
+"*(Optional)* Select a **Quotation Template** to load standard product "
+"bundles and default terms."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:32
+#: f3103f5795454e4eb6f40902c192fb2d
+msgid "![Select customer and review details](../media/016.png)"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:32
+#: 5ab7835177134061ab16f42ada8c1823
+msgid "Select customer and review details"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:36
+#: f0485efa8a484dd4b33289060dacfce2
+msgid "1.2 Add and Structure Order Lines"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:38
+#: a8346cd51ea441e1b33220de29ce701f
+msgid "Under the **Order Lines** tab, click **Add a product**."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:39
+#: cc1019e7e40b434bb992f3b975519fb7
+msgid ""
+"Select your catalog item from the dropdown. CURQ automatically retrieves "
+"the unit price, applicable taxes, and unit of measure."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:40
+#: 2acbf83182fc431393943569292517f9
+msgid "In the **Quantity** column, enter the quantity to sell."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:41
+#: b43ca669cc1b481fbf1ed8d66264acc6
+msgid "Organize complex quotations using structural lines:"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:42
+#: fb1039b948a54fb7b049fdec4e551624
+msgid ""
+"Click **Add a section** to create bold grouping headers *(e.g., `Hardware"
+" Components`)*."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:43
+#: bf4ebb79380b4c7b92cf234b87e9e5f5
+msgid ""
+"Click **Add a note** to insert client-facing delivery instructions or "
+"warranty terms."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:44
+#: e9915385ff1849e48b60c9090bd66e62
+msgid ""
+"Use the drag handles on the left of each row to reorder items within "
+"sections."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:46
+#: f74c089f802e44a48ad05358ab67ec66
+msgid "![Order lines with products](../media/007.png)"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:46
+#: 7e7da7bd249d44f2bba1cfd35e93ffd7
+msgid "Order lines with products"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:50
+#: 34391044d92d41a99bc9ac7995ce59d8
+msgid "1.3 Attach Optional Products"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:52
+#: 4fc860ea891044efb53948586eae3da4
+msgid ""
+"Provide suggestive up-sells that customers can browse and add "
+"independently in the customer portal:"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:54
+#: c51098b3ff754375acbc355573d6cc53
+msgid "Click the **Optional Products** tab."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:55
+#: 8b9727a359fa401fa451ce80200cbc9f
+msgid "Click **Add a product**."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:56
+#: f6fd3d134c5745aa8cbb739f51c8fa1a
+msgid ""
+"Select complementary items *(such as maintenance agreements, screen "
+"protectors, or power cables)* and enter recommended quantities."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:58
+#: ace8a7fcfab347b29662c221c80b2067
+msgid "![Optional products configured for customer selection](../media/017.png)"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:58
+#: 401056f5a4e849578be403ae8a47ba4b
+msgid "Optional products configured for customer selection"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:60
+#: f33b0536f0364913a43208985667a1f1
+msgid ""
+"When the customer opens the online quotation, optional items appear in a "
+"dedicated section with an **Add to Order** button."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:64
+#: cefd6602a9444d9f835d346313494135
+msgid "1.4 Configure Commercial and Shipping Details"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:66
+#: fed9c312904e43c1ba6584b9ddab8850
+msgid "Open the **Other Info** tab."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:68
+#: 52e430492fcc4c80b156909e1b663282
+msgid ""
+"![Other Info tab with sales, delivery, invoicing, and tracking "
+"options](../media/018.png)"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:68
+#: f0045188d8b8426ba562c4b4d7c446d9
+msgid "Other Info tab with sales, delivery, invoicing, and tracking options"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:70
+#: 01992a2899644716a91a0d238da73904
+msgid "Review commercial attribution fields:"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:71
+#: ed8e02b93f6240de88da366139896fb0
+msgid "**Salesperson**: The internal executive managing the account."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:72
+#: 326d44c848074800af5f6fad8a1fd00e
+msgid "**Sales Team**: The revenue unit credited for reporting."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:73
+#: ecdb3985071f410aa7af9088ca140ea8
+msgid ""
+"**Customer Reference**: The customer's internal purchase order (PO) "
+"number."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:74
+#: 3e9ad5df6f4d4fb1a68e467a5367a65f
+msgid "**Tags**: Color-coded categorization labels."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:75
+#: fc0aa9e025ca4c56be9a3b69c6e9474e
+msgid "Review delivery and fiscal policies:"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:76
+#: 7f3be6cba3b34ce8a201c07d97fbe837
+msgid ""
+"**Shipping Policy**: Choose **As soon as possible** or **When all "
+"products are ready**."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:77
+#: 354ab8757eb544a083feafe95b9989d1
+msgid ""
+"**Fiscal Position**: Automatic or manual tax mapping rule for "
+"international sales."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:78
+#: d2c71a2ff4bb48b08f0746f6862162d7
+msgid ""
+"Click the cloud icon in the top header (or press `Ctrl+S`) to save your "
+"quotation."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:80
+#: f71d9ec917004e34971afc68feda0e85
+msgid ""
+"**Tip:** For granular parameter descriptions and data dictionary field "
+"specifications, refer to [Quotation and Sales Order Field Definitions"
+"](../settings-and-fields/01-quotation-and-sales-order-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:84
+#: e248eda652144b7e89842fd60a4b6ec8
+msgid "2. Send Quotations by Email"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:86
+#: 087d0623132c4dfab8e58cebc3356df3
+msgid ""
+"Open the quotation from **Sales > Orders > Quotations** *(e.g., "
+"`S00051`)*."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:87
+#: 6068b50e9fc34e7fbcf3e4e824bcf4e1
+msgid "In the top-left action header, click **Send by Email**."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:89
+#: aed41f1e9d6e40dab3d0df21635a3dd0
+msgid "![Click Send by Email button](../media/019.png)"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:89
+#: 396b184d5c4d4f72a16bb6618596f7dc
+msgid "Click Send by Email button"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:91
+#: 90a63fe88b5a4079a3090d3c85b0b0de
+msgid "In the email composer modal:"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:92
+#: 91ea4b961dbe4cab81f4e6033e5e99dd
+msgid ""
+"**Recipients**: Verified customer contacts are added automatically "
+"*(e.g., `Acme Technologies <info@acme...>`)*. Click to append colleagues "
+"or internal account managers."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:93
+#: a0d443f090c245b599051c8343835512
+msgid ""
+"**Subject**: Defaults to standard template syntax *(e.g., `Siddharth "
+"Offerte (Ref S00051)`)*."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:94
+#: 91d625b5c0664c1ba132a413ec4f2b6d
+msgid "**Body**: Edit the cover message or leave the automated dynamic greetings."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:95
+#: 60880ba54dd441629e58ae0fae960991
+msgid ""
+"**Attachments**: CURQ automatically compiles and attaches a real-time PDF"
+" copy of the quotation *(e.g., `Offerte - S00051.pdf`)*."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:97
+#: eec12831e7e34a538ced105dab50a6df
+msgid "![Send quotation by email composer pop up](../media/020.png)"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:97
+#: 8e8a19f313744a78b519731b873757ec
+msgid "Send quotation by email composer pop up"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:99
+#: 789a2971a5ab4699a5971f1831fe57ee
+msgid "Click **Send**."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:100
+#: b68f648ef6754a64ac55ecd2ef840af8
+msgid "The top status bar changes from **Quotation** to **Quotation Sent**."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:101
+#: 67f3c236b3014b07810020d5f857de76
+msgid ""
+"The email transmission, PDF copy, and timestamp are logged in the right-"
+"hand **Chatter**:"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:103
+#: ad984bf109924d60a87c8b471d250e8f
+msgid "![Sent quotation log and PDF attachment in chatter](../media/021.png)"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:103
+#: ea400174d37048ecb91b769933963a30
+msgid "Sent quotation log and PDF attachment in chatter"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:107
+#: ccf9c2bd1bf644b7a52d5699eef9e2cf
+msgid "3. Preview Customer Portal and Print Formal PDF Quotes"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:109
+#: aae7e87276e74b718c6ab24d00e1d514
+msgid "Before sending, or while reviewing terms over the phone with a customer:"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:111
+#: aef4fb335b0b4a3eb0a78f99f79ce721
+msgid "In the header action bar, click **Customer Preview**."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:113
+#: 6e407277392e4c50bd86bc2a79cf227b
+msgid "![Customer portal preview button](../media/009.png)"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:113
+#: 1d3267588eef45b1916ab7305ca8762d
+msgid "Customer portal preview button"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:115
+#: 92eedd4c38ab4cbfb5e8a060b53640cb
+msgid "CURQ opens the customer portal view in a browser tab."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:116
+#: d4d32f79509349a68c7ce338cf0f8d83
+msgid "Observe the client perspective:"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:117
+#: 0d4e3a5217064e3c844b93ee2f049a93
+msgid "Professional itemized table with prices, quantities, taxes, and totals."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:118
+#: 4b72ec877e9549509898221d49fb90ca
+msgid "Download and Print buttons for the customer to export PDF copies."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:119
+#: 3dd4fa73d80a4615b76ba013685cbed9
+msgid ""
+"Interactive **Optional Products** section where clients can toggle add-"
+"ons."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:120
+#: a54f3f6861a14019b4c527e2378a7bef
+msgid "**Sign & Pay** action buttons (if enabled in settings)."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:121
+#: 467d646160fc4574a48fb70edc7bcc17
+msgid "Close the preview tab to return to the backend."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:122
+#: e4d8b2a53a6341509940029f78c7d02f
+msgid "**Printing Physical PDF Quotations**:"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:123
+#: 2de4342103d443dd90535e3b47b35175
+msgid ""
+"For in-person meetings or postal delivery, click the **⚙ Actions** menu "
+"(or click the **Print** icon at the top)."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:124
+#: 96e7bfb070b24532a50841d05d89adb6
+msgid "Select **Quotation / Order**."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:125
+#: bd768f8623ac486faa5751adb26a4d53
+msgid ""
+"CURQ downloads a formatted PDF document containing your company logo, "
+"billing address, tax breakdown, and general sales terms."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:129
+#: a052f44b22824633aea1ccf85893c847
+msgid "4. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:131
+#: 057e43192fca45428d4582a71acd92dc
+msgid ""
+"**Quotation Expired Before Customer Signature**: If a customer attempts "
+"to sign an expired quote, CURQ displays a notice that the offer has "
+"expired. To revalidate, open the quote in the backend, extend the date in"
+" the **Expiration** field, and click **Send by Email** to inform the "
+"client."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:132
+#: ba51d9186ef84b7482202d9c879bdab2
+msgid ""
+"**Customer Address Missing**: If a selected customer lacks an invoice or "
+"delivery address, click the external link arrow next to the **Customer** "
+"field, enter the required addresses in the contact modal, and click "
+"**Save**."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:133
+#: e25f742d4a1740c3bc3b8b4744328ae0
+msgid ""
+"**Accidental Item Deletion**: If an order line is deleted by mistake, "
+"click **Add a product** to restore it. Once saved, line changes are "
+"audited in the right-hand Chatter."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:134
+#: 76499ddc158b433cae7ed1531c2f2fe8
+msgid ""
+"**Customer Bounces or Reports Missing Email**: Open the quotation "
+"Chatter. If an email fails, a red warning icon appears next to the "
+"Chatter entry. Verify the customer's email address by clicking the "
+"external link on their contact record, update the address, and click "
+"**Send by Email** again."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:135
+#: 0d9c7cf097234dd6955ea2800e8276eb
+msgid ""
+"**Customer Viewed Tracking**: When the recipient clicks the secure link "
+"in their email to open the customer portal, CURQ logs an automated system"
+" message in Chatter: *\"Quotation viewed by customer\"*. This confirms "
+"deliverability without requiring follow-up phone calls."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:136
+#: 99df7e7cc7464787ad6c22a0dc869f3e
+msgid ""
+"**Re-Sending Revised Quotations**: If prices or quantities change after "
+"sending, make the modifications, save, and click **Send by Email**. CURQ "
+"generates a fresh PDF reflecting the latest revisions."
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:140
+#: 46b45f36cfeb4004b0d41dbb170acf02
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:142
+#: c9ec99b44a544989b849f32db6ea29b1
+msgid ""
+"[Process Your First Sale from Quote to Invoice](../getting-started/01"
+"-process-your-first-sale.md)"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:143
+#: c79b54e4f97f4311b1fab8d854e383c5
+msgid "[Confirm and Lock Sales Orders](./03-confirm-and-lock-sales-orders.md)"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:144
+#: 3b537d6f7ea144ec9a0c07b7d56ed0c9
+msgid ""
+"[Configure Quotation Templates and PDF Quote Builder](./09-configure-"
+"quotation-templates.md)"
+msgstr ""
+
+#: ../../docs/sales/task-guides/01-create-and-send-quotations.md:145
+#: 9ad6c9c9c6b848ecacc2c5be6fc65691
+msgid ""
+"[Quotation and Sales Order Field Definitions](../settings-and-fields/01"
+"-quotation-and-sales-order-field-definitions.md)"
+msgstr ""
+
+#~ msgid ""
+#~ "Ensure customer records are registered "
+#~ "in [**Contacts**](../../Contacts/task-guides/01-create-"
+#~ "and-manage-contacts.md) or created "
+#~ "directly from the quotation customer "
+#~ "dropdown."
+#~ msgstr ""
+

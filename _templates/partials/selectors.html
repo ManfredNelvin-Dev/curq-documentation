@@ -1,0 +1,19 @@
+<select class="version-selector" id="{{ version_selector_id | default('sidebar-version-selector') }}" aria-label="{{ _('Version') }}">
+    {% if versions %}
+    {% for item in versions %}
+    {% set display_v = (version or 'latest') if item.name == 'main' else item.name %}
+    <option value="{{ item.url }}" data-version="{{ display_v }}" {% if (current_version and current_version.name == item.name) or (item.name == 'main' and (not current_version or current_version.name == 'main')) %}selected{% endif %}>{{ display_v }}</option>
+    {% endfor %}
+    {% elif available_doc_versions %}
+    {% for v in available_doc_versions %}
+    <option value="/{{ v }}/index.html" data-version="{{ v }}" {% if v == ((active_release_version if active_release_version is defined else none) or (current_version.name if current_version is defined and current_version.name is defined else current_version) or version) %}selected{% endif %}>{{ v }}</option>
+    {% endfor %}
+    {% else %}
+    <option value="{{ version }}" data-version="{{ version }}" selected>{{ version }}</option>
+    {% endif %}
+</select>
+<select class="language-selector" aria-label="{{ _('Language') }}">
+    {% for lang in supported_languages %}
+    <option value="{{ lang.code }}" {% if language == lang.code %}selected{% endif %}>{{ lang.name }}</option>
+    {% endfor %}
+</select>

@@ -1,0 +1,556 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 23:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:1
+#: 6ed118add4344e06a393cb92cdf9b39d
+msgid "Configure a Support Team and Automate Ticket Intake"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:3
+#: 8659051c340e4d7cbf7a14380f265e13
+msgid ""
+"Welcome to CURQ Helpdesk. While [Log and Resolve Your First Helpdesk "
+"Ticket](./01-log-and-resolve-your-first-helpdesk-ticket.md) walked "
+"through logging and solving an individual ticket, enterprise support "
+"desks require structured functional teams to automate inquiry routing, "
+"email ingestion, and customer communication."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:5
+#: f126e12c41e34c7f9d4d4161c29b2b9b
+msgid ""
+"In this tutorial, you will configure a dedicated functional support "
+"department *(e.g., `Development Team`)*, attach an inbound email alias, "
+"publish the team to your customer web portal, enroll team members, and "
+"configure automated ticket reactivation rules."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:8
+#: 537eb10a76134b15b5137423f6ca72c1
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:9
+#: cb303b85f98c4b24b1513880077960e9
+msgid "Helpdesk Manager or Administrator privileges in CURQ."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:10
+#: d2017efc676645e3a6b3912e5167f527
+msgid ""
+"Internal staff profiles *(e.g., `John`)* configured as active users in "
+"CURQ."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:11
+#: 74bd368cd6f84d4186210570339afae5
+msgid ""
+"An active project workspace *(e.g., `Development`)* in "
+"[**Projects**](../../project/getting-started/01-create-and-manage-your-"
+"first-project.md) for cross-module task coordination."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:15
+#: b3bf82a856644d029d53bc9fbd952016
+msgid "1. Configure and Activate a Support Team"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:17
+#: 9d58944a03b4402682e56d7384be835d
+msgid "1.1 Access Helpdesk Team Configuration"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:19
+#: 9acb92ba68e64571986ffa35c1ae949e
+msgid "In the top navigation bar, click **Configuration** and select **Teams**:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:21
+#: b7dd9b32ecfe46e796edae808d731b97
+msgid ""
+"![CURQ Helpdesk navigation dropdown highlighting Configuration and "
+"Teams](../media/023.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:21
+#: 39197777b03e4c1abd9b27ae2aad0d4a
+msgid "CURQ Helpdesk navigation dropdown highlighting Configuration and Teams"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:23
+#: df6143f861174e8496163efad3534f20
+msgid "In the upper-left action bar, click **+ New**:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:25
+#: 5f7b240acaf340598ef129a8c243721f
+msgid ""
+"![CURQ Helpdesk Teams list view highlighting the New action button in the"
+" upper toolbar](../media/024.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:25
+#: f7625fffaf244e95b4e2f5883cfff50b
+msgid ""
+"CURQ Helpdesk Teams list view highlighting the New action button in the "
+"upper toolbar"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:27
+#: 7a0193e004ab405ea0f84bcf16fd28fb
+msgid "CURQ presents the blank team configuration form:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:29
+#: e6cfa3d1cd434ed79ac1acefb482ec87
+msgid ""
+"![CURQ blank Helpdesk Team configuration form ready for "
+"setup](../media/025.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:29
+#: 40d36bd4b1744b0ba1bc17f934f3e18e
+msgid "CURQ blank Helpdesk Team configuration form ready for setup"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:33
+#: a72ea6cd8ae24649b57fe15be5be3aa1
+msgid "1.2 Configure Team Identity, Inbound Alias, and Roster"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:35
+#: 2674ad9103284094b712908fff36f2a8
+msgid ""
+"Configure the operational parameters and communication routing on the "
+"main team form:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:37
+#: 6419f2188a1b4131a0f131b575664a6a
+msgid ""
+"![Helpdesk Team creation form showing Development Team settings, email "
+"alias, portal visibility, and Auto Update Ticket Stage "
+"option](../media/009.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:37
+#: 49ef9466bef9467497c2ad4ea2eaac1b
+msgid ""
+"Helpdesk Team creation form showing Development Team settings, email "
+"alias, portal visibility, and Auto Update Ticket Stage option"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:39
+#: 7b8cd0cf5b054e5981907868190dfb2a
+msgid "Specify department identifiers:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:40
+#: 76af54c4907a4cda9d81a5639d6c2b31
+msgid ""
+"**Helpdesk Team**: Enter the functional department title *(e.g., "
+"`Development Team`)*."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:41
+#: bcea58b0733a48cc957579542822eace
+msgid ""
+"**Team Leader**: Assign the supervisory lead responsible for team "
+"throughput and escalations *(e.g., `Siddharth Sathyan`)*."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:42
+#: 4a055e44b5f245be81f7be6718457eea
+msgid "Configure communication channels:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:43
+#: 948336094cb74cee818774aa55daeb68
+msgid ""
+"**Email Alias**: Specify the inbound mailbox prefix *(e.g., `dev`)*. "
+"Inbound emails sent to `dev@yourcompany.com` automatically generate new "
+"tickets assigned to this team."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:44
+#: 0796d4ab62914d398c5c475a42ec5476
+msgid ""
+"**Show in portal form**: Check this box to expose the team as a "
+"selectable department on your public customer website portal."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:45
+#: 571ba5023ab642b0aa25d111fe3e16f9
+msgid "Link project operations:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:46
+#: 6db4ad28a8b242d2aabe812efc471011
+msgid ""
+"**Project**: Select the corresponding project workspace *(e.g., "
+"`Development`)*. New tickets linked to this team automatically inherit "
+"project task tracking."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:47
+#: a5b7e3d5b0164bf7ac202807e796454b
+msgid "Enable automated stage transitions:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:48
+#: e8571d6388024679ab49c7e2229b2bac
+msgid ""
+"**Auto Update Ticket Stage**: Check this box to enable automated stage "
+"rules for incoming customer communications. Checking this box activates "
+"the **Auto Update Ticket Stage** notebook tab below."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:49
+#: 1b46479ca5a34021947ea1fb0aec2756
+msgid "Enroll specialists in the **Team Members** tab:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:50
+#: 777fa747aad0472b9d7db19ddbe47524
+msgid "Click **Add**."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:51
+#: 3c80aa79fe0543e2b02c2cb80affca6e
+msgid ""
+"Select internal agents *(e.g., `Support Specialist` or `Lead Engineer`)* "
+"to grant queue access and dispatch eligibility."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:53
+#: 848db0ef93854e239a0db8af95c41967
+msgid ""
+"**Coordinate Team Triage with a Dedicated Discuss Channel**   When "
+"establishing a support roster, consider setting up a corresponding group "
+"channel in **Discuss** *(e.g., `#dev-support`)*. This provides your "
+"support specialists with a private, real-time collaboration space for "
+"ticket escalations, internal triage discussions, and shift handoffs "
+"without exposing internal dialogue to customers. You can also reference "
+"channels directly inside any ticket chatter *(e.g., `#dev-support`)* to "
+"bring urgent issues to the team's immediate attention. For step-by-step "
+"instructions, see [**Create and Manage Discuss Channels**](../../discuss"
+"/task-guides/01-create-and-manage-channels.md)."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:56
+#: 02fcbe05e9af4c9e8544ad18bb6e765c
+msgid ""
+"For a detailed explanation of team configuration fields, email alias "
+"parameters, and member roster controls, see [**Helpdesk Team "
+"Configuration Header Fields**](../settings-and-fields/02-helpdesk-team-"
+"field-definitions.md#1-helpdesk-team-configuration-header-fields) and "
+"[**Team Members Tab**](../settings-and-fields/02-helpdesk-team-field-"
+"definitions.md#21-team-members-tab)."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:60
+#: 24f2f9c0bdff4c66896ebcb695c57bd8
+msgid "1.3 Establish Automated Stage Reactivation Rules"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:62
+#: b5c0bbd2526e41eb8b5044214ca2f551
+msgid ""
+"Prevent dormant tickets from languishing when clients respond by "
+"configuring automated stage transitions:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:64
+#: e1aa9c5400314d8193df3311de75e895
+msgid ""
+"![Helpdesk Team Auto Update Ticket Stage configuration tab "
+"highlighted](../media/010.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:64
+#: 18c7fe8c26f84dc9a2ef092971b1febf
+msgid "Helpdesk Team Auto Update Ticket Stage configuration tab highlighted"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:66
+#: e58493c1d8274bde960a0d291a4ead3e
+msgid ""
+"Ensure the **Auto Update Ticket Stage** checkbox is selected on the main "
+"form so that the **Auto Update Ticket Stage** tab is visible."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:67
+#: 8eecf49d4fec456baf6c2a092620e2a8
+msgid "Click the **Auto Update Ticket Stage** tab."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:68
+#: b400b5e1b6db4a4cada4746d7f6585ea
+msgid "Configure the automated reactivation logic:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:69
+#: 9db9711665c04c40bb190cb58636b383
+msgid ""
+"**Autoupdate Source Stages**: Select the waiting or paused stages *(e.g.,"
+" `Awaiting`)*."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:70
+#: 90ab487df8de458ebee9bdc397a563d2
+msgid ""
+"**Autoupdate Destination Stage**: Select the active operational stage "
+"*(e.g., `In Progress`)*."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:71
+#: 3be3d6f342cc4f4f9757bdc4c63a72d3
+msgid ""
+"How this functions in production: When a ticket sits in `Awaiting` "
+"waiting for customer input, any incoming email reply from the customer "
+"automatically moves the ticket back to `In Progress` and alerts the "
+"assigned specialist in real time."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:72
+#: 901f1469cca5445c962dda6e95fa34b2
+msgid "Click the Save icon to commit the team configuration."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:74
+#: 594f22a30dc4453189c0f62488c0f838
+msgid ""
+"For a detailed explanation of automated source and destination stage "
+"transitions, see [**Auto Update Ticket Stage Tab Field Definitions"
+"**](../settings-and-fields/02-helpdesk-team-field-definitions.md#22-auto-"
+"update-ticket-stage-tab)."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:78
+#: bdd9bfaa97a9438fa8809a3ef2b24d11
+msgid "1.4 Verify Team Activation on the Dashboard"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:80
+#: 77f42b3ea24a489e98beb107966fd0b9
+msgid "In the top navigation bar, select **Helpdesk > Dashboard**."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:81
+#: 525d7af77e8b4a29abf811f0de6013a7
+msgid ""
+"Observe that CURQ dynamically creates a dedicated workload card for your "
+"new team:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:84
+#: 12d7bcac97a3454e837450234801c3fc
+msgid ""
+"![Helpdesk Dashboard showing Development Team card with To Do button and "
+"triage breakdown](../media/011.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:84
+#: efb38557aa544f429511a64919d00b8a
+msgid ""
+"Helpdesk Dashboard showing Development Team card with To Do button and "
+"triage breakdown"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:86
+#: 70d730ff772c4d3883f29d61973ad7ee
+msgid "Review the live team metrics:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:87
+#: 431aeb47c4c84bcf9b96d91fa3b5739a
+msgid ""
+"**1 To Do**: Action button providing instant access to all open tickets "
+"requiring attention."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:88
+#: 979753080445468e975206526a33202c
+msgid ""
+"**Unassigned**: Highlights inquiries routed to the team that lack an "
+"individual assignee."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:89
+#: ac5eec5406f94eae92825ced23cce7fc
+msgid ""
+"**Unattended**: Tracks tickets awaiting first response or internal "
+"follow-up."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:90
+#: 21f864831cad4570b1217d0e9a16f8cf
+msgid ""
+"**High Priority**: Identifies urgent inquiries requiring expedited SLA "
+"handling."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:94
+#: bf2db996ca7c4cd49910cd2402d96ad1
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:96
+#: e7f11939cfe9426faa9422899c5dac99
+msgid ""
+"[Log and Resolve Your First Helpdesk Ticket](./01-log-and-resolve-your-"
+"first-helpdesk-ticket.md)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:97
+#: 142ac51abf034770bb50f9f5f4898f61
+msgid ""
+"[Configure Helpdesk Teams and Routing](../task-guides/03-configure-"
+"helpdesk-teams-and-routing.md)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:98
+#: 4609cebf5c7446099e43e0f36c891a28
+msgid ""
+"[Navigate and Use the Helpdesk Dashboard](../task-guides/02-navigate-and-"
+"use-the-helpdesk-dashboard.md)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:99
+#: 2f28d22c61dd4f269e24a2370f3106bf
+msgid ""
+"[Understanding Support Teams, SLA Policies, and Escalation](../core-"
+"concepts/02-understanding-support-teams-sla-policies-and-escalation.md)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:100
+#: 9a921b56959c46d28589158f63799ffc
+msgid ""
+"[Helpdesk Team Field Definitions](../settings-and-fields/02-helpdesk-"
+"team-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:101
+#: cf5d6a994edc45e797627e55124593bb
+msgid ""
+"[Create and Manage Discuss Channels](../../discuss/task-guides/01-create-"
+"and-manage-channels.md)"
+msgstr ""
+
+#~ msgid "In the top navigation bar, select **Configuration > Helpdesk Teams**."
+#~ msgstr ""
+
+#~ msgid "Click **+ New** in the upper-left action bar."
+#~ msgstr ""
+
+#~ msgid "CURQ presents the team configuration form."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Helpdesk Team creation form showing "
+#~ "Development Team settings, email alias, "
+#~ "portal visibility, and member "
+#~ "roster](../media/009.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Helpdesk Team creation form showing "
+#~ "Development Team settings, email alias, "
+#~ "portal visibility, and member roster"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Team Leader**: Assign the supervisory "
+#~ "lead responsible for team throughput and"
+#~ " escalations."
+#~ msgstr ""
+
+#~ msgid "Click **Add a line**."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "[!TIP] **Coordinate Team Triage with a"
+#~ " Dedicated Discuss Channel**   When "
+#~ "establishing a support roster, consider "
+#~ "setting up a corresponding group channel"
+#~ " in **Discuss** *(e.g., `#dev-support`)*."
+#~ " This provides your support specialists "
+#~ "with a private, real-time collaboration"
+#~ " space for ticket escalations, internal "
+#~ "triage discussions, and shift handoffs "
+#~ "without exposing internal dialogue to "
+#~ "customers. You can also reference "
+#~ "channels directly inside any ticket "
+#~ "chatter *(e.g., `#dev-support`)* to "
+#~ "bring urgent issues to the team's "
+#~ "immediate attention. For step-by-step"
+#~ " instructions, see [**Create and Manage "
+#~ "Discuss Channels**](../../Discuss/task-guides/01"
+#~ "-create-and-manage-channels.md)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Helpdesk Team Auto Update Ticket Stage"
+#~ " configuration tab](../media/010.png)"
+#~ msgstr ""
+
+#~ msgid "Helpdesk Team Auto Update Ticket Stage configuration tab"
+#~ msgstr ""
+
+#~ msgid "On the team form, click the **Auto Update Ticket Stage** tab."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "An active project workspace *(e.g., "
+#~ "`Development`)* in [**Projects**](../../Project"
+#~ "/getting-started/01-create-and-manage-your-"
+#~ "first-project.md) for cross-module task "
+#~ "coordination."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Coordinate Team Triage with a "
+#~ "Dedicated Discuss Channel**   When "
+#~ "establishing a support roster, consider "
+#~ "setting up a corresponding group channel"
+#~ " in **Discuss** *(e.g., `#dev-support`)*."
+#~ " This provides your support specialists "
+#~ "with a private, real-time collaboration"
+#~ " space for ticket escalations, internal "
+#~ "triage discussions, and shift handoffs "
+#~ "without exposing internal dialogue to "
+#~ "customers. You can also reference "
+#~ "channels directly inside any ticket "
+#~ "chatter *(e.g., `#dev-support`)* to "
+#~ "bring urgent issues to the team's "
+#~ "immediate attention. For step-by-step"
+#~ " instructions, see [**Create and Manage "
+#~ "Discuss Channels**](../../Discuss/task-guides/01"
+#~ "-create-and-manage-channels.md)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "[Create and Manage Discuss "
+#~ "Channels](../../Discuss/task-guides/01-create-and-"
+#~ "manage-channels.md)"
+#~ msgstr ""
+

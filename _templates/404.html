@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="{{ language | default('en') }}">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 — {{ _('Page Not Found') }} | CURQ Documentation</title>
+    <style>
+        :root {
+            --curq-navy: #16345f;
+            --curq-navy-dark: #162238;
+            --curq-accent: #fed035;
+            --curq-accent-hover: #f5b800;
+            --curq-accent-border: #f5c31e;
+            --curq-text: #1e293b;
+            --curq-text-secondary: #475467;
+            --curq-text-muted: #64748b;
+            --curq-border: #d0d5dd;
+            --curq-bg: #f7f8fa;
+            --curq-card: #ffffff;
+            --curq-subtle: #f1f5f9;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Inter, "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--curq-bg);
+            color: var(--curq-text);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 32px 20px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .error-container {
+            max-width: 580px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .oops-heading {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--curq-text-secondary);
+            letter-spacing: -0.02em;
+            margin-bottom: 24px;
+        }
+
+        .illustration-wrap {
+            width: 100%;
+            max-width: 470px;
+            margin: 0 auto 26px;
+        }
+
+        .illustration-wrap svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .beacon-glow {
+            animation: beaconPulse 2.2s ease-in-out infinite;
+            transform-origin: center;
+        }
+
+        @keyframes beaconPulse {
+            0%, 100% {
+                opacity: 0.92;
+            }
+            50% {
+                opacity: 1;
+                filter: drop-shadow(0 0 6px rgba(255, 191, 61, 0.85));
+            }
+        }
+
+        .error-title {
+            font-size: 36px;
+            font-weight: 800;
+            color: var(--curq-navy);
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+            line-height: 1.15;
+        }
+
+        .error-desc {
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.6;
+            color: var(--curq-text-muted);
+            max-width: 430px;
+            margin: 0 auto 30px;
+        }
+
+        .error-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .btn-pill {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 152px;
+            height: 44px;
+            padding: 0 26px;
+            border-radius: 9999px;
+            font-size: 13.5px;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            text-decoration: none;
+            transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .btn-pill:hover {
+            transform: translateY(-1px);
+        }
+
+        .btn-primary {
+            background: var(--curq-accent);
+            color: var(--curq-navy-dark);
+            border: 1px solid var(--curq-accent-border);
+            box-shadow: 0 3px 10px rgba(245, 184, 0, 0.22);
+        }
+
+        .btn-primary:hover {
+            background: var(--curq-accent-hover);
+            border-color: var(--curq-accent-hover);
+            box-shadow: 0 6px 16px rgba(245, 184, 0, 0.3);
+        }
+
+        .btn-secondary {
+            background: var(--curq-card);
+            color: var(--curq-navy);
+            border: 1px solid var(--curq-border);
+            box-shadow: 0 1px 3px rgba(22, 34, 56, 0.06);
+        }
+
+        .btn-secondary:hover {
+            background: var(--curq-subtle);
+            border-color: rgba(22, 52, 95, 0.4);
+        }
+
+        @media (max-width: 520px) {
+            .oops-heading {
+                font-size: 26px;
+                margin-bottom: 18px;
+            }
+
+            .error-title {
+                font-size: 28px;
+            }
+
+            .error-desc {
+                font-size: 14.5px;
+            }
+
+            .btn-pill {
+                width: 100%;
+                max-width: 240px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="error-container" role="main">
+        <p class="oops-heading">{{ _('Oops!') }}</p>
+
+        <div class="illustration-wrap" aria-hidden="true">
+            <svg viewBox="0 0 520 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="barricadeStripes" width="38" height="38" patternUnits="userSpaceOnUse" patternTransform="rotate(42)">
+                        <rect width="19" height="38" fill="#cf2427" />
+                        <rect x="19" width="19" height="38" fill="#ffffff" />
+                    </pattern>
+                    <clipPath id="topBarClip">
+                        <rect x="115" y="92" width="290" height="58" rx="4" />
+                    </clipPath>
+                    <clipPath id="bottomBarClip">
+                        <rect x="115" y="190" width="290" height="34" rx="4" />
+                    </clipPath>
+                </defs>
+
+                <!-- Ground shadow -->
+                <ellipse cx="260" cy="276" rx="236" ry="15" fill="#e2e8f0" />
+
+                <!-- Barricade vertical legs -->
+                <rect x="148" y="84" width="18" height="178" fill="#475569" />
+                <rect x="157" y="84" width="9" height="178" fill="#334155" />
+                <rect x="136" y="256" width="42" height="14" rx="2" fill="#1e293b" />
+                <rect x="157" y="256" width="21" height="14" rx="2" fill="#162238" />
+
+                <rect x="354" y="84" width="18" height="178" fill="#475569" />
+                <rect x="363" y="84" width="9" height="178" fill="#334155" />
+                <rect x="342" y="256" width="42" height="14" rx="2" fill="#1e293b" />
+                <rect x="363" y="256" width="21" height="14" rx="2" fill="#162238" />
+
+                <!-- Top & Bottom striped crossbars -->
+                <g clip-path="url(#topBarClip)">
+                    <rect x="115" y="92" width="290" height="58" fill="url(#barricadeStripes)" />
+                    <path d="M292 92 L405 92 L405 150 L250 150 Z" fill="#162238" fill-opacity="0.14" />
+                </g>
+
+                <g clip-path="url(#bottomBarClip)">
+                    <rect x="115" y="190" width="290" height="34" fill="url(#barricadeStripes)" />
+                    <path d="M312 190 L405 190 L405 224 L286 224 Z" fill="#162238" fill-opacity="0.14" />
+                </g>
+
+                <!-- Left & Right beacon lamps -->
+                <g class="beacon-glow">
+                    <rect x="145" y="75" width="24" height="10" rx="2" fill="#334155" />
+                    <circle cx="157" cy="54" r="21" fill="#d92b2e" />
+                    <circle cx="157" cy="54" r="15" fill="#f59e0b" />
+                    <circle cx="157" cy="54" r="10" fill="#fed035" />
+                </g>
+                <g class="beacon-glow">
+                    <rect x="351" y="75" width="24" height="10" rx="2" fill="#334155" />
+                    <circle cx="363" cy="54" r="21" fill="#d92b2e" />
+                    <circle cx="363" cy="54" r="15" fill="#f59e0b" />
+                    <circle cx="363" cy="54" r="10" fill="#fed035" />
+                </g>
+
+                <!-- Center 404 Diamond Sign -->
+                <g transform="translate(263, 126) rotate(45)">
+                    <rect x="-52" y="-52" width="104" height="104" rx="10" fill="#162238" fill-opacity="0.14" />
+                </g>
+                <g transform="translate(260, 122) rotate(45)">
+                    <rect x="-52" y="-52" width="104" height="104" rx="10" fill="#fed035" stroke="#fff6d6" stroke-width="2.5" />
+                    <rect x="-45" y="-45" width="90" height="90" rx="7" fill="none" stroke="#e0a800" stroke-width="1.5" />
+                </g>
+                <!-- Sign corner bolts -->
+                <circle cx="260" cy="61" r="2.2" fill="#16345f" />
+                <circle cx="260" cy="183" r="2.2" fill="#16345f" />
+                <circle cx="199" cy="122" r="2.2" fill="#16345f" />
+                <circle cx="321" cy="122" r="2.2" fill="#16345f" />
+                <!-- 404 Digits -->
+                <text x="260" y="133" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="4" fill="#162238">404</text>
+
+                <!-- Left Traffic Cone -->
+                <g transform="translate(18, 0)">
+                    <polygon points="48,154 62,154 84,258 26,258" fill="#cf2427" />
+                    <polygon points="55,154 62,154 84,258 55,258" fill="#a81b1e" />
+                    <polygon points="42.5,180 67.5,180 71,196 39,196" fill="#ffffff" />
+                    <polygon points="55,180 67.5,180 71,196 55,196" fill="#e5e9ee" />
+                    <polygon points="36,210 74,210 77.5,226 32.5,226" fill="#ffffff" />
+                    <polygon points="55,210 74,210 77.5,226 55,226" fill="#e5e9ee" />
+                    <rect x="12" y="256" width="86" height="14" rx="2" fill="#cf2427" />
+                    <rect x="55" y="256" width="43" height="14" rx="2" fill="#a81b1e" />
+                </g>
+
+                <!-- Right Traffic Cone -->
+                <g transform="translate(392, 0)">
+                    <polygon points="48,154 62,154 84,258 26,258" fill="#cf2427" />
+                    <polygon points="55,154 62,154 84,258 55,258" fill="#a81b1e" />
+                    <polygon points="42.5,180 67.5,180 71,196 39,196" fill="#ffffff" />
+                    <polygon points="55,180 67.5,180 71,196 55,196" fill="#e5e9ee" />
+                    <polygon points="36,210 74,210 77.5,226 32.5,226" fill="#ffffff" />
+                    <polygon points="55,210 74,210 77.5,226 55,226" fill="#e5e9ee" />
+                    <rect x="12" y="256" width="86" height="14" rx="2" fill="#cf2427" />
+                    <rect x="55" y="256" width="43" height="14" rx="2" fill="#a81b1e" />
+                </g>
+            </svg>
+        </div>
+
+        <h1 class="error-title">{{ _('Page Not Found') }}</h1>
+        <p class="error-desc">
+            {{ _("Sorry, the page you're looking for doesn't exist. If you think something is broken, report a problem.") }}
+        </p>
+
+        <div class="error-actions">
+            <a href="/" id="btn-go-home" class="btn-pill btn-primary">{{ _('Go Home') }}</a>
+            <a href="/docs/support.html" id="btn-contact-us" class="btn-pill btn-secondary">{{ _('Contact Us') }}</a>
+        </div>
+    </main>
+
+    <script>
+        (function () {
+            var path = window.location.pathname || "/";
+            var segs = path.split("/").filter(Boolean);
+            var isVer = function (s) {
+                return Boolean(s && (/^v?\d+(\.\d+)*$/.test(s) || s === "main" || s === "latest"));
+            };
+            var prefix = "/";
+            if (segs[0] === "nl") {
+                prefix = (segs.length > 1 && isVer(segs[1])) ? ("/nl/" + segs[1] + "/") : "/nl/";
+            } else if (segs.length > 0 && isVer(segs[0])) {
+                prefix = "/" + segs[0] + "/";
+            }
+            var homeBtn = document.getElementById("btn-go-home");
+            var contactBtn = document.getElementById("btn-contact-us");
+            if (homeBtn) homeBtn.setAttribute("href", prefix + "index.html");
+            if (contactBtn) contactBtn.setAttribute("href", prefix + "docs/support.html");
+        })();
+    </script>
+</body>
+</html>

@@ -12,11 +12,22 @@
 
 
     <link rel="stylesheet" href="{{ pathto('_static/pygments.css', 1) }}">
+    {% if page_has_images %}
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/viewerjs/1.11.7/viewer.min.css">
-    <link rel="stylesheet" href="{{ pathto('_static/css/style.css', 1) }}">
-    <link rel="stylesheet" href="{{ pathto('_static/css/sidebar.css', 1) }}">
-    <link rel="stylesheet" href="{{ pathto('_static/css/about.css', 1) }}">
+    {% endif %}
+    <link rel="stylesheet" href="{{ pathto('_static/css/style.css', 1) }}?v={{ asset_version }}">
+    <link rel="stylesheet" href="{{ pathto('_static/css/sidebar.css', 1) }}?v={{ asset_version }}">
+    {% if pagename in ['docs/about-curq', 'about-curq'] %}
+    <link rel="stylesheet" href="{{ pathto('_static/css/about.css', 1) }}?v={{ asset_version }}">
+    {% endif %}
+    {% if pagename in ['docs/support', 'support'] %}
+    <link rel="stylesheet" href="{{ pathto('_static/css/support.css', 1) }}?v={{ asset_version }}">
+    {% endif %}
+    {% if pagename in ['docs/whats-new', 'whats-new'] %}
+    <link rel="stylesheet" href="{{ pathto('_static/css/whats-new.css', 1) }}?v={{ asset_version }}">
+    {% endif %}
 
+    {% if page_has_math %}
     <script>
         window.MathJax = {
             tex: {
@@ -31,6 +42,7 @@
         };
     </script>
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    {% endif %}
 </head>
 
 <body>
@@ -64,12 +76,12 @@
             <nav class="breadcrumb">
                 {% set t = _ %}
                 <a href="{{ pathto('index') }}">{{ _('Home') }}</a>
-                {% if pagename.startswith('docs/Articles') or pagename.startswith('Articles') %}
+                {% if pagename.startswith('docs/articles') or pagename.startswith('articles') %}
                 <span class="separator">/</span>
-                {% if pagename == 'docs/Articles/00-overview' or pagename == 'Articles/00-overview' %}
+                {% if pagename == 'docs/articles/00-overview' or pagename == 'articles/00-overview' %}
                 <a href="javascript:void(0)" class="current-section">{{ _('Articles') }}</a>
                 {% else %}
-                <a href="{{ pathto('docs/Articles/00-overview') }}">{{ _('Articles') }}</a>
+                <a href="{{ pathto('docs/articles/00-overview') }}">{{ _('Articles') }}</a>
                 <span class="separator">/</span>
                 <a href="javascript:void(0)" class="current-section">{{ title|striptags }}</a>
                 {% endif %}
@@ -220,20 +232,17 @@
     </script>
     <script src="https://cdn.jsdelivr.net/npm/minisearch@7.1.1/dist/umd/index.min.js" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/mark.min.js" defer></script>
+    {% if page_has_images %}
     <script src="https://cdnjs.cloudflare.com/ajax/libs/viewerjs/1.11.7/viewer.min.js" defer></script>
-    <script>
-        (function() {
-            var isDutch = /^\/nl(\/|$)/.test(window.location.pathname);
-            var lang = isDutch ? 'nl' : 'en';
-            try { localStorage.setItem('preferred_lang', lang); } catch(e) {}
-            document.addEventListener('DOMContentLoaded', function() {
-                document.querySelectorAll('.language-selector').forEach(function(s) {
-                    s.value = lang;
-                });
-            });
-        })();
-    </script>
-    <script src="{{ pathto('_static/js/main.js', 1) }}?v=20261130" defer></script>
+    {% endif %}
+    <script src="{{ pathto('_static/js/nav-i18n.js', 1) }}?v={{ asset_version }}" defer></script>
+    <script src="{{ pathto('_static/js/sidebar.js', 1) }}?v={{ asset_version }}" defer></script>
+    <script src="{{ pathto('_static/js/search.js', 1) }}?v={{ asset_version }}" defer></script>
+    <script src="{{ pathto('_static/js/content-ui.js', 1) }}?v={{ asset_version }}" defer></script>
+    <script src="{{ pathto('_static/js/main.js', 1) }}?v={{ asset_version }}" defer></script>
+    {% if pagename in ['docs/whats-new', 'whats-new'] %}
+    <script src="{{ pathto('_static/js/whats-new.js', 1) }}?v={{ asset_version }}" defer></script>
+    {% endif %}
     {%- for js in script_files %}
     {{ js_tag(js) }}
     {%- endfor %}

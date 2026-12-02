@@ -1,0 +1,703 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 23:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:1
+#: eccee99374a247e094a5f88dbcd02401
+msgid "eCommerce Shop and Checkout Settings"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:3
+#: bdee6f8856304d5d87cad3fb0fbf6f8b
+msgid ""
+"This document details the configuration parameters, checkout process "
+"options, payment gateway fields, product merchandising rules, and "
+"automated invoicing specifications for CURQ 18 eCommerce."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:7
+#: 0375db90c18f4b1d9bf22433e53c9288
+msgid "1. Shop: Payment Settings"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:9
+#: 2feefb9ae1894236a54ced662c9a6856
+msgid ""
+"The payment configuration block manages online payment gateways, payment "
+"methods, and transaction processing rules:"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 06b248a4a6d84a79afd21349cb7a1d40 2a6e44be80324a03ba398fb5ba76e9ac
+#: 6b79d4c235f7490c9b1a9ba5bbf09caa 7d6e1f764785403f8cd6fba186d322cc
+#: ab2bf1bb32e143abbf8c61accc1987d5 c0f6c0d8f45648168dcdb06f2ab6b9d2
+#: e01187abf4ec4946972dfb44b257971b
+msgid "Field Name"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 178726dced5748569634049071d1e107 49168070850449bab37c648ff366876c
+#: 7769685017824ff9b5abd2a6666287d3 ad298882bf334ba3a2ece26ccc89dda7
+#: deeece8041394840833bef60a4673d88 f5215fc5682342949e3f8806177bb830
+#: f987d2201494403a8c353406ebbb1f5c
+msgid "Description"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 848893fd60724c1e9b3328df3773cf2f
+msgid "**Activate Payments**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 293168f5b1fb4f37b8c60c815cd603e1
+msgid ""
+"Activates and configures payment provider integrations supporting "
+"credit/debit cards, digital wallets *(Google Pay, Apple Pay)*, and direct"
+" wire transfers via the centralized Payment Provider registry."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:15
+#: 6d6b8c30232043c3b7fe1781fae80b92
+msgid "1.1 Payment Provider Form Field Specifications"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:17
+#: 40e05bb4704e45b7b05b0a63cf6af374
+msgid ""
+"**Caution (Production Payment Gateway Safeguard):** Leaving a payment "
+"provider in **Test Mode** on a live public website allows shoppers to "
+"complete checkouts and confirm orders in Sales and Inventory without real"
+" financial transactions being captured or settled. Conversely, switching "
+"to **Enabled** without verifying live API keys and webhook secrets causes"
+" checkout failures and lost revenue. Always execute a live end-to-end "
+"small test transaction prior to launching campaigns."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:19
+#: cdfcece9bd274e24b8cec40b27c330d2
+msgid ""
+"Opening any gateway *(such as Wire Transfer, Stripe, or PayPal)* in the "
+"payment provider manager exposes the following configuration fields:"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: f251e49c8b904598b0d0498981c8aa21
+msgid "**State**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: be3042027b64411ebd4726c40269046b
+msgid ""
+"Controls provider availability (`Disabled`, `Enabled`, or `Test Mode`). "
+"`Test Mode` processes transactions against sandbox environments without "
+"real charges; `Enabled` processes live payments; `Disabled` hides the "
+"gateway from checkout."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 1ba70f2bdbb54bc39a1e397d30b1bbd5
+msgid "**Website**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: d1e9294eed314bb8b47e18ea7148e425
+msgid ""
+"Restricts provider availability to a specific website domain or leaves it"
+" available across all websites."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: f616944847104eec8ff8223c9c417fc9
+msgid "**Company**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: f04759c641bd41fb86eb4c96dca7e91b
+msgid ""
+"Designates the multi-company operating entity associated with collected "
+"funds and accounting journals."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 4cb92a5e7bb7422b9600e21686d4373d
+msgid "**Payment Journal**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: ba8d77c269ff4afcbdda6b5abce2b05e
+msgid ""
+"Specifies the bank or cash accounting journal where customer payment "
+"transactions and reconciliation entries are booked."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: d7397bbb183d4a329d8e38607e177239
+msgid "**Supported Payment Methods**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 1b7f2351739e4f5389ecc67a7183e843
+msgid ""
+"Displays logos and activates specific payment instruments handled by the "
+"provider *(Credit Cards, Wallets, SEPA, etc.)*."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 48711b6720454ea9befc6f8cdc622a9c
+msgid "**Maximum Amount**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 733394434ba44213958034420edff0ea
+msgid ""
+"Sets a currency threshold *(e.g., `5,000.00`)* above which the gateway "
+"option is hidden from checkout."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 2774b19f032a49bb8b3a635df194f969
+msgid "**Countries**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: ddc94ec949a345dd8566a3304a16e8f1
+msgid ""
+"Geographically restricts provider availability based on the customer "
+"billing country."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:33
+#: a8c5c8ef374a46b0a70151e9ac349dd1
+msgid "2. Shop: Checkout Process Settings"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:35
+#: 2a2d369e1bbb417eb7490250313411cd
+msgid ""
+"Controls shopper purchasing journeys, registration requirements, instant "
+"checkout options, and internal sales order assignments:"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 61cd8c079d2e411cb0f8243435cf60cd
+msgid "**Add to Cart**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 9fc200dea6eb44c08525b2456706f0b1
+msgid ""
+"Dictates client redirection when clicking Add to Cart (*Stay on Product "
+"Page*, *Go to cart*, or *Let the user decide (dialog)*). Choosing the "
+"dialog option presents an interactive modal allowing the buyer to "
+"continue shopping or proceed immediately to checkout."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 7655c2e454ca4c579230c9308f704e84
+msgid "**Sign in/up at checkout**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: cea90b2c0150482a941c05f3a4703708
+msgid ""
+"Regulates user authentication during checkout (*Optional*, *Disabled (buy"
+" as guest)*, or *Mandatory (no guest checkout)*). **Optional** permits "
+"guest checkout with an invitation to create an account on the "
+"confirmation page; **Mandatory** requires login or account creation "
+"before entering payment."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: a81808968f8049d79f95cdaa2c49f47c
+msgid "**Buy Now**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 3bc01de85c1840f3ab2ebab9844534e5
+msgid ""
+"Injects an instant checkout button on product pages that bypasses the "
+"shopping cart and sends the buyer directly to checkout delivery and "
+"payment."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 2b02789213044c58a26a80d0d7a88e2f
+msgid "**Extra Step During Checkout**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: ba10667d677d4ef39dad092fa69a6f01
+msgid ""
+"Injects a customizable form page (`/shop/extra_info`) between the "
+"delivery method and payment steps to capture PO numbers, delivery "
+"instructions, or custom survey data."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: eadaa5c0378543f7a8acf258be1fff9c
+msgid "**Assignment**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 63bc03d923584c9b900d7a49e8d50570
+msgid ""
+"Automatically assigns online confirmed sales orders to a designated "
+"internal commercial **Sales Team** *(e.g., `Website`)* and "
+"**Salesperson** for fulfillment and commission tracking."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 972ee9d3557a4cc5a7e9a5276a450863
+msgid "**Re-order From Portal**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 0389e52d921a4844b33be8c1fd7461cb
+msgid ""
+"Displays a **Re-order** button in the customer portal order history "
+"(`/my/orders`), allowing authenticated clients to duplicate past orders "
+"into an active shopping cart."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:46
+#: 4e4ccd8fd15145228f524be136da2673
+msgid ""
+"For step-by-step procedures on managing checkout workflows and processing"
+" online sales, see [**Manage Online Orders and Abandoned Carts"
+"**](../task-guides/07-manage-online-orders-and-abandoned-carts.md)."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:50
+#: f2b5d1e481e84e6dbef88a1012c7b2fc
+msgid "3. Shop: Products and Merchandising Settings"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:52
+#: 16846741193f4dc7b00ab6dec7d1763f
+msgid ""
+"Governs pricing presentation, discounts, product variants, inventory "
+"notices, and catalog restrictions:"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 13082d1519154d53977135247b2d0d1e
+msgid "**Display Product Prices**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 6dd4f1239d594c3a9b06b55574586177
+msgid ""
+"Dictates public catalog price presentation (*Tax Excluded* or *Tax "
+"Included*). **Tax Excluded** is standard for B2B commercial portals; "
+"**Tax Included** complies with consumer B2C retail regulations."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 4556b502d7d74927ab8e307bfa1e2da3
+msgid "**Pricelists**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 6772847cf5204c6a9e9eb489db591619
+msgid ""
+"Activates multi-currency pricing, customer-specific contracts, and volume"
+" discount tiers. Linked to [**Pricelists Specifications**](../../sales"
+"/settings-and-fields/02-pricing-pricelists-and-discount-"
+"specifications.md)."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 359130805e31439682edf90d387952b8
+msgid "**Comparison Price**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: ea29762682a14af9ab29a172ef29babd
+msgid ""
+"Displays a strikethrough original price next to discounted sales prices "
+"*(e.g., ~~$ 100.00~~ $ 79.00)* to highlight promotional savings."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 8573afb5795f4e87b1ad8ec83d460fa2
+msgid "**Product Reference Price**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: c792cb1930c744ae8125d6b7cf417dba
+msgid ""
+"Computes and displays unit pricing per standard unit of measure *(e.g., "
+"`$ 12.50 / kg`)* alongside total retail prices."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 18a5f1f5f2c144f2a014d4eb1f729a71
+msgid "**Product Variants**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 8d2ea91153ac4aae8979357dcffe3dce
+msgid ""
+"Activates multi-attribute product matrices *(size, color, material)* on "
+"frontend product pages. Linked to [**Configure Products and "
+"Variants**](../../sales/task-guides/06-configure-products-and-"
+"variants.md) and [**Product Field Definitions**](./05-website-page-"
+"product-and-reporting-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 5cb4eb53517248cb8f03b7840ab8b0b5
+msgid "**Discounts, Loyalty & Gift Card**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: a67ffd4aab954ebf91deb6cd68b62612
+msgid ""
+"Activates coupon codes, gift card redemption, loyalty point tracking, and"
+" eWallet balances on shopping cart lines."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 66caa9c4138d4490a28ec6aca0186d79
+msgid "**Wishlists**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 59daaf5a70124c0796bf6f4a62dcb8b3
+msgid ""
+"Enables authenticated portal customers to bookmark favorite items for "
+"future purchasing."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 43b2d4303ab248ae9468c8f236f20fa2
+msgid "**Product Comparison Tool**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 217267e6a9c74c8a853d9bb4f806d5b6
+msgid ""
+"Enables a floating comparison tray where shoppers can evaluate "
+"specifications of up to 4 items side-by-side."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 74075b7e5e4048988a84f48ed2141ae6
+msgid "**Inventory Defaults**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 755b0721df8b4672bd88c00458c8205d
+msgid ""
+"Dictates inventory behavior when stock is depleted (*Continue Selling* or"
+" *Show Available Qty* threshold alerts). Controls whether out-of-stock "
+"items allow backorders and defines threshold alerts for limited "
+"inventory."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 8563d24d8b834fdbad5c1fda2a1f8a79
+msgid "**Prevent Sale of Zero Priced Product**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 77550cb920ee415d8e838e8a55001994
+msgid ""
+"Replaces the Add to Cart button with a Contact Us inquiry link *(default:"
+" `/contactus`)* whenever a catalog item has a zero sales price."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:69
+#: 35cafad8378f4189a4b34cf06c968a5e
+msgid "4. Invoicing Settings"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:71
+#: f04966356def4e03939a491b4a64eeee
+msgid ""
+"Dictates customer billing triggers, automated invoice generation upon "
+"payment settlement, and email dispatch templates:"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: f2e53f10b82e444f9b22dde46329e115
+msgid "**Invoicing Policy**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 800e8f48915f4e96851daee75874d2f0
+msgid ""
+"Baseline billing rule applied to newly created catalog items (*Invoice "
+"what is ordered* or *Invoice what is delivered*). **Invoice what is "
+"ordered** allows instant billing upon checkout; **Invoice what is "
+"delivered** restricts invoice posting until warehouse fulfillment "
+"validation."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 7f9e80e9c1e542ee9f0c8da45dbab0f3
+msgid "**Automatic Invoice**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 76bd6e6a72eb4eafb0c9a9879b4ae5db
+msgid ""
+"Automatically creates, validates, and marks customer invoices as paid as "
+"soon as online payment gateways confirm settlement. Visible only when "
+"Invoicing Policy is set to **Invoice what is ordered**."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 6dfbb219ecb44da6ab872a08d9f2a42b
+msgid "**Invoice Email Template**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 284621a3f7df4866a63c9c3270e4f052
+msgid ""
+"Transactional email template *(default: `Invoice: Sending`)* dispatched "
+"to the customer upon payment settlement, containing the dynamic invoice "
+"PDF attachment."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:79
+#: e0d9d13f5b9b465f922949e0f0a01ec2
+msgid "4.1 Automated Invoicing Technical Specifications"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:81
+#: b76e7d879db34a299985f6020cbd1577
+msgid ""
+"**Automatic Invoice Trigger**: Fires synchronously upon receipt of a "
+"successful payment gateway callback notification."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:82
+#: a6015f43ae65475692986716c6ce0b79
+msgid ""
+"**Accounting State**: The customer invoice is created directly in "
+"`Posted` status without manual approval."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:83
+#: 0d8d337dccab411ca7114daf80d5c3a2
+msgid ""
+"**Payment Reconciliation**: The payment transaction record is "
+"automatically matched and reconciled against the generated invoice using "
+"the payment provider's designated bank journal."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:84
+#: 6458b61775d64dc68992f8a70736d25e
+msgid ""
+"**Customer Portal Availability**: The resulting PDF invoice is "
+"immediately made available under `/my/invoices`."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:86
+#: bd5f1bc4dd37442f8b907f571af2c8ad
+msgid "4.2 Invoice Email Template Parameters"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:88
+#: 499ea460eca04690b4edca11d1ac3826
+msgid ""
+"Opening the template editor via the external link on **Invoice Email "
+"Template** exposes the following parameters:"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 41ef6c66e17b47b59741d81f66f03680
+msgid "**Name**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 3e96f2bd210b4bd6b59dd431322c8505
+msgid ""
+"Administrative label for the notification template *(default: `Invoice: "
+"Sending`)*."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 1bc12cf1e81542a0baa593999b04dcc3
+msgid "**Applies to**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 2c8c6eff855241a7831bb79b8a3d99d4
+msgid ""
+"Underlying business document providing dynamic variables (`Journal Entry`"
+" / Customer Invoices)."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: a22c94a7644c4050accc00414d2779f7
+msgid "**Subject**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 50ec8506b9084122af99527900cdce59
+msgid ""
+"Dynamic text template rendered as the customer email subject line *(e.g.,"
+" `{{ company.name }} Invoice (Ref {{ invoice.name or 'n/a' }})`)*."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 9c8e1eb866714cd89f98585add37ec5e
+msgid "**Report to be Generated**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: cd265877385949f2b631a076fbea3911
+msgid ""
+"Automated QWeb PDF document rendered and attached to the outgoing "
+"notification (`Invoices`)."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:99
+#: b1d65c175f604c07863bcc75155d7dbc
+msgid "5. Abandoned Cart Recovery Specifications"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: 8611e95b8e04487c8012ce1d9cac1309
+msgid "**Send after**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: f4289450bff949babf975a30c612245f
+msgid ""
+"Inactivity threshold duration *(default: `10:00` Hours)* after which CURQ"
+" flags shopping carts as abandoned and schedules recovery emails."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: a33589125f014a3785d276f1b6bef059
+msgid "**Email Template**"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md
+#: b7a2ebc7e5dc47458f189801f3cae1e6
+msgid ""
+"Transactional template (`Ecommerce: Cart Recovery`) containing an "
+"automated recovery link that reconstructs the shopper's cart items upon "
+"click."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:106
+#: d82174668a224449841c308efeb4eb51
+msgid "5.1 Cart Recovery System Rules"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:108
+#: 3585a322427e480ca9735084252f8a5f
+msgid ""
+"**Contact Capture Requirement**: Carts must be linked to a signed-in "
+"portal customer or have an email address captured during the checkout "
+"address step. Anonymous sessions without captured email addresses cannot "
+"receive recovery emails."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:109
+#: 6ce883fda8cb4ef9b3d55a3008263c3f
+msgid ""
+"**Prior Order Suppression**: If the customer completes payment prior to "
+"timer expiration, the scheduled email is automatically cancelled."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:110
+#: 67e82f640056498da4758c0556327c17
+msgid ""
+"**Manual Outreach Suppression**: If back-office staff manually dispatches"
+" a recovery email from **eCommerce** > **Orders** > **Abandoned Carts**, "
+"the automated background trigger is suppressed to prevent duplicate "
+"customer contact."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:111
+#: 2eb819baa1ef45b098820d244966d81d
+msgid ""
+"**Payment Error Isolation**: Transactions interrupted by payment gateway "
+"errors are held for manual review rather than triggering automated sales "
+"recovery."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:113
+#: 7013d2bac4d5419ea3f87d4f1e2152a8
+msgid ""
+"For procedural instructions on monitoring carts and dispatching manual "
+"recovery campaigns, see [**Manage Online Orders and Abandoned Carts"
+"**](../task-guides/07-manage-online-orders-and-abandoned-carts.md)."
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:117
+#: 4ba288954fc54e76944a415629d47204
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:119
+#: 973c49d51ae2418f90bfa1b9d5acfc29
+msgid ""
+"[Manage Online Orders and Abandoned Carts](../task-guides/07-manage-"
+"online-orders-and-abandoned-carts.md)"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:120
+#: dc8a888cf2fb4e568a30d8ec275e37b5
+msgid ""
+"[Configure Product Attributes, Ribbons, and Categories](../task-guides/08"
+"-configure-product-attributes-ribbons-and-categories.md)"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:121
+#: f88f9343ecf149feaee1cb095aa00ae0
+msgid ""
+"[Configure Delivery Methods and Shipping Zones](../task-guides/11"
+"-configure-delivery-methods-and-shipping-zones.md)"
+msgstr ""
+
+#: ../../docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:122
+#: ae2da6ff2f72429e8d7ebf2e07504ab5
+msgid ""
+"[Understanding eCommerce Checkout and Customer Portals](../core-"
+"concepts/02-understanding-ecommerce-checkout-and-customer-portals.md)"
+msgstr ""
+
+#~ msgid ""
+#~ "Activates multi-currency pricing, customer-"
+#~ "specific contracts, and volume discount "
+#~ "tiers. Linked to [**Pricelists "
+#~ "Specifications**](../../Sales/settings-and-fields/02"
+#~ "-pricing-pricelists-and-discount-"
+#~ "specifications.md)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Activates multi-attribute product matrices "
+#~ "*(size, color, material)* on frontend "
+#~ "product pages. Linked to [**Configure "
+#~ "Products and Variants**](../../Sales/task-guides/06"
+#~ "-configure-products-and-variants.md) and "
+#~ "[**Product Field Definitions**](./05-website-"
+#~ "page-product-and-reporting-field-"
+#~ "definitions.md)."
+#~ msgstr ""
+

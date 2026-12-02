@@ -3,11 +3,13 @@ Custom Sphinx extensions and build-time context generators for CURQ documentatio
 """
 
 from datetime import datetime
+import hashlib
 from pathlib import Path
 import re
 import sys
 from typing import Any, Dict, List
 
+from docutils import nodes
 import sphinx.transforms.i18n
 
 # Patch Sphinx i18n msgstr publisher for Markdown:
@@ -74,6 +76,21 @@ def get_available_doc_versions(app) -> List[str]:
     tags.sort(key=parse_ver, reverse=True)
     versions = [doc_version] + [t for t in tags if t != doc_version]
     return versions
+
+
+def _get_static_asset_version(srcdir: str | Path) -> str:
+    """Compute a short deterministic hash of CSS and JS assets for cache busting."""
+    static_dir = Path(srcdir).resolve() / "_static"
+    hasher = hashlib.sha256()
+    for folder in ("css", "js"):
+        target_dir = static_dir / folder
+        if not target_dir.is_dir():
+            continue
+        for asset in sorted(target_dir.glob("*")):
+            if asset.is_file():
+                hasher.update(asset.name.encode("utf-8"))
+                hasher.update(asset.read_bytes())
+    return hasher.hexdigest()[:10]
 
 
 def setup(app) -> Dict[str, Any]:
@@ -149,6 +166,17 @@ def setup(app) -> Dict[str, Any]:
                     f'</span></p>'
                 )
                 context["body"] = re.sub(r"(</h1>)", r"\1" + pill_html, context["body"], count=1)
+
+        body_html = context.get("body") or ""
+        has_math = bool(re.search(r'class="[^"]*\bmath\b', body_html))
+        if not has_math and doctree is not None:
+            has_math = bool(
+                next(doctree.findall(nodes.math), None)
+                or next(doctree.findall(nodes.math_block), None)
+            )
+        context["page_has_math"] = has_math
+        context["page_has_images"] = "<img" in body_html
+        context["asset_version"] = _get_static_asset_version(app.srcdir)
 
     app.connect("html-page-context", on_html_page_context)
 

@@ -1,195 +1,6 @@
 {% extends "layout.html" %}
 
 {% block body %}
-<style>
-/* Reset heading numbering counters and pseudo-elements on What's New page */
-.sphinx-content .whats-new-page-wrapper h1,
-.sphinx-content .whats-new-page-wrapper h2,
-.sphinx-content .whats-new-page-wrapper h3,
-.sphinx-content .whats-new-page-wrapper h4,
-.sphinx-content .whats-new-page-wrapper .release-version-heading,
-.whats-new-page-wrapper h1,
-.whats-new-page-wrapper h2,
-.whats-new-page-wrapper h3,
-.whats-new-page-wrapper h4,
-.release-notes-container h2,
-.release-notes-body h2,
-.release-notes-body h3 {
-    counter-increment: none !important;
-    counter-reset: none !important;
-}
-
-.sphinx-content .whats-new-page-wrapper h1::before,
-.sphinx-content .whats-new-page-wrapper h2::before,
-.sphinx-content .whats-new-page-wrapper h3::before,
-.sphinx-content .whats-new-page-wrapper h4::before,
-.sphinx-content .whats-new-page-wrapper .release-version-heading::before,
-.whats-new-page-wrapper h1::before,
-.whats-new-page-wrapper h2::before,
-.whats-new-page-wrapper h3::before,
-.whats-new-page-wrapper h4::before,
-.release-notes-container h2::before,
-.release-notes-body h2::before,
-.release-notes-body h3::before,
-.sphinx-content .release-notes-container h2::before,
-.sphinx-content .release-notes-body h2::before,
-.sphinx-content .release-notes-body h3::before {
-    content: none !important;
-    display: none !important;
-}
-
-.release-notes-container {
-    background: #ffffff !important;
-    border: 1px solid #eaecf0 !important;
-    border-radius: 12px !important;
-    padding: 28px 32px !important;
-    margin-top: 24px !important;
-    box-shadow: 0 1px 4px rgba(16, 24, 40, 0.05) !important;
-    transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
-}
-
-.release-notes-container:hover {
-    border-color: #d0d5dd !important;
-    box-shadow: 0 4px 14px rgba(16, 24, 40, 0.08) !important;
-}
-
-.release-notes-meta {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: space-between !important;
-    gap: 16px !important;
-    padding-bottom: 16px !important;
-    margin-bottom: 22px !important;
-    border-bottom: 1px solid #eaecf0 !important;
-    flex-wrap: wrap !important;
-}
-
-.release-meta-title-group {
-    display: flex !important;
-    align-items: center !important;
-    gap: 12px !important;
-    flex-wrap: wrap !important;
-}
-
-.release-version-heading {
-    margin: 0 !important;
-    font-size: 24px !important;
-    font-weight: 700 !important;
-    color: #16345f !important;
-    line-height: 1.2 !important;
-}
-
-.release-version-submeta {
-    display: flex !important;
-    align-items: center !important;
-    gap: 12px !important;
-}
-
-.release-notes-date {
-    font-size: 14px !important;
-    color: #475467 !important;
-    font-weight: 500 !important;
-    display: inline-flex !important;
-    align-items: center !important;
-    gap: 6px !important;
-}
-
-.release-status-pill {
-    display: inline-flex !important;
-    align-items: center !important;
-    font-size: 11px !important;
-    font-weight: 700 !important;
-    padding: 3px 10px !important;
-    border-radius: 9999px !important;
-    text-transform: uppercase !important;
-    letter-spacing: 0.5px !important;
-}
-
-.release-status-pill.latest {
-    background: #16345f !important;
-    color: #ffffff !important;
-}
-
-.release-status-pill.upcoming {
-    background: #fef3c7 !important;
-    color: #92400e !important;
-    border: 1px solid #fde68a !important;
-}
-
-.release-status-pill.initial {
-    background: #f1f5f9 !important;
-    color: #475569 !important;
-}
-
-.release-notes-body h2 {
-    font-size: 18px !important;
-    font-weight: 700 !important;
-    color: #16345f !important;
-    margin: 22px 0 10px 0 !important;
-    padding-bottom: 6px !important;
-    border-bottom: 1px solid #f2f4f7 !important;
-}
-
-.release-notes-body h2:first-of-type {
-    margin-top: 0 !important;
-}
-
-.release-notes-body h3 {
-    font-size: 15.5px !important;
-    font-weight: 600 !important;
-    color: #1e293b !important;
-    margin: 18px 0 8px 0 !important;
-}
-
-.release-notes-body p {
-    font-size: 15px !important;
-    line-height: 1.65 !important;
-    color: #334155 !important;
-    margin: 0 0 12px 0 !important;
-}
-
-.release-notes-body ul {
-    margin: 0 0 16px 0 !important;
-    padding-left: 24px !important;
-    list-style-type: disc !important;
-}
-
-.release-notes-body li {
-    font-size: 15px !important;
-    line-height: 1.65 !important;
-    color: #334155 !important;
-    margin-bottom: 8px !important;
-}
-
-.release-notes-body a {
-    color: #16345f !important;
-    font-weight: 600 !important;
-    text-decoration: underline !important;
-    text-decoration-color: #ffd875 !important;
-    text-underline-offset: 2px !important;
-    transition: color 0.15s ease, text-decoration-color 0.15s ease !important;
-}
-
-.release-notes-body a:hover {
-    color: #ffbf3d !important;
-    text-decoration-color: #16345f !important;
-}
-
-.release-notes-body code {
-    background: #f1f5f9 !important;
-    color: #0f172a !important;
-    padding: 2px 6px !important;
-    border-radius: 4px !important;
-    font-size: 13.5px !important;
-    border: 1px solid #e2e8f0 !important;
-}
-
-.release-notes-body strong {
-    font-weight: 700 !important;
-    color: #0f172a !important;
-}
-</style>
-
 <div class="whats-new-page-wrapper">
     <!-- English Header -->
     <div class="whats-new-header" id="whats-new-header-en">
@@ -207,7 +18,7 @@
     </div>
 
     <!-- Dutch Header -->
-    <div class="whats-new-header" id="whats-new-header-nl" style="display: none;">
+    <div class="whats-new-header whats-new-hidden" id="whats-new-header-nl">
         <div class="whats-new-header-badge">
             <span class="pulsing-dot"></span>
             <span>Releasenotities</span>
@@ -274,7 +85,7 @@
     </div>
 
     <!-- Dutch Release Notes Feed (NEWS.nl_NL.md) -->
-    <div class="whats-new-feed" id="whats-new-feed-nl" style="display: none;">
+    <div class="whats-new-feed whats-new-hidden" id="whats-new-feed-nl">
         {% for rel in whats_new_releases_nl %}
         <section class="release-notes-container" id="release-nl-{{ rel.version|replace('.', '-') }}" aria-labelledby="heading-nl-{{ rel.version|replace('.', '-') }}">
             <div class="release-notes-meta">
@@ -325,45 +136,4 @@
         {% endfor %}
     </div>
 </div>
-
-<script>
-function setWhatsNewLanguage(lang) {
-    var isNl = (lang === 'nl' || lang === 'nl_NL');
-    var enHeader = document.getElementById('whats-new-header-en');
-    var nlHeader = document.getElementById('whats-new-header-nl');
-    var enFeed = document.getElementById('whats-new-feed-en');
-    var nlFeed = document.getElementById('whats-new-feed-nl');
-
-    if (enHeader) enHeader.style.display = isNl ? 'none' : 'block';
-    if (nlHeader) nlHeader.style.display = isNl ? 'block' : 'none';
-    if (enFeed) enFeed.style.display = isNl ? 'none' : 'block';
-    if (nlFeed) nlFeed.style.display = isNl ? 'block' : 'none';
-
-    try {
-        localStorage.setItem('preferred_lang', isNl ? 'nl' : 'en');
-    } catch (e) {}
-
-    // Synchronize all language selector dropdowns
-    var selectors = document.querySelectorAll('.language-selector');
-    selectors.forEach(function(sel) {
-        sel.value = isNl ? 'nl' : 'en';
-    });
-}
-
-// Expose globally so main.js switchLanguage calls it
-window.setWhatsNewLanguage = setWhatsNewLanguage;
-
-// Run immediately on page load
-(function() {
-    var preferred = 'en';
-    try {
-        var urlLang = new URLSearchParams(window.location.search).get('lang');
-        preferred = urlLang || localStorage.getItem('preferred_lang') || 'en';
-    } catch(e) {}
-
-    if (preferred === 'nl' || preferred === 'nl_NL') {
-        setWhatsNewLanguage('nl');
-    }
-})();
-</script>
 {% endblock %}

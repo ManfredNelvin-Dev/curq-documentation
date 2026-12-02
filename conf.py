@@ -163,6 +163,7 @@ html_context = {
 }
 
 html_additional_pages = {
+    "404": "404.html",
     "docs/about-curq": "about_curq.html",
     "docs/support": "support.html",
     "docs/whats-new": "whats_new.html",

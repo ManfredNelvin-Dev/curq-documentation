@@ -397,21 +397,24 @@ curq-documentation/
 │   ├── support.html          # Support ticket submission page
 │   └── whats_new.html        # Version release notes feed
 ├── docs/                     # Documentation content organized by module
-│   ├── Accounting/           # Financials, Invoicing & Bank Reconciliation
-│   ├── Articles/             # System Administration & Global Security
-│   ├── Calendar/             # Schedules & Meeting Management
-│   ├── Contacts/             # Customer & Vendor Directory
-│   ├── CRM/                  # Lead Pipelines & Opportunities
-│   ├── Dashboards/           # Reporting & Analytics Spreadsheets
-│   ├── Discuss/              # Internal Team Channels & Chat
-│   ├── Email Marketing/      # Campaigns & Mailing Lists
-│   ├── Helpdesk/             # Tickets, Support Teams & SLA Escalations
-│   ├── Project/              # Agile Sprints, Task Kanban & Timesheet Costing
-│   ├── Purchase/             # Procurement, 3-Way Matching & Vendor Bills
-│   ├── Sales/                # Quotations, Sales Orders & Invoicing
-│   ├── Timeoff/              # Leave Requests & Accrual Allocations
-│   ├── Timesheet/            # Labor Tracking & Session Timers
-│   └── Website/              # Web Pages, eCommerce & Customer Portal
+│   ├── accounting/           # Financials, Invoicing & Bank Reconciliation
+│   ├── articles/             # System Administration & Global Security
+│   ├── calendar/             # Schedules & Meeting Management
+│   ├── contacts/             # Customer & Vendor Directory
+│   ├── crm/                  # Lead Pipelines & Opportunities
+│   ├── dashboards/           # Reporting & Analytics Spreadsheets
+│   ├── discuss/              # Internal Team Channels & Chat
+│   ├── email-marketing/      # Campaigns & Mailing Lists
+│   ├── expenses/             # Expense Management
+│   ├── general-settings/     # System Administration & Configuration
+│   ├── helpdesk/             # Tickets, Support Teams & SLA Escalations
+│   ├── inventory/            # Stock & Warehouse Management
+│   ├── project/              # Agile Sprints, Task Kanban & Timesheet Costing
+│   ├── purchase/             # Procurement, 3-Way Matching & Vendor Bills
+│   ├── sales/                # Quotations, Sales Orders & Invoicing
+│   ├── time-off/             # Leave Requests & Accrual Allocations
+│   ├── timesheet/            # Labor Tracking & Session Timers
+│   └── website/              # Web Pages, eCommerce & Customer Portal
 ├── locale/                   # Multilingual translation catalogs (gettext)
 │   └── nl/LC_MESSAGES/       # Dutch translation files (.po) and compiled (.mo)
 ├── conf.py                   # Sphinx, MyST & Mermaid configuration

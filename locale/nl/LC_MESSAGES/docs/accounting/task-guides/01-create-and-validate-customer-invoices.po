@@ -1,0 +1,961 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 23:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:1
+#: c18431e80b0e4062ac83fc309afdd679
+msgid "Create and Validate Customer Invoices"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:3
+#: e49c0dd84c6b4c429d8c3bb6290626dd
+msgid ""
+"Generate customer invoices, structure billing lines with sections and "
+"notes, verify automated tax computations, post records to the general "
+"ledger, deliver commercial documents to clients, and issue credit notes "
+"in CURQ Accounting."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:6
+#: 1e2671edf1214cf0b2bd540b4547ed14
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:7
+#: 4b991e20e9f24c6f94b8fbb4ddc7d08f
+msgid ""
+"Ensure client contact profiles are established in "
+"[**Contacts**](../../contacts/task-guides/01-create-and-manage-"
+"contacts.md) with valid billing addresses and tax identification numbers."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:8
+#: e2196376a4cd4a949f5f91bf0d7f3492
+msgid ""
+"Verify that products and services are configured with appropriate sales "
+"accounts and default tax rules."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:9
+#: 92b924c2c790488ba7ea8c1470377ac0
+msgid ""
+"Check that an active **Customer Invoices** journal exists in your "
+"accounting configuration with an assigned sequence prefix."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:13
+#: 2e600ffe51824755af10c0f42e97ca2b
+msgid "1. Create and Validate Customer Invoices"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:15
+#: c91a2b134bf94388a3b4027494519da9
+msgid "1.1 Create a Draft Invoice and Specify Customer Information"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:17
+#: f3ca820234f94eedaf8e90076a01bc2b
+msgid "Open the **Accounting** application from your main dashboard."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:18
+#: 8175e8573c0c4e44baf494367a10d84d
+msgid "In the top navigation bar, select **Customers > Invoices**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:19
+#: d21e3e091f82460680073fcd5af781c1
+msgid "In the upper-left action bar, click **+ New**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:21
+#: 53fba8763d264f8dac20119204469969
+msgid "![Click New to create a customer invoice](../media/001.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:21
+#: b91346cbe0744eb0b8484944138843e9
+msgid "Click New to create a customer invoice"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:23
+#: 4f3bdc0d928c4a0ea923b60b1844298f
+msgid ""
+"In the **Customer** field, select an existing contact *(e.g., `Acme "
+"Technologies`)* or type a new name to create a record on the fly."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:24
+#: 76fe98358ebb40d0b3266bcd937dfe49
+msgid "Review the automatically populated address fields:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:25
+#: 3a52f15f870f4b56988f3db058b40740
+msgid ""
+"**Customer / Billing Address**: The legal entity and address displayed on"
+" the commercial invoice."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:26
+#: 065284207c03436e948fa754277c9834
+msgid ""
+"**Delivery Address**: The physical site where goods or services were "
+"delivered."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:27
+#: 637f2f2f7be24e82b6b17b0475f55f7c
+msgid "Specify invoice scheduling dates:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:28
+#: 6f049b24871f4e9db03a8f71c6290848
+msgid ""
+"**Invoice Date**: The official legal date of the invoice. This date "
+"determines the fiscal period in which revenue and tax obligations are "
+"recognized."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:29
+#: 05415459a50f4b0691f22b42837c1acb
+msgid ""
+"**Due Date / Payment Terms**: Choose a predefined payment term *(e.g., "
+"`Immediate Payment`, `15 Days`, `30 Days`)* or manually enter a specific "
+"due date."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:30
+#: b9fedcc4201f4377bf1be78a3347d07a
+msgid ""
+"Verify the **Journal** is set to `Customer Invoices` and the transaction "
+"**Currency** is correct *(e.g., `EUR`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:32
+#: 8d9b2b96174e4f92a1ed2ab3a874ec2f
+msgid ""
+"**Note:** In the Draft state, the invoice receives a provisional tracking"
+" identifier. No debits or credits are posted to your general ledger, and "
+"no sequence number is consumed."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:36
+#: 627c7cb3814c45098c2844bc3f3a4f36
+msgid "1.2 Configure Invoice Lines, Sections, and Tax Treatments"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:38
+#: 1f8666884aa643c7b65bdf48c45ac42a
+msgid "Select the **Invoice Lines** tab and click **Add a line**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:39
+#: 0fcb7724fc8f4a2a9e189d777b5ec4cd
+msgid ""
+"In the **Product** column, select the merchandise or service being billed"
+" *(e.g., `Fair Phone 5 (White)`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:40
+#: 67c14d1b872044228b8f06f016d4aa7f
+msgid ""
+"CURQ automatically loads the product description, default income account "
+"*(e.g., `8001010 Product Sales`)*, unit price, and applicable taxes."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:41
+#: cc1beacf2853446da0ee8a485cc57dd7
+msgid "In the **Quantity** column, enter the quantity delivered."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:42
+#: a5859eb3e58f49e7a3a79029a2b86ead
+msgid ""
+"Verify the **Price** unit rate. Modify the amount manually if custom "
+"pricing applies to this transaction."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:44
+#: 7337fa17bd3a428583389cc5ac0d102f
+msgid "![Configure customer invoice lines and review totals](../media/002.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:44
+#: 438c82d609fe48538e9e1f87490de789
+msgid "Configure customer invoice lines and review totals"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:46
+#: a205284910d04172a3fe666df79f8f5b
+msgid "Organize complex invoices with structural grouping lines:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:47
+#: 5683208e7e1e4d43813ca8f2613b825a
+msgid ""
+"Click **Add a section** to insert bold category headings *(e.g., "
+"`Hardware Components` or `Consulting Services`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:48
+#: a8d45bffebcc448288f7319751e20574
+msgid ""
+"Click **Add a note** to append customer-facing remarks, terms, or bank "
+"payment instructions."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:49
+#: d0f5fe0c9cf24a988433b0552ec1e93a
+msgid "Use the drag handle on the left of each row to reorder lines as needed."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:50
+#: b07344af27b04fa6b3a09897754478ac
+msgid "Review automated tax computation in the summary card at the bottom right:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:51
+#: ca5b8f644e7c45d9ac7d1aa4f73c3d41
+msgid "**Untaxed Amount**: The net taxable sum of all product lines."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:52
+#: c27cbdbc383b476593f5b6815989ede9
+msgid ""
+"**Taxes / VAT**: Calculated automatically based on the customer's fiscal "
+"position and destination address *(e.g., `BTW Nul € 0.00` for non-EU "
+"exports)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:53
+#: 766651953647406ca4b3ce4a4ff2c78e
+msgid "**Total**: The gross receivable amount owed by the client."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:54
+#: cee67223bcd248cfa7f05915269222d5
+msgid ""
+"Select the **Journal Items** tab to review the pre-calculated financial "
+"ledger entries (debits to Accounts Receivable and credits to Product "
+"Revenue) before posting:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:56
+#: 5f06a307b00945aabc241744cef789ba
+msgid ""
+"![Journal Items tab showing balanced debits and credits on customer "
+"invoice](../media/009.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:56
+#: 55567d1425d14ff298550d785f3e8c54
+msgid "Journal Items tab showing balanced debits and credits on customer invoice"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:58
+#: 2289faf7ffde4de7baa72d179122da8a
+msgid ""
+"Select the **Other Info** tab to verify commercial payment terms, fiscal "
+"position mapping, and bank account details:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:60
+#: f4fe334d34a74379a780d6f566a6ae34
+msgid ""
+"![Other Info tab showing payment terms, fiscal position, and bank account"
+" on customer invoice](../media/010.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:60
+#: a03b00b27abb44e9af9bfeab6989856e
+msgid ""
+"Other Info tab showing payment terms, fiscal position, and bank account "
+"on customer invoice"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:62
+#: c7fa40f2990547438dfb37000c63c401
+msgid ""
+"**Note:** For exhaustive field definitions across all form tabs, see "
+"[**Customer Invoice and Vendor Bill Field Definitions**](../settings-and-"
+"fields/01-customer-invoice-and-vendor-bill-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:66
+#: 5332c05263314515aaeeb601000ed5b2
+msgid "1.3 Validate and Post the Invoice"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:68
+#: ca1ba97e00d3490992c345ef4e976fd9
+msgid "Once all invoice lines, quantities, and financial values are confirmed:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:70
+#: b89b28cd5e86483cb6b0c17c0cafa765
+msgid "Click the **Confirm** button in the upper-left action bar."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:72
+#: 9af349deff6f4d48920ab67bb8ad4a1d
+msgid "![Click Confirm to validate customer invoice](../media/003.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:72
+#: 2bcd586d7e5d449eb9b16e084f9971a5
+msgid "Click Confirm to validate customer invoice"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:74
+#: d7a7b52addb84721b2b8dc67bb6b5957
+msgid "Observe the state transformation:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:75
+#: 855f118b760542a2819536b2e5843a14
+msgid ""
+"The status ribbon in the upper right advances from **Draft** to "
+"**Posted**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:76
+#: b5d3911e89994cc7aea19933eb2acafd
+msgid ""
+"CURQ consumes the next sequential number in chronological order *(e.g., "
+"`INV/2026/00005`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:77
+#: 5bac7c9835e740f3b7acac6579e911ba
+msgid ""
+"The general ledger entry is officially posted: debiting **Accounts "
+"Receivable (Debiteuren)** and crediting **Product Sales** and applicable "
+"tax accounts."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:78
+#: c54f7cef4bf5418cb569771447ca3244
+msgid ""
+"In the right-hand chatter stream, CURQ creates an audit entry recording "
+"the validator's name, the assigned sequence number, and the validation "
+"timestamp."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:80
+#: c401752722824aeaa563619218898088
+msgid "![Posted customer invoice with official sequence number](../media/004.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:80
+#: eec5516449d74cee86c8e94f08dbd0a2
+msgid "Posted customer invoice with official sequence number"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:84
+#: b70898a6600f40628f73ae4a9c265cc3
+msgid "1.4 Deliver Invoices to Customers"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:86
+#: 2d38d8ca29c04eaaa4e99086b8d78bf8
+msgid ""
+"After posting, transmit the document to the customer using the built-in "
+"delivery channels:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:88
+#: bc6b83e0bd59495ea287d79adf869d28
+msgid "In the upper-left action bar of the posted invoice, click **Send**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:89
+#: 388c802300304ce2a10039899ab3f5cd
+msgid "CURQ opens the **Print & Send** dialog:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:90
+#: a4a5db58f9c9408abe0707d519c2ade8
+msgid ""
+"**Delivery Options**: Verify **by Email** is checked. Select **Download**"
+" if you also wish to save the PDF locally, or **by Post** if mail "
+"integration is enabled."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:91
+#: 363c01b06a9e4ffaa61c7aaa37d8a451
+msgid ""
+"**Recipient (To)**: Automatically pre-fills the customer's registered "
+"email address *(e.g., `Acme Technologies <info@acmetech.com>`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:92
+#: 1c1866bb92874b65a5240d2b594bae61
+msgid ""
+"**Subject & Body**: Loads the default `Send Invoice` email template with "
+"invoice details, amount due, and due date."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:93
+#: 44f600ef22354163ae2f058ea630063c
+msgid ""
+"**Attachments**: Automatically generates and attaches the formal invoice "
+"PDF *(e.g., `INV_2026_00005.pdf`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:95
+#: 473e87d0050c490ab32bb00afcccc075
+msgid "![Print and Send customer invoice modal](../media/007.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:95
+#: 213a4a86db9340a98da6de5e08e0f873
+msgid "Print and Send customer invoice modal"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:97
+#: d7616c8231c843628a1c1756a94e4f44
+msgid ""
+"Click **Send** to dispatch the email. The sent message and attached PDF "
+"are permanently logged in the document chatter."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:98
+#: 4b6f6603a37b4fd1b51b759e543bc57e
+msgid ""
+"*(Alternative)* To print without emailing, click **Print** in the top "
+"action bar. To view the invoice from the client's perspective, click "
+"**Preview** to launch the customer web portal."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:102
+#: ac097155e867492482da36a4ffa97fd5
+msgid "2. Send Overdue Invoice Reminders"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:104
+#: f15814b680a7425e930c55b99dd1a4e7
+msgid ""
+"When customer invoices pass their maturity due date without full "
+"settlement:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:106
+#: 5715ff63c4dc4082aa12c763b9e640a0
+msgid ""
+"Navigate to **Accounting > Customers > Overdue Invoice Remind** *(or open"
+" any overdue invoice and click **Send an overdue reminder** in the header"
+" banner)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:107
+#: 6036e4dc704546cda62db73981ca3c91
+msgid "In the **Overdue Invoice Remind** wizard dialog:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:108
+#: 4dd545b7de7e49569ba352052e2be72e
+msgid "**Filters**:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:109
+#: 19610797108342c1ad54b1e072542450
+msgid ""
+"**Customers**: Optionally select designated customer accounts to "
+"evaluate, or leave blank to evaluate all debtors with outstanding "
+"balances."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:110
+#: 2bcd77b88cc1459fa46f6f4239cb6b02
+msgid "**Salesman**: Optionally filter by assigned internal sales representative."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:111
+#: 41c040eb6fac439a996303575e4ba869
+msgid "**Options**:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:112
+#: bfbbd6769bf44e0b814ab8070ffd9794
+msgid ""
+"**Contact to Remind**: Select the debtor contact point *(defaults to "
+"`Last Reminder`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:113
+#: 1a5547495c6145d3a203a94568f7a466
+msgid ""
+"**Wizard Interface**: Select `One by One` to inspect and customize each "
+"dunning notice draft sequentially before sending, or batch mode."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:114
+#: 53bc55555bce4167800fc74e207b1fde
+msgid ""
+"**Trigger Delay**: Specify the grace period in days following invoice "
+"maturity *(e.g., `0` days)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:115
+#: 6421717e8c334b57b58ebb697e22fcf9
+msgid ""
+"**Minimum Delay Since Last Reminder**: Minimum days required between "
+"sequential reminder notices *(e.g., `5` days)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:116
+#: 1263f121b05f4975bc7ad0df3eccd0e9
+msgid "**Payments Up-to-Date?**:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:117
+#: ee829174b5254ff480bc0cda25e75ad3
+msgid ""
+"Review the verification table listing recent transactions on `Bank` and "
+"`Cash` journals. Confirm that all statement feeds are fully reconciled so"
+" customers who have already paid do not receive erroneous notices."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:119
+#: ea859a1c31994a14a8da7da70ed2979b
+msgid "![Overdue Invoice Remind modal wizard](../media/127.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:119
+#: 85d02255a06c4ac9bb7c201d97e080a8
+msgid "Overdue Invoice Remind modal wizard"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:121
+#: 657be9879499453da4f2a9cd1863f8e4
+msgid "Click the dark blue **Start** button in the lower-left corner:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:122
+#: 41cde01c6fe94a56bb5f8322eef0c39c
+msgid ""
+"CURQ opens the **Overdue Invoice Step** review modal *(in `One by One` "
+"mode)*, aggregating all open overdue invoices for the recipient debtor:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:124
+#: 9e089dce96bc4f908a196c71b0075ad3
+msgid ""
+"![Overdue Invoice Step modal dialog showing overdue invoices table and "
+"reminder email draft](../media/128.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:124
+#: c7f64bc6bef644b1b2bf89532f7a2af7
+msgid ""
+"Overdue Invoice Step modal dialog showing overdue invoices table and "
+"reminder email draft"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:126
+#: 56606e77bd6e486884b651e78dc09569
+msgid ""
+"**Customer & Contact**: Confirms debtor name, invoicing contact, phone, "
+"mobile, and destination email address *(e.g., `email@yourcompany.com`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:127
+#: 0554156c4b8e45f493b5d2021416764e
+msgid ""
+"**New Remind Counter**: Displays the current escalation reminder counter "
+"*(e.g., `1` for first notice, `2` for formal dunning)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:128
+#: d0fde18f5ae54d98a07e445e05c6d94c
+msgid ""
+"**Overdue Invoices Table**: Lists all qualifying overdue invoices *(e.g.,"
+" `INV/2026/00001` and `INV/2026/00002`)* with invoice dates, due dates, "
+"tax-excluded amounts, totals, and residual debt. Additional invoices can "
+"be included using **Add a line**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:129
+#: 3e70e06d64c140efafb56a309a779a25
+msgid ""
+"**Reminder Type & Email Preview**: Displays the transmission channel "
+"*(e.g., `E-mail`)*, `Cc` recipient field, editable subject line *(e.g., "
+"`Payment Reminder n°1`)*, and rich text body embedding the itemized "
+"overdue debt table."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:130
+#: 42834685d64e48b0b9feca9a83bfc801
+msgid "Execute the appropriate action button:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:131
+#: 5ab760f24fca4591a4935c1844cd3357
+msgid ""
+"**Validate**: Sends the customized reminder email with attached invoice "
+"PDFs to the debtor and advances to the next customer in the queue."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:132
+#: de3baddecf424ae5af7312bf87e159fa
+msgid ""
+"**Skip**: Bypasses the current customer without sending a reminder or "
+"incrementing their remind counter, moving to the next debtor."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:133
+#: 790b63ff74eb4d0e869f0cae13926295
+msgid "**Cancel**: Exits the reminder wizard immediately."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:134
+#: 4620d04720604021b21107fe6e341ce8
+msgid ""
+"In the chatter of the overdue invoice, CURQ logs the sent reminder email,"
+" and the **Overdue Reminder** tab updates with the reminder count and "
+"execution date."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:138
+#: 19d7d8db85f54e899d68b931949a8570
+msgid "3. Issue Credit Notes and Process Reversals"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:140
+#: b41e7d46a6ec4b80aa7162016bff9a5f
+msgid "If an invoice contains errors or merchandise is returned after posting:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:142
+#: f54e23ea91454a3291bcd5c28cdd2759
+msgid "Open the posted invoice *(e.g., `INV/2026/00005`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:143
+#: 5c3bcf4bcbdf4d2384b15f28240a889a
+msgid "Click **Credit Note** in the top action bar."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:145
+#: f29b5738513b47d9845f98765501434e
+msgid "![Credit Note popup dialog](../media/008.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:145
+#: c2f4f7098650402f8069cf6f28f80c9a
+msgid "Credit Note popup dialog"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:147
+#: b086766dfb7c4d9e8b4571691096b0b6
+msgid "In the **Credit Note** dialog, complete the reversal details:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:148
+#: 756b7beccfe840848d8ebbfee44f9b5a
+msgid ""
+"**Reason displayed on Credit Note**: Enter the business justification "
+"*(e.g., `Billing adjustment for defective merchandise`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:149
+#: 0e186c94499b40f3ab01bd2eaa5a939f
+msgid "**Journal**: Ensure `Customer Invoices` is selected."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:150
+#: bf3ef5d11eb64acfb9e48e2e2ea290a1
+msgid ""
+"**Reversal date**: Select the date when the credit note should register "
+"in financial reporting."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:151
+#: 5cb4796d48164ea1bd34c0af21906359
+msgid "Choose the appropriate action button:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:152
+#: 72105b7674774ea486bddc8f0746377b
+msgid ""
+"**Reverse**: Generates a confirmed credit note that mirrors and cancels "
+"the original financial entry."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:153
+#: ced8c68f0f834b4880ca331271888691
+msgid ""
+"**Reverse and Create Invoice**: Reverses the current invoice and "
+"immediately opens a new editable draft invoice pre-filled with the "
+"original line items for quick correction and re-validation."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:154
+#: b6617e7955344a97bf6756ff460e77d2
+msgid "**Discard**: Cancels the operation without altering the invoice."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:156
+#: e4d62a9087c14c9f81ce91d1966bacb3
+msgid ""
+"For comprehensive workflows on creating standalone credit notes from "
+"**Customers > Credit Notes**, allocating credit balances, and issuing "
+"monetary refunds, see [**Issue and Manage Customer Credit Notes**](./09"
+"-issue-and-manage-customer-credit-notes.md)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:160
+#: c9dc83c24cb14c14aa527d1c6c9bb25d
+msgid "4. Audit Customers and Product Master Data"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:162
+#: 8cae5e872eca4de5b2182ea27c7d4e5b
+msgid ""
+"Accountants can review customer receivables profiles and catalog tax "
+"assignments directly from the **Customers** dropdown:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:164
+#: e890f654f42640b08a44fd750b747c38
+msgid "**Customers Master Directory (`Customers > Customers`)**:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:165
+#: da62ede7382f4f43b29a2fbead6aa759
+msgid "Navigate to **Customers > Customers**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:166
+#: 23006fd964f0468aa3e69b98e316b9cf
+msgid ""
+"CURQ displays the customer directory filtered by active **Customer "
+"Invoices**:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:168
+#: cedcfe44407543188073dad916afcbdd
+msgid ""
+"![Customers directory kanban view filtered by Customer "
+"Invoices](../media/218.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:168
+#: 8dc49cc7f28b4f439fe6587389c447ae
+msgid "Customers directory kanban view filtered by Customer Invoices"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:170
+#: 99f0ccfce1264a05bc9a2188d4e68e78
+msgid "Each customer card displays real-time commercial indicators:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:171
+#: b897682d98bc4a838f9344dc01ad0b37
+msgid "Open sales orders, delivery slips, and customer invoice counts."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:172
+#: 829e1f8966f94a8d95422c476e71e255
+msgid "Total lifetime billed invoiced value *(e.g., `Acme Technologies: $ 2`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:173
+#: 008f48c5feed40f5953e8cf0886b941d
+msgid ""
+"Click any customer card to review their general ledger receivable "
+"balance, payment terms, and assigned bank accounts."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:175
+#: 5a55d98c1f43415ab01d2a3d832c0721
+msgid "**Product Catalog & Sales Tax Presets (`Customers > Products`)**:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:176
+#: b152bc887677404e9806b75324d7d0aa
+msgid "Navigate to **Customers > Products**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:177
+#: e0a09ba33d5a42ddb818730169733630
+msgid "CURQ displays the commercial product ledger in list view:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:179
+#: 471bdd49a291436f972b4a1072d21e10
+msgid ""
+"![Product catalog list view displaying Sales Price, Sales Taxes, and "
+"Purchase Taxes](../media/217.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:179
+#: e6d225bff8884375a68a6e00f418008c
+msgid ""
+"Product catalog list view displaying Sales Price, Sales Taxes, and "
+"Purchase Taxes"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:181
+#: 724e604e43a4478eb5a7e22de02fb302
+msgid "The catalog list presents pre-configured billing parameters:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:182
+#: d04ea6970207471eb216de602e447821
+msgid ""
+"**Internal Reference**: SKU code *(e.g., `COMM`, `EXP_GEN`, `GIFT`, "
+"`FOOD`, `MIL`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:183
+#: c4515b9018d34c15b49a5942ef2827f3
+msgid "**Name**: Commercial description of the product or service."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:184
+#: 0841cd1954694be6b456679bba8c2712
+msgid "**Sales Price**: Default unit price billed on customer invoices."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:185
+#: 03d4453356b44cb38ba9260b8b7665e4
+msgid ""
+"**Sales Taxes**: Default statutory VAT rule applied during invoicing "
+"*(e.g., `Verkopen - BTW hoog (21%)`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:186
+#: 560ca7818767497fb45daf1f8bd81575
+msgid ""
+"**Purchase Taxes**: Cross-mapped procurement VAT rule *(e.g., `Inkopen - "
+"BTW hoog (21%)`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:190
+#: 34e4e23d5390417cb88801c562b7abc3
+msgid "5. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:192
+#: d8a7d83685314444a3514c8087f45899
+msgid ""
+"**Modifying an Invoice in Draft State**: If an error is spotted before "
+"clicking Confirm, edit quantities, accounts, or pricing directly on the "
+"form. A draft invoice can be cancelled or deleted without affecting "
+"financial reporting or sequence numbering."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:193
+#: a04e5d65fe1b4768a1ad65c71a83e619
+msgid ""
+"**Modifying an Invoice After Posting**: Once confirmed, statutory rules "
+"prevent direct edits to amounts, accounts, or quantities. To correct a "
+"posted invoice, click **Credit Note** to reverse the incorrect entry, "
+"then issue a corrected replacement invoice."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:194
+#: 3ee38f514bad43a7a502a0c1db096621
+msgid ""
+"**Customer Dispute on Partial Quantities**: Do not delete the original "
+"invoice. Issue a partial credit note specifically for the disputed items "
+"or quantity difference, keeping the undisputed portion open for payment."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:195
+#: 99bb65091d5a44bfba9f6bdac4562314
+msgid ""
+"**Tax Mismatch Due to Wrong Fiscal Position**: If tax rates calculate "
+"incorrectly, check the customer's country and tax ID in their contact "
+"record. On draft invoices, select the correct **Fiscal Position** under "
+"the **Other Info** tab to re-trigger automatic tax remapping. To verify "
+"or adapt statutory fiscal position tax mappings, navigate to **Accounting"
+" > Configuration > Fiscal Positions**:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:197
+#: d1b58f7e70364742a113238481103f44
+msgid ""
+"![Fiscal Positions form showing domestic and export tax mapping "
+"rules](../media/080.png) ![Fiscal Positions Account Mapping "
+"tab](../media/081.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:197
+#: f3a3a9adb10c4ded8c4092783756b7bc
+msgid "Fiscal Positions form showing domestic and export tax mapping rules"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:197
+#: e3deb162a683408abe8e03db6c2e86c7
+msgid "Fiscal Positions Account Mapping tab"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:200
+#: b66ac0e1f9544153a0012933181a7bbe
+msgid ""
+"For complete fiscal position configuration specifications, see [**Fiscal "
+"Positions Field Definitions**](../settings-and-fields/02-chart-of-"
+"accounts-and-taxes-field-definitions.md#4-fiscal-positions-field-"
+"definitions)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:204
+#: e692a61e423749aea66e26b5e4d0d536
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:206
+#: 0fe029357d504920be6931ac36fd85d7
+msgid "[Register and Reconcile Payments](./03-register-and-reconcile-payments.md)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:207
+#: 1876ac5fb49c4225ae0b9ed169478596
+msgid ""
+"[Issue and Manage Customer Credit Notes](./09-issue-and-manage-customer-"
+"credit-notes.md)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:208
+#: e69fcca967bc425f835e1d08643b67ca
+msgid ""
+"[Customer Invoice and Vendor Bill Field Definitions](../settings-and-"
+"fields/01-customer-invoice-and-vendor-bill-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:209
+#: e5f8cfb93862468899ce0a58a2970812
+msgid ""
+"[Understanding the Invoice and Bill Lifecycle](../core-concepts/02"
+"-understanding-the-invoice-and-bill-lifecycle.md)"
+msgstr ""
+
+#~ msgid ""
+#~ "Ensure client contact profiles are "
+#~ "established in [**Contacts**](../../Contacts/task-"
+#~ "guides/01-create-and-manage-contacts.md) with"
+#~ " valid billing addresses and tax "
+#~ "identification numbers."
+#~ msgstr ""
+

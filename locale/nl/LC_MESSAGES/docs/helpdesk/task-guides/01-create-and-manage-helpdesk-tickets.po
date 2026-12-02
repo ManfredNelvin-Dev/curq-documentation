@@ -1,0 +1,635 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 23:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:1
+#: 01dcfdcf8d8e433689cc5c90382e319e
+msgid "Create and Manage Helpdesk Tickets"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:3
+#: 496eb7e5590c4d1f994d4e3c0be5bf20
+msgid ""
+"This task guide provides step-by-step procedures for logging, triaging, "
+"assigning, and escalating support tickets in CURQ Helpdesk."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:6
+#: 8cbd6dda9f9c4fe78f3d1833137c4d18
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:7
+#: 7c3daf08a1f1475d9c97480a2c3b5ffb
+msgid "Support Agent or Helpdesk Administrator permissions in CURQ Helpdesk."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:8
+#: 3f2d0fb549b34feab2853b74a46c7039
+msgid ""
+"Customer partner records configured in [**Contacts**](../../contacts"
+"/getting-started/01-create-your-first-contact.md)."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:9
+#: 6fededfb5c0345178f454ce3018cb8bf
+msgid "An active support team configured in **Helpdesk > Configuration > Teams**."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:13
+#: 0d5d1fbd171e4bf7ae6a407c0213dd1d
+msgid "1. Create and Configure Support Tickets"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:15
+#: 0bb5d7182438442581cea117d52638fe
+msgid "1.1 Create a Support Ticket from the Tickets Register"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:17
+#: 2084e5c95899454b96f5cc6f34285b9a
+msgid ""
+"In the top navigation bar, click or hover over **Tickets** to choose the "
+"desired queue:"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:19
+#: a08867a4c9244ba9b197417f34b52fe2
+msgid ""
+"![Helpdesk top navigation bar showing Tickets dropdown with My Tickets "
+"and All Tickets submenus](../media/020.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:19
+#: 7fe610146c68417ab7264c2ef0b3a77e
+msgid ""
+"Helpdesk top navigation bar showing Tickets dropdown with My Tickets and "
+"All Tickets submenus"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:21
+#: 3b86376578594d308bbb631a9b28f61e
+msgid ""
+"**All Tickets**: Opens the full organizational ticket register across all"
+" teams and specialists."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:22
+#: 9b7366d2b9d94453b4bd97dc3e1d47c3
+msgid ""
+"**My Tickets**: Filters the queue strictly to tickets assigned to the "
+"logged-in user profile."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:23
+#: 4c01fd8632fb42f9865c0403124a4c46
+msgid "Click **+ New** in the upper-left action bar."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:24
+#: ba8302031200417f8090a22ed023524b
+msgid "Configure the ticket header:"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:25
+#: 29cabc56b9cd4a19a7407c80701c54d8
+msgid "**Title**: Enter a clear, problem-focused summary."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:26
+#: c36eff67e43444aa89d7c0a226477e0b
+msgid ""
+"**Assigned user**: Delegate to an individual specialist or leave "
+"unassigned for team pool dispatch."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:27
+#: af06fb5b6efe41668159972ef6596a5a
+msgid ""
+"**Priority**: Designate the urgency level using star ratings *(0 stars "
+"for Normal, up to 3 stars for Urgent)*."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:28
+#: 9e900542a2514fcba85011fb8a4ae5db
+msgid ""
+"**Channel**: Select the incoming medium *(e.g., `Email`, `Website Form`, "
+"`Phone`)*."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:29
+#: 8b8036a8b1564046b4959e1fa3537e70
+msgid "Configure customer partner linkage:"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:30
+#: f867a0c7026246868808f91671f8078a
+msgid ""
+"Select the **Contact** or **Partner Name**. CURQ automatically retrieves "
+"their email address."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:31
+#: efb3fdbee28a4301b416f82e1b812ee2
+msgid ""
+"In the **Description** tab, record the technical description, customer "
+"statements, and system logs."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:33
+#: 14e113a4674143448c81e569e267e401
+msgid ""
+"For a detailed explanation of register columns, routing fields, project "
+"linkages, and description notes, see [**Ticket Register List View Columns"
+"**](../settings-and-fields/01-helpdesk-ticket-field-definitions.md#1"
+"-ticket-register-list-view-columns), [**Identification and General "
+"Routing Fields**](../settings-and-fields/01-helpdesk-ticket-field-"
+"definitions.md#21-identification-and-general-routing-fields), "
+"[**Counterparty and Project Linkage Fields**](../settings-and-fields/01"
+"-helpdesk-ticket-field-definitions.md#22-counterparty-and-project-"
+"linkage-fields), and [**Description Tab**](../settings-and-fields/01"
+"-helpdesk-ticket-field-definitions.md#31-description-tab)."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:35
+#: 55cf6949049e4f56964123459bcaf34e
+msgid "Click Save:"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:36
+#: 248ec7febb8d4e00aba454e327e2fe81
+msgid ""
+"CURQ commits the record, logs the creation audit event in the chatter, "
+"and allocates the official ticket sequence *(e.g., `HT00065`)*:"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:38
+#: c805c2176cac4140a0125f85860528ff
+msgid ""
+"![Confirmed ticket HT00065 with assigned sequence number, stage bar, and "
+"audit chatter](../media/006.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:38
+#: d696cf36b0ee4a75a6dd3d84eec4e857
+msgid ""
+"Confirmed ticket HT00065 with assigned sequence number, stage bar, and "
+"audit chatter"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:42
+#: 0b6a67d4f72f44c3aa4e098facd4d925
+msgid "1.2 Claim or Reassign Tickets Using \"Assign to me\""
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:44
+#: 234bd82dc1434089a4333dde2ed2490b
+msgid ""
+"When a ticket is routed to a functional department *(e.g., `Development "
+"Team`)* without an individual specialist assigned, the action bar "
+"dynamically displays the **Assign to me** button:"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:46
+#: a085e67080d84c39b5f549dbbad63310
+msgid ""
+"![Helpdesk Ticket form showing Assign to me smart action button and "
+"chatter assignment audit trail](../media/012.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:46
+#: 1ccdbd2979c344239db6c8a92b137f25
+msgid ""
+"Helpdesk Ticket form showing Assign to me smart action button and chatter"
+" assignment audit trail"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:48
+#: 33bc12a52670495a8b65972d64fb7cf1
+msgid "Open an unassigned ticket *(e.g., `HT00065`)*."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:49
+#: 411e2499c0f945779fc01607618f6af4
+msgid "Observe the top action bar:"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:50
+#: d8cec7cd25ba4c14a846ca806b7a3fc8
+msgid ""
+"Next to **Send Email**, CURQ displays the **Assign to me** button "
+"whenever **Assigned user** is unassigned."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:51
+#: 84f3f8a889834ae4b3cd3c07b2d9f03e
+msgid "Click **Assign to me**:"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:52
+#: ceb76461bdfe4f8f9afd287d9729439b
+msgid ""
+"CURQ immediately assigns your logged-in user profile to the **Assigned "
+"user** field."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:53
+#: ae038f8013c94e40bd95b903d20e16e5
+msgid "The **Assign to me** button disappears from the action bar."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:54
+#: 81a8eff5e0a84545aaf78ee165c51ef1
+msgid ""
+"The right-hand chatter stream records an automated audit entry logging "
+"the assignment change."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:55
+#: ace4c240ab2e49fbba6db90ed3b6461c
+msgid ""
+"If a ticket needs to be released back to the team pool for another "
+"specialist:"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:56
+#: 62f52082b56f4caa871a4a5b02198b66
+msgid "Clear the **Assigned user** field *(set to empty)* and save."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:57
+#: 0cf183b495ca408cb12d80e0ad1f3a04
+msgid ""
+"CURQ logs the unassignment audit event in the chatter stream *(e.g., "
+"`Agent Name -> None (Assigned user)`)* and immediately re-enables the "
+"**Assign to me** button."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:61
+#: 203b5c6e172245c093078963d0823baf
+msgid "1.3 Link Development Projects and Tasks"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:63
+#: ade7cdb77d4e4a9d8ac114bef58d8ca7
+msgid "When remediation requires software bug fixes or technical development:"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:65
+#: 84c1b0cafa4c461a8aadcb7160acbd72
+msgid "On the ticket form, locate the **Project** field."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:66
+#: 6e05f4e18a6a401f862dab7f759b164e
+msgid "Select the relevant project workspace *(e.g., `Development`)*."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:67
+#: 3ca49ec0142545afb9adc268a795c010
+msgid ""
+"In the **Task** field, select or create a project task *(e.g., `Frontend "
+"development`)*."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:68
+#: 367b22bf059d4180afe2ed31dd4cc190
+msgid ""
+"Optional: Assign a project **Milestone** to lock remediation to a "
+"specific software release."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:72
+#: aa529440b77e4498b0f0611dad6f5cb8
+msgid "1.4 Cross-Reference Related Tickets"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:74
+#: e9f8542e6a8646a9a2ba1dfb4af4f228
+msgid "To group duplicate inquiries or multi-customer outages:"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:76
+#: 30320652e5434cbfa02c3c67c4191ad7
+msgid "Open the primary parent ticket."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:77
+#: 5a70b5bebbb34c6db80e8e01b790b548
+msgid "Select the **Related tickets** tab."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:78
+#: 7a60bd7ba5904327b908ba7b6655493c
+msgid "Click **Add a line**."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:79
+#: 8dd05fd7ca42422a810c9d33947678ac
+msgid "Select the duplicate or related ticket from the register dropdown."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:80
+#: 3fa285dc31884d69b9b7839ca4eb2617
+msgid "Click Save. The chatter records the linkage for audit tracking."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:84
+#: 9a9ca90c09d54710bfbb9bdbd987dbbc
+msgid "2. Track Progression and Advance Lifecycle Stages"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:86
+#: cd465d3297f34bcf9749b23889f7af12
+msgid "2.1 Monitor Stage Progression and Timestamps"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:88
+#: 4f9a199503bb4dc0ab1c84427d238f88
+msgid "Select the **Other Information** tab."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:89
+#: 9beb6905aece4896aed537188ec572ed
+msgid "Inspect the operational SLA timestamps:"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:90
+#: bf2d847e5e42414bbcbe823ef3a21919
+msgid "**Last Stage Update**: Reflects when the stage was modified."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:91
+#: 8bedc352a64d4b87b049d06b704935ff
+msgid "**Assigned Date**: Records the initial user allocation."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:92
+#: 338740f1eb264a62a5bad82fb60b1ed5
+msgid "**Closed Date**: Auto-populates when moving the ticket to resolved status."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:94
+#: 65ac7cc321854cff9dc7f7b002cff64d
+msgid ""
+"For a detailed explanation of lifecycle audit timestamps, stage "
+"transition timers, and terminal resolution states, see [**Ticket "
+"Lifecycle Stages Data Dictionary**](../settings-and-fields/01-helpdesk-"
+"ticket-field-definitions.md#5-ticket-lifecycle-stages-data-dictionary)."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:98
+#: 6a8f4638761e4e2b9b6b9d24ca8e4cbf
+msgid "2.2 Advance Tickets Across Lifecycle Stages"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:100
+#: 335251ab97d04525b7e167c6a3cf2201
+msgid ""
+"Tickets can be advanced either by dragging cards across columns on the "
+"central **Tickets** Kanban board or directly from the ticket status bar:"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:102
+#: 8d03ffbbb9f94d70b309f360b5c78d1d
+msgid ""
+"![Helpdesk Tickets Kanban board showing all 6 lifecycle stages and "
+"resolved ticket card in Done](../media/016.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:102
+#: 09986527d1fc44158795b21c1de75631
+msgid ""
+"Helpdesk Tickets Kanban board showing all 6 lifecycle stages and resolved"
+" ticket card in Done"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:104
+#: 1d0e7346a15b414a8b5e6723daae8162
+msgid "Open the active ticket *(e.g., `HT00065`)*."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:105
+#: de38944a051e4662a3901b45e827717c
+msgid "Review the stage status bar in the upper-right corner:"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:106
+#: b366c814f75c4f0cab9c1e757641f0f6
+msgid ""
+"**Stage Duration Timer**: Displays elapsed hours spent in the active "
+"stage *(e.g., `New 18h`)* to guide SLA adherence."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:107
+#: b058f8ff4d484b1c8a458e180a534788
+msgid "Advance the ticket as remediation progresses:"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:108
+#: 509d9a46adf041818ba3ee10b6c5df89
+msgid "Click **In Progress** when actively working on diagnosis or code fixes."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:109
+#: 48305df842884023b22987da50c4b727
+msgid "Click **Awaiting** if waiting on additional client information or logs."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:110
+#: 3e509e0408bb49afb59f1f84210483c7
+msgid "For terminal resolution:"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:111
+#: e0196e41936d4060afb1205021d91100
+msgid ""
+"Click the three dots **`...`** button on the stage bar to open the final "
+"stage menu:"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:113
+#: 52fd7e88aacc4f5c8883397bf5a070c7
+msgid ""
+"![Helpdesk ticket stage dropdown menu displaying terminal stages Done, "
+"Cancelled, and Rejected](../media/008.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:113
+#: 756ed62cf60d472a9c638ba2176f8d13
+msgid ""
+"Helpdesk ticket stage dropdown menu displaying terminal stages Done, "
+"Cancelled, and Rejected"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:115
+#: 3dd6f20381a54cd3b183643cce0df094
+msgid ""
+"**Done**: Select when the issue is verified and solved. Triggers customer"
+" satisfaction surveys and closure notification emails when enabled:"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:117
+#: 59c35e9333bb440186228c4b7b915caf
+msgid ""
+"![Resolved Helpdesk ticket HT00065 in Done stage with automated customer "
+"closure notification and audit chatter](../media/015.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:117
+#: bac2ac87ef334163bbbfbf4069ba6b13
+msgid ""
+"Resolved Helpdesk ticket HT00065 in Done stage with automated customer "
+"closure notification and audit chatter"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:119
+#: d141b94ce0704e2eb7966e662c851670
+msgid ""
+"**Cancelled**: Select if the customer resolved the issue independently or"
+" withdrew the ticket."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:120
+#: a65f6e2cc1a7439daf0cac6fca948558
+msgid "**Rejected**: Select if the ticket is duplicate, spam, or out-of-scope."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:124
+#: ba3c9f2c809d4a2caaf7fa6d2a81e3b8
+msgid "3. Filter Personal Workload Using \"My Tickets\""
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:126
+#: 8fcc9070e4064f08a45aa18a18387841
+msgid ""
+"To focus exclusively on inquiries assigned to your internal user profile "
+"without department noise:"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:128
+#: 136aa6a6a68a4a80b7ff78b24169d74b
+msgid ""
+"![Helpdesk My Tickets personal view showing personal ticket "
+"queue](../media/018.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:128
+#: a110419133594a83afc42b61aa4c8690
+msgid "Helpdesk My Tickets personal view showing personal ticket queue"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:130
+#: 7263bd5277e84fe1b04d928f92fe04de
+msgid "In the top navigation bar, select **Tickets > My Tickets**."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:131
+#: deb2330107cd48d9b02d3f09c4a96aaf
+msgid ""
+"CURQ filters the active Kanban board to show only tickets where "
+"**Assigned user** matches the currently logged-in user profile."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:132
+#: 5d0011dc877147a0ac8708874381f390
+msgid ""
+"If no tickets are currently assigned to you *(as seen above)*, CURQ "
+"presents the empty state prompting ticket creation or claiming from team "
+"pools."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:133
+#: 7233e634041c4f97b09daf16b4f05fb3
+msgid ""
+"When tickets are assigned to you, you can drag and drop cards across "
+"stage columns directly from this personal queue."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:137
+#: 64b243995c8a4778b68cefa2a47ed59d
+msgid "4. Edge Cases & Troubleshooting"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:139
+#: aee76d955f77414ea5bbf069d7fbdbb4
+msgid ""
+"**Missing Customer Email**: If customer automated replies bounce, verify "
+"that the **Email** field on the ticket header matches a valid address. "
+"Updating the email on the ticket updates future communications without "
+"altering the contact master card."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:140
+#: cefa892f75234993bde650aeb7aea29f
+msgid ""
+"**Unassigned Ticket Backlog**: Monitor tickets where **Assigned user** is"
+" blank by filtering the register by `Unassigned` to ensure response times"
+" meet team SLAs."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:141
+#: 8437d9de8adb4dfc9e4ae7cb949c8af6
+msgid ""
+"**Accidental Stage Move**: If a ticket was moved to Closed prematurely, "
+"click the target stage in the status bar *(e.g., `In Progress`)* to "
+"reopen the ticket and reset the closed date."
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:145
+#: e12e69fe22c046bcbe46d451c913c4bf
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:147
+#: b8d98f05f0ba45a0bf739ea039b9f1b1
+msgid ""
+"[Log and Resolve Your First Helpdesk Ticket](../getting-started/01-log-"
+"and-resolve-your-first-helpdesk-ticket.md)"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:148
+#: c38a39c73dd6460c8a56e5e8ac841796
+msgid ""
+"[Navigate and Use the Helpdesk Dashboard](./02-navigate-and-use-the-"
+"helpdesk-dashboard.md)"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:149
+#: 9b9628f77e9545aba1c65e16eb06c5f9
+msgid ""
+"[Helpdesk Ticket and Register Field Definitions](../settings-and-"
+"fields/01-helpdesk-ticket-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:150
+#: 3a10d5fef7294e5da66122fa0287b622
+msgid ""
+"[Understanding Ticket Lifecycle and Routing](../core-concepts/01"
+"-understanding-ticket-lifecycle-and-routing.md)"
+msgstr ""
+
+#~ msgid ""
+#~ "Customer partner records configured in "
+#~ "[**Contacts**](../../Contacts/getting-started/01-create-"
+#~ "your-first-contact.md)."
+#~ msgstr ""
+

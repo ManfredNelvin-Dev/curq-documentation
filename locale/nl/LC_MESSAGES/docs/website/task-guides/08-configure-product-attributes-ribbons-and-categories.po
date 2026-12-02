@@ -1,0 +1,1294 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 23:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:1
+#: ff16263b486e4351a06b1f379cbfdfbe
+msgid "Configure Product Attributes, Ribbons, and Categories"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:3
+#: 055a5699b46642f8819936dbc8924f69
+msgid ""
+"This guide covers organizing the public storefront catalog using "
+"eCommerce product categories, promotional ribbons, attribute filters, and"
+" combo choices."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:5
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:256
+#: 48f3d5a441fe433bbee7d989bace6c80 c37d3f37a4e744898342e3281b533d4d
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:6
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:257
+#: 267adb5e256f48e99fb5c790da153c1f 715687c288794d729109bbd1a3b306e0
+msgid "Active user account with **Website / Administrator** rights."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:7
+#: 505fb4ecddf44da1be3fb347bce6f6e6
+msgid "Defined catalog products and active eCommerce storefront in CURQ."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:9
+#: 491db8d0b0374d3d98696c3f9da344e3
+msgid ""
+"**Warning (Configuration Advisory):** Modifying eCommerce catalog and "
+"attributes requires administrative privileges. Because misconfiguration "
+"can lead to operational disruptions or workflow errors, configuration by "
+"a user administrator with the assistance of an authorized CURQ advisor or"
+" consultant is advised."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:14
+#: dda6c894347344bb95fff682c2f297cd
+msgid "1. Website Catalog Configuration"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:16
+#: 7b27f48972934bcfa41323e1ebb8c6ed
+msgid ""
+"While general product settings (such as cost, invoicing policies, and "
+"warehouse routes) are managed in standard sales catalogs, website "
+"merchandising rules are configured under **eCommerce** > **Products**."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:18
+#: 962154335c7d4b60b4b4930b084322e1
+msgid ""
+"**Master Catalog & Inventory**: For setting up product templates, "
+"variants, and stock tracking, see [**View All Products**](../../sales"
+"/task-guides/06-configure-products-and-variants.md)."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:19
+#: 1afc404b35ca42e0aed9ee53a1623cf4
+msgid ""
+"**Frontend Pages & SEO**: For product page URLs, SEO metadata, and "
+"frontend layout editing, see [**Products & Courses Management**](./06"
+"-publish-and-manage-products-and-courses.md)."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:21
+#: 22df601a4276431b948bf1eb0f14e780
+msgid "1.1 Products & Website Visibility"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:23
+#: cff874c9ebbe4acb831f3895098c1d99
+msgid ""
+"In product list views, the **Is Published** column is read-only and "
+"displays whether an item is active online without permitting inline "
+"edits."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:25
+#: 682b28522bde42ff8a138b6ee4310888
+msgid ""
+"![Products catalog in Kanban card view showing default Published "
+"filter](../media/073.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:25
+#: c00f54c7a8f34a3caca28c5e009ed015
+msgid "Products catalog in Kanban card view showing default Published filter"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:27
+#: 7b041d5fbc784540aea4b5a8eae668e5
+msgid "You can publish or unpublish a product using either of two methods:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:29
+#: ebd2250f4cb6440a9f3ef560140a5ffe
+msgid "**From the Product Form**:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:30
+#: 4f58dc1db24f4b79ab7dd75b406b4aca
+msgid ""
+"In the top administrative bar, click **eCommerce** > **Products** > "
+"**Products**."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:31
+#: aa98eb8866434e3b9a142e0e681452b7
+msgid ""
+"*Catalog Search Tip*: This view filters for **Published** products by "
+"default. If your product is currently unpublished, remove the "
+"**Published** filter chip from the search bar to locate it."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:32
+#: e25938d84ff94eecbae9db75621005c2
+msgid "Click on the product row to open its form view."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:33
+#: 31e07ecf99874d03897feccc74151823
+msgid "Switch to the **Sales** tab."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:34
+#: 278c8b7827d646cf8a06ecac0a8761dd
+msgid "Under the **Ecommerce Shop** section:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:35
+#: 66e6662f586942f79a9ef1f5a0405252
+msgid ""
+"**Is Published**: Check this box to make the product visible to shoppers "
+"in `/shop`. Uncheck it to hide the product from the public catalog."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:36
+#: a452b6a30c2b43e38d4e48e344d72b74
+msgid ""
+"**Website**: Leave blank to publish across all websites, or select a "
+"specific website domain in multi-website databases."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:38
+#: e9695bbe4b40494fba16cc2df28b03ef
+msgid ""
+"![Product form Sales tab highlighting the Is Published checkbox under "
+"Ecommerce Shop](../media/074.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:38
+#: 7191bafee8764cafbd0cdf929e3f5b0b
+msgid ""
+"Product form Sales tab highlighting the Is Published checkbox under "
+"Ecommerce Shop"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:40
+#: 8b6e8532721b4df4b19fba475202b4c4
+msgid "**From Product Pages Kanban View**:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:41
+#: a63940d274d041778b650276db7c2e18
+msgid "In the top administrative bar, click **Site** > **Products**."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:42
+#: ddf5155135344d779ecfda2d8c9b3473
+msgid "Click the **Kanban view** switcher icon in the upper-right corner."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:43
+#: 3b673c2e31cf4d3492d672fd84de6ad1
+msgid ""
+"On the target product card, click the interactive **Published / Not "
+"Published** toggle switch in the footer to change its status instantly "
+"without opening the product form."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:45
+#: 9502e98308f943f19097e158441673cc
+msgid ""
+"![Product Pages Kanban view highlighting the interactive footer "
+"publication toggle](../media/075.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:45
+#: ae57e7553bf24413b9a88b9cef83d378
+msgid ""
+"Product Pages Kanban view highlighting the interactive footer publication"
+" toggle"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:47
+#: f22c3fdc65be4fafa6f02fdcb2f120d6
+msgid "1.2 Product Merchandising & Media"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:49
+#: 19e713e35c2a4711bcf7a9a6721507eb
+msgid ""
+"When editing a product (**eCommerce** > **Products** > **Products**), "
+"configure promotional presentation and upselling rules across the "
+"**General Information** and **Sales** tabs:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:51
+#: 8ed1cfb38a3040588624beb2374c60d2
+msgid ""
+"For comprehensive field definitions, upsell mechanisms, and media "
+"specifications, see [**Website Page, Product, and Reporting Field "
+"Definitions**](../settings-and-fields/05-website-page-product-and-"
+"reporting-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:53
+#: a2bf5763f54f475584dca2bb9dfb1455
+msgid ""
+"![Product form Sales tab overview showing merchandising configuration "
+"options](../media/076.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:53
+#: 987020c0168944dfb847f87918aa523f
+msgid ""
+"Product form Sales tab overview showing merchandising configuration "
+"options"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:55
+#: 0cc00cf9be9c4d8dbe9baab133261ed8
+msgid ""
+"**Compare to Price** (`General Information` tab): Set an original "
+"baseline price to display a strikethrough comparison *(e.g., ~~$120~~ "
+"$99)*, visually highlighting promotional discounts to shoppers."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:56
+#: 0984bb2dc4c440b09d2a604bd91a1288
+msgid ""
+"**Alternative Products** (`Sales` tab > **Upsell & Cross-sell**): Select "
+"related products to display as recommendations at the bottom of the "
+"product detail page under *\"Alternative Products\"*."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:57
+#: 2b0ba2e6631647ef97be474e0fab6726
+msgid ""
+"**Accessory Products** (`Sales` tab > **Upsell & Cross-sell**): Select "
+"add-on items suggested in the shopping cart pop-up drawer when customers "
+"add this item to their cart."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:59
+#: 6a29cbdefdec44d68525a9f64ee4f130
+msgid ""
+"![Product form highlighting Upsell and Cross-sell fields for Optional, "
+"Accessory, and Alternative products](../media/077.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:59
+#: aa0c3573dc704f59b0275fc77112eb22
+msgid ""
+"Product form highlighting Upsell and Cross-sell fields for Optional, "
+"Accessory, and Alternative products"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:61
+#: 26efb33bb7824d98a0621f28ffc0c155
+msgid ""
+"When shoppers add items with configured optional or accessory products to"
+" their cart, CURQ displays a configuration modal showcasing available "
+"add-ons directly before checkout:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:63
+#: a2e45e4550ec40119fb27b96e8e2df20
+msgid ""
+"![Configure your product cart modal showing available optional add-on "
+"products](../media/078.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:63
+#: e23b7ac6a1ff42cebd90609e6611aefc
+msgid ""
+"Configure your product cart modal showing available optional add-on "
+"products"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:65
+#: 65d254712cab441ea5422ff94fbe00ed
+msgid ""
+"**eCommerce Media** (`Sales` tab > **eCommerce Media**): Click **Add "
+"Media** to upload additional high-resolution images or embed video links "
+"for the product page image gallery."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:67
+#: e2383acf593a429dbdd3e17d8587761f
+msgid ""
+"![Product form highlighting the Add Media button under eCommerce "
+"Media](../media/079.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:67
+#: 3c11e6595f3942c5af45a63909511fbb
+msgid "Product form highlighting the Add Media button under eCommerce Media"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:69
+#: 8c14421880454fda94055e0c07279ace
+msgid ""
+"**eCommerce Description** (`Sales` tab > **Ecommerce Description**): "
+"Enter formatted rich-text marketing copy to showcase product "
+"specifications and features directly on the `/shop` product page."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:71
+#: dc919256fdf44845b314ddbea0ba38b3
+msgid ""
+"![Product form highlighting the rich-text eCommerce Description "
+"field](../media/080.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:71
+#: 801bd5273cd948f59aeed51e54bec5e9
+msgid "Product form highlighting the rich-text eCommerce Description field"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:73
+#: 3afb131d51704cc88fd85c576cc1608d
+msgid "1.3 Pricelists & Web Pricing Rules"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:75
+#: 0420f3382a234b13b7f5bf9d0adf3820
+msgid ""
+"General pricelist creation, pricing formulas, and wholesale tiers are "
+"managed in Sales; for complete setup instructions, see [**Configuring "
+"Pricelists and Pricing Rules**](../../sales/task-guides/08-configure-"
+"pricelists-and-pricing-rules.md)."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:77
+#: 99c722f1c62a4265abae3f140a5bc3e0
+msgid ""
+"Under **eCommerce** > **Products** > **Pricelists**, view and configure "
+"website-specific pricing rules:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:79
+#: 4301cd95b5ed4a8380385183bed44d31
+msgid ""
+"For pricelist parameters, promo code syntax, and multi-currency rules, "
+"see [**Website Page, Product, and Reporting Field Definitions"
+"**](../settings-and-fields/05-website-page-product-and-reporting-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:81
+#: c6df4d7722a8442f83309481448ba669
+msgid ""
+"![Pricelists list view showing pricelist names, country groups, "
+"selectable flags, and assigned websites](../media/081.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:81
+#: 5e3d34a8ce804511b39a0da66c2962aa
+msgid ""
+"Pricelists list view showing pricelist names, country groups, selectable "
+"flags, and assigned websites"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:83
+#: dddc4e90a6394dda9ec9e68a42700578
+msgid ""
+"Open any pricelist to configure options under the **Price Rules** and "
+"**Ecommerce** tabs:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:85
+#: 9220353e6d494f34a8a7c0660e255a2d
+msgid ""
+"**Price Rules Tab**: Define percentage discounts, formula margins, or "
+"fixed prices for specific products or entire catalogs:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:87
+#: 936f35ec5b1a48ccb58ba18be43a691e
+msgid ""
+"![Pricelist form Price Rules tab showing percentage discount rules "
+"applied to products](../media/082.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:87
+#: f5cc48da8b2745eb8762c569fccfa04d
+msgid ""
+"Pricelist form Price Rules tab showing percentage discount rules applied "
+"to products"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:89
+#: de2913cfd81d44e2811a11f03a43dfb3
+msgid "**Ecommerce Tab**:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:90
+#: 779cac40560e46d6887f353af50b7b6f
+msgid ""
+"**Website**: Restrict the pricelist to a specific website domain, or "
+"leave blank to make it available across all websites."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:91
+#: 6d23da91a706439cbf5069ca92073c06
+msgid ""
+"**Selectable**: Enable this option to let online shoppers manually choose"
+" this pricelist from the website currency and pricing dropdown menu."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:92
+#: 1d27c9315e4249ada6e12bb2617ae2c0
+msgid ""
+"**Code / E-commerce Promotional Code**: Enter a promotional code *(e.g., "
+"`EU`)* that automatically activates this pricelist when entered during "
+"online checkout or visited via promotional link."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:94
+#: 288b90022c744a558feedbb054050be4
+msgid ""
+"![Pricelist form Ecommerce tab showing Website domain restriction, "
+"Selectable toggle, and promotional code](../media/083.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:94
+#: c5010da93b634c82a1f74bb8b615d5c2
+msgid ""
+"Pricelist form Ecommerce tab showing Website domain restriction, "
+"Selectable toggle, and promotional code"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:96
+#: 832f2b8b08e6493da7ea876026131945
+msgid "1.3.1 Shopper Experience with Selectable Pricelists and Promo Codes"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:98
+#: 07a1077df6af49b799c32161990edc27
+msgid ""
+"**Selectable Pricelist Dropdown**: When **Selectable** is enabled, "
+"shoppers can switch pricing and currencies from the dropdown located on "
+"the catalog page or individual product pages:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:100
+#: 4ba75f56563b41eeb475a7e4eb21909e
+msgid ""
+"![Store catalog page on website highlighting the selectable pricelist "
+"dropdown menu](../media/084.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:100
+#: 3bbe5e15cfea41aeb1cfa7906e7247cd
+msgid ""
+"Store catalog page on website highlighting the selectable pricelist "
+"dropdown menu"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:102
+#: bbba5f9199e7471b8dfdaa9198beb075
+msgid ""
+"![Product detail page on website highlighting the selectable pricelist "
+"dropdown menu](../media/085.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:102
+#: cd016a20b773429ebd4d4a7a187f6ce8
+msgid ""
+"Product detail page on website highlighting the selectable pricelist "
+"dropdown menu"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:104
+#: 6444dddbfef14e219675e34f78d5655e
+msgid "**Applying Promotional Codes at Checkout**:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:105
+#: ad8cb516c7ca44138ee8369a3fb1c581
+msgid "Standard catalog orders display regular base pricing:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:107
+#: 811a9744fbab422898be5f965e3d7df8
+msgid ""
+"![Website checkout order overview showing standard catalog pricing before"
+" promotional code](../media/086.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:107
+#: 4d1a6623d68749f18244c8611531665f
+msgid ""
+"Website checkout order overview showing standard catalog pricing before "
+"promotional code"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:109
+#: 35861595b4f243a4954579f4dfe6e365
+msgid ""
+"When shoppers enter the promotional code into the **Gift card or discount"
+" code** field and click **Apply**, CURQ recalculates the order lines "
+"using the discount rules defined on the pricelist:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:111
+#: 853f206c038d466cb86a20b4688b850f
+msgid ""
+"![Website checkout order overview with promotional code EU applied "
+"showing discounted order totals and loyalty reward](../media/087.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:111
+#: 07a6219262da4308b095d13ba7438ce8
+msgid ""
+"Website checkout order overview with promotional code EU applied showing "
+"discounted order totals and loyalty reward"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:113
+#: cd33bbb6f03943b4849d610fc8599a43
+msgid "2. eCommerce Categories"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:115
+#: dd8c0827ed40438ea6bbb4facf27fc8a
+msgid ""
+"Organize how items are grouped and navigated in your online store "
+"(`/shop`):"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:117
+#: 0f59c1037dae49819ad3635933f16d98
+msgid ""
+"For category hierarchy settings and navigation properties, see [**Website"
+" Page, Product, and Reporting Field Definitions**](../settings-and-"
+"fields/05-website-page-product-and-reporting-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:119
+#: fdb0e608a80e426a90f160c45c9ccdb3
+msgid ""
+"In the top administrative bar, click **eCommerce** > **Products** > "
+"**eCommerce Categories**."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:121
+#: 2dd1f4d89731446db529fbf03b80e0c9
+msgid ""
+"![eCommerce Categories list view showing category hierarchy with New "
+"button highlighted](../media/088.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:121
+#: 0a69a0a32d7849efbcf7c3917f5d7882
+msgid ""
+"eCommerce Categories list view showing category hierarchy with New button"
+" highlighted"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:123
+#: 90aaf5c1c8cb4d3f9a4fa1bf47f79367
+msgid "Click **New** to create a category, or select an existing one to edit."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:124
+#: 30a0af0681bd413a8051356e47591e21
+msgid "Configure category settings:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:125
+#: 9cad130f341848ee9801b75c1a38bdb8
+msgid "**Category Image**: Upload an image or icon representing the category."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:126
+#: 3106fd926d6f44899cda1fa84361dd1c
+msgid ""
+"**Name**: Enter the category title displayed in store navigation *(e.g., "
+"`Desks`)*."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:127
+#: a2e0bea1291046ef8c75f30ef3468ae9
+msgid ""
+"**Parent Category**: Select a parent category to create nested "
+"hierarchical menus and breadcrumbs."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:128
+#: 8f1240674eef4078a4b963e62d26fa52
+msgid ""
+"**Website**: Restrict the category to a specific website, or leave blank "
+"to display across all websites."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:129
+#: 22128e90e0a7404fb0b789b072f254f3
+msgid ""
+"**Description**: Enter promotional or informational text displayed on the"
+" category browsing page."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:131
+#: 482056dc618c46fb9ca5dbb5ec1df123
+msgid ""
+"![eCommerce Category form view showing name, parent category, website "
+"scoping, and category image](../media/089.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:131
+#: 1d0bc00d75314d0d97a6c85fdfd97267
+msgid ""
+"eCommerce Category form view showing name, parent category, website "
+"scoping, and category image"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:133
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:228
+#: 3bbc64c95bdc46b784c630044426eb0e c6e0d61a487347d9b18f73c8c64fcae4
+msgid "Click **Save**."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:134
+#: 3fbbda2e706b405fb4c826825cb4699e
+msgid ""
+"**Assigning to Products**: Open any product (**eCommerce** > **Products**"
+" > **Products**), switch to the **Sales** tab, and select one or more "
+"categories in the **Categories** field under **Ecommerce Shop**. Items "
+"immediately appear in those category navigation aisles on your website "
+"(`/shop`)."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:136
+#: b594e09a454a45e696c3c14ec163f59e
+msgid ""
+"![Product form Sales tab highlighting the Categories dropdown selection "
+"under Ecommerce Shop](../media/090.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:136
+#: db7bdf4a220c4a0f84f3c0d73f64c37a
+msgid ""
+"Product form Sales tab highlighting the Categories dropdown selection "
+"under Ecommerce Shop"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:138
+#: f81a994709e346bf9e6fe6b877b38c20
+msgid "3. Attributes, Combo Choices, and Tags"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:140
+#: 476e041e3275445bb42792e09c342adf
+msgid ""
+"General variant attributes, combo choices, and product tags are managed "
+"in Sales; for complete setup instructions, see [**Configuring Product "
+"Attributes and Variants**](../../sales/task-guides/06-configure-products-"
+"and-variants.md), [**Combo Choices Setup**](../../sales/task-guides/10"
+"-configure-product-combos.md), and [**Product Tags Setup**](../../sales"
+"/task-guides/07-configure-product-categories-and-tags.md)."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:142
+#: 356663671ffe47aa83a454b3986354e5
+msgid ""
+"Under **eCommerce** > **Products**, configure variant options, bundling, "
+"and catalog tags with website-specific settings:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:144
+#: 9fda26836bda48a79a1bc57249be625b
+msgid "3.1 Attributes (`eCommerce > Products > Attributes`)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:146
+#: 16f9a459f6e34e6fb47956b09ab448d7
+msgid "Configure product attributes and their visibility in the online store:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:148
+#: ea02a465e78e4f7b85e12ed52629e7e9
+msgid ""
+"For attribute display types, facet visibility modes, and ribbon styling "
+"options, see [**Website Page, Product, and Reporting Field Definitions"
+"**](../settings-and-fields/05-website-page-product-and-reporting-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:150
+#: 206aa563170344e0a646bcfd44810deb
+msgid ""
+"![Attributes list view showing attribute names, eCommerce categories, "
+"display types, and filter visibility](../media/091.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:150
+#: 5f5628f0c957451482726bc9a7a0670a
+msgid ""
+"Attributes list view showing attribute names, eCommerce categories, "
+"display types, and filter visibility"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:152
+#: 84689624b62a4ca5a4ab92f84eda92e0
+msgid "Open an attribute to configure its website controls:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:154
+#: 86def3ca9f8a42d1918214c40a96521c
+msgid "**eCommerce Filter**:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:155
+#: 2fab0314244043bb81e6551a5aaf6618
+msgid ""
+"Set to **Hidden** to keep the attribute selectable on individual product "
+"pages while hiding it from the `/shop` sidebar filter list:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:157
+#: 51acec47c6674376b7f71d8f0c96d574
+msgid ""
+"![Attribute form for Color showing eCommerce Filter set to "
+"Hidden](../media/092.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:157
+#: 99a437d7810840ef84e5a86271458cad
+msgid "Attribute form for Color showing eCommerce Filter set to Hidden"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:159
+#: 2551a111f7da47bfaeaa2bf9b1e32d69
+msgid ""
+"Set to **Visible** *(default)* to include the attribute as an interactive"
+" filtering facet in the `/shop` sidebar:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:161
+#: 3d8ce53099984a2e9eb2903d334f4f53
+msgid ""
+"![Attribute form for Color showing eCommerce Filter set to Visible and "
+"assigned eCommerce Category](../media/093.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:161
+#: a8998ae2d7de4ad99a4afc2112029a64
+msgid ""
+"Attribute form for Color showing eCommerce Filter set to Visible and "
+"assigned eCommerce Category"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:163
+#: 4395b9682cd442838fc392c2e61bd248
+msgid ""
+"**eCommerce Category**: Assign an attribute category *(such as `General "
+"Features` or `Dimensions`)* to group related attributes into structured "
+"sections on the product comparison page (`/shop/compare`) and the "
+"frontend specifications table."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:165
+#: 28c8d8da10794a43bd37a6aa7af61536
+msgid "3.2 Shopper Experience with Attribute Filters"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:167
+#: 2598e04927c04c79b07a73ed5e2c7348
+msgid ""
+"When attributes are set to **Visible**, shoppers can filter catalog "
+"products directly from the left sidebar on `/shop`:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:169
+#: 77807b0a99684018a5c17f4fc0efe5f4
+msgid ""
+"![Store catalog page on website showing the left sidebar attribute "
+"filters with Color swatches visible](../media/094.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:169
+#: ccd1acd94bdd48a1be2cbbf54e0ec7e1
+msgid ""
+"Store catalog page on website showing the left sidebar attribute filters "
+"with Color swatches visible"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:171
+#: 80cc5b069c444c34b3c4173eaafeb6ed
+msgid ""
+"Selecting an attribute facet immediately refines the displayed product "
+"catalog:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:173
+#: fea83ed63e27490cbe6dc6507fa600d5
+msgid ""
+"![Store catalog page on website showing active Color filter and filtered "
+"product results](../media/095.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:173
+#: bd95492e4b96404ab57c0eba8a14bb05
+msgid ""
+"Store catalog page on website showing active Color filter and filtered "
+"product results"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:175
+#: 2e99b386f11c41e29916f23e42648e84
+msgid "3.3 Combo Choices (`eCommerce > Products > Combo Choices`)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:177
+#: 89c732c9b76d49588694bace9023d177
+msgid ""
+"Group complementary products into combo choices or packaged sets for "
+"promotional website ordering:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:179
+#: 319d58f3a5ad4bc3aca8cdb873fef585
+msgid ""
+"![Combo Choices list view showing configured combo options and item "
+"counts](../media/096.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:179
+#: 84c4f0d818634d01a44025f6caf3709d
+msgid "Combo Choices list view showing configured combo options and item counts"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:181
+#: f3078cd31081430d9b7327479cb1d029
+msgid ""
+"Click **New** or open an existing combo choice to configure the bundled "
+"product lines and extra prices:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:183
+#: 8f26ea09cc7a466bad562dd61abfeaa9
+msgid ""
+"![Combo Choice form view for Desks Combo showing bundled product "
+"lines](../media/097.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:183
+#: c3db5db83e8e4874a75614307780a390
+msgid "Combo Choice form view for Desks Combo showing bundled product lines"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:185
+#: 1e0a3239775c4f8db0c5163bdf892086
+msgid ""
+"When ordering a combo product online, shoppers can customize each bundle "
+"selection in a dedicated modal:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:187
+#: c4cdc1fb2650445490d38c05b7010098
+msgid ""
+"![Frontend combo product selection modal showing configurable item "
+"choices](../media/098.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:187
+#: 22de4b21ca7b43fdb1ce43710312482b
+msgid "Frontend combo product selection modal showing configurable item choices"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:189
+#: 0f6e3a72d97b40f5ab3aba3f0215d898
+msgid "3.4 Product Tags (`eCommerce > Products > Product Tags`)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:191
+#: 5bfee2586ad44c93bb0f6d31439e782e
+msgid ""
+"Create searchable tags to classify catalog items and showcase badge "
+"highlights on website product cards:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:193
+#: e886844d4e12410e9603ff4a306a2444
+msgid ""
+"![Product Tags list view showing tag names, template counts, and variant "
+"assignments](../media/099.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:193
+#: c5e503aed46c4b15a928aea540b2c871
+msgid ""
+"Product Tags list view showing tag names, template counts, and variant "
+"assignments"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:195
+#: 2ecde52feebb488aa237aa09d7876909
+msgid "Open a tag to configure its website display options:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:197
+#: bd74ff75323041cdb10e0ba0b0a87957
+msgid ""
+"**Visible on eCommerce**: Check this box to display the tag badge on "
+"website product cards and product pages. Uncheck to keep the tag strictly"
+" internal."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:198
+#: bf40edd9822f4452af74c3a6e92624e0
+msgid ""
+"**Color / Image**: Choose a badge color or upload a custom image/icon "
+"badge *(uploading an image overrides the badge color on the website)*."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:200
+#: 0e157031427a4d8999f7ae8b569d2f34
+msgid ""
+"![Product Tag form view for Phone highlighting Visible on eCommerce "
+"checkbox, Color picker, and custom Image upload](../media/100.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:200
+#: a40dca56ead246f8b3e6c082f36dd359
+msgid ""
+"Product Tag form view for Phone highlighting Visible on eCommerce "
+"checkbox, Color picker, and custom Image upload"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:202
+#: 758baa6ff36a4618b829bfde345c96aa
+msgid "When enabled, tag badges display directly on the website product page:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:204
+#: 95ad03bdf50b4921bdf684a8d29e1365
+msgid ""
+"![Product detail page on website highlighting the Phone tag "
+"badge](../media/101.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:204
+#: ff82b4f25f8d4fc3ab65f602c021805c
+msgid "Product detail page on website highlighting the Phone tag badge"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:206
+#: 32a8fd3628644fce873ab9943b75f80a
+msgid ""
+"Online shoppers can also use tags as filtering facets in the store "
+"sidebar:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:208
+#: 0c58a977b70c4ebf8dba95b7d6f6b40e
+msgid ""
+"![Store catalog page on website highlighting the sidebar Tags filter with"
+" Phone selected](../media/102.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:208
+#: 07d5d3197165427f97f192ae36a10148
+msgid ""
+"Store catalog page on website highlighting the sidebar Tags filter with "
+"Phone selected"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:210
+#: 713420b7f22e454aaf170e3cd753061a
+msgid "4. Product Ribbons"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:212
+#: 6e6ddf348f7747bc8c55073f69c971e2
+msgid ""
+"Highlight specific items on the website with visual badge ribbons *(such "
+"as \"Sale\", \"New!\", \"Sold out\", or \"Out of stock\")*:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:214
+#: 49d89cb7e9d1485593e657e9a46302fb
+msgid "4.1 Defining Ribbons"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:216
+#: 8feb1abd55bd4e2cbc086aa8da4cdb39
+msgid ""
+"In the top administrative bar, click **eCommerce** > **Products** > "
+"**Product Ribbons**."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:218
+#: 4461d7c768ce491e9840795776f476cd
+msgid ""
+"![Product Ribbons list view showing existing ribbon badges, positions, "
+"text colors, and background colors](../media/103.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:218
+#: 3cfdeae5a5164ff4b68fd720a3838c4c
+msgid ""
+"Product Ribbons list view showing existing ribbon badges, positions, text"
+" colors, and background colors"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:220
+#: 67efaf30b8a54cf98c2cd38d825286c3
+msgid "Click **New** to define a ribbon badge:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:221
+#: b9a917e2df364d068fb605baf9277a0c
+msgid ""
+"**Ribbon Name**: Enter the text displayed directly on the badge *(e.g., "
+"`Sale`, `New!`, `Featured`)*."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:222
+#: 7840117d86374111887b2f5ae259bf1e
+msgid ""
+"**Position**: Choose **Left** or **Right** to control badge placement on "
+"the product card."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:223
+#: d8ae7f3250f1499c83bac76004501280
+msgid ""
+"**Background Color**: Select the badge background color using the color "
+"picker *(defaults to black `#000000`)*."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:224
+#: e3442c140e3a4f8990b14ca9608f7cb6
+msgid ""
+"**Text Color**: Select the text font color using the color picker "
+"*(defaults to white `#FFFFFF`)*."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:226
+#: d8cea07d3d334d6cbcb381122977c9ca
+msgid ""
+"![Product Ribbon form view for New! showing Left position, white text "
+"color, and blue background color](../media/104.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:226
+#: b3865840ea6546b4bbae5499b4ccc7f5
+msgid ""
+"Product Ribbon form view for New! showing Left position, white text "
+"color, and blue background color"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:230
+#: 3957c6f27d634e7a90b572784c3ca7a6
+msgid "4.2 Applying a Ribbon to a Product"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:232
+#: 266f7a1a8dc341f3888fa790fdf02f10
+msgid ""
+"Ribbons cannot be assigned inline from backend list views (the product "
+"list view is read-only for ribbons, and the backend form view hides the "
+"field behind Developer Mode)."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:234
+#: 8b9bef068bc447659800dea228b80b48
+msgid "To apply a ribbon to a product as a standard user:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:236
+#: b7677944a8984a47a46ff57ea88cb119
+msgid "Open the website store catalog by navigating to `/shop`."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:237
+#: 1e47f3bf468c46918bf0e0794ea099b6
+msgid "Click **Edit** in the top navigation bar to open the website builder."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:238
+#: 702fd92af2e04ac7a6cbe4ddf5284ea4
+msgid "Click on the product card inside the catalog grid (`#products_grid`)."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:239
+#: 19af404e5d424fa9ba0dc1cf0cd812b7
+msgid ""
+"In the right-hand **Customize** sidebar under product options, click the "
+"**Ribbon** dropdown."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:241
+#: b05ba0397e5e4680b9f1b484b8155750
+msgid ""
+"![Website editor on shop catalog grid highlighting product card selected "
+"and Ribbon dropdown option](../media/105.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:241
+#: 1a473df60c9245eb9c7bf52e1581217c
+msgid ""
+"Website editor on shop catalog grid highlighting product card selected "
+"and Ribbon dropdown option"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:243
+#: e79c91b961914076b773104acdb88e94
+msgid ""
+"Select the desired ribbon *(such as `Sale`, `New!`, `Sold out`, or `Out "
+"of stock`)*, or choose **None** to remove an assigned ribbon."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:244
+#: 254bca6c98f94ea387131afcf1fbeb71
+msgid ""
+"You can also click the **`+`** (create) button next to the dropdown to "
+"define and style a new ribbon directly from the sidebar."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:246
+#: 5c359e8c02974c67b16223535387338e
+msgid ""
+"![Website editor sidebar showing Ribbon option set to New! with edit and "
+"create buttons](../media/106.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:246
+#: 4cab21744cc1456ca9c05301b5e75957
+msgid ""
+"Website editor sidebar showing Ribbon option set to New! with edit and "
+"create buttons"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:248
+#: 7b951f9f6c674df39878d9f53f8b6980
+msgid ""
+"Click **Save** in the top bar. The ribbon badge immediately displays on "
+"the product card:"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:250
+#: 983167cdd6f3486886e18e52a3e0b6bb
+msgid ""
+"![Store catalog page on website showing product card with New! ribbon "
+"badge displayed](../media/107.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:250
+#: 8cdf7a1f2e764fc99c59d4d7180d3d06
+msgid ""
+"Store catalog page on website showing product card with New! ribbon badge"
+" displayed"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:252
+#: 49c0cd1531544bf3bf8a9ae609abfea4
+msgid ""
+"*(Note: In the backend, the `Ribbon` field on the product template form "
+"view is restricted to Developer Mode. When Developer Mode is active, the "
+"Ribbon field appears under the **Sales** tab > **Ecommerce Shop** "
+"section).*"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:254
+#: 4a65a8d788d543e1a75bbafa91be4ddc
+msgid ""
+"![Product form in Developer Mode highlighting the Ribbon field under "
+"Ecommerce Shop](../media/108.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:254
+#: 10a9722ef3a643ca998658a3d7ea0aea
+msgid ""
+"Product form in Developer Mode highlighting the Ribbon field under "
+"Ecommerce Shop"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:258
+#: 614fc8bab05f4b5da61ccd94124c7fff
+msgid "Configured base system records and access permissions."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:262
+#: fcd2aa3176ae4934bf05a91ab45dc251
+msgid ""
+"**Tip (Advised Settings):** Enable multi-attribute storefront filtering "
+"(e.g., Size, Color) and limit promotional badges (e.g., 'Sale', 'New') to"
+" active promotions."
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:266
+#: d11cd0067482401695efccfe27748487
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:268
+#: bd740c0bd74c431a9c3735300bec01db
+msgid ""
+"[Publish and Manage Products and Courses](./06-publish-and-manage-"
+"products-and-courses.md)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:269
+#: 7eb32453d9a647fd9bac54b0e479e848
+msgid ""
+"[Configure Discounts, Loyalty Programs, and Gift Cards](./09-configure-"
+"discounts-loyalty-and-gift-cards.md)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:270
+#: 7c4c391a77664f0a91c2304f74876716
+msgid ""
+"[Website Page, Product, and Reporting Field Definitions](../settings-and-"
+"fields/05-website-page-product-and-reporting-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:271
+#: e92ba841de3f456c9b6eb9da2c867015
+msgid ""
+"[eCommerce Shop and Checkout Settings](../settings-and-fields/02"
+"-ecommerce-shop-and-checkout-settings.md)"
+msgstr ""
+
+#~ msgid ""
+#~ "**Master Catalog & Inventory**: For "
+#~ "setting up product templates, variants, "
+#~ "and stock tracking, see [**View All "
+#~ "Products**](../../Sales/task-guides/06-configure-"
+#~ "products-and-variants.md)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "General pricelist creation, pricing formulas,"
+#~ " and wholesale tiers are managed in"
+#~ " Sales; for complete setup instructions,"
+#~ " see [**Configuring Pricelists and Pricing"
+#~ " Rules**](../../Sales/task-guides/08-configure-"
+#~ "pricelists-and-pricing-rules.md)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "General variant attributes, combo choices, "
+#~ "and product tags are managed in "
+#~ "Sales; for complete setup instructions, "
+#~ "see [**Configuring Product Attributes and "
+#~ "Variants**](../../Sales/task-guides/06-configure-"
+#~ "products-and-variants.md), [**Combo Choices "
+#~ "Setup**](../../Sales/task-guides/10-configure-product-"
+#~ "combos.md), and [**Product Tags "
+#~ "Setup**](../../Sales/task-guides/07-configure-product-"
+#~ "categories-and-tags.md)."
+#~ msgstr ""
+

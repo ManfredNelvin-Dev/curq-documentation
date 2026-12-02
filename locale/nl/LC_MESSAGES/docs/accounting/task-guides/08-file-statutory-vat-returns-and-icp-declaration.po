@@ -1,0 +1,713 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 23:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:1
+#: 9b3ce3b235fd4d35afff5f01dbe9f698
+msgid "File Statutory VAT Returns and ICP Declaration"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:3
+#: 9c306e81013b4e00a998935017c0fffe
+msgid ""
+"Generate periodic Dutch VAT returns (*Omzetbelasting / BTW-aangifte*), "
+"audit statutory tax boxes (Rubrieken 1 t/m 5), drill down into underlying"
+" invoices, incorporate late-posted transactions, generate EU Intra-"
+"Community Transactions (*ICP-opgave*), and finalize tax periods in CURQ "
+"Accounting."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:6
+#: 0205b52c70544fdbbdd13af98c970b72
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:7
+#: 0e4927e8a0114592b303a85c8d1bffe7
+msgid ""
+"Ensure all customer invoices and vendor bills for the reporting period "
+"are posted to the general ledger with assigned tax grids *(e.g., `+1a`, "
+"`+3a`, `5b`)* mapped in **Accounting > Configuration > Taxes**:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:9
+#: 948cd3f21d234863a7447ee32db8b8f0
+msgid ""
+"![Tax Definition tab showing VAT distribution accounts and statutory tax "
+"grids](../media/074.png) ![Tax Advanced Options tab showing tax labels, "
+"country, and presentation settings](../media/075.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:9
+#: 93b44ac244794f9987f43106515d6864
+msgid ""
+"Tax Definition tab showing VAT distribution accounts and statutory tax "
+"grids"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:9
+#: ef8fdeda23a34e32b0065f0b82b90a5b
+msgid ""
+"Tax Advanced Options tab showing tax labels, country, and presentation "
+"settings"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:12
+#: 1c0e65800e434d42a6b79f9141fe8a91
+msgid ""
+"For complete tax computation algorithms and tax grid mapping "
+"specifications, see [**Tax Configuration Field Definitions"
+"**](../settings-and-fields/02-chart-of-accounts-and-taxes-field-"
+"definitions.md#2-tax-configuration-field-definitions)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:13
+#: 30d1406c34564132b6751df4cf0e8fd0
+msgid ""
+"Confirm that foreign EU business customers have verified VAT "
+"identification numbers in [**Contacts**](../../contacts/task-guides/01"
+"-create-and-manage-contacts.md)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:14
+#: 3abedd1081544bd5aad78df45273c158
+msgid ""
+"Verify your user account has **Billing Administrator** or **Accountant** "
+"access rights in CURQ."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:18
+#: 8d364ce58b0b437294db2c1eb2d19c4a
+msgid "1. Statutory VAT Return Filing Workflow"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:20
+#: 62d4b34f00da4f768e7cc2ce3e30ea45
+msgid "1.1 Initialize a New Period VAT Return (NL BTW Statement)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:22
+#: f2f20d69fa774cb58fe8e0e0f6ae9f39
+msgid "Open the **Accounting** application from your main dashboard."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:23
+#: bb0002e3de614548a7a028fb600b2399
+msgid "In the top navigation bar, select **Reporting > NL BTW Statement**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:25
+#: 5b11575c45004ebf9cc1d24843de8a0d
+msgid ""
+"![NL BTW Statement list view with Create new document "
+"prompt](../media/082.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:25
+#: 72cbfff512b0420dbacc7fd2836af2db
+msgid "NL BTW Statement list view with Create new document prompt"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:27
+#: 50fd7f97d3284796abb91619df3f2fdd
+msgid "In the upper-left action bar, click the blue **+ New** button."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:29
+#: 082c6a2ae5a8474c96c8ef5cd0a818e0
+msgid "![Draft NL BTW Statement creation form](../media/083.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:29
+#: cab9881496dc442d80b7fe103d79c5fd
+msgid "Draft NL BTW Statement creation form"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:31
+#: a48801a357f8423db9ad19aaec1546ea
+msgid "Configure the statement header fields:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:32
+#: 415c40ba242e43dc9c71227b82279021
+msgid ""
+"**Tax Statement Title**: CURQ auto-populates the name based on company "
+"and dates *(e.g., `Company Name: 2026-01-01 2026-12-31`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:33
+#: 468ad617d9814b108383a96b8dacafcf
+msgid ""
+"**NL Tax Invoice Basis**: Checkbox to enforce the Dutch statutory invoice"
+" accounting rule (*factuurstelsel*), calculating taxes by invoice date."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:34
+#: 39b5001939664566868477b7ff526f97
+msgid ""
+"**Date range / Date**: The reporting interval. Leaving the default full-"
+"year boundaries (`01/01/2026` to `12/31/2026`) or selecting a specific "
+"quarter/month."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:35
+#: e5ca0b3d954f44f59451f45a24d651dd
+msgid "**Currency**: Transaction currency (`EUR`)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:36
+#: 6da05db37739448395a4f90008288f6e
+msgid "Notice that the document begins in the **Draft** lifecycle state."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:40
+#: eac7a61a7b7c4252806789b24117c763
+msgid "1.2 Compute Statement Lines and Populate Statutory Tax Boxes"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:42
+#: 45a8ae3fded14e0b9ea1cd2b005a4694
+msgid ""
+"Under the **BTW Statement** tab, click the blue **Update** button "
+"*(located inside the table or on the top action bar)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:44
+#: f681e51f45eb42f6961fcb693801b9f9
+msgid ""
+"![Calculated Dutch VAT statement showing Rubrieken 1 through "
+"3](../media/084.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:44
+#: 0a6321c3005e4e1ea0a831306bb2dbf5
+msgid "Calculated Dutch VAT statement showing Rubrieken 1 through 3"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:46
+#: 6386814828564dbbb16e60ec8ef935ff
+msgid ""
+"CURQ evaluates all posted moves and allocates figures into official Dutch"
+" Tax and Customs Administration (*Belastingdienst*) declaration boxes:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:47
+#: ae13783debcf4550962c870f96973da2
+msgid "**Rubriek 1: Leveringen en/of diensten binnenland (Domestic Supplies)**:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:48
+#: 03f269e6e4794e65b62ec27c2b07ae7f
+msgid ""
+"**`1a Leveringen/diensten belast met hoog tarief`**: Reflects domestic "
+"high VAT rate sales. In our live records, shows **Turnover** = `€ 273.20`"
+" and **VAT** = `€ 57.37`."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:49
+#: 2665634eeac74c00aed86b3aa3a3c5b9
+msgid ""
+"**`1b` / `1c` / `1d` / `1e`**: Low rate (9%), other rates, private use "
+"adjustments, and zero-rated domestic sales."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:50
+#: dcf6fb63121842bfbeb57422eaaf7b04
+msgid "**Rubriek 2: Verleggingsregelingen (Domestic Reverse Charge)**:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:51
+#: 34545a0cb541404e9be6069238688c91
+msgid ""
+"**`2a`**: Domestic transactions where tax liability is shifted to the "
+"buyer."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:52
+#: c847fd06a7fc4b76ab605fd7c4f1e324
+msgid ""
+"**Rubriek 3: Leveringen naar het buitenland (Outbound Cross-Border "
+"Supplies)**:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:53
+#: 439c2acb4bfc4f4cbc5506d2018ce1df
+msgid ""
+"**`3a Leveringen naar landen buiten de EU`**: Non-EU export sales (0% "
+"VAT). In our live records, shows **Turnover** = `€ 1,244.00`."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:54
+#: abc4700165064e5991c9ecfe9338dcb4
+msgid ""
+"**`3b`**: Intra-Community Deliveries (ICL) to VAT-registered buyers in "
+"other EU member states."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:55
+#: de2c72bb586f4deb8a8cd93456196749
+msgid "**`3c`**: Distance sales and installation services within the EU."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:57
+#: e0199d1e9e544ccb8c178e4a89f6f41e
+msgid "Scroll down in the table to review acquisitions and final tax settlement:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:59
+#: cf560b8e22364de59d4deda5f603fb00
+msgid ""
+"![Calculated Dutch VAT statement scrolled down showing Rubriek 4 and "
+"Rubriek 5 settlement](../media/085.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:59
+#: 3837ccfb42594dfd9638c4d8c5b4d854
+msgid ""
+"Calculated Dutch VAT statement scrolled down showing Rubriek 4 and "
+"Rubriek 5 settlement"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:61
+#: 211b94469d71479a8767ed00bc310cde
+msgid "**Rubriek 4: Prestaties vanuit het buitenland (Inbound Acquisitions)**:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:62
+#: b05a949d46eb4abfbcbffc943be40ac8
+msgid ""
+"**`4a Verwerving uit landen buiten de EU`**: Non-EU vendor purchases "
+"subject to import reverse charge (**Turnover** = `€ 99.00`, **VAT** = `€ "
+"20.79`)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:63
+#: 601f3b5c9c8243e8a839546a49faa82c
+msgid "**`4b`**: Intra-Community Acquisitions (ICA) from EU member states."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:64
+#: 93b32ec9bbde48bcb79378b7c3ebee05
+msgid "**Rubriek 5: Eindberekening (Final Tax Calculation)**:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:65
+#: da74a11a5fc34747b3d8a439181acd2e
+msgid ""
+"**`5a Verschuldigde omzetbelasting`**: Total output VAT payable across "
+"rubrieken `1a` through `4b` (`€ 57.37 + € 20.79 = € 78.16`)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:66
+#: c6e638c17840437a8d86223c5ef3bfe3
+msgid ""
+"**`5b Voorbelasting`**: Input VAT paid on vendor bills and operational "
+"costs deductible against output tax (`€ 272.79`)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:67
+#: 38e9189bd50e40fabe1b85d81e62bb7d
+#, python-brace-format
+msgid ""
+"**`5c Subtotaal`**: Net balance before small business adjustments: "
+"$\\text{5a} - \\text{5b} = € 78.16 - € 272.79 = \\mathbf{-€ 194.63}$."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:68
+#: 17e260af0e2c4da5a469b8eb88eb5838
+msgid "**`5d`**: Small business scheme (*KOR*) deduction."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:69
+#: ee96f671bca3424b957d4e9a7863a7e3
+msgid ""
+"**`5g Total (5c + 5d)`**: Final net monetary settlement (**`-€ "
+"194.63`**). A negative figure confirms a statutory refund claim from the "
+"Belastingdienst."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:73
+#: eac4e312ca90452692c7b4886f0af253
+msgid "1.3 Audit Line Details via Transaction Drill-Down"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:75
+#: 7ce663de0b614583b2484abff49b02ca
+msgid ""
+"Before submitting returns to the tax office, verify the individual "
+"journal items contributing to any box:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:77
+#: d75ee3b07b06468597e5def2de2b917c
+msgid ""
+"Locate any populated tax row *(e.g., `1a Leveringen/diensten belast met "
+"hoog tarief`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:78
+#: e80c1b260d11499b82c38170a2713ba8
+msgid ""
+"Click the small **magnifying glass icon** next to the Turnover or VAT "
+"figure."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:80
+#: a223162511354dab8293b5fa767a62df
+msgid ""
+"![Journal items drill-down for Box 1a showing contributing customer "
+"invoices](../media/086.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:80
+#: 530ddf515b724f2a85ab80ff7d60ca48
+msgid "Journal items drill-down for Box 1a showing contributing customer invoices"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:82
+#: 9f573c4c34e047a08d1de213d47d43d5
+msgid "CURQ opens the underlying **Journal Items** table:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:83
+#: 9592cbc38f424a2fa6836b4ec807b255
+msgid ""
+"`INV/2026/00001` (`John Doe`): `Fair Phone 5 (Black)` credited to "
+"`8001010` = `€ 209.00`."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:84
+#: 01cc395ff92a4ae4b318712d6db20430
+msgid ""
+"`INV/2026/00002` (`John Doe`): `Aanbetaling van 30,00%` credited to "
+"`8001010` = `€ 64.20`."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:85
+#: 3e0398a3a73941548cab4d9c5b8d31b8
+msgid ""
+"**Total Credit Movement**: Strictly equals the `1a` Turnover of **`€ "
+"273.20`**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:86
+#: 6ef0642f2bd741e9bccf87951f1fcc11
+msgid ""
+"In the top breadcrumb navigation bar, click the statement name to return "
+"to the form."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:90
+#: 6daadac8abc34ab19d154da49354b474
+msgid "2. Handle Late-Posted Historical Transactions"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:92
+#: 07e6c577233b43759abab78041f0b1a7
+msgid ""
+"When vendor bills or sales invoices belonging to an earlier, already "
+"closed tax period are recorded late, Dutch tax law allows declaring them "
+"in the subsequent regular VAT return if the net annual tax correction "
+"does not exceed **€ 1,000**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:94
+#: 47fadeca902b4e4aa0d5cd59de83c279
+msgid "In the open statement, click the **Past Undeclared Moves** tab."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:96
+#: 93b8ac252fdc480282fa1ad4ede85e5f
+msgid ""
+"![Past Undeclared Moves tab with From Date filter and late move selection"
+" table](../media/087.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:96
+#: a93aff2045d1416d91c0b6f1600e4f74
+msgid ""
+"Past Undeclared Moves tab with From Date filter and late move selection "
+"table"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:98
+#: a7a9984228c74c0cb19356218e0d696d
+msgid ""
+"In the **From Date** field, select the historical scan date *(e.g., "
+"`10/01/2025`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:99
+#: feec208079b048c6947eb2628d07c996
+msgid ""
+"CURQ queries all moves posted after the prior period was closed that "
+"carry prior transaction dates."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:100
+#: 27e5f4814f64472ea6693d53b9fd0d06
+msgid ""
+"Review columns: `Date`, `Number`, `Journal`, `Partner`, `Untaxed Amount`,"
+" `Tax`."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:101
+#: 1844b77d8c1740b384e212cdd0142aa9
+msgid ""
+"Check **Include in VAT** on eligible rows, then return to the **BTW "
+"Statement** tab and click **Update** to absorb them into the current "
+"declaration."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:105
+#: aea3aa4c5ec5432cb103394d05691fd9
+msgid "3. Review and Validate the EU ICP Declaration"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:107
+#: 81b57853a85b4d648f65548308984a7c
+msgid ""
+"Companies delivering goods or providing B2B services to clients in other "
+"EU member states must submit an **Intra-Community Transactions "
+"Declaration** (*Opgaaf intracommunautaire prestaties - ICP*)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:109
+#: 8d31fedb29314159b0c85373b38e5ae1
+msgid "Click the **ICP Statement** tab."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:111
+#: 4396308e889741cabe41d0a3a4ef6bb5
+msgid ""
+"![ICP Statement tab showing EU intra-community partner "
+"lines](../media/088.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:111
+#: 851365d2f33e420c89711dda5d571fac
+msgid "ICP Statement tab showing EU intra-community partner lines"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:113
+#: fabc1a2bbccf4300be1c2282d1887040
+msgid "Review the cross-border lines:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:114
+#: c6b9bec1ea1d4212a76529a4c428eb16
+msgid "**Partner**: Corporate name of the EU customer."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:115
+#: 7e243b9d6ecd41558612971496e52786
+msgid ""
+"**Country Code**: 2-letter member state ISO code *(e.g., `BE`, `DE`, "
+"`FR`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:116
+#: 16e279a74bd0479bb2bb233e872c410d
+msgid "**Format Vat**: European VAT identification number."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:117
+#: 5f65c57d141248dfb7f1be93523dc826
+msgid ""
+"**Amount Products**: Net goods turnover delivered under intra-community "
+"rules *(matching Rubriek `3b`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:118
+#: aa530d5149ee400fb8586e00ae008674
+msgid ""
+"**Amount Services**: Net cross-border professional services turnover "
+"*(matching Rubriek `3b`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:119
+#: 719dc09d46684c4eadda58f344f4e765
+msgid ""
+"Confirm the **Total ICP amount** matches the total intra-community "
+"revenue reported in the main statement."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:123
+#: 33b7e8b8d7a943f29870edd54e3f158c
+msgid "3.1 Post, Export, and Finalize the Tax Return"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:125
+#: cfdd7d303dec408e9bf70b17e9c6e0e6
+msgid "In the top action bar, click the **Post** button."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:127
+#: 67eadf955a394c81b10ffd9a512a93d1
+msgid ""
+"![Posted statement showing Date Posted and Finalize "
+"button](../media/089.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:127
+#: f3b2ff48c73149a5912b4f0716779a94
+msgid "Posted statement showing Date Posted and Finalize button"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:129
+#: 8413bd200a674d48a8fb8c0693010014
+msgid "The document advances from **Draft** to **Posted**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:130
+#: e798101da67e4ce1ae8708d7305490af
+msgid "CURQ records the **Date Posted** timestamp (`10/29/2026 13:28:10`)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:131
+#: 40f32f7ec62345759727004feab759d1
+msgid "The **Past Undeclared Moves** tab is permanently locked."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:133
+#: 541a6dd2be844ad4962326a281997e11
+msgid "Generate official statutory files:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:134
+#: 5e998fc998d9445a82d6f7b5111b2a82
+msgid "Click the **gear icon** next to the title and hover over **Print**:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:136
+#: 951ddb570071478799e2211b3d560258
+msgid ""
+"![Print menu with statutory PDF and Excel export "
+"options](../media/090.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:136
+#: cfd0553cb3e34002a243dd76657eed60
+msgid "Print menu with statutory PDF and Excel export options"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:138
+#: 468b12a7fedd41e29a9a2d114e13d448
+msgid "**`NL Tax Statement`**: Statutory VAT summary PDF for corporate records."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:139
+#: 0b44eec6e55449fdbf30915104f49812
+msgid ""
+"**`NL Tax Statement XLS export`**: Comprehensive multi-tab spreadsheet "
+"detailing all statutory boxes and transaction references for external "
+"auditor verification."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:140
+#: 9da0456de52a440f9ca0e4269ac12e39
+msgid "**`NL ICP Statement`**: Official EU Sales Listing PDF summary."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:141
+#: 7a5be39a696944338eb6476c33e8050f
+msgid ""
+"**`NL ICP Statement XLS export`**: ICP spreadsheet export for digital tax"
+" portal uploading."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:143
+#: 747d71e4c5184d52a28aff6b0fa7c355
+msgid ""
+"Log in to the **Belastingdienst Zakelijk Portal** (or file through "
+"standard Digipoort tax accounting software) and enter the figures from "
+"boxes `1a` through `5g` and the ICP statement."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:144
+#: dc9f8cc693424ffe9a804fd7d69f8206
+msgid ""
+"After receiving confirmation from the tax authority, return to CURQ and "
+"click the green **Finalize** button in the top action bar:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:145
+#: 7cbeb9f7113f40fbaf060ae565ba5431
+msgid "The statement transitions to **Final** status."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:146
+#: 2313dbdf4d9d4dd28fb568c9e4169eb5
+msgid ""
+"The accounting tax period is permanently closed and protected against "
+"unauthorized retroactive modifications."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:147
+#: 9e391a16901041eeaadb460d5ed94d08
+msgid ""
+"In the top navigation bar, select **Accounting > Lock Dates** and advance"
+" the **Tax Return Lock Date** to the final date of the declared period to"
+" prevent any subsequent transactions from impacting filed tax boxes *(see"
+" [**Manage Lock Dates and Fiscal Year-End Closing**](./12-manage-lock-"
+"dates-and-fiscal-year-end-closing.md))*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:151
+#: cd3c0f3a4a804a5982988be40fff9639
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:153
+#: b8168fd3ae5740a79de9b0bc99c4cffc
+msgid ""
+"[Statutory Tax Statement and ICP Field Definitions](../settings-and-"
+"fields/03-statutory-tax-statement-and-icp-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:154
+#: cc5336e1cd064dd79ad47a87d3b40389
+msgid ""
+"[Chart of Accounts, Taxes, and Journals Field Definitions](../settings-"
+"and-fields/02-chart-of-accounts-and-taxes-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:155
+#: 22f829c061a6436ca4e6be8ad7e53697
+msgid ""
+"[Export Statutory Tax Auditfiles (XAF 3.2)](./16-export-statutory-tax-"
+"auditfiles.md)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:156
+#: 60dd1b5886b1410e8ec4387243988690
+msgid ""
+"[Manage Lock Dates and Fiscal Year-End Closing](./12-manage-lock-dates-"
+"and-fiscal-year-end-closing.md)"
+msgstr ""
+
+#~ msgid ""
+#~ "Confirm that foreign EU business "
+#~ "customers have verified VAT identification "
+#~ "numbers in [**Contacts**](../../Contacts/task-"
+#~ "guides/01-create-and-manage-contacts.md)."
+#~ msgstr ""
+

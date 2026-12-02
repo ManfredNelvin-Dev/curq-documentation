@@ -1,0 +1,746 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 23:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:1
+#: 97e042b7505c476898d85d94f1f9136c
+msgid "Register and Reconcile Payments"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:3
+#: e6569a067e0548d79e7185c69919f603
+msgid ""
+"Record incoming customer receipts, execute outgoing supplier "
+"disbursements, process batch SEPA payment orders, allocate advance "
+"payments, and understand the transition from \"In Payment\" to \"Paid\" "
+"in CURQ Accounting."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:6
+#: df0d51281a764e0bb8e54d531d4eda69
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:7
+#: 31fe9fa09c894b45bbdc0e12b84c3822
+msgid ""
+"Validate the corresponding customer invoices in [**Create and Validate "
+"Customer Invoices**](./01-create-and-validate-customer-invoices.md) or "
+"vendor bills in [**Create and Process Vendor Bills**](./02-create-and-"
+"process-vendor-bills.md)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:8
+#: 6c48b196a1d640f9a111750a314a2501
+msgid ""
+"Verify that bank and cash journals *(e.g., `Bank`, `Cash`)* are "
+"configured with active accounts in your chart of accounts."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:9
+#: d0c8a5653ad249058159b746de6bdd69
+msgid ""
+"For electronic vendor disbursements, verify that the vendor profile "
+"contains a valid IBAN/BIC in [**Contacts**](../../contacts/task-guides/01"
+"-create-and-manage-contacts.md)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:13
+#: 59d133ab16154ebeadf8f2ebadb60447
+msgid "1. Direct Payment Registration on Documents"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:15
+#: f284686e18f04ce38db829af5321216e
+msgid "1.1 Register an Incoming Customer Payment Directly from an Invoice"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:17
+#: b852ca085bf94a2783055329fd4c0f73
+msgid "When a customer pays an invoice by wire transfer, cash, or credit card:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:19
+#: 7ad23dbed17a406aa04e50f450d837c7
+msgid ""
+"Open the posted invoice in **Customers > Invoices** *(e.g., "
+"`INV/2026/00005`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:20
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:46
+#: ad2e1e433cb14d148dfef5551f263ef1 b23983f324ad424ea5711363dfae0f3c
+msgid "In the upper-left action bar, click **Pay**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:21
+#: 2d3c71d8eb3e4e2f8ceb694731598d02
+msgid "In the **Pay** dialog, review and configure the payment details:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:22
+#: a221eefbc9ed4dd0b1b6e24d2bdd1771
+msgid ""
+"**Journal**: Select the bank or cash journal receiving the funds *(e.g., "
+"`Bank`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:23
+#: 076292ef48544c018e30dcc3be58bdb6
+msgid ""
+"**Payment Method**: Select the payment mechanism *(e.g., `Manual "
+"Payment`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:24
+#: 21a993d4a6c14ffa94e74bc5c7e5c9c0
+msgid ""
+"**Recipient Bank Account**: Your company bank account receiving the "
+"deposit."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:25
+#: 7d51c0ecf6974b43b23c0ce764db1d36
+msgid ""
+"**Amount**: Defaults to the full invoice balance *(e.g., `€ 199.00`)*. "
+"Adjust this amount if recording a partial payment."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:26
+#: 08b175bd02984a3ab944d97aec349c3d
+msgid ""
+"**Payment Date**: Specify the date funds arrived in your bank account "
+"*(e.g., `10/26/2026`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:27
+#: 1480863ad4a14c11829204281ad7ed99
+msgid ""
+"**Memo**: Automatically populated with the invoice number *(e.g., "
+"`INV/2026/00005`)* for audit traceability."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:29
+#: f0e1685f668e4efab33e2e673303d6ec
+msgid ""
+"![Register Payment modal with journal selection and "
+"amount](../media/005.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:29
+#: 5c42d37aec8f40adb01ea96e9270af8a
+msgid "Register Payment modal with journal selection and amount"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:31
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:60
+#: 94955dfd036643e68a716002f3a09779 d89d82f3130a4c42a1bc7643d6c77ac0
+msgid "Click **Create Payment**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:32
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:61
+#: 4797c4b18678452fa8a6bbe1e619cc5d 4ff17c6476fe464baadeb61c18ff57a3
+msgid "Observe the document updates:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:33
+#: e4669713acf94c078fd740fbe29917e7
+msgid "A green **IN PAYMENT** banner appears in the upper right of the invoice."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:34
+#: 7e79600ea874429da8503cebb507abff
+msgid ""
+"A **Payments** smart button appears at the top right of the form linking "
+"to the registered payment entry."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:35
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:64
+#: 43b1397acc1f4398870a1c2ff5a25ee9 476b87d3a64045399e88fa357b03b9aa
+msgid ""
+"In the right-hand chatter stream, an audit log records the transition: "
+"`Payment Status: Not Paid -> In Payment`."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:37
+#: 666147c6eed5461f8a2a5ad8cb6f1b33
+msgid ""
+"![Customer invoice in In Payment state with payment "
+"counter](../media/006.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:37
+#: 94c2084423ef48f9a23e2f5a99e49e07
+msgid "Customer invoice in In Payment state with payment counter"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:41
+#: ad0d50f370c341c1af16c03fab46a9a0
+msgid "1.2 Register an Outgoing Vendor Bill Payment Directly from a Bill"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:43
+#: cc2e93abaa07400c93469610b92ba84c
+msgid ""
+"When paying an individual supplier invoice via direct bank transfer or "
+"manual disbursement:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:45
+#: bfe25eb3fe624139971f9722fca20219
+msgid ""
+"Open the posted vendor bill in **Vendors > Bills** *(e.g., "
+"`BILL/2026/10/0001`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:48
+#: d43961a28e024c219ccc0fc9ff467cd0
+msgid ""
+"![Posted vendor bill showing Pay and Add to Payment Order "
+"buttons](../media/014.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:48
+#: 07a738df5b544d109ef1ec0336a9c657
+msgid "Posted vendor bill showing Pay and Add to Payment Order buttons"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:50
+#: 8ac903aa7c3c458795178fe16c9e9b36
+msgid "In the **Pay** dialog, configure the outgoing disbursement parameters:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:51
+#: 64a6dbcfdf914cfdbb23ccb222c97513
+msgid "**Journal**: Select the disbursement account *(e.g., `Bank`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:52
+#: a17df57750f24d9f8783b2f6a2f30221
+msgid ""
+"**Payment Method**: Select `Manual Payment` (for transfers entered "
+"directly in your banking app) or `SEPA Credit Transfer` (for automated "
+"electronic banking)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:53
+#: 4e1f0562ecc14814a552213178e84148
+msgid ""
+"**Recipient Bank Account**: Confirm the supplier's verified destination "
+"IBAN or account number."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:54
+#: 7ccf9388d3e14fbc83b6a25b60456ee4
+msgid ""
+"**Amount**: Defaults to the total open bill amount *(e.g., `€ 99.00`)*. "
+"If issuing an installment, enter the partial amount."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:55
+#: a90a7bdf7f09423bacc063c640e56dec
+msgid ""
+"**Payment Date**: Select the date the transfer is scheduled or executed "
+"*(e.g., `10/28/2026`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:56
+#: dbecfd15babd44e09b8f92ea4ab4b57e
+msgid ""
+"**Memo**: Pre-filled with the vendor bill number or supplier reference "
+"*(e.g., `BILL/2026/10/0001`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:58
+#: 169e7d7490284a9e9a1d579d1a7e77c5
+msgid ""
+"![Pay dialog on vendor bill with bank journal and disbursement "
+"parameters](../media/015.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:58
+#: b6e73c7443114cc3b7f69d843c632f2d
+msgid "Pay dialog on vendor bill with bank journal and disbursement parameters"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:62
+#: bcc9471efb64457ba773082151250259
+msgid ""
+"A green **IN PAYMENT** banner appears in the upper right corner of the "
+"bill."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:63
+#: 69c3fd8823074cd9aafa67a4e8f7a3f6
+msgid ""
+"A **Payments** smart button appears in the header linking directly to the"
+" generated disbursement record."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:66
+#: 0b3efa9c678446599cb110d1eb309cbf
+msgid ""
+"![Vendor bill in In Payment state with payments smart button and chatter "
+"log](../media/016.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:66
+#: a16b2a5446d44910aa37b26b9deb9708
+msgid "Vendor bill in In Payment state with payments smart button and chatter log"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:70
+#: 807e629f80ca4c659918bf9a76c13341
+msgid "2. Execute Batch Vendor Payments Using Payment Orders (SEPA)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:72
+#: c6b82a8695cb4ffa9066f9ae4dde4d9f
+msgid ""
+"When managing high-volume accounts payable, processing bills individually"
+" is inefficient. CURQ allows you to aggregate multiple vendor bills into "
+"a single SEPA payment run *(detailed in [**Manage SEPA Vendor Payment "
+"Orders**](./13-manage-sepa-vendor-payment-orders.md))*:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:74
+#: ac9258e8b2214f9dbaf4553c69b7e1b8
+msgid "Navigate to **Vendors > Payment Orders**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:75
+#: c5e89f40a0934af299c56fdefa457db1
+msgid ""
+"Click **+ New** to initialize a batch order with **Payment Type** set to "
+"`Outbound`."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:76
+#: 54ee40762f124685b650e3d46ad54d9d
+msgid ""
+"In the header, select your electronic **Payment Mode** and **Bank "
+"Journal** *(e.g., `Bank`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:77
+#: 726aff627d4944899274d327a4f70a9f
+msgid ""
+"Populate transactions by clicking **Create Payment Lines from Journal "
+"Items** or selecting open bills from **Vendors > Bills > Action > Add to "
+"Payment Order**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:78
+#: 5d2465d8f1794ec391a580fe5d52c2a5
+msgid ""
+"Verify that each line has an assigned **Communication** reference and "
+"recipient bank account."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:79
+#: 561b7633f7414186b7b6cc48f267cdae
+msgid ""
+"Click **Confirm Payments**, then click **Generate Payment File** to "
+"compile the standardized ISO 20022 XML credit transfer file (`pain.001`)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:80
+#: 1811cc52c8a24730bd839ebd8a1bacaa
+msgid ""
+"Upload the file to your commercial banking portal and click **File "
+"Successfully Uploaded**. All bundled bills update to **In Payment** "
+"pending bank statement reconciliation."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:84
+#: 2b477894187346158f4c59e9503990e4
+msgid "3. Record Standalone Payments and Advance Prepayments"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:86
+#: b6fd0f3b6d5a44429d2fc4c7c79c014e
+msgid ""
+"If a customer makes an advance deposit before an invoice is issued, or "
+"when reviewing direct payment movements:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:88
+#: 9d2c9c04d4cb4cb7b2905d7725a21251
+msgid ""
+"Navigate to **Customers > Payments** (or **Vendors > Payments** for "
+"supplier disbursements):"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:90
+#: 1bb1a7581f2f4e0b807ef89681d52596
+msgid ""
+"![Customer Payments list view showing payment numbers amounts and "
+"processing states](../media/100.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:90
+#: 78b25e486c3c4754936094b4e63218af
+msgid ""
+"Customer Payments list view showing payment numbers amounts and "
+"processing states"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:92
+#: 19449c7bbf85405c90f1d6f4cd3fa0cb
+msgid ""
+"The list view displays all recorded inbound receipts and outbound "
+"refunds, including **Date**, system **Number** *(e.g., `PAY00001` or "
+"`PAY00003`)*, **Journal**, **Payment Method**, **Customer**, **Amount**, "
+"and **State** *(e.g., yellow **In Process** or green **Paid**)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:93
+#: 80ed86e94da24242ba5a8b26b29db811
+msgid "In the top action bar, click the dark blue **+ New** button."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:94
+#: 30d63037635246aa9d34b65d0531d3c1
+msgid "CURQ opens the standalone payment creation form in **Draft** state:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:96
+#: 71b5b32fabb8476b935972df19e02768
+msgid ""
+"![Draft customer payment creation form with payment type amount and "
+"journal](../media/101.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:96
+#: 93ae4cce75ef4111824728182e3fd201
+msgid "Draft customer payment creation form with payment type amount and journal"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:98
+#: beb511cf67504563867380cfc9a1a699
+msgid "Fill in the transaction parameters:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:99
+#: 9cfdde7b5f544c51b7e697c7c004dd3f
+msgid ""
+"Keep **Payment Type** set to `Receive` for customer receipts (or `Send` "
+"for customer refunds)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:100
+#: 21d0d1dd5da64121907940e2e7eaf8ed
+msgid ""
+"In **Customer**, select the business partner *(e.g., `Acme "
+"Technologies`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:101
+#: 8459cb3fe6064391b067d655ecb17995
+msgid "In **Amount**, enter the received sum *(e.g., `199.00`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:102
+#: b070bfe7d5d2438aa7d93607f27079e5
+msgid "Confirm the transaction **Date** and target **Journal** *(e.g., `Bank`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:103
+#: f6a45591492644a38a6f9014c609be6b
+msgid ""
+"Add an optional tracking note in **Memo** *(e.g., `Advance deposit for Q4"
+" contract`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:104
+#: fb10dfe03bd64d46a360d4f049e683d1
+msgid "In the upper action bar, click **Confirm**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:105
+#: 10ad96e0264a4ee183ee0815e0e5593a
+msgid "CURQ advances the payment from **Draft** to **In Process**:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:106
+#: 35cc1622974d4a9289269a1300559b17
+msgid ""
+"Posts an accounting move debiting the bank transitory clearing account "
+"(`1002017 Outstanding Receipts`) and crediting customer receivables "
+"(`1101010 Handelsdebiteuren nominaal`)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:107
+#: 72b5495a550543418d92f6128bd71790
+msgid ""
+"The payment remains in the **In Process** state as an open unallocated "
+"credit on the customer's balance, ready for matching against future "
+"invoices or for clearing upon bank statement reconciliation."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:109
+#: 51d0f2bde90e47f0a0726038c74196fb
+msgid ""
+"For complete field descriptions, list view columns, and payment state "
+"lifecycles, see [**Payment, Bank, and Journal Entry Field Definitions"
+"**](../settings-and-fields/04-payment-bank-and-journal-entry-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:113
+#: 5b4446116b194d0daedccbbfb4b4c475
+msgid "4. Match Outstanding Credits and Advance Payments to Open Invoices"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:115
+#: 93aef194083c40d69306c0175ef38ce7
+msgid ""
+"When an invoice or bill is validated for a partner who has existing "
+"advance payments or credit notes:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:117
+#: b26bdfbd3d6d491fb47427517572f27b
+msgid "Open the posted customer invoice or vendor bill."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:118
+#: 8bc79796ac254cfcac3ef2b39abf1590
+msgid "Scroll to the bottom of the form below the financial summary block."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:119
+#: bb12f0297e8c4e6e81af77af35094930
+msgid ""
+"CURQ automatically detects available open payments and displays the "
+"**Outstanding Credits** (for invoices) or **Outstanding Debits** (for "
+"bills) section:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:120
+#: 7bafb86f8d96437ea45caf47039e88a3
+msgid "Displays the payment date, reference memo, and unallocated amount."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:121
+#: b1c3bcf4ab6a41719127c560af8ed585
+msgid "Click **Add** next to the relevant outstanding line."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:122
+#: afc508ef69bd437d92cc0f5e756632e1
+msgid "The payment is immediately reconciled against the document:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:123
+#: 322f6138b5b8440aa3d96618eecc859f
+msgid "The open amount is deducted from the document balance."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:124
+#: 7c34f6d54b424915b845547f3e9a79dc
+msgid ""
+"If the credit covers the full amount, the document advances directly to "
+"**In Payment**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:125
+#: e752164220f34668aea97a2d3e6159d1
+msgid ""
+"If the credit is partial, the **Amount Due** updates to reflect the "
+"remaining unpaid balance."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:129
+#: 5a82c123ee7c45dcbf66b9e2646287f6
+msgid "5. Understand the \"In Payment\" vs \"Paid\" Lifecycle"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:131
+#: 41b4cb7264c54984abea73ebc4fa0cf1
+msgid ""
+"CURQ uses a two-stage payment verification lifecycle to ensure compliance"
+" with financial accounting standards:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md
+#: 3c970ba33a7f44dba0ec9f1b002983a2
+msgid "Status"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md
+#: ae5323dfd6cb4e7b8de7db0986279be9
+msgid "Financial Meaning"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md
+#: 978dd4b6e7084aa49e760eb128046211
+msgid "System State"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md
+#: 151119cdc4344f95982f1aecd6c11967
+msgid "Trigger to Advance"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md
+#: 451ad04184ad41a2b5b692701ab5834c
+msgid "**In Payment**"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md
+#: 7b84466811544fa08d98d98f58e1cdb7
+msgid ""
+"The payment transaction has been initiated and recorded internally in "
+"CURQ. Funds are held in a transitory clearing account *(e.g., Outstanding"
+" Receipts or Outstanding Payments)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md
+#: 652409adbd5c42a881d087e550f08930
+msgid ""
+"The invoice or bill is considered settled operationally. Payment buttons "
+"are disabled and the partner balance reflects the disbursement."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md
+#: 7b3fe56899b14157a980bd5c569aabd4
+msgid "Importing and reconciling the official bank statement."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md
+#: 439dffd150f84ffb941f4924cb66e6fc
+msgid "**Paid**"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md
+#: d3fd0ab513dd40779a79423c4a84d011
+msgid ""
+"The bank transaction has cleared. The transitory clearing line has been "
+"matched against the actual bank journal line."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md
+#: 8323fdbcfc3343d8b5af7785f1fc9c10
+msgid ""
+"The final double-entry leg is complete: the clearing account is zeroed "
+"out and the true bank balance is adjusted."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md
+#: d2115bfb97ea48f8b51f71a34ea7a7e2
+msgid "Bank reconciliation confirmed."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:138
+#: e1417c9929e84597ad3ad4096fadfdc1
+msgid ""
+"**Note:** To clear the transitory clearing account and transition a "
+"customer invoice or vendor bill from **In Payment** to **Paid**, follow "
+"the bank statement matching steps in [**Import and Reconcile Bank "
+"Statements**](./04-import-and-reconcile-bank-statements.md)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:142
+#: 7c15bd11439348dcb0f0e47fc11286ef
+msgid "6. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:144
+#: fc3a45a91b5649e1a4c07ed182cd0da5
+msgid ""
+"**Partial Customer Payments**: If a customer pays less than the total "
+"invoice value, enter the received amount in the **Pay** dialog. CURQ "
+"leaves the invoice in **Posted** status with an **IN PAYMENT** indicator,"
+" while displaying the remaining unpaid balance in **Amount Due**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:145
+#: bdf5e5cb5be24b84903a7268bfa22dbe
+msgid ""
+"**Bounced or Rejected Payments**: If an electronic transfer fails after "
+"registration, open the invoice or bill, click the **Payments** smart "
+"button, open the payment record, and click **Unreconcile** or **Reset to "
+"Draft**. The invoice immediately reverts to unpaid status with its full "
+"balance due."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:146
+#: 193b2f2572284455b7fb64006d419c28
+msgid ""
+"**Customer Overpayments**: If a customer pays more than the invoice "
+"amount, register the payment for the exact amount received. The excess "
+"amount remains as an outstanding credit on the customer's account, which "
+"can be applied to future invoices or refunded via a manual payment."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:147
+#: f54bb57375f24febb113657a45509613
+msgid ""
+"**Foreign Currency Exchange Differences**: When paying an invoice in a "
+"currency different from your company's base currency, CURQ computes "
+"exchange rate variations automatically during bank statement "
+"reconciliation and posts the gain or loss to the configured foreign "
+"exchange accounts."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:151
+#: 6fe167cf8cd64036aae869abc0a78408
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:153
+#: 4655dca745e94b8fbe31def0f74dfa1a
+msgid ""
+"[Import and Reconcile Bank Statements](./04-import-and-reconcile-bank-"
+"statements.md)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:154
+#: a21a60aac9004963994d11f379b613e6
+msgid ""
+"[Manage SEPA Vendor Payment Orders](./13-manage-sepa-vendor-payment-"
+"orders.md)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:155
+#: 46bb7c6b9bdb4e75a4d87beecf2a7d41
+msgid ""
+"[Create and Validate Customer Invoices](./01-create-and-validate-"
+"customer-invoices.md)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/03-register-and-reconcile-payments.md:156
+#: 9f3425f816424f9f9f5bd395aa851e3f
+msgid ""
+"[Payment, Bank, and Journal Entry Field Definitions](../settings-and-"
+"fields/04-payment-bank-and-journal-entry-field-definitions.md)"
+msgstr ""
+
+#~ msgid ""
+#~ "For electronic vendor disbursements, verify"
+#~ " that the vendor profile contains a"
+#~ " valid IBAN/BIC in [**Contacts**](../../Contacts"
+#~ "/task-guides/01-create-and-manage-contacts.md)."
+#~ msgstr ""
+

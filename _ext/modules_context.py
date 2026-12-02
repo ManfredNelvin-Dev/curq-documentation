@@ -43,11 +43,16 @@ def _cached_build_modules_context(base_dir_str: str) -> List[Dict[str, Any]]:
     modules = []
 
     for folder_name, meta in MODULE_REGISTRY.items():
-        folder_path = doc_root / folder_name
-        if not folder_path.is_dir():
-            folder_path = doc_root / meta.get("display_name", "")
-            if not folder_path.is_dir():
-                folder_path = doc_root / folder_name.replace(" ", "")
+        candidates = (
+            folder_name,
+            folder_name.lower().replace(" ", "-"),
+            meta.get("display_name", ""),
+            folder_name.replace(" ", ""),
+        )
+        folder_path = next(
+            (doc_root / name for name in candidates if name and (doc_root / name).is_dir()),
+            doc_root / folder_name,
+        )
 
         pages = []
         if folder_path.is_dir():
@@ -82,7 +87,7 @@ def _cached_build_modules_context(base_dir_str: str) -> List[Dict[str, Any]]:
                 })
 
         modules.append({
-            "folder": folder_name,
+            "folder": folder_path.name if folder_path.is_dir() else folder_name,
             "display_name": meta["display_name"],
             "icon": meta["icon"],
             "description": meta["description"],

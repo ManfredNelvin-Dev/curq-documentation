@@ -1,0 +1,643 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 23:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:1
+#: cbd751cfb0f1470eb46d3c0881fa10ca
+msgid "Log and Resolve Your First Helpdesk Ticket"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:3
+#: 2d33fcd0c5f14ce4bceed1f3a67638e2
+msgid ""
+"This tutorial guides you through the end-to-end support lifecycle in CURQ"
+" Helpdesk, from ticket intake and customer linkage to investigation, "
+"project task delegation, and resolution tracking."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:6
+#: e54229067d144121a1ed88cfe82b540e
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:7
+#: b7774bdfb44f485dae94e677b9a91ee2
+msgid "Access to the **Helpdesk** application in CURQ."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:8
+#: 395698e410034a8da5a39edfb12c1034
+msgid ""
+"At least one customer partner record *(e.g., `Acme Technologies`)* "
+"configured in [**Contacts**](../../contacts/getting-started/01-create-"
+"your-first-contact.md)."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:9
+#: 4accc5bae9cf41e8863e5a6fb66e4db2
+msgid ""
+"An internal support agent or engineer configured as an active user "
+"profile."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:13
+#: c499666b09fe404e8025e50832b511aa
+msgid "1. End-to-End Helpdesk Ticket Lifecycle"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:15
+#: 2d0de8a96c0d45b68bebbce0613afcb9
+msgid "1.1 Access the Helpdesk Application"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:17
+#: 96249e8f089d4fabbad207d6d609dd9a
+msgid "In the main CURQ application switcher, select **Helpdesk**."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:18
+#: b269b946844a419b82f54324fc2700bc
+msgid "CURQ opens the **Helpdesk Dashboard**:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:20
+#: 9f1eae9d21324e289f04381d7160d439
+msgid ""
+"![Helpdesk Dashboard showing Open Tickets counter and empty "
+"state](../media/001.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:20
+#: 62cbb2691e6b44d08539d9b1879eac4b
+msgid "Helpdesk Dashboard showing Open Tickets counter and empty state"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:22
+#: 0370f743f0154da4874e01685ce5ed76
+msgid ""
+"The dashboard displays overall team workload metrics, including the "
+"**Open Tickets** counter and fast view switchers *(Kanban, List, and "
+"Pivot)*."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:26
+#: 99a21b997e9f4be2ba93fde642d1c23e
+msgid "1.2 Open the Ticket Register"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:28
+#: 79ad3a98307640fb982c0684f10ad66a
+msgid ""
+"In the top navigation bar, click **Tickets**. A dropdown menu provides "
+"two listing options:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:29
+#: 1c9628befea94bbf81bbe9d8ba21758b
+msgid "**My Tickets**: Lists all support tickets assigned to you."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:30
+#: 5ad0393ea77449d2a32d476d0b1091a4
+msgid "**All Tickets**: Lists all support tickets across the entire organization."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:32
+#: 01c26dccf9934184a376a4f6ef9dfa0a
+msgid "Select your desired ticket view:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:33
+#: 4d47a5d9bd2644b484bcdce1443a9257
+msgid "Click **My Tickets** to list only your tickets:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:35
+#: 3a765b336bd8411bac63f3257523b305
+msgid "![CURQ Helpdesk Tickets menu highlighting My Tickets](../media/021.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:35
+#: 501d6445164b4e959ad3f7a1c0e94acb
+msgid "CURQ Helpdesk Tickets menu highlighting My Tickets"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:37
+#: 9b7ce63aa54849eeba9ef5be43de4462
+msgid "Click **All Tickets** to list all tickets in the system:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:39
+#: e2ed822b8934453fadb6de336061bf0c
+msgid "![CURQ Helpdesk Tickets menu highlighting All Tickets](../media/022.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:39
+#: 3a1963cfb52c431eaa1b1c37fdcc1d59
+msgid "CURQ Helpdesk Tickets menu highlighting All Tickets"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:41
+#: c811f006117848618a154c913585bbe3
+msgid ""
+"In the ticket register toolbar, click **+ New** to begin logging a new "
+"support ticket (or click **Create new document** in the central "
+"workspace):"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:43
+#: 70d773fff2cd49e28c2ef179675235de
+msgid ""
+"![Helpdesk Tickets register highlighting the New action button in the "
+"upper toolbar](../media/002.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:43
+#: a02d70648a3a4893871fec038b613702
+msgid ""
+"Helpdesk Tickets register highlighting the New action button in the upper"
+" toolbar"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:47
+#: 6edc414aa4db4d7abae209795a5dd8e1
+msgid "1.3 Enter Ticket Details"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:49
+#: 84d04af59949496caf3893afe586a4cb
+msgid "CURQ presents a new ticket creation form:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:52
+#: d16abffaf7e2418c896aec5c94377d4a
+msgid ""
+"![Helpdesk Ticket creation form with customer details, priority, and "
+"description](../media/003.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:52
+#: df387bfa20c14c5c922e31d4f706ca85
+msgid ""
+"Helpdesk Ticket creation form with customer details, priority, and "
+"description"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:54
+#: 0a514f13cf8d4fc69482c7d1afa783cc
+msgid "In the **Title** field, enter a concise summary of the issue:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:55
+#: aa6d78d6736d4d418f6b274db8af1791
+msgid "Example: `Unable to access cloud hosting dashboard`"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:56
+#: 922dbacc7f2a41ff9f41a631f37d233f
+msgid "Specify customer and routing parameters:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:57
+#: 4e9ec162df0c42f18eb38cefd7c766f9
+msgid ""
+"**Contact**: Select the person reporting the issue *(e.g., `Acme "
+"Technologies`)*."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:58
+#: 76dff2cabf244df1a787cb8be5e8794f
+msgid "**Partner Name**: CURQ auto-fills the parent corporate account."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:59
+#: df1ac1ece1e8437394e7cab37933a9ed
+msgid ""
+"**Email**: Confirms the customer notification address *(e.g., "
+"`info@acmetech.com`)*."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:60
+#: 1bfe90f18eb34183a7879e7fc97fcf7a
+msgid ""
+"**Priority**: Click the star icons to set the urgency level *(e.g., 2 "
+"stars for Medium priority)*."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:61
+#: 4445347be9264509aab9a50c375d1c96
+msgid "**Assigned user**: Select the support agent responsible for remediation."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:62
+#: d9346130960e43698ae71d3e37060a16
+msgid "**Channel**: Select how the inquiry arrived *(e.g., `Email`)*."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:63
+#: 4381594986ed492c86f51ce4794d11f6
+msgid "Link project work (optional):"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:64
+#: 3764beafe03d45d8a67b86462e355fab
+msgid ""
+"**Project**: Select `Development` if the issue requires engineering "
+"remediation."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:65
+#: 3d1e6163cf3c4c958b939d3f52cd38cb
+msgid ""
+"**Task**: Select `Frontend development` to coordinate with sprint "
+"backlogs."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:66
+#: 5feb4557d4094aff8b4d05c7098b94be
+msgid "Set Customer Rating policy:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:67
+#: 998fb08e83484f99b12d5a4df78e8e0a
+msgid ""
+"Select **Rating when changing stage** to collect automated customer "
+"feedback upon ticket resolution."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:68
+#: ec8100a273ba4f8caa9113140de84f48
+msgid "In the **Description** tab, document the full context:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:69
+#: 776170f2123b4051940bd2ba43ae11a5
+msgid ""
+"Example: `User reports intermittent connection timeout when attempting to"
+" log into the management portal.`"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:71
+#: 659c63f3ae8945918f29716d48d207f4
+msgid ""
+"For a detailed explanation of ticket header fields, counterparty details,"
+" and project linkages, see [**Identification and General Routing Fields"
+"**](../settings-and-fields/01-helpdesk-ticket-field-definitions.md#21"
+"-identification-and-general-routing-fields) and [**Counterparty and "
+"Project Linkage Fields**](../settings-and-fields/01-helpdesk-ticket-"
+"field-definitions.md#22-counterparty-and-project-linkage-fields)."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:73
+#: 3d69561a3bc7479c96f53ffdbcf948f6
+msgid "Click the Save icon:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:74
+#: 7c24d7fdd027445997b0ceec332c85d7
+msgid ""
+"CURQ commits the ticket, registers the creation event in the chatter, and"
+" assigns a permanent sequential ticket number with prefix **`HT`** "
+"*(e.g., `HT00065`)*:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:77
+#: 8f31ded782a44717b29be1706478dfa1
+msgid ""
+"![Confirmed Helpdesk ticket HT00065 with assigned sequence number, stage "
+"bar, and audit chatter](../media/006.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:77
+#: c6b6b51f0f8e4f6ea68b060c7cc077c5
+msgid ""
+"Confirmed Helpdesk ticket HT00065 with assigned sequence number, stage "
+"bar, and audit chatter"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:81
+#: 058286ec23834f70b91e9817d9190769
+msgid "1.4 Review Lifecycle Audit Markers"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:83
+#: 33d6ab0fab964225a4133e6784de6d57
+msgid "Select the **Other Information** tab:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:85
+#: c8cce06ec1c24bd8b16123ea2a74f48a
+msgid ""
+"![Helpdesk Ticket form highlighting the Other Information "
+"tab](../media/004.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:85
+#: 4cd0a7b1ccc64f56acbf28864371a7b2
+msgid "Helpdesk Ticket form highlighting the Other Information tab"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:87
+#: 696552d3e4e64d62a013bfa527670fd3
+msgid ""
+"Verify that CURQ automatically recorded the **Last Stage Update** "
+"timestamp *(e.g., `11/02/2026 15:29:44`)*."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:88
+#: b7ccf779a15d4fdc8046fa2e44e80082
+msgid ""
+"As the ticket progresses, CURQ automatically populates the **Assigned "
+"Date** and **Closed Date** markers for SLA compliance tracking."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:90
+#: 9e08ae471ead4a9e9af39c2da390408a
+msgid ""
+"For a detailed explanation of ticket tab fields, lifecycle audit "
+"timestamps, and related ticket columns, see [**Description Tab"
+"**](../settings-and-fields/01-helpdesk-ticket-field-definitions.md#31"
+"-description-tab), [**Other Information Tab**](../settings-and-fields/01"
+"-helpdesk-ticket-field-definitions.md#32-other-information-tab), and "
+"[**Related Tickets Tab**](../settings-and-fields/01-helpdesk-ticket-"
+"field-definitions.md#33-related-tickets-tab)."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:94
+#: 52e091b0857a479eb4e82bf98611a91e
+msgid "1.5 Check Related Inquiries"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:96
+#: 24473ef38b2a4dcdb7efd06e0396a34b
+msgid "Select the **Related tickets** tab:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:98
+#: 3055cb6e785a4595b3a5bbd595ee16dd
+msgid ""
+"![Helpdesk Ticket form highlighting the Related tickets "
+"tab](../media/005.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:98
+#: 91f47bdaf9dc4136a61ff88399b8db33
+msgid "Helpdesk Ticket form highlighting the Related tickets tab"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:100
+#: 85ba5e538b4f48da91f8d7a7fd00f33c
+msgid ""
+"If this issue relates to recurring incidents or duplicate inquiries "
+"submitted by the same client, click **Add a line** to establish cross-"
+"ticket relationships."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:104
+#: b44181a949f44098861dfef5e4dd6b86
+msgid "1.6 Monitor Updated Dashboard Metrics"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:106
+#: 9dd113b04cd243cca55fe8d4c7ca10d4
+msgid "In the top navigation bar, click **Dashboard**."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:107
+#: 5c5c13a55b9f42139a494bf9396f619d
+msgid "Notice that the dashboard immediately reflects the logged ticket:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:109
+#: 95d5b1a3fa354379ae75eed57e992ef0
+msgid ""
+"![Helpdesk Dashboard showing active counters for Open Tickets without "
+"team and Open Tickets](../media/007.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:109
+#: 92fe52f14b1d4b15a544a1b28d11532e
+msgid ""
+"Helpdesk Dashboard showing active counters for Open Tickets without team "
+"and Open Tickets"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:111
+#: f9bc3e15c751472585813f8946d6b5ae
+msgid ""
+"**Open Tickets without team**: Displays `1`, alerting supervisors that "
+"ticket `HT00065` requires assignment to a functional support team."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:112
+#: c1c4472e730b4d849f5d537fd2503107
+msgid "**Open Tickets**: Increments to `1`."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:116
+#: 284bf770f44e4b8c849fc35c62a2f97e
+msgid "1.7 Resolve the Ticket and Trigger Customer Notification"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:118
+#: e884b77183b7431db575d69c3817eac5
+msgid "In the top navigation bar, click **Tickets** and reopen ticket `HT00065`."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:119
+#: 8fa5a4836734468181ac20d55e2e50b3
+msgid "As investigation proceeds, advance the ticket through operational stages:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:120
+#: 1b25655db81c44e0a2c8301f8622cbaf
+msgid ""
+"Click **In Progress** when active diagnosis and frontend development "
+"begin."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:121
+#: 0bbfffe193f245e9b95beb6d13d78479
+msgid "Click **Awaiting** if waiting on deployment verification."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:122
+#: 44f2cd3284674e20b9bc9bc33a9ff3a8
+msgid ""
+"Click **Done** once the solution is verified and operational access is "
+"restored."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:123
+#: ca9000b439664a9899bd7e2733c4c880
+msgid "Review the confirmed resolved ticket:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:126
+#: e62fdc0f15af42d0bdaa0fcbf0cc833e
+msgid ""
+"![Resolved Helpdesk ticket HT00065 in Done stage with automated customer "
+"closure notification and audit chatter](../media/015.png)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:126
+#: d9c475eaaedc4eae92dd19ea01ce2780
+msgid ""
+"Resolved Helpdesk ticket HT00065 in Done stage with automated customer "
+"closure notification and audit chatter"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:128
+#: 68bed3ec9ef74fe9bd9491ccea74b916
+msgid "Observe the automated system actions triggered upon moving to **Done**:"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:129
+#: b1c32c56db7d43d5a54770d70d70da2b
+msgid ""
+"**Stage Bar Timers**: The stage bar highlights **Done**, while preceding "
+"stages record elapsed operational time *(e.g., `New 18h`, `In Progress "
+"1m`, `Awaiting 1m`)* for SLA reporting."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:130
+#: d7ff2034c2244942bad95d0234f2d0fd
+msgid ""
+"**Automated Customer Email**: Because **Customer Rating** was configured "
+"to `Rating when changing stage`, CURQ automatically dispatches an "
+"official resolution email to `info@acmetech.com` *(e.g., `To: Acme "
+"Technologies`)* containing customer feedback options."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:131
+#: 7424f07c864249a793e41a131f361626
+msgid ""
+"**Chatter Audit Trail**: The right-hand audit stream records the full "
+"transition history *(e.g., `Awaiting -> Done`, `In Progress -> Awaiting`,"
+" `New -> In Progress`)* alongside internal user assignments."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:133
+#: 0235cd5905f04b6cbd5fed0322d070d6
+msgid ""
+"For a detailed explanation of stage progression timers and terminal "
+"resolution definitions, see [**Ticket Lifecycle Stages Data Dictionary"
+"**](../settings-and-fields/01-helpdesk-ticket-field-definitions.md#5"
+"-ticket-lifecycle-stages-data-dictionary)."
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:137
+#: 457eec56994a4d0884591d225a5a3517
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:139
+#: 634b06c8ce1a42e9bbf7d42ddd7cfbcb
+msgid ""
+"[Configure a Support Team and Automate Ticket Intake](./02-configure-a"
+"-support-team-and-automate-ticket-intake.md)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:140
+#: a85bc50ef64544cd80c87af7b3f2bd51
+msgid ""
+"[Create and Manage Helpdesk Tickets](../task-guides/01-create-and-manage-"
+"helpdesk-tickets.md)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:141
+#: d908e760d6ca4212ba50d84e48877fe9
+msgid ""
+"[Navigate and Use the Helpdesk Dashboard](../task-guides/02-navigate-and-"
+"use-the-helpdesk-dashboard.md)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:142
+#: d75c5cbc61824aa2a52e43f635a82b41
+msgid ""
+"[Understanding Ticket Lifecycle and Routing](../core-concepts/01"
+"-understanding-ticket-lifecycle-and-routing.md)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:143
+#: b171614a43d64906befd2167a73aa941
+msgid ""
+"[Helpdesk Ticket and Register Field Definitions](../settings-and-"
+"fields/01-helpdesk-ticket-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:144
+#: ce5ed2674db841a1bc548cab1b939416
+msgid ""
+"[Collaborate Using Record Chatter](../../discuss/task-guides/09"
+"-collaborate-using-record-chatter.md)"
+msgstr ""
+
+#~ msgid "In the top navigation bar, click **Tickets**."
+#~ msgstr ""
+
+#~ msgid "CURQ displays the centralized ticket register:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "![Helpdesk Tickets list view with "
+#~ "columns for Priority, Ticket number, "
+#~ "Title, Partner Name, and "
+#~ "Stage](../media/002.png)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Helpdesk Tickets list view with columns"
+#~ " for Priority, Ticket number, Title, "
+#~ "Partner Name, and Stage"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click **+ New** in the top-left"
+#~ " action bar (or click **Create new"
+#~ " document** in the central workspace)."
+#~ msgstr ""
+
+#~ msgid "![Helpdesk Ticket Other Information tab](../media/004.png)"
+#~ msgstr ""
+
+#~ msgid "Helpdesk Ticket Other Information tab"
+#~ msgstr ""
+
+#~ msgid "![Helpdesk Ticket Related tickets tab](../media/005.png)"
+#~ msgstr ""
+
+#~ msgid "Helpdesk Ticket Related tickets tab"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "At least one customer partner record "
+#~ "*(e.g., `Acme Technologies`)* configured in"
+#~ " [**Contacts**](../../Contacts/getting-started/01-create-"
+#~ "your-first-contact.md)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "[Collaborate Using Record Chatter](../../Discuss"
+#~ "/task-guides/09-collaborate-using-record-"
+#~ "chatter.md)"
+#~ msgstr ""
+

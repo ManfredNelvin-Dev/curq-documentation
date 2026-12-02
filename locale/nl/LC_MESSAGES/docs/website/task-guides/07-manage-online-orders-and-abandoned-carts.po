@@ -1,0 +1,621 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 23:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:1
+#: 5bb0a68b32c64a49ad254f880833fba0
+msgid "Manage Online Orders and Abandoned Carts"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:3
+#: 8934792509d74254867e65da86c62c3a
+msgid ""
+"This guide explains how to access online customer orders, review "
+"quotations, confirm sales orders, recover abandoned checkouts, and manage"
+" customer portal accounts."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:5
+#: 82618ad866344e3a8d054f9871ff1094
+msgid ""
+"Manage online sales orders, recover abandoned shopping carts, and "
+"configure website catalog rules in CURQ 18."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:7
+#: 4cfcc437f0704640a69b492427fd8e1f
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:8
+#: 24a2f03ce8554c84941e66d25ead2948
+msgid "Active user account with **Website / Editor** rights."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:9
+#: f4373043e37a43f588280b2b2106219b
+msgid "Published website domain and access to the CURQ website builder."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:13
+#: 04768582e40f4444862540d479434b86
+msgid ""
+"**Note:** Installing the **eCommerce** app automatically creates the "
+"**Shop** navigation menu (`/shop`) in your website header, along with the"
+" shopping cart, wishlist shortcuts, and product catalog pages. The top "
+"administrative **eCommerce** menu also becomes available for managing "
+"orders and catalog settings. If your database only uses the base website "
+"builder without eCommerce, configure standard pages via [**Page "
+"Management**](./03-manage-webpages-and-redirections.md)."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:17
+#: 834d1d5a6e9e42c38f5ceb6a355e6f6f
+msgid "1. Access eCommerce Orders Workspace"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:19
+#: 268e113c8ace4153abc58c6a6ec33598
+msgid ""
+"In the top administrative bar, click **eCommerce** to open the menu "
+"dropdown:"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:21
+#: f368af2ae61d486683a119d0400afbc3
+msgid ""
+"![CURQ Website top control bar with eCommerce menu open highlighting "
+"Orders, Products, and Loyalty sections](../media/065.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:21
+#: 647dc1489dae43df953c1e14c23cf692
+msgid ""
+"CURQ Website top control bar with eCommerce menu open highlighting "
+"Orders, Products, and Loyalty sections"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:23
+#: 2231288521db40ec817f92e59c0d59af
+msgid "The menu organizes your online store into three functional areas:"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:25
+#: efa00590b93e403eab06506c901f3272
+msgid ""
+"**Orders**: Track online checkouts, review unpaid orders, manage customer"
+" recovery for abandoned shopping carts, and browse registered online "
+"customers."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:26
+#: dae2c7a0d1194cd4ae9ba49f40799574
+msgid ""
+"**Products**: Configure master products, pricelists, eCommerce "
+"categories, variant attributes, combo choices, product tags, and "
+"promotional ribbons."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:27
+#: 599a1ac1f79a41ff976e01101a17479f
+msgid ""
+"**Loyalty**: Set up discount promotions, customer loyalty programs, gift "
+"cards, and eWallets."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:31
+#: 1098b3352aad4e8d8649a3ddbddac4f8
+msgid "2. Managing Online Orders and Cart Recovery"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:33
+#: 8a2b6a543993415da3e14897fe12f53f
+msgid "2.1 Orders (`eCommerce > Orders > Orders`)"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:35
+#: a79bd38106924250895dd58ea5ad86c1
+msgid ""
+"![Orders manager in list view showing default Confirmed and From Website "
+"search filters, view switcher icons, and order rows](../media/066.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:35
+#: 73d1e0f550d44a6f8dbbc197ff3a4eb4
+msgid ""
+"Orders manager in list view showing default Confirmed and From Website "
+"search filters, view switcher icons, and order rows"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:37
+#: 023012d59b8e4f819744bb43b04494c9
+msgid "**Automatic Default Filters**:"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:38
+#: c0eadf79c40041e8a66078a5fc26f214
+msgid ""
+"**Confirmed**: Displays only sales orders in confirmed status (**Sales "
+"Order**)."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:39
+#: f33ea64a9160403889eba768908df3ff
+msgid ""
+"**From Website**: Filters out backend manual quotations, displaying only "
+"sales originating from your website (`/shop`)."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:41
+#: 145fccc3513b447ca305cab65ddc0639
+msgid ""
+"**Key Columns Displayed**: The Orders view tracks sales order numbers, "
+"checkout timestamps, customer contact accounts, originating website "
+"domains, assigned sales representatives, follow-up activities, legal "
+"companies, order totals, and invoice statuses."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:44
+#: 98bd0a5fbe5a4bf2a639db1a86ae61d0
+msgid ""
+"For descriptions of sales order columns, invoice status values, and "
+"activity tracking, see [**Website Page, Product, and Reporting Field "
+"Definitions**](../settings-and-fields/05-website-page-product-and-"
+"reporting-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:46
+#: beadf0519e8a480e8bc0ab42af658281
+msgid ""
+"**View Switcher**: Use the view icons in the upper-right corner to toggle"
+" between **List**, **Kanban cards**, and **Activities calendar**."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:48
+#: c4d390ebc7e04d69b0345770bbf1df2d
+msgid ""
+"**All Sales Orders Filter**: To see orders across both physical and "
+"digital channels, remove the **From Website** filter chip in the search "
+"bar."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:49
+#: 8318fc699faa4af6a789fb3e77a41c9c
+msgid ""
+"**Order Processing Guides**: For step-by-step instructions on confirming "
+"orders, delivery validation, and invoice generation, see [**Confirm Sales"
+" Order**](../../sales/task-guides/03-confirm-and-lock-sales-orders.md), "
+"[**Invoicing Sales Order**](../../sales/task-guides/04-invoice-sales-"
+"orders.md), and [**Analyze Sales Orders**](../../sales/task-guides/13"
+"-sales-reporting-and-analytics.md)."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:51
+#: 833bfbce67874cb0838c5046a75112c6
+msgid "2.2 Unpaid Orders (`eCommerce > Orders > Unpaid Orders`)"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:53
+#: 999f22128cec4040b95530a009ec6219
+msgid ""
+"Clicking **Unpaid Orders** displays website checkout orders that reached "
+"the payment step with a quotation sent to the customer, but where the "
+"final payment was not confirmed:"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:55
+#: 2b055a4efefd4df6b1e1ae30216db4fa
+msgid ""
+"![Unpaid Orders list view showing online orders in Quotation Sent status "
+"awaiting payment receipt](../media/067.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:55
+#: f8d45389d9d8441b9efcc5b35d519fcb
+msgid ""
+"Unpaid Orders list view showing online orders in Quotation Sent status "
+"awaiting payment receipt"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:57
+#: 963cdaa83cc24364b53cfb513e08bf3f
+msgid ""
+"**Automatic Default Filter**: Automatically filters for website orders "
+"where the order status is **Quotation Sent**."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:58
+#: 970b97c83afe48b28531629fe44fd98d
+msgid "**How an Order Enters Unpaid Orders**:"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:59
+#: a5dfb8070b654ba2b535eb627a158fff
+msgid ""
+"**Pending / Wire Transfer Payments**: When a customer checks out using "
+"offline payment providers *(such as Wire Transfer / SEPA / Custom payment"
+" methods)*, the payment transaction enters a pending state. CURQ "
+"automatically moves the quotation into **Quotation Sent** and emails the "
+"payment instructions to the customer."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:61
+#: 58e581ae550940e69d329b43471999a0
+msgid ""
+"![Unpaid order details form showing Quotation Sent status and chatter "
+"confirmation of selected wire transfer payment](../media/068.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:61
+#: faeec6e609fe4c2c871c6e82e8f7d7cd
+msgid ""
+"Unpaid order details form showing Quotation Sent status and chatter "
+"confirmation of selected wire transfer payment"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:63
+#: c4d3971b81e04f8fb328b4435707fa33
+msgid ""
+"**Failed / Interrupted Online Transactions**: If a shopper completes "
+"checkout and receives a quotation link or their payment gateway "
+"transaction is awaiting asynchronous authorization, the record remains in"
+" this view until settled."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:64
+#: d556e362823943b78e5a391023927094
+msgid "**Processing Unpaid Orders**:"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:65
+#: 99b3b0d94e084a22b4228b1d504eedc4
+msgid ""
+"Once the customer completes the bank transfer or offline payment, open "
+"the order from this list."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:66
+#: e91a4f04466e4b5e94323668587dc027
+msgid ""
+"Click **Confirm** to convert the quotation into a confirmed sales order. "
+"The order automatically moves from **Unpaid Orders** to the confirmed "
+"**Orders** list."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:68
+#: fe501fa3bcd74830ae3b949cec0afe0e
+msgid ""
+"![Unpaid order form with Confirm action button highlighted to authorize "
+"the sale upon payment receipt](../media/069.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:68
+#: 97272293f43840f8b84e32cdcf2bd050
+msgid ""
+"Unpaid order form with Confirm action button highlighted to authorize the"
+" sale upon payment receipt"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:70
+#: 6a212f4e46234d169e1be60a068dda68
+msgid "2.3 Abandoned Carts (`eCommerce > Orders > Abandoned Carts`)"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:72
+#: d3dcb21d71c547bc85ebc9e5065e0662
+msgid ""
+"Clicking **Abandoned Carts** displays shopping sessions where visitors "
+"added items to their shopping cart and provided their contact details, "
+"but left before completing checkout."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:74
+#: f0f3e800d7594bce98f236bdfa62a53b
+msgid ""
+"![Abandoned Carts list view filtered by Recovery Email to "
+"Send](../media/070.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:74
+#: 76093d26abbd4832a49b06ac9e9b5e92
+msgid "Abandoned Carts list view filtered by Recovery Email to Send"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:76
+#: 15c8de635ce5465d86ba9d0612bcc5b8
+msgid ""
+"**How CURQ Qualifies an Abandoned Cart**: An online shopping session is "
+"automatically classified as an abandoned cart when all of the following "
+"conditions are met:"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:78
+#: 7ae8a8e1dba24cea82728f31517d8cc7
+msgid ""
+"**Originated on Website**: The order was created through your online "
+"store (`/shop`), not manually entered by backend sales staff."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:79
+#: b598b62e6c804614bf925cd779614bfe
+msgid ""
+"**Quotation State**: The order remains in unconfirmed quotation status "
+"(**Quotation**)."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:80
+#: 3bb1aed5e91f4d5dac349f8304901ed6
+msgid ""
+"**Contains Products**: The shopping cart contains at least one product "
+"line."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:81
+#: 0539c126f11343a287efea60da473336
+msgid ""
+"**Identified Customer**: The shopper logged into their customer portal "
+"account or entered their contact email on the checkout address step. "
+"Completely anonymous visitors who never entered an email cannot be "
+"targeted with recovery emails."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:82
+#: a92778d636e643f5a84f0d60a0e92692
+msgid ""
+"**Inactivity Time Window**: The shopper has been inactive for longer than"
+" the configured abandoned cart delay *(set to 1 hour by default)*. Active"
+" browsing sessions within this window are not considered abandoned."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:84
+#: 972f8f7155ea420d91a89d74f1d4083f
+msgid "**Automatic Default Filter**:"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:85
+#: 2ce4ce3a238647bb8e5088559a5b309e
+msgid ""
+"**Recovery Email to Send**: Automatically filters the list to show only "
+"abandoned carts where a recovery email has not yet been dispatched."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:87
+#: e8338e9421684bdc89729dfca434432b
+msgid "**Recovering the Cart**:"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:88
+#: 96b1843cf1ea484a86b74807b045ff27
+msgid "In the top bar, click **eCommerce** > **Orders** > **Abandoned Carts**."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:89
+#: c7ee4116c88644fa933b2b2bb714b7f5
+msgid "Review the list showing customer names, creation dates, and cart totals."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:90
+#: a570e15350d64cabb237faba543a77ff
+msgid "Click an abandoned order row to inspect the cart items."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:91
+#: 206d298b08134c8eb4ac25921a13dbcf
+msgid "On the order form, click the primary **Send a Recovery Email** button."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:92
+#: c6be8f82b4f245dbb249481c5ee451ee
+msgid ""
+"CURQ sends a personalized recovery email containing a direct link that "
+"restores the visitor's shopping cart so they can complete checkout with a"
+" single click. Once sent, the order receives the **Recovery Email Sent** "
+"badge and clears from the default view to prevent duplicate messages."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:94
+#: d25dfa0ee22048da9f9f621f08de6a0a
+msgid "2.4 Order Status Comparison"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:96
+#: a6efc5775bbe447c8005ffbfa2615f48
+msgid ""
+"CURQ tracks customer shopping journeys through three progressive stages: "
+"**Abandoned Carts** (uncompleted checkout sessions awaiting recovery), "
+"**Unpaid Orders** (submitted checkouts awaiting offline payment "
+"settlement like Wire Transfer), and **Confirmed Orders** (validated "
+"purchases ready for fulfillment and billing)."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:98
+#: c34e986eb693438b978e60815a2dfef1
+msgid ""
+"For detailed comparison criteria, transition states, and recovery "
+"triggers, see [**Website Page, Product, and Reporting Field Definitions"
+"**](../settings-and-fields/05-website-page-product-and-reporting-field-"
+"definitions.md)."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:100
+#: 5b96887277bd415d8b0e8a6d4811b4ac
+msgid "2.5 Customers (`eCommerce > Orders > Customers`)"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:102
+#: 5c9442d0b6a54c918139355c3bab4229
+msgid ""
+"Clicking **Customers** opens your address book of customer contacts and "
+"buyer accounts:"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:104
+#: a5595862b92a4e8c938df56be268814c
+msgid ""
+"![Customers directory in Kanban card view displaying online shopper "
+"accounts](../media/071.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:104
+#: d77fd366dba04d95987e3db98da6e70f
+msgid "Customers directory in Kanban card view displaying online shopper accounts"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:106
+#: 1dc5ad5ac09e4d468d0e9036f46b33db
+msgid ""
+"**Default View**: Opens directly in **Kanban card view** by default, with"
+" an option to toggle to **List view** using the switcher in the upper-"
+"right corner."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:107
+#: ee20c94559b44f04ba013a2898fd27c8
+msgid ""
+"**Card Details**: Each card displays the contact avatar, display name, "
+"job title, company link, city, and country."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:108
+#: 4ea9b797a861483ca0593c2e6a8d4bd4
+msgid ""
+"**Creating a Customer**: Clicking the **New** button opens a blank "
+"contact form with **Company** selected by default. Follow the step-by-"
+"step creation guide in [**Create and Manage Contacts**](../../contacts"
+"/task-guides/01-create-and-manage-contacts.md)."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:109
+#: 33706f1c46d746c69a8ed2be87cb2357
+msgid ""
+"**Customer Profile & Metrics**: Clicking any card opens the customer "
+"profile form:"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:110
+#: 365cab7695a24d44b555afe8b2ae0dee
+msgid ""
+"**Sales Smart Button**: Displays the total count of quotations and sales "
+"orders, opening their full order history."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:111
+#: 308fba1a87014f7e96d432f7f6f3f2cd
+msgid ""
+"**Invoiced Smart Button**: Displays the cumulative billing amount for the"
+" customer."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:112
+#: 20122f333c4c478ba74b5bb2adc5657b
+msgid ""
+"**Contacts & Addresses Tab**: Displays and manages secondary shipping "
+"locations, invoice addresses, and company contact persons."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:114
+#: 0faf422538924b318a286902a99bd69a
+msgid ""
+"![Customer contact form highlighting Sales and Invoiced smart buttons "
+"tracking customer purchase history](../media/072.png)"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:114
+#: cc23a96b813241bf9d67d9be98583d6e
+msgid ""
+"Customer contact form highlighting Sales and Invoiced smart buttons "
+"tracking customer purchase history"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:116
+#: 47b4453610ec40b3ad3201a3a57b5085
+msgid ""
+"**Search & Filters**: Search by name, email, or company, or use custom "
+"filters and grouping as described in [**Search, Filter, and Group "
+"Contacts**](../../contacts/task-guides/02-search-filter-and-group-"
+"contacts.md)."
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:120
+#: 82198f27e94146ac82b33ba9d50b515a
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:122
+#: ff91b2c5f5ed46c7929cbd506d91ecb7
+msgid ""
+"[Set Up an eCommerce Storefront and Checkout](../getting-started/02-set-"
+"up-an-ecommerce-storefront-and-checkout.md)"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:123
+#: e5cd4f20dab9425ebfb817ac4a4cf648
+msgid ""
+"[Configure Delivery Methods and Shipping Zones](./11-configure-delivery-"
+"methods-and-shipping-zones.md)"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:124
+#: cbd72aabc6fb492db083018079cf9e55
+msgid ""
+"[Website Page, Product, and Reporting Field Definitions](../settings-and-"
+"fields/05-website-page-product-and-reporting-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:125
+#: e6acd66b30044db88d13eac1911be1e4
+msgid ""
+"[eCommerce Shop and Checkout Settings](../settings-and-fields/02"
+"-ecommerce-shop-and-checkout-settings.md)"
+msgstr ""
+
+#~ msgid ""
+#~ "**Order Processing Guides**: For step-"
+#~ "by-step instructions on confirming orders,"
+#~ " delivery validation, and invoice "
+#~ "generation, see [**Confirm Sales "
+#~ "Order**](../../Sales/task-guides/03-confirm-and-"
+#~ "lock-sales-orders.md), [**Invoicing Sales "
+#~ "Order**](../../Sales/task-guides/04-invoice-sales-"
+#~ "orders.md), and [**Analyze Sales "
+#~ "Orders**](../../Sales/task-guides/13-sales-reporting-"
+#~ "and-analytics.md)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Creating a Customer**: Clicking the "
+#~ "**New** button opens a blank contact "
+#~ "form with **Company** selected by "
+#~ "default. Follow the step-by-step "
+#~ "creation guide in [**Create and Manage"
+#~ " Contacts**](../../Contacts/task-guides/01-create-"
+#~ "and-manage-contacts.md)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Search & Filters**: Search by name,"
+#~ " email, or company, or use custom "
+#~ "filters and grouping as described in "
+#~ "[**Search, Filter, and Group "
+#~ "Contacts**](../../Contacts/task-guides/02-search-"
+#~ "filter-and-group-contacts.md)."
+#~ msgstr ""
+

@@ -4,12 +4,11 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: CURQ Documentation 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 15:25+0530\n"
+"POT-Creation-Date: 2026-12-01 23:32+0530\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: nl\n"
@@ -20,188 +19,632 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.18.0\n"
 
-#: ../../docs/faq.md:1 b5839fa695c64632a0069611a41675c0
+#: ../../docs/faq.md:1 09e6a2806c504f5e9ea290e8a41f8650
 msgid "CURQ Product FAQ"
-msgstr ""
+msgstr "Veelgestelde vragen over CURQ (Product FAQ)"
 
-#: ../../docs/faq.md:3 4e924fe54e314981868ad5aa286f9399
+#: ../../docs/faq.md:3 596980ddef5e47dd9f960fdeb197246a
 msgid ""
-"Frequently asked questions about the CURQ business management platform, "
-"modular architecture, multi-company and multi-website capabilities, "
-"security permissions, and third-party integrations."
+"Frequently asked questions about the CURQ open-source ERP platform, "
+"included business modules, editions and support, Dutch RGS accounting, "
+"security and hosting, and third-party integrations."
 msgstr ""
+"Veelgestelde vragen over het open-source ERP-platform van CURQ, de "
+"inbegrepen bedrijfsmodules, edities en ondersteuning, Nederlandse RGS-"
+"boekhouding, beveiliging en hosting, en externe integraties."
 
-#: ../../docs/faq.md:7 e9bf02fecaf0401687577e02cee7fc83
+#: ../../docs/faq.md:7 6dec8d2a5af54bfb99b6671227974186
 msgid "1. What is CURQ and what business functions does it support?"
-msgstr ""
+msgstr "1. Wat is CURQ en welke bedrijfsfuncties worden ondersteund?"
 
-#: ../../docs/faq.md:9 704732b569ce4ebaa66d04ff128e23cf
+#: ../../docs/faq.md:9 39862bcbc1694d5ea01f91f46dbaa919
 msgid ""
-"CURQ is an integrated, modular enterprise management platform that "
-"unifies core business operations into a single system. It provides native"
-" applications for **CRM**, **Sales**, **Invoicing & Accounting**, "
-"**Website & eCommerce**, **Inventory & Purchasing**, **Projects & "
-"Timesheets**, **Team Discussions**, and **HR/Timeoff**. Because all "
-"modules share a unified PostgreSQL database, data flows seamlessly across"
-" departments without manual re-entry or custom connectors—for example, "
-"confirmed sales orders instantly update stock reservations and draft "
-"accounting entries."
+"CURQ is an integrated, open-source business management (ERP) platform "
+"developed by **Onestein**. Built on **Odoo Community** and enriched with "
+"curated **OCA (Odoo Community Association)** modules, CURQ unifies core "
+"operations across 16 native applications on a single PostgreSQL database:"
 msgstr ""
+"CURQ is een geïntegreerd, open-source bedrijfsbeheerplatform (ERP) "
+"ontwikkeld door **Onestein**. Gebouwd op **Odoo Community** en verrijkt "
+"met zorgvuldig geselecteerde **OCA-modules (Odoo Community "
+"Association)**, brengt CURQ uw kernprocessen samen in 16 geïntegreerde "
+"applicaties op één PostgreSQL-database:"
 
-#: ../../docs/faq.md:13 32f912a79888434f910b3918789aa209
+#: ../../docs/faq.md:11 96e554c8b1af42b0808876509c1fffc5
+msgid ""
+"**Finance & Operations**: **Accounting**, **Expenses**, **Sales**, "
+"**Purchase**, and **Inventory**"
+msgstr ""
+"**Financiën & Operations**: **Boekhouding**, **Onkosten**, **Verkoop**, "
+"**Inkoop** en **Voorraadbeheer**"
+
+#: ../../docs/faq.md:12 21c920e68f774dcc889b868f9b7154ee
+msgid ""
+"**Customer & Digital Presence**: **CRM**, **Contacts**, **Helpdesk**, "
+"**Website** (including e-commerce), and **Email Marketing**"
+msgstr ""
+"**Klanten & Online Aanwezigheid**: **CRM**, **Contacten**, **Helpdesk**, "
+"**Website** (inclusief webshop) en **E-mailmarketing**"
+
+#: ../../docs/faq.md:13 fb1ec09e33ac4455934be3e5b30a3970
+msgid ""
+"**Projects & Team Collaboration**: **Project**, **Timesheet**, "
+"**Calendar**, **Discuss**, **Time Off**, and **Dashboards**"
+msgstr ""
+"**Projecten & Samenwerking**: **Projecten**, **Urenregistratie**, "
+"**Agenda**, **Discussie**, **Verlof** en **Dashboards**"
+
+#: ../../docs/faq.md:15 435b86695ac74b8c9b336758b23bab0b
+msgid ""
+"Because all applications share one unified database, data flows "
+"automatically across departments without manual re-entry or brittle "
+"connectors—for example, confirmed sales orders instantly update stock "
+"reservations and prepare draft invoices in **Accounting**."
+msgstr ""
+"Doordat alle applicaties één centrale database delen, stromen gegevens "
+"automatisch door tussen afdelingen zonder handmatig overtypen of "
+"kwetsbare koppelingen—bevestigde verkooporders werken bijvoorbeeld direct"
+" voorraadreserveringen bij en zetten conceptfacturen klaar in "
+"**Boekhouding**."
+
+#: ../../docs/faq.md:19 c49b3538e2c14bccb17cda854fd15a0f
 msgid "2. How does CURQ's modular architecture work?"
-msgstr ""
+msgstr "2. Hoe werkt de modulaire architectuur van CURQ?"
 
-#: ../../docs/faq.md:15 06906ab6dfcd498abecbe4e11f0c39a5
+#: ../../docs/faq.md:21 ed99ae7e48b949418481ffcd3bb926a9
 msgid ""
-"CURQ operates on a flexible modular framework where applications can be "
-"activated on demand. Organizations can begin with a single module (such "
-"as CRM or Invoicing) and progressively activate additional applications "
-"as operational requirements expand. When a new module is enabled, it "
-"automatically links with existing database records:"
+"CURQ operates on a flexible, scalable framework where applications can be"
+" activated as your organisation grows. You can start with core essentials"
+" and enable additional capabilities on demand without migrating to a "
+"different system:"
 msgstr ""
+"CURQ werkt met een flexibel, schaalbaar raamwerk waarbij applicaties "
+"geactiveerd worden naarmate uw organisatie groeit. U kunt starten met de "
+"basisonderdelen en op elk gewenst moment extra functies inschakelen "
+"zonder over te stappen naar een ander systeem:"
 
-#: ../../docs/faq.md:16 03e32ee79621409882726d79b902a5da
+#: ../../docs/faq.md:23 ec9f7aefa2a3425d99e1484c1cf7b2ee
 msgid ""
-"Contacts created in **Website** forms immediately populate **CRM** "
-"pipelines."
+"Leads and inquiries submitted through **Website** forms automatically "
+"create opportunities in **CRM**."
 msgstr ""
+"Leads en aanvragen die via **Website**-formulieren binnenkomen, maken "
+"automatisch verkoopkansen aan in **CRM**."
 
-#: ../../docs/faq.md:17 677615337646464c93496c3b97f5a550
+#: ../../docs/faq.md:24 c53f9c3021bc458d8b1c7119ae78b10f
 msgid ""
-"Confirmed **Sales** orders trigger pickings in **Inventory** and draft "
-"customer invoices in **Accounting**."
+"Confirmed **Sales** orders generate delivery pickings in **Inventory** "
+"and draft customer invoices in **Accounting**."
 msgstr ""
+"Bevestigde **Verkoop**-orders genereren leveringsopdrachten in "
+"**Voorraadbeheer** en conceptfacturen in **Boekhouding**."
 
-#: ../../docs/faq.md:18 c113e83ebb2a46eba1960c1b60a41aa0
+#: ../../docs/faq.md:25 e4672f83be1444f5bc95f13e62154c1d
 msgid ""
-"Billable hours logged in **Timesheets** sync directly into linked "
-"customer contracts and invoices."
+"Support inquiries in **Helpdesk** can link directly to **Project** tasks,"
+" while billable **Timesheet** hours flow into customer invoices."
 msgstr ""
+"Supportvragen in **Helpdesk** kunnen direct worden gekoppeld aan "
+"**Project**-taken, terwijl facturabele uren uit **Urenregistratie** "
+"automatisch doorstromen naar klantfacturen."
 
-#: ../../docs/faq.md:22 701965f2b53a407d8e9c6f796ddc30ea
+#: ../../docs/faq.md:26 eed234772b6742f3ac4b41daf0ea0c1b
 msgid ""
-"3. Does CURQ support multi-company, multi-website, and multi-currency "
+"Shared **Contacts** keep customer, supplier, and partner records "
+"synchronized across every module."
+msgstr ""
+"Gedeelde **Contacten** houden klant-, leveranciers- en partnergegevens "
+"synchroon in elke module."
+
+#: ../../docs/faq.md:30 4e2f4fc5ee9542d184e189187f1109a0
+msgid ""
+"3. What CURQ editions, custom solutions, and support options are "
+"available?"
+msgstr ""
+"3. Welke CURQ-edities, maatwerkoplossingen en ondersteuningsopties zijn "
+"er beschikbaar?"
+
+#: ../../docs/faq.md:32 2a06023c4d3d43448bdc912c907768d9
+msgid ""
+"CURQ offers flexible packages tailored to both growing teams and larger "
+"enterprises:"
+msgstr ""
+"CURQ biedt flexibele pakketten die zijn afgestemd op zowel groeiende "
+"teams als grotere ondernemingen:"
+
+#: ../../docs/faq.md:34 8ce0b48d3c304ef390b729e7ce3d17df
+msgid ""
+"**CURQ SaaS (`Starter`, `Growth`, and `Professional`)**: Ready-to-use "
+"cloud ERP packages combining essential business applications in one "
+"integrated environment. You can upgrade your package at any time by "
+"contacting `info@curq.nl`."
+msgstr ""
+"**CURQ SaaS (`Starter`, `Growth` en `Professional`)**: Kant-en-klare "
+"cloud ERP-pakketten die essentiële bedrijfsapplicaties samenbrengen in "
+"één geïntegreerde omgeving. U kunt uw pakket op elk moment eenvoudig "
+"upgraden via `info@curq.nl`."
+
+#: ../../docs/faq.md:35 9b0b278d568f4d2abc38fbcd8e1843ab
+msgid ""
+"**Custom Implementations**: Specialized setups tailored to complex "
+"workflows, custom dashboards, advanced data analysis, and enterprise "
+"security requirements."
+msgstr ""
+"**Maatwerk implementaties**: Gespecialiseerde inrichtingen afgestemd op "
+"complexe bedrijfsprocessen, maatwerkdashboards, geavanceerde data-analyse"
+" en hoge beveiligingseisen."
+
+#: ../../docs/faq.md:36 8170befec346451e91af461a7eda7b32
+msgid ""
+"**Additional Digital Workplace Services**: Complementary services "
+"including **Matomo** for privacy-friendly web analytics, **Nextcloud** "
+"for secure file exchange, business email, VoIP, and domain registration."
+msgstr ""
+"**Aanvullende digitale werkplekdiensten**: Complementaire diensten zoals "
+"**Matomo** voor privacyvriendelijke webstatistieken, **Nextcloud** voor "
+"veilige bestandsuitwisseling, zakelijke e-mail, VoIP en "
+"domeinregistratie."
+
+#: ../../docs/faq.md:37 f38e0d834f994f6fa630ad6a16ceb0f2
+msgid ""
+"**Onboarding & Ongoing Support**: Every CURQ product includes an average "
+"of **2 hours of startup and configuration** free of charge. For **CURQ "
+"Professional**, an implementation package (`€1,500.00`) covers full "
+"setup. Ongoing training or support can be handled via `support@curq.nl`, "
+"standard hourly support (`€85.00/hour`), or discounted prepaid support "
+"vouchers (**10 hours** for `€800.00` or **25 hours** for `€1,875.00`)."
+msgstr ""
+"**Opstart & doorlopende ondersteuning**: Elk CURQ-product bevat standaard"
+" gemiddeld **2 uur kosteloze opstart en configuratie**. Voor **CURQ "
+"Professional** dekt een implementatiepakket (`€ 1.500,00`) het volledige "
+"traject. Voor verdere ondersteuning of training kunt u terecht via "
+"`support@curq.nl`, het standaard uurtarief (`€ 85,00/uur`) of "
+"strippenkaarten met korting (**10 uur** voor `€ 800,00` of **25 uur** "
+"voor `€ 1.875,00`)."
+
+#: ../../docs/faq.md:41 256a2918e387427f80749f628fca3f09
+msgid ""
+"4. How does CURQ's open-source foundation (Odoo Community and OCA) "
+"benefit my organisation?"
+msgstr ""
+"4. Welke voordelen biedt de open-source basis (Odoo Community en OCA) van"
+" CURQ voor mijn organisatie?"
+
+#: ../../docs/faq.md:43 7cbadc8e5e6349b5acacfdc75c327dbd
+msgid ""
+"Unlike proprietary SaaS vendors that lock your workflows and data into "
+"closed ecosystems, CURQ is built on transparent open-source technology:"
+msgstr ""
+"In tegenstelling tot gesloten SaaS-leveranciers die uw processen en "
+"gegevens vastzetten in eigen ecosystemen, is CURQ gebouwd op transparante"
+" open-source technologie:"
+
+#: ../../docs/faq.md:45 3e618bec389b43ec863e779272fe83e7
+msgid ""
+"**Odoo Community Core**: Provides a proven, modern ERP foundation without"
+" restrictive per-module enterprise license lock-in."
+msgstr ""
+"**Odoo Community-basis**: Biedt een bewezen, modern ERP-fundament zonder "
+"beperkende leveranciersafhankelijkheid of gesloten licentieconstructies."
+
+#: ../../docs/faq.md:46 e5979b50dec6468d84d0b3095f4cd6b1
+msgid ""
+"**Odoo Community Association (OCA)**: The OCA is an independent, global "
+"non-profit community of developers and ERP experts (separate from Odoo "
+"SA) that builds, peer-reviews, and maintains high-quality open-source "
+"extensions—such as Dutch localization, banking, and accounting tools."
+msgstr ""
+"**Odoo Community Association (OCA)**: De OCA is een onafhankelijke, "
+"wereldwijde non-profit community van ontwikkelaars en ERP-experts (los "
+"van Odoo SA) die hoogwaardige open-source extensies ontwikkelt, "
+"controleert en onderhoudt—waaronder Nederlandse lokalisatie, "
+"bankkoppelingen en boekhoudtools."
+
+#: ../../docs/faq.md:47 a639d26f005a4c2eb6b171a8a08f7814
+msgid ""
+"**Freedom to Adapt & Scale**: Your organisation keeps full control over "
+"its digital foundation and can extend workflows as operational "
+"requirements evolve."
+msgstr ""
+"**Vrijheid om aan te passen en door te groeien**: Uw organisatie behoudt "
+"volledige regie over haar digitale fundament en kan workflows uitbreiden "
+"naarmate de wensen veranderen."
+
+#: ../../docs/faq.md:51 ce80a54960a443b8835e364d050d7e6c
+msgid ""
+"5. How does CURQ handle accounting, Dutch RGS standards, and online "
+"payments?"
+msgstr ""
+"5. Hoe ondersteunt CURQ boekhouding, Nederlandse RGS-normen en online "
+"betalingen?"
+
+#: ../../docs/faq.md:53 4f719791c42a4b5fbc80b2c03fd98a51
+msgid ""
+"CURQ is designed to simplify financial administration and meet Dutch and "
+"European accounting standards:"
+msgstr ""
+"CURQ is ontwikkeld om de financiële administratie te vereenvoudigen en te"
+" voldoen aan Nederlandse en Europese boekhoudstandaarden:"
+
+#: ../../docs/faq.md:55 734a349b7f6b4f7fb5082de49b51a068
+msgid ""
+"**RGS Standards**: Supports the **Reference General Ledger Schema (RGS)**"
+" for consistent general ledger classification, statutory reporting (`NL "
+"RGS Profit Loss` and `NL RGS Balance Sheet`), and smooth data exchange "
+"with accountants and financial institutions."
+msgstr ""
+"**RGS-standaarden**: Ondersteunt het **Referentie Grootboekschema (RGS)**"
+" voor consistente rubricering van grootboekrekeningen, wettelijke "
+"rapportages (`NL RGS Profit Loss` en `NL RGS Balance Sheet`) en soepele "
+"gegevensuitwisseling met accountants en financiële instellingen."
+
+#: ../../docs/faq.md:56 00a4b889741848bfae1a067bbce22e12
+msgid ""
+"**Automated Bank Feeds & Reconciliation**: Connect your bank accounts via"
+" **Online (OCA)** feeds, **Mollie Synchronization**, or standard file "
+"imports (`CAMT.053`, `CAMT.054`, CSV/XLSX) to match statements quickly "
+"with minimal manual entry."
+msgstr ""
+"**Automatische bankkoppelingen & aflettering**: Koppel uw bankrekeningen "
+"via **Online (OCA)**-koppelingen, **Mollie-synchronisatie** of standaard "
+"bestandsimport (`CAMT.053`, `CAMT.054`, CSV/XLSX) om afschriften snel en "
+"met minimale handmatige invoer af te letteren."
+
+#: ../../docs/faq.md:57 7bae17f8caf34cd29a42749640675652
+msgid ""
+"**Online Payments & SEPA**: Native **Mollie** integration enables "
+"customers to pay invoices online via **iDEAL**, credit cards, and "
+"**Klarna**, alongside connectors for **Stripe**, **PayPal**, and "
+"automated **SEPA** direct debit and vendor payment batches."
+msgstr ""
+"**Online betalingen & SEPA**: De geïntegreerde **Mollie**-koppeling laat "
+"klanten facturen direct online voldoen via **iDEAL**, creditcard en "
+"**Klarna**, naast ondersteuning voor **Stripe**, **PayPal** en "
+"geautomatiseerde **SEPA**-incasso's en betaalbatches."
+
+#: ../../docs/faq.md:61 150b3389f7ed463f899e1492ff6a078e
+msgid ""
+"6. Does CURQ support multi-company, multi-website, and multi-currency "
 "operations?"
 msgstr ""
+"6. Ondersteunt CURQ meerdere bedrijven (multi-company), meerdere websites"
+" en vreemde valuta?"
 
-#: ../../docs/faq.md:24 69476d9e6f7a4806a17c87f69f92218d
-msgid "Yes. CURQ natively supports complex organizational structures:"
-msgstr ""
-
-#: ../../docs/faq.md:25 cfa8b262a80f4c75a328f1ea8725c10f
+#: ../../docs/faq.md:63 5f76038966924f1184b3c5644e6eaaf1
 msgid ""
-"**Multi-Company**: Maintain separate legal entities with dedicated charts"
-" of accounts, warehouses, journals, and bank accounts, while retaining "
-"centralized management and automated inter-company transactions."
+"Yes. CURQ natively supports multi-entity and international organisations "
+"from a single environment:"
 msgstr ""
+"Ja. CURQ ondersteunt standaard organisaties met meerdere entiteiten en "
+"internationale transacties vanuit één omgeving:"
 
-#: ../../docs/faq.md:26 b097354a0a3441aa845316e3aedf36c0
+#: ../../docs/faq.md:65 e407d1c9c10c41d28713ac0181544974
 msgid ""
-"**Multi-Website**: Host and manage multiple independent public "
-"storefronts and branded websites from a single backend, with distinct "
-"domain routing, theme styling, and catalog visibility."
+"**Multi-Company**: Manage separate legal entities with dedicated charts "
+"of accounts, fiscal positions, warehouses, journals, and bank accounts, "
+"while maintaining centralized oversight and automated inter-company "
+"transactions."
 msgstr ""
+"**Multi-Company**: Beheer afzonderlijke rechtspersonen met eigen "
+"grootboekschema's, fiscale posities, magazijnen, dagboeken en "
+"bankrekeningen, met behoud van centraal overzicht en geautomatiseerde "
+"intercompany-transacties."
 
-#: ../../docs/faq.md:27 942cfeaf98974d60a72fc925483599b4
+#: ../../docs/faq.md:66 4d3e26693849450d8cd42870601fa9fd
 msgid ""
-"**Multi-Currency**: Handle transactions in multiple foreign currencies "
-"with automated daily exchange rate updates and automatic foreign currency"
-" gain/loss accounting entries."
+"**Multi-Website**: Run multiple public websites and e-commerce "
+"storefronts from one backend with separate domains, themes, and product "
+"visibility rules."
 msgstr ""
+"**Multi-Website**: Beheer meerdere publieke websites en webshops vanuit "
+"één back-end met afzonderlijke domeinen, thema's en zichtbaarheidsregels "
+"per catalogus."
 
-#: ../../docs/faq.md:31 f52635b3849d4022a573628db5ea1f34
-msgid "4. How are user access rights, security roles, and permissions managed?"
-msgstr ""
-
-#: ../../docs/faq.md:33 f1b4018d175e4fae9e923477f0e31ad0
-msgid "Access control in CURQ is governed through role-based access management:"
-msgstr ""
-
-#: ../../docs/faq.md:34 81d4af99418f426cb0fde0409004e2c6
+#: ../../docs/faq.md:67 03eaf352300948e3968bf5fa79e4ba2b
 msgid ""
-"**Role-Based Groups**: Administrators assign predefined access levels "
-"(such as *Internal User*, *Officer*, or *Administrator*) per application."
+"**Multi-Currency**: Process international sales, purchases, and bank "
+"transactions with automated exchange rate updates and automatic foreign "
+"currency gain/loss entries."
 msgstr ""
+"**Multi-Currency**: Verwerk internationale verkoop-, inkoop- en "
+"banktransacties met automatische wisselkoersupdates en automatische "
+"koersverschilboekingen."
 
-#: ../../docs/faq.md:35 45847f4bc71e48c4adcf0cf2882a19e4
+#: ../../docs/faq.md:71 1260462a52c04110be949079a5f00409
+msgid "7. How are hosting, security, and user access permissions managed?"
+msgstr "7. Hoe worden hosting, beveiliging en toegangsrechten beheerd?"
+
+#: ../../docs/faq.md:73 2c4817cdc36e46c0bb23c7c4f7353483
 msgid ""
-"**Granular Permissions**: Permissions control record creation, "
-"modification, export, and deletion privileges."
+"CURQ combines enterprise-grade infrastructure partners with granular "
+"application-level access controls:"
 msgstr ""
+"CURQ combineert betrouwbare infrastructuurpartners met fijnmazig "
+"toegangsbeheer op applicatieniveau:"
 
-#: ../../docs/faq.md:36 3e04f23814b14a9da64c2b8c2b971fc8
+#: ../../docs/faq.md:75 6676b935046a4c23931c562054bc1166
 msgid ""
-"**Record Rules & Domains**: Record-level security restricts access to "
-"data based on organizational parameters (such as company ID, sales team "
-"membership, or branch location), ensuring staff members only access "
-"records pertinent to their responsibilities."
+"**Managed Hosting & Proactive Security**: Through technology partnerships"
+" with **Smoose** (reliable, high-uptime infrastructure and dedicated "
+"technical hosting support) and **Quividet** (proactive cybersecurity "
+"monitoring and infrastructure protection), your business data stays "
+"protected."
 msgstr ""
+"**Beheerde hosting & proactieve beveiliging**: Dankzij technologische "
+"partnerschappen met **Smoose** (stabiele infrastructuur met hoge "
+"beschikbaarheid en deskundige technische ondersteuning) en **Quividet** "
+"(proactieve cybersecurity-monitoring en bescherming van de "
+"infrastructuur) blijven uw bedrijfsgegevens optimaal beveiligd."
 
-#: ../../docs/faq.md:40 9754d61d17aa4eb09b0aec8634c7c2a7
+#: ../../docs/faq.md:76 835fcdf335fa4391a2fc046aa9631cab
 msgid ""
-"5. How does CURQ integrate with third-party software and external "
-"services?"
+"**Role-Based Access Control (RBAC)**: Administrators assign structured "
+"roles (such as *User*, *Officer*, or *Administrator*) per module to "
+"govern create, read, edit, export, and delete privileges."
 msgstr ""
+"**Rolgebaseerd toegangsbeheer (RBAC)**: Beheerders kennen per module "
+"gestructureerde rollen toe (zoals *Gebruiker*, *Verantwoordelijke* of "
+"*Beheerder*) om rechten voor aanmaken, lezen, wijzigen, exporteren en "
+"verwijderen te beheren."
 
-#: ../../docs/faq.md:42 b71083c5851d4c29bfb9fa75f941b434
-msgid "CURQ includes built-in integration capabilities and open API protocols:"
-msgstr ""
-
-#: ../../docs/faq.md:43 ad5fa6932ad54917b87319b8c421e373
+#: ../../docs/faq.md:77 f6978320324a45eda33644592afefa3f
 msgid ""
-"**APIs**: Standard REST, XML-RPC, and JSON-RPC endpoints allow "
-"bidirectional communication with external applications, mobile apps, and "
-"custom business portals."
+"**Record-Level Rules & Auditability**: Record rules restrict data "
+"visibility by company, team, or branch, backed by gapless invoice "
+"numbering, multi-tier fiscal lock dates, and full chatter audit trails."
 msgstr ""
+"**Recordregels & controleerbaarheid**: Recordregels beperken de "
+"zichtbaarheid van gegevens per bedrijf, team of vestiging, ondersteund "
+"door opeenvolgende factuurnummering, boekingsblokkades en volledige "
+"wijzigingshistorie."
 
-#: ../../docs/faq.md:44 676a2e83d3764e04a76768be7a134bec
+#: ../../docs/faq.md:81 6b26565b945c4b28a83990193643a1a4
 msgid ""
-"**Payment Gateways**: Pre-configured connectors for payment processors "
-"(such as Stripe, PayPal, and SEPA Direct Debit) support secure online "
-"checkout and automated payment reconciliation."
-msgstr ""
+"8. How does CURQ integrate with third-party software and handle data "
+"migration?"
+msgstr "8. Hoe integreert CURQ met externe software en hoe werkt gegevensmigratie?"
 
-#: ../../docs/faq.md:45 e7884c72f6a64ecb9da3df17316a23d9
+#: ../../docs/faq.md:83 ee2660b49fc845119d187be505ee331a
 msgid ""
-"**Logistics & Communication**: Direct integrations support parcel "
-"carriers (such as Sendcloud), transactional and marketing email servers "
-"(SMTP/IMAP), and SMS gateways."
+"CURQ supports both standard external integrations and bulk data migration"
+" tools:"
 msgstr ""
+"CURQ biedt zowel standaardkoppelingen met externe systemen als "
+"uitgebreide tools voor gegevensmigratie:"
 
-#: ../../docs/faq.md:46 0a71869a8ed9441aadbe61e4d246644e
+#: ../../docs/faq.md:85 c3f3714693084d8593413129b656d7db
 msgid ""
-"**Data Migration**: Built-in CSV and Excel import/export tools enable "
-"rapid bulk data ingestion and synchronization."
+"**Open APIs**: Connect external portals, mobile applications, and custom "
+"services using standard **REST**, **XML-RPC**, and **JSON-RPC** "
+"endpoints."
 msgstr ""
+"**Open API's**: Koppel externe portalen, mobiele apps en maatwerkdiensten"
+" via standaard **REST**, **XML-RPC** en **JSON-RPC** endpoints."
 
-#: ../../docs/faq.md:50 38ad616eb33e497289ea9475ae436508
+#: ../../docs/faq.md:86 d491108f3ba846078104ec93338c6ab1
+msgid ""
+"**Logistics & Communication**: Integrate parcel shipping and label "
+"generation via **Sendcloud**, connect external email servers via "
+"**SMTP/IMAP**, and configure SMS gateways."
+msgstr ""
+"**Logistiek & communicatie**: Integreer pakketverzending en "
+"labelgeneratie via **Sendcloud**, koppel externe mailservers via "
+"**SMTP/IMAP** en configureer sms-gateways."
+
+#: ../../docs/faq.md:87 b7ea8c9ef6a942d1ad93521dedecab5e
+msgid ""
+"**Bulk Data Import & Export**: Built-in **CSV** and **Excel (XLSX)** "
+"import/export tools make it straightforward to migrate contacts, "
+"products, opening accounting balances, and historical records into or out"
+" of CURQ."
+msgstr ""
+"**Bulkgegevens importeren & exporteren**: Ingebouwde **CSV**- en **Excel "
+"(XLSX)**-tools maken het eenvoudig om contacten, producten, beginbalansen"
+" en historische gegevens te importeren of te exporteren."
+
+#: ../../docs/faq.md:91 68454cba7ee34af0a00ee891b7c5ca80
 msgid "Related Documentation"
-msgstr ""
+msgstr "Gerelateerde documentatie"
 
-#: ../../docs/faq.md:52 3a7da42fa7af45aaa28a68f81f3f9557
-msgid "[CURQ System Overview](Articles/00-overview.md)"
-msgstr ""
+#: ../../docs/faq.md:93 e96e2e3b84bb44e894792ee2015c443f
+#, fuzzy
+msgid "[CURQ System Overview](articles/00-overview.md)"
+msgstr "[CURQ Systeemoverzicht](Articles/00-overview.md)"
 
-#: ../../docs/faq.md:53 7221e9321be641fc8173e9162f31c587
+#: ../../docs/faq.md:94 f047fe7e0e4f4001af2cb6929dae8b2b
+#, fuzzy
 msgid ""
-"[System Security & Data Privacy](Articles/01-system-security-and-data-"
+"[System Security & Data Privacy](articles/01-system-security-and-data-"
 "privacy.md)"
 msgstr ""
+"[Systeembeveiliging & gegevensprivacy](Articles/01-system-security-and-"
+"data-privacy.md)"
 
-#: ../../docs/faq.md:54 2da8e2dad38d40f3a82ca9ef3c31c337
+#: ../../docs/faq.md:95 1444d46fc85046f1a143ba919a3ec340
+#, fuzzy
+msgid "[Data Import & Export Guide](articles/02-data-import-and-export-guide.md)"
+msgstr ""
+"[Handleiding gegevens import & export](Articles/02-data-import-and-"
+"export-guide.md)"
+
+#: ../../docs/faq.md:96 59f050e09b104b01b52f2ac59128477b
+#, fuzzy
 msgid ""
-"[User Roles & Permissions Setup](Articles/03-user-roles-and-permissions-"
+"[User Roles & Permissions Setup](articles/03-user-roles-and-permissions-"
 "setup.md)"
 msgstr ""
+"[Gebruikersrollen & rechten instellen](Articles/03-user-roles-and-"
+"permissions-setup.md)"
 
-#: ../../docs/faq.md:55 ac87f67334c84abc8da0659af4721216
-msgid "[Data Import & Export Guide](Articles/02-data-import-and-export-guide.md)"
-msgstr ""
-
-#: ../../docs/faq.md:56 7509622acd4f4f25b1af0c3fddf5689d
+#: ../../docs/faq.md:97 3be0e8f35f39479da1c7bef43ff8fd47
+#, fuzzy
 msgid ""
-"[Multi-Currency & Localization Guide](Articles/05-multi-currency-and-"
+"[Multi-Currency & Localization Guide](articles/05-multi-currency-and-"
 "localization-guide.md)"
 msgstr ""
+"[Handleiding meerdere valuta's & lokalisatie](Articles/05-multi-currency-"
+"and-localization-guide.md)"
+
+#: ../../docs/faq.md:98 305d6813b0cc4825b35345aaf0886d1f
+#, fuzzy
+msgid "[Accounting FAQ](accounting/faq.md)"
+msgstr "[Veelgestelde vragen Boekhouding](Accounting/faq.md)"
+
+#~ msgid ""
+#~ "Frequently asked questions about the "
+#~ "CURQ business management platform, modular "
+#~ "architecture, multi-company and multi-"
+#~ "website capabilities, security permissions, "
+#~ "and third-party integrations."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "CURQ is an integrated, modular "
+#~ "enterprise management platform that unifies"
+#~ " core business operations into a "
+#~ "single system. It provides native "
+#~ "applications for **CRM**, **Sales**, "
+#~ "**Invoicing & Accounting**, **Website & "
+#~ "eCommerce**, **Inventory & Purchasing**, "
+#~ "**Projects & Timesheets**, **Team "
+#~ "Discussions**, and **HR/Timeoff**. Because all"
+#~ " modules share a unified PostgreSQL "
+#~ "database, data flows seamlessly across "
+#~ "departments without manual re-entry or"
+#~ " custom connectors—for example, confirmed "
+#~ "sales orders instantly update stock "
+#~ "reservations and draft accounting entries."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "CURQ operates on a flexible modular "
+#~ "framework where applications can be "
+#~ "activated on demand. Organizations can "
+#~ "begin with a single module (such "
+#~ "as CRM or Invoicing) and progressively"
+#~ " activate additional applications as "
+#~ "operational requirements expand. When a "
+#~ "new module is enabled, it automatically"
+#~ " links with existing database records:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Contacts created in **Website** forms "
+#~ "immediately populate **CRM** pipelines."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Confirmed **Sales** orders trigger pickings"
+#~ " in **Inventory** and draft customer "
+#~ "invoices in **Accounting**."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Billable hours logged in **Timesheets** "
+#~ "sync directly into linked customer "
+#~ "contracts and invoices."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "3. Does CURQ support multi-company, "
+#~ "multi-website, and multi-currency "
+#~ "operations?"
+#~ msgstr ""
+
+#~ msgid "Yes. CURQ natively supports complex organizational structures:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Multi-Company**: Maintain separate legal "
+#~ "entities with dedicated charts of "
+#~ "accounts, warehouses, journals, and bank "
+#~ "accounts, while retaining centralized "
+#~ "management and automated inter-company "
+#~ "transactions."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Multi-Website**: Host and manage "
+#~ "multiple independent public storefronts and"
+#~ " branded websites from a single "
+#~ "backend, with distinct domain routing, "
+#~ "theme styling, and catalog visibility."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Multi-Currency**: Handle transactions in "
+#~ "multiple foreign currencies with automated "
+#~ "daily exchange rate updates and "
+#~ "automatic foreign currency gain/loss "
+#~ "accounting entries."
+#~ msgstr ""
+
+#~ msgid "4. How are user access rights, security roles, and permissions managed?"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Access control in CURQ is governed "
+#~ "through role-based access management:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Role-Based Groups**: Administrators assign"
+#~ " predefined access levels (such as "
+#~ "*Internal User*, *Officer*, or "
+#~ "*Administrator*) per application."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Granular Permissions**: Permissions control "
+#~ "record creation, modification, export, and "
+#~ "deletion privileges."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Record Rules & Domains**: Record-level"
+#~ " security restricts access to data "
+#~ "based on organizational parameters (such "
+#~ "as company ID, sales team membership,"
+#~ " or branch location), ensuring staff "
+#~ "members only access records pertinent to"
+#~ " their responsibilities."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "5. How does CURQ integrate with "
+#~ "third-party software and external services?"
+#~ msgstr ""
+
+#~ msgid "CURQ includes built-in integration capabilities and open API protocols:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**APIs**: Standard REST, XML-RPC, and"
+#~ " JSON-RPC endpoints allow bidirectional "
+#~ "communication with external applications, "
+#~ "mobile apps, and custom business "
+#~ "portals."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Payment Gateways**: Pre-configured "
+#~ "connectors for payment processors (such "
+#~ "as Stripe, PayPal, and SEPA Direct "
+#~ "Debit) support secure online checkout "
+#~ "and automated payment reconciliation."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Logistics & Communication**: Direct "
+#~ "integrations support parcel carriers (such "
+#~ "as Sendcloud), transactional and marketing "
+#~ "email servers (SMTP/IMAP), and SMS "
+#~ "gateways."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Data Migration**: Built-in CSV and "
+#~ "Excel import/export tools enable rapid "
+#~ "bulk data ingestion and synchronization."
+#~ msgstr ""
 

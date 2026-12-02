@@ -1,0 +1,553 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 23:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:1
+#: 3598a15244934f0b9768327deb26e098
+msgid "Create and Manage Expense Categories"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:3
+#: a7e9b519bba14ace98a353e216fac818
+msgid ""
+"Expense categories establish the operational taxonomy, reimbursement "
+"costs, accounting ledgers, applicable taxes, employee guidelines, and "
+"reinvoicing policies for all expenditures in CURQ Expenses. Properly "
+"structured categories ensure corporate policy compliance, simplify "
+"receipt logging, and automate client reinvoicing."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:5
+#: 87c0d0379e934bdcb33a6540d801fb94
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:6
+#: 8fd5d821bb6445d4bb8594ad3ca3b0cf
+msgid ""
+"Administrative access with **Expenses / Administrator (Manager)** "
+"permissions."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:7
+#: b3b4f69293af4bb49d94ed4f7248a125
+msgid ""
+"General Ledger chart of accounts configured in "
+"[**Accounting**](../../accounting/core-concepts/01-understanding-double-"
+"entry-bookkeeping-and-journals.md)."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:8
+#: 02eaa79e60f243be9264b0f7121c2f7e
+msgid ""
+"Applicable purchase and sales taxes configured in **Accounting > "
+"Configuration > Taxes**."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:10
+#: 36f69a1211b6412496716c83801d356e
+msgid ""
+"**Warning (Configuration Advisory):** Modifying expense categories "
+"requires administrative privileges. Because misconfiguration can lead to "
+"operational disruptions or workflow errors, configuration by a user "
+"administrator with the assistance of an authorized CURQ advisor or "
+"consultant is advised."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:15
+#: 60f876bb174843f5872cb4aaeabf3252
+msgid "1. Create and Configure Expense Categories"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:17
+#: d3a0f40a00b9446cb8a77e107da5d962
+msgid "1.1 Access the Expense Categories Register"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:19
+#: e837636c915e4c7881e263950fc308d6
+msgid "Open the **Expenses** application."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:20
+#: 9e4b7dd8c4094459ae5c89a65d79b40c
+msgid "In the top navigation bar, click **Configuration**."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:21
+#: 75486a1e84a1427db45a8f9b4f3ed5a1
+msgid "In the dropdown menu, click **Expense Categories**:"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:23
+#: 79a6d85db39b4f7187f26fec8010fb7c
+msgid ""
+"![CURQ Expenses top navigation bar displaying Configuration dropdown menu"
+" with Settings, Expense Categories, and Activity Types](../media/001.png)"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:23
+#: ff37ae4563fa47d9aedecef42a2dcf5d
+msgid ""
+"CURQ Expenses top navigation bar displaying Configuration dropdown menu "
+"with Settings, Expense Categories, and Activity Types"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:25
+#: cdc5b65cc0664811a0669705c4692223
+msgid "CURQ displays the **Expense Categories** register catalog:"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:27
+#: 4013975390b7468689ff2696092bab7e
+msgid ""
+"![CURQ Expense Categories register displaying Name, Reference, Note, "
+"Sales Price, Cost, Purchase Taxes, and Re-Invoice "
+"Costs](../media/002.png)"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:27
+#: 2c3a8dba809e46f3b3abd1ea9cda5cca
+msgid ""
+"CURQ Expense Categories register displaying Name, Reference, Note, Sales "
+"Price, Cost, Purchase Taxes, and Re-Invoice Costs"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:29
+#: 0755b81b1ddb4e1a91ac66b5322c73fc
+msgid "Review the default corporate expense categories pre-configured in CURQ:"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:30
+#: 2872441701244af7b768958b2f198dcb
+msgid ""
+"**Communication**: Mobile telephone plans, internet data packages, "
+"postage, and courier fees (`COMM`, at cost)."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:31
+#: 13ea5a6a2b6e4739b3bc06a53900abd6
+msgid ""
+"**Expenses**: General corporate operating expenditures (`EXP_GEN`, no "
+"reinvoicing). This category serves as the fallback for expenses that do "
+"not belong to predefined categories."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:32
+#: 489a5e6e2d134a02a6b6a7eba9feb150
+msgid ""
+"**Meals**: Client dining, business lunches, and travel subsistence "
+"(`FOOD`, sales price)."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:33
+#: 06a104d1c34f456e8da6a0c742d0740f
+msgid ""
+"**Gifts**: Client and vendor relationship tokens, hospitality items, and "
+"partner appreciation gifts (`GIFT`, no reinvoicing)."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:34
+#: ea25334a52f94f9e88a96812d2145f4c
+msgid ""
+"**Mileage**: Vehicle distance compensation allowances (`MIL`, € 1.00 "
+"standard rate, sales price)."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:35
+#: 8347a1e8155746069a0936212a07eb1c
+msgid ""
+"**Travel & Accommodation**: Lodging, hotel reservations, flight tickets, "
+"rail transport, and taxi fares (`TRANS & ACC`, at cost)."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:36
+#: 6330e271cd544a5190e496f91e1db911
+msgid ""
+"**Travel Expenses**: Ancillary travel costs, airport parking, and luggage"
+" fees."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:38
+#: dcb8582dde2f42db898550971f1e68e0
+msgid ""
+"Existing categories can be modified, or new categories can be created to "
+"meet organizational requirements."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:40
+#: 5d0367d2adb141e5b46dfea688aa9d9f
+msgid ""
+"For more details about the fields and columns on the expense categories "
+"register, see [**Expense Categories Register Data Dictionary"
+"**](../settings-and-fields/01-expense-category-and-configuration-field-"
+"definitions.md#1-expense-categories-register-data-dictionary)."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:44
+#: 0e5cfcc23f884499bd843da13edfbab4
+msgid "1.2 Open the Category Creation Form"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:46
+#: 7824d077f2304c8eaf543ae3bb3d6e86
+msgid ""
+"In the upper-left action bar of the Expense Categories register, click "
+"the dark blue **+ New** button:"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:48
+#: c03665c180d74735a6905ecf32ba69bb
+msgid ""
+"![CURQ Expense Categories register displaying the + New action "
+"button](../media/003.png)"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:48
+#: 9920d94b7950408a973c1d3ec427a393
+msgid "CURQ Expense Categories register displaying the + New action button"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:50
+#: d017d8ec4c5a4537a40dbf5aedfd489b
+msgid "CURQ opens the blank expense category creation form:"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:52
+#: 7302c88f7ccc44b6a0f851ef7ce26db7
+msgid ""
+"![CURQ Expense Category form view for Client Lunch displaying Product "
+"Name, Cost, Reference, Category, Guideline, Expense Account, Purchase "
+"Taxes, Sales Taxes, and Re-Invoice Costs](../media/004.png)"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:52
+#: 947a38f272334e50814d3a901f144d7a
+msgid ""
+"CURQ Expense Category form view for Client Lunch displaying Product Name,"
+" Cost, Reference, Category, Guideline, Expense Account, Purchase Taxes, "
+"Sales Taxes, and Re-Invoice Costs"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:56
+#: 88148b83a4404111af7850646587ec42
+msgid "1.3 Configure Operational Parameters and Guidelines"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:58
+#: 78e908a82f5340af9fe68d8dbb024b14
+msgid "Configure category identification and employee spending boundaries:"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:59
+#: d6a2b9f6c7fe40f389dd57495c8706f0
+msgid ""
+"**Product Name (Mandatory)**: Enter a short, descriptive name for the "
+"expenditure type *(e.g., `Client Lunch`)*."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:60
+#: 0590c84f61c241b4bc26cf92105159c6
+msgid ""
+"**Cost**: Specify the fixed reimbursement amount. Leave as `0.00` if "
+"employees are reimbursed based on the actual expense amount."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:61
+#: ab2b41f387494f2bb80f9790f4ac1fdc
+msgid ""
+"**Reference**: Enter a short reference code *(e.g., `FOOD`, `TRAVEL`, or "
+"`COMM`)* used for automated email intake routing."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:62
+#: 3d354bb3f1d84aa9a6f4c08a99a3e603
+msgid ""
+"**Category**: Select the appropriate product category in the catalog "
+"hierarchy *(e.g., `All`)*."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:63
+#: d132030fda144357a85aab029f785ec2
+msgid ""
+"**Company**: Specify the operating company entity to which the category "
+"belongs. Leave blank if it applies across all multi-company entities."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:64
+#: 175406608fca45abb6a61a996cf0a195
+msgid ""
+"**Guideline**: Provide instructions or policy rules about the expenses "
+"allowed under this category *(e.g., `e.g. Restaurants: only week days, "
+"for lunch`)*."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:68
+#: 9fdbfd7817a145dd849efdecfcdbb5f6
+msgid "1.4 Map General Ledger Accounts and Taxes"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:70
+#: d8588ecd119a40ebaecffa1809f527f4
+msgid ""
+"Configure accounting and taxation mappings to ensure compliant journal "
+"posting:"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:71
+#: 07dd2bd4d65140d2aa28d4b91fc5c889
+msgid ""
+"**Expense Account (Mandatory)**: Select the general ledger operating "
+"expense account debited upon posting *(e.g., `0101010 Verkrijgings- of "
+"vervaardigingsprijs kosten van`)*."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:72
+#: c3687431d7904e1cb3653c41c4606597
+msgid ""
+"**Purchase Taxes**: Specify the default purchase taxes applicable to the "
+"expense *(e.g., `Inkopen - BTW laag (9%)`)*."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:73
+#: 84319ec5561944dab709982c1469585d
+msgid ""
+"**Sales Taxes**: Specify the default sales taxes applied when reinvoicing"
+" to customers *(e.g., `Verkopen - BTW hoog (21%)`)*."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:74
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:111
+#: 5d4b481398be4e069559eaa3e9bc0adb d610b15313fc449c913d98421bb96f8e
+msgid "Changes are automatically saved by CURQ upon leaving the form."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:76
+#: ce764d300f1f46b1b60e6ae9a88fc424
+msgid ""
+"For detailed field descriptions across category setup, accounting "
+"mappings, and client billing, see [**General Information & Identification"
+" Fields**](../settings-and-fields/01-expense-category-and-configuration-"
+"field-definitions.md#21-general-information--identification-fields), "
+"[**Financial and Tax Mapping Fields**](../settings-and-fields/01-expense-"
+"category-and-configuration-field-definitions.md#22-financial-and-tax-"
+"mapping-fields), and [**Reinvoicing & Commercial Recovery Fields"
+"**](../settings-and-fields/01-expense-category-and-configuration-field-"
+"definitions.md#23-reinvoicing--commercial-recovery-fields)."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:80
+#: f3ba9d3a6aa14a47a3fcec4bc70628bf
+msgid "2. Configure Reimbursement Rates and Billing Policies"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:82
+#: 2fffb959bb8c4d618f4296f476acba9b
+msgid "2.1 Configure Reimbursement Rates and Cost Models"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:84
+#: f12abc071f4f4372a55ed8070b763015
+msgid ""
+"The **Cost** field dictates how CURQ computes employee reimbursement "
+"values:"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:86
+#: 63241646ccef4e4584f26393a62b4b7d
+msgid ""
+"**Meals (Actual Expense, Cost = 0.00)**: Set Cost to `0.00` when "
+"employees are reimbursed for the actual amount spent *(e.g., restaurant "
+"receipts, flights, or hotel bills)*. The employee inputs the precise "
+"invoice total."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:87
+#: 92b8064ecea84164a4426807c4968b05
+#, python-brace-format
+msgid ""
+"**Mileage (Fixed Unit Rate, Cost = 1.00)**: Set Cost to `1.00` when "
+"employees receive a fixed reimbursement allowance of `1.00` per mile or "
+"kilometer. When logging the expense, the employee enters the distance in "
+"**Quantity**, and CURQ computes the total: $$\\text{Reimbursement Total} "
+"= \\text{Logged Quantity} \\times \\text{Unit Cost Rate}$$"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:89
+#: 3e3fd4935eea4d9ea0febb26fe2d07b9
+msgid ""
+"**Per Diem (Fixed Daily Allowance, Cost = 125.00)**: Set Cost to `125.00`"
+" when employees receive a flat daily subsistence stipend of `125.00` per "
+"day of business travel."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:93
+#: 75f2ba4d91284bb28bb3ddb5f3adcfe8
+msgid "2.2 Re-Invoice Project Expenses to Client Sales Orders"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:95
+#: 7bc268e76e0f4188b15ef16e5e241249
+msgid ""
+"If the Sales module is installed, the invoicing section allows expenses "
+"to be charged back to customers through sales orders:"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:97
+#: 264fe30ab2764abb9b12fa960825c82f
+msgid "Open the expense category and locate the **INVOICING** section."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:98
+#: a90714d2ea31472e9d410aa1ce8b2ac3
+msgid "Select the desired **Re-Invoice Costs** billing policy:"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:99
+#: b3dabd387c6b48b080f23c5d74c12877
+msgid "**No**: The expenditure remains an internal company overhead expense."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:100
+#: f317c9ee08794a888e5598e8388b66e1
+msgid ""
+"**At cost**: When employee expenses are posted, CURQ generates billable "
+"expense lines on the linked Sales Order matching the cost configured on "
+"the category."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:101
+#: fe0b4dce49034495b49583e028d75e09
+msgid ""
+"**Sales price**: CURQ bills the client using a standardized commercial "
+"catalog rate while reimbursing the employee at their incurred cost."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:102
+#: 9031df57ae47468aa6c0a0837ebbf646
+msgid ""
+"When **Sales price** is selected, CURQ dynamically reveals the commercial"
+" pricing controls:"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:104
+#: 9898c2f128fd45189589932672340692
+msgid ""
+"![CURQ Expense Category form view showing Sales price reinvoicing policy,"
+" dynamic Sales Price field 1.00, and Sales Taxes](../media/009.png)"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:104
+#: 89e910f2138848209c46f56c1ea0ae2c
+msgid ""
+"CURQ Expense Category form view showing Sales price reinvoicing policy, "
+"dynamic Sales Price field 1.00, and Sales Taxes"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:106
+#: 7517ee10a2f64364b40903598cee42a6
+msgid "**Configure Commercial Billing Parameters**:"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:107
+#: db5df1b1d8b4498abe24af8de7329e57
+msgid ""
+"**Sales Price**: Enter the fixed unit price charged to the client *(e.g.,"
+" `1.00`)*. This field appears dynamically below **Product Name** once "
+"**Sales price** is activated."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:108
+#: f78affc4d20b42b79856aa64d39203ca
+msgid ""
+"**Sales Taxes**: Verify the output sales tax rate *(e.g., `Verkopen - BTW"
+" hoog (21%)`)* applied to client invoices."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:109
+#: f0513ed41844489096241badcbe944f1
+msgid ""
+"**Dynamic Confirmation**: CURQ displays confirmation text below the "
+"selector:"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:110
+#: d48fc7353cbb45cf9ac490f1f5a70493
+msgid ""
+"*\"Expenses will be added to the Sales Order at their sales price "
+"(product price, pricelist, etc.) when posted.\"*"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:115
+#: bb2ded9fa06541a4be14a6b8d8e943ce
+msgid ""
+"**Tip (Advised Settings):** Map every expense category to its dedicated "
+"general ledger operating account and standard Dutch RGS purchase tax "
+"code."
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:119
+#: 36c0414fa1e54ba2b3d55b4bff882f0c
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:121
+#: d1bce34ac5ff4a8fa4394dae73978ea3
+msgid ""
+"[Understanding Expense Reinvoicing and Analytic Costing](../core-"
+"concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md)"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:122
+#: 28e49c769ae7485db2528fd601b21e97
+msgid ""
+"[Record and Submit Your First Expense](../getting-started/01-record-and-"
+"submit-your-first-expense.md)"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:123
+#: d5167da631c7484fa180d60aa0609d8d
+msgid ""
+"[Reinvoice Project Expenses to Customers](./07-reinvoice-project-"
+"expenses-to-customers.md)"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:124
+#: 1310cc1c143f4970936d20cbf68b1ab6
+msgid ""
+"[Expense Category and Configuration Field Definitions](../settings-and-"
+"fields/01-expense-category-and-configuration-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/expenses/task-guides/01-create-and-manage-expense-categories.md:125
+#: 1b7f5ac6a08842049d1bd1b8b474b4dc
+msgid ""
+"[Log Expenses and Attach Receipts](./02-log-expenses-and-attach-"
+"receipts.md)"
+msgstr ""
+
+#~ msgid ""
+#~ "General Ledger chart of accounts "
+#~ "configured in [**Accounting**](../../Accounting/core-"
+#~ "concepts/01-understanding-double-entry-"
+#~ "bookkeeping-and-journals.md)."
+#~ msgstr ""
+

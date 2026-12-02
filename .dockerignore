@@ -1,9 +1,12 @@
 .venv
 _build
+.worktrees
 __pycache__
+**/__pycache__
 *.pyc
 *.pyo
 *.pyd
+*.mo
 .pytest_cache
 .DS_Store
 *.log

@@ -1,0 +1,644 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, CIT Services
+# This file is distributed under the same license as the CURQ Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CURQ Documentation 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 23:25+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl\n"
+"Language-Team: nl <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:1
+#: d248ca63c8814c9e884fac45dab8f96a
+msgid "Create and Process Vendor Bills"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:3
+#: ecd279c39a014be38d473007bc6637e7
+msgid ""
+"Record supplier invoices, configure expense allocations and tax grids, "
+"verify external bill numbers, post payables to the general ledger, and "
+"process vendor refunds in CURQ Accounting."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:6
+#: 5f808ec47d0e489ba5814cfb1263bba0
+msgid "**Prerequisites**"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:7
+#: 06aed5ea24304ca58c9a3ead77c5c2ec
+msgid ""
+"Ensure vendor contact profiles are registered in "
+"[**Contacts**](../../contacts/task-guides/01-create-and-manage-"
+"contacts.md) with verified tax IDs and bank accounts for outgoing "
+"payments."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:8
+#: d89f88eac15f4b7d9c7e701a4596464b
+msgid ""
+"Verify that general ledger expense accounts and input tax codes are "
+"configured in your chart of accounts."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:9
+#: 67a7872161404ba389eef319a84888c1
+msgid ""
+"Check that an active **Vendor Bills** journal exists with an assigned "
+"sequential prefix *(e.g., `BILL`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:13
+#: 2de8b1e5326449da939e847c328f7557
+msgid "1. Create and Validate Vendor Bills"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:15
+#: 7ee59d0e5cd74ba895392f68cde00809
+msgid "1.1 Create a Draft Vendor Bill and Select Supplier"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:17
+#: 6a66053fe5fe4f0999577da73f7099ad
+msgid "Open the **Accounting** application from your main dashboard."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:18
+#: 563d9f5ba2524f5bbb9fb64262deed49
+msgid "In the top navigation bar, select **Vendors > Bills**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:19
+#: db1458c26b3c475ab9547b1aa8342842
+msgid "In the upper-left action bar, click **+ New**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:21
+#: 6eb5d51528644b1a8124d47227c6a1a0
+msgid "![Click New to create a vendor bill](../media/011.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:21
+#: 53c740a3da2a401fbfb555c10ad0d036
+msgid "Click New to create a vendor bill"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:23
+#: 25a56e363f5144329f83fb68047937a8
+msgid ""
+"In the **Vendor** field, select the supplier issuing the bill *(e.g., "
+"`Azure Interior` or `Office Supplies BV`)* by typing their name or Tax "
+"ID."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:24
+#: e4899eee36654e9d966caf8bf0240c81
+msgid ""
+"CURQ automatically loads the supplier's default payment terms, registered"
+" recipient bank account, and transaction currency."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:25
+#: 979925a85741445c96dd470353030891
+msgid ""
+"In the **Bill Reference** field, enter the vendor's invoice number "
+"exactly as printed on their document *(e.g., `INV-SUP-9821`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:26
+#: 3ac7dd155c6144c4893a69c329846c81
+msgid ""
+"*(Optional)* Use the **Auto-Complete** field to link an existing approved"
+" purchase order or copy lines from a previous bill from this supplier."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:27
+#: ec719dbff37b4519acb41e4d94aee23d
+msgid ""
+"Note that the **Payment Reference** automatically defaults to use the "
+"Bill Reference for remittance tracking."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:29
+#: 0b0a9bb51c164ffca6a2a0012b001000
+msgid "![Draft vendor bill form with header fields and lines](../media/012.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:29
+#: 842f42d6d5764082b0bae42025f9a5c0
+msgid "Draft vendor bill form with header fields and lines"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:33
+#: ba5330a96af8442f9b4db32fa168ac66
+msgid "1.2 Configure Bill Lines, Expense Accounts, and VAT Grids"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:35
+#: a93f38233cfe4c05b4c626ac6dd52fc4
+msgid "Under the **Invoice Lines** tab, click **Add a line**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:36
+#: 01a2608c718a4b3e83f3582deee6b844
+msgid "Select a purchased item using one of two methods:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:37
+#: d6d9b894997b406db35f11ba8791c515
+msgid ""
+"**Product-Driven**: In the **Product** column, select a registered "
+"catalog item *(e.g., `Fair Phone 5 (White)`)*. CURQ automatically "
+"retrieves the product description, default purchase expense account "
+"*(e.g., `70010...` Inkoopwaarde van de omzet)*, unit cost, and standard "
+"purchase taxes."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:38
+#: 5c48400983aa4ba3b1b0fda218a168da
+msgid ""
+"**Direct General Ledger Expense**: If purchasing non-catalog items or "
+"services, leave **Product** empty. Enter a clear description in the "
+"**Label** column and select the appropriate general ledger expense "
+"account manually."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:39
+#: 67e46d7eb3da40d99197e1bcdc3976fa
+msgid ""
+"In the **Quantity** column, enter the quantity billed *(e.g., `1.00 "
+"Units`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:40
+#: 364a8a16969948c1b44b0eeb7350900f
+msgid ""
+"In the **Price** column, verify or update the untaxed unit cost according"
+" to the supplier's bill *(e.g., `99.00`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:41
+#: 2196b737703546cea8b373545ad544cb
+msgid ""
+"In the **Taxes** column, verify the applied VAT code *(e.g., `Inkoop BTW`"
+" or `21% VAT`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:42
+#: 182ec3a3137041b4b32c5c5aa5200aeb
+msgid ""
+"*(Optional)* Allocate the line to an **Analytic** cost center or link an "
+"**Asset Profile** for capital equipment depreciation."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:43
+#: cc9d437ea26740a3b0a6ee5d62e3b8c9
+msgid "Organize complex bills with structural lines:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:44
+#: 9658639a5d4944538adbe5e44a5a328d
+msgid "Click **Add a section** to insert grouping headers."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:45
+#: 5e003328854841fb8205edb5182372e2
+msgid "Click **Add a note** to attach internal notes or contract clauses."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:46
+#: f2bc464d9c774e9681b20b09ed5cb744
+msgid "Inspect the financial summary block at the bottom right of the form:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:47
+#: f7d9f9d96c7b4e82bb56e374f456f2b5
+msgid "**Untaxed Amount**: `€ 99.00`."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:48
+#: 80d1c43ccd4d4e9ba0d2eeaeeb033b16
+msgid "**Total**: `€ 99.00`."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:50
+#: 43c1e1b7fccf48199ad88e14d131d99c
+msgid "![Configured vendor bill with line items and totals](../media/013.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:50
+#: 632cbe391ac94445addcd6fa06e4cdec
+msgid "Configured vendor bill with line items and totals"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:52
+#: 98168340ca69493c94195e3f891a5f2f
+msgid ""
+"**Note:** For exhaustive descriptions of all line columns and general "
+"ledger booking rules, see [**Customer Invoice and Vendor Bill Field "
+"Definitions**](../settings-and-fields/01-customer-invoice-and-vendor-"
+"bill-field-definitions.md)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:56
+#: a0593129e97247009ddd6b9d9821d7ae
+msgid "1.3 Specify Bill Dates, Accounting Dates, and Payment Terms"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:58
+#: 6d6557972ec448cf9025c3ada3af4dd5
+msgid ""
+"In the **Bill Date** field, select the legal issuance date printed on the"
+" supplier's document."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:59
+#: 6431ed19628b403fa1f1d4c1756acc0b
+msgid "Review the **Accounting Date**:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:60
+#: c5dc9a1081734445b36c1c51a57f83eb
+msgid ""
+"Under standard operations, the Accounting Date defaults to the current "
+"date *(e.g., `10/27/2026`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:61
+#: 127d5cb17e0542c8b6e258d7ff9309ef
+msgid ""
+"If the supplier's bill date falls within a closed or locked financial "
+"period, keep the current open date in **Accounting Date**. This posts the"
+" expense and tax liability in the current open period while preserving "
+"the vendor's legal document date."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:62
+#: 5aa336a7804946ed8ed857023cb4c29d
+msgid "In the **Due Date / Payment Terms** field, verify the settlement deadline:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:63
+#: 7295c86bf6fe429f9a97215ab8e0b8e3
+msgid ""
+"Select a predefined term *(e.g., `30 Days` or `Immediate Payment`)* to "
+"compute the deadline automatically, or manually specify the exact due "
+"date."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:64
+#: 60e01f5e89da4af2bc8324c652f87a24
+msgid ""
+"In the **Recipient Bank** field, verify the supplier's destination bank "
+"account for electronic bank transfers or SEPA payment processing."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:68
+#: ea5bdd4c98a942dbb06db2cd090e3ad4
+msgid "1.4 Validate and Post the Vendor Bill"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:70
+#: 67e9353df0a34892ab61dff768882ed8
+msgid "When all lines, amounts, and tax values match the supplier's invoice:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:72
+#: b4891af6e228417ab95d983310c08e8c
+msgid "Click the **Confirm** button in the upper-left action bar."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:73
+#: 7698d7ee50c044e69bc2ff0c79e13c6c
+msgid "Observe the state transformation:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:74
+#: f4825c8426124bd19b4a6c1354089d70
+msgid ""
+"The status ribbon in the upper right advances from **Draft** to "
+"**Posted**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:75
+#: 97c11f9a02144bb3b05858b1afafebd6
+msgid ""
+"CURQ allocates the next permanent, chronological sequence identifier "
+"*(e.g., `BILL/2026/10/0001`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:76
+#: 2f55846191cc4f19844e3545019619af
+msgid ""
+"The double-entry booking is committed to the General Ledger: debiting the"
+" **Expense** and **Input VAT** accounts and crediting **Accounts Payable "
+"(Handelscrediteuren)**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:77
+#: 2ceacd6bb0f948a5b5a950f97267d457
+msgid ""
+"Action buttons update to show post-validation options: **Print**, "
+"**Pay**, **Add to Payment Order**, **Credit Note**, and **Reset to "
+"Draft**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:78
+#: 4f6f6d399bbc45a7ac451e15d4f63891
+msgid ""
+"In the right-hand chatter stream, CURQ logs the validation event, "
+"assigned sequence number, and audit timestamp."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:80
+#: 219c8ef236b9475a8951f7de66d75888
+msgid ""
+"![Posted vendor bill in Posted state with assigned sequence "
+"number](../media/014.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:80
+#: 59e337b160a948a9b51e855dc011d602
+msgid "Posted vendor bill in Posted state with assigned sequence number"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:84
+#: 6ed0ed953292457e881fb9db59d22363
+msgid "2. Process Vendor Refunds and Debit Notes"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:86
+#: 20348b171395427aabf6d73f78f0cfe4
+msgid ""
+"If you return goods, receive a billing discount, or obtain a supplier "
+"credit note:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:88
+#: 6f6518e59f824acf8799f86d496bfabd
+msgid "Open the posted vendor bill *(e.g., `BILL/2026/10/0001`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:89
+#: ac743e27af2149a0ba99ba67fa47faa9
+msgid "Click **Credit Note** in the top action bar."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:90
+#: 152a56f3ffa64a11be4326b3c3f97d69
+msgid "In the **Credit Note** dialog, complete the reversal parameters:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:91
+#: cf010b7f35154953b2f10ae56171a789
+msgid ""
+"**Reason displayed on Credit Note**: Enter the business justification "
+"*(e.g., `Return of damaged inventory items`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:92
+#: c8366c8591984afe9613101bed0f5a50
+msgid "**Journal**: Ensure `Vendor Bills` is selected."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:93
+#: d565e2fa98364af1ba6a9f4620d3302d
+msgid ""
+"**Reversal date**: Select the date when the refund should take effect in "
+"accounting reports."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:94
+#: 7c14e823904f4622ac3ede0e163e9f29
+msgid ""
+"Click **Reverse** (to create a standalone vendor refund) or **Reverse and"
+" Create Invoice** (to reverse and generate an editable replacement bill)."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:95
+#: 59155ee1ecc04b3ca723e40e2fbaafc3
+msgid ""
+"On the generated refund document, adjust lines and quantities to reflect "
+"the exact credit amount and click **Confirm**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:99
+#: 7870486bbb754076a44767c7c0187d78
+msgid "3. Audit Vendors and Procurement Products"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:101
+#: 312ea54125fe4bd0bd9786306c50c25f
+msgid ""
+"Accountants can manage supplier liability profiles and procurement tax "
+"codes directly from the **Vendors** dropdown:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:103
+#: 48629dd8bb3043e18af2532357d3f7f6
+msgid "**Vendors Master Directory (`Vendors > Vendors`)**:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:104
+#: adbc70e9480b45c1804ff58eccc814f8
+msgid "Navigate to **Vendors > Vendors**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:105
+#: 1e0e5b90af7647b38aaac8fe8857f8a9
+msgid ""
+"CURQ displays the supplier directory automatically filtered by active "
+"**Vendor Bills**:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:107
+#: 74f48971abdc4a9e8002b4abb13ebedf
+msgid ""
+"![Vendors directory kanban view filtered by Vendor "
+"Bills](../media/219.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:107
+#: f5777c39b9e8454a9273b3ba0555f71c
+msgid "Vendors directory kanban view filtered by Vendor Bills"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:109
+#: 903876306f7945aa97438e75643edb39
+msgid "Each vendor card summarizes procurement metrics:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:110
+#: 41ceb1b1d2f84f6591c4664bf6a64474
+msgid ""
+"Open purchase orders, vendor bill counts, and total invoiced obligations "
+"*(e.g., `Acme Technologies: $ 2`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:111
+#: f5a70ae15aac4c9a8d2598a4e8b26a80
+msgid ""
+"Click any vendor card to inspect their Accounts Payable control account, "
+"bank account numbers, payment terms, and 1099/statutory withholding "
+"flags."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:113
+#: 7f2fcaa5406e4e1da3bf3d422be0055e
+msgid "**Purchasing Product Catalog (`Vendors > Products`)**:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:114
+#: 301e312e626349ea93cd8de528c7d36d
+msgid "Navigate to **Vendors > Products**."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:115
+#: aa68d498f4d340e8a077bc3579c597b4
+msgid "CURQ displays the purchasing product master list:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:117
+#: 60f81fafe13b4399bfd1a27ae4f41b74
+msgid ""
+"![Purchasing product catalog list view displaying Sales Price, Sales "
+"Taxes, and Purchase Taxes](../media/220.png)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:117
+#: 5e6138b924af4cd795eadd3cf1f28999
+msgid ""
+"Purchasing product catalog list view displaying Sales Price, Sales Taxes,"
+" and Purchase Taxes"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:119
+#: 3b94ff3956a34a119d9c37dea895e22f
+msgid "The catalog list presents default procurement parameters:"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:120
+#: c90a1cc006c9474297236bee9126cd6a
+msgid ""
+"**Internal Reference**: Vendor catalog SKU code *(e.g., `COMM`, "
+"`EXP_GEN`, `GIFT`, `FOOD`, `MIL`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:121
+#: 8db1d3b99d30439fac9c966258041e97
+msgid "**Name**: Supplier item or service description."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:122
+#: e8f5a48b77ed4c6e86ef06e6400f744a
+msgid "**Sales Price**: Commercial list price."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:123
+#: 633128b4a0c74f5c81ba4f8b867bc75e
+msgid ""
+"**Sales Taxes**: Cross-mapped sales VAT rule *(e.g., `Verkopen - BTW hoog"
+" (21%)`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:124
+#: 0154bdc06ae04214b7f5692b88a907a6
+msgid ""
+"**Purchase Taxes**: Default input VAT deducted on vendor bills *(e.g., "
+"`Inkopen - BTW hoog (21%)`)*."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:128
+#: 9e61510b348d49398758f5cc53bd9c5a
+msgid "4. Edge Cases & Recovery Steps"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:130
+#: 35fc61cabf864dab8f639e4e5c3341bf
+msgid ""
+"**Duplicate Bill Detection**: If you enter a vendor bill with a "
+"**Vendor** and **Payment Reference** identical to an existing posted "
+"record, CURQ displays a duplicate warning banner to prevent accidental "
+"double-payment of supplier invoices."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:131
+#: cca26c62a530400a8fed5649d62af009
+msgid ""
+"**Supplier Invoice Received in a Closed Period**: Never modify closed "
+"books. Set the **Bill Date** to the date printed on the vendor's invoice,"
+" and set the **Accounting Date** to the first day of the current, "
+"unlocked accounting period."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:132
+#: 8d2412e994544f76ac4577355cc8b9c0
+msgid ""
+"**Pricing Mismatch Against Purchase Order**: If the vendor bills an "
+"amount higher than the approved purchase order, do not confirm the bill "
+"immediately. Place the document on hold by checking **Checked ?** as "
+"unchecked, or contact the supplier to request a revised invoice before "
+"posting."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:133
+#: dcb9ee2132344403ad4d5b3c6c1a5335
+msgid ""
+"**Correcting a Posted Vendor Bill**: Posted bills cannot be edited "
+"directly due to audit regulations. Click **Credit Note** to reverse the "
+"incorrect bill entirely, then record a new draft bill with the correct "
+"line allocations."
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:137
+#: e8a9ea47c79a440bbe6b91a1136605e5
+msgid "Related Documentation"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:139
+#: 91d69e22224c4525a1c771130f7b92e0
+msgid "[Register and Reconcile Payments](./03-register-and-reconcile-payments.md)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:140
+#: b517d4ac541e436eaf13de0e58c83637
+msgid ""
+"[Manage SEPA Vendor Payment Orders](./13-manage-sepa-vendor-payment-"
+"orders.md)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:141
+#: 3f7c5ee3a6d040219022f807264d5628
+msgid ""
+"[Customer Invoice and Vendor Bill Field Definitions](../settings-and-"
+"fields/01-customer-invoice-and-vendor-bill-field-definitions.md)"
+msgstr ""
+
+#: ../../docs/accounting/task-guides/02-create-and-process-vendor-bills.md:142
+#: 141ad869ab8f49b7af6a07ac80b27034
+msgid ""
+"[Manage Supplier Contracts and Recurring Purchase Invoicing](./15-manage-"
+"supplier-contracts-and-purchase-invoicing.md)"
+msgstr ""
+
+#~ msgid ""
+#~ "Ensure vendor contact profiles are "
+#~ "registered in [**Contacts**](../../Contacts/task-"
+#~ "guides/01-create-and-manage-contacts.md) with"
+#~ " verified tax IDs and bank accounts"
+#~ " for outgoing payments."
+#~ msgstr ""
+

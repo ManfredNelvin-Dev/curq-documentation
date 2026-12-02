@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: CURQ Documentation 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 14:04+0530\n"
+"POT-Creation-Date: 2026-12-01 23:25+0530\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: nl\n"
@@ -19,17 +19,42 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.18.0\n"
 
-#: ../../_templates/about_curq.html:11 1bf8fdb4981045199816e839043bb2d4
+#: ../../_templates/404.html:6 ../../_templates/404.html:270
+#: c00e8d546db14b35a7b58ced341e4f5d e3b42a536b784d6aa69d35329fb2dc4c
+msgid "Page Not Found"
+msgstr "Pagina niet gevonden"
+
+#: ../../_templates/404.html:172 3526f2c5bd9b4dd29e2a4f651a37f10b
+msgid "Oops!"
+msgstr "Oeps!"
+
+#: ../../_templates/404.html:272 6617ebfdf7d343669e30c6772fcb1d31
+msgid ""
+"Sorry, the page you're looking for doesn't exist. If you think something is "
+"broken, report a problem."
+msgstr ""
+"Sorry, de pagina die u zoekt bestaat niet. Als u denkt dat er iets niet "
+"werkt, meld dan een probleem."
+
+#: ../../_templates/404.html:276 6cf25f2c265940429165b299ca6446e7
+msgid "Go Home"
+msgstr "Naar startpagina"
+
+#: ../../_templates/404.html:277 7b7401c0f57244f2ab175235c14ac567
+msgid "Contact Us"
+msgstr "Neem contact op"
+
+#: ../../_templates/about_curq.html:11 725f2aeea03841c4bddbf108b1eb3236
 msgid "Open-Source ERP Platform"
 msgstr "Open-source ERP-platform"
 
-#: ../../_templates/about_curq.html:13 ../../_templates/docs_sidebar.html:19
-#: ../../_templates/layout.html:78 23227c0482c442e88c7d5a1e2934657b
-#: 9723d5114c844c47a8616b00a851b1e6 f08ac5e7a423477c959ad5161e42b891
+#: ../../_templates/about_curq.html:13 ../../_templates/docs_sidebar.html:18
+#: ../../_templates/layout.html:90 5be5223c868045d8a48a8c49bc8da37f
+#: 6909c931622242e3a701efa8080951d1 aa99857881404badb996d166df32edc4
 msgid "About CURQ"
 msgstr "Over CURQ"
 
-#: ../../_templates/about_curq.html:15 3fe079b3998f4ab985ac7f476d1614b5
+#: ../../_templates/about_curq.html:15 d3f95762b0ca4f71a48813cdafe417e3
 msgid ""
 "An open-source business solution, built to help organisations manage, grow, "
 "and succeed with a flexible and reliable ERP system."
@@ -38,23 +63,23 @@ msgstr ""
 "beheren, groeien en succesvol te zijn met een flexibel en betrouwbaar ERP-"
 "systeem."
 
-#: ../../_templates/about_curq.html:19 b9c41e734b8f4db791b0a444376b6969
+#: ../../_templates/about_curq.html:19 a6ec25c3cf4547d78af2ca322635d6cc
 msgid "Discover our solutions"
 msgstr "Ontdek onze oplossingen"
 
-#: ../../_templates/about_curq.html:24 7698598e0fee4d6787197d31279424d1
+#: ../../_templates/about_curq.html:24 f6637b101b5948a898935e2f7c3db52a
 msgid "Why CURQ?"
 msgstr "Waarom CURQ?"
 
-#: ../../_templates/about_curq.html:48 c399ee6b15bb48a3b12958be02dae7cf
+#: ../../_templates/about_curq.html:48 5318a986aeb04732a5c6370f6e75e560
 msgid "OUR VISION"
 msgstr "ONZE VISIE"
 
-#: ../../_templates/about_curq.html:52 1ae1d151b43748a6ab319c27c7c13c3e
+#: ../../_templates/about_curq.html:52 19d37129b3d5477eb8f882573030cc45
 msgid "Making Business Management Simpler"
 msgstr "Bedrijfsbeheer eenvoudiger maken"
 
-#: ../../_templates/about_curq.html:55 e07adcfb7d4f4fe39cfa57c3587b7465
+#: ../../_templates/about_curq.html:55 201a518ff6cb42a4a7a82b8d0702216f
 msgid ""
 "We believe business software should support your organisation, not "
 "complicate it."
@@ -62,7 +87,7 @@ msgstr ""
 "Wij geloven dat bedrijfssoftware uw organisatie moet ondersteunen, niet "
 "ingewikkelder maken."
 
-#: ../../_templates/about_curq.html:58 b4f0a3d901024d6583802f5832a3a897
+#: ../../_templates/about_curq.html:58 2a6f23e859c143c9960c7ed7a9f390e3
 msgid ""
 "With CURQ, you can manage your accounting, keep your data up to date, serve "
 "customers and invoices, and always have insight into the progress of your "
@@ -72,7 +97,7 @@ msgstr ""
 "klanten en facturen, en heeft u altijd inzicht in de voortgang van uw "
 "projecten."
 
-#: ../../_templates/about_curq.html:61 24288a497e1d4fdd946f04d20df7e7f2
+#: ../../_templates/about_curq.html:61 6e195d89dec6439e97b4251f38fb1b36
 msgid ""
 "Everything you need in one clear business & management solution, while "
 "staying flexible, in open-source technology without unnecessary complexity."
@@ -80,15 +105,15 @@ msgstr ""
 "Alles wat u nodig heeft in één overzichtelijke bedrijfs- en beheeroplossing,"
 " flexibel blijvend, in open-source technologie zonder onnodige complexiteit."
 
-#: ../../_templates/about_curq.html:72 9d6d82f2824b40a3bd0d7d5e086e7a4e
+#: ../../_templates/about_curq.html:72 6a8931d07b7d4e36ac57e8faa3d428fc
 msgid "THE CURQ EXPERIENCE"
 msgstr "DE CURQ ERVARING"
 
-#: ../../_templates/about_curq.html:76 c9938637a01a45e4ab4e1b089b1ee890
+#: ../../_templates/about_curq.html:76 9f8811bf4eb847bd86181dca95eda50d
 msgid "CURQ Gives You the Freedom to Do Business Again"
 msgstr "CURQ geeft u de vrijheid om weer écht te ondernemen"
 
-#: ../../_templates/about_curq.html:79 9b18416b36fa4ce5977b229687c0999c
+#: ../../_templates/about_curq.html:79 64a15092545e4002be3926a828cd0760
 msgid ""
 "CURQ is designed to simplify the way you work. Manage your administration, "
 "website, webshop and business processes from one integrated platform."
@@ -97,7 +122,7 @@ msgstr ""
 "administratie, website, webshop en bedrijfsprocessen vanuit één geïntegreerd"
 " platform."
 
-#: ../../_templates/about_curq.html:82 8a3928fc109d4e1abff96e7a82f71566
+#: ../../_templates/about_curq.html:82 cfd5f44929184fc79a1b67f448c74bb0
 msgid ""
 "Whether you are handling customer relationships, managing financial records "
 "or coordinating projects, CURQ helps you keep everything organised and "
@@ -107,7 +132,7 @@ msgstr ""
 "projecten coördineert, CURQ helpt u alles georganiseerd en toegankelijk te "
 "houden."
 
-#: ../../_templates/about_curq.html:85 28ca5d9d255a4d20ae1eba7e298acde5
+#: ../../_templates/about_curq.html:85 7a0602b043424cf38c69c39056804dca
 msgid ""
 "With its open-source foundation, CURQ gives you the freedom to choose, adapt"
 " and grow without being tied to a single software ecosystem."
@@ -115,39 +140,39 @@ msgstr ""
 "Dankzij het open-source fundament geeft CURQ u de vrijheid om te kiezen, aan"
 " te passen en te groeien zonder vast te zitten aan één softwaresysteem."
 
-#: ../../_templates/about_curq.html:93 58996ff14cd447d38875219bbd7ba471
+#: ../../_templates/about_curq.html:93 1e7923f132b8420eb4df13ccb5dd8aa8
 msgid "Unified Platform"
 msgstr "Geïntegreerd platform"
 
-#: ../../_templates/about_curq.html:94 4bdcea74f99944e4af1fa7f52fdda9ff
+#: ../../_templates/about_curq.html:94 0e2c4d462d414bbba1d57cd54649d606
 msgid "All core operations in one workspace"
 msgstr "Alle kernactiviteiten in één werkomgeving"
 
-#: ../../_templates/about_curq.html:100 2316e084c17848b5a1e83a3af7b19804
+#: ../../_templates/about_curq.html:100 c5c6acadce384e14a7bc2b48155387c4
 msgid "Open & Vendor-Free"
 msgstr "Open & leveranciersonafhankelijk"
 
-#: ../../_templates/about_curq.html:101 27d0789078534a5f9643202e5579d2f0
+#: ../../_templates/about_curq.html:101 21d6c483fad547e7aa4964bb64581329
 msgid "Full transparency with zero lock-in"
 msgstr "Volledige transparantie zonder vendor lock-in"
 
-#: ../../_templates/about_curq.html:107 f9e5dfd2d8204257bed688924eefc62e
+#: ../../_templates/about_curq.html:107 64127c2bd0cf4a23b2b0cc06ead5857b
 msgid "Scalable Growth"
 msgstr "Schaalbare groei"
 
-#: ../../_templates/about_curq.html:108 2ecde02750d74814be07a9bdc622c83b
+#: ../../_templates/about_curq.html:108 a3862d8d706d4590a758241b01ee7f37
 msgid "Expand modules as your team grows"
 msgstr "Breid modules uit naarmate uw team groeit"
 
-#: ../../_templates/about_curq.html:120 bd4dd4f99ca14840a455da3d359059bb
+#: ../../_templates/about_curq.html:120 e1e7b72752934e61a8bfbf6fce59d7c5
 msgid "WHO WE SUPPORT"
 msgstr "WIE WE ONDERSTEUNEN"
 
-#: ../../_templates/about_curq.html:124 4f60243026304d058adcd4194da625f3
+#: ../../_templates/about_curq.html:124 8d139ed2fc51449080143de1aa3736d7
 msgid "CURQ Grows With Your Company"
 msgstr "CURQ groeit mee met uw bedrijf"
 
-#: ../../_templates/about_curq.html:127 1ab3fbf7c6ad4c29893658f78af9ffb4
+#: ../../_templates/about_curq.html:127 12c7da42547a4c93a8dca5c4bbb2f327
 msgid ""
 "CURQ is designed for organisations in different sizes and across various "
 "industries. Its flexible functionality supports both independent "
@@ -157,11 +182,11 @@ msgstr ""
 "sectoren. De flexibele functionaliteit ondersteunt zowel zelfstandige "
 "professionals als groeiende bedrijven."
 
-#: ../../_templates/about_curq.html:134 720385a6278044069c7670ea7677bce5
+#: ../../_templates/about_curq.html:134 ac2545dd19f244b39a26c479188299ba
 msgid "Retail"
 msgstr "Detailhandel & Retail"
 
-#: ../../_templates/about_curq.html:136 56f74ed0f51b4d958b051bb99c700428
+#: ../../_templates/about_curq.html:136 a44157101243410e84e9fde047d19fd8
 msgid ""
 "Manage purchasing, sales and stock activities while maintaining a clear "
 "overview of your retail operations."
@@ -169,11 +194,11 @@ msgstr ""
 "Beheer inkoop-, verkoop- en voorraadactiviteiten met een helder en actueel "
 "overzicht van uw retailprocessen."
 
-#: ../../_templates/about_curq.html:142 fb585476eb644643930d3dc688c0de1a
+#: ../../_templates/about_curq.html:142 af8483da187745a18900179a2d4a6418
 msgid "Business Services"
 msgstr "Zakelijke dienstverlening"
 
-#: ../../_templates/about_curq.html:144 dac45ce69b124e4c8f16c738732904ea
+#: ../../_templates/about_curq.html:144 0c1989dc9b6a44f3b3ec83a56a08f627
 msgid ""
 "Track working hours, manage customer relationships and organise projects. "
 "Easily handle service activities and invoicing."
@@ -181,11 +206,11 @@ msgstr ""
 "Registreer gewerkte uren, beheer klantrelaties en organiseer projecten. "
 "Handel dienstverlening en facturatie eenvoudig af."
 
-#: ../../_templates/about_curq.html:150 bb5cd61feb45440d96e07cf61c0265b0
+#: ../../_templates/about_curq.html:150 e3bdb98d33e7454690a8102dc22a7529
 msgid "E-commerce"
 msgstr "E-commerce"
 
-#: ../../_templates/about_curq.html:152 bcddbf1e49f745e992ee6aae21eb16bb
+#: ../../_templates/about_curq.html:152 6976c9f67719436ea9d794ceaced4313
 msgid ""
 "Build and manage your website and webshop while connecting online sales with"
 " your inventory and business operations."
@@ -193,11 +218,11 @@ msgstr ""
 "Bouw en beheer uw website en webshop en koppel online verkopen naadloos aan "
 "uw voorraad en bedrijfsvoering."
 
-#: ../../_templates/about_curq.html:158 d3dc7d4a37154589b5c6643e5e7536f6
+#: ../../_templates/about_curq.html:158 9089ae0ae8d54c95b312cc1ed5448b22
 msgid "Associations"
 msgstr "Verenigingen & Stichtingen"
 
-#: ../../_templates/about_curq.html:160 34066e521804470881807f73135d0002
+#: ../../_templates/about_curq.html:160 e4ae1caefff64b23a5f3100dfb0dc797
 msgid ""
 "Keep track of members, declarations and projects while managing your "
 "organisation's activities in one place."
@@ -205,19 +230,19 @@ msgstr ""
 "Houd ledenadministratie, declaraties en projecten bij en beheer alle "
 "verenigingsactiviteiten op één centrale plek."
 
-#: ../../_templates/about_curq.html:170 9562d6e3a064407c940f97809a5f964a
+#: ../../_templates/about_curq.html:170 888866b5fe894fa18c194a592ee6cc76
 msgid "OUR SOLUTIONS"
 msgstr "ONZE OPLOSSINGEN"
 
-#: ../../_templates/about_curq.html:174 c31c90bd49ce469bbc189cd856637da3
+#: ../../_templates/about_curq.html:174 998d17750032424bbddd1e52426cb6de
 msgid "Complete Solutions for Every Stage of Your Business"
 msgstr "Complete oplossingen voor elke fase van uw onderneming"
 
-#: ../../_templates/about_curq.html:182 b73805061e264ac89b921f26931bac84
+#: ../../_templates/about_curq.html:182 34f9f6f6d2764e7280c5a12bc6a4c49b
 msgid "CURQ SaaS – Your All-in-One Business Platform"
 msgstr "CURQ SaaS – Uw alles-in-één bedrijfsplatform"
 
-#: ../../_templates/about_curq.html:184 2e0a81a92cad4e85bb986e4c12a1886a
+#: ../../_templates/about_curq.html:184 cbcc83c454fe4890b25eb81086ae6fd5
 msgid ""
 "A standardized and complete business package that brings essential business "
 "functionalities together in one integrated platform. Get started with the "
@@ -227,15 +252,15 @@ msgstr ""
 "bedrijfsfunctionaliteiten samenbrengt in één geïntegreerd platform. Ga "
 "direct aan de slag met de tools die u nodig heeft."
 
-#: ../../_templates/about_curq.html:189 71b9a9f6ad844cec8f388efb7a438a38
+#: ../../_templates/about_curq.html:189 e82fd4aa409349bc92925c8172c2e49e
 msgid "Ready-to-use Cloud ERP"
 msgstr "Kant-en-klaar Cloud ERP"
 
-#: ../../_templates/about_curq.html:196 a757e95bcf504ecb9a320bb1c0e71306
+#: ../../_templates/about_curq.html:196 195646e0996541f79e5f2ab48b66f834
 msgid "Custom Implementations"
 msgstr "Maatwerk implementaties"
 
-#: ../../_templates/about_curq.html:198 7e4757d39eef4ebf867a34ce013beaea
+#: ../../_templates/about_curq.html:198 85ec12ac39be41b888e1eab5ab8b9b13
 msgid ""
 "For larger organisations, we offer specialised implementations tailored to "
 "specific business processes and requirements, supported by advanced tools "
@@ -245,15 +270,15 @@ msgstr ""
 "afgestemd op specifieke bedrijfsprocessen en wensen, ondersteund door "
 "geavanceerde tools voor dashboards, data-analyse en digitale beveiliging."
 
-#: ../../_templates/about_curq.html:203 efe53001cacc435e92aa55f6349a0a3e
+#: ../../_templates/about_curq.html:203 ea553421b3a240ae9245473b19be695c
 msgid "Tailored Enterprise Workflows"
 msgstr "Bedrijfsworkflows op maat"
 
-#: ../../_templates/about_curq.html:210 f4ebedf1c9b74ed99a823eb04ab25f9c
+#: ../../_templates/about_curq.html:210 418923ae6bd64114a5a2ec3f2168cd58
 msgid "Additional Services"
 msgstr "Aanvullende diensten"
 
-#: ../../_templates/about_curq.html:212 3f3be204cdde4d00a1d9284fd2b45ab0
+#: ../../_templates/about_curq.html:212 baeb6212e242411bac48e914456ca7e3
 msgid ""
 "Extend your business environment with complementary services such as Matomo "
 "for web analytics, Nextcloud for secure file exchange, email, VoIP and "
@@ -263,15 +288,15 @@ msgstr ""
 "webstatistieken, Nextcloud voor veilige bestandsuitwisseling, e-mail, VoIP "
 "en domeinregistratie."
 
-#: ../../_templates/about_curq.html:217 cd37987fa4a84d03834ffca252f6937f
+#: ../../_templates/about_curq.html:217 12a1a66899d741f79b242fdf5b62c15b
 msgid "Integrated Digital Workplace"
 msgstr "Geïntegreerde digitale werkplek"
 
-#: ../../_templates/about_curq.html:227 7e10b717ea974bda870f70342568d433
+#: ../../_templates/about_curq.html:227 52682ec655ac4274b5cdc4d73f6900a1
 msgid "Built on Open-Source"
 msgstr "Gebouwd op open-source"
 
-#: ../../_templates/about_curq.html:229 cd516e9dbdcd42d1a0c71b4f3b7f5b0e
+#: ../../_templates/about_curq.html:229 66929cc12343434a8261a6c4eaeff25e
 msgid ""
 "Powered by Odoo Community and enriched with carefully selected modules from "
 "the OCA."
@@ -279,11 +304,11 @@ msgstr ""
 "Aangedreven door Odoo Community en verrijkt met zorgvuldig geselecteerde "
 "modules van de OCA."
 
-#: ../../_templates/about_curq.html:237 d97e85eb81ad44cfaa0b0dc9ab432465
+#: ../../_templates/about_curq.html:237 d5c31e12711d4e829773ddb264d7b19c
 msgid "Flexible & Scalable"
 msgstr "Flexibel & schaalbaar"
 
-#: ../../_templates/about_curq.html:239 99aa6857c4af4d95ab80de94cf96bb2a
+#: ../../_templates/about_curq.html:239 9970b5f9b6f141668fee8ba72d6ab3f3
 msgid ""
 "Start with a complete business solution and easily extend its capabilities "
 "as your business grows."
@@ -291,11 +316,11 @@ msgstr ""
 "Start met een complete bedrijfsoplossing en breid functionaliteiten "
 "eenvoudig uit naarmate uw bedrijf groeit."
 
-#: ../../_templates/about_curq.html:247 0f2efbf3cd4e4f149fe0b3062661dd8a
+#: ../../_templates/about_curq.html:247 42fee03450024a6788b018960e7d6e56
 msgid "Reliable & Secure"
 msgstr "Betrouwbaar & veilig"
 
-#: ../../_templates/about_curq.html:249 f70da77ef12747b791d81bee7c33335c
+#: ../../_templates/about_curq.html:249 96c1d94477ee46fdb42d40ea270ad130
 msgid ""
 "A stable and professional foundation with secure hosting and technical "
 "support for your daily operations."
@@ -303,15 +328,15 @@ msgstr ""
 "Een stabiele en professionele basis met veilige hosting en technische "
 "ondersteuning voor uw dagelijkse bedrijfsvoering."
 
-#: ../../_templates/about_curq.html:260 6f133f5dcbd14f1797af744912c5d6bc
+#: ../../_templates/about_curq.html:260 9e04cce3424441d995b01a0e55f12361
 msgid "ACCOUNTING & FINANCIAL MANAGEMENT"
 msgstr "BOEKHOUDING & FINANCIEEL MANAGEMENT"
 
-#: ../../_templates/about_curq.html:264 0de678e743494553b884079c7698e455
+#: ../../_templates/about_curq.html:264 68059c5d849b4fcfadd883cac641c3b6
 msgid "Easy Accounting According to RGS Standards"
 msgstr "Eenvoudig boekhouden volgens RGS-normen"
 
-#: ../../_templates/about_curq.html:267 a31f2aa2ab1e4dc0a75946588a7a9814
+#: ../../_templates/about_curq.html:267 ac30c5ce7610492b922633facbd0249d
 msgid ""
 "CURQ supports accounting according to the Reference General Ledger Schema "
 "(RGS), providing a standardised and consistent structure for financial "
@@ -324,11 +349,11 @@ msgstr ""
 "gegevens tussen boekhoudsoftware, organisaties en financieel "
 "dienstverleners."
 
-#: ../../_templates/about_curq.html:274 128ae66f2546426b95683c21fa80b09a
+#: ../../_templates/about_curq.html:274 ce45817e22504f7cb74a0627e1ae5314
 msgid "Standardisation"
 msgstr "Standaardisatie"
 
-#: ../../_templates/about_curq.html:276 90a11b8af8a94ef9b89b9e97cd1b681d
+#: ../../_templates/about_curq.html:276 0ec066e09fb54a2b8fddc40b2efcae51
 msgid ""
 "Consistent classification of general ledger accounts makes financial "
 "information easier to compare and analyse."
@@ -336,11 +361,11 @@ msgstr ""
 "Een consistente rubricering van grootboekrekeningen maakt financiële "
 "informatie eenvoudiger vergelijkbaar en analyseerbaar."
 
-#: ../../_templates/about_curq.html:282 c3361b5ae3e34dffaef9ece2e765eaa2
+#: ../../_templates/about_curq.html:282 b6cb324e038d4575a01b7b9bba8b354c
 msgid "Efficiency"
 msgstr "Efficiëntie"
 
-#: ../../_templates/about_curq.html:284 9a18edf587954a12bc388c4f6c28e3aa
+#: ../../_templates/about_curq.html:284 39b0ca07883a4fd0a180a53bf039748f
 msgid ""
 "Simplified accounting processes help reduce manual work and improve "
 "financial administration."
@@ -348,11 +373,11 @@ msgstr ""
 "Vereenvoudigde boekhoudprocessen verminderen handmatig werk en verhogen de "
 "betrouwbaarheid van de administratie."
 
-#: ../../_templates/about_curq.html:290 4c4f11e32db64fb287d604987362228d
+#: ../../_templates/about_curq.html:290 7b9669e407f24fea9ded068d83954e7f
 msgid "Compatibility"
 msgstr "Compatibiliteit"
 
-#: ../../_templates/about_curq.html:292 976e40ef25214cb0ba8ce4de5dca6867
+#: ../../_templates/about_curq.html:292 553fbae41aea47058708306e0477c164
 msgid ""
 "A unified financial language facilitates the exchange of information between"
 " different accounting systems."
@@ -360,19 +385,19 @@ msgstr ""
 "Een uniforme financiële taal vereenvoudigt de gegevensuitwisseling tussen "
 "verschillende administratiesystemen."
 
-#: ../../_templates/about_curq.html:300 79e27cf031194ec6b3f924c33ef392d1
+#: ../../_templates/about_curq.html:300 4849d2bd4b5b4ccf828605de314e4e96
 msgid "Stay in Control of Your Finances"
 msgstr "Houd controle over uw financiën"
 
-#: ../../_templates/about_curq.html:301 1a9827dde945473997b5dc4f7528729f
+#: ../../_templates/about_curq.html:301 7ea8fb2ab9f54aabb7268becf4d5151f
 msgid "Automated Reconciliation & Payments"
 msgstr "Automatische aflettering & betalingen"
 
-#: ../../_templates/about_curq.html:308 af8c4b21fe204b75913497efd99bad8a
+#: ../../_templates/about_curq.html:308 8315af848709466894a1a1a56f278272
 msgid "Automatically Synchronised Bank Feeds"
 msgstr "Automatisch gesynchroniseerde bankkoppelingen"
 
-#: ../../_templates/about_curq.html:311 b980ffa057ad4af1856e2f0f6f75ad5b
+#: ../../_templates/about_curq.html:311 be922af8921a43b88ddcd963a94e33a8
 msgid ""
 "Connect your bank account and import bank statements directly into your "
 "financial administration, reducing manual data entry."
@@ -380,11 +405,11 @@ msgstr ""
 "Koppel uw bankrekening en importeer bankafschriften direct in uw "
 "administratie, waardoor handmatige invoer verleden tijd is."
 
-#: ../../_templates/about_curq.html:318 a9176ca387e941b295b0f5c296978bd2
+#: ../../_templates/about_curq.html:318 43403f63a1f448c2b66c3cb832a901d8
 msgid "Financial Journals at a Glance"
 msgstr "Financiële dagboeken in één oogopslag"
 
-#: ../../_templates/about_curq.html:321 1a3ac6a0eb26456a8081c08f2ce1a413
+#: ../../_templates/about_curq.html:321 ded3570c42b9479891e2d264f78ee244
 msgid ""
 "Access your financial journals and statements easily, giving you a clear "
 "overview of your company's financial position."
@@ -392,11 +417,11 @@ msgstr ""
 "Krijg eenvoudig toegang tot uw financiële dagboeken en overzichten voor een "
 "helder beeld van uw financiële positie."
 
-#: ../../_templates/about_curq.html:328 9b04364b63924b2f85b09dc6ae0f1b0b
+#: ../../_templates/about_curq.html:328 7d611fe5afba4e1aaeda7e4af0355a8f
 msgid "Simple Invoicing with Online Payments"
 msgstr "Eenvoudig factureren met online betalingen"
 
-#: ../../_templates/about_curq.html:331 7813775be5de446aaf7f95c2b7ee4aa8
+#: ../../_templates/about_curq.html:331 ee64ad56f9ef4291aa3d418f0c5103c9
 msgid ""
 "CURQ integrates with Mollie to support online payment methods such as iDEAL,"
 " credit cards and Klarna, making it easier for customers to settle their "
@@ -406,23 +431,23 @@ msgstr ""
 "creditcards en Klarna, zodat klanten facturen sneller en eenvoudiger "
 "voldoen."
 
-#: ../../_templates/about_curq.html:342 9f47590b3a1d4efa8b84b4507d42e4df
+#: ../../_templates/about_curq.html:342 98d6425470344eee9d7bee729edc0552
 msgid "OUR TECHNOLOGY PARTNERS"
 msgstr "ONZE TECHNOLOGIEPARTNERS"
 
-#: ../../_templates/about_curq.html:346 a9b0960477ff4cca9da7a724e8de89d9
+#: ../../_templates/about_curq.html:346 7750fb0bf338495d95105ffa9385fb1c
 msgid "Trusted Partners for a Complete Solution"
 msgstr "Betrouwbare partners voor een complete oplossing"
 
-#: ../../_templates/about_curq.html:353 3c4bc85bc18a4245b80dd7e265295815
+#: ../../_templates/about_curq.html:353 eba21c6775ba47c48ab545eee22d8aa9
 msgid "HOSTING"
 msgstr "HOSTING"
 
-#: ../../_templates/about_curq.html:356 80a0ad0da0864f669badb9965abbf9fd
+#: ../../_templates/about_curq.html:356 ef503fb779e24d8c9c571667b0d61775
 msgid "Reliable Hosting by Smoose"
 msgstr "Betrouwbare hosting door Smoose"
 
-#: ../../_templates/about_curq.html:358 7cbb731e2abd49bf8d98da702145bc68
+#: ../../_templates/about_curq.html:358 9cdbc4affb1a4325a2be85fa85d6e79a
 msgid ""
 "Through our partnership with Smoose, we offer professional hosting solutions"
 " supported by advanced infrastructure, reliable uptime performance, and "
@@ -432,15 +457,15 @@ msgstr ""
 "hostingoplossingen, ondersteund door geavanceerde infrastructuur, hoge "
 "beschikbaarheid en deskundige technische ondersteuning."
 
-#: ../../_templates/about_curq.html:364 e74ea8b46468438ea5239eee4b201625
+#: ../../_templates/about_curq.html:364 c16d01c08df2408782c1a4e753c41ffc
 msgid "SECURITY"
 msgstr "BEVEILIGING"
 
-#: ../../_templates/about_curq.html:367 2eda190b21464b1d8cb8137b419f9136
+#: ../../_templates/about_curq.html:367 2fc1d7005b7e4901a07612b434d92a32
 msgid "Security by Quividet"
 msgstr "Beveiliging door Quividet"
 
-#: ../../_templates/about_curq.html:369 2e2df25d62fd4a8791756782b5f75fc7
+#: ../../_templates/about_curq.html:369 d4cb61874cb440ceb855e86fc2ebd040
 msgid ""
 "Together with Quividet, we provide proactive security solutions designed to "
 "protect your business infrastructure and sensitive data against digital "
@@ -450,15 +475,15 @@ msgstr ""
 "bedrijfsinfrastructuur en gevoelige gegevens te beschermen tegen digitale "
 "dreigingen, zodat u zorgeloos kunt ondernemen."
 
-#: ../../_templates/about_curq.html:379 cd9fd0fa40c543ecba8055788881398b
+#: ../../_templates/about_curq.html:379 a735c76888b7496da2a423f75fcd681e
 msgid "WHY CHOOSE CURQ?"
 msgstr "WAAROM KIEZEN VOOR CURQ?"
 
-#: ../../_templates/about_curq.html:382 c5d9967a539d4d4fa46714b706c4307a
+#: ../../_templates/about_curq.html:382 faa4bfb4bf354d9297a99ca92258cdb3
 msgid "A Complete Business Solution Built Around Your Needs"
 msgstr "Een complete bedrijfsoplossing afgestemd op uw behoeften"
 
-#: ../../_templates/about_curq.html:384 1c6da0d2d05e42d58d715dd421e5d764
+#: ../../_templates/about_curq.html:384 35ca07c78e8547d8b89d7354015826a1
 msgid ""
 "Choosing CURQ means embracing an integrated, flexible and open-source "
 "business solution backed by professional expertise."
@@ -466,11 +491,11 @@ msgstr ""
 "Kiezen voor CURQ betekent kiezen voor een geïntegreerde, flexibele en open-"
 "source bedrijfsoplossing, ondersteund door professionele expertise."
 
-#: ../../_templates/about_curq.html:391 c56c4366be644705a9791ee80a3cb5e6
+#: ../../_templates/about_curq.html:391 0fc7273bcbb64781b220e288eb237fa5
 msgid "One Integrated Platform"
 msgstr "Eén geïntegreerd platform"
 
-#: ../../_templates/about_curq.html:393 f74dd061bf7044b996f0d74353a44ff8
+#: ../../_templates/about_curq.html:393 2e7bd0ec07a646eda077bc80fc327124
 msgid ""
 "Manage your essential business processes in one connected environment "
 "instead of relying on multiple disconnected applications."
@@ -478,11 +503,11 @@ msgstr ""
 "Beheer uw belangrijkste bedrijfsprocessen in één verbonden omgeving in "
 "plaats van losse, onsamenhangende applicaties."
 
-#: ../../_templates/about_curq.html:399 78c7001c7b784f5ba8206becfb62c23d
+#: ../../_templates/about_curq.html:399 d5f5db234cdd436ea8db59f1fa5ac906
 msgid "Built on Open-Source Technology"
 msgstr "Gebouwd op open-source technologie"
 
-#: ../../_templates/about_curq.html:401 ad076a2e496948d2b32e2a4523c0f6a1
+#: ../../_templates/about_curq.html:401 7cd2ebb4d3fa497a835576a83921283d
 msgid ""
 "Benefit from the flexibility and transparency of Odoo Community, enriched "
 "with carefully selected OCA modules and additional functionalities."
@@ -490,11 +515,11 @@ msgstr ""
 "Profiteer van de flexibiliteit en transparantie van Odoo Community, verrijkt"
 " met zorgvuldig geselecteerde OCA-modules en extra functionaliteiten."
 
-#: ../../_templates/about_curq.html:407 66cb95d8616841f7b1d87385b11eafbf
+#: ../../_templates/about_curq.html:407 2d0c403a801444f28b7a51f955f4b90f
 msgid "Flexible and Scalable"
 msgstr "Flexibel en schaalbaar"
 
-#: ../../_templates/about_curq.html:409 fc3fb7cb564041c59f76be510027a591
+#: ../../_templates/about_curq.html:409 08d1af53dc4c4460a393e7c40fc6969f
 msgid ""
 "Start with a complete business solution and extend its capabilities as your "
 "organisation grows."
@@ -502,11 +527,11 @@ msgstr ""
 "Begin met een complete bedrijfsoplossing en breid de mogelijkheden uit "
 "naarmate uw organisatie groeit."
 
-#: ../../_templates/about_curq.html:415 8e6bb865d40d463098ef6b27c48dce15
+#: ../../_templates/about_curq.html:415 d98be13051ef4527afdeefe5f47e9d80
 msgid "Complete Business Support"
 msgstr "Volledige zakelijke ondersteuning"
 
-#: ../../_templates/about_curq.html:417 f216ccf4e94a48f788cbd6b896cf5b05
+#: ../../_templates/about_curq.html:417 c6cad3eacdb94e34a2da6af1b7e19301
 msgid ""
 "From implementation and configuration to hosting, security and ongoing "
 "technical maintenance, CURQ brings together the expertise and services you "
@@ -515,11 +540,11 @@ msgstr ""
 "Van implementatie en inrichting tot hosting, beveiliging en doorlopend "
 "technisch onderhoud: CURQ brengt alle expertise en diensten samen."
 
-#: ../../_templates/about_curq.html:423 3b0f0a0040d44f93a2d777e8c77441c7
+#: ../../_templates/about_curq.html:423 e2fcdd892cde4ea39d13b8f20c2f2cbe
 msgid "A Long-Term Technology Partner"
 msgstr "Een technologiepartner voor de lange termijn"
 
-#: ../../_templates/about_curq.html:425 e6ace6e8504b40d886e53dffc51b081d
+#: ../../_templates/about_curq.html:425 291bf19981b94061919d42f2f496002c
 msgid ""
 "We support your organisation beyond software implementation, helping you "
 "establish and maintain a reliable digital foundation for the future."
@@ -528,12 +553,12 @@ msgstr ""
 "en bouwen mee aan een betrouwbaar digitaal fundament voor de toekomst."
 
 #: ../../_templates/about_curq.html:441 ../../_templates/support.html:167
-#: c8cee6a0049648f0a62ea4c7ccae1e4b c975f9f323d647f2b2c3a8ee01a61750
+#: cd72a7f40aa24b54b834f333882c3097 db963941b6ea4120a7de475b6a0568a4
 msgid "CURQ is a proud product of Onestein"
 msgstr "CURQ is een trots product van Onestein"
 
 #: ../../_templates/about_curq.html:444 ../../_templates/support.html:169
-#: bc10b24c601f449ca43f4d1d22ce6046 f2029a3843fb4021b0c991ff7ae61b4b
+#: 240aba712349493bb5729c91b154cd9b 997769faa2b34af58c82a9f1f5cfa03a
 msgid ""
 "Backed by Onestein's specialized open-source ERP consultants and engineers, "
 "we provide enterprise guidance, system configuration, hosting, and ongoing "
@@ -544,95 +569,103 @@ msgstr ""
 " hosting en doorlopend technisch onderhoud."
 
 #: ../../_templates/about_curq.html:451 ../../_templates/support.html:174
-#: 0b5955f415b441ce8c2100c2c852a172 7fcb68a90d064cecb4d1cc3bd5740fab
+#: 0ba9c81904e94aa086fecc18c41a4c4e ad4992f46ed948a48d99e36bec829da7
 msgid "Visit onestein.nl"
 msgstr "Bezoek onestein.nl"
 
-#: ../../_templates/docs_sidebar.html:12 6cf44f112f094603b6cec610742037d2
+#: ../../_templates/docs_sidebar.html:12 84606c9e226e40d3842a80e1c7cc1283
 msgid "Search for a content..."
 msgstr "Zoek naar inhoud..."
 
-#: ../../_templates/docs_sidebar.html:24 dbd28e1573a24819a45bf7cf10928535
+#: ../../_templates/docs_sidebar.html:23 8f172ef64813430da152bca1bb279963
 msgid "MODULES"
 msgstr "MODULES"
 
-#: ../../_templates/docs_sidebar.html:92 ../../_templates/layout.html:70
-#: ../../_templates/layout.html:72 5ba23a456c4d4d76a35b6b66c1db600f
-#: 73eea0b0ff414b36b6ca999e1034e5cd 9d7adb260b7446a79afcedd96ae10170
+#: ../../_templates/docs_sidebar.html:90 ../../_templates/layout.html:82
+#: ../../_templates/layout.html:84 025fc844a7d84f15905ee133fecb7718
+#: 404081dff5354114996997366c8cc539 a71a4aa0e24f428f9f171cd8fbd3cc24
 msgid "Articles"
 msgstr "Artikelen"
 
-#: ../../_templates/docs_sidebar.html:96 ../../_templates/layout.html:81
-#: af744d272d2547d481ca1bf11bc55c07 ca405fe0f2bc4a1da91a76c768d86600
+#: ../../_templates/docs_sidebar.html:94 ../../_templates/layout.html:93
+#: 0ef954f37e034a59965976c3211f9349 ca5c881a16054c5885ca0a27f3ac1a85
 msgid "FAQ"
 msgstr "Veelgestelde vragen"
 
-#: ../../_templates/docs_sidebar.html:101 ../../_templates/layout.html:84
-#: 3cb2d58f4af341829f631ac04bfeb541 b477337a009843caa5949e4b5b974a55
+#: ../../_templates/docs_sidebar.html:99 ../../_templates/layout.html:96
+#: 35e3821842c44fbcaadd91fbe952f305 b0ae5ae9a5bb4e6782626802f0edd014
 msgid "What's New"
 msgstr "Wat is nieuw"
 
-#: ../../_templates/docs_sidebar.html:105 ../../_templates/landing.html:58
-#: ../../_templates/layout.html:87 ../../_templates/support.html:7
-#: 97507d0fc77f4cada1f37459a8b94713 b500cf2596004ac6b215b13996884cae
-#: e200b2b705b0439e9ad8670b111bb3ac f5997e2b8a11416f9f7627a1053093b9
+#: ../../_templates/docs_sidebar.html:103 ../../_templates/landing.html:41
+#: ../../_templates/layout.html:99 ../../_templates/support.html:7
+#: 6baf3bcd5f784b40ada59a1307af9633 9235c0b067a440988f68abf26afdeff0
+#: ad12b415bc9d4fd5a31824df3a44e888 fbc93708e1534fb1822b8e25df76721e
 msgid "Contact & Support"
 msgstr "Contact & Ondersteuning"
 
-#: ../../_templates/landing.html:33 ../../_templates/layout.html:61
-#: 868d88787bd64a99846596da4c8e20af e53fdc37a9b4400081c1d5cf157e3cbc
+#: ../../_templates/landing.html:16 ../../_templates/layout.html:73
+#: 7bd111ca85d443ddada49b76e1a7ff8d 7e3fad1d070f436887077f4f03a92873
 msgid "CURQ Documentation"
 msgstr "CURQ Documentatie"
 
-#: ../../_templates/landing.html:34 5a9a27bcd325405fa286ae28a75387b3
+#: ../../_templates/landing.html:17 1c47e1044c35400590f23e7381dd963c
 msgid "Select a module or search for the task you want to perform."
 msgstr "Selecteer een module of zoek naar de gewenste taak."
 
-#: ../../_templates/landing.html:38 3541a644a5d54b10a3fd2c43d78bd35e
-msgid "Getting Started"
+#: ../../_templates/landing.html:21 203eeb87ca4043da8663d2497b4723d7
+msgid "Get Started"
 msgstr "Aan de slag"
 
-#: ../../_templates/landing.html:45 17823e96bd9a47e7b90d5ffbc74e371d
+#: ../../_templates/landing.html:28 cca11b5d14af4817b8a44c2ae59b9a9b
 msgid "Search for Contents, Articles or FAQs..."
 msgstr "Zoek naar inhoud, artikelen of veelgestelde vragen..."
 
-#: ../../_templates/landing.html:50 001cb50355f448e4b5babb52c3b3933f
+#: ../../_templates/landing.html:33 bf1d9c6e80ac45f8a8cf1356aa6b90f3
 msgid "RESULTS FOR"
 msgstr "RESULTATEN VOOR"
 
-#: ../../_templates/landing.html:51 2366c18b01584e118640feb1077bbd2c
+#: ../../_templates/landing.html:34 3ab40caa422145ce8bc108e96b63945d
 msgid "Close"
 msgstr "Sluiten"
 
-#: ../../_templates/landing.html:68 b8c056677107449fa879770a19a0a701
+#: ../../_templates/landing.html:51 7611048a533243f297647c4afc3f19a6
 msgid "Modules"
 msgstr "Modules"
 
-#: ../../_templates/layout.html:66 688dc8fef1164aa5a7772cef1719f721
+#: ../../_templates/layout.html:78 2a1e94b82e98444b8897d506c69fe654
 msgid "Home"
 msgstr "Home"
 
-#: ../../_templates/layout.html:141 ee2dae8b9b3c43eabae1ad1ef5b5e20d
+#: ../../_templates/layout.html:153 c5d0edb2edac4c80ab431c65375e2fa1
 msgid "Last updated:"
 msgstr "Laatst bijgewerkt:"
 
-#: ../../_templates/layout.html:156 005717b1b7f045a9a6a768fbde669d91
+#: ../../_templates/layout.html:168 c7c10cf1c25f4b90ad940ae0ab7f4fc8
 msgid "ON THIS PAGE"
 msgstr "OP DEZE PAGINA"
 
-#: ../../_templates/layout.html:168 9df12f6acb7d4936bcdc5465ee5bc105
+#: ../../_templates/layout.html:180 b152b6ee677d4c3bbd783e5ca4ebe62c
 msgid "FURTHER WITH"
 msgstr "VERDER MET"
 
-#: ../../_templates/search_modal.html:5 85d3eb27cf5044bb8cebd442d88a0dbb
+#: ../../_templates/partials/selectors.html:1 0f53e75a7b914d718c64581366ebafb1
+msgid "Version"
+msgstr "Versie"
+
+#: ../../_templates/partials/selectors.html:15 68122da6498347c6b2c96b39fcb02def
+msgid "Language"
+msgstr "Taal"
+
+#: ../../_templates/search_modal.html:5 8c6ddebfb8c747578f0b68493d2410b7
 msgid "Search..."
 msgstr "Zoeken..."
 
-#: ../../_templates/search_modal.html:11 39a7ee0fb9b54fbfab90c490946e04fb
+#: ../../_templates/search_modal.html:11 1b4fb7850fb146e1be0cb44e6c4f3305
 msgid "SEARCH"
 msgstr "ZOEKEN"
 
-#: ../../_templates/support.html:9 9fba132ab17645e6b65efe007300a384
+#: ../../_templates/support.html:9 72ad6127dafd4127b5e7381d4730f2da
 msgid ""
 "CURQ offers support via expert teams, allowing users to ask questions and "
 "receive help with their specific problems."
@@ -640,71 +673,71 @@ msgstr ""
 "CURQ biedt ondersteuning via deskundige teams, zodat gebruikers vragen "
 "kunnen stellen en hulp krijgen bij hun specifieke vraagstukken."
 
-#: ../../_templates/support.html:16 dfebbcdea5a94ef7bf3f8e267cf7b6af
+#: ../../_templates/support.html:16 ec58bf0dba6d4cfa94b2464aa6929e1f
 msgid "Need a hand with CURQ?"
 msgstr "Hulp nodig met CURQ?"
 
-#: ../../_templates/support.html:18 65ddee03abe44395a682047ae67767d2
+#: ../../_templates/support.html:18 21f8a939578246a48d0f81bd84ede547
 msgid "Our support team is here to help you get the most out of CURQ."
 msgstr ""
 "Ons ondersteuningsteam staat klaar om u te helpen het maximale uit CURQ te "
 "halen."
 
-#: ../../_templates/support.html:19 380098c5fe6f46628a071658da351c76
+#: ../../_templates/support.html:19 005e312c01a042c7a74a64dbb5d9e1e9
 msgid "Explore our documentation, or contact us directly for personalized support."
 msgstr ""
 "Bekijk onze documentatie of neem direct contact met ons op voor persoonlijke"
 " ondersteuning."
 
-#: ../../_templates/support.html:23 d75b730811544158b2e850c37fd7ab97
+#: ../../_templates/support.html:23 2c8180a1809e4f4b9183b8a935ee17ee
 msgid "Open a support ticket"
 msgstr "Open een supportticket"
 
-#: ../../_templates/support.html:26 2bda6401df6146b9958501dfa86d29b0
+#: ../../_templates/support.html:26 02301a429e934d83950ed9c8af66bc8c
 msgid "Browse documentation"
 msgstr "Doorblader documentatie"
 
-#: ../../_templates/support.html:37 113e757c545b4368bad85ecfe5d19f06
+#: ../../_templates/support.html:37 b48d052f3720400d8ace59c0edd097bd
 msgid "Get in touch"
 msgstr "Neem contact op"
 
-#: ../../_templates/support.html:38 70f62d0d595b49b4a7fe5c391ce2b173
+#: ../../_templates/support.html:38 a850e57d1e5a4fcfaa54fb6204bf0677
 msgid "Choose the best way to reach our support team."
 msgstr "Kies de beste manier om ons ondersteuningsteam te bereiken."
 
-#: ../../_templates/support.html:48 dadbf54506fb47d89994bd2dcc8aef06
+#: ../../_templates/support.html:48 0b65ba63aac448eab3115f32d6d016e3
 msgid "Phone support"
 msgstr "Telefonische ondersteuning"
 
-#: ../../_templates/support.html:59 ea49090cf5284d58ab9b0954ac868813
+#: ../../_templates/support.html:59 439b13cbb67d42a7aace5e0c85b69626
 msgid "Email support"
 msgstr "E-mailondersteuning"
 
-#: ../../_templates/support.html:70 a1e16c247af84b0c87145aaeaa357aa5
+#: ../../_templates/support.html:70 1be084696dc540dc936dd7d7a1dcbe2d
 msgid "Office address"
 msgstr "Kantooradres"
 
-#: ../../_templates/support.html:71 0c916114db814bee97041fd1b6f847be
+#: ../../_templates/support.html:71 4cbc92912b294b1ea186afb8808ebc1c
 msgid "Netherlands"
 msgstr "Nederland"
 
-#: ../../_templates/support.html:81 4920c133104b47a5ae3faa6b9f6961f0
+#: ../../_templates/support.html:81 ad05a15c24394530b46c8c5bb03aca4a
 msgid "Popular support questions"
 msgstr "Veelgestelde supportvragen"
 
-#: ../../_templates/support.html:82 7537565151734d13a5a76bd7360c6686
+#: ../../_templates/support.html:82 47b5eff6f88b40a58f93637bb76748b6
 msgid "Find quick answers to the most common questions."
 msgstr "Vind snel antwoord op de meest gestelde vragen."
 
-#: ../../_templates/support.html:85 0287dc9088894857b6befa840a5442f2
+#: ../../_templates/support.html:85 c14699249bee4b989d7f4e4242e5ca0a
 msgid "View all questions"
 msgstr "Bekijk alle vragen"
 
-#: ../../_templates/support.html:92 f642860d99bd474983c9dc5b7539ce9a
+#: ../../_templates/support.html:92 60d1c2a33fc541c5b33e67af03a928b6
 msgid "What are the main features and modules offered in CURQ?"
 msgstr "Wat zijn de belangrijkste functies en modules in CURQ?"
 
-#: ../../_templates/support.html:97 848dcdf0ff1d407eb3d13210bc3eea71
+#: ../../_templates/support.html:97 b380bd69824949cca1c2ab949c0e975a
 msgid ""
 "CURQ Starter and Growth come standard with the following modules: Financial,"
 " Inventory Management, Purchasing, Sales, CRM, Website/Webshop, Projects, "
@@ -716,7 +749,7 @@ msgstr ""
 "Projecten, Urenregistratie en Onkostendeclaraties. CURQ Professional is "
 "uitgerust met nog meer modules en functionaliteiten."
 
-#: ../../_templates/support.html:104 6fa6779c27c84ab28365aad17ea2fc1b
+#: ../../_templates/support.html:104 df6187aabceb4346bf199a0982c2ceeb
 msgid ""
 "How do implementation costs and lead time compare to commercial ERP "
 "solutions?"
@@ -724,7 +757,7 @@ msgstr ""
 "Hoe verhouden de implementatiekosten en doorlooptijd zich tot commerciële "
 "ERP-oplossingen?"
 
-#: ../../_templates/support.html:109 1a32d8b77771482b8ec611c83636dc22
+#: ../../_templates/support.html:109 6b173b4b3a004ee48e6eb2046e467485
 msgid ""
 "Startup and configuration take an average of 2 hours and are included as "
 "standard (free of charge) with every CURQ product. Should additional support"
@@ -738,7 +771,7 @@ msgstr ""
 "strippenkaart. Voor CURQ Professional is een implementatiepakket beschikbaar"
 " voor € 1.500,00, dat het volledige implementatietraject dekt."
 
-#: ../../_templates/support.html:116 4c10c94610c446348c93e2d047d19360
+#: ../../_templates/support.html:116 11a9a44c0cab48a88b91c5b87e3a8f67
 msgid ""
 "Is there an active community surrounding this open-source ERP system that "
 "provides support and regularly releases updates and patches?"
@@ -746,7 +779,7 @@ msgstr ""
 "Is er een actieve community rond dit open-source ERP-systeem die "
 "ondersteuning biedt en regelmatig updates en patches uitbrengt?"
 
-#: ../../_templates/support.html:121 fedf1a7e12f64ce7a1f7adcb672ba61f
+#: ../../_templates/support.html:121 70420687bc5a46a58473658544bf50d1
 msgid ""
 "Yes, there is a community called OCA. This stands for \"Odoo Community "
 "Association\". It is an independent non-profit organization founded by "
@@ -760,7 +793,7 @@ msgstr ""
 "ondersteunen van de ontwikkeling en promotie van Odoo (voorheen bekend als "
 "OpenERP) – populaire open-source bedrijfsbeheersoftware."
 
-#: ../../_templates/support.html:122 fbf77a277c4041ee8f3e393ddb148c95
+#: ../../_templates/support.html:122 9e4c6f932bbd47689d323fea619b839b
 msgid ""
 "The OCA community consists of developers, implementation experts, and users "
 "who collaborate to create additional modules and extensions for the Odoo "
@@ -774,7 +807,7 @@ msgstr ""
 "het standaard Odoo-systeem en kunnen specifiek worden afgestemd op de "
 "behoeften van verschillende sectoren en toepassingen."
 
-#: ../../_templates/support.html:123 91a886e1943c43e9804654eace54f6d1
+#: ../../_templates/support.html:123 247a95cc2d2f4d7facd8e04e5a330af7
 msgid ""
 "Because Odoo is open source, developers around the world can contribute to "
 "the development of the software. The OCA facilitates these contributions by "
@@ -788,7 +821,7 @@ msgstr ""
 "modules. Hierdoor kunnen nieuwe functies en mogelijkheden worden "
 "geïntroduceerd en gedeeld met de bredere Odoo-community."
 
-#: ../../_templates/support.html:124 7e9c6684ba3a419fa4e0db9d7712f99a
+#: ../../_templates/support.html:124 e8de983fd8b4409fac0746600b6c739e
 msgid ""
 "It is important to note that OCA is separate from Odoo SA, the company that "
 "develops Odoo and provides commercial support. OCA is a community initiative"
@@ -800,7 +833,7 @@ msgstr ""
 "community-initiatief gericht op samenwerking en het delen van kennis en "
 "technologie binnen de Odoo-community."
 
-#: ../../_templates/support.html:131 4b1692f8af2f4a9b8ba7ac06b54314ff
+#: ../../_templates/support.html:131 94d47d9998c94ed2aa779d25fa6a9717
 msgid ""
 "What support options are available for users who need help implementing, "
 "configuring, and maintaining the system?"
@@ -808,7 +841,7 @@ msgstr ""
 "Welke ondersteuningsopties zijn er voor gebruikers die hulp nodig hebben bij"
 " implementatie, inrichting en onderhoud?"
 
-#: ../../_templates/support.html:136 400ed9d0f481441689a3c3d8eb23c085
+#: ../../_templates/support.html:136 d7d8e808c5e74c77b1baa2601d337865
 msgid ""
 "Standard support includes 2 hours. A prepaid card can be purchased for "
 "additional explanation or training. We have a reduced rate especially for "
@@ -818,37 +851,41 @@ msgstr ""
 "strippenkaart worden aangeschaft. Speciaal voor CURQ-klanten hanteren wij "
 "een gereduceerd tarief:"
 
-#: ../../_templates/support.html:138 e0f098472a3c4347950113afb2c6e049
+#: ../../_templates/support.html:138 08c9bff1fe1c4fc2955972a299e203c9
 msgid "10 hours"
 msgstr "10 uur"
 
-#: ../../_templates/support.html:138 4cb196393af14e3c80077f16fe2c0e16
+#: ../../_templates/support.html:138 40628215ea274d3ab82a5951c1d9e135
 msgid "costs € 800.00 (€ 80.00 p.m.)"
 msgstr "kost € 800,00 (€ 80,00 per uur)"
 
-#: ../../_templates/support.html:139 e4f1c3babd504e53a325e1aa71c02393
+#: ../../_templates/support.html:139 cdaedcf7d3464aa1bc037abf3a948911
 msgid "25 hours"
 msgstr "25 uur"
 
-#: ../../_templates/support.html:139 5ce06a22ac9940f7b91616a01d520a4c
+#: ../../_templates/support.html:139 f80a56eaa9da495f9978d06d90bc0c52
 msgid "costs € 1,875.00 (€ 75.00 p.m.)"
 msgstr "kost € 1.875,00 (€ 75,00 per uur)"
 
-#: ../../_templates/support.html:140 1e36246667634c5e9181fd3e315b7564
+#: ../../_templates/support.html:140 234a74fd03e246ffa8fce227c897d0e9
 msgid "The standard rate is € 85.00 per hour."
 msgstr "Het standaardtarief is € 85,00 per uur."
 
-#: ../../_templates/support.html:148 9c6b7e777b214e10bfd705ffe732473e
+#: ../../_templates/support.html:148 61660446e59e42aca654cf8d1c1ef856
 msgid "Can I easily upgrade to another package?"
 msgstr "Kan ik eenvoudig upgraden naar een ander pakket?"
 
-#: ../../_templates/support.html:153 f182c5166bd34dbb901a6c34e4b11272
+#: ../../_templates/support.html:153 8fd8d9db509d48a6a9da84e89a1051e1
 msgid "Yes, that is possible. You can send an email to"
 msgstr "Ja, dat is mogelijk. U kunt hiervoor een e-mail sturen naar"
 
-#: ../../_templates/support.html:153 fcdd1f92233e4d24806b7cfd3a01fd3a
+#: ../../_templates/support.html:153 7a37971f070247659934101857ac17c8
 msgid "for this. Onestein will process the request."
 msgstr ". Onestein zal het verzoek verwerken."
+
+#: _ext/modules_context.py:18
+msgid "Getting Started"
+msgstr "Aan de slag"
 
 #: _ext/modules_context.py:18
 msgid "Configurations"
@@ -874,115 +911,115 @@ msgstr "Boekhouding"
 msgid "Financial Management"
 msgstr "Financieel beheer"
 
-#: docs/Accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:1
+#: docs/accounting/getting-started/01-process-your-first-customer-invoice-and-payment.md:1
 msgid "Process Your First Customer Invoice And Payment"
 msgstr "Uw eerste klantfactuur en betaling verwerken"
 
-#: docs/Accounting/task-guides/01-create-and-validate-customer-invoices.md:1
+#: docs/accounting/task-guides/01-create-and-validate-customer-invoices.md:1
 msgid "Create And Validate Customer Invoices"
 msgstr "Klantfacturen aanmaken en valideren"
 
-#: docs/Accounting/task-guides/02-create-and-process-vendor-bills.md:1
+#: docs/accounting/task-guides/02-create-and-process-vendor-bills.md:1
 msgid "Create And Process Vendor Bills"
 msgstr "Leveranciersfacturen aanmaken en verwerken"
 
-#: docs/Accounting/task-guides/03-register-and-reconcile-payments.md:1
+#: docs/accounting/task-guides/03-register-and-reconcile-payments.md:1
 msgid "Register And Reconcile Payments"
 msgstr "Betalingen registreren en afletteren"
 
-#: docs/Accounting/task-guides/04-import-and-reconcile-bank-statements.md:1
+#: docs/accounting/task-guides/04-import-and-reconcile-bank-statements.md:1
 msgid "Import And Reconcile Bank Statements"
 msgstr "Bankafschriften importeren en afletteren"
 
-#: docs/Accounting/task-guides/05-create-manual-journal-entries.md:1
+#: docs/accounting/task-guides/05-create-manual-journal-entries.md:1
 msgid "Create Manual Journal Entries"
 msgstr "Handmatige memoriaalboekingen maken"
 
-#: docs/Accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:1
+#: docs/accounting/task-guides/06-manage-fixed-assets-and-depreciation.md:1
 msgid "Manage Fixed Assets And Depreciation"
 msgstr "Vaste activa en afschrijvingen beheren"
 
-#: docs/Accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:1
+#: docs/accounting/task-guides/07-generate-financial-reports-and-trial-balance.md:1
 msgid "Generate Financial Reports And Trial Balance"
 msgstr "Financiële rapporten en proef- en saldibalans genereren"
 
-#: docs/Accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:1
+#: docs/accounting/task-guides/08-file-statutory-vat-returns-and-icp-declaration.md:1
 msgid "File Statutory Vat Returns And Icp Declaration"
 msgstr "Btw-aangifte en ICP-opgave indienen"
 
-#: docs/Accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:1
+#: docs/accounting/task-guides/09-issue-and-manage-customer-credit-notes.md:1
 msgid "Issue And Manage Customer Credit Notes"
 msgstr "Creditnota's voor klanten aanmaken en beheren"
 
-#: docs/Accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:1
+#: docs/accounting/task-guides/10-manage-sepa-direct-debit-orders-and-mandates.md:1
 msgid "Manage Sepa Direct Debit Orders And Mandates"
 msgstr "SEPA-incasso-opdrachten en mandaten beheren"
 
-#: docs/Accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:1
+#: docs/accounting/task-guides/11-manage-customer-contracts-and-recurring-invoicing.md:1
 msgid "Manage Customer Contracts And Recurring Invoicing"
 msgstr "Klantcontracten en periodieke facturatie beheren"
 
-#: docs/Accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:1
+#: docs/accounting/task-guides/12-manage-lock-dates-and-fiscal-year-end-closing.md:1
 msgid "Manage Lock Dates And Fiscal Year End Closing"
 msgstr "Blokkeerdatums en jaarafsluiting beheren"
 
-#: docs/Accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:1
+#: docs/accounting/task-guides/13-manage-sepa-vendor-payment-orders.md:1
 msgid "Manage Sepa Vendor Payment Orders"
 msgstr "SEPA-betaalopdrachten voor leveranciers beheren"
 
-#: docs/Accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:1
+#: docs/accounting/task-guides/14-manage-deferred-costs-revenues-and-accruals.md:1
 msgid "Manage Deferred Costs Revenues And Accruals"
 msgstr "Overlopende activa, passiva en transitorische posten beheren"
 
-#: docs/Accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:1
+#: docs/accounting/task-guides/15-manage-supplier-contracts-and-purchase-invoicing.md:1
 msgid "Manage Supplier Contracts And Purchase Invoicing"
 msgstr "Leverancierscontracten en inkoopfacturatie beheren"
 
-#: docs/Accounting/task-guides/16-export-statutory-tax-auditfiles.md:1
+#: docs/accounting/task-guides/16-export-statutory-tax-auditfiles.md:1
 msgid "Export Statutory Tax Auditfiles"
 msgstr "Wettelijke belastingauditfiles exporteren"
 
-#: docs/Accounting/task-guides/17-process-and-reimburse-employee-expenses.md:1
+#: docs/accounting/task-guides/17-process-and-reimburse-employee-expenses.md:1
 msgid "Process And Reimburse Employee Expenses"
 msgstr "Onkostendeclaraties van medewerkers verwerken en uitbetalen"
 
-#: docs/Accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:1
+#: docs/accounting/task-guides/18-analyze-invoicing-trends-and-product-margins.md:1
 msgid "Analyze Invoicing Trends And Product Margins"
 msgstr "Facturatietrends en productmarges analyseren"
 
-#: docs/Accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:1
+#: docs/accounting/task-guides/19-navigate-and-use-the-accounting-dashboard.md:1
 msgid "Navigate And Use The Accounting Dashboard"
 msgstr "Navigeren en werken met het boekhouddashboard"
 
-#: docs/Accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:1
+#: docs/accounting/settings-and-fields/01-customer-invoice-and-vendor-bill-field-definitions.md:1
 msgid "Customer Invoice And Vendor Bill Field Definitions"
 msgstr "Velddefinities voor klant- en leveranciersfacturen"
 
-#: docs/Accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:1
+#: docs/accounting/settings-and-fields/02-chart-of-accounts-and-taxes-field-definitions.md:1
 msgid "Chart Of Accounts And Taxes Field Definitions"
 msgstr "Velddefinities voor grootboekschema en btw"
 
-#: docs/Accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:1
+#: docs/accounting/settings-and-fields/03-statutory-tax-statement-and-icp-field-definitions.md:1
 msgid "Statutory Tax Statement And Icp Field Definitions"
 msgstr "Velddefinities voor btw-aangifte en ICP-opgave"
 
-#: docs/Accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:1
+#: docs/accounting/settings-and-fields/04-payment-bank-and-journal-entry-field-definitions.md:1
 msgid "Payment Bank And Journal Entry Field Definitions"
 msgstr "Velddefinities voor betalingen, bank en boekingen"
 
-#: docs/Accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:1
+#: docs/accounting/settings-and-fields/05-fixed-assets-and-financial-reports-field-definitions.md:1
 msgid "Fixed Assets And Financial Reports Field Definitions"
 msgstr "Velddefinities voor vaste activa en financiële rapporten"
 
-#: docs/Accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:1
+#: docs/accounting/settings-and-fields/06-customer-contract-and-recurring-invoicing-field-definitions.md:1
 msgid "Customer Contract And Recurring Invoicing Field Definitions"
 msgstr "Velddefinities voor klantcontracten en periodieke facturatie"
 
-#: docs/Accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:1
+#: docs/accounting/core-concepts/01-understanding-double-entry-bookkeeping-and-journals.md:1
 msgid "Understanding Double Entry Bookkeeping And Journals"
 msgstr "Inzicht in dubbel boekhouden en dagboeken"
 
-#: docs/Accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:1
+#: docs/accounting/core-concepts/02-understanding-the-invoice-and-bill-lifecycle.md:1
 msgid "Understanding The Invoice And Bill Lifecycle"
 msgstr "Inzicht in de levenscyclus van facturen"
 
@@ -994,43 +1031,43 @@ msgstr "Agenda"
 msgid "Schedule & Meetings"
 msgstr "Planning & vergaderingen"
 
-#: docs/Calendar/getting-started/01-create-your-first-meeting.md:1
+#: docs/calendar/getting-started/01-create-your-first-meeting.md:1
 msgid "Create Your First Meeting"
 msgstr "Uw eerste afspraak aanmaken"
 
-#: docs/Calendar/getting-started/02-plan-a-recurring-meeting.md:1
+#: docs/calendar/getting-started/02-plan-a-recurring-meeting.md:1
 msgid "Plan A Recurring Meeting"
 msgstr "Een terugkerende afspraak plannen"
 
-#: docs/Calendar/task-guides/01-navigate-the-calendar.md:1
+#: docs/calendar/task-guides/01-navigate-the-calendar.md:1
 msgid "Navigate The Calendar"
 msgstr "Navigeren door de agenda"
 
-#: docs/Calendar/task-guides/02-manage-meetings-and-attendees.md:1
+#: docs/calendar/task-guides/02-manage-meetings-and-attendees.md:1
 msgid "Manage Meetings And Attendees"
 msgstr "Afspraken en deelnemers beheren"
 
-#: docs/Calendar/task-guides/03-coordinate-team-availability.md:1
+#: docs/calendar/task-guides/03-coordinate-team-availability.md:1
 msgid "Coordinate Team Availability"
 msgstr "Beschikbaarheid van het team afstemmen"
 
-#: docs/Calendar/task-guides/04-create-meetings-from-chatter.md:1
+#: docs/calendar/task-guides/04-create-meetings-from-chatter.md:1
 msgid "Create Meetings From Chatter"
 msgstr "Afspraken aanmaken vanuit de chatter"
 
-#: docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md:1
+#: docs/calendar/settings-and-fields/01-meeting-form-field-definitions.md:1
 msgid "Meeting Form Field Definitions"
 msgstr "Velddefinities van het afsprakenformulier"
 
-#: docs/Calendar/settings-and-fields/02-calendar-views-and-navigation-controls.md:1
+#: docs/calendar/settings-and-fields/02-calendar-views-and-navigation-controls.md:1
 msgid "Calendar Views And Navigation Controls"
 msgstr "Agendaweergaven en navigatieopties"
 
-#: docs/Calendar/settings-and-fields/03-calendar-settings-and-integrations.md:1
+#: docs/calendar/settings-and-fields/03-calendar-settings-and-integrations.md:1
 msgid "Calendar Settings And Integrations"
 msgstr "Agenda-instellingen en integraties"
 
-#: docs/Calendar/core-concepts/01-understanding-calendar-and-meeting-management.md:1
+#: docs/calendar/core-concepts/01-understanding-calendar-and-meeting-management.md:1
 msgid "Understanding Calendar And Meeting Management"
 msgstr "Inzicht in agenda- en afsprakenbeheer"
 
@@ -1042,67 +1079,67 @@ msgstr "Contacten"
 msgid "Contact Management"
 msgstr "Contactbeheer"
 
-#: docs/Contacts/getting-started/01-create-your-first-contact.md:1
+#: docs/contacts/getting-started/01-create-your-first-contact.md:1
 msgid "Create Your First Contact"
 msgstr "Maak uw eerste contact aan"
 
-#: docs/Contacts/getting-started/02-set-up-an-enterprise-customer-with-branch-locations.md:1
+#: docs/contacts/getting-started/02-set-up-an-enterprise-customer-with-branch-locations.md:1
 msgid "Set Up An Enterprise Customer With Branch Locations"
 msgstr "Een zakelijke klant instellen met filiaallocaties"
 
-#: docs/Contacts/task-guides/01-create-and-manage-contacts.md:1
+#: docs/contacts/task-guides/01-create-and-manage-contacts.md:1
 msgid "Create And Manage Contacts"
 msgstr "Contacten aanmaken en beheren"
 
-#: docs/Contacts/task-guides/02-search-filter-and-group-contacts.md:1
+#: docs/contacts/task-guides/02-search-filter-and-group-contacts.md:1
 msgid "Search Filter And Group Contacts"
 msgstr "Contacten zoeken, filteren en groeperen"
 
-#: docs/Contacts/task-guides/03-merge-duplicate-contacts.md:1
+#: docs/contacts/task-guides/03-merge-duplicate-contacts.md:1
 msgid "Merge Duplicate Contacts"
 msgstr "Dubbele contacten samenvoegen"
 
-#: docs/Contacts/task-guides/04-perform-bulk-actions.md:1
+#: docs/contacts/task-guides/04-perform-bulk-actions.md:1
 msgid "Perform Bulk Actions"
 msgstr "Bulkacties uitvoeren"
 
-#: docs/Contacts/task-guides/05-configure-contact-tags.md:1
+#: docs/contacts/task-guides/05-configure-contact-tags.md:1
 msgid "Configure Contact Tags"
 msgstr "Contactlabels configureren"
 
-#: docs/Contacts/task-guides/06-configure-contact-titles.md:1
+#: docs/contacts/task-guides/06-configure-contact-titles.md:1
 msgid "Configure Contact Titles"
 msgstr "Contacttitels configureren"
 
-#: docs/Contacts/task-guides/07-configure-industries.md:1
+#: docs/contacts/task-guides/07-configure-industries.md:1
 msgid "Configure Industries"
 msgstr "Sectoren configureren"
 
-#: docs/Contacts/task-guides/08-manage-partner-bank-accounts.md:1
+#: docs/contacts/task-guides/08-manage-partner-bank-accounts.md:1
 msgid "Manage Partner Bank Accounts"
 msgstr "Relatiebankrekeningen beheren"
 
-#: docs/Contacts/task-guides/09-configure-geographic-localization.md:1
+#: docs/contacts/task-guides/09-configure-geographic-localization.md:1
 msgid "Configure Geographic Localization"
 msgstr "Geografische lokalisatie configureren"
 
-#: docs/Contacts/settings-and-fields/01-contact-form-field-definitions.md:1
+#: docs/contacts/settings-and-fields/01-contact-form-field-definitions.md:1
 msgid "Contact Form Field Definitions"
 msgstr "Velddefinities van het contactformulier"
 
-#: docs/Contacts/settings-and-fields/02-bank-account-security-and-fields.md:1
+#: docs/contacts/settings-and-fields/02-bank-account-security-and-fields.md:1
 msgid "Bank Account Security And Fields"
 msgstr "Bankrekeningbeveiliging en -velden"
 
-#: docs/Contacts/settings-and-fields/03-localization-and-country-settings.md:1
+#: docs/contacts/settings-and-fields/03-localization-and-country-settings.md:1
 msgid "Localization And Country Settings"
 msgstr "Lokalisatie- en landinstellingen"
 
-#: docs/Contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:1
+#: docs/contacts/core-concepts/01-understanding-unified-partner-architecture-and-hierarchies.md:1
 msgid "Understanding Unified Partner Architecture And Hierarchies"
 msgstr "Inzicht in uniforme relatiearchitectuur en hiërarchieën"
 
-#: docs/Contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:1
+#: docs/contacts/core-concepts/02-understanding-contact-deduplication-and-data-integrity.md:1
 msgid "Understanding Contact Deduplication And Data Integrity"
 msgstr "Inzicht in ontdubbeling van contacten en gegevensintegriteit"
 
@@ -1114,79 +1151,79 @@ msgstr "CRM"
 msgid "Lead Management"
 msgstr "Leadbeheer"
 
-#: docs/CRM/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:1
+#: docs/crm/getting-started/01-track-your-first-lead-from-inquiry-to-won-deal.md:1
 msgid "Track Your First Lead From Inquiry To Won Deal"
 msgstr "Uw eerste lead volgen van aanvraag tot gewonnen deal"
 
-#: docs/CRM/getting-started/02-set-up-your-first-test-pipeline.md:1
+#: docs/crm/getting-started/02-set-up-your-first-test-pipeline.md:1
 msgid "Set Up Your First Test Pipeline"
 msgstr "Uw eerste testpijplijn instellen"
 
-#: docs/CRM/task-guides/01-create-and-manage-opportunities.md:1
+#: docs/crm/task-guides/01-create-and-manage-opportunities.md:1
 msgid "Create And Manage Opportunities"
 msgstr "Verkoopkansen aanmaken en beheren"
 
-#: docs/CRM/task-guides/02-convert-leads-to-opportunities.md:1
+#: docs/crm/task-guides/02-convert-leads-to-opportunities.md:1
 msgid "Convert Leads To Opportunities"
 msgstr "Leads omzetten in verkoopkansen"
 
-#: docs/CRM/task-guides/03-manage-pipeline-stages-and-won-lost-status.md:1
+#: docs/crm/task-guides/03-manage-pipeline-stages-and-won-lost-status.md:1
 msgid "Manage Pipeline Stages And Won Lost Status"
 msgstr "Pijplijnfasen en gewonnen/verloren-status beheren"
 
-#: docs/CRM/task-guides/04-schedule-and-track-sales-activities.md:1
+#: docs/crm/task-guides/04-schedule-and-track-sales-activities.md:1
 msgid "Schedule And Track Sales Activities"
 msgstr "Verkoopactiviteiten plannen en opvolgen"
 
-#: docs/CRM/task-guides/05-configure-pipeline-stages.md:1
+#: docs/crm/task-guides/05-configure-pipeline-stages.md:1
 msgid "Configure Pipeline Stages"
 msgstr "Pijplijnfasen configureren"
 
-#: docs/CRM/task-guides/06-configure-sales-teams-and-assignment.md:1
+#: docs/crm/task-guides/06-configure-sales-teams-and-assignment.md:1
 msgid "Configure Sales Teams And Assignment"
 msgstr "Verkoopteams en toewijzing configureren"
 
-#: docs/CRM/task-guides/07-configure-lost-reasons-and-tags.md:1
+#: docs/crm/task-guides/07-configure-lost-reasons-and-tags.md:1
 msgid "Configure Lost Reasons And Tags"
 msgstr "Redenen voor verlies en labels configureren"
 
-#: docs/CRM/task-guides/08-configure-recurring-revenue-plans.md:1
+#: docs/crm/task-guides/08-configure-recurring-revenue-plans.md:1
 msgid "Configure Recurring Revenue Plans"
 msgstr "Terugkerende omzetplannen configureren"
 
-#: docs/CRM/task-guides/09-configure-activity-types-and-plans.md:1
+#: docs/crm/task-guides/09-configure-activity-types-and-plans.md:1
 msgid "Configure Activity Types And Plans"
 msgstr "Activiteittypen en plannen configureren"
 
-#: docs/CRM/task-guides/10-analyze-pipeline-reports-and-forecasts.md:1
+#: docs/crm/task-guides/10-analyze-pipeline-reports-and-forecasts.md:1
 msgid "Analyze Pipeline Reports And Forecasts"
 msgstr "Pijplijnrapporten en prognoses analyseren"
 
-#: docs/CRM/task-guides/11-configure-predictive-lead-scoring.md:1
+#: docs/crm/task-guides/11-configure-predictive-lead-scoring.md:1
 msgid "Configure Predictive Lead Scoring"
 msgstr "Voorspellende leadscoring configureren"
 
-#: docs/CRM/task-guides/12-generate-sales-quotations-from-opportunities.md:1
+#: docs/crm/task-guides/12-generate-sales-quotations-from-opportunities.md:1
 msgid "Generate Sales Quotations From Opportunities"
 msgstr "Verkoopoffertes genereren vanuit verkoopkansen"
 
-#: docs/CRM/settings-and-fields/01-lead-and-opportunity-field-definitions.md:1
+#: docs/crm/settings-and-fields/01-lead-and-opportunity-field-definitions.md:1
 msgid "Lead And Opportunity Field Definitions"
 msgstr "Velddefinities voor leads en verkoopkansen"
 
-#: docs/CRM/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md:1
+#: docs/crm/settings-and-fields/02-pipeline-configuration-and-assignment-settings.md:1
 msgid "Pipeline Configuration And Assignment Settings"
 msgstr "Instellingen voor pijplijnconfiguratie en toewijzing"
 
-#: docs/CRM/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md:1
+#: docs/crm/settings-and-fields/03-activity-types-recurring-plans-and-lost-reasons.md:1
 msgid "Activity Types Recurring Plans And Lost Reasons"
 msgstr "Activiteittypen, omzetplannen en redenen voor verlies"
 
-#: docs/CRM/core-concepts/01-understanding-leads-vs-opportunities.md:1
+#: docs/crm/core-concepts/01-understanding-leads-vs-opportunities.md:1
 msgid "Understanding Leads Vs Opportunities"
 msgstr "Inzicht in het verschil tussen leads en verkoopkansen"
 
-#: docs/CRM/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:1
+#: docs/crm/core-concepts/02-understanding-lead-assignment-and-predictive-scoring.md:1
 msgid "Understanding Lead Assignment And Predictive Scoring"
 msgstr "Inzicht in leadtoewijzing en voorspellende scoring"
 
@@ -1198,39 +1235,39 @@ msgstr "Dashboards"
 msgid "Business Insights"
 msgstr "Bedrijfsinzichten"
 
-#: docs/Dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:1
+#: docs/dashboards/getting-started/01-explore-standard-dashboards-and-kpis.md:1
 msgid "Explore Standard Dashboards And Kpis"
 msgstr "Standaarddashboards en KPI's verkennen"
 
-#: docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:1
+#: docs/dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:1
 msgid "Set Up Your First Custom Dashboard"
 msgstr "Uw eerste aangepaste dashboard instellen"
 
-#: docs/Dashboards/task-guides/01-navigate-and-filter-standard-dashboards.md:1
+#: docs/dashboards/task-guides/01-navigate-and-filter-standard-dashboards.md:1
 msgid "Navigate And Filter Standard Dashboards"
 msgstr "Standaarddashboards navigeren en filteren"
 
-#: docs/Dashboards/task-guides/02-create-and-manage-my-dashboard.md:1
+#: docs/dashboards/task-guides/02-create-and-manage-my-dashboard.md:1
 msgid "Create And Manage My Dashboard"
 msgstr "Mijn dashboard aanmaken en beheren"
 
-#: docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:1
+#: docs/dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:1
 msgid "Configure Dashboard Groups And Access Rights"
 msgstr "Dashboardgroepen en toegangsrechten configureren"
 
-#: docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:1
+#: docs/dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:1
 msgid "Dashboard Configuration And Group Specifications"
 msgstr "Specificaties voor dashboardconfiguratie en groepen"
 
-#: docs/Dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md:1
+#: docs/dashboards/settings-and-fields/02-dashboard-chart-and-filter-definitions.md:1
 msgid "Dashboard Chart And Filter Definitions"
 msgstr "Velddefinities voor grafieken en filters in dashboards"
 
-#: docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:1
+#: docs/dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:1
 msgid "Understanding Spreadsheet Dashboards Vs My Dashboard"
 msgstr "Inzicht in spreadsheetdashboards vs. Mijn dashboard"
 
-#: docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:1
+#: docs/dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:1
 msgid "Understanding Dashboard Security And Data Aggregation"
 msgstr "Inzicht in dashboardbeveiliging en gegevensaggregatie"
 
@@ -1242,67 +1279,67 @@ msgstr "Discussie"
 msgid "Team Communication"
 msgstr "Teamcommunicatie"
 
-#: docs/Discuss/getting-started/01-send-your-first-message-and-collaborate.md:1
+#: docs/discuss/getting-started/01-send-your-first-message-and-collaborate.md:1
 msgid "Send Your First Message And Collaborate"
 msgstr "Uw eerste bericht sturen en samenwerken"
 
-#: docs/Discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:1
+#: docs/discuss/getting-started/02-set-up-a-team-channel-and-host-a-video-meeting.md:1
 msgid "Set Up A Team Channel And Host A Video Meeting"
 msgstr "Een teamkanaal opzetten en een videovergadering starten"
 
-#: docs/Discuss/task-guides/01-create-and-manage-channels.md:1
+#: docs/discuss/task-guides/01-create-and-manage-channels.md:1
 msgid "Create And Manage Channels"
 msgstr "Kanalen aanmaken en beheren"
 
-#: docs/Discuss/task-guides/02-send-direct-and-group-messages.md:1
+#: docs/discuss/task-guides/02-send-direct-and-group-messages.md:1
 msgid "Send Direct And Group Messages"
 msgstr "Directe en groepsberichten versturen"
 
-#: docs/Discuss/task-guides/03-collaborate-with-mentions-reactions-and-attachments.md:1
+#: docs/discuss/task-guides/03-collaborate-with-mentions-reactions-and-attachments.md:1
 msgid "Collaborate With Mentions Reactions And Attachments"
 msgstr "Samenwerken met vermeldingen, reacties en bijlagen"
 
-#: docs/Discuss/task-guides/04-start-and-manage-voice-and-video-calls.md:1
+#: docs/discuss/task-guides/04-start-and-manage-voice-and-video-calls.md:1
 msgid "Start And Manage Voice And Video Calls"
 msgstr "Spraak- en videogesprekken starten en beheren"
 
-#: docs/Discuss/task-guides/05-configure-notification-preferences-and-dnd.md:1
+#: docs/discuss/task-guides/05-configure-notification-preferences-and-dnd.md:1
 msgid "Configure Notification Preferences And Dnd"
 msgstr "Meldingsvoorkeuren en Niet storen instellen"
 
-#: docs/Discuss/task-guides/06-create-and-use-canned-responses.md:1
+#: docs/discuss/task-guides/06-create-and-use-canned-responses.md:1
 msgid "Create And Use Canned Responses"
 msgstr "Standaardantwoorden aanmaken en gebruiken"
 
-#: docs/Discuss/task-guides/07-manage-conversation-header-tools-and-search.md:1
+#: docs/discuss/task-guides/07-manage-conversation-header-tools-and-search.md:1
 msgid "Manage Conversation Header Tools And Search"
 msgstr "Gespreksopties en zoekfunctie gebruiken"
 
-#: docs/Discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:1
+#: docs/discuss/task-guides/08-configure-voice-and-video-hardware-and-backgrounds.md:1
 msgid "Configure Voice And Video Hardware And Backgrounds"
 msgstr "Audio-, videohardware en achtergronden instellen"
 
-#: docs/Discuss/task-guides/09-collaborate-using-record-chatter.md:1
+#: docs/discuss/task-guides/09-collaborate-using-record-chatter.md:1
 msgid "Collaborate Using Record Chatter"
 msgstr "Samenwerken via de recordchatter"
 
-#: docs/Discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:1
+#: docs/discuss/settings-and-fields/01-channel-and-chat-settings-definitions.md:1
 msgid "Channel And Chat Settings Definitions"
 msgstr "Definities voor kanaal- en chatinstellingen"
 
-#: docs/Discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md:1
+#: docs/discuss/settings-and-fields/02-notifications-and-user-preferences-specifications.md:1
 msgid "Notifications And User Preferences Specifications"
 msgstr "Specificaties voor meldingen en gebruikersvoorkeuren"
 
-#: docs/Discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md:1
+#: docs/discuss/settings-and-fields/03-voice-video-and-canned-responses-specifications.md:1
 msgid "Voice Video And Canned Responses Specifications"
 msgstr "Specificaties voor spraak, video en standaardantwoorden"
 
-#: docs/Discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:1
+#: docs/discuss/core-concepts/01-understanding-unified-business-communication-and-chatter-architecture.md:1
 msgid "Understanding Unified Business Communication And Chatter Architecture"
 msgstr "Inzicht in geïntegreerde communicatie en chatter-architectuur"
 
-#: docs/Discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:1
+#: docs/discuss/core-concepts/02-understanding-channels-collaboration-and-webrtc-architecture.md:1
 msgid "Understanding Channels Collaboration And Webrtc Architecture"
 msgstr "Inzicht in kanalen, samenwerking en WebRTC-architectuur"
 
@@ -1314,49 +1351,49 @@ msgstr "E-mailmarketing"
 msgid "Email Campaigns"
 msgstr "E-mailcampagnes"
 
-#: ⁨docs/Email Marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md⁩:1
+#: docs/email-marketing/getting-started/01-create-and-send-your-first-email-marketing-campaign.md:1
 msgid "Create And Send Your First Email Marketing Campaign"
-msgstr "Uw eerste e-mailmarketingcampagne maken en versturen"
+msgstr "Uw eerste e-mailmarketingcampagne aanmaken en verzenden"
 
-#: ⁨docs/Email Marketing/getting-started/02-manage-subscriber-lists-and-track-campaign-engagement.md⁩:1
+#: docs/email-marketing/getting-started/02-manage-subscriber-lists-and-track-campaign-engagement.md:1
 msgid "Manage Subscriber Lists And Track Campaign Engagement"
-msgstr "Abonneelijsten beheren en campagneresultaten volgen"
+msgstr "Abonneelijsten beheren en campagnebetrokkenheid volgen"
 
-#: ⁨docs/Email Marketing/task-guides/01-create-and-manage-subscriber-mailing-lists.md⁩:1
+#: docs/email-marketing/task-guides/01-create-and-manage-subscriber-mailing-lists.md:1
 msgid "Create And Manage Subscriber Mailing Lists"
-msgstr "Abonneeverzendlijsten aanmaken en beheren"
+msgstr "Mailinglijsten voor abonnees aanmaken en beheren"
 
-#: ⁨docs/Email Marketing/task-guides/02-manage-mailing-list-contacts-and-subscriptions.md⁩:1
+#: docs/email-marketing/task-guides/02-manage-mailing-list-contacts-and-subscriptions.md:1
 msgid "Manage Mailing List Contacts And Subscriptions"
-msgstr "Contacten en inschrijvingen op verzendlijsten beheren"
+msgstr "Contacten en abonnementen van mailinglijsten beheren"
 
-#: ⁨docs/Email Marketing/task-guides/03-create-and-organize-marketing-campaigns.md⁩:1
+#: docs/email-marketing/task-guides/03-create-and-organize-marketing-campaigns.md:1
 msgid "Create And Organize Marketing Campaigns"
-msgstr "Marketingcampagnes aanmaken en ordenen"
+msgstr "Marketingcampagnes aanmaken en organiseren"
 
-#: ⁨docs/Email Marketing/task-guides/04-design-schedule-and-send-email-mailings.md⁩:1
+#: docs/email-marketing/task-guides/04-design-schedule-and-send-email-mailings.md:1
 msgid "Design Schedule And Send Email Mailings"
-msgstr "E-mailcampagnes ontwerpen, inplannen en versturen"
+msgstr "E-mailings ontwerpen, plannen en verzenden"
 
-#: ⁨docs/Email Marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md⁩:1
+#: docs/email-marketing/task-guides/05-manage-blacklisted-emails-and-opt-out-reasons.md:1
 msgid "Manage Blacklisted Emails And Opt Out Reasons"
-msgstr "Geblokkeerde e-mailadressen en uitschrijfredenen beheren"
+msgstr "E-mails op de zwarte lijst en afmeldredenen beheren"
 
-#: ⁨docs/Email Marketing/task-guides/06-generate-and-analyze-email-marketing-reports.md⁩:1
+#: docs/email-marketing/task-guides/06-generate-and-analyze-email-marketing-reports.md:1
 msgid "Generate And Analyze Email Marketing Reports"
-msgstr "Rapporten van e-mailmarketing genereren en analyseren"
+msgstr "E-mailmarketingrapportages genereren en analyseren"
 
-#: ⁨docs/Email Marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md⁩:1
+#: docs/email-marketing/settings-and-fields/01-mailing-and-campaign-field-definitions.md:1
 msgid "Mailing And Campaign Field Definitions"
 msgstr "Velddefinities voor mailings en campagnes"
 
-#: ⁨docs/Email Marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md⁩:1
+#: docs/email-marketing/core-concepts/01-understanding-email-marketing-architecture-and-delivery-mechanisms.md:1
 msgid "Understanding Email Marketing Architecture And Delivery Mechanisms"
-msgstr "Inzicht in e-mailmarketingarchitectuur en aflevermechanismes"
+msgstr "Inzicht in e-mailmarketingarchitectuur en bezorgingsmechanismen"
 
-#: ⁨docs/Email Marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md⁩:1
+#: docs/email-marketing/core-concepts/02-understanding-campaign-lifecycles-and-subscriber-governance.md:1
 msgid "Understanding Campaign Lifecycles And Subscriber Governance"
-msgstr "Inzicht in campagnelevenscycli en abonneebeheer"
+msgstr "Inzicht in campagnecycli en abonneebeheer"
 
 #: module_registry.py:1
 msgid "Expenses"
@@ -1366,63 +1403,63 @@ msgstr "Onkosten"
 msgid "Expense Management"
 msgstr "Onkostenbeheer"
 
-#: docs/Expenses/getting-started/01-record-and-submit-your-first-expense.md:1
+#: docs/expenses/getting-started/01-record-and-submit-your-first-expense.md:1
 msgid "Record And Submit Your First Expense"
 msgstr "Uw eerste declaratie vastleggen en indienen"
 
-#: docs/Expenses/getting-started/02-approve-post-and-reimburse-expenses.md:1
+#: docs/expenses/getting-started/02-approve-post-and-reimburse-expenses.md:1
 msgid "Approve Post And Reimburse Expenses"
 msgstr "Onkosten goedkeuren, boeken en vergoeden"
 
-#: docs/Expenses/task-guides/01-create-and-manage-expense-categories.md:1
+#: docs/expenses/task-guides/01-create-and-manage-expense-categories.md:1
 msgid "Create And Manage Expense Categories"
 msgstr "Onkostencategorieën aanmaken en beheren"
 
-#: docs/Expenses/task-guides/02-log-expenses-and-attach-receipts.md:1
+#: docs/expenses/task-guides/02-log-expenses-and-attach-receipts.md:1
 msgid "Log Expenses And Attach Receipts"
 msgstr "Onkosten registreren en bonnetjes bijvoegen"
 
-#: docs/Expenses/task-guides/03-submit-and-track-expense-reports.md:1
+#: docs/expenses/task-guides/03-submit-and-track-expense-reports.md:1
 msgid "Submit And Track Expense Reports"
 msgstr "Onkostenrapporten indienen en volgen"
 
-#: docs/Expenses/task-guides/04-review-approve-and-refuse-expenses.md:1
+#: docs/expenses/task-guides/04-review-approve-and-refuse-expenses.md:1
 msgid "Review Approve And Refuse Expenses"
 msgstr "Onkosten beoordelen, goedkeuren en afwijzen"
 
-#: docs/Expenses/task-guides/05-post-expenses-to-accounting-journals.md:1
+#: docs/expenses/task-guides/05-post-expenses-to-accounting-journals.md:1
 msgid "Post Expenses To Accounting Journals"
 msgstr "Onkosten boeken naar financiële dagboeken"
 
-#: docs/Expenses/task-guides/06-reimburse-employee-expenses.md:1
+#: docs/expenses/task-guides/06-reimburse-employee-expenses.md:1
 msgid "Reimburse Employee Expenses"
 msgstr "Onkosten aan medewerkers uitbetalen"
 
-#: docs/Expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:1
+#: docs/expenses/task-guides/07-reinvoice-project-expenses-to-customers.md:1
 msgid "Reinvoice Project Expenses To Customers"
 msgstr "Projectonkosten doorbelasten aan klanten"
 
-#: docs/Expenses/task-guides/08-analyze-expense-reports-and-spending.md:1
+#: docs/expenses/task-guides/08-analyze-expense-reports-and-spending.md:1
 msgid "Analyze Expense Reports And Spending"
 msgstr "Onkostenrapporten en uitgaven analyseren"
 
-#: docs/Expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:1
+#: docs/expenses/settings-and-fields/01-expense-category-and-configuration-field-definitions.md:1
 msgid "Expense Category And Configuration Field Definitions"
 msgstr "Velddefinities voor onkostencategorieën en configuratie"
 
-#: docs/Expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:1
+#: docs/expenses/settings-and-fields/02-expense-record-and-report-field-definitions.md:1
 msgid "Expense Record And Report Field Definitions"
 msgstr "Velddefinities voor declaraties en onkostenrapporten"
 
-#: docs/Expenses/settings-and-fields/03-expense-reimbursement-and-posting-field-definitions.md:1
+#: docs/expenses/settings-and-fields/03-expense-reimbursement-and-posting-field-definitions.md:1
 msgid "Expense Reimbursement And Posting Field Definitions"
 msgstr "Velddefinities voor uitbetaling en boeking van onkosten"
 
-#: docs/Expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:1
+#: docs/expenses/core-concepts/01-understanding-the-expense-lifecycle-and-accounting-flow.md:1
 msgid "Understanding The Expense Lifecycle And Accounting Flow"
 msgstr "Inzicht in het declaratieproces en de financiële boeking"
 
-#: docs/Expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:1
+#: docs/expenses/core-concepts/02-understanding-expense-reinvoicing-and-analytic-costing.md:1
 msgid "Understanding Expense Reinvoicing And Analytic Costing"
 msgstr "Inzicht in doorbelasting van onkosten en kostenplaatsen"
 
@@ -1434,15 +1471,15 @@ msgstr "Algemene instellingen"
 msgid "System Administration"
 msgstr "Systeembeheer"
 
-#: ⁨docs/General Settings/configurations/01-general-settings-configuration.md⁩:1
+#: docs/general-settings/configurations/01-general-settings-configuration.md:1
 msgid "General Settings Configuration"
 msgstr "Configuratie van algemene instellingen"
 
-#: ⁨docs/General Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md⁩:1
+#: docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:1
 msgid "Users Companies And Security Field Definitions"
 msgstr "Velddefinities voor gebruikers, bedrijven en beveiliging"
 
-#: ⁨docs/General Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md⁩:1
+#: docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:1
 msgid "Email Discuss Integrations And System Field Definitions"
 msgstr "Velddefinities voor e-mail, Discuss, integraties en systeem"
 
@@ -1454,47 +1491,47 @@ msgstr "Helpdesk"
 msgid "Customer Support"
 msgstr "Klantondersteuning"
 
-#: docs/Helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:1
+#: docs/helpdesk/getting-started/01-log-and-resolve-your-first-helpdesk-ticket.md:1
 msgid "Log And Resolve Your First Helpdesk Ticket"
 msgstr "Uw eerste helpdeskticket registreren en oplossen"
 
-#: docs/Helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:1
+#: docs/helpdesk/getting-started/02-configure-a-support-team-and-automate-ticket-intake.md:1
 msgid "Configure A Support Team And Automate Ticket Intake"
 msgstr "Een supportteam configureren en ticketintake automatiseren"
 
-#: docs/Helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:1
+#: docs/helpdesk/task-guides/01-create-and-manage-helpdesk-tickets.md:1
 msgid "Create And Manage Helpdesk Tickets"
 msgstr "Helpdesktickets aanmaken en beheren"
 
-#: docs/Helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:1
+#: docs/helpdesk/task-guides/02-navigate-and-use-the-helpdesk-dashboard.md:1
 msgid "Navigate And Use The Helpdesk Dashboard"
 msgstr "Navigeren en werken met het helpdeskdashboard"
 
-#: docs/Helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:1
+#: docs/helpdesk/task-guides/03-configure-helpdesk-teams-and-routing.md:1
 msgid "Configure Helpdesk Teams And Routing"
 msgstr "Helpdeskteams en routering configureren"
 
-#: docs/Helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:1
+#: docs/helpdesk/task-guides/04-analyze-helpdesk-performance-and-reports.md:1
 msgid "Analyze Helpdesk Performance And Reports"
 msgstr "Helpdeskprestaties en rapporten analyseren"
 
-#: docs/Helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:1
+#: docs/helpdesk/settings-and-fields/01-helpdesk-ticket-field-definitions.md:1
 msgid "Helpdesk Ticket Field Definitions"
 msgstr "Velddefinities voor helpdesktickets"
 
-#: docs/Helpdesk/settings-and-fields/02-helpdesk-team-field-definitions.md:1
+#: docs/helpdesk/settings-and-fields/02-helpdesk-team-field-definitions.md:1
 msgid "Helpdesk Team Field Definitions"
 msgstr "Velddefinities voor helpdeskteams"
 
-#: docs/Helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md:1
+#: docs/helpdesk/settings-and-fields/03-helpdesk-reporting-field-definitions.md:1
 msgid "Helpdesk Reporting Field Definitions"
 msgstr "Velddefinities voor helpdeskrapportages"
 
-#: docs/Helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:1
+#: docs/helpdesk/core-concepts/01-understanding-ticket-lifecycle-and-routing.md:1
 msgid "Understanding Ticket Lifecycle And Routing"
 msgstr "Inzicht in ticketlevenscyclus en routering"
 
-#: docs/Helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:1
+#: docs/helpdesk/core-concepts/02-understanding-support-teams-sla-policies-and-escalation.md:1
 msgid "Understanding Support Teams Sla Policies And Escalation"
 msgstr "Inzicht in supportteams, SLA-beleid en escalatie"
 
@@ -1506,95 +1543,95 @@ msgstr "Voorraad"
 msgid "Stock Management"
 msgstr "Voorraadbeheer"
 
-#: docs/Inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:1
+#: docs/inventory/getting-started/01-navigate-inventory-and-manage-stock-operations.md:1
 msgid "Navigate Inventory And Manage Stock Operations"
 msgstr "Navigeren door Voorraad en magazijnoperaties beheren"
 
-#: docs/Inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:1
+#: docs/inventory/getting-started/02-fulfill-sales-orders-and-process-deliveries.md:1
 msgid "Fulfill Sales Orders And Process Deliveries"
 msgstr "Verkooporders uitleveren en leveringen verwerken"
 
-#: docs/Inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:1
+#: docs/inventory/task-guides/01-navigate-inventory-overview-and-operation-types.md:1
 msgid "Navigate Inventory Overview And Operation Types"
 msgstr "Navigeren door voorraadoverzicht en bewerkingstypen"
 
-#: docs/Inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:1
+#: docs/inventory/task-guides/02-process-inbound-receipts-and-vendor-deliveries.md:1
 msgid "Process Inbound Receipts And Vendor Deliveries"
 msgstr "Inkomende ontvangsten en leveringen verwerken"
 
-#: docs/Inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:1
+#: docs/inventory/task-guides/03-process-outbound-delivery-orders-and-customer-shipments.md:1
 msgid "Process Outbound Delivery Orders And Customer Shipments"
 msgstr "Uitgaande leveringsorders en zendingen verwerken"
 
-#: docs/Inventory/task-guides/04-audit-stock-moves-and-inventory-valuation.md:1
+#: docs/inventory/task-guides/04-audit-stock-moves-and-inventory-valuation.md:1
 msgid "Audit Stock Moves And Inventory Valuation"
 msgstr "Voorraadbewegingen en voorraadwaardering controleren"
 
-#: docs/Inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:1
+#: docs/inventory/task-guides/05-manage-product-catalog-and-inventory-levels.md:1
 msgid "Manage Product Catalog And Inventory Levels"
 msgstr "Productcatalogus en voorraadniveaus beheren"
 
-#: docs/Inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:1
+#: docs/inventory/task-guides/06-manage-lot-and-serial-number-traceability.md:1
 msgid "Manage Lot And Serial Number Traceability"
 msgstr "Traceerbaarheid van partij- en serienummers beheren"
 
-#: docs/Inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:1
+#: docs/inventory/task-guides/07-conduct-physical-inventory-counts-and-adjustments.md:1
 msgid "Conduct Physical Inventory Counts And Adjustments"
 msgstr "Voorraadtellingen en voorraadcorrecties uitvoeren"
 
-#: docs/Inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:1
+#: docs/inventory/task-guides/08-process-scrap-orders-and-inventory-write-offs.md:1
 msgid "Process Scrap Orders And Inventory Write Offs"
 msgstr "Afboekingen en uitvalorders verwerken"
 
-#: docs/Inventory/task-guides/09-manage-replenishment-and-automated-reordering-rules.md:1
+#: docs/inventory/task-guides/09-manage-replenishment-and-automated-reordering-rules.md:1
 msgid "Manage Replenishment And Automated Reordering Rules"
 msgstr "Aanvulling en automatische bestelregels beheren"
 
-#: docs/Inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:1
+#: docs/inventory/task-guides/10-analyze-stock-moves-and-warehouse-throughput.md:1
 msgid "Analyze Stock Moves And Warehouse Throughput"
 msgstr "Voorraadbewegingen en magazijndoorloop analyseren"
 
-#: docs/Inventory/task-guides/11-audit-historical-stock-movements-in-moves-history.md:1
+#: docs/inventory/task-guides/11-audit-historical-stock-movements-in-moves-history.md:1
 msgid "Audit Historical Stock Movements In Moves History"
 msgstr "Historische voorraadbewegingen controleren"
 
-#: docs/Inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:1
+#: docs/inventory/task-guides/12-track-inventory-by-location-and-storage-bins.md:1
 msgid "Track Inventory By Location And Storage Bins"
 msgstr "Voorraad volgen per locatie en opslagvak"
 
-#: docs/Inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:1
+#: docs/inventory/task-guides/13-track-enterprise-stock-balances-and-inventory-at-date.md:1
 msgid "Track Enterprise Stock Balances And Inventory At Date"
 msgstr "Voorraadstanden en voorraad op peildatum bekijken"
 
-#: docs/Inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:1
+#: docs/inventory/settings-and-fields/01-warehouse-operations-and-transfer-field-definitions.md:1
 msgid "Warehouse Operations And Transfer Field Definitions"
 msgstr "Velddefinities voor magazijnoperaties en verplaatsingen"
 
-#: docs/Inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:1
+#: docs/inventory/settings-and-fields/02-product-catalog-and-traceability-field-definitions.md:1
 msgid "Product Catalog And Traceability Field Definitions"
 msgstr "Velddefinities voor productcatalogus en traceerbaarheid"
 
-#: docs/Inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:1
+#: docs/inventory/settings-and-fields/03-physical-inventory-and-scrap-field-definitions.md:1
 msgid "Physical Inventory And Scrap Field Definitions"
 msgstr "Velddefinities voor voorraadtelling en uitval"
 
-#: docs/Inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:1
+#: docs/inventory/settings-and-fields/04-replenishment-and-reordering-rules-field-definitions.md:1
 msgid "Replenishment And Reordering Rules Field Definitions"
 msgstr "Velddefinities voor aanvulling en bestelregels"
 
-#: docs/Inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:1
+#: docs/inventory/settings-and-fields/05-stock-and-location-reporting-field-definitions.md:1
 msgid "Stock And Location Reporting Field Definitions"
 msgstr "Velddefinities voor voorraad- en locatierapportage"
 
-#: docs/Inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:1
+#: docs/inventory/settings-and-fields/06-stock-moves-analysis-and-valuation-field-definitions.md:1
 msgid "Stock Moves Analysis And Valuation Field Definitions"
 msgstr "Velddefinities voor bewegingsanalyse en voorraadwaardering"
 
-#: docs/Inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:1
+#: docs/inventory/core-concepts/01-understanding-double-entry-inventory-and-stock-flows.md:1
 msgid "Understanding Double Entry Inventory And Stock Flows"
 msgstr "Inzicht in dubbel voorraadbeheer en goederenstromen"
 
-#: docs/Inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:1
+#: docs/inventory/core-concepts/02-understanding-reordering-rules-and-lead-times.md:1
 msgid "Understanding Reordering Rules And Lead Times"
 msgstr "Inzicht in bestelregels en levertijden"
 
@@ -1606,79 +1643,79 @@ msgstr "Projecten"
 msgid "Project Tracking"
 msgstr "Projectopvolging"
 
-#: docs/Project/getting-started/01-create-and-manage-your-first-project.md:1
+#: docs/project/getting-started/01-create-and-manage-your-first-project.md:1
 msgid "Create And Manage Your First Project"
 msgstr "Uw eerste project aanmaken en beheren"
 
-#: docs/Project/getting-started/02-track-work-hours-and-manage-timesheets.md:1
+#: docs/project/getting-started/02-track-work-hours-and-manage-timesheets.md:1
 msgid "Track Work Hours And Manage Timesheets"
 msgstr "Gewerkte uren registreren en urenstaten beheren"
 
-#: docs/Project/task-guides/01-navigate-and-manage-projects.md:1
+#: docs/project/task-guides/01-navigate-and-manage-projects.md:1
 msgid "Navigate And Manage Projects"
 msgstr "Navigeren door en beheren van projecten"
 
-#: docs/Project/task-guides/02-create-and-configure-projects.md:1
+#: docs/project/task-guides/02-create-and-configure-projects.md:1
 msgid "Create And Configure Projects"
 msgstr "Projecten aanmaken en configureren"
 
-#: docs/Project/task-guides/03-configure-project-stages-and-task-pipelines.md:1
+#: docs/project/task-guides/03-configure-project-stages-and-task-pipelines.md:1
 msgid "Configure Project Stages And Task Pipelines"
 msgstr "Projectfasen en takenpijplijnen instellen"
 
-#: docs/Project/task-guides/04-create-and-manage-project-tasks.md:1
+#: docs/project/task-guides/04-create-and-manage-project-tasks.md:1
 msgid "Create And Manage Project Tasks"
 msgstr "Projecttaken aanmaken en beheren"
 
-#: docs/Project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:1
+#: docs/project/task-guides/05-configure-sub-tasks-and-task-hierarchies.md:1
 msgid "Configure Sub Tasks And Task Hierarchies"
 msgstr "Subtaken en takenhiërarchieën configureren"
 
-#: docs/Project/task-guides/06-track-task-time-and-manage-timesheets.md:1
+#: docs/project/task-guides/06-track-task-time-and-manage-timesheets.md:1
 msgid "Track Task Time And Manage Timesheets"
 msgstr "Tijd op taken registreren en urenstaten beheren"
 
-#: docs/Project/task-guides/07-manage-personal-workloads-with-my-tasks.md:1
+#: docs/project/task-guides/07-manage-personal-workloads-with-my-tasks.md:1
 msgid "Manage Personal Workloads With My Tasks"
 msgstr "Persoonlijke werklast beheren met Mijn taken"
 
-#: docs/Project/task-guides/08-filter-and-export-cross-project-tasks.md:1
+#: docs/project/task-guides/08-filter-and-export-cross-project-tasks.md:1
 msgid "Filter And Export Cross Project Tasks"
 msgstr "Taken over projecten heen filteren en exporteren"
 
-#: docs/Project/task-guides/09-analyze-project-performance-and-reporting.md:1
+#: docs/project/task-guides/09-analyze-project-performance-and-reporting.md:1
 msgid "Analyze Project Performance And Reporting"
 msgstr "Projectprestaties en rapportages analyseren"
 
-#: docs/Project/settings-and-fields/01-project-dashboard-and-kanban-card-definitions.md:1
+#: docs/project/settings-and-fields/01-project-dashboard-and-kanban-card-definitions.md:1
 msgid "Project Dashboard And Kanban Card Definitions"
 msgstr "Velddefinities voor projectdashboard en kanbankaarten"
 
-#: docs/Project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:1
+#: docs/project/settings-and-fields/02-project-task-board-and-stage-field-definitions.md:1
 msgid "Project Task Board And Stage Field Definitions"
 msgstr "Velddefinities voor takenbord en projectfasen"
 
-#: docs/Project/settings-and-fields/03-project-task-field-definitions.md:1
+#: docs/project/settings-and-fields/03-project-task-field-definitions.md:1
 msgid "Project Task Field Definitions"
 msgstr "Velddefinities voor projecttaken"
 
-#: docs/Project/settings-and-fields/04-my-tasks-and-temporal-scheduling-field-definitions.md:1
+#: docs/project/settings-and-fields/04-my-tasks-and-temporal-scheduling-field-definitions.md:1
 msgid "My Tasks And Temporal Scheduling Field Definitions"
 msgstr "Velddefinities voor Mijn taken en planning"
 
-#: docs/Project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:1
+#: docs/project/settings-and-fields/05-project-reporting-and-analytics-field-definitions.md:1
 msgid "Project Reporting And Analytics Field Definitions"
 msgstr "Velddefinities voor projectrapportage en -analyse"
 
-#: docs/Project/settings-and-fields/06-project-configuration-and-workspace-settings-field-definitions.md:1
+#: docs/project/settings-and-fields/06-project-configuration-and-workspace-settings-field-definitions.md:1
 msgid "Project Configuration And Workspace Settings Field Definitions"
 msgstr "Velddefinities voor projectconfiguratie en instellingen"
 
-#: docs/Project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:1
+#: docs/project/core-concepts/01-understanding-project-task-lifecycles-and-stages.md:1
 msgid "Understanding Project Task Lifecycles And Stages"
 msgstr "Inzicht in projecttaakcycli en -fasen"
 
-#: docs/Project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:1
+#: docs/project/core-concepts/02-understanding-timesheet-costing-and-project-profitability.md:1
 msgid "Understanding Timesheet Costing And Project Profitability"
 msgstr "Inzicht in urenkostprijs en projectrentabiliteit"
 
@@ -1690,51 +1727,51 @@ msgstr "Inkoop"
 msgid "Purchase Management"
 msgstr "Inkoopbeheer"
 
-#: docs/Purchase/getting-started/01-create-and-process-your-first-purchase-order.md:1
+#: docs/purchase/getting-started/01-create-and-process-your-first-purchase-order.md:1
 msgid "Create And Process Your First Purchase Order"
 msgstr "Uw eerste inkooporder aanmaken en verwerken"
 
-#: docs/Purchase/task-guides/01-create-and-manage-requests-for-quotation.md:1
+#: docs/purchase/task-guides/01-create-and-manage-requests-for-quotation.md:1
 msgid "Create And Manage Requests For Quotation"
 msgstr "Offerteaanvragen aanmaken en beheren"
 
-#: docs/Purchase/task-guides/02-send-and-print-requests-for-quotation.md:1
+#: docs/purchase/task-guides/02-send-and-print-requests-for-quotation.md:1
 msgid "Send And Print Requests For Quotation"
 msgstr "Offerteaanvragen versturen en afdrukken"
 
-#: docs/Purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:1
+#: docs/purchase/task-guides/03-confirm-purchase-orders-and-manage-approvals.md:1
 msgid "Confirm Purchase Orders And Manage Approvals"
 msgstr "Inkooporders bevestigen en goedkeuringen beheren"
 
-#: docs/Purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:1
+#: docs/purchase/task-guides/04-track-and-manage-purchase-orders-across-views.md:1
 msgid "Track And Manage Purchase Orders Across Views"
 msgstr "Inkooporders volgen en beheren in verschillende weergaven"
 
-#: docs/Purchase/task-guides/05-receive-products-and-manage-backorders.md:1
+#: docs/purchase/task-guides/05-receive-products-and-manage-backorders.md:1
 msgid "Receive Products And Manage Backorders"
 msgstr "Producten ontvangen en naleveringen beheren"
 
-#: docs/Purchase/task-guides/06-generate-and-validate-vendor-bills.md:1
+#: docs/purchase/task-guides/06-generate-and-validate-vendor-bills.md:1
 msgid "Generate And Validate Vendor Bills"
 msgstr "Leveranciersfacturen genereren en valideren"
 
-#: docs/Purchase/task-guides/07-reconcile-vendor-bills-with-bill-matching.md:1
+#: docs/purchase/task-guides/07-reconcile-vendor-bills-with-bill-matching.md:1
 msgid "Reconcile Vendor Bills With Bill Matching"
 msgstr "Leveranciersfacturen afstemmen met factuurmatching"
 
-#: docs/Purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:1
+#: docs/purchase/settings-and-fields/01-rfq-and-purchase-order-field-definitions.md:1
 msgid "Rfq And Purchase Order Field Definitions"
 msgstr "Velddefinities voor offerteaanvragen en inkooporders"
 
-#: docs/Purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:1
+#: docs/purchase/settings-and-fields/02-warehouse-receipt-and-vendor-bill-field-definitions.md:1
 msgid "Warehouse Receipt And Vendor Bill Field Definitions"
 msgstr "Velddefinities voor ontvangsten en leveranciersfacturen"
 
-#: docs/Purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:1
+#: docs/purchase/core-concepts/01-understanding-the-procurement-lifecycle-and-order-states.md:1
 msgid "Understanding The Procurement Lifecycle And Order States"
 msgstr "Inzicht in het inkoopproces en orderstatussen"
 
-#: docs/Purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:1
+#: docs/purchase/core-concepts/02-understanding-bill-control-and-3-way-matching.md:1
 msgid "Understanding Bill Control And 3 Way Matching"
 msgstr "Inzicht in factuurcontrole en 3-wegmatching"
 
@@ -1746,83 +1783,83 @@ msgstr "Verkoop"
 msgid "Sales Management"
 msgstr "Verkoopbeheer"
 
-#: docs/Sales/getting-started/01-process-your-first-sale.md:1
+#: docs/sales/getting-started/01-process-your-first-sale.md:1
 msgid "Process Your First Sale"
 msgstr "Uw eerste verkoop verwerken"
 
-#: docs/Sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:1
+#: docs/sales/getting-started/02-complete-a-sale-with-online-signature-and-payment.md:1
 msgid "Complete A Sale With Online Signature And Payment"
 msgstr "Een verkoop afronden met online handtekening en betaling"
 
-#: docs/Sales/task-guides/01-create-and-send-quotations.md:1
+#: docs/sales/task-guides/01-create-and-send-quotations.md:1
 msgid "Create And Send Quotations"
 msgstr "Offertes aanmaken en versturen"
 
-#: docs/Sales/task-guides/02-manage-customers-and-addresses.md:1
+#: docs/sales/task-guides/02-manage-customers-and-addresses.md:1
 msgid "Manage Customers And Addresses"
 msgstr "Klanten en adressen beheren"
 
-#: docs/Sales/task-guides/03-confirm-and-lock-sales-orders.md:1
+#: docs/sales/task-guides/03-confirm-and-lock-sales-orders.md:1
 msgid "Confirm And Lock Sales Orders"
 msgstr "Verkooporders bevestigen en vergrendelen"
 
-#: docs/Sales/task-guides/04-invoice-sales-orders.md:1
+#: docs/sales/task-guides/04-invoice-sales-orders.md:1
 msgid "Invoice Sales Orders"
 msgstr "Verkooporders factureren"
 
-#: docs/Sales/task-guides/05-manage-customer-approvals-and-payments.md:1
+#: docs/sales/task-guides/05-manage-customer-approvals-and-payments.md:1
 msgid "Manage Customer Approvals And Payments"
 msgstr "Klantgoedkeuringen en betalingen beheren"
 
-#: docs/Sales/task-guides/06-configure-products-and-variants.md:1
+#: docs/sales/task-guides/06-configure-products-and-variants.md:1
 msgid "Configure Products And Variants"
 msgstr "Producten en varianten configureren"
 
-#: docs/Sales/task-guides/07-configure-product-categories-and-tags.md:1
+#: docs/sales/task-guides/07-configure-product-categories-and-tags.md:1
 msgid "Configure Product Categories And Tags"
 msgstr "Productcategorieën en labels configureren"
 
-#: docs/Sales/task-guides/08-configure-pricelists-and-pricing-rules.md:1
+#: docs/sales/task-guides/08-configure-pricelists-and-pricing-rules.md:1
 msgid "Configure Pricelists And Pricing Rules"
 msgstr "Prijslijsten en prijsregels configureren"
 
-#: docs/Sales/task-guides/09-configure-quotation-templates.md:1
+#: docs/sales/task-guides/09-configure-quotation-templates.md:1
 msgid "Configure Quotation Templates"
 msgstr "Offertesjablonen configureren"
 
-#: docs/Sales/task-guides/10-configure-product-combos.md:1
+#: docs/sales/task-guides/10-configure-product-combos.md:1
 msgid "Configure Product Combos"
 msgstr "Productbundels configureren"
 
-#: docs/Sales/task-guides/11-configure-units-of-measure.md:1
+#: docs/sales/task-guides/11-configure-units-of-measure.md:1
 msgid "Configure Units Of Measure"
 msgstr "Meeteenheden configureren"
 
-#: docs/Sales/task-guides/12-configure-sales-teams-and-tags.md:1
+#: docs/sales/task-guides/12-configure-sales-teams-and-tags.md:1
 msgid "Configure Sales Teams And Tags"
 msgstr "Verkoopteams en labels configureren"
 
-#: docs/Sales/task-guides/13-sales-reporting-and-analytics.md:1
+#: docs/sales/task-guides/13-sales-reporting-and-analytics.md:1
 msgid "Sales Reporting And Analytics"
 msgstr "Verkooprapportages en analyses"
 
-#: docs/Sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md:1
+#: docs/sales/settings-and-fields/01-quotation-and-sales-order-field-definitions.md:1
 msgid "Quotation And Sales Order Field Definitions"
 msgstr "Velddefinities voor offertes en verkooporders"
 
-#: docs/Sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:1
+#: docs/sales/settings-and-fields/02-pricing-pricelists-and-discount-specifications.md:1
 msgid "Pricing Pricelists And Discount Specifications"
 msgstr "Specificaties voor prijzen, prijslijsten en kortingen"
 
-#: docs/Sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md:1
+#: docs/sales/settings-and-fields/03-sales-configuration-and-delivery-settings.md:1
 msgid "Sales Configuration And Delivery Settings"
 msgstr "Verkoopconfiguratie en leveringsinstellingen"
 
-#: docs/Sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:1
+#: docs/sales/core-concepts/01-understanding-the-sales-order-lifecycle.md:1
 msgid "Understanding The Sales Order Lifecycle"
 msgstr "Inzicht in de levenscyclus van verkooporders"
 
-#: docs/Sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:1
+#: docs/sales/core-concepts/02-understanding-invoicing-and-fulfillment.md:1
 msgid "Understanding Invoicing And Fulfillment"
 msgstr "Inzicht in facturatie en levering"
 
@@ -1834,75 +1871,75 @@ msgstr "Verlof"
 msgid "Leave Management"
 msgstr "Verlofbeheer"
 
-#: docs/Timeoff/getting-started/01-submit-your-first-time-off-request.md:1
+#: docs/time-off/getting-started/01-submit-your-first-time-off-request.md:1
 msgid "Submit Your First Time Off Request"
 msgstr "Uw eerste verlofaanvraag indienen"
 
-#: docs/Timeoff/getting-started/02-set-up-your-first-leave-allocation.md:1
+#: docs/time-off/getting-started/02-set-up-your-first-leave-allocation.md:1
 msgid "Set Up Your First Leave Allocation"
 msgstr "Uw eerste verloftoekenning instellen"
 
-#: docs/Timeoff/task-guides/01-request-time-off-and-manage-leave.md:1
+#: docs/time-off/task-guides/01-request-time-off-and-manage-leave.md:1
 msgid "Request Time Off And Manage Leave"
 msgstr "Verlof aanvragen en beheren"
 
-#: docs/Timeoff/task-guides/02-request-and-manage-personal-allocations.md:1
+#: docs/time-off/task-guides/02-request-and-manage-personal-allocations.md:1
 msgid "Request And Manage Personal Allocations"
 msgstr "Persoonlijke verloftoekenningen aanvragen en beheren"
 
-#: docs/Timeoff/task-guides/03-navigate-time-off-dashboard-and-calendar.md:1
+#: docs/time-off/task-guides/03-navigate-time-off-dashboard-and-calendar.md:1
 msgid "Navigate Time Off Dashboard And Calendar"
 msgstr "Navigeren door verlofdashboard en verlofkalender"
 
-#: docs/Timeoff/task-guides/04-review-approve-and-manage-team-time-off.md:1
+#: docs/time-off/task-guides/04-review-approve-and-manage-team-time-off.md:1
 msgid "Review Approve And Manage Team Time Off"
 msgstr "Teamverlof beoordelen, goedkeuren en beheren"
 
-#: docs/Timeoff/task-guides/05-grant-and-validate-employee-allocations.md:1
+#: docs/time-off/task-guides/05-grant-and-validate-employee-allocations.md:1
 msgid "Grant And Validate Employee Allocations"
 msgstr "Verloftoekenningen aan medewerkers geven en valideren"
 
-#: docs/Timeoff/task-guides/06-allocate-time-off-to-multiple-employees.md:1
+#: docs/time-off/task-guides/06-allocate-time-off-to-multiple-employees.md:1
 msgid "Allocate Time Off To Multiple Employees"
 msgstr "Verlof toekennen aan meerdere medewerkers"
 
-#: docs/Timeoff/task-guides/07-configure-time-off-types.md:1
+#: docs/time-off/task-guides/07-configure-time-off-types.md:1
 msgid "Configure Time Off Types"
 msgstr "Verloftypes configureren"
 
-#: docs/Timeoff/task-guides/08-configure-accrual-plans-and-milestones.md:1
+#: docs/time-off/task-guides/08-configure-accrual-plans-and-milestones.md:1
 msgid "Configure Accrual Plans And Milestones"
 msgstr "Opbouwregelingen en mijlpalen configureren"
 
-#: docs/Timeoff/task-guides/09-configure-public-holidays-and-mandatory-days.md:1
+#: docs/time-off/task-guides/09-configure-public-holidays-and-mandatory-days.md:1
 msgid "Configure Public Holidays And Mandatory Days"
 msgstr "Feestdagen en verplichte verlofdagen instellen"
 
-#: docs/Timeoff/task-guides/10-generate-and-analyze-time-off-reports.md:1
+#: docs/time-off/task-guides/10-generate-and-analyze-time-off-reports.md:1
 msgid "Generate And Analyze Time Off Reports"
 msgstr "Verlofrapportages genereren en analyseren"
 
-#: docs/Timeoff/task-guides/11-configure-activity-types.md:1
+#: docs/time-off/task-guides/11-configure-activity-types.md:1
 msgid "Configure Activity Types"
 msgstr "Activiteittypen configureren"
 
-#: docs/Timeoff/settings-and-fields/01-time-off-types-and-request-field-definitions.md:1
+#: docs/time-off/settings-and-fields/01-time-off-types-and-request-field-definitions.md:1
 msgid "Time Off Types And Request Field Definitions"
 msgstr "Velddefinities voor verloftypes en aanvragen"
 
-#: docs/Timeoff/settings-and-fields/02-accrual-plans-and-milestone-specifications.md:1
+#: docs/time-off/settings-and-fields/02-accrual-plans-and-milestone-specifications.md:1
 msgid "Accrual Plans And Milestone Specifications"
 msgstr "Specificaties voor opbouwregelingen en mijlpalen"
 
-#: docs/Timeoff/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md:1
+#: docs/time-off/settings-and-fields/03-holidays-mandatory-days-and-activity-specifications.md:1
 msgid "Holidays Mandatory Days And Activity Specifications"
 msgstr "Specificaties voor feestdagen, verplichte dagen en activiteiten"
 
-#: docs/Timeoff/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:1
+#: docs/time-off/core-concepts/01-understanding-time-off-types-and-accrual-architecture.md:1
 msgid "Understanding Time Off Types And Accrual Architecture"
 msgstr "Inzicht in verloftypes en opbouwstructuur"
 
-#: docs/Timeoff/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:1
+#: docs/time-off/core-concepts/02-understanding-multi-tier-approvals-and-allocation-mechanisms.md:1
 msgid "Understanding Multi Tier Approvals And Allocation Mechanisms"
 msgstr "Inzicht in getrapte goedkeuring en verloftoekenning"
 
@@ -1914,55 +1951,55 @@ msgstr "Urenregistratie"
 msgid "Time Tracking"
 msgstr "Tijdregistratie"
 
-#: docs/Timesheet/getting-started/01-log-your-first-timesheet-and-submit-for-approval.md:1
+#: docs/timesheet/getting-started/01-log-your-first-timesheet-and-submit-for-approval.md:1
 msgid "Log Your First Timesheet And Submit For Approval"
 msgstr "Uw eerste uren registreren en ter goedkeuring indienen"
 
-#: docs/Timesheet/getting-started/02-track-live-work-hours-with-the-timer.md:1
+#: docs/timesheet/getting-started/02-track-live-work-hours-with-the-timer.md:1
 msgid "Track Live Work Hours With The Timer"
 msgstr "Live werkuren bijhouden met de timer"
 
-#: docs/Timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:1
+#: docs/timesheet/task-guides/01-create-and-submit-timesheet-sheets.md:1
 msgid "Create And Submit Timesheet Sheets"
 msgstr "Urenstaten aanmaken en indienen"
 
-#: docs/Timesheet/task-guides/02-manage-daily-timesheets-and-line-entries.md:1
+#: docs/timesheet/task-guides/02-manage-daily-timesheets-and-line-entries.md:1
 msgid "Manage Daily Timesheets And Line Entries"
 msgstr "Dagelijkse urenregistraties en regels beheren"
 
-#: docs/Timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:1
+#: docs/timesheet/task-guides/03-track-active-sessions-with-the-work-timer.md:1
 msgid "Track Active Sessions With The Work Timer"
 msgstr "Actieve sessies volgen met de werktimer"
 
-#: docs/Timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:1
+#: docs/timesheet/task-guides/04-review-approve-and-refuse-timesheet-sheets.md:1
 msgid "Review Approve And Refuse Timesheet Sheets"
 msgstr "Urenstaten beoordelen, goedkeuren en afwijzen"
 
-#: docs/Timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:1
+#: docs/timesheet/task-guides/05-audit-all-timesheets-and-periodic-sheets.md:1
 msgid "Audit All Timesheets And Periodic Sheets"
 msgstr "Alle urenstaten en periodieke overzichten controleren"
 
-#: docs/Timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:1
+#: docs/timesheet/task-guides/06-configure-timesheet-policies-and-encoding-rules.md:1
 msgid "Configure Timesheet Policies And Encoding Rules"
 msgstr "Urenbeleid en invoerregels configureren"
 
-#: docs/Timesheet/task-guides/07-generate-and-analyze-timesheet-reports.md:1
+#: docs/timesheet/task-guides/07-generate-and-analyze-timesheet-reports.md:1
 msgid "Generate And Analyze Timesheet Reports"
 msgstr "Urenrapportages genereren en analyseren"
 
-#: docs/Timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md:1
+#: docs/timesheet/settings-and-fields/01-timesheet-line-and-sheet-field-definitions.md:1
 msgid "Timesheet Line And Sheet Field Definitions"
 msgstr "Velddefinities voor urenregels en urenstaten"
 
-#: docs/Timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md:1
+#: docs/timesheet/settings-and-fields/02-timesheet-configuration-and-review-specifications.md:1
 msgid "Timesheet Configuration And Review Specifications"
 msgstr "Specificaties voor urenconfiguratie en beoordeling"
 
-#: docs/Timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:1
+#: docs/timesheet/core-concepts/01-understanding-timesheet-architecture-and-project-integration.md:1
 msgid "Understanding Timesheet Architecture And Project Integration"
 msgstr "Inzicht in urenarchitectuur en projectintegratie"
 
-#: docs/Timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:1
+#: docs/timesheet/core-concepts/02-understanding-timesheet-sheet-approval-and-billing-workflows.md:1
 msgid "Understanding Timesheet Sheet Approval And Billing Workflows"
 msgstr "Inzicht in goedkeuring en facturatie van urenstaten"
 
@@ -1974,91 +2011,133 @@ msgstr "Website"
 msgid "Website Builder"
 msgstr "Websitebouwer"
 
-#: docs/Website/getting-started/01-build-and-publish-your-first-web-page.md:1
+#: docs/website/getting-started/01-build-and-publish-your-first-web-page.md:1
 msgid "Build And Publish Your First Web Page"
 msgstr "Uw eerste webpagina bouwen en publiceren"
 
-#: docs/Website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:1
+#: docs/website/getting-started/02-set-up-an-ecommerce-storefront-and-checkout.md:1
 msgid "Set Up An Ecommerce Storefront And Checkout"
 msgstr "Een webshop en afrekenproces opzetten"
 
-#: docs/Website/task-guides/01-design-pages-with-building-blocks.md:1
+#: docs/website/task-guides/01-design-pages-with-building-blocks.md:1
 msgid "Design Pages With Building Blocks"
 msgstr "Pagina's ontwerpen met bouwblokken"
 
-#: docs/Website/task-guides/02-configure-menus-headers-and-footers.md:1
+#: docs/website/task-guides/02-configure-menus-headers-and-footers.md:1
 msgid "Configure Menus Headers And Footers"
 msgstr "Menu's, headers en footers configureren"
 
-#: docs/Website/task-guides/03-manage-webpages-and-redirections.md:1
+#: docs/website/task-guides/03-manage-webpages-and-redirections.md:1
 msgid "Manage Webpages And Redirections"
 msgstr "Webpagina's en doorverwijzingen beheren"
 
-#: docs/Website/task-guides/04-optimize-seo-and-search-metadata.md:1
+#: docs/website/task-guides/04-optimize-seo-and-search-metadata.md:1
 msgid "Optimize Seo And Search Metadata"
 msgstr "SEO en zoekmetadata optimaliseren"
 
-#: docs/Website/task-guides/05-customize-templates-with-html-and-css.md:1
+#: docs/website/task-guides/05-customize-templates-with-html-and-css.md:1
 msgid "Customize Templates With Html And Css"
 msgstr "Sjablonen aanpassen met HTML en CSS"
 
-#: docs/Website/task-guides/06-publish-and-manage-products-and-courses.md:1
+#: docs/website/task-guides/06-publish-and-manage-products-and-courses.md:1
 msgid "Publish And Manage Products And Courses"
 msgstr "Producten en cursussen publiceren en beheren"
 
-#: docs/Website/task-guides/07-manage-online-orders-and-abandoned-carts.md:1
+#: docs/website/task-guides/07-manage-online-orders-and-abandoned-carts.md:1
 msgid "Manage Online Orders And Abandoned Carts"
 msgstr "Online bestellingen en verlaten winkelwagens beheren"
 
-#: docs/Website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:1
+#: docs/website/task-guides/08-configure-product-attributes-ribbons-and-categories.md:1
 msgid "Configure Product Attributes Ribbons And Categories"
 msgstr "Productkenmerken, labels en categorieën configureren"
 
-#: docs/Website/task-guides/09-configure-discounts-loyalty-and-gift-cards.md:1
+#: docs/website/task-guides/09-configure-discounts-loyalty-and-gift-cards.md:1
 msgid "Configure Discounts Loyalty And Gift Cards"
 msgstr "Kortingen, loyaliteit en cadeaubonnen configureren"
 
-#: docs/Website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:1
+#: docs/website/task-guides/10-configure-live-chat-and-visitor-chatbots.md:1
 msgid "Configure Live Chat And Visitor Chatbots"
 msgstr "Livechat en chatbots voor bezoekers configureren"
 
-#: docs/Website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:1
+#: docs/website/task-guides/11-configure-delivery-methods-and-shipping-zones.md:1
 msgid "Configure Delivery Methods And Shipping Zones"
 msgstr "Verzendmethoden en verzendzones configureren"
 
-#: docs/Website/task-guides/12-configure-privacy-cookies-and-compliance.md:1
+#: docs/website/task-guides/12-configure-privacy-cookies-and-compliance.md:1
 msgid "Configure Privacy Cookies And Compliance"
 msgstr "Privacy, cookies en naleving configureren"
 
-#: docs/Website/task-guides/13-track-visitors-and-analyze-web-reporting.md:1
+#: docs/website/task-guides/13-track-visitors-and-analyze-web-reporting.md:1
 msgid "Track Visitors And Analyze Web Reporting"
 msgstr "Bezoekers volgen en webrapportages analyseren"
 
-#: docs/Website/settings-and-fields/01-website-configuration-and-domain-settings.md:1
+#: docs/website/settings-and-fields/01-website-configuration-and-domain-settings.md:1
 msgid "Website Configuration And Domain Settings"
 msgstr "Websiteconfiguratie en domeininstellingen"
 
-#: docs/Website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:1
+#: docs/website/settings-and-fields/02-ecommerce-shop-and-checkout-settings.md:1
 msgid "Ecommerce Shop And Checkout Settings"
 msgstr "Webshop- en afrekeninstellingen"
 
-#: docs/Website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:1
+#: docs/website/settings-and-fields/03-delivery-shipping-and-store-pickup-settings.md:1
 msgid "Delivery Shipping And Store Pickup Settings"
 msgstr "Instellingen voor bezorging, verzending en afhalen"
 
-#: docs/Website/settings-and-fields/04-privacy-cookie-compliance-and-account-settings.md:1
+#: docs/website/settings-and-fields/04-privacy-cookie-compliance-and-account-settings.md:1
 msgid "Privacy Cookie Compliance And Account Settings"
 msgstr "Instellingen voor privacy, cookies en accounts"
 
-#: docs/Website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:1
+#: docs/website/settings-and-fields/05-website-page-product-and-reporting-field-definitions.md:1
 msgid "Website Page Product And Reporting Field Definitions"
 msgstr "Velddefinities voor webpagina's, producten en rapportages"
 
-#: docs/Website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:1
+#: docs/website/core-concepts/01-understanding-website-architecture-and-content-delivery.md:1
 msgid "Understanding Website Architecture And Content Delivery"
 msgstr "Inzicht in websitearchitectuur en contentlevering"
 
-#: docs/Website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:1
+#: docs/website/core-concepts/02-understanding-ecommerce-checkout-and-customer-portals.md:1
 msgid "Understanding Ecommerce Checkout And Customer Portals"
 msgstr "Inzicht in afrekenen in de webshop en klantportalen"
+
+#~ msgid "Create And Send Your First Email Marketing Campaign"
+#~ msgstr "Uw eerste e-mailmarketingcampagne maken en versturen"
+
+#~ msgid "Manage Subscriber Lists And Track Campaign Engagement"
+#~ msgstr "Abonneelijsten beheren en campagneresultaten volgen"
+
+#~ msgid "Create And Manage Subscriber Mailing Lists"
+#~ msgstr "Abonneeverzendlijsten aanmaken en beheren"
+
+#~ msgid "Manage Mailing List Contacts And Subscriptions"
+#~ msgstr "Contacten en inschrijvingen op verzendlijsten beheren"
+
+#~ msgid "Create And Organize Marketing Campaigns"
+#~ msgstr "Marketingcampagnes aanmaken en ordenen"
+
+#~ msgid "Design Schedule And Send Email Mailings"
+#~ msgstr "E-mailcampagnes ontwerpen, inplannen en versturen"
+
+#~ msgid "Manage Blacklisted Emails And Opt Out Reasons"
+#~ msgstr "Geblokkeerde e-mailadressen en uitschrijfredenen beheren"
+
+#~ msgid "Generate And Analyze Email Marketing Reports"
+#~ msgstr "Rapporten van e-mailmarketing genereren en analyseren"
+
+#~ msgid "Mailing And Campaign Field Definitions"
+#~ msgstr "Velddefinities voor mailings en campagnes"
+
+#~ msgid "Understanding Email Marketing Architecture And Delivery Mechanisms"
+#~ msgstr "Inzicht in e-mailmarketingarchitectuur en aflevermechanismes"
+
+#~ msgid "Understanding Campaign Lifecycles And Subscriber Governance"
+#~ msgstr "Inzicht in campagnelevenscycli en abonneebeheer"
+
+#~ msgid "General Settings Configuration"
+#~ msgstr "Configuratie van algemene instellingen"
+
+#~ msgid "Users Companies And Security Field Definitions"
+#~ msgstr "Velddefinities voor gebruikers, bedrijven en beveiliging"
+
+#~ msgid "Email Discuss Integrations And System Field Definitions"
+#~ msgstr "Velddefinities voor e-mail, Discuss, integraties en systeem"
 
