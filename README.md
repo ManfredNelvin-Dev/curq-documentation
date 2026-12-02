@@ -38,8 +38,8 @@ Before getting started, ensure you have the following installed on your machine:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/ManfredNelvin-Dev/curq-documentation.git
-cd curq-documentation
+git clone https://github.com/CITOpenRep/curq-docs.git
+cd curq-docs
 ```
 
 ### 2. Create and Activate a Virtual Environment
@@ -61,7 +61,7 @@ pip install -r requirements.txt
 All module documentation in CURQ adheres strictly to the **Diátaxis Documentation Framework**, systematically organizing technical knowledge into four distinct cognitive quadrants:
 
 ```text
-docs/<ModuleName>/
+docs/<module-slug>/           # Lowercase kebab-case module slug (e.g. time-off, email-marketing)
 ├── getting-started/          # 1. Tutorials: Learning-oriented walkthroughs
 │   ├── 01-....md
 │   └── 02-....md
@@ -93,7 +93,7 @@ docs/<ModuleName>/
 
 ## 4. Adding a New Module
 
-Follow these steps whenever adding a new CURQ module (for example: **Inventory**):
+Follow these steps whenever adding a new CURQ module (for example: **Inventory**, using lowercase slug `inventory`):
 
 ### 4.1 Register the Module in `module_registry.py`
 Add an entry to `MODULE_REGISTRY` in `module_registry.py`:
@@ -101,7 +101,7 @@ Add an entry to `MODULE_REGISTRY` in `module_registry.py`:
 ```python
 MODULE_REGISTRY: Dict[str, Dict[str, str]] = {
     # Existing modules...
-    'Inventory': {
+    'inventory': {
         'display_name': 'Inventory',
         'icon': 'inventory-icon.png',
         'description': 'Stock & Warehouse Management',
@@ -110,7 +110,7 @@ MODULE_REGISTRY: Dict[str, Dict[str, str]] = {
 }
 ```
 
-* **`folder_name` (Key)**: Must exactly match the directory name created in `docs/` (case-sensitive).
+* **`folder_name` (Key)**: Lowercase kebab-case slug matching the directory created in `docs/` (case-sensitive).
 * **`display_name`**: Label displayed on landing page cards and sidebar navigation.
 * **`icon`**: Icon filename located in `_static/images/`.
 * **`description`**: Sub-heading displayed under the module title on the landing page.
@@ -127,27 +127,27 @@ _static/images/inventory-icon.png
 Create the required subdirectories:
 
 ```bash
-mkdir -p docs/Inventory/getting-started \
-         docs/Inventory/task-guides \
-         docs/Inventory/settings-and-fields \
-         docs/Inventory/core-concepts \
-         docs/Inventory/media
+mkdir -p docs/inventory/getting-started \
+         docs/inventory/task-guides \
+         docs/inventory/settings-and-fields \
+         docs/inventory/core-concepts \
+         docs/inventory/media
 ```
 
 ### 4.4 Create the Core Files
 Populate each subdirectory with numbered Markdown files (`01-`, `02-`) to establish deterministic sidebar ordering:
-* `docs/Inventory/getting-started/01-receive-your-first-shipment.md`
-* `docs/Inventory/task-guides/01-manage-warehouses-and-locations.md`
-* `docs/Inventory/settings-and-fields/01-inventory-operation-field-definitions.md`
-* `docs/Inventory/core-concepts/01-understanding-double-entry-inventory.md`
-* `docs/Inventory/faq.md`
+* `docs/inventory/getting-started/01-receive-your-first-shipment.md`
+* `docs/inventory/task-guides/01-manage-warehouses-and-locations.md`
+* `docs/inventory/settings-and-fields/01-inventory-operation-field-definitions.md`
+* `docs/inventory/core-concepts/01-understanding-double-entry-inventory.md`
+* `docs/inventory/faq.md`
 
 ### 4.5 Update Translation Catalogs
 Once your new module files are written in English, extract the translation strings into the Dutch catalog:
 ```bash
 make update-po
 ```
-* This creates new `.po` translation files under `locale/nl/LC_MESSAGES/docs/Inventory/` with empty translation strings (`msgstr ""`).
+* This creates new `.po` translation files under `locale/nl/LC_MESSAGES/docs/inventory/` with empty translation strings (`msgstr ""`).
 * **Existing translations are completely safe:** `sphinx-intl` uses gettext `msgmerge`, so existing translations in other modules (such as Contacts) are preserved without modification.
 
 ---
@@ -220,31 +220,35 @@ Run the auto-building dev server while writing:
 ```bash
 make livehtml
 ```
-*(Runs `sphinx-autobuild . _build/html --port 8000 --host 0.0.0.0`)*
+*(Runs `sphinx-autobuild --ignore "_build/*" --ignore "locale/*" . _build/html`)*
 
 Open **[http://localhost:8000](http://localhost:8000)** in your browser. Whenever you edit and save any `.md` file, the browser automatically rebuilds and refreshes the page.
 
-### Clean Full Rebuild
-To force Sphinx to re-read all 247+ documents, clear cache, and rebuild from scratch:
+### Clean Full Rebuild (English + Dutch)
+To clean build outputs, compile translations, and build both English (`_build/html/`) and single-version Dutch (`_build/html/nl/`):
 ```bash
-.venv/bin/sphinx-build -b html -a -E . _build/html
-```
-
-### Build Dutch Documentation
-To compile translation catalogs and build the localized Dutch documentation:
-```bash
+make clean
 make build-po
+make html
 make dutch
 ```
-The Dutch static HTML is generated under `_build/html/nl`.
+*(Or force Sphinx to re-read every source from scratch via `.venv/bin/sphinx-build -b html -a -E . _build/html`.)*
+
+### Full Production Multi-Version Build (EN + NL)
+To build all tagged versions for both English (`/<version>/`) and Dutch (`/nl/<version>/`):
+```bash
+make prod
+```
+*(Runs `make build-po`, `make multiversion`, and `make dutch-multiversion`.)*
 
 ### Local Documentation Server
-To preview both the root English documentation and Dutch localized pages (`/nl/`):
+To preview both the English documentation and Dutch localized pages (`/nl/`):
 ```bash
 make serve
 ```
 * **English root**: `http://localhost:8000`
 * **Dutch localized**: `http://localhost:8000/nl/`
+* **Custom 404 preview**: `http://localhost:8000/404.html` and `http://localhost:8000/nl/404.html` *(note: Python's built-in `http.server` only displays custom 404 pages at `/404.html`, whereas production Nginx serves them automatically on any missing URL)*.
 
 ### Clean Build Output
 To delete all generated HTML artifacts:
@@ -260,23 +264,24 @@ CURQ documentation supports full Dutch (`nl`) internationalization powered by Sp
 
 ### 7.1 Translation Architecture
 * **Source catalogs (`.po`)**: Located in `locale/nl/LC_MESSAGES/`.
-* **Binary compiled catalogs (`.mo`)**: Generated by `make build-po` for runtime translation lookup.
-* **Output directory**: Built into `_build/html/nl/` via `make dutch`.
+* **Binary compiled catalogs (`.mo`)**: Generated locally by `make build-po` (`*.mo` is gitignored; during `make prod` multi-version builds, Sphinx automatically compiles each Git tag's `.po` files into `.mo` inside temporary checkouts).
+* **Output directory**: Built into `_build/html/nl/` via `make dutch` (single-version local preview) or `_build/html/nl/<version>/` via `make dutch-multiversion` / `make prod`.
 
 ### 7.2 Core Translation Commands
 
 | Command | Action | Description |
 | :--- | :--- | :--- |
-| `make update-po` | **Extract & Merge** | Scans all `.md` and `.rst` files, extracts translatable text, and merges into `locale/nl/` using gettext `msgmerge`. **Existing translations are preserved.** |
-| `make build-po` | **Compile** | Compiles editable `.po` text catalogs into binary `.mo` catalogs required by Sphinx. |
-| `make dutch` | **Build Dutch Site** | Compiles HTML documentation in Dutch at `_build/html/nl`. |
+| `make update-po` | **Extract & Merge** | Scans templates and Markdown files, extracts translatable text, and merges into `locale/nl/` using gettext `msgmerge`. **Existing translations are preserved.** |
+| `make build-po` | **Compile** | Compiles editable `.po` text catalogs into binary `.mo` catalogs required by local Sphinx builds. |
+| `make dutch` | **Build Dutch Site** | Builds single-version Dutch HTML documentation at `_build/html/nl/`. |
+| `make dutch-multiversion` | **Build Versioned Dutch** | Builds multi-version Dutch HTML documentation per Git tag/branch at `_build/html/nl/<version>/`. |
 | `make serve` | **Preview** | Runs a local HTTP server serving both the English docs (`/`) and Dutch docs (`/nl/`). |
 
 ### 7.3 How Incremental Updates Work
 
 You do **not** need to worry about losing existing translations when updating docs:
 
-* **Adding a New Module**: When you create a new module (e.g. `docs/Inventory/`), running `make update-po` creates new `.po` files under `locale/nl/LC_MESSAGES/docs/Inventory/` with empty `msgstr ""` strings. Existing translations in other modules (like Contacts) remain completely untouched.
+* **Adding a New Module**: When you create a new module (e.g. `docs/inventory/`), running `make update-po` creates new `.po` files under `locale/nl/LC_MESSAGES/docs/inventory/` with empty `msgstr ""` strings. Existing translations in other modules (like Contacts) remain completely untouched.
 * **Editing Existing English Content**: When English source text is modified:
   * **Unchanged sentences**: Existing translations remain 100% intact.
   * **Brand-new sentences**: Added to the `.po` file with an empty `msgstr ""`.
@@ -308,63 +313,67 @@ make serve
 
 ## 8. Multi-Version Documentation & Git Tagging
 
-`sphinx-multiversion` compiles documentation directly from your **Git commit tags** and **branches**.
+`sphinx-multiversion` compiles both **English (`/<version>/`)** and **Dutch (`/nl/<version>/`)** documentation directly from your committed **Git tags** (or falls back to your active branch when no tags exist).
 
 ### Tag Naming Convention
 The whitelist in `conf.py` (`smv_tag_whitelist = r"^v?\d+(\.\d+)*$"`) automatically detects version tags such as:
 * `0.1`, `0.2`, `0.3`, `0.4`
-* `1.0`, `18.0`
+* `18.0`, `18.0.1.9.1`, `18.0.1.9.2`
 
 ### Step-by-Step: Tagging a Version Commit
+
+> **Important:** Always commit both your Markdown updates and updated `.po` translations **before** creating a tag, because `sphinx-multiversion` builds each release strictly from the commit that the tag points to.
 
 #### 1. Commit your changes
 ```bash
 git add .
-git commit -m "docs: release 18.0 documentation updates"
+git commit -m "docs: release 18.0.1.9.1 documentation updates"
 ```
 
 #### 2. Tag the commit
 ```bash
-git tag 18.0
+git tag 18.0.1.9.1
 ```
 
-#### 3. Push the tag to GitHub
+#### 3. Push the commit and tag to GitHub
 ```bash
-git push origin 18.0
+git push origin main --tags
 ```
 
 ### Building Multi-Version Documentation Locally
-To generate all version folders (`_build/html/18.0/`, `_build/html/0.4/`, etc.):
+To generate all version folders (`_build/html/18.0.1.9.1/`, `_build/html/nl/18.0.1.9.1/`, etc.):
 ```bash
-make multiversion
+make prod
 ```
 
 This will:
-1. Discover all matching Git tags and the `main` branch.
-2. Build each version into an isolated subfolder inside `_build/html/`.
-3. Overlay current working-tree changes into the active version directory.
-4. Generate the root redirect (`_build/html/index.html`) targeting the latest default version (`18.0`).
+1. Compile local translation catalogs (`make build-po`).
+2. Discover all matching Git tags — or fall back to building only the active branch (`ACTIVE_BRANCH`) if no tags exist yet.
+3. Build each English version into `_build/html/<version>/` (`make multiversion`), copy `/404.html`, and generate `_build/html/index.html` redirecting `/` -> `/<latest>/index.html`.
+4. Build each Dutch version into `_build/html/nl/<version>/` (`make dutch-multiversion`), copy `/nl/404.html`, and generate `_build/html/nl/index.html` redirecting `/nl/` -> `/nl/<latest>/index.html`.
 
 ---
 
 ## 9. Docker & Production Deployment
 
-To serve the documentation in production using the multi-stage Docker build:
+To serve the documentation in production using the multi-stage non-root Nginx container (`nginxinc/nginx-unprivileged:alpine`):
 
 ### 1. Build and Run Container
 ```bash
 docker compose up -d --build
 ```
 
-The Docker builder automatically:
-1. Compiles the translation catalogs (`make build-po`).
-2. Builds all tagged versions and the latest root redirect (`make multiversion`).
-3. Generates the localized Dutch documentation at `/nl/` (`make dutch`).
+The Docker builder automatically runs `make prod || (make build-po && make html && make dutch)`:
+1. Compiles translation catalogs (`make build-po`).
+2. Builds all tagged English versions + `/` redirect + `/404.html` (`make multiversion`).
+3. Builds all tagged Dutch versions + `/nl/` redirect + `/nl/404.html` (`make dutch-multiversion`).
+4. Falls back cleanly to single-version `make html && make dutch` if run without matching Git refs (e.g. shallow/detached CI checkout).
 
 ### 2. Access the Documentation
-The container serves all documentation via Nginx:
-* **English Multi-Version**: `http://localhost:8080` (redirects to the latest version, e.g. `/0.4/` or `/18.0/`)
-* **Dutch Localized Documentation**: `http://localhost:8080/nl/`
+The container serves all documentation via Nginx (`nginx/default.conf`, non-root UID `101` on port `8000` mapped to host `8080`):
+* **English Multi-Version**: `http://localhost:8080` (redirects to the latest version, e.g. `/0.4/` or `/18.0.1.9.1/`)
+* **Dutch Multi-Version**: `http://localhost:8080/nl/` (redirects to the latest Dutch version, e.g. `/nl/0.4/` or `/nl/18.0.1.9.1/`)
+* **Custom Error Pages**: Missing URLs serve `/404.html` (or `/nl/404.html` under `/nl/...`) with true HTTP `404` status.
 * **Health Check**: Port `8080` (mapped to internal Nginx port `8000`).
 
 ### 3. Stop Container
@@ -379,24 +388,37 @@ docker compose down
 ```text
 curq-documentation/
 ├── _ext/                     # Custom Sphinx extensions
+│   ├── __init__.py           # Extension setup hook, page context & version metadata
 │   ├── git_metadata.py       # Git commit date extractor for page timestamps
 │   ├── modules_context.py    # Auto-discovery for Diátaxis module structure
 │   └── whats_new.py          # Release notes and changelog generator
 ├── _static/                  # Static assets
 │   ├── css/
 │   │   ├── style.css         # Main theme layout, landing & typography
-│   │   └── sidebar.css       # Navigation sidebar & responsive drawer styles
+│   │   ├── sidebar.css       # Navigation sidebar & responsive drawer styles
+│   │   ├── about.css         # About CURQ page styling
+│   │   ├── support.css       # Support page styling
+│   │   └── whats-new.css     # Release notes timeline styling
 │   ├── js/
-│   │   └── main.js           # Client interactions, search modal & version selector
+│   │   ├── main.js           # Client entrypoint & bootstrap
+│   │   ├── nav-i18n.js       # Language & version selector routing (/en & /nl)
+│   │   ├── sidebar.js        # Sidebar expansion & active module tracking
+│   │   ├── search.js         # Client-side MiniSearch full-text search
+│   │   ├── content-ui.js     # Overview tabs, TOC highlighting & lightboxes
+│   │   └── whats-new.js      # Release notes language toggle & filtering
 │   └── images/               # Module icons, brand logos, and graphics
 ├── _templates/               # Jinja2 HTML templates
+│   ├── partials/
+│   │   └── selectors.html    # Shared version & language selector dropdowns
+│   ├── 404.html              # Self-contained localized 404 error page
+│   ├── about_curq.html       # About CURQ overview template
 │   ├── docs_sidebar.html     # Diátaxis category tree sidebar
 │   ├── landing.html          # Documentation home portal
 │   ├── layout.html           # Base layout template
 │   ├── search_modal.html     # Full-text client search overlay
-│   ├── support.html          # Support ticket submission page
+│   ├── support.html          # Support & contact page template
 │   └── whats_new.html        # Version release notes feed
-├── docs/                     # Documentation content organized by module
+├── docs/                     # Documentation content organized by lowercase module slugs
 │   ├── accounting/           # Financials, Invoicing & Bank Reconciliation
 │   ├── articles/             # System Administration & Global Security
 │   ├── calendar/             # Schedules & Meeting Management
@@ -417,10 +439,13 @@ curq-documentation/
 │   └── website/              # Web Pages, eCommerce & Customer Portal
 ├── locale/                   # Multilingual translation catalogs (gettext)
 │   └── nl/LC_MESSAGES/       # Dutch translation files (.po) and compiled (.mo)
+├── nginx/
+│   └── default.conf          # Production Nginx config, caching & localized 404 routing
+├── .dockerignore             # Docker build context exclusions
 ├── conf.py                   # Sphinx, MyST & Mermaid configuration
 ├── module_registry.py        # Central module catalog metadata & icons
-├── Makefile                  # Build commands (livehtml, multiversion, prod, clean)
+├── Makefile                  # Build commands (livehtml, multiversion, dutch-multiversion, prod, clean)
 ├── requirements.txt          # Python library dependencies
-├── Dockerfile                # Multi-stage production Nginx container
+├── Dockerfile                # Multi-stage non-root Nginx production container
 └── docker-compose.yml        # Docker service definitions
 ```
