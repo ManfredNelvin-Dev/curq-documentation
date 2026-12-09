@@ -68,6 +68,8 @@ The **Users** section provides immediate controls for onboarding team members:
 
    ![Account Security tab showing Two-Factor Authentication toggle and Invite to use 2FA button](../media/005.png)
 
+> For complete field descriptions, smart button metrics, and tab-by-tab user options, see [**Users & Access Control Fields**](../settings-and-fields/01-users-companies-and-security-field-definitions.md#1-users--access-control-fields).
+
 ---
 
 ## 4. Setting System Languages
@@ -86,6 +88,8 @@ The **Users** section provides immediate controls for onboarding team members:
    * **Websites to translate**: Select any active websites *(such as `My Website`)* to enable front-end translations, then click **Add** to install the language pack.
 
    ![Add Languages dialog with Dutch selected, Overwrite Existing Terms enabled, and Add button highlighted](../media/008.png)
+
+> For complete field descriptions of language installation and website translation options, see [**Languages & Add Languages Dialog**](../settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md#11-languages--add-languages-dialog).
 
 ---
 
@@ -130,6 +134,8 @@ The **Companies** section defines corporate identity, addresses, and document st
 
 5. Click **Continue** to save the document branding settings.
 
+> For complete field descriptions of company profile, branches, account spread, and document layout options, see [**Companies, Branches, Document Layout, and Mail Styling Fields**](../settings-and-fields/01-users-companies-and-security-field-definitions.md#3-companies-branches-document-layout-and-mail-styling-fields).
+
 ---
 
 ## 6. Managing Automated Email Templates
@@ -161,6 +167,8 @@ To inspect and customize the automated emails sent to customers and team members
 
    ![Template Preview dialog displaying Test Record selector, Force a Language option, and rendered email](../media/018.png)
 
+> For complete field descriptions across email template tabs and preview options, see [**Email Servers, Templates, and Digest Fields**](../settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md#2-email-servers-templates-and-digest-fields).
+
 ---
 
 ## 7. Defining Global Name Formatting and Units of Measure
@@ -180,6 +188,8 @@ Ensure consistency across employee directories, contact lists, inventory, and sa
 3. **Partner Names Order**: Under **Partner Names Order**, select how contact names are ordered *(for example, `Firstname Lastname`)* across customers, vendors, and contacts.
 
    ![Partner Names Order section highlighting the contact name format dropdown](../media/036.png)
+
+> For complete field descriptions of name ordering and default unit of measure options, see [**Name Formatting & Units of Measure**](../settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md#12-name-formatting--units-of-measure).
 
 ---
 
@@ -215,6 +225,8 @@ Manage how CURQ handles outgoing emails, notifications, and incoming message rou
 
    ![Digest Email form Recipients tab showing Name and Email Address lines](../media/038.png)
 
+> For complete field descriptions of custom mail servers, mail tracking retention, and digest KPIs, see [**Email Servers, Templates, and Digest Fields**](../settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md#2-email-servers-templates-and-digest-fields).
+
 ---
 
 ## 9. Setting Up Discuss and Communication Infrastructure
@@ -237,6 +249,8 @@ Configure team collaboration tools, video calling servers, and chat integrations
 
    ![ICE servers inline creation row highlighting Type, URI, Username, and Credential](../media/024.png)
 
+> For complete field descriptions of SFU, ICE server, GIF, and message translation settings, see [**Discuss & Custom ICE Servers**](../settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md#31-discuss--custom-ice-servers).
+
 ---
 
 ## 10. Configuring Permissions and Security
@@ -254,6 +268,8 @@ Define baseline access rules and password policies:
 2. Clicking **Default Access Rights** opens the **Default User Template** form *(defining baseline Operating Units, User Type, and default roles across Sales, Services, Accounting, Inventory, Website, and Marketing)*.
 
    ![Default User Template form defining baseline access rights applied to new accounts](../media/026.png)
+
+> For complete field descriptions of password reset, API keys, and default access rights, see [**Permissions & Default User Template Fields**](../settings-and-fields/01-users-companies-and-security-field-definitions.md#2-permissions--default-user-template-fields).
 
 ---
 
@@ -274,6 +290,8 @@ Configure browser app branding, authentication integrations, performance diagnos
    * **CURQ IAP**: Click **View My Services** to review active In-App Purchase services and recharge credits.
 
    ![Contacts section showing Send SMS, Default External Map providers, and CURQ IAP services](../media/040.png)
+
+> For complete field descriptions of PWA, integrations, performance profiling, and Contacts utilities, see [**Progressive Web App, Integrations & Performance**](../settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md#32-progressive-web-app-integrations--performance).
 
 ---
 
@@ -300,7 +318,7 @@ After modifying checkboxes, text inputs, or color pickers:
 
 ---
 
-> **Tip:** For structured field-by-field explanations of every option shown above, see [Users, Companies, and Security Field Definitions](../settings-and-fields/01-users-companies-and-security-field-definitions.md) and [Email, Discuss, Integrations, and System Field Definitions](../settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md).
+> For complete field-by-field explanations of every option shown above, see [**Users, Companies, and Security Field Definitions**](../settings-and-fields/01-users-companies-and-security-field-definitions.md) and [**Email, Discuss, Integrations, and System Field Definitions**](../settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md).
 
 ---
 

@@ -4,14 +4,13 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: CURQ Documentation 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 15:07+0530\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"POT-Creation-Date: 2026-12-09 10:36+0530\n"
+"PO-Revision-Date: 2026-12-09 10:36+0530\n"
+"Last-Translator: CURQ Translation Team\n"
 "Language: nl\n"
 "Language-Team: nl <LL@li.org>\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -20,14 +19,13 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.18.0\n"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:1
-#: dacfc2bd99464dc6a84998039dc839c7
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:1
+#: 75b7bfa027c24d2596eb838ce328d5a5
 msgid "Email, Discuss, Integrations, and System Field Definitions"
-msgstr "Velddefinities voor e-mail, Discuss, integraties en systeem"
+msgstr "Velddefinities voor e-mail, Chat, integraties en systeem"
 
-#: ../../docs/General 3cb30c40a2b54277b6d4a6100662c3a1
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:3
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:3
+#: 476a1356314e4a1092e43d8392950647
 msgid ""
 "Complete field reference for system languages, name ordering, units of "
 "measure, email servers, automated templates, digest KPIs, WebRTC Discuss "
@@ -35,767 +33,1197 @@ msgid ""
 "developer modes in CURQ 18 General Settings."
 msgstr ""
 "Volledige veldreferentie voor systeemtalen, naamvolgorde, maateenheden, "
-"e-mailservers, geautomatiseerde sjablonen, samenvattings-KPI's, WebRTC "
-"Discuss-infrastructuur, PWA, integraties, prestaties, contacthulpprogramma's"
-" en ontwikkelaarsmodi in Algemene instellingen van CURQ 18."
+"e-mailservers, geautomatiseerde sjablonen, samenvattings-KPI's, "
+"WebRTC Chat-infrastructuur, PWA, integraties, prestaties, hulpmiddelen "
+"voor contacten en ontwikkelaarsmodi in Algemeen van CURQ 18."
 
-#: ../../docs/General 00024d5034604370a1b5d91aff0b7f43
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:7
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:7
+#: d2f74f7f6c4c41d0ac9fcb1214f5aeb4
 msgid "1. Languages, Name Formatting, and Units of Measure Fields"
-msgstr "1. Velden voor talen, naamnotatie en maateenheden"
+msgstr "1. Velden voor talen, naamopmaak en maateenheden"
 
-#: ../../docs/General 5c8225704cd24191beb128e4a1fe5c54
-#: 63dd1bf299ac44adacf0a67758757442
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: cdd3517b02104bd6b77d4829cc9b6306
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:9
+#: 2e394ced7a2c4892933f1c0008613607
+msgid "1.1 Languages & Add Languages Dialog"
+msgstr "1.1 Talen en dialoogvenster Talen toevoegen"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 0a420ed59a994553ab0a49cd17f8b5f1 216d0e51b85a477ebc896a7931688d05
+#: 326a4275329547e38dc7280e589c9fc1 40f59a4e4fe34e5089cf27fca52a58e4
+#: 4aaa92617354408caf5d5cf55d66a446 588598efd38c4f53ae75044cdf590375
+#: 7d25e94877ac409d90f88da8685c23c1 8e629b544290466094178c41eecec64c
+#: 923f533e4cac498da3afc7007dd540c8 a0f0dcac1ab5435d9dc4478c90b79fec
+#: bb509cb67b194a3d8d9d597287c20f66 d9cc9d0db83146ed8bf8814c7f533518
+#: e69cf172d7fa491ba2b1f84add3f1197 ff3b2ca20d984b3194cfcaf2a90c8567
 msgid "Field Name"
 msgstr "Veldnaam"
 
-#: ../../docs/General 811ffdf58fa84dfea03026d73aaf847c
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: e2f090a0d69f4364aaf4f7953b065e8e e77c66af7e6f46deb9d68f9a977d530b
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 0712ed21d4e74ad095ece935cea4a450 1433f0537e9444db8e34861f66548eff
+#: 1689b1301bd646e4a2eacbf9e73f71c9 1947deeb7e5d45ca895cc09df5e6487b
+#: 1ac7a1e02f3242829b422f3de29a1106 1f2c51cc2ac64c0d93485999d40a5613
+#: 273dbdda5c614c8c817b02ee1844b622 2b39203dd66247c79fc91c9b96c4c988
+#: 6ce594fd7715443bb9734bcfef379428 846eb3f581d84c42a655148c122c6d9f
+#: 8cd3d10eb12949558e4abfc3da245557 9b0a72866cda4d44bf914e07e1ab4384
+#: a871f0333f9f4dd387265ab9e450265b e6cecb71435b4197aa2b9e9573f17bd4
 msgid "Description"
 msgstr "Beschrijving"
 
-#: ../../docs/General 5054fa48e4b2434db0c0028bad692181
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid "**Add Languages / Manage Languages**"
-msgstr "**Talen toevoegen / Talen beheren**"
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: a4a5ae706fe94bceb4e379aafbd03314
+msgid "**Add Languages**"
+msgstr "**Talen toevoegen**"
 
-#: ../../docs/General 1d86089c220042489d2de72499229039
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 6843de89e9fd4a10838ffaa82965ab3f
 msgid ""
-"Displays installed language count *(e.g., `2 Languages`)* and opens language"
-" installation or management views."
+"Action link in **General Settings > Languages** *(displaying installed "
+"count, e.g., `2 Languages`)* that opens the **Add Languages** dialog."
 msgstr ""
-"Toont het aantal geïnstalleerde talen *(bijv. `2 Languages`)* en opent "
-"weergaven voor taalinstallatie of -beheer."
+"Actielink in **Algemeen > Talen** *(met weergave van het "
+"geïnstalleerde aantal, bijv. `2 Languages`)* die het dialoogvenster "
+"**Talen toevoegen** opent."
 
-#: ../../docs/General 08e7b4b98a214adeaa9425c4edce2cf9
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: d0632108cfe3461592b933187c0cba72
+msgid "**Manage Languages**"
+msgstr "**Talen beheren**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 4a8703907e404485b73c6cafbdf476a3
+msgid "Action link opening the full installed languages list view."
+msgstr "Actielink die de volledige lijstweergave van geïnstalleerde talen opent."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 1f0f45558d9c494da44186ea3da67c15
 msgid "**Languages**"
 msgstr "**Talen**"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: c3a634023d0c47d9aea10f0716904b5c
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 483d67124c6a46aea13dff0216c701fe
 msgid ""
-"Selects the language and dialect pack *(e.g., `Dutch / Nederlands`)* to "
-"install into the database."
+"Dropdown selecting the language and dialect pack *(e.g., `Dutch / "
+"Nederlands`)* to install into the database."
 msgstr ""
-"Selecteert het taal- en dialectpakket *(bijv. `Dutch / Nederlands`)* om in "
-"de database te installeren."
+"Keuzelijst voor het selecteren van het taal- en dialectpakket *(bijv. "
+"`Dutch / Nederlands`)* om in de database te installeren."
 
-#: ../../docs/General 77d71f8b48fb4d7fb9b710861dfe147d
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 8ea9e8964a1346a19917e42ec93bd441
 msgid "**Overwrite Existing Terms**"
-msgstr "**Bestaande termen overschrijven**"
+msgstr "**Bestaande vertalingen overschrijven**"
 
-#: ../../docs/General 4a00d7a8987e47a6996ade8120325e92
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: b1bb21677f0a420a8c83aa9702be890b
 msgid ""
-"Overwrites existing customized translations with default strings from the "
-"imported language pack."
+"Checkbox that overwrites existing customized translations with default "
+"strings from the imported language pack."
 msgstr ""
-"Overschrijft bestaande aangepaste vertalingen met de standaardteksten uit "
-"het geïmporteerde taalpakket."
+"Selectievakje dat bestaande aangepaste vertalingen overschrijft met "
+"standaardteksten uit het geïmporteerde taalpakket."
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: fc5b444761d24a3fae55f086fb956e58
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ab4c5bbf620043ecbf25e836969242a5
 msgid "**Websites to translate**"
-msgstr "**Te vertalen websites**"
+msgstr "**Websites om te vertalen**"
 
-#: ../../docs/General 026f81f6a5664f73932e3a0e0c6d2679
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 808ea27a98d641c1bb45f9aaa3b324d9
 msgid ""
-"Selects which active public websites *(e.g., `My Website`)* expose front-end"
-" translations."
+"Selects which active public websites *(e.g., `My Website`)* expose front-"
+"end translations *(with **Add** and **Cancel** dialog actions)*."
 msgstr ""
-"Selecteert welke actieve openbare websites *(bijv. `My Website`)* front-"
-"endvertalingen aanbieden."
+"Selecteert welke actieve openbare websites *(bijv. `My Website`)* "
+"frontendvertalingen aanbieden *(met de dialoogacties **Toevoegen** en **Annuleren**)*."
 
-#: ../../docs/General 90a989da93824782b0be03bb5329e28c
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:19
+#: 331fe58884a8447b9f059986e28b1453
+msgid "1.2 Name Formatting & Units of Measure"
+msgstr "1.2 Naamopmaak en maateenheden"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 677d71c76d534e508747b27990acb13a
 msgid "**Employee Names Order**"
-msgstr "**Volgorde medewerkersnamen**"
+msgstr "**Employee Names Order**"
 
-#: ../../docs/General 6a9b8de7623d4803b41c3341df4881ed
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: c782212119094a1a815ea2de1f661fe9
 msgid ""
-"Sets the global display order format *(e.g., `Firstname Lastname`)* used for"
-" employee records."
+"Sets the global display order format *(e.g., `Firstname Lastname`)* used "
+"for employee records."
 msgstr ""
-"Stelt het globale weergaveformaat *(bijv. `Firstname Lastname`)* in voor "
-"medewerkersrecords."
+"Stelt de globale weergavevolgorde in *(bijv. `Firstname Lastname`)* die "
+"wordt gebruikt voor werknemersrecords."
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: d44294248b5b446987f1261fd76aa288
-msgid "**Weight (Units of Measure)**"
-msgstr "**Gewicht (Maateenheden)**"
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 355ed0afd6974972b025b4d75338ba99
+msgid "**Weight**"
+msgstr "**Gewicht**"
 
-#: ../../docs/General 8c53ac3f7df3458eb7425de89f512c7c
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid "Defines the system-wide default weight unit (`Kilograms` or `Pounds`)."
-msgstr "Bepaalt de systeembrede standaard gewichtseenheid (`Kilograms` of `Pounds`)."
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 6544a57d445d45c19ccaba0fae18788a
+msgid ""
+"Defines the system-wide default weight unit (`Kilograms` or `Pounds`) "
+"under **Units of Measure**."
+msgstr ""
+"Definieert de systeembrede standaardgewichtseenheid (`Kilogram` of "
+"`Ponden`) onder **Maateenheden**."
 
-#: ../../docs/General 82d9d0dc8ad047e7aeed5eb8eb1252c9
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid "**Volume (Units of Measure)**"
-msgstr "**Volume (Maateenheden)**"
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 0ef131cd9b59498e8ae63df5f0702a9a
+msgid "**Volume**"
+msgstr "**Volume**"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: f51f43aeac4b41f9a3ee645f44be0a6d
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: a2d2f36a73e145f1b61aff221eea7a68
 msgid ""
 "Defines the system-wide default packaging volume unit (`Cubic Meters` or "
-"`Cubic Feet`)."
+"`Cubic Feet`) under **Units of Measure**."
 msgstr ""
-"Bepaalt de systeembrede standaard verpakkingsvolume-eenheid (`Cubic Meters` "
-"of `Cubic Feet`)."
+"Definieert de systeembrede standaard verpakkingsvolume-eenheid (`Kubieke "
+"meters` of `Kubieke feet`) onder **Maateenheden**."
 
-#: ../../docs/General 3dd8b6812cfd45b4ac3edcc87686962f
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 4c829a21243e4564a2e1a02eba81cf17
 msgid "**Partner Names Order**"
-msgstr "**Volgorde relatienamen**"
+msgstr "**Relatienaam volgorde**"
 
-#: ../../docs/General 691d56027dc2488abec2e6d3edc678c5
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 473c1e20cb3f46479668fb12500f5a41
 msgid ""
-"Sets the global display order format *(e.g., `Firstname Lastname`)* applied "
-"to contacts and partners."
+"Sets the global display order format *(e.g., `Firstname Lastname`)* "
+"applied to contacts and partners."
 msgstr ""
-"Stelt het globale weergaveformaat *(bijv. `Firstname Lastname`)* in voor "
-"contactpersonen en relaties."
+"Stelt de globale weergavevolgorde in *(bijv. `Firstname Lastname`)* die "
+"wordt toegepast op contactpersonen en relaties."
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:22
-#: a9d3a9af000a4749a8d15c140d85a45f
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:30
+#: 10f06e22d42f4fd68da0650207e0c05c
 msgid "2. Email Servers, Templates, and Digest Fields"
 msgstr "2. Velden voor e-mailservers, sjablonen en samenvattingen"
 
-#: ../../docs/General 0e1601610c784001bf47e2ece154e5e9
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid "**Use Custom Email Servers (`Incoming` / `Outgoing`)**"
-msgstr "**Aangepaste e-mailservers gebruiken (`Incoming` / `Outgoing`)**"
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:32
+#: b749639796ef4a2f9dd920f1b98bf049
+msgid "2.1 General Settings — Emails Section"
+msgstr "2.1 Algemeen — Sectie E-mails"
 
-#: ../../docs/General 490bb1eddabe412aa5257326f064ecd7
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid ""
-"Enables custom corporate email servers and provides quick links to "
-"**Incoming Email Servers** and **Outgoing Email Servers**."
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 9e7a7b5b7a704e5fb2d9b9dca93738aa
+msgid "**Use Custom Email Servers**"
+msgstr "**Aangepaste e-mailservers gebruiken**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 49972a83abb34f0e86f9fe50822158c4
+msgid "Checkbox enabling custom corporate incoming and outgoing email servers."
 msgstr ""
-"Schakelt aangepaste zakelijke e-mailservers in en biedt snelle links naar "
-"**Inkomende e-mailservers** en **Uitgaande e-mailservers**."
+"Selectievakje dat aangepaste zakelijke inkomende en uitgaande e-mailservers "
+"inschakelt."
 
-#: ../../docs/General 57348fd796924d78bcc5d2766960ba6c
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 677ad3500ecd4dd6bf9b5d8bb4fb5d6a
+msgid "**Incoming Email Servers**"
+msgstr "**Inkomende e-mailservers**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: dd4be3d97cd14b60a92bd6e1293bfa79
+msgid "Action link opening incoming mail server *(IMAP/POP)* configuration."
+msgstr "Actielink die de configuratie van de inkomende mailserver *(IMAP/POP)* opent."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 06d543d79bc74d8691e961cfaaea10cb
+msgid "**Outgoing Email Servers**"
+msgstr "**Uitgaande e-mailservers**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 368e2f4611794be9be499f783d827c77
+msgid "Action link opening outgoing mail server *(SMTP)* configuration."
+msgstr "Actielink die de configuratie van de uitgaande mailserver *(SMTP)* opent."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: a72f66b92466442da9306626849f1dd8
 msgid "**Alias Domain**"
 msgstr "**Aliasdomein**"
 
-#: ../../docs/General 1b09b05c8a574846b174c71a5b30380f
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid "Specifies the domain suffix *(e.g., `mycompany.com`)* used for email aliases."
-msgstr ""
-"Specificeert het domeinachtervoegsel *(bijv. `mycompany.com`)* voor "
-"e-mailaliassen."
-
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: efe97950755f4626814818f7ac54ed31
-msgid "**Digest Email / Configure Digest Emails**"
-msgstr "**Samenvattings-e-mail / Samenvattings-e-mails configureren**"
-
-#: ../../docs/General 1d99fb3d4f984c8f9bd0efc5e6097896
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: bda5773ac4bb4f109d30500857bc967e
 msgid ""
-"Adds new users as recipients of periodic KPI digest emails, selects the "
-"active digest record, and opens Digest configuration."
+"Specifies the domain suffix *(e.g., `mycompany.com`)* used for email "
+"aliases."
 msgstr ""
-"Voegt nieuwe gebruikers toe als ontvangers van periodieke KPI-"
-"samenvattingsmails, selecteert de actieve samenvatting en opent de "
-"samenvattingsconfiguratie."
+"Specificeert het domeinachtervoegsel *(bijv. `vandijktechniek.nl`)* dat wordt "
+"gebruikt voor e-mailaliassen."
 
-#: ../../docs/General 1660a71ba6244c31a7ec0af84d2a0b30
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid "**Google Maps (Emails)**"
-msgstr "**Google Maps (E-mails)**"
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: cfa3ba3bca1345acad46ee4db4437673
+msgid "**Digest Email**"
+msgstr "**Samenvattingsmail**"
 
-#: ../../docs/General 44ccc791d7e543bf867c32918585754b
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid "Inserts dynamic Google Maps previews into email templates."
-msgstr "Voegt dynamische Google Maps-voorvertoningen in e-mailsjablonen in."
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 2ea0e0baf5d44168a0433f3774e79c23
+msgid ""
+"Checkbox adding new users as recipients of periodic KPI digest emails and"
+" selecting the active digest record."
+msgstr ""
+"Selectievakje dat nieuwe gebruikers toevoegt als ontvangers van periodieke "
+"KPI-samenvattings-e-mails en het actieve samenvattingsrecord selecteert."
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: e440cfe815fe4570a6e49b4fc232c29a
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: fa33ec5fe9a54724bf4f6b136aec6573
+msgid "**Configure Digest Emails**"
+msgstr "**Samenvattingsmails instellen**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 56493796b77948ada81d9efe221f8c7f
+msgid "Action link opening the **Digest Emails** list view."
+msgstr "Actielink die de lijstweergave **Samenvattingsmails** opent."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 129a091d0f074fc9b5b5cf7e15088024
+msgid "**Google Maps**"
+msgstr "**Google Maps**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: aa863bb5a7e846278e781344dbc5b479
+msgid "Checkbox enabling dynamic Google Maps previews in email templates."
+msgstr ""
+"Selectievakje dat dynamische Google Maps-voorvertoningen in e-mailsjablonen "
+"inschakelt."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: c68cfc01d3624ea1b102d0ad7aab8695
 msgid "**Restrict Template Rendering**"
 msgstr "**Sjabloonweergave beperken**"
 
-#: ../../docs/General 578bd2f4b90841f5bf053e5ba52fb595
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid "Restricts mail template editing and QWEB placeholder usage."
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: d0fed887ee0247ed8bcd059737f51ef4
+msgid "Checkbox restricting mail template editing and QWEB placeholder usage."
 msgstr ""
-"Beperkt het bewerken van e-mailsjablonen en het gebruik van QWEB-tijdelijke "
-"aanduidingen."
+"Selectievakje dat het bewerken van e-mailsjablonen en het gebruik van "
+"QWEB-tijdelijke aanduidingen beperkt."
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: ec84fcba3b3f43f9b928cb5b585b9785
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ac849cb9524c4b44929f8a571ae76d12
 msgid "**Show Aliases in Mail Tracking**"
-msgstr "**Aliassen tonen in e-mailtracking**"
+msgstr "**Show Aliases in Mail Tracking**"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: ed74e78f1a5d4ba1bb2d5572350bc293
-msgid "Displays mail aliases inside email tracking records."
-msgstr "Toont e-mailaliassen in e-mailtrackingrecords."
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 689ede4811a2455c8ae00b2d9f4b1224
+msgid "Checkbox displaying mail aliases inside email tracking records."
+msgstr "Selectievakje dat e-mailaliassen weergeeft in e-mailtrackingrecords."
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: ec220f806b934fd3a45b5877fd74b7c2
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: abc708eeacbe43239549ca29835b3600
 msgid "**Max age in days of mail tracking email records**"
-msgstr "**Maximale bewaartermijn in dagen voor e-mailtrackingrecords**"
+msgstr "**Max age in days of mail tracking email records**"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: c864179718274a9f9359878bfb81fca1
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: fc0e78aa3fca4991afc5d3d9802a4255
 msgid ""
-"Positive integer controlling automatic deletion of old mail tracking records"
-" to reduce database size."
+"Positive integer controlling automatic deletion of old mail tracking "
+"records to reduce database size."
 msgstr ""
-"Positief geheel getal dat het automatisch verwijderen van oude "
+"Positief geheel getal dat de automatische verwijdering van oude "
 "e-mailtrackingrecords regelt om de databasegrootte te beperken."
 
-#: ../../docs/General 793e28ca40764b5c922b700ef0fa8354
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid "**Name / Applies to / Subject (Email Templates)**"
-msgstr "**Naam / Van toepassing op / Onderwerp (E-mailsjablonen)**"
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:47
+#: 042f9b7dc9e34d4dbb974a5fd0c415e2
+msgid "2.2 Email Templates — List View & Header"
+msgstr "2.2 E-mailsjablonen — Lijstweergave en koptekst"
 
-#: ../../docs/General 0078f4f2e4ea40e1b3d1fa171a490d24
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: a4c327da86694ffd9c717aa970b6cd2a
+msgid "**+ New**"
+msgstr "**+ Nieuw**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: e535eb759d6a4080804cdb3b7d6fc86b
+msgid "Button in the **Email Templates** list view to create a new template."
+msgstr "Knop in de lijstweergave **E-mailsjablonen** om een nieuw sjabloon aan te maken."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 35254f1c33b740de831c25e0631cb297 581200cb45124cf3a349c864a5d7ec37
+msgid "**Name**"
+msgstr "**Naam**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: bdbd3c8fd7494c72a463e63af0133940
+msgid "Unique name identifying the email template."
+msgstr "Unieke naam ter identificatie van het e-mailsjabloon."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: c35786bcf7a1489db6b71225de168e92
+msgid "**Applies to**"
+msgstr "**Heeft betrekking op**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: f695b1502138423a8a34699214944f0c
 msgid ""
-"Identifies the template name, target model *(e.g., `Calendar Attendee "
-"Information`)*, and dynamic subject line."
+"Target model associated with the template *(e.g., `Calendar Attendee "
+"Information`)*."
 msgstr ""
-"Identificeert de sjabloonnaam, het doelmodel *(bijv. `Calendar Attendee "
-"Information`)* en de dynamische onderwerpregel."
+"Doelmodel dat aan het sjabloon is gekoppeld *(bijv. `Calendar Attendee "
+"Information`)*."
 
-#: ../../docs/General 2b4dc04df5224734ade7d24c3f5f27c3
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid "**Content / Attachments**"
-msgstr "**Inhoud / Bijlagen**"
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 06c9d3c739ab44ac8949c187feb7b1dd 3acffd0371004dff915cc902f1b1aaf0
+msgid "**User**"
+msgstr "**Gebruiker**"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: a79ffbeaeadf4dd8be861c330683df5b
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 07e6310dc3994b869cdcdc3867f7edbf
 msgid ""
-"Rich-text email body supporting `/field` dynamic placeholders and attached "
-"files."
+"Owning user displayed in the list view *(empty when shared with all "
+"users)*."
 msgstr ""
-"Opgemaakte e-mailtekst met ondersteuning voor dynamische `/field`-tijdelijke"
-" aanduidingen en bijgevoegde bestanden."
+"Bovenliggende gebruiker weergegeven in de lijstweergave *(leeg wanneer "
+"gedeeld met alle gebruikers)*."
 
-#: ../../docs/General 061cb89225ec41e68a38e43fe168d3f5
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 20bdf797cc764df1a572b74bcd8e74ef ce31e66fb25b4110ba48b49eeda1f67b
+msgid "**Template Description**"
+msgstr "**Template beschrijving**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: b4db5a01007544909c0342e7c8661083
+msgid "Summary of when and why the template is sent."
+msgstr "Samenvatting van wanneer en waarom het sjabloon wordt verzonden."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 70de71a2d51e4ff5a39a467318b9f13a ff6aa1be7e5f4aed99c0658962b3b6ec
+msgid "**Subject**"
+msgstr "**Onderwerp**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: b3115c18fba645a18fe778df379495d0
+msgid "Dynamic email subject line supporting placeholder expressions."
+msgstr "Dynamische e-mailonderwerpregel die tijdelijke aanduidingen ondersteunt."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 71f8700d09374cae9ef8a589aff336f8
+msgid "**Preview**"
+msgstr "**Voorbeeld**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: fe23fee1b50b4910a5c1bbe99a33e2c1
+msgid "Top action button opening the **Template Preview** modal."
+msgstr "Bovenste actieknop die het modale venster **Sjabloon voorbeeld** opent."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 33503a5ecb6f4bc9a0c9fbb89115ef5b
+msgid "**Reset Template**"
+msgstr "**Sjabloon resetten**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 92bb8dda14e8466a9f6ddfe4c9cc9ffd
+msgid "Top action button restoring the template to its default state."
+msgstr "Bovenste actieknop die het sjabloon terugzet naar de standaardstatus."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: a93f636464174862b0d15e1bd4755de8
+msgid "**Add Context Action**"
+msgstr "**Contextactie toevoegen**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: cba079528eae4e2fa75322363d0468ba
+msgid "Top action button adding a contextual shortcut on the target model."
+msgstr "Bovenste actieknop die een contextuele snelkoppeling toevoegt aan het doelmodel."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:61
+#: a6ddb97cb2ac4dac9ab7995e9972afa0
+msgid "2.3 Email Template — Content Tab"
+msgstr "2.3 E-mailsjabloon — Tabblad Inhoud"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: fbd18b25c43e4923a0197dcf4f382a4c
+msgid "**Body**"
+msgstr "**Inhoud**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 2f3cc94e768b4c67b4d5d9db8177da48
 msgid ""
-"**From / Default recipients / To (Emails) / To (Partners) / Cc / Reply To / "
-"Scheduled Send Date**"
+"Rich-text email body editor supporting `/field` dynamic placeholders and "
+"interactive action buttons."
 msgstr ""
-"**Van / Standaard ontvangers / Aan (E-mails) / Aan (Relaties) / Cc / "
-"Antwoorden aan / Geplande verzenddatum**"
+"Rich-text editor voor de e-mailinhoud met ondersteuning voor dynamische "
+"tijdelijke aanduidingen via `/field` en interactieve actieknoppen."
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: aad98949be194c6e8597738629e404b5
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 8323be08a2bc4c729830403bfbc9588d
+msgid "**Attachments**"
+msgstr "**Bijlagen**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 01ef9fc7bc084b298e6ce52404c13624
+msgid "Attaches static files directly to outgoing template dispatches."
+msgstr "Voegt statische bestanden rechtstreeks toe aan uitgaande sjabloonverzendingen."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:68
+#: 07fb940245854c4c9a3185247e2bed67
+msgid "2.4 Email Template — Email Configuration Tab"
+msgstr "2.4 E-mailsjabloon — Tabblad E-mail instellingen"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 59462261240443d3b5f34e4a24af875f cbf1a1aff4314a968c2537e58f770251
+msgid "**From**"
+msgstr "**Van**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 9789477b0acc45b9adcd02e0f6fdd502
+msgid "Expression defining the sender email address."
+msgstr "Expressie die het e-mailadres van de afzender definieert."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 641067aebc1c4b00bac4e8d252e320a0
+msgid "**Default recipients**"
+msgstr "**Standaard ontvangers**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: cc0f88d84be04d8abc9a37b50825bb0e
+msgid "Checkbox toggling default recipient routing for the target record."
+msgstr ""
+"Selectievakje voor het in- of uitschakelen van standaardontvangerroutering "
+"voor het doelrecord."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: a7296232f75f4e798b21f1498171e01d
+msgid "**To (Emails)**"
+msgstr "**Aan (e-mails)**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 234ca46c460d4984986b5da63a36a3e4
+msgid "Dynamic expression specifying comma-separated recipient email addresses."
+msgstr ""
+"Dynamische expressie die door komma's gescheiden e-mailadressen van "
+"ontvangers specificeert."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: cd384f1840fc47479bf6a4e0f9ba0b6c
+msgid "**To (Partners)**"
+msgstr "**Aan (Partners)**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 6a43a3ef4c3a4add8fa19e427369f9a7
+msgid "Dynamic expression specifying recipient partner records."
+msgstr "Dynamische expressie die ontvangende relatierecords specificeert."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 7c4e171e43bd4f7e881292d79dc14e4c
+msgid "**Cc**"
+msgstr "**CC**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 3fd332792fb74f77bd088af505329e45
+msgid "Comma-separated carbon copy recipient email addresses."
+msgstr "Door komma's gescheiden e-mailadressen van CC-ontvangers."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 0a66b929c72c492f8e49e21d65d093d4
+msgid "**Reply To**"
+msgstr "**Antwoorden naar**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: f4214cfa19324dbfbac919c4318b8d23
+msgid "Email address to which replies are redirected when sending emails in mass."
+msgstr ""
+"E-mailadres waarnaar antwoorden worden doorgestuurd bij het verzenden van "
+"bulk-e-mails."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 4f7eb4d8a72b436790078a433a2d3a8f
+msgid "**Scheduled Send Date**"
+msgstr "**Geplande verzenddatum**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 551eee77f3b24249a0e4f8e246e32f94
+msgid "Optional expression or date scheduling delayed email delivery."
+msgstr "Optionele expressie of datum voor het plannen van uitgestelde e-mailbezorging."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:80
+#: aae11b84b06b443fb0749eecce8ab6c8
+msgid "2.5 Email Template — Settings Tab"
+msgstr "2.5 E-mailsjabloon — Tabblad Instellingen"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 2bb6fff943c64e8f8d4d02b0147f322f
+msgid "**Language**"
+msgstr "**Taal**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 42f3106502724a68b2a2971700d7fe7f
+msgid "Recipient language expression *(e.g., `{{ object.partner_id.lang }}`)*."
+msgstr "Taalexpressie van de ontvanger *(bijv. `{{ object.partner_id.lang }}`)*."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: b343085d55a14734b119db8fdb5ec628
+msgid "**Outgoing Mail Server**"
+msgstr "**Uitgaande e-mailserver**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: b1d1ea899d8d44c2a392bd837712637b
+msgid "Dedicated outgoing mail server relay used for this template."
+msgstr "Specifieke uitgaande mailserver-relay die voor dit sjabloon wordt gebruikt."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 429e2728266546cf86991034917e73cd
+msgid "**Auto Delete**"
+msgstr "**Automatisch wissen**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: b1e93a66a69041f4a03149a5ccee94f6
+msgid "Checkbox controlling automatic deletion of queued emails after sending."
+msgstr ""
+"Selectievakje dat automatische verwijdering van e-mails in de wachtrij na "
+"verzending regelt."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 00d8c8bfc03546c9a3e126f1b2c3ab51
+msgid "**Dynamic Reports**"
+msgstr "**Dynamische rapportages**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 56ab95306a884c4b89508c173f1b5555
+msgid "Selects generated PDF reports to attach automatically to outgoing emails."
+msgstr ""
+"Selecteert gegenereerde PDF-rapporten om automatisch aan uitgaande e-mails "
+"toe te voegen."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: c019b38cf32a41a8a3b978b8e50ee7b2
+msgid "Owning user *(shared with all users when empty)*."
+msgstr "Eigenaar *(gedeeld met alle gebruikers als dit leeg is)*."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 17d7e782f09d4486ab043224e314e9e6
+msgid "Internal description explaining the template's purpose."
+msgstr "Interne beschrijving die het doel van het sjabloon uitlegt."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:91
+#: 9df3a33ec4b24ab79fe8b7add2a7c235
+msgid "2.6 Email Template — Preview Dialog"
+msgstr "2.6 E-mailsjabloon — Dialoogvenster Voorbeeld"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: f397d2d4bca545489e55b00284a1ac2b
+msgid "**Test Record**"
+msgstr "**Testrecord**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 18ca9c49836f41c0a8d8d7db10b9d995
+msgid "Dropdown selecting a sample record to populate dynamic template fields."
+msgstr ""
+"Keuzelijst voor het selecteren van een voorbeeldrecord om dynamische "
+"sjabloonvelden te vullen."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 7cebaa8e16e24bd781be0fbb3ef5a00c
+msgid "**Force a Language**"
+msgstr "**Taal forceren**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 53f10e6ae323487495de45eb6cdfc4a6
+msgid "Dropdown overriding the preview language."
+msgstr "Keuzelijst om de taal van het voorbeeld te overschrijven."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 72bbb0ef7d7643ee9e149f69a5ec8c28
+msgid "Rendered email subject line in the preview."
+msgstr "Weergegeven e-mailonderwerpregel in het voorbeeld."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 68955d4c45ed45e29e4beb807ed0e759
+msgid "Rendered sender address in the preview."
+msgstr "Weergegeven afzenderadres in het voorbeeld."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 908626385e424be1985a6201ef1341e9
+msgid "**Recipients**"
+msgstr "**Ontvangers**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 4ce6aa817de044f28117ee8487ee58b6
+msgid "Rendered recipient list in the preview."
+msgstr "Weergegeven lijst met ontvangers in het voorbeeld."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: b14cce47edc5456786967cee05b334d5
+msgid "**Attachment**"
+msgstr "**Bijlage**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 30c0b26e3a3c4333a83ce612d3ee198c
 msgid ""
-"Configures sender expression, default recipient routing, email/partner "
-"recipients, carbon copies, reply-to address, and scheduled sending under "
-"**Email Configuration**."
+"Preview of any attachments included with the email *(with **Close** "
+"button)*."
 msgstr ""
-"Configureert afzenderexpressie, standaard ontvangerroutering, e-mail"
-"-/relatie-ontvangers, kopieën (Cc), antwoordadres en geplande verzending "
-"onder **E-mailconfiguratie**."
+"Voorbeeld van eventuele bijlagen bij de e-mail *(met de knop **Afsluiten**)*."
 
-#: ../../docs/General 4405604b33d74c9d8b3416de278d036c
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:102
+#: bb39b05281434db7a116810ca6d20090
+msgid "2.7 Digest Emails — Header & KPIs Tab"
+msgstr "2.7 Samenvattingsmails — Koptekst en tabblad KPIs"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: cf80c93adeac4551a59930e636c6c64d
+msgid "**Send Now**"
+msgstr "**Nu verzenden**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 7e8333b47e444c6bbbaaaf855565fe4f
+msgid "Top action button triggering an immediate digest dispatch."
+msgstr "Bovenste actieknop die een directe verzending van de samenvatting start."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ac028c2e70d8488dac50e083e746fbe6
+msgid "**Deactivate**"
+msgstr "**Deactiveren**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 7d6fa48004464242a8efdae48d357f41
+msgid "Top action button deactivating the scheduled digest."
+msgstr "Bovenste actieknop die de geplande samenvatting deactiveert."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: cd6712015c0540a5bbf28d15c8eb5ec2
+msgid "**Status**"
+msgstr "**Status**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: d0e8df7b489f4303885661b702974b34
+msgid "Current activation state of the digest *(e.g., `Activated`)*."
+msgstr "Huidige activeringsstatus van de samenvatting *(bijv. `Activated`)*."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 2a24ba0e5e164fe3a0e4dcb253990c31
+msgid "**Title**"
+msgstr "**Titel**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: f13eb5b8d4d74c9b9e43e0a54fcf3a6a
+msgid "Column displaying the digest name in the **Digest Emails** list view."
+msgstr "Kolom met de naam van de samenvatting in de lijstweergave **Samenvattingsmails**."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 4e2a975bcf8d4c489958464eaab19912
+msgid "**Digest Title**"
+msgstr "**Titel samenvatting**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 98e3d0e4b792452688eda4500a9506e5
 msgid ""
-"**Language / Outgoing Mail Server / Auto Delete / Dynamic Reports / User / "
-"Template Description**"
+"Name of the digest email on the form header *(e.g., `Your Weekly "
+"Digest`)*."
 msgstr ""
-"**Taal / Uitgaande e-mailserver / Automatisch verwijderen / Dynamische "
-"rapportages / Gebruiker / Sjabloonbeschrijving**"
+"Naam van de samenvattings-e-mail in de formulierkop *(bijv. `Your Weekly "
+"Digest`)*."
 
-#: ../../docs/General 13245e22667b4ecebc889fddbeb8b66f
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 566afd0dc5cf479b9ed036ac349e72e4
+msgid "**Periodicity**"
+msgstr "**Frequentie**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: beab7b0b4dab4d298a4e5dcdc88111c9
+msgid "Dispatch frequency (`Daily`, `Weekly`, `Monthly`, or `Quarterly`)."
+msgstr "Verzendfrequentie (`Dagelijks`, `Wekelijks`, `Maandelijks` of `Per kwartaal`)."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 17ef5dfa7868470992c2bfaab2223a20
+msgid "**Next Mailing Date**"
+msgstr "**Volgende verzenddatum**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: c632c543723640d48762abb6ffe99097
+msgid "Scheduled date of the next automatic digest dispatch."
+msgstr "Geplande datum van de volgende automatische verzending van de samenvatting."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: f31afbe1ef0a4b84abd5691db182e433
+msgid "**Connected Users**"
+msgstr "**Verbonden gebruikers**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: e9f4b704b5e24338ab9d58989b1c969d
+msgid "KPI checkbox under **General** tracking active connected users."
+msgstr "KPI-selectievakje onder **Algemeen** dat actieve verbonden gebruikers bijhoudt."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 9be979f4e0b04b1eb01554519f7df630
+msgid "**Messages Sent**"
+msgstr "**Verzonden berichten**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 3ae56f4fc7d644259cee0474a7f1420d
+msgid "KPI checkbox under **General** tracking sent messages."
+msgstr "KPI-selectievakje onder **Algemeen** dat verzonden berichten bijhoudt."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: e2b6894cb0d54acd8d62c76e0d3079be
+msgid "**All Sales**"
+msgstr "**Alle verkopen**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: edd98ebe5c9948bb9380a62903718932
+msgid "KPI checkbox under **Sales** tracking total sales volume."
+msgstr "KPI-selectievakje onder **Verkoop** dat het totale verkoopvolume bijhoudt."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 6b8043bcd8a34316accf923e1156cc11
+msgid "**eCommerce Sales**"
+msgstr "**E-commerceverkopen**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 92769e8e2b744170a8bb1939ef79b42e
+msgid "KPI checkbox under **Sales** tracking online store sales."
+msgstr "KPI-selectievakje onder **Verkoop** dat de verkopen via de webshop bijhoudt."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 272dd605393e4e949aa6f24d52f99f1e
+msgid "**New Leads**"
+msgstr "**Nieuwe leads**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 9494892ff5444dd88d2d17ffb3ffb20a
+msgid "KPI checkbox under **CRM** tracking newly created leads."
+msgstr "KPI-selectievakje onder **CRM** dat nieuw aangemaakte leads bijhoudt."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: e6bb559d741c44b9954b7fdd91971ebf
+msgid "**Opportunities Won**"
+msgstr "**Gewonnen verkoopkansen**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 49343b5064824bce92617619fead1f29
+msgid "KPI checkbox under **CRM** tracking won opportunities."
+msgstr "KPI-selectievakje onder **CRM** dat gewonnen verkoopkansen bijhoudt."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 8047ebd4664f45debc6577542665723d
+msgid "**Revenue**"
+msgstr "**Omzet**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 636908d6e48441308ddfa78b43ec93a1
+msgid "KPI checkbox under **Invoicing** tracking invoiced revenue."
+msgstr "KPI-selectievakje onder **Facturatie** dat de gefactureerde omzet bijhoudt."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 5bddc613c7814a78b512577f652b1082
+msgid "**Open Tasks**"
+msgstr "**Openstaande taken**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 32be8ee6a5a04305a9f0fbe76ec475c2
+msgid "KPI checkbox under **Project** tracking open project tasks."
+msgstr "KPI-selectievakje onder **Project** dat openstaande projecttaken bijhoudt."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: b4233e5bf98b4c39af816aee319348e9
+msgid "**New Employees**"
+msgstr "**Nieuwe werknemers**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: bdb7447a1679401181c62f576cae62cb
+msgid "KPI checkbox under **Recruitment** tracking newly hired employees."
+msgstr "KPI-selectievakje onder **Recruitment** dat nieuw aangenomen werknemers bijhoudt."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 9c3a057c8b72433c93aebbea33f855c8
+msgid "**Want to add your own KPIs?**"
+msgstr "**Wil je je eigen KPIs toevoegen?**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 8e00dfb4b3444c97acf351e9162b312c
+msgid "Link under **Custom** for configuring custom digest KPIs."
+msgstr "Link onder **Aangepast** voor het configureren van aangepaste samenvattings-KPI's."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:124
+#: 3a01931e365f41079fa58ff04a4e5197
+msgid "2.8 Digest Emails — Recipients Tab"
+msgstr "2.8 Samenvattingsmails — Tabblad Ontvangers"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: e2e2bdc8ffab4ed8b8bbf1a014b23f8c
+msgid "Recipient name added via **Add a line**."
+msgstr "Naam van de ontvanger toegevoegd via **Regel toevoegen**."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 021708334fba44aab80f7cd72e8d6e27
+msgid "**Email Address**"
+msgstr "**E-mailadres**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 1e32562bab894993a9d4758abb5b1750
+msgid "Recipient email address for scheduled digest dispatches."
+msgstr "E-mailadres van de ontvanger voor geplande verzendingen van samenvattingen."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:133
+#: fe280e72932d4306a1ab45d0816c0e58
 msgid ""
-"Configures recipient language expression, outgoing mail server relay, queue "
-"auto-deletion, attached dynamic reports, owning user, and description under "
-"**Settings**."
+"3. Discuss, Integrations, Performance, Contacts, and Developer Tools "
+"Fields"
 msgstr ""
-"Configureert taalexpressie voor de ontvanger, uitgaande e-mailserver, "
-"automatisch verwijderen uit de wachtrij, bijgevoegde dynamische rapportages,"
-" eigenaar en beschrijving onder **Instellingen**."
+"3. Velden voor Chat, integraties, prestaties, contacten en "
+"ontwikkelaarshulpmiddelen"
 
-#: ../../docs/General 8b9d92042f044c8a8628ac4ece6b704f
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:135
+#: 1334081ac8674824a926200a043a5214
+msgid "3.1 Discuss & Custom ICE Servers"
+msgstr "3.1 Chat en aangepaste ICE-servers"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 5cf3637ca2694bd1b2926bc95c30b996
+msgid "**Activities**"
+msgstr "**Activiteiten**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: c628198ca1b14d8295c60051cb727cd9
+msgid "Section header for global activity configuration."
+msgstr "Sectiekop voor de globale configuratie van activiteiten."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 7eb6be7005d5431c8ecfde7703c30b7f
+msgid "**Activity Types**"
+msgstr "**Activiteitensoorten**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 59aebaa1701348aa86f1726f274302d2
+msgid "Action link opening global activity type configuration."
+msgstr "Actielink die de globale configuratie van activiteitstypen opent."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 5bc9446237ac40da8fa2aae8db65480a
+msgid "**SFU server**"
+msgstr "**SFU server**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 9868465e8814478988169956abf353ca
 msgid ""
-"**Preview (`Test Record`, `Force a Language`) / Reset Template / Add Context"
-" Action**"
+"Section for Selective Forwarding Unit WebRTC audio and video call "
+"settings."
 msgstr ""
-"**Voorvertoning (`Test Record`, `Force a Language`) / Sjabloon resetten / "
-"Contextactie toevoegen**"
+"Sectie voor instellingen van Selective Forwarding Unit WebRTC-audio- en "
+"videogesprekken."
 
-#: ../../docs/General 3cb7c65dd51d414b9edc4a204599bb1e
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid ""
-"Previews the template against live record data in a chosen language, resets "
-"customizations, or adds a contextual shortcut."
-msgstr ""
-"Toont een voorvertoning van het sjabloon op basis van live recordgegevens in"
-" een gekozen taal, zet aanpassingen terug of voegt een contextuele "
-"snelkoppeling toe."
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 4b46c56662b048fc8705aea3005af815
+msgid "**URL**"
+msgstr "**URL**"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: c2df45b8774a441c939f857ceb54f624
-msgid "**Digest Title / Periodicity / Next Mailing Date (`Send Now`, `Deactivate`)**"
-msgstr ""
-"**Titel van samenvatting / Periodiciteit / Volgende verzenddatum (`Send "
-"Now`, `Deactivate`)**"
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 3805a52b816b41a7b9da41aa62dbc128
+msgid "SFU server endpoint URL under **SFU server**."
+msgstr "Eindpunt-URL van de SFU-server onder **SFU server**."
 
-#: ../../docs/General 8746fd03ddd345d5acf9a22c71324c4b
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid ""
-"Names the digest email, schedules frequency (`Daily`, `Weekly`, `Monthly`, "
-"`Quarterly`), shows next send date, and allows manual dispatch or "
-"deactivation."
-msgstr ""
-"Geeft de samenvattings-e-mail een naam, plant de frequentie (`Daily`, "
-"`Weekly`, `Monthly`, `Quarterly`), toont de volgende verzenddatum en maakt "
-"handmatige verzending of deactivering mogelijk."
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: d06cb6ffaca440c5bd35f8ad553d32de
+msgid "**Key**"
+msgstr "**Sleutel**"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: ee474ccf10a24c52bccb93a41ae278c6
-msgid ""
-"**KPIs (`General`, `CRM`, `Project`, `Sales`, `Invoicing`, `Recruitment`, "
-"`Custom`)**"
-msgstr ""
-"**KPI's (`General`, `CRM`, `Project`, `Sales`, `Invoicing`, `Recruitment`, "
-"`Custom`)**"
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 1589d2a0ddbc49079f53fe279926890b
+msgid "SFU server authentication key under **SFU server**."
+msgstr "Authenticatiesleutel van de SFU-server onder **SFU server**."
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: b25e9b25359b439ab554bfa28facef5e
-msgid "Metric checkboxes included in periodic digest dispatches."
-msgstr ""
-"Selectievakjes voor statistieken die worden opgenomen in periodieke "
-"samenvattingsmails."
-
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: db7313354237457691c365392b29a8f0
-msgid "**Recipients (`Name`, `Email Address`)**"
-msgstr "**Ontvangers (`Name`, `Email Address`)**"
-
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: bd538efa616a43eb98eec9e75fea482c
-msgid "Lists scheduled digest recipients configured on the **Recipients** tab."
-msgstr ""
-"Toont geplande ontvangers van de samenvatting die zijn geconfigureerd op het"
-" tabblad **Ontvangers**."
-
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:44
-#: ab341dee7e684dc48c62aafae5b9cc8b
-msgid "3. Discuss, Integrations, Performance, Contacts, and Developer Tools Fields"
-msgstr ""
-"3. Velden voor Discuss, integraties, prestaties, contacten en "
-"ontwikkelaarshulpprogramma's"
-
-#: ../../docs/General 8eeab9c8d4124ab3ae54374132d3f664
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid "**Activities (`Activity Types`)**"
-msgstr "**Activiteiten (`Activity Types`)**"
-
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: d107bcf435064b5b8d906a31936a6146
-msgid "Opens global activity type configuration."
-msgstr "Opent de globale configuratie van activiteitstypen."
-
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: af057b8c98a645a2a434098e59de2db7
-msgid "**SFU server (`URL`, `Key`)**"
-msgstr "**SFU-server (`URL`, `Key`)**"
-
-#: ../../docs/General 52bb02b5f39f4f149c65d6b83a7671e8
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid ""
-"Selective Forwarding Unit **URL** and **Key** supporting WebRTC audio/video "
-"calls."
-msgstr ""
-"Selective Forwarding Unit **URL** en **Sleutel** ter ondersteuning van "
-"WebRTC audio-/videogesprekken."
-
-#: ../../docs/General 8698dbe5ec3e456bae796ce9a0d43a79
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: b60c38f6ab084e90a6c92d9d29586f30
 msgid "**Use Twilio ICE servers**"
 msgstr "**Twilio ICE-servers gebruiken**"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: cb0c9908ff9f43aeb5871ef842919860
-msgid "Adds Twilio credentials for WebRTC ICE servers."
-msgstr "Voegt Twilio-inloggegevens toe voor WebRTC ICE-servers."
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: af9411be0e1b41f5b3fe02046177a8b4
+msgid "Checkbox enabling Twilio credentials for WebRTC ICE servers."
+msgstr "Selectievakje dat Twilio-inloggegevens inschakelt voor WebRTC ICE-servers."
 
-#: ../../docs/General 7006f97e35e9499fbda163023bd04c1c
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: f8baae546a204758bd4b7f60515b9dbb
+msgid "**Custom ICE server list**"
+msgstr "**Aangepaste ICE-serverlijst**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 6b9638dbdf894db8b48e4c26a8b4d43a
+msgid "Section for configuring custom STUN and TURN WebRTC servers."
+msgstr "Sectie voor het configureren van aangepaste STUN- en TURN WebRTC-servers."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 20ea2c76f8ce4f069926f4b012d16a15
+msgid "**ICE Servers**"
+msgstr "**ICE-servers**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: b4dea143cb594bc6b9204dd44207d7e3
+msgid "Action link opening the **ICE servers** list view."
+msgstr "Actielink die de lijstweergave **ICE-servers** opent."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: d078beaa0df04aff9950d87d28b269b6
+msgid "**Type**"
+msgstr "**Soort**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: dfee675c321848509274e1924f32b634
 msgid ""
-"**Custom ICE server list (`ICE Servers`: `Type`, `URI`, `Username`, "
-"`Credential`)**"
+"ICE server protocol type *(e.g., `stun:`)* in the **ICE servers** list "
+"view."
 msgstr ""
-"**Aangepaste ICE-serverlijst (`ICE Servers`: `Type`, `URI`, `Username`, "
-"`Credential`)**"
+"Protocoltype van de ICE-server *(bijv. `stun:`)* in de lijstweergave **ICE-"
+"servers**."
 
-#: ../../docs/General 54afb695a9cd44f8a0ef58b253010165
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: b3d61363012345aa8792d8fa21cd30cb
+msgid "**URI**"
+msgstr "**URI**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: c3d30e4c4aa742138d5ff518cf6e367f
+msgid "Endpoint URI of the STUN or TURN server."
+msgstr "Eindpunt-URI van de STUN- of TURN-server."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 7e384e0eb339475dadfcb0963c383bf2
+msgid "**Username**"
+msgstr "**Gebruikersnaam**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: d282c5d9e8c840e98f76c93bf7e07288
+msgid "Authentication username for the ICE server."
+msgstr "Authenticatiegebruikersnaam voor de ICE-server."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 7b0c6760dba8468e86ebbdda83d5c588
+msgid "**Credential**"
+msgstr "**Inloggegevens**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 73a980e89436496fb84a3ffee8e3aea6
+msgid "Authentication credential for the ICE server."
+msgstr "Authenticatiegegeven (wachtwoord/token) voor de ICE-server."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: f67395c7533546f9a49fc51e8122ef51
+msgid "**Klipy GIF API key**"
+msgstr "**Klipy GIF API-sleutel**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 375427bf6bb3424e9d0dbb42bbf602c8
 msgid ""
-"Configures custom STUN/TURN WebRTC server endpoints (`stun:`, etc.) and "
-"authentication credentials."
+"API key enabling GIF search in Discuss *(replacing retired Tenor GIF "
+"keys)*."
 msgstr ""
-"Configureert aangepaste STUN/TURN WebRTC-servereindpunten (`stun:`, enz.) en"
-" authenticatiegegevens."
+"API-sleutel die het zoeken naar GIF's in Chat inschakelt *(ter "
+"vervanging van verouderde Tenor GIF-sleutels)*."
 
-#: ../../docs/General 352e9c1095bd442685b9232ec118eea5
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid "**Klipy GIF API key / Klipy GIF content filter / Klipy GIF limits**"
-msgstr "**Klipy GIF API-sleutel / Klipy GIF-inhoudsfilter / Klipy GIF-limieten**"
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 3f5aaef91fd34284bb6ea0f2012a1d7c
+msgid "**Klipy GIF content filter**"
+msgstr "**Klipy GIF inhoudsfilter**"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: d29095f9b8eb499db49ed22b536449d3
-msgid ""
-"Configures the Klipy GIF API key *(replacing retired Tenor GIF keys)*, "
-"content filter *(e.g., `Low`)*, and maximum GIF fetch limit."
-msgstr ""
-"Configureert de Klipy GIF API-sleutel *(ter vervanging van verouderde Tenor "
-"GIF-sleutels)*, inhoudsfilter *(bijv. `Low`)* en maximale limiet voor het "
-"ophalen van GIF's."
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: bece38ddc36e462183e184470cedd4f1
+msgid "Content filter level applied to GIF search results *(e.g., `Low`)*."
+msgstr "Niveau van het inhoudsfilter toegepast op GIF-zoekresultaten *(bijv. `Low`)*."
 
-#: ../../docs/General 8e84df8827f64e8cbb7bab5e1e5aabd7
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: c2aae2e6731e43498adbb3738d63d291
+msgid "**Klipy GIF limits**"
+msgstr "**Klipy GIF limieten**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 8650ce2ea14e4f02bc998110cc86fc1d
+msgid "Maximum number of GIFs fetched per query *(default: `8`)*."
+msgstr "Maximaal aantal opgehaalde GIF's per zoekopdracht *(standaard: `8`)*."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 203344eddba244c0920255b75151c6d8
 msgid "**Message Translation**"
 msgstr "**Berichtvertaling**"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: a0dadea25456489e95a9cc4d36744370
-msgid "Paste a Google Translate API key to enable chat message translation."
-msgstr ""
-"Plak een Google Translate API-sleutel om het vertalen van chatberichten in "
-"te schakelen."
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 14b5e5a2cc034166aa5218e8b7162e96
+msgid "Google Translate API key enabling real-time chat message translation."
+msgstr "Google Translate API-sleutel voor realtime vertaling van chatberichten."
 
-#: ../../docs/General 935d0bc8c9b0479ab546d5218fd51c8f
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid "**Web App Name (Progressive Web App)**"
-msgstr "**Webapp-naam (Progressive Web App)**"
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:156
+#: 21877b114089467cb736d426b0cc258b
+msgid "3.2 Progressive Web App, Integrations & Performance"
+msgstr "3.2 Progressieve Web App, integraties en prestaties"
 
-#: ../../docs/General 497f46c763b04526a2e0af04da76f221
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 66cb69a2dc484221a863105b05883373
+msgid "**Web App Name**"
+msgstr "**Web App Naam**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 6349130751b742dc92d2cf53ad681712
 msgid ""
-"Sets the application name *(e.g., `CURQ`)* used when CURQ is installed "
-"through the browser."
+"Application name *(e.g., `CURQ`)* used when CURQ is installed through the"
+" browser under **Progressive Web App**."
 msgstr ""
-"Stelt de applicatienaam *(bijv. `CURQ`)* in die wordt gebruikt wanneer CURQ "
-"via de browser wordt geïnstalleerd."
+"Applicatienaam *(bijv. `CURQ`)* die wordt gebruikt wanneer CURQ via de "
+"browser wordt geïnstalleerd onder **Progressieve Web App**."
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: e41c0953f1c24151a1a8893dac88530b
-msgid "**Google Authentication (Integrations)**"
-msgstr "**Google-authenticatie (Integraties)**"
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 139b999c4e3542aaa6d9d17a6652dd2f
+msgid "**Google Authentication**"
+msgstr "**Google Authenticatie**"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: f4272f9495154368b1e899a9b67b752f
-msgid "Allows users to sign in with their Google account."
-msgstr "Staat gebruikers toe om in te loggen met hun Google-account."
-
-#: ../../docs/General 05a4369b546d49fea61eb7d077445ad6
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid "**Profiling enabled until (Performance)**"
-msgstr "**Profilering ingeschakeld tot (Prestaties)**"
-
-#: ../../docs/General 745492a852c2487d99344f489cbd94c1
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: e86d4b0fb2fb49628f69b89b54e775bf
 msgid ""
-"Temporarily activates the performance profiling tool *(may impact "
-"performance while active)*."
+"Checkbox allowing users to sign in with their Google account under "
+"**Integrations**."
 msgstr ""
-"Activeert tijdelijk de tool voor prestatieprofilering *(kan de prestaties "
-"beïnvloeden zolang deze actief is)*."
+"Selectievakje waarmee gebruikers kunnen inloggen met hun Google-account "
+"onder **Integraties**."
 
-#: ../../docs/General 6c4d695b17464a8a9e47714f067e435d
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid "**Send SMS (`Manage Service & Buy Credits`)**"
-msgstr "**Sms verzenden (`Manage Service & Buy Credits`)**"
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: b8301f0618814310ae471b5de84c0f66
+msgid "**Profiling enabled until**"
+msgstr "**Profilering ingeschakeld t/m**"
 
-#: ../../docs/General 500990863b3941ada4f9043d31ff8499
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid "Sends SMS texts to contacts and opens credit/service management."
-msgstr ""
-"Verstuurt sms-berichten naar contactpersonen en opent het beheer voor "
-"credits en services."
-
-#: ../../docs/General 22673a659cb147cda27b77fdc6543a44
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid "**Default External Map (`Map Website`, `Route Map Website`)**"
-msgstr "**Standaard externe kaart (`Map Website`, `Route Map Website`)**"
-
-#: ../../docs/General 431b6b10a93340fc86a11275162a0580
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 12b48a1fb9304dc0acd75f1ce750ee6d
 msgid ""
-"Selects system-wide default map and route map providers *(e.g., "
-"`OpenStreetMap`)*."
+"Expiration timestamp temporarily activating the performance profiling "
+"tool under **Performance** *(may impact performance while active)*."
 msgstr ""
-"Selecteert systeembrede standaardproviders voor kaarten en routekaarten "
-"*(bijv. `OpenStreetMap`)*."
+"Vervaltijdstip dat de prestatieprofileringstool tijdelijk activeert onder "
+"**Prestaties** *(kan de prestaties beïnvloeden zolang deze actief is)*."
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: ba0487bd5e7b4525bddd52c9817064e3
-msgid "**CURQ IAP (`View My Services`)**"
-msgstr "**CURQ IAP (`View My Services`)**"
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:164
+#: c85cb60c5af44c8a871747b26be4c03b
+msgid "3.3 Contacts Utilities"
+msgstr "3.3 Hulpmiddelen voor contacten"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: c2038cc387fd4538a61e674864eb46d2
-msgid "Views active CURQ In-App Purchase services and recharges credits."
-msgstr ""
-"Toont actieve CURQ In-App Purchase-services en maakt het opwaarderen van "
-"credits mogelijk."
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 80959f1a672c4dab881b3903278e6439
+msgid "**Send SMS**"
+msgstr "**SMS verzenden**"
 
-#: ../../docs/General 504a2f58eb014c48bbab6a0ccdc422e4
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-msgid "**Developer Tools**"
-msgstr "**Ontwikkelaarshulpprogramma's**"
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: b10b4197468643ca85185446fe251885
+msgid "Section for sending SMS text messages to contacts."
+msgstr "Sectie voor het verzenden van sms-berichten naar contactpersonen."
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
-#: bcb546064c8e49e997c8bcea19e44871
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: de6dd9a462eb4e608467aba1789a7750
+msgid "**Manage Service & Buy Credits**"
+msgstr "**Dienst beheren & credits kopen**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 011e65300ff343ae8ccca56a2594d990
+msgid "Action link to manage SMS services and purchase credits."
+msgstr "Actielink om sms-diensten te beheren en tegoed aan te schaffen."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 344a74a5df0849d28cbb6a1411cc74bc
+msgid "**Map Website**"
+msgstr "**Kaartwebsite**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: fe3e18a806fd4f4884c769d2873a0a96
 msgid ""
-"Activates `developer mode`, `developer mode (with assets)`, or `developer "
-"mode (with tests assets)`."
+"System-wide default external map provider *(e.g., `OpenStreetMap`)* under"
+" **Default External Map**."
 msgstr ""
-"Activeert `developer mode`, `developer mode (with assets)` of `developer "
-"mode (with tests assets)`."
+"Systeembrede standaard externe kaartprovider *(bijv. `OpenStreetMap`)* "
+"onder **Default External Map**."
 
-#: ../../docs/General 85edf830c89c445dae6da0837396ab52
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:64
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 203c7d0d02d64e27a37e894d02ed6077
+msgid "**Route Map Website**"
+msgstr "**Route Map Website**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 3a8af8b0e66f4f5c9ba2ef880090892f
+msgid ""
+"System-wide default external route map provider *(e.g., `OpenStreetMap`)*"
+" under **Default External Map**."
+msgstr ""
+"Systeembrede standaard externe routekaartprovider *(bijv. "
+"`OpenStreetMap`)* onder **Default External Map**."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: e4411ca2e89841bfadc7fabd0290e69a
+msgid "**CURQ IAP**"
+msgstr "**CURQ IAP**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: e4667a0aebea44b0b56d72864b825416
+msgid "Section for CURQ In-App Purchase services."
+msgstr "Sectie voor CURQ In-App Purchase-diensten."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: ab3a6f32705b45909cfa4745cda62cdd
+msgid "**View My Services**"
+msgstr "**Mijn diensten bekijken**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 1f8ed40b459b44f6be3216843b82aa87
+msgid "Action link to view active IAP services and recharge credits."
+msgstr "Actielink om actieve IAP-diensten te bekijken en tegoed op te waarderen."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:175
+#: bb8412338c394f299c6edda90bf7b563
+msgid "3.4 Developer Tools"
+msgstr "3.4 Ontwikkelaarstools"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 595f12aac7bc480aa6d05b6dcd771e5b
+msgid "**Activate the developer mode**"
+msgstr "**Ontwikkelaarsmodus activeren**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 1e96bf370ad74499963bd7123684de16
+msgid ""
+"Enables technical debug menus, external ID inspections, and model "
+"metadata."
+msgstr ""
+"Schakelt technische debugmenu's, inspecties van externe ID's en "
+"modelmetadata in."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 13a9da662e07485499ff4d806a857a0e
+msgid "**Activate the developer mode (with assets)**"
+msgstr "**Ontwikkelaarsmodus activeren (met assets)**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 363bf79f358547de9a70bba0f37947f1
+msgid ""
+"Enables developer mode with unminified JavaScript and CSS for frontend "
+"debugging."
+msgstr ""
+"Schakelt de ontwikkelaarsmodus in met ongecomprimeerde JavaScript en CSS "
+"voor frontend-debugging."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 0fda77f032c24b2490a792ae71660f68
+msgid "**Activate the developer mode (with tests assets)**"
+msgstr "**Ontwikkelaarsmodus activeren (met test assets)**"
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md
+#: 55c971e43051496fbd0caa5cced0c188
+msgid "Enables developer mode with frontend testing fixtures loaded."
+msgstr "Schakelt de ontwikkelaarsmodus in met geladen frontend-testfixtures."
+
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:185
+#: 16f0e79ddac04b27b0873e6e69dc8e16
 msgid "Related Documentation"
 msgstr "Gerelateerde documentatie"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:66
-#: fd9477ca11aa4cc392c32e4065e9c70a
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:187
+#: 58b3888d36f349ada69b858fb0357e18
 msgid ""
 "[General Settings Configuration](../configurations/01-general-settings-"
 "configuration.md)"
 msgstr ""
-"[Configuratie van algemene instellingen](../configurations/01-general-"
-"settings-configuration.md)"
+"[Configuratie van algemene instellingen](../configurations/01-general-settings-"
+"configuration.md)"
 
-#: ../../docs/General 3a0ac95e83d743e8a6ad53c242d4bdc2
-#: Settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:67
+#: ../../docs/general-settings/settings-and-fields/02-email-discuss-integrations-and-system-field-definitions.md:188
+#: a5c373a1611b4615a1e26b3b148fb898
 msgid ""
-"[Users, Companies, and Security Field Definitions](./01-users-companies-and-"
-"security-field-definitions.md)"
+"[Users, Companies, and Security Field Definitions](./01-users-companies-"
+"and-security-field-definitions.md)"
 msgstr ""
-"[Velddefinities voor gebruikers, bedrijven en beveiliging](./01-users-"
-"companies-and-security-field-definitions.md)"
-
-#~ msgid ""
-#~ "Complete field reference for system "
-#~ "languages, email servers, automated templates,"
-#~ " digest KPIs, WebRTC Discuss infrastructure,"
-#~ " units of measure, third-party "
-#~ "integrations, and developer modes in CURQ"
-#~ " 18 General Settings."
-#~ msgstr ""
-
-#~ msgid "1. Languages & Units of Measure Fields"
-#~ msgstr ""
-
-#~ msgid "Language pack and regional dialect to install into the database."
-#~ msgstr ""
-
-#~ msgid "Selects which active public websites expose the new language switcher."
-#~ msgstr ""
-
-#~ msgid "**Weight**"
-#~ msgstr ""
-
-#~ msgid "System-wide default weight display unit (`Kilograms` or `Pounds`)."
-#~ msgstr ""
-
-#~ msgid "**Volume**"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "System-wide default packaging volume unit"
-#~ " (`Cubic Meters` or `Cubic Feet`)."
-#~ msgstr ""
-
-#~ msgid "**Use Custom Email Servers**"
-#~ msgstr ""
-
-#~ msgid "Routes mail through configured corporate SMTP and IMAP servers."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Mail domain suffix (e.g., `mycompany.com`) "
-#~ "used for inbound record aliases."
-#~ msgstr ""
-
-#~ msgid "**Digest Email**"
-#~ msgstr ""
-
-#~ msgid "Enables scheduled executive KPI summary dispatches."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Limits editing of dynamic QWeb/Jinja email"
-#~ " templates to authorized editors."
-#~ msgstr ""
-
-#~ msgid "**Subject / Body**"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Dynamic email subject line and message "
-#~ "layout supporting placeholder variables."
-#~ msgstr ""
-
-#~ msgid "**From / To / Cc / Reply-To**"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Defines sender, target recipients, carbon "
-#~ "copies, and reply-back address rules."
-#~ msgstr ""
-
-#~ msgid "**Language**"
-#~ msgstr ""
-
-#~ msgid "Locale expression resolving the template language per recipient."
-#~ msgstr ""
-
-#~ msgid "**Outgoing Mail Server**"
-#~ msgstr ""
-
-#~ msgid "Pins this specific template to a dedicated SMTP relay server."
-#~ msgstr ""
-
-#~ msgid "**Auto Delete**"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Automatically deletes sent email queue "
-#~ "records after successful transmission."
-#~ msgstr ""
-
-#~ msgid "**Optional report to attach**"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Generates and attaches a PDF document "
-#~ "*(e.g., Invoice or Quotation)* on send."
-#~ msgstr ""
-
-#~ msgid "**Periodicity & KPIs**"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Digest schedule (`Daily`, `Weekly`, `Monthly`,"
-#~ " `Quarterly`) and KPI metric checkboxes."
-#~ msgstr ""
-
-#~ msgid "3. Discuss, WebRTC ICE Servers, and Integrations Fields"
-#~ msgstr ""
-
-#~ msgid "**Activity Types**"
-#~ msgstr ""
-
-#~ msgid "Opens global activity categories (`Call`, `Meeting`, `Email`, `To-Do`)."
-#~ msgstr ""
-
-#~ msgid "**SFU / Twilio ICE Servers**"
-#~ msgstr ""
-
-#~ msgid "Server URLs and Twilio credentials relaying WebRTC audio/video meetings."
-#~ msgstr ""
-
-#~ msgid "**Custom ICE Server List**"
-#~ msgstr ""
-
-#~ msgid "Registers STUN/TURN URIs, server types, usernames, and credentials."
-#~ msgstr ""
-
-#~ msgid "**Klipy GIF Integration**"
-#~ msgstr ""
-
-#~ msgid "API key, content filter level, and fetch limits for chat GIF search."
-#~ msgstr ""
-
-#~ msgid "Google Translate API key enabling on-demand chat message translation."
-#~ msgstr ""
-
-#~ msgid "**Mail Plugin**"
-#~ msgstr ""
-
-#~ msgid "Enables Outlook and Gmail add-in connectivity with CURQ records."
-#~ msgstr ""
-
-#~ msgid "**Google Images**"
-#~ msgstr ""
-
-#~ msgid "Retrieves product images automatically via barcode API lookups."
-#~ msgstr ""
-
-#~ msgid "**OAuth & LDAP Authentication**"
-#~ msgstr ""
-
-#~ msgid "Enables Single Sign-On (Google, Microsoft) or LDAP directory sign-in."
-#~ msgstr ""
-
-#~ msgid "**Unsplash Image Library**"
-#~ msgstr ""
-
-#~ msgid "Connects Unsplash API credentials for stock media in Website Builder."
-#~ msgstr ""
-
-#~ msgid "**Geolocation**"
-#~ msgstr ""
-
-#~ msgid "Geocodes partner street addresses into latitude/longitude coordinates."
-#~ msgstr ""
-
-#~ msgid "**reCAPTCHA / Cloudflare Turnstile**"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Protects public website forms from "
-#~ "automated bots using site keys and "
-#~ "score thresholds."
-#~ msgstr ""
-
-#~ msgid "**Developer Tools Mode**"
-#~ msgstr ""
-
-#~ msgid "Activates normal developer mode, `with assets`, or `with tests assets`."
-#~ msgstr ""
+"[Velddefinities voor gebruikers, bedrijven en beveiliging](./01-users-companies-"
+"and-security-field-definitions.md)"

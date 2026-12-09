@@ -4,14 +4,13 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: CURQ Documentation 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 15:07+0530\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"POT-Creation-Date: 2026-12-09 10:36+0530\n"
+"PO-Revision-Date: 2026-12-09 10:36+0530\n"
+"Last-Translator: CURQ Translation Team\n"
 "Language: nl\n"
 "Language-Team: nl <LL@li.org>\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -20,763 +19,1477 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.18.0\n"
 
-#: ../../docs/General 54ff9f511ccf4c5985993f95a2b8cfa7
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:1
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:1
+#: ff0b79d588774007b93ab15753be058a
 msgid "Users, Companies, and Security Field Definitions"
 msgstr "Velddefinities voor gebruikers, bedrijven en beveiliging"
 
-#: ../../docs/General 78efac165b85452ab29a1f3d0279cea6
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:3
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:3
+#: 74c8504882474b6c8c6067645e106c4b
 msgid ""
-"Complete field reference for user onboarding, access rights, preferences, "
-"Two-Factor Authentication (2FA), baseline permissions, company profiles, "
-"branches, account spread, document layouts, and email styling in CURQ 18 "
-"General Settings."
+"Complete field reference for user onboarding, access rights, preferences,"
+" Two-Factor Authentication (2FA), baseline permissions, company profiles,"
+" branches, account spread, document layouts, and email styling in CURQ 18"
+" General Settings."
 msgstr ""
 "Volledige veldreferentie voor gebruikersonboarding, toegangsrechten, "
-"voorkeuren, tweefactorauthenticatie (2FA), standaardrechten, "
-"bedrijfsprofielen, vestigingen, rekeningenspreiding, documentopmaak en "
-"e-mailopmaak in Algemene instellingen van CURQ 18."
+"voorkeuren, tweefactorauthenticatie (2FA), basisrechten, bedrijfsprofielen, "
+"vestigingen, rekeningspreiding, documentlay-outs en e-mailopmaak in "
+"Algemene instellingen van CURQ 18."
 
-#: ../../docs/General 165bce9802ac4fe5814ee735d1b3a4d7
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:7
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:7
+#: e42f8e7eecc244c59dd9d02fc73c791b
 msgid "1. Users & Access Control Fields"
 msgstr "1. Velden voor gebruikers en toegangscontrole"
 
-#: ../../docs/General 04da6038f2dc4d6988f84fed706d5569
-#: 380f769f370b469e820988512781fa0a 4cd1bd54acb546fe9ffe81a3cf40ec73
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:9
+#: d50092a04988430bb34c14324946cf6c
+msgid "1.1 General Settings — Users Section"
+msgstr "1.1 Algemeen — Sectie Gebruikers"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 259098f29f6e4eb884616bd3f1d8cb9b 268d7eaee95b4ed5ba2bff66d45afe82
+#: 2ff56cd651ea4d6c9f175a3d857d83ca 4851bd3f398443c595e64ac04f578372
+#: 4a09a9808bb64c6aa2befe6cb551c076 4a78813f668547e9b2bf16da271575ce
+#: 4db4f136e6bb400f96f60ec2cb7e9126 5aebac676897490696516e3bc7758ed2
+#: 7ce971e965404030b33785eef996c27b 7f44d70ab8e7403481c1b9859ea223d2
+#: 8fe483a7c38745ae90ff76339814246b a1b8b04bee004a4c94d2bca00dd7143d
+#: a445ee284d90491eb01b8b6095d56638 e248f9a260e0431a9096152a35873251
+#: e3852f0c8f5c4599aaf07735c26e4f95
 msgid "Field Name"
 msgstr "Veldnaam"
 
-#: ../../docs/General 83094207ea2e4be8be1dd1456c7b1f30
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-#: b0d1650d7d644fc4a6e4a179c6c8be6f bcbe6a503321431992cc989bc19e9f66
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 2482aabf1908494ba8397a01567157fa 3208c41ad2e84fe9a984e5a9afcacf74
+#: 34f46c058311488995631059a27f4f98 354b8072a21e42f5ac00a7398754afc4
+#: 3e478cf3d60f49a89bf590672bb6fcc7 6ec7c8fc77ff4a19883a6ea16c92d2fe
+#: 726b1ea32799441cb0648ab98d44d8b4 754dea9cd52a4c92ada8584a41013f28
+#: 8c501912a90d45cb9689fed7bc8248b6 aa86e9c6068a4be7abd4a1fb01e7f316
+#: b0090fa6999b46d9a277e87de93f986c d290dc220f6944f98bb94b039895110c
+#: dadf7f80b86a43feaf2eca1db1dce7fa eb53da3a20434b299866c1245d52e4df
+#: f80aba53d3ea4b338e557bd523aadb1b
 msgid "Description"
 msgstr "Beschrijving"
 
-#: ../../docs/General 24a14e3a3e4d4798a7f7b72f9e547dc0
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**Invite New Users (`Enter an email` / `Invite`)**"
-msgstr "**Nieuwe gebruikers uitnodigen (`Enter an email` / `Invite`)**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: da849d5f62ef4eafbc6ca595445be7e7
+msgid "**Invite New Users**"
+msgstr "**Nieuwe gebruikers uitnodigen**"
 
-#: ../../docs/General 2cc600f458a14a6892c027186257cb56
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "Email address input and **Invite** action to invite a new user by email."
-msgstr ""
-"Invoerveld voor e-mailadres en de actie **Uitnodigen** om een nieuwe "
-"gebruiker per e-mail uit te nodigen."
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 23f35834da2b479b9414134400e4096d
+msgid "Email address input (`Enter an email`) used to invite a new user."
+msgstr "Invoerveld voor e-mailadres (`Voer een e-mail in`) om een nieuwe gebruiker uit te nodigen."
 
-#: ../../docs/General 6feba93d2bf24d0a8fbd485a68a42611
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**Active Users / Manage Users**"
-msgstr "**Actieve gebruikers / Gebruikers beheren**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 613b7e1b57bc4f5997b3e53cb3c0bc7e
+msgid "**Invite**"
+msgstr "**Uitnodigen**"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-#: d0a471673d8941fd94e484b40e644165
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 2ba9399e82d848b79d09e631f8600c73
 msgid ""
-"Displays the active user count *(e.g., `4 Active Users`)* and opens the user"
-" directory."
+"Action button that sends an onboarding email with an activation link to "
+"the entered address."
 msgstr ""
-"Toont het aantal actieve gebruikers *(bijv. `4 Active Users`)* en opent het "
-"gebruikersoverzicht."
+"Actieknop die een onboarding-e-mail met een activatielink naar het "
+"ingevoerde adres verzendt."
 
-#: ../../docs/General 1ddc4e0be6c64f7f93134443604cc4d8
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**Name / First name / Last name**"
-msgstr "**Naam / Voornaam / Achternaam**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 570369814b864728b8a8bbffb2524e4e
+msgid "**Active Users**"
+msgstr "**Actieve gebruikers**"
 
-#: ../../docs/General 1d89ee597dfc46c2ade171c87ade594b
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "Full display name and given/family name fields shown on the user profile."
-msgstr "Volledige weergavenaam en voor-/achternaamvelden op het gebruikersprofiel."
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 9718178bfcce4b3790fdc7471acd43f4
+msgid "Displays the count of active users *(e.g., `4 Active Users`)*."
+msgstr "Toont het aantal actieve gebruikers *(bijv. `4 Actieve gebruikers`)*."
 
-#: ../../docs/General 8704d32389704e6d9ba025a35a287a6a
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**Login / Email Address**"
-msgstr "**Aanmelding / E-mailadres**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 035fabb0df8d432ea587b6234f80c93d
+msgid "**Manage Users**"
+msgstr "**Gebruikers beheren**"
 
-#: ../../docs/General 0e76f9bb12a94e1989eac69b1584b68a
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "Unique username or email credential used to authenticate into CURQ."
-msgstr ""
-"Unieke gebruikersnaam of e-mailadres dat wordt gebruikt om aan te melden bij"
-" CURQ."
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 03b97471c1a04b2785224336a2cfd75a
+msgid "Opens the full Users directory list view."
+msgstr "Opent de volledige lijstweergave van het gebruikersoverzicht."
 
-#: ../../docs/General 1720a678c10044efaad2c018329d5253
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**Related Partner**"
-msgstr "**Gerelateerde relatie**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:18
+#: e0eba60045ca442eaf8d5e6d858bf041
+msgid "1.2 Users List View"
+msgstr "1.2 Lijstweergave Gebruikers"
 
-#: ../../docs/General 647ac069d380404d9900ceaf2f52c9e4
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "Contact record linked to the user account."
-msgstr "Contactrecord dat is gekoppeld aan het gebruikersaccount."
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 0bf2c426c8df410a98492ef74604b675
+msgid "**+ New**"
+msgstr "**+ Nieuw**"
 
-#: ../../docs/General 719f566158c54c64b971eade7468c935
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**Latest authentication**"
-msgstr "**Laatste authenticatie**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 49f1c66ae2234cb199751705a84bde28
+msgid "Button in the Users list view to create a new user account."
+msgstr "Knop in de lijstweergave Gebruikers om een nieuw gebruikersaccount aan te maken."
 
-#: ../../docs/General 5ee6f5ff649e429894d224bd8efac4a9
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid ""
-"Timestamp of the user's most recent sign-in *(visible in the Users list "
-"view)*."
-msgstr ""
-"Tijdstempel van de meest recente aanmelding van de gebruiker *(zichtbaar in "
-"de lijstweergave Gebruikers)*."
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 976f6895d55442f3a0df0576fee1474f a6838f1ba91f494d8be7b764b73bbd26
+msgid "**Name**"
+msgstr "**Naam**"
 
-#: ../../docs/General 38f48fb4d0de4505a1586c2af7acf90e
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**Status**"
-msgstr "**Status**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 9e7442b649a74e24a96a6b2c4bb85ba1
+msgid "Column displaying the user's full display name."
+msgstr "Kolom met de volledige weergavenaam van de gebruiker."
 
-#: ../../docs/General 373d4c93a69b4fe88642324e26f66f14
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "Account connection state (`Confirmed` or `Never Connected`)."
-msgstr "Verbindingsstatus van het account (`Confirmed` of `Never Connected`)."
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 47d1d473daf24096b7df1fe6002ce330
+msgid "**Login**"
+msgstr "**Login**"
 
-#: ../../docs/General 35378d9b37a34dbe9ce90d97a186cbb2
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**Send Password Reset Instructions**"
-msgstr "**Instructies voor wachtwoordherstel verzenden**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: e23dc088473644a48cabb593d209c8b1
+msgid "Column displaying the user's unique login username."
+msgstr "Kolom met de unieke inlognaam van de gebruiker."
 
-#: ../../docs/General
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-#: c0d2378f3fd04a6ba5d7e46c8f25f200
-msgid "Sends a password reset email directly from the user detail form."
-msgstr ""
-"Verstuurt rechtstreeks vanuit het detailformulier van de gebruiker een "
-"e-mail voor wachtwoordherstel."
-
-#: ../../docs/General
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-#: b2ec8c1ea4724109b061e3019e92234d
-msgid "**Allowed Operating Units / Default Operating Unit**"
-msgstr "**Toegestane Operating Units / Standaard Operating Unit**"
-
-#: ../../docs/General 212ddd6c4b264bb1a41fb2f530639a6f
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid ""
-"Assigns accessible operating units and the user's default operating unit "
-"under the **Access Rights** tab."
-msgstr ""
-"Wijst toegankelijke operating units en de standaard operating unit van de "
-"gebruiker toe onder het tabblad **Toegangsrechten**."
-
-#: ../../docs/General 3fb388735f9b4fddbba63bd821288e57
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**User types**"
-msgstr "**Gebruikerstypen**"
-
-#: ../../docs/General 3de38dde27444abaa043c3286693e8a7
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid ""
-"Sets user classification (`Internal User`, `Portal`, or `Public`) under "
-"**Access Rights**."
-msgstr ""
-"Stelt de gebruikersclassificatie (`Internal User`, `Portal` of `Public`) in "
-"onder **Toegangsrechten**."
-
-#: ../../docs/General 4c95a7770c734a41bbad4b9e7b7901c5
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**Application Roles**"
-msgstr "**Applicatierollen**"
-
-#: ../../docs/General 414daf4a7a974da68e2ee9042a622bb3
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid ""
-"Role assignments per business area (`Sales`, `Services` — *Project, "
-"Timesheets*, `Accounting` — *Accounting, Bank*, `Inventory` — *Inventory, "
-"Purchase*, `Website`, and `Marketing` — *Events*)."
-msgstr ""
-"Roltoewijzingen per bedrijfsonderdeel (`Sales`, `Services` — *Project, "
-"Urenstaten*, `Accounting` — *Boekhouding, Bank*, `Inventory` — *Voorraad, "
-"Inkoop*, `Website` en `Marketing` — *Evenementen*)."
-
-#: ../../docs/General 5687e302bb924c86822586e9528816e8
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: bb4998eb39c3410ea4bc268c47bf9613 e659d190328444fc8e898b1e9c681ed0
 msgid "**Language**"
 msgstr "**Taal**"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-#: f76d73c8becd4666ba99481ef08a4b4b
-msgid "Session display and document translation language *(e.g., `English (US)`)*."
-msgstr "Sessietaal en taal voor documentvertalingen *(bijv. `English (US)`)*."
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 373e8de470a1468598c2d4a8c09699ea
+msgid ""
+"Column displaying the user's active session language *(e.g., `English "
+"(US)`)*."
+msgstr ""
+"Kolom met de actieve sessietaal van de gebruiker *(bijv. `Dutch / Nederlands`)*."
 
-#: ../../docs/General
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-#: eba9966b72954e5c9d0305114f069b98
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 0c548bb06c9a472687ee8963239e55d1
+msgid "**Latest authentication**"
+msgstr "**Laatste authenticatie**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 87f3754909a84c21a43d21da1aa47320
+msgid "Column displaying the timestamp of the user's most recent sign-in."
+msgstr "Kolom met de tijdstempel van de meest recente aanmelding van de gebruiker."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 12f3941d7cf5424a8905c64537f95bb1 235e3cbf350647aeb992d1e457fa43f7
+msgid "**Status**"
+msgstr "**Status**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: cbb6416771d843fbb247f633ba06e541
+msgid ""
+"Column displaying the account connection badge (`Confirmed` or `Never "
+"Connected`)."
+msgstr ""
+"Kolom met de verbindingsstatusbadge van het account (`Confirmed` of `Never "
+"Connected`)."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:29
+#: 6c2879ecbbf94cd4931f628d283d9739
+msgid "1.3 User Form — Header & Smart Buttons"
+msgstr "1.3 Gebruikersformulier — Koptekst en slimme knoppen"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 4b0f3180bcb64bfca0f32ec0e45aaab6
+msgid "**Send Password Reset Instructions**"
+msgstr "**Instructies voor het resetten van wachtwoorden verzenden**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 85818adb7db743f38d247dce627706b0
+msgid "Action button on the user detail form that sends a password reset email."
+msgstr ""
+"Actieknop op het gebruikersdetailformulier die een e-mail voor "
+"wachtwoordherstel verstuurt."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 965efe9ed0c34887b94d8fde91423332
+msgid "**Groups**"
+msgstr "**Groepen**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 26531fd055cd450a80da24990c6911d8
+msgid ""
+"Smart button displaying the number of security groups assigned to the "
+"user."
+msgstr ""
+"Slimme knop die het aantal beveiligingsgroepen toont dat aan de gebruiker "
+"is toegewezen."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 708b37c2be4348d28ea86335394771d7
+msgid "**Access Rights**"
+msgstr "**Toegangsrechten**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 5c0d3857a6414499b7c6b3480782ae7b
+msgid ""
+"Smart button displaying the count of model access rights active for the "
+"user."
+msgstr ""
+"Slimme knop die het aantal actieve modeltoegangsrechten voor de gebruiker "
+"toont."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 1918c486c3f6464281881cee449fc3f4
+msgid "**Record Rules**"
+msgstr "**Recordregels**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 4b2d91625d6f46969b54ae8878617a4b
+msgid ""
+"Smart button displaying the count of record-level security rules applied "
+"to the user."
+msgstr ""
+"Slimme knop die het aantal beveiligingsregels op recordniveau toont dat op "
+"de gebruiker van toepassing is."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 0547ec9468e845e2abceb4efece20bae
+msgid "**Karma**"
+msgstr "**Karma**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 3b3bef16b5b94f8b8e320c055c9f14c5
+msgid "Smart button displaying the user's gamification karma score."
+msgstr "Slimme knop die de gamification-karmascore van de gebruiker toont."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 34c9cedf2a0446d782ed8617ad7dbb57
+msgid "**Employee**"
+msgstr "**Werknemer**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 715bab5232134db0b884d33df684dbe7
+msgid "Smart button linking to the employee record(s) associated with the user."
+msgstr "Slimme knop die linkt naar het/de werknemersrecord(s) gekoppeld aan de gebruiker."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 63ad83bceea74d95ab4e00bf36dca40b
+msgid "Full display name shown in the user form header."
+msgstr "Volledige weergavenaam in de koptekst van het gebruikersformulier."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 092abc798d8143e7ae0e1f4627500621
+msgid "**First name**"
+msgstr "**Voornaam**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 807097396d2e49e08d7825820324f889
+msgid "Given name of the user."
+msgstr "Voornaam van de gebruiker."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 8311f5ee766246b7a3b5462b71590f23
+msgid "**Last name**"
+msgstr "**Achternaam**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: b7f19b490e4b4deba9800c420516fef9
+msgid "Family name of the user."
+msgstr "Achternaam van de gebruiker."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ed62efad6f63452aaed0be28feffecdf fe677cd89bf24cee9ef8e52e495021e0
+msgid "**Email Address**"
+msgstr "**E-mailadres**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 099fd259a2374a2fbfb5c9d247b0d97f
+msgid "Email address or login credential used to authenticate into CURQ."
+msgstr "E-mailadres of inloggegeven dat wordt gebruikt om te authenticeren in CURQ."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: c0193070deb9401cb1936e627b2f7a62 fdcb775ac772452eab5ae9faef4be16a
+msgid "**Related Partner**"
+msgstr "**Gerelateerde partner**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 1925950675f84f89a3526eeeedf9258e
+msgid "Contact record linked to the user account."
+msgstr "Contactrecord dat aan het gebruikersaccount is gekoppeld."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: a20dc1b39cbf4740bb986c03297aa454
+msgid "Status bar in the user form header (`Never Connected` or `Confirmed`)."
+msgstr "Statusbalk in de koptekst van het gebruikersformulier (`Never Connected` of `Confirmed`)."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:46
+#: e092cf1cca1a4f94965e8d4b31127b66
+msgid "1.4 User Form — Access Rights Tab"
+msgstr "1.4 Gebruikersformulier — Tabblad Toegangsrechten"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 0f248ce166544240ba6af0f5d4c7ad68
+msgid "**Allowed Operating Units**"
+msgstr "**Allowed Operating Units**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 6489f06f54354f2782af0790c2b1fe7d
+msgid ""
+"Assigns the operating units the user is permitted to access under "
+"**Operating Units**."
+msgstr ""
+"Wijst de bedrijfseenheden toe waartoe de gebruiker toegang heeft onder "
+"**Bedrijfseenheden**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 3b4fff0d52324bb9bcad585fbc06a48b
+msgid "**Default Operating Unit**"
+msgstr "**Default Operating Unit**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: f116de08562347e3965f1816e3160078
+msgid "Sets the user's default operating unit under **Operating Units**."
+msgstr "Stelt de standaard bedrijfseenheid van de gebruiker in onder **Bedrijfseenheden**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 05ba5a2b804048ea95b76838275e449b
+msgid "**User types**"
+msgstr "**Gebruikerstypes**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: f056180831194b43b1d5834e75bc4e64
+msgid ""
+"Sets user classification (`Internal User`, `Portal`, or `Public`) under "
+"**User Type**."
+msgstr ""
+"Stelt de gebruikersclassificatie in (`Interne gebruiker`, `Portaal` of `Openbaar`) "
+"onder **Gebruikerstypes**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 053ee87408444490bea9375855c3a926
+msgid "**Sales**"
+msgstr "**Verkoop**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 522b21b48e8b43a48468fddab21b88ce
+msgid "Role assignment for the **Sales** application area."
+msgstr "Roltoewijzing voor het applicatiegebied **Verkoop**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: b7085724229b463984f821bb7be314cf
+msgid "**Project**"
+msgstr "**Project**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: e54b0651a33c45c7921b5a77284133d2
+msgid "Role assignment for **Project** under **Services**."
+msgstr "Roltoewijzing voor **Project** onder **Diensten**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: e50337df45fd487aaddfb47353ab1acd
+msgid "**Timesheets**"
+msgstr "**Urenstaten**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: f783f0eba79f4cfea1b604cc55dba023
+msgid "Role assignment for **Timesheets** under **Services**."
+msgstr "Roltoewijzing voor **Urenstaten** onder **Diensten**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 246adcd048574a00b370174c619798c0
+msgid "**Accounting**"
+msgstr "**Boekhouding**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 1e0914e150b14202849ee48cc3f699c6
+msgid "Role assignment for **Accounting** under **Accounting**."
+msgstr "Roltoewijzing voor **Boekhouding** onder **Boekhouding**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 0e8190a02ca045a6a195d7c26b754f5c
+msgid "**Bank**"
+msgstr "**Bank**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 481f138b503e487c8efba8f5e9afb8e3
+msgid "Role assignment for **Bank** under **Accounting**."
+msgstr "Roltoewijzing voor **Bank** onder **Boekhouding**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 96f51fda46be4fc595b2da8477db26dd
+msgid "**Inventory**"
+msgstr "**Voorraad**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: fc68a5594da54d9bb220ce97de40ff78
+msgid "Role assignment for **Inventory** under **Inventory**."
+msgstr "Roltoewijzing voor **Voorraad** onder **Voorraad**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 2a364ebbc3f3410f8c001179c0260015
+msgid "**Purchase**"
+msgstr "**Inkoop**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: cc71d412a0274d1fb05b57a467b944e2
+msgid "Role assignment for **Purchase** under **Inventory**."
+msgstr "Roltoewijzing voor **Inkoop** onder **Voorraad**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 19222a6b649146479d1f2800ab489019 981d143c8d9f4003bea11ff1accc86a3
+msgid "**Website**"
+msgstr "**Website**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 47bfd7aa720c438dba3171e8b559852a
+msgid ""
+"Role assignment for **Website** editing and design *(shown on the Default"
+" User Template and when Website is enabled)*."
+msgstr ""
+"Roltoewijzing voor het bewerken en ontwerpen van **Website** *(getoond op "
+"het standaard gebruikerssjabloon en wanneer Website is ingeschakeld)*."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 7513c9befffb4dba829f3730a13f1e98
+msgid "**Events**"
+msgstr "**Evenementen**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 7fb5b3d2a0f242e487d83aa77711f494
+msgid ""
+"Role assignment for **Events** under **Marketing** *(shown on the Default"
+" User Template and when Events is enabled)*."
+msgstr ""
+"Roltoewijzing voor **Evenementen** onder **Marketing** *(getoond op het "
+"standaard gebruikerssjabloon en wanneer Evenementen is ingeschakeld)*."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:63
+#: 51fa23eb713b4375a8642a65a4f79a68
+msgid "1.5 User Form — Preferences Tab"
+msgstr "1.5 Gebruikersformulier — Tabblad Voorkeuren"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 8b67e9a5721c4910a13f6fd3f5acbad5
+msgid ""
+"Session display and document translation language *(e.g., `English "
+"(US)`)* under **Localization**."
+msgstr ""
+"Taal voor sessieweergave en documentvertaling *(bijv. `Dutch / Nederlands`)* "
+"onder **LOKALISATIE**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 93d52e2437894192bdcfb561ed48702e
 msgid "**Timezone**"
 msgstr "**Tijdzone**"
 
-#: ../../docs/General 24122a76fbc6483aad98ad3f5f499903
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 5bcd17882717492e90592ba7ad38c822
 msgid ""
 "Local timezone *(e.g., `Asia/Calcutta`)* used for calendar events and "
-"timestamps."
+"timestamps under **Localization**."
 msgstr ""
-"Lokale tijdzone *(bijv. `Asia/Calcutta`)* gebruikt voor agenda-afspraken en "
-"tijdstempels."
+"Lokale tijdzone *(bijv. `Europe/Amsterdam`)* die wordt gebruikt voor "
+"agenda-afspraken en tijdstempels onder **LOKALISATIE**."
 
-#: ../../docs/General
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-#: c35fcd71b28046588ed70493e82bc706
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 1dc8f27947564abebec180696e131fe6
 msgid "**Onboarding**"
 msgstr "**Onboarding**"
 
-#: ../../docs/General 09b699a8faee4184813f17a3f1aa3605
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "Toggle controlling onboarding guidance prompts under **Preferences**."
-msgstr "Schakelaar voor onboarding-begeleidingsmeldingen onder **Voorkeuren**."
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 5c0f19445b3e4e809ccb6b2ca2b7424a
+msgid "Toggle controlling onboarding guidance prompts under **Localization**."
+msgstr "Schakelaar voor onboarding-begeleidingsmeldingen onder **LOKALISATIE**."
 
-#: ../../docs/General
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-#: ff71f3548f3a4a2596ea71a3ba907024
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: f8740dbf938943069e31eda9b8ad66d6
 msgid "**Notification**"
 msgstr "**Melding**"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-#: b4d4374336c044d9a3508f8edf416386
-msgid "Sets message delivery mode (`Handle by Emails` or `Handle in CURQ`)."
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 171ab6ce697140d498888dcd5b8f8004
+msgid ""
+"Sets message delivery mode (`Handle by Emails` or `Handle in CURQ`) under"
+" **Localization**."
 msgstr ""
-"Bepaalt de bezorgwijze van meldingen (`Handle by Emails` of `Handle in "
-"CURQ`)."
+"Stelt de bezorgmodus voor berichten in (`Afhandeling via e-mails` of "
+"`Afhandeling in Odoo`) onder **LOKALISATIE**."
 
-#: ../../docs/General 6746edc4f67a446c83ddad68603d3f38
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: aa75bbc0d10e44f5bae303b363f4b8fc
 msgid "**CURQBot Status**"
-msgstr "**CURQBot-status**"
+msgstr "**OdooBot status**"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-#: ee645235ebfb4dd791017f3920791aab
-msgid "Displays the CURQBot onboarding state under **Preferences**."
-msgstr "Toont de onboarding-status van CURQBot onder **Voorkeuren**."
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 7ac8548b39754479a3c8836b8917eabe
+msgid "Displays the CURQBot onboarding state under **Localization**."
+msgstr "Toont de onboarding-status van OdooBot onder **LOKALISATIE**."
 
-#: ../../docs/General 38d2e1efcfdf44839b6ed2de07d38592
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 8df233e2554f4b7b81423a17c1b27cbd
 msgid "**Email Signature**"
-msgstr "**E-mailhandtekening**"
+msgstr "**E-mail handtekening**"
 
-#: ../../docs/General 6209c914802c4d538b3152ad8a70fde7
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "Default signature appended to outgoing emails sent by the user."
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 498913ef71cb43eb9d7a7463dc079e18
+msgid ""
+"Default signature appended to outgoing emails sent by the user under "
+"**Localization**."
 msgstr ""
 "Standaardhandtekening die wordt toegevoegd aan uitgaande e-mails van de "
-"gebruiker."
+"gebruiker onder **LOKALISATIE**."
 
-#: ../../docs/General
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-#: a85a87cb6585437b9d7e211202115a2a
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 8e4aac4d134c4b7da4c46edf40a2b888
 msgid "**Calendar Default Privacy**"
-msgstr "**Standaard privacy van agenda**"
+msgstr "**Standaardprivacy kalender**"
 
-#: ../../docs/General 4e698a592e004a768d0d3134a6625fcf
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 0eb51fc5abc341f0b4be5daf6c96db21
 msgid ""
 "Default visibility *(e.g., `Public`)* for calendar events created by the "
-"user."
+"user under **Localization**."
 msgstr ""
-"Standaard zichtbaarheid *(bijv. `Public`)* voor agenda-afspraken die door de"
-" gebruiker zijn aangemaakt."
+"Standaardzichtbaarheid *(bijv. `Public`)* voor agenda-afspraken die door "
+"de gebruiker zijn aangemaakt onder **LOKALISATIE**."
 
-#: ../../docs/General 848d117b17a0415a9396af5e68236b6d
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**Home Action / Redirect to Home**"
-msgstr "**Startactie / Doorsturen naar startpagina**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 09424be2167242308df0930868218f13
+msgid "**Home Action**"
+msgstr "**Actie beginscherm**"
 
-#: ../../docs/General 9dd1b93a27aa4423ab78f4fff0ebf0e0
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 3cad69e01f0d4e398701f8c53e3c5e70
 msgid ""
-"Configures landing **Home Action** and **Redirect to Home** under **Menus "
-"Customization**."
+"Configures the default landing action after login under **Menu-aanpassing**."
 msgstr ""
-"Configureert de standaard **Startactie** en **Doorsturen naar startpagina** "
-"onder **Menu's aanpassen**."
+"Configureert de standaard startactie na het inloggen onder **AANPASSEN MENU'S**."
 
-#: ../../docs/General 29a58b9105334eceaeeebf2060d84553
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**Map Website / Route Map Website / Start Address for Route Map**"
-msgstr "**Kaartwebsite / Routekaartwebsite / Startadres voor routekaart**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 03d7b8a9d4ef472a8a2521cbac962999
+msgid "**Redirect to Home**"
+msgstr "**Redirect to Home**"
 
-#: ../../docs/General 08d350c0d8af4fcb9225baf70b81d38c
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 9d9a0f87d9934ed8953f96d0a78f5e1e
 msgid ""
-"User-level map provider *(e.g., `OpenStreetMap`)* and starting route address"
-" under **Maps**."
+"Checkbox that redirects the user to their configured Home Action under "
+"**Menus Customization**."
 msgstr ""
-"Kaartprovider op gebruikersniveau *(bijv. `OpenStreetMap`)* en startadres "
-"voor routes onder **Kaarten**."
+"Selectievakje dat de gebruiker doorverwijst naar de geconfigureerde "
+"Actie beginscherm onder **AANPASSEN MENU'S**."
 
-#: ../../docs/General 0977cf2cfdf0420a91a7854506b1fb0a
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**OAuth Provider / OAuth User ID / OAuth Access Token**"
-msgstr "**OAuth-provider / OAuth-gebruikers-ID / OAuth-toegangstoken**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 759b4429b8a6499bab98bd0037389b38
+msgid "**Map Website**"
+msgstr "**Kaartwebsite**"
 
-#: ../../docs/General 2c6d309b2c00400a835b2466bbb8f17b
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 8b254f2c11874901b8a35841cf9c0af6
+msgid "User-level external map provider *(e.g., `OpenStreetMap`)* under **Maps**."
+msgstr ""
+"Externe kaartprovider op gebruikersniveau *(bijv. `OpenStreetMap`)* onder "
+"**KAARTEN**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: b7fb55de1869451cac52497d96a77a84
+msgid "**Route Map Website**"
+msgstr "**Route Map Website**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 2e5efa29a9374a94a966b84711031b0e
 msgid ""
-"External OAuth identity provider binding, user ID, and access token under "
-"the **Oauth** tab."
+"User-level route navigation map provider *(e.g., `OpenStreetMap`)* under "
+"**Maps**."
 msgstr ""
-"Koppeling met externe OAuth-identiteitsprovider, gebruikers-ID en "
-"toegangstoken onder het tabblad **Oauth**."
+"Externe routekaartprovider op gebruikersniveau *(bijv. `OpenStreetMap`)* "
+"onder **KAARTEN**."
 
-#: ../../docs/General 2e154a9083a045e7b871f294fcc864ce
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**TWO-FACTOR AUTHENTICATION / Invite to use 2FA**"
-msgstr "**TWEEFACTORAUTHENTICATIE / Uitnodigen voor 2FA**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: fff04b8cf3b74236a75dd83a01013105
+msgid "**Start Address for Route Map**"
+msgstr "**Start Address for Route Map**"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-#: cef7944f18604884bb42170486fdfd39
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 2552ad1ff0c5465bbca4d145c0632c30
+msgid "Default starting address used for route maps under **Maps**."
+msgstr "Standaard startadres dat wordt gebruikt voor routekaarten onder **KAARTEN**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:80
+#: 6e9939c68fc4412d9f0a7c9e705eedaf
+msgid "1.6 User Form — Oauth Tab"
+msgstr "1.6 Gebruikersformulier — Tabblad Oauth"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: f56f6f6eec224cfeb1b2d4fc4ba5a4c3
+msgid "**OAuth Provider**"
+msgstr "**OAuth Provider**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: c34c6b09ecb84234a7a4c42b7f7b6e35
+msgid "External OAuth identity provider linked to the user account."
+msgstr "Externe OAuth-identiteitsprovider die aan het gebruikersaccount is gekoppeld."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: fdfa2e0478d8436c82dc36d33ef198f9
+msgid "**OAuth User ID**"
+msgstr "**OAuth User ID**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 09c18dcd9787404abbabc2e0f6fa1dfa
+msgid "Unique user identifier returned by the external OAuth provider."
+msgstr "Unieke gebruikers-ID die wordt geretourneerd door de externe OAuth-provider."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 74dae3f2d0d148cca59d9295a48f2e91
+msgid "**OAuth Access Token**"
+msgstr "**OAuth Access Token**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 19d1cc3684d54184ae0ed616fe1f81d5
+msgid "OAuth access token associated with the external identity binding."
+msgstr "OAuth-toegangstoken dat hoort bij de externe identiteitskoppeling."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:88
+#: 2c497dbe32a04b4f9613eff810d79305
+msgid "1.7 User Form — Account Security Tab"
+msgstr "1.7 Gebruikersformulier — Tabblad Accountbeveiliging"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 0603d927c8fb4c05a830b6df160b19d7
+msgid "**TWO-FACTOR AUTHENTICATION**"
+msgstr "**TWEESTAPSVERIFICATIE**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 8a0177062c6247618614025ff5d618c3
 msgid ""
-"Enables mobile authenticator 2FA *(Authy, Google Authenticator, Microsoft "
-"Authenticator)* or sends a 2FA setup invite under **Account Security**."
+"Toggle to enable mobile authenticator 2FA *(Authy, Google Authenticator, "
+"or Microsoft Authenticator)*."
 msgstr ""
-"Schakelt 2FA via een mobiele authenticator *(Authy, Google Authenticator, "
-"Microsoft Authenticator)* in of verstuurt een 2FA-uitnodiging onder "
-"**Accountbeveiliging**."
+"Schakelaar om mobiele authenticator-2FA in te schakelen *(Authy, Google "
+"Authenticator of Microsoft Authenticator)*."
 
-#: ../../docs/General 6e1edcc7740c4a12a546b74ca8dcd76c
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:36
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 13490043c54349de9463ba4b415890e5
+msgid "**Invite to use 2FA**"
+msgstr "**Uitnodigen om 2FA te gebruiken**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 5cea50f101c049a985506534f4d05bbb
+msgid "Button to send a Two-Factor Authentication setup invitation to the user."
+msgstr ""
+"Knop om een uitnodiging voor het instellen van tweefactorauthenticatie naar "
+"de gebruiker te sturen."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:97
+#: 19e58af830d84acf83f7af4ab4c35dd0
 msgid "2. Permissions & Default User Template Fields"
-msgstr "2. Velden voor rechten en het standaard gebruikerssjabloon"
+msgstr "2. Velden voor rechten en standaard gebruikerssjabloon"
 
-#: ../../docs/General 4bea8477741d4e9f94bd8707a574b3d2
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:99
+#: f97f8520022943428c6fc6d6121cf53e
+msgid "2.1 General Settings — Permissions"
+msgstr "2.1 Algemeen — Rechten"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 58d2fd9b3aa94c5bbb118a6152963369
 msgid "**Password Reset**"
-msgstr "**Wachtwoord opnieuw instellen**"
+msgstr "**Wachtwoord resetten**"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-#: fc6225ac83e74402bf890f648e72f8b3
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 75daf57a42cb447eb266175f490ae6cb
 msgid "Enables self-service password reset links directly from the login page."
 msgstr ""
-"Maakt links voor wachtwoordherstel rechtstreeks vanaf de inlogpagina "
-"mogelijk."
+"Schakelt selfservice-links voor wachtwoordherstel rechtstreeks vanaf de "
+"inlogpagina in."
 
-#: ../../docs/General 7a1292f7c19b4449a033045cf9797a90
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 6421713e8e374f40849f41b8f1af4ccf
 msgid "**Default Access Rights**"
 msgstr "**Standaard toegangsrechten**"
 
-#: ../../docs/General 38d2a68a9d0945b58f11541d6da36717
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 29ae105e95bf4563b1864350c14a8691
 msgid ""
-"Applies custom baseline permissions via the **Default User Template** "
-"(`Default Access Rights` link) to newly created users."
+"Checkbox and link applying custom baseline permissions via the **Standaard gebruikerssjabloon**" to newly created users."
 msgstr ""
-"Past aangepaste standaardrechten via het **Standaard gebruikerssjabloon** "
-"(`Default Access Rights`-link) toe op nieuw aangemaakte gebruikers."
+"Selectievakje en link waarmee aangepaste basisrechten via de **Default User Template** worden toegepast op nieuw aangemaakte gebruikers."
 
-#: ../../docs/General 99bbc3c69fd64c8daf309efe1015d973
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**API Keys / Manage API Keys**"
-msgstr "**API-sleutels / API-sleutels beheren**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 802cc978619c40cf9463db9d36738857
+msgid "**API Keys**"
+msgstr "**API keys**"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-#: c2b76aaac0c74625a85ebe999b10581f
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 5000416a3fc2478ea0ccb851396035ab
 msgid ""
-"Allows users to generate API keys for external tools when multi-factor "
-"authentication is enabled, and opens key management."
+"Enables personal API keys so users can access CURQ with external tools "
+"when multi-factor authentication is enabled."
 msgstr ""
-"Staat gebruikers toe om API-sleutels voor externe tools te genereren wanneer"
-" multifactorauthenticatie is ingeschakeld, en opent het sleutelbeheer."
+"Schakelt persoonlijke API-sleutels in zodat gebruikers toegang hebben tot "
+"CURQ met externe hulpmiddelen wanneer multifactorauthenticatie is ingeschakeld."
 
-#: ../../docs/General 217b9960067240d0a491dc337b12a429
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 1e701f58816e4006af25a75661d7f9ba
+msgid "**Manage API Keys**"
+msgstr "**API Keys beheren**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 675bb702bcb2444a9e009eb1da755888
+msgid "Link opening API key management."
+msgstr "Link die het beheer van API-sleutels opent."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 002da0be3dea47c6935b4b485d265ba6
 msgid "**Customers can generate API Keys**"
-msgstr "**Klanten kunnen API-sleutels genereren**"
+msgstr "**Klanten kunnen API Keys genereren**"
 
-#: ../../docs/General 35a4f396720148ac853f5fd9a338435d
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "Allows portal customers to generate their own personal API keys."
-msgstr "Staat portaalklanten toe om hun eigen persoonlijke API-sleutels te genereren."
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 9582546b23344a1b8fa285038f197a16
+msgid ""
+"Checkbox allowing portal customers to generate their own personal API "
+"keys."
+msgstr ""
+"Selectievakje waarmee portaalklanten hun eigen persoonlijke API-sleutels "
+"kunnen genereren."
 
-#: ../../docs/General 94e6cc88ecd34f5cacf15364a08f0135
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 2c5a0f3c6b3d4760aa0795fcfe681c0d
 msgid "**Show Effect**"
-msgstr "**Effect tonen**"
+msgstr "**Effect weergeven**"
 
-#: ../../docs/General 0a81d6571f2f4009b7f6b73702cdc983
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 9a52ed315182460c931e3e963246dfc8
 msgid "Adds celebratory visual feedback to motivate employees."
 msgstr "Voegt feestelijke visuele feedback toe om medewerkers te motiveren."
 
-#: ../../docs/General 34f42b7cbfed4789852a2b9a7eec7075
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:48
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:110
+#: 94982a51df2d4b1bab0f23ae225c9cff
+msgid "2.2 Default User Template"
+msgstr "2.2 Default User Template"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ed398aa7ff124631bc1dadb124249497
+msgid "**Send an Invitation Email**"
+msgstr "**Verzend een uitnodigingsmail**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: a4ccefe5f7a44faf8b440baa2d8d0888
+msgid ""
+"Top action button on the **Default User Template** form for sending "
+"onboarding invitations."
+msgstr ""
+"Bovenste actieknop op het formulier **Default User Template** voor het "
+"verzenden van onboarding-uitnodigingen."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: a25049e29c8845569c16126bd2bc142c
+msgid "**Create employee**"
+msgstr "**Werknemer aanmaken**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 89261c1fbc6b40d9a8fd015cf651d551
+msgid ""
+"Top action button on the **Default User Template** form to generate a "
+"linked employee record."
+msgstr ""
+"Bovenste actieknop op het formulier **Default User Template** om een "
+"gekoppeld werknemersrecord te genereren."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 0814a4fad25349dbaca6ad80eb6f0890
+msgid ""
+"Default template identifier (`default`); its **Access Rights**, "
+"**Preferences**, **Oauth**, and **Account Security** tabs share the same "
+"fields documented in Section 1."
+msgstr ""
+"Standaard sjabloon-ID (`default`); de tabbladen **Toegangsrechten**, "
+"**Voorkeuren**, **Oauth** en **Accountbeveiliging** delen dezelfde velden "
+"als gedocumenteerd in sectie 1."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 5616df2d84d542febd15261335301649
+msgid "Linked partner record (`Default User Template`)."
+msgstr "Gekoppeld relatierecord (`Default User Template`)."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:121
+#: ecfac47dffcb439580d88e2cfad3afbd
 msgid "3. Companies, Branches, Document Layout, and Mail Styling Fields"
-msgstr "3. Velden voor bedrijven, vestigingen, documentopmaak en e-mailstijl"
+msgstr "3. Velden voor bedrijven, vestigingen, documentlay-out en e-mailopmaak"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-#: e0f39e3b3dfc4309b01fb52d0952ef30
-msgid "**Company Name / Your logo**"
-msgstr "**Bedrijfsnaam / Uw logo**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:123
+#: 6e9c7219b30e498cba4707c8399492bb
+msgid "3.1 Companies Overview & List View"
+msgstr "3.1 Bedrijvenoverzicht en lijstweergave"
 
-#: ../../docs/General 0a7fcf03901e4fbd898b418f9ee9180e
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "Official legal name of the company entity and corporate logo image."
-msgstr ""
-"Officiële juridische naam van het bedrijf en de afbeelding van het "
-"bedrijfslogo."
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 50a562027f5c43c69fe10f2baaaab039
+msgid "**Update Info**"
+msgstr "**Info bijwerken**"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-#: bf653f5c02e64365a6cadd0e6ea94ca5
-msgid "**Contact / Address**"
-msgstr "**Contactpersoon / Adres**"
-
-#: ../../docs/General 878c39e04d2c4a21b7ab897c1d0bd2f7
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 7247c58931c54ea29a8beefbd1c989b3
 msgid ""
-"Linked company contact record and registered street, municipality, state, "
-"and country."
+"Opens the active company's detail form directly from **General Settings >"
+" Companies**."
 msgstr ""
-"Gekoppeld contactrecord van het bedrijf en geregistreerde straat, plaats, "
-"provincie en land."
+"Opent het detailformulier van het actieve bedrijf rechtstreeks vanuit "
+"**Algemeen > Bedrijven**."
 
-#: ../../docs/General
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-#: e9856061d62942e389ad43c4b8461d9a
-msgid "**VAT / Company ID / Currency / Watermark**"
-msgstr "**Btw / Bedrijfs-ID / Valuta / Watermerk**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 846385877e89458196139f0db641a479
+msgid "**Manage Companies**"
+msgstr "**Bedrijven beheren**"
 
-#: ../../docs/General 46feb0fb2d6241f09119dcc3f2d8cada
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 16525e523ec54ab68a1005efe2a11354
 msgid ""
-"Statutory VAT ID, company registration ID, primary currency (`EUR`, etc.), "
-"and PDF watermark file (`Upload your file`)."
+"Displays the active company count *(e.g., `1 Company`)* and opens the "
+"full Companies list view."
 msgstr ""
-"Wettelijk btw-nummer, bedrijfsregistratienummer, hoofdvaluta (`EUR`, enz.) "
-"en pdf-watermerkbestand (`Upload your file`)."
+"Toont het aantal actieve bedrijven *(bijv. `1 Company`)* en opent de "
+"volledige lijstweergave Bedrijven."
 
-#: ../../docs/General 30794b81aa524888bc85f427512568fd
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**Phone / Mobile / Email / Website / Parent Company**"
-msgstr "**Telefoon / Mobiel / E-mail / Website / Moederbedrijf**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 27900dd5cdbe47d6a8f7e5cc9b51b79f 55cd1e32843b493cb9ae182138daecd2
+#: 99cd09905f114e6f9113bd45e82ab0b2
+msgid "**Company Name**"
+msgstr "**Bedrijfsnaam**"
 
-#: ../../docs/General 44f70b17627e4095a40636543b5e3e11
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "Public corporate phone numbers, email, website URL, and parent entity link."
-msgstr ""
-"Openbare zakelijke telefoonnummers, e-mailadres, website-URL en koppeling "
-"naar het moederbedrijf."
-
-#: ../../docs/General 1901f0b7e26a4282b8f324130bcfc5ee
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**Email Domain / Bounce / Catchall / Default From / Color**"
-msgstr "**E-maildomein / Bounce / Catchall / Standaard Afzender / Kleur**"
-
-#: ../../docs/General 876cb815b4a04045afb123e2dfef89cf
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: b613e760dad74679999b8dfc859e7806
 msgid ""
-"Company email domain, routing addresses (`Bounce`, `Catchall`, `Default "
-"From`), and multi-company accent color."
+"Column displaying each registered company name in the Companies list view"
+" *(with `+ New` to create additional entities)*."
 msgstr ""
-"E-maildomein van het bedrijf, routeringsadressen (`Bounce`, `Catchall`, "
-"`Default From`) en accentkleur voor omgevingen met meerdere bedrijven."
+"Kolom met elke geregistreerde bedrijfsnaam in de lijstweergave Bedrijven "
+"*(met `+ Nieuw` om extra entiteiten aan te maken)*."
 
-#: ../../docs/General 6fb9a3a9af1d498e82d3f3ceb2dc4ac1
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**Social Media**"
-msgstr "**Social media**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 3ed3fa74e86d43f5b1aa6e54be9c7076 f2b6b38bfd634bc8800b6bac5a8c260a
+msgid "**Partner**"
+msgstr "**Partner**"
 
-#: ../../docs/General 5b05a94dc27d48faae3fa41a51a43a3e
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 76e2b536d87d4a848c04007b59e6c272
+msgid "Column displaying the linked partner record for each company."
+msgstr "Kolom met het gekoppelde relatierecord voor elk bedrijf."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 3b29df2409ef4416ad582a237b0a4bc4 6607e39c7a544072a7c09fba6785f0d8
+msgid "**Branches**"
+msgstr "**Branches**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: bc33fe81126b4404973d868d3577ff07
+msgid "Column displaying subsidiary branches linked to each company."
+msgstr "Kolom met dochtervestigingen die aan elk bedrijf zijn gekoppeld."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:133
+#: b7d85f333f044793b8be9e9e9dbfc9
+msgid "3.2 Company Form — General Information Tab"
+msgstr "3.2 Bedrijfsformulier — Tabblad Algemene informatie"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: e4915e93af634d15be77b382e76054d3
+msgid "Official legal name of the company entity."
+msgstr "Officiële juridische naam van de bedrijfsentiteit."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 254161ef7cdb4978ab185f276e77368c
+msgid "**Your logo**"
+msgstr "**Uw logo**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ea5df4f84eea4bc0a95bb88f3f73eef2
+msgid "Corporate logo image uploaded to the company profile."
+msgstr "Bedrijfslogo-afbeelding geüpload naar het bedrijfsprofiel."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 6d545eee08cb4f549dc66c8d757079a4
+msgid "**Contact**"
+msgstr "**Contact**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: d957d3d6e2584fccad23f2c83432ed8e
+msgid "Linked company contact record."
+msgstr "Gekoppeld contactrecord van het bedrijf."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 671d039ba442414c8c0c847ebf86821d b058869cb68646c0b37d8da6c701bcc9
+msgid "**Address**"
+msgstr "**Adres**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 30d39b839b0b49cc96a7bfa4cae1dbba
+msgid "Registered street, municipality, state, and country of the company."
+msgstr "Geregistreerde straat, gemeente, provincie/staat en land van het bedrijf."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: f2bb28e228924b63a3f33acee7495dab
+msgid "**VAT**"
+msgstr "**Btw**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 5f551d34421f4877b5e1327136c9d529
+msgid "Statutory VAT identification number."
+msgstr "Wettelijk btw-identificatienummer."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: b3360273086f4506baab937dc5d7ad8b
+msgid "**Company ID**"
+msgstr "**Bedrijfs ID**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 80df5639cb3d461181a341b3dc647e5c
+msgid "Official company registration identifier."
+msgstr "Officieel registratienummer van het bedrijf (bijv. KvK-nummer)."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 00358c2fc20b4e69a86d83b8f8e7d915
+msgid "**Currency**"
+msgstr "**Valuta**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 622a47339561444987e0740c1b48c58e
+msgid "Primary accounting currency for the company *(e.g., `EUR`)*."
+msgstr "Primaire boekhoudvaluta voor het bedrijf *(bijv. `EUR`)*."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 4cb96698327f43f49d0cb5fbf93e673c 8a71ef6e550b49269dea1dac427bdc80
+msgid "**Watermark**"
+msgstr "**Watermark**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 2a4a8068d4284c99b1ab27530d1d020b
+msgid "PDF watermark file (`Upload your file`) applied to company documents."
+msgstr "PDF-watermerkbestand (`Upload your file`) dat wordt toegepast op bedrijfsdocumenten."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: db1cd23d817949ee966734ada42be874
+msgid "**Phone**"
+msgstr "**Telefoon**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: d812b196a953465cb8112adcd27537d4
+msgid "Public corporate landline phone number."
+msgstr "Openbaar vast telefoonnummer van het bedrijf."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: b6227ced696d4a5ba480a5ff2c72c7fc
+msgid "**Mobile**"
+msgstr "**Mobiel**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 6cbb8bd6faf544acad3c5944ff8b1739
+msgid "Corporate mobile phone number."
+msgstr "Zakelijk mobiel telefoonnummer."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: b407b5980edd4235a0491520469597eb
+msgid "**Email**"
+msgstr "**E-mail**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: d7b123bfa35a47d482fadaf03539059d
+msgid "Primary corporate email address."
+msgstr "Primair zakelijk e-mailadres."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: b09b1f3c61814c8aa3aa38421b5dc617
+msgid "Corporate website URL."
+msgstr "URL van de bedrijfswebsite."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: a0056bc72faa44d4989daa23857c4b98
+msgid "**Parent Company**"
+msgstr "**Moederbedrijf**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: d276558ad69e46f2899466f270ebda59
+msgid "Parent entity link when the company is a subsidiary or branch."
+msgstr "Koppeling naar de moederentiteit wanneer het bedrijf een dochteronderneming of vestiging is."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 36b8e7b6f4274bd38fa2d3657e7aadd2
+msgid "**Email Domain**"
+msgstr "**E-maildomein**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 7cf1b05fabae48f4952fe8e798a923bc
+msgid "Company email domain used for outbound and inbound routing."
+msgstr "E-maildomein van het bedrijf voor uitgaande en inkomende routering."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 8a809516183b41c089b2973e292b0e5f
+msgid "**Bounce**"
+msgstr "**Bounce**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 4d4fc102bc1a482280dd1e72bef47a52
+msgid "Email address used to collect bounced messages."
+msgstr "E-mailadres dat wordt gebruikt om geweigerde berichten (bounces) te verzamelen."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: de28c8c862a54adca25b898926d580a9
+msgid "**Catchall**"
+msgstr "**Catch-all**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: f289aeffe52f4280a66913b73a18ac99
+msgid "Catchall email address for incoming replies."
+msgstr "Catchall-e-mailadres voor inkomende antwoorden."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 8f64f8feb3fa4521b3b08d2faf42e3d7
+msgid "**Default From**"
+msgstr "**Standaard van**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 1b5bd5773e1343bc89086c1012ba6c33
+msgid "Default sender email address for outgoing system emails."
+msgstr "Standaard afzender-e-mailadres voor uitgaande systeem-e-mails."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 83f7814e7b374c23a54cff06f4bc88b8
+msgid "**Color**"
+msgstr "**Kleur**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 8e137878765b492ebe234ce7f6e43e63
+msgid "Multi-company accent color picker."
+msgstr "Accentkleurkiezer voor multi-company-weergave."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ed9fa6d94940429e8ca76ce59f5cbe97
+msgid "**X Account**"
+msgstr "**X Account**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 7b3116163d4e494ab878b1f43b3b6bdb
+msgid "Corporate X *(Twitter)* profile URL under **Social Media**."
+msgstr "Zakelijke X-profiel-URL *(Twitter)* onder **SOCIAL MEDIA**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: fa8c17d95b13467181c0dd841c12fdd7
+msgid "**Facebook Account**"
+msgstr "**Facebook account**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 7843aef357444e97b1a51ddece6da0d7
+msgid "Corporate Facebook page URL under **Social Media**."
+msgstr "Zakelijke Facebook-pagina-URL onder **SOCIAL MEDIA**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 210da5ab7e3a451684a6cb7575260690
+msgid "**GitHub Account**"
+msgstr "**GitHub account**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 657b0f07d9054faab8600e02a896f65b
+msgid "Corporate GitHub organization URL under **Social Media**."
+msgstr "Zakelijke GitHub-organisatie-URL onder **SOCIAL MEDIA**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: b310e7bd380e4d45a8c4a06e7831c2a2
+msgid "**LinkedIn Account**"
+msgstr "**LinkedIn account**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 05e25afb09ab4d4080064467bc81f263
+msgid "Corporate LinkedIn page URL under **Social Media**."
+msgstr "Zakelijke LinkedIn-pagina-URL onder **SOCIAL MEDIA**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: fa170c06f6fd422f9dda882dab3b0f47
+msgid "**Youtube Account**"
+msgstr "**Youtube account**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 1dd5ea74c96446beaa6ab41e36ad1273
+msgid "Corporate YouTube channel URL under **Social Media**."
+msgstr "Zakelijke YouTube-kanaal-URL onder **SOCIAL MEDIA**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 6c061ae262934edd8891e09f0d6d6b39
+msgid "**Instagram Account**"
+msgstr "**Instagram account**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 09873a4707034418b0f65341b0cdd0ec
+msgid "Corporate Instagram profile URL under **Social Media**."
+msgstr "Zakelijke Instagram-profiel-URL onder **SOCIAL MEDIA**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 3b56f2b1af394bfc8d959ec3d23caa9c
+msgid "**TikTok Account**"
+msgstr "**TikTok account**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 8a11932ef2814e82b3ce2d5d28d68a2e
+msgid "Corporate TikTok profile URL under **Social Media**."
+msgstr "Zakelijke TikTok-profiel-URL onder **SOCIAL MEDIA**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: bae5d297a7bd427ba914e8b5de598d60
+msgid "**Operating Units are self-balanced**"
+msgstr "**Operating Units are self-balanced**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: cb67165e31eb4b64977b1da3ba515637
+msgid "Checkbox enabling self-balanced operating units under **Operating Units**."
+msgstr ""
+"Selectievakje dat zelfbalancerende bedrijfseenheden inschakelt onder "
+"**Bedrijfseenheden**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: f40b9a82c9434feda5b9497c7f6415b2
+msgid "**Inter-operating unit clearing account**"
+msgstr "**Inter-operating unit clearing account**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 125c017da07740c284dc191b9c90d763
 msgid ""
-"Links for `X Account`, `Facebook Account`, `GitHub Account`, `LinkedIn "
-"Account`, `Youtube Account`, `Instagram Account`, and `TikTok Account`."
+"Clearing account used to balance inter-operating unit transactions under "
+"**Operating Units**."
 msgstr ""
-"Links voor `X Account`, `Facebook Account`, `GitHub Account`, `LinkedIn "
-"Account`, `Youtube Account`, `Instagram Account` en `TikTok Account`."
+"Tussenrekening die wordt gebruikt om transacties tussen bedrijfseenheden in "
+"balans te brengen onder **Bedrijfseenheden**."
 
-#: ../../docs/General 03e933064ce94a818a2f612a8afebf77
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**Operating Units are self-balanced / Inter-operating unit clearing account**"
-msgstr ""
-"**Operating Units zijn zelfbalancerend / Tussenrekening voor operating "
-"units**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:165
+#: 2b56493024d1437e9b2a352d50a80db9
+msgid "3.3 Company Form — Branches Tab"
+msgstr "3.3 Bedrijfsformulier — Tabblad Branches"
 
-#: ../../docs/General
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-#: ffbb9712be8e45b9b12ab38e9eb14ba3
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 88f6d35593b34e32bda4c688f9cccd7c
+msgid "Name of each subsidiary branch added via **Add a line**."
+msgstr "Naam van elke dochtervestiging toegevoegd via **Regel toevoegen**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: b5bb070f81c04dc8b86c49454b2500eb
+msgid "Linked partner record for the branch."
+msgstr "Gekoppeld relatierecord voor de vestiging."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 5d60fd10a7a841f99ebac8e241f1a823
+msgid "Sub-branches associated with the listed branch entity."
+msgstr "Subvestigingen die aan de vermelde vestigingsentiteit zijn gekoppeld."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:173
+#: 1f81f5f04b4142ab965cf34e24259695
+msgid "3.4 Company Form — Account Spread Tab"
+msgstr "3.4 Bedrijfsformulier — Tabblad Grootboekrekening Spreiding"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 5f1f0a13a7974b699646282820178301
+msgid "**Revenue Spread Account**"
+msgstr "**Omzet Spreiding Grootboekrekening**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 3247aaf7476e4f2683e45da756f91e86
+msgid "Default revenue spread account under **Default Spread Accounts**."
+msgstr "Standaard spreidingsrekening voor opbrengsten onder **Standaard spreidingsrekeningen**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 00e82a7aa4c446a69d570d42890aa993
+msgid "**Expense Spread Account**"
+msgstr "**Kosten spreiding Grootboekrekening**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ccf21ceb3cd346e3869c4e89d3b9400e
+msgid "Default expense spread account under **Default Spread Accounts**."
+msgstr "Standaard spreidingsrekening voor kosten onder **Standaard spreidingsrekeningen**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: dcb77d413c4541dabb6ca24b88a2ef20
+msgid "**Allow Spread Planning**"
+msgstr "**Allow Spread Planning**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 18035d305aef4234b7770925d00e7290
 msgid ""
-"Enables self-balanced operating units and sets the inter-operating unit "
-"clearing account."
+"Checkbox enabling spread planning for the company under **Default Spread "
+"Accounts**."
 msgstr ""
-"Schakelt zelfbalancerende operating units in en stelt de tussenrekening "
-"tussen operating units in."
+"Selectievakje dat spreidingsplanning voor het bedrijf inschakelt onder "
+"**Standaard spreidingsrekeningen**."
 
-#: ../../docs/General 54deacd14e084b69b1710352d418676e
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**Branches (`Company Name`, `Partner`, `Branches`)**"
-msgstr "**Vestigingen (`Company Name`, `Partner`, `Branches`)**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 56e5e11955a84b498d7edc6def459178
+msgid "**Revenue Spread Journal**"
+msgstr "**Omzet Spreiding Dagboek**"
 
-#: ../../docs/General 4ccd5326e2774e7c8147cf99ede2e181
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 77121f6f36334455ad92b9376351471c
+msgid "Default revenue spread journal under **Default Spread Journals**."
+msgstr "Standaard spreidingsdagboek voor opbrengsten onder **Standaard spreidingsdagboeken**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 2c69a83d698d420b96dcf8ca7e08ca64
+msgid "**Expense Spread Journal**"
+msgstr "**Kosten spreiding Dagboek**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 17b74decda024519afaf49531f9a65f1
+msgid "Default expense spread journal under **Default Spread Journals**."
+msgstr "Standaard spreidingsdagboek voor kosten onder **Standaard spreidingsdagboeken**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: f804e0ee76a144c3a9ed6a9813a38aa2
+msgid "**Auto-post spread lines**"
+msgstr "**Automatisch boeken regels**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: c0654bf1bbae4ea5bbf86d1c2a90048e
 msgid ""
-"Manages subsidiary branch lines under the parent company's **Branches** tab "
-"and Companies list."
+"Checkbox controlling automatic posting of spread lines under **Default "
+"Spread Journals**."
 msgstr ""
-"Beheert dochtervestigingen onder het tabblad **Vestigingen** van het "
-"moederbedrijf en in de bedrijvenlijst."
+"Selectievakje voor het automatisch boeken van spreidingsregels onder "
+"**Standaard spreidingsdagboeken**."
 
-#: ../../docs/General 9d35cf090b1d4c3698aaf1dc77a3a050
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid "**Account Spread**"
-msgstr "**Rekeningenspreiding**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 814cdbc89bea42ed8b210498ab8285ba
+msgid "**Auto-archive spread**"
+msgstr "**Auto-archive spread**"
 
-#: ../../docs/General 2e9b3403b8b445f28ebb453989f31881
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: cb025a2b101c4f1c8d72ac873c62f91f
 msgid ""
-"Default **Revenue/Expense Spread Accounts**, **Allow Spread Planning**, "
-"**Revenue/Expense Spread Journals**, **Auto-post spread lines**, and **Auto-"
-"archive spread**."
+"Checkbox controlling automatic archiving of completed spreads under "
+"**Default Spread Journals**."
 msgstr ""
-"Standaard **Opbrengsten-/Kostenspreidingsrekeningen**, **Spreidingsplanning "
-"toestaan**, **Opbrengsten-/Kostenspreidingsdagboeken**, **Spreidingsregels "
-"automatisch boeken** en **Spreiding automatisch archiveren**."
+"Selectievakje voor het automatisch archiveren van voltooide spreidingen "
+"onder **Standaard spreidingsdagboeken**."
 
-#: ../../docs/General 5695cf6736da4dc38d745679bacd0aa1
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:185
+#: 7a026d2d7cf24eae89e415dc99f0bdf4
+msgid "3.5 Document Layout"
+msgstr "3.5 Document Lay-out"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 18c401b69176469a9c998ddf450bbbd8
+msgid "**Configure Document Layout**"
+msgstr "**Lay-out van documenten configureren**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ed2691e9e1d54af58a547a51f58e0fbd
 msgid ""
-"**Document Layout (`Layout`, `Background`, `Watermark`, `Text`, `Logo`, "
-"`Colors`)**"
+"Action link in **General Settings > Companies** *(showing the active "
+"Layout, e.g., `external_layout_standard`)* that opens the layout "
+"configuration dialog."
 msgstr ""
-"**Documentopmaak (`Layout`, `Background`, `Watermark`, `Text`, `Logo`, "
-"`Colors`)**"
+"Actielink in **Algemeen > Bedrijven** *(met weergave van de "
+"actieve Lay-out, bijv. `external_layout_standard`)* die het "
+"configuratiedialoogvenster voor de lay-out opent."
 
-#: ../../docs/General 2574fea7f61e40418915a8b842e66dc4
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: abb4b69382104e00839d86ac2600d5b0
+msgid "**Edit Layout**"
+msgstr "**Lay-out bewerken**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 7631750e10cc46829269c7c4fdcb4c5c
+msgid "Action link opening the QWeb template editor for the document layout."
+msgstr "Actielink die de QWeb-sjablooneditor voor de documentlay-out opent."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 53dd74e66992458cae196d672ae190bf
+msgid "**Preview Document**"
+msgstr "**Voorbeeld document**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: aea130032d6a4fdd89f2a9a9f0026c55
+msgid "Action link generating a sample PDF document preview."
+msgstr "Actielink die een voorbeeld-PDF-document genereert."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 434d5ccdc46648868add406157756af3
+msgid "**Layout**"
+msgstr "**Layout**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 811263389b9a4f8ab063d201ca020659
 msgid ""
-"Chooses PDF layout style (`Light`, `Boxed`, `Bold`, `Striped`, `Bubble`, "
-"`Wave`, `Folder`), background (`Blank`), watermark, font (`Lato`), logo, and"
-" theme colors *(plus **Edit Layout** / **Preview Document**)*."
+"Selects the PDF layout style (`Light`, `Boxed`, `Bold`, `Striped`, "
+"`Bubble`, `Wave`, or `Folder`)."
 msgstr ""
-"Kiest de pdf-opmaakstijl (`Light`, `Boxed`, `Bold`, `Striped`, `Bubble`, "
-"`Wave`, `Folder`), achtergrond (`Blank`), watermerk, lettertype (`Lato`), "
-"logo en themakleuren *(plus **Opmaak bewerken** / "
-"**Documentvoorvertoning**)*."
+"Selecteert de PDF-lay-outstijl (`Light`, `Boxed`, `Bold`, `Striped`, "
+"`Bubble`, `Wave` of `Folder`)."
 
-#: ../../docs/General 9d4580e94a1d436cb38eadc4d06a7624
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 0a9ac3fe277e458b8820ddb8ae5efd4b
+msgid "**Background**"
+msgstr "**Achtergrond**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: aa338c4314ba4b81ba33b315a424a0fd
+msgid "Selects the page background style *(e.g., `Blank`)*."
+msgstr "Selecteert de pagina-achtergrondstijl *(bijv. `Blank`)*."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: e8bb91dfd4a34045aae3f991ae027837
+msgid "Uploads a watermark image (`Upload your file`) for printed documents."
+msgstr "Uploadt een watermerkafbeelding (`Upload your file`) voor afgedrukte documenten."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: f31b72eee9ff4d6da604b93062c0cc6f
+msgid "**Text**"
+msgstr "**Tekst**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: f2741e0250fb43d0a3b092894fdd3c23
+msgid "Selects the document font family *(e.g., `Lato`)*."
+msgstr "Selecteert het lettertype van het document *(bijv. `Lato`)*."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: bf8f33cc41a54db58a1a8c64eee2ad0f
+msgid "**Logo**"
+msgstr "**Logo**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 59daf1eeb0314bccb08374136d75a80a
+msgid "Uploads or previews the corporate logo (`Your logo`) shown on documents."
+msgstr "Uploadt of toont een voorbeeld van het bedrijfslogo (`Your logo`) op documenten."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 3c523136bd7b46ff84977f75f3b11d86
+msgid "**Colors**"
+msgstr "**Kleuren**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 6579cf8ba95a425187944d76f0a80545
+msgid "Primary and secondary theme color pickers with a **Reset** button."
+msgstr "Kleurkiezers voor primaire en secundaire themakleuren met een knop **Reset**."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 858a75780e5042978a5130a6af0e392d
+msgid "Printed company address block shown on documents."
+msgstr "Afgedrukt bedrijfsadresblok dat op documenten wordt weergegeven."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 20fb43b9cc854ab2961e27c66fb0e2e3
+msgid "**Tagline**"
+msgstr "**Slogan**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: a33fc983bf204e0b957424546eb2f21f
+msgid "Short company slogan printed in the document header."
+msgstr "Korte bedrijfsslogan die in de koptekst van het document wordt afgedrukt."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 159c10909d6340cc84b887815fe50297
+msgid "**Footer**"
+msgstr "**Voettekst**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: bac35a0196b9405b95cc0abeab6af242
+msgid "Footer text printed at the bottom of documents."
+msgstr "Voettekst die onderaan documenten wordt afgedrukt."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: a4cf8808649a4fc4a0764c001f6e30ec
+msgid "**Paper format**"
+msgstr "**Papierformaat**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 99f412727fc746e1affc47b5752471fe
+msgid "Page size format *(e.g., `A4`)*."
+msgstr "Paginaformaat *(bijv. `A4`)*."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: a6b0d99e007344f994acb09b178c573c
+msgid "**Tax ID**"
+msgstr "**Btw nr.**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 6d3ffdc261fe43e5b1e84df879e96cfc
+msgid "Tax identifier printed on invoices and orders."
+msgstr "Belastingnummer dat op facturen en orders wordt afgedrukt."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 8f0b7add23a74a2d9f760b5ac8ceb99d
+msgid "**Bank Account Number**"
+msgstr "**Bankrekeningnummer**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 454ddaaa5d6a4c4e89be82cb93bb6972
+msgid "Corporate bank IBAN displayed on payment documents."
+msgstr "Zakelijk IBAN-nummer dat op betaaldocumenten wordt weergegeven."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 3c0bc52abc004bc6a42b65e58bf51f71
+msgid "**QR Code**"
+msgstr "**QR-code**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: e1c5f4cf870f465fbfaa428be784dfa7
 msgid ""
-"**Address / Tagline / Footer / Paper format / Tax ID / Bank Account Number /"
-" QR Code**"
+"Checkbox enabling a payment QR code on printed documents *(with "
+"**Continue** and **Discard** dialog actions)*."
 msgstr ""
-"**Adres / Slogan / Voettekst / Papierformaat / Btw-nummer / "
-"Bankrekeningnummer / QR-code**"
+"Selectievakje dat een betaal-QR-code op afgedrukte documenten inschakelt "
+"*(met de dialoogacties **Doorgaan** en **Negeren**)*."
 
-#: ../../docs/General 0d5dcb9f4f524785a7038c331b41cec7
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid ""
-"Sets printed document address block, slogan, footer note, page format (`A4`,"
-" etc.), Tax ID, bank IBAN, and optional payment QR code."
-msgstr ""
-"Stelt het afgedrukte adresblok, de slogan, voettekst, het paginaformaat "
-"(`A4`, enz.), btw-nummer, IBAN-bankrekeningnummer en optionele betaal-QR-"
-"code in."
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:206
+#: 49cd5af7cc924cbfb17814300d07d1dd
+msgid "3.6 Email Templates Styling (Companies)"
+msgstr "3.6 Opmaak van e-mailsjablonen (Bedrijven)"
 
-#: ../../docs/General 6989e137b4ff49308d53a251d1d4aa91
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid ""
-"**Email Templates (`Header Color`, `Button Color`, `Update Mail Layout`, "
-"`Review All Templates`)**"
-msgstr ""
-"**E-mailsjablonen (`Header Color`, `Button Color`, `Update Mail Layout`, "
-"`Review All Templates`)**"
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 432001cadc4b42d984956c953e686265
+msgid "**Header Color**"
+msgstr "**Koptekstkleur**"
 
-#: ../../docs/General 6873d11a1f13435b96111a7a90ebbb6e
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
-msgid ""
-"Customizes the header/button styling and layout of automated emails directly"
-" from **Companies**."
-msgstr ""
-"Past de kleur van koptekst/knoppen en de opmaak van geautomatiseerde e-mails"
-" rechtstreeks vanuit **Bedrijven** aan."
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 4441598156be4df4b47729a2e03baa45
+msgid "Color picker customizing the header bar of automated emails."
+msgstr "Kleurkiezer voor het aanpassen van de kopbalk van geautomatiseerde e-mails."
 
-#: ../../docs/General 439bf6c3dd794e5baeea347af32b72f6
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:67
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 35fd124cc1e145cab885d4e9a51e8d6b
+msgid "**Button Color**"
+msgstr "**Knopkleur**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 8300e65252cd4c26ac6fa6b5d0780f84
+msgid "Color picker customizing action buttons inside automated emails."
+msgstr "Kleurkiezer voor het aanpassen van actieknoppen in geautomatiseerde e-mails."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: f31b4e2b5806414092d74d99e6d21546
+msgid "**Update Mail Layout**"
+msgstr "**Lay-out e-mail bijwerken**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 5cbcc59695444db386ee3fa7844f8cbc
+msgid "Action link to update the global mail layout template."
+msgstr "Actielink om het globale e-maillay-outsjabloon bij te werken."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: d85a578510d0479bb7abe56601d39ccf
+msgid "**Review All Templates**"
+msgstr "**Alle sjablonen bekijken**"
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md
+#: 07953328bb594e4d998193bfae96f795
+msgid "Action link opening the full **Email Templates** directory."
+msgstr "Actielink die het volledige overzicht **E-mailsjablonen** opent."
+
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:217
+#: c05b59788fc74aeabe7f0f15a3453a11
 msgid "Related Documentation"
 msgstr "Gerelateerde documentatie"
 
-#: ../../docs/General 30ce6ba0b4b84d74805638e29a42da55
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:69
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:219
+#: 05235f4ba0e345098a88f003002c7367
 msgid ""
 "[General Settings Configuration](../configurations/01-general-settings-"
 "configuration.md)"
 msgstr ""
-"[Configuratie van algemene instellingen](../configurations/01-general-"
-"settings-configuration.md)"
+"[Configuratie van algemene instellingen](../configurations/01-general-settings-"
+"configuration.md)"
 
-#: ../../docs/General 420e63b87e434d21ba0e0423a6c164fc
-#: Settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:70
+#: ../../docs/general-settings/settings-and-fields/01-users-companies-and-security-field-definitions.md:220
+#: ff2b6e949e2d47c2b41c062cbc72454f
 msgid ""
 "[Email, Discuss, Integrations, and System Field Definitions](./02-email-"
 "discuss-integrations-and-system-field-definitions.md)"
 msgstr ""
-"[Velddefinities voor e-mail, Discuss, integraties en systeem](./02-email-"
+"[Velddefinities voor e-mail, Chat, integraties en systeem](./02-email-"
 "discuss-integrations-and-system-field-definitions.md)"
-
-#~ msgid ""
-#~ "Complete field reference for user "
-#~ "onboarding, access rights, preferences, Two-"
-#~ "Factor Authentication (2FA), company profiles,"
-#~ " branches, document layouts, and baseline "
-#~ "security permissions in CURQ 18 General "
-#~ "Settings."
-#~ msgstr ""
-
-#~ msgid "**Enter an email**"
-#~ msgstr ""
-
-#~ msgid "Corporate email address used to send an account invitation link."
-#~ msgstr ""
-
-#~ msgid "**Pending Invitations**"
-#~ msgstr ""
-
-#~ msgid "Lists invited accounts awaiting password setup and first sign-in."
-#~ msgstr ""
-
-#~ msgid "Displays active user count and opens the full user directory list."
-#~ msgstr ""
-
-#~ msgid "**Name**"
-#~ msgstr ""
-
-#~ msgid "Display name of the user shown on records, chatter, and emails."
-#~ msgstr ""
-
-#~ msgid "**Email Address (Login)**"
-#~ msgstr ""
-
-#~ msgid "Unique username / email credential required for login."
-#~ msgstr ""
-
-#~ msgid "Authentication status (`Confirmed` or `Never Connected`)."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Role assignment per domain under the "
-#~ "Access Rights tab (`Sales`, `Accounting`, "
-#~ "`Inventory`, `HR`, `Administration`)."
-#~ msgstr ""
-
-#~ msgid "Interface and document translation locale applied to the user session."
-#~ msgstr ""
-
-#~ msgid "Local timezone used to render calendar events, timestamps, and deadlines."
-#~ msgstr ""
-
-#~ msgid "Controls notification routing (`Handle by Emails` or `Handle in CURQ`)."
-#~ msgstr ""
-
-#~ msgid "**Two-Factor Authentication**"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Enables TOTP authenticator codes or "
-#~ "triggers **Invite to use 2FA** under "
-#~ "Account Security."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Allows users to request self-service "
-#~ "password reset links from the login "
-#~ "page."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Applies the **Default User Template** "
-#~ "automatically to newly invited users."
-#~ msgstr ""
-
-#~ msgid "**API Keys**"
-#~ msgstr ""
-
-#~ msgid "Enables personal API key generation for external RPC/API authentication."
-#~ msgstr ""
-
-#~ msgid "3. Companies, Branches, and Document Layout Fields"
-#~ msgstr ""
-
-#~ msgid "**Company Name**"
-#~ msgstr ""
-
-#~ msgid "Official registered legal name of the company entity."
-#~ msgstr ""
-
-#~ msgid "**Logo**"
-#~ msgstr ""
-
-#~ msgid "Corporate logo displayed in headers, emails, and PDF reports."
-#~ msgstr ""
-
-#~ msgid "**Address**"
-#~ msgstr ""
-
-#~ msgid "Registered street, city, postal code, state, and country."
-#~ msgstr ""
-
-#~ msgid "**Tax ID (VAT)**"
-#~ msgstr ""
-
-#~ msgid "Official statutory VAT or corporate tax identification number."
-#~ msgstr ""
-
-#~ msgid "**Currency**"
-#~ msgstr ""
-
-#~ msgid "Primary accounting and reporting currency (e.g., `EUR`)."
-#~ msgstr ""
-
-#~ msgid "**Phone / Email / Website**"
-#~ msgstr ""
-
-#~ msgid "Public corporate contact details printed on external documents."
-#~ msgstr ""
-
-#~ msgid "**Color**"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Visual accent color tag distinguishing the"
-#~ " entity in multi-company switchers."
-#~ msgstr ""
-
-#~ msgid "**Branches**"
-#~ msgstr ""
-
-#~ msgid "Sub-entities / branch offices operating under the parent legal company."
-#~ msgstr ""
-
-#~ msgid "**Layout**"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "PDF template style (`Light`, `Boxed`, "
-#~ "`Bold`, `Striped`, `Bubble`, `Wave`, `Folder`)."
-#~ msgstr ""
-
-#~ msgid "**Colors / Font / Paper Format**"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Theme colors, typography, and page size "
-#~ "(`A4`, `US Letter`) for printed PDFs."
-#~ msgstr ""
-
-#~ msgid "**Footer / QR Code**"
-#~ msgstr ""
-
-#~ msgid "Footer legal notes and optional SEPA/payment QR code on customer invoices."
-#~ msgstr ""

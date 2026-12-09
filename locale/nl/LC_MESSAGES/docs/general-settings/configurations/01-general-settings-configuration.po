@@ -4,14 +4,13 @@
 # package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: CURQ Documentation 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 15:07+0530\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"POT-Creation-Date: 2026-12-09 10:36+0530\n"
+"PO-Revision-Date: 2026-12-09 10:36+0530\n"
+"Last-Translator: CURQ Translation Team\n"
 "Language: nl\n"
 "Language-Team: nl <LL@li.org>\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -20,813 +19,815 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.18.0\n"
 
-#: ../../docs/General 642b2d18b88c42b28c73c5dd898dab87
-#: Settings/configurations/01-general-settings-configuration.md:1
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:1
+#: cc8557a8ff1f4c7ebaf79299d97771c5
 msgid "General Settings Configuration"
 msgstr "Configuratie van algemene instellingen"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:3
-#: db4c08e88dc848218f17771e13b243a4
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:3
+#: 49e6591b6d4847e891afbbec1c22fdfe
 msgid ""
-"Configure core system preferences, manage users and companies, set up access"
-" permissions, and manage integrations in CURQ 18."
+"Configure core system preferences, manage users and companies, set up "
+"access permissions, and manage integrations in CURQ 18."
 msgstr ""
-"Configureer de kernvoorkeuren van het systeem, beheer gebruikers en "
-"bedrijven, stel toegangsrechten in en beheer integraties in CURQ 18."
+"Configureer kernsysteemvoorkeuren, beheer gebruikers en bedrijven, stel "
+"toegangsrechten in en beheer integraties in CURQ 18."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:5
-#: f9fae4074c0b431c95b9044f33a2b1f0
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:5
+#: 8c8af83af88a4e76848e9694c2e199fd
 msgid "**Prerequisites**"
 msgstr "**Vereisten**"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:6
-#: d9c3c39825934b7fa08dadeb5cc989d7
-msgid "Active CURQ 18 user account with **Administration / Settings** permissions."
-msgstr ""
-"Actief CURQ 18-gebruikersaccount met rechten voor **Administratie / "
-"Instellingen**."
-
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:7
-#: f719ac2ec4de41159a68945b69d3bf07
+# TODO: Schedule 1 §8.3 - add admin configuration warning
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:6
+#: c17bf770f5f349219714afceac34e599
 msgid ""
-"Company details, mail server credentials *(SMTP/IMAP)*, or integration API "
-"keys ready when configuring external connectors."
+"Active CURQ 18 user account with **Administration / Settings** "
+"permissions."
 msgstr ""
-"Bedrijfsgegevens, inloggegevens van de mailserver *(SMTP/IMAP)* of API-"
-"sleutels voor integraties bij het configureren van externe koppelingen."
+"Actief CURQ 18-gebruikersaccount met rechten voor **Beheer / Instellingen**."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:11
-#: e497128be278443c8fbe9ff2d2c03c81
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:7
+#: 4f272dd0f3fd4fde86a94f47d3291bad
+msgid ""
+"Company details, mail server credentials *(SMTP/IMAP)*, or integration "
+"API keys ready when configuring external connectors."
+msgstr ""
+"Bedrijfsgegevens, inloggegevens voor de mailserver *(SMTP/IMAP)* of "
+"API-sleutels voor integraties bij de hand bij het configureren van externe "
+"koppelingen."
+
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:11
+#: fc608de94c344e3e8b07b23628c91f80
 msgid "1. Accessing the Settings Interface"
-msgstr "1. De instellingeninterface openen"
+msgstr "1. Toegang tot de instellingeninterface"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:13
-#: d84d395f60674bf183b030c384dc93ea
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:13
+#: 2fdfdc4df1a54e1a8a70ab73e4a7dfdc
 msgid "To open system settings:"
 msgstr "Om de systeeminstellingen te openen:"
 
-#: ../../docs/General 972a67f3f3a54e21ab390307355c23c7
-#: Settings/configurations/01-general-settings-configuration.md:15
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:15
+#: bae898b5320a4c6a9846eb1cf0acca44
 msgid "Open the CURQ 18 main dashboard and click the **Settings** app icon."
-msgstr ""
-"Open het hoofddashboard van CURQ 18 en klik op het pictogram van de app "
-"**Instellingen**."
+msgstr "Open het hoofddashboard van CURQ 18 en klik op het app-pictogram **Instellingen**."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:16
-#: d1acb86b4710446ea099dec16eae05e8
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:16
+#: 0d7e67d4b3264ddaabd8d5a9fd1bd858
 msgid "The Settings workspace displays:"
 msgstr "De werkruimte Instellingen toont:"
 
-#: ../../docs/General 5005e41344e5416aa3739c3d871c50b0
-#: Settings/configurations/01-general-settings-configuration.md:17
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:17
+#: 1db1f293ab62438ca6686655f3e1bf93
 msgid ""
 "**Left Sidebar**: Lists **General Settings** at the top, followed by "
-"installed application sections *(such as CRM, Sales, Website, Inventory, and"
-" Invoicing)*."
+"installed application sections *(such as CRM, Sales, Website, Inventory, "
+"and Invoicing)*."
 msgstr ""
-"**Linkerzijbalk**: Toont bovenaan **Algemene instellingen**, gevolgd door "
-"geïnstalleerde applicatiesecties *(zoals CRM, Verkoop, Website, Voorraad en "
-"Facturatie)*."
+"**Linkerzijbalk**: Toont **Algemeen** bovenaan, gevolgd door secties voor "
+"geïnstalleerde applicaties *(zoals CRM, Verkoop, Website, Voorraad en Facturatie)*."
 
-#: ../../docs/General 2848ff9547bf4d57b0544d0c97e8e92e
-#: Settings/configurations/01-general-settings-configuration.md:18
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:18
+#: 124257cfcadc4755a3bc03dbe6470c77
 msgid ""
 "**Top Search Bar**: Allows administrators to filter settings instantly "
 "across all modules."
 msgstr ""
-"**Bovenste zoekbalk**: Hiermee kunnen beheerders instellingen direct "
-"filteren over alle modules heen."
+"**Zoekbalk bovenaan**: Hiermee kunnen beheerders direct instellingen filteren "
+"over alle modules heen."
 
-#: ../../docs/General 03f161a7a80a43ce99d87843a4877e7d
-#: Settings/configurations/01-general-settings-configuration.md:19
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:19
+#: b50d61b6da3a4f8997ecffdec22a6c85
 msgid ""
 "**Main Content Area**: Displays configuration sections, checkboxes, and "
 "setup links for the currently selected category."
 msgstr ""
 "**Hoofdinhoudsgebied**: Toont configuratiesecties, selectievakjes en "
-"instellingslinks voor de geselecteerde categorie."
+"configuratielinks voor de geselecteerde categorie."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:23
-#: d0b8836b5dab411b833dd9391d957e39
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:23
+#: e5998b96b9ad416c924f832b615119d4
 msgid "2. Finding Settings Using the Search Bar"
-msgstr "2. Instellingen zoeken via de zoekbalk"
+msgstr "2. Instellingen zoeken met de zoekbalk"
 
-#: ../../docs/General 820134b2a76b4351abe84db655561028
-#: Settings/configurations/01-general-settings-configuration.md:25
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:25
+#: a7bc93c680224b0cbf43d7153728b971
 msgid ""
 "Instead of scrolling through multiple panels, locate settings instantly "
 "using the search tool:"
 msgstr ""
-"In plaats van door meerdere panelen te scrollen, vindt u instellingen direct"
-" met de zoekfunctie:"
+"In plaats van door meerdere panelen te scrollen, kun je instellingen direct "
+"vinden met de zoekfunctie:"
 
-#: ../../docs/General 5ef95875fe404c498cf9c9b6b0a381ed
-#: Settings/configurations/01-general-settings-configuration.md:27
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:27
+#: bed464a154bd4217ad395c5b5cf47354
 msgid "Click into the **Search...** bar at the top of the Settings window."
-msgstr "Klik in de balk **Zoeken...** bovenaan het venster Instellingen."
+msgstr "Klik in de balk **Zoeken...** bovenaan het instellingenvenster."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:28
-#: b516d0f9f87d4897a29f01b039660afc
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:28
+#: ea2c8b3ccf6847b08217a6724cc7936d
 msgid ""
 "Type any feature keyword *(such as `email`, `reCAPTCHA`, `Language`, or "
 "`Developer`)*."
 msgstr ""
-"Typ een willekeurig trefwoord van een functie *(zoals `email`, `reCAPTCHA`, "
-"`Language` of `Developer`)*."
+"Typ een willekeurig trefwoord *(zoals `email`, `reCAPTCHA`, `Language` of "
+"`Developer`)*."
 
-#: ../../docs/General 257c28dfce5344ae82a74d2c07adb5dc
-#: Settings/configurations/01-general-settings-configuration.md:29
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:29
+#: 31c23ad2822c43efad62cec27656a73a
 msgid ""
 "The interface dynamically filters and highlights all matching settings "
 "across both General Settings and installed modules."
 msgstr ""
 "De interface filtert dynamisch en markeert alle overeenkomende instellingen "
-"in zowel Algemene instellingen als geïnstalleerde modules."
+"in zowel Algemeen als geïnstalleerde modules."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:31
-#: ee0a299e3abb4173a96cf9b53035889f
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:31
+#: 5af52af7b4944742b848212574ec1dd0
 msgid ""
 "![Settings search bar filtering for the keyword email and highlighting "
 "matching options](../media/029.png)"
 msgstr ""
-"![Zoekbalk van Instellingen die filtert op het trefwoord email en "
+"![Zoekbalk in Instellingen die filtert op het trefwoord email en "
 "overeenkomende opties markeert](../media/029.png)"
 
-#: ../../docs/General 3953e4e0f8c9459f987365fafd3f70f3
-#: Settings/configurations/01-general-settings-configuration.md:31
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:31
+#: 6de925b1cd584756b8eeeabb470d58bd
 msgid ""
 "Settings search bar filtering for the keyword email and highlighting "
 "matching options"
 msgstr ""
-"Zoekbalk van Instellingen die filtert op het trefwoord email en "
+"Zoekbalk in Instellingen die filtert op het trefwoord email en "
 "overeenkomende opties markeert"
 
-#: ../../docs/General 59883ce22d3542a9a8f27e5709bc0833
-#: Settings/configurations/01-general-settings-configuration.md:33
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:33
+#: 11ea7d266068409ba8218b0f7206372a
 msgid "Clear the search input to return to the full settings list."
-msgstr "Wis de zoekinvoer om terug te keren naar de volledige lijst met instellingen."
+msgstr "Wis het zoekveld om terug te keren naar de volledige lijst met instellingen."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:37
-#: ab7e258eef18445f86a41de04074bd56
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:37
+#: 88a4939968544c988064573dbbfd7532
 msgid "3. Managing Users and Invitations"
 msgstr "3. Gebruikers en uitnodigingen beheren"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:39
-#: af2569f5a4bb47c8956078d72920d506
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:39
+#: c7175d570ee24b5a98b91ab7a85ce886
 msgid ""
 "The **Users** section provides immediate controls for onboarding team "
 "members:"
 msgstr ""
-"De sectie **Gebruikers** biedt directe opties voor het toevoegen en "
-"onboarden van teamleden:"
+"De sectie **Gebruikers** biedt directe opties voor het onboarden van teamleden:"
 
-#: ../../docs/General 7aa1e0188a3a46c98b12a86c79e7f57b
-#: Settings/configurations/01-general-settings-configuration.md:41
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:41
+#: a034a082b28248268955054d174d154e
 msgid "Locate the **Users** section at the top of General Settings."
-msgstr "Zoek de sectie **Gebruikers** bovenaan Algemene instellingen."
+msgstr "Zoek de sectie **Gebruikers** bovenaan onder Algemeen."
 
-#: ../../docs/General 5de4650a66464b20a7fb42cb478b2e69
-#: Settings/configurations/01-general-settings-configuration.md:42
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:42
+#: 528f97657fb44d4d8db3c1d08db596ab
 msgid "**Invite New Users**:"
 msgstr "**Nieuwe gebruikers uitnodigen**:"
 
-#: ../../docs/General 37cb3884dc134f698cfd96e4fc5dea1c
-#: Settings/configurations/01-general-settings-configuration.md:43
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:43
+#: 1d00dbd2d1424b058191df9acf3cd1d5
 msgid ""
-"In the **Enter an email** field, type the corporate email address of the new"
-" employee."
+"In the **Enter an email** field, type the corporate email address of the "
+"new employee."
 msgstr ""
-"Typ in het veld **Voer een e-mailadres in** het zakelijke e-mailadres van de"
-" nieuwe medewerker."
+"Typ in het veld **Voer een e-mail in** het zakelijke e-mailadres van de nieuwe "
+"medewerker."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:44
-#: b4c7d02cf80a40db80e3204266dbea4a
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:44
+#: efc55ed3dd434283bb75ad1bffbecb97
 msgid ""
 "Click **Invite** to dispatch an automated onboarding email containing an "
 "account activation link."
 msgstr ""
 "Klik op **Uitnodigen** om een geautomatiseerde onboarding-e-mail met een "
-"activeringslink te verzenden."
+"activatielink voor het account te versturen."
 
-#: ../../docs/General 929cd38f9fe748b48c8a79ca98787177
-#: Settings/configurations/01-general-settings-configuration.md:45
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:45
+#: f25187e72fdf45518f62cc67ccfee2f0
 msgid ""
-"**Pending Invitations**: Review any pending user invitations that have not "
-"yet been accepted, or click a pending badge to open the draft user profile."
+"**Pending Invitations**: Review any pending user invitations that have "
+"not yet been accepted, or click a pending badge to open the draft user "
+"profile."
 msgstr ""
-"**Openstaande uitnodigingen**: Bekijk uitstaande gebruikersuitnodigingen die"
-" nog niet zijn geaccepteerd, of klik op een badge met openstaande "
-"uitnodiging om het conceptgebruikersprofiel te openen."
+"**Openstaande uitnodigingen**: Bekijk openstaande gebruikersuitnodigingen "
+"die nog niet zijn geaccepteerd, of klik op een openstaande badge om het "
+"concept-gebruikersprofiel te openen."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:46
-#: b734b6d2717242419f477cfb734c9b73
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:46
+#: 31ff49c2eb884d058ec075ff53e6aa7c
 msgid ""
-"**Manage Active Accounts**: Review the active user count *(such as `4 Active"
-" Users`)* and click **Manage Users** to open the complete user directory."
+"**Manage Active Accounts**: Review the active user count *(such as `4 "
+"Active Users`)* and click **Manage Users** to open the complete user "
+"directory."
 msgstr ""
 "**Actieve accounts beheren**: Bekijk het aantal actieve gebruikers *(zoals "
-"`4 Active Users`)* en klik op **Gebruikers beheren** om de volledige "
-"gebruikerslijst te openen."
+"`4 Actieve gebruikers`)* en klik op **Gebruikers beheren** om het volledige "
+"gebruikersoverzicht te openen."
 
-#: ../../docs/General 19171c6196d04f1da32808a03a1f7ce9
-#: Settings/configurations/01-general-settings-configuration.md:48
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:48
+#: 085fdacb05fb4fc2baa7b239bcefa536
 msgid ""
 "![General Settings Users section showing email invite input, active user "
 "count, and Manage Users button](../media/001.png)"
 msgstr ""
-"![Sectie Gebruikers in Algemene instellingen met invoerveld voor "
-"e-mailuitnodigingen, aantal actieve gebruikers en de knop Gebruikers "
-"beheren](../media/001.png)"
+"![Sectie Users in Algemene instellingen met invoerveld voor e-mailuitnodiging, "
+"aantal actieve gebruikers en de knop Manage Users](../media/001.png)"
 
-#: ../../docs/General 7fb117d43c4941998e7541f5a607836b
-#: Settings/configurations/01-general-settings-configuration.md:48
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:48
+#: da8fc888b04749e5a0af88f4c3f759e2
 msgid ""
 "General Settings Users section showing email invite input, active user "
 "count, and Manage Users button"
 msgstr ""
-"Sectie Gebruikers in Algemene instellingen met invoerveld voor "
-"e-mailuitnodigingen, aantal actieve gebruikers en de knop Gebruikers beheren"
+"Sectie Users in Algemene instellingen met invoerveld voor e-mailuitnodiging, "
+"aantal actieve gebruikers en de knop Manage Users"
 
-#: ../../docs/General 993107b2f35f4242be2c1f3c24b1e299
-#: Settings/configurations/01-general-settings-configuration.md:50
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:50
+#: d32181ed3dcc465ea013833d821983ae
 msgid ""
-"In the users list, inspect account names *(such as `George Watson` or `John "
-"Doe`)*, login usernames, language preferences, latest authentication "
-"timestamps, and status badges *(such as `Confirmed` or `Never Connected`)*."
+"In the users list, inspect account names *(such as `George Watson` or "
+"`John Doe`)*, login usernames, language preferences, latest "
+"authentication timestamps, and status badges *(such as `Confirmed` or "
+"`Never Connected`)*."
 msgstr ""
-"Bekijk in de gebruikerslijst accountnamen *(zoals `George Watson` of `John "
-"Doe`)*, aanmeldnamen, taalvoorkeuren, tijdstempels van de laatste "
-"authenticatie en statusbadges *(zoals `Confirmed` of `Never Connected`)*."
+"Bekijk in de gebruikerslijst accountnamen *(zoals `Sanne de Vries` of "
+"`Bram Vermeer`)*, gebruikersnamen voor inloggen, taalvoorkeuren, tijdstempels van "
+"de laatste authenticatie en statusbadges *(zoals `Confirmed` of `Never Connected`)*."
 
-#: ../../docs/General 3266e0ced55a4348be702ec9275c0557
-#: Settings/configurations/01-general-settings-configuration.md:52
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:52
+#: 3d7e26f335404bbab90e7f9aa08b2d63
 msgid ""
 "![Users list view displaying active user names, login identifiers, and "
 "connection statuses](../media/002.png)"
 msgstr ""
-"![Lijstweergave Gebruikers met actieve gebruikersnamen, aanmeldingsgegevens "
-"en verbindingsstatussen](../media/002.png)"
+"![Lijstweergave Gebruikers met actieve gebruikersnamen, inlog-ID's en "
+"verbindingsstatussen](../media/002.png)"
 
-#: ../../docs/General 6d118831b20640ee8fc9f43cf35ac0d4
-#: Settings/configurations/01-general-settings-configuration.md:52
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:52
+#: 9f6b416823704a9282f5e03e4c641cfd
 msgid ""
 "Users list view displaying active user names, login identifiers, and "
 "connection statuses"
 msgstr ""
-"Lijstweergave Gebruikers met actieve gebruikersnamen, aanmeldingsgegevens en"
-" verbindingsstatussen"
+"Lijstweergave Gebruikers met actieve gebruikersnamen, inlog-ID's en "
+"verbindingsstatussen"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:54
-#: cf3d31823ae248e281be55a5dd5b16aa
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:54
+#: 045a5079965a4853acd2acae480b1be3
 msgid ""
 "Click on any user row *(such as `John Doe`)* to open their complete user "
 "form view:"
 msgstr ""
-"Klik op een gebruikersregel *(zoals `John Doe`)* om het volledige "
+"Klik op een gebruikersrij *(zoals `Bram Vermeer`)* om het volledige "
 "gebruikersformulier te openen:"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:55
-#: a44a4697bc03426c92107fd5b95e1a69
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:55
+#: 442bc265153c4f8faf6425bc747e3b02
 msgid ""
-"**Access Rights Tab**: Define **Operating Units** *(Allowed Operating Units "
-"and Default Operating Unit)*, **User Type** *(Internal User, Portal, or "
-"Public)*, and application-level access roles across **Sales**, **Services** "
-"*(Project, Timesheets)*, **Accounting**, and **Inventory** *(Inventory, "
-"Purchase)*."
+"**Access Rights Tab**: Define **Operating Units** *(Allowed Operating "
+"Units and Default Operating Unit)*, **User Type** *(Internal User, "
+"Portal, or Public)*, and application-level access roles across **Sales**,"
+" **Services** *(Project, Timesheets)*, **Accounting**, and **Inventory** "
+"*(Inventory, Purchase)*."
 msgstr ""
-"**Tabblad Toegangsrechten**: Definieer **Operating Units** *(Toegestane "
-"Operating Units en Standaard Operating Unit)*, **Gebruikerstype** *(Interne "
-"gebruiker, Portaal of Openbaar)* en toegangsrollen per applicatie voor "
-"**Verkoop**, **Diensten** *(Project, Urenstaten)*, **Boekhouding** en "
-"**Voorraad** *(Voorraad, Inkoop)*."
+"**Tabblad Toegangsrechten**: Definieer **Bedrijfseenheden** "
+"*(Allowed Operating Units en Default Operating Unit)*, **Gebruikerstype** "
+"*(Internal User, Portal of Public)* en toegangsrollen op applicatieniveau voor "
+"**Verkoop**, **Diensten** *(Project, Urenstaten)*, **Boekhouding** en **Voorraad** "
+"*(Voorraad, Inkoop)*."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:57
-#: d6e46135513443af8eaee4dc22072a73
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:57
+#: 0e202ff949f84e2db3a19bddaf6f1f5f
 msgid ""
-"![User detail form showing Operating Units, User Type, and application role "
-"assignments under the Access Rights tab](../media/003.png)"
+"![User detail form showing Operating Units, User Type, and application "
+"role assignments under the Access Rights tab](../media/003.png)"
 msgstr ""
-"![Detailformulier van gebruiker met Operating Units, Gebruikerstype en "
-"applicatierollen onder het tabblad Toegangsrechten](../media/003.png)"
+"![Detailformulier gebruiker met Operating Units, User Type en "
+"applicatieroltoewijzingen onder het tabblad Access Rights](../media/003.png)"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:57
-#: afb4d399b08541dfa29e177f92bccc2a
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:57
+#: a16e5eeb5b734cfd95099e4fce76900a
 msgid ""
-"User detail form showing Operating Units, User Type, and application role "
-"assignments under the Access Rights tab"
+"User detail form showing Operating Units, User Type, and application role"
+" assignments under the Access Rights tab"
 msgstr ""
-"Detailformulier van gebruiker met Operating Units, Gebruikerstype en "
-"applicatierollen onder het tabblad Toegangsrechten"
+"Detailformulier gebruiker met Operating Units, User Type en "
+"applicatieroltoewijzingen onder het tabblad Access Rights"
 
-#: ../../docs/General 39e8561e2bd64d3d934634dd6b2ac703
-#: Settings/configurations/01-general-settings-configuration.md:59
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:59
+#: 3424682e641544e885af7aa0a8d140f8
 msgid ""
-"**Preferences Tab**: Set individual **Localization** preferences *(Language,"
-" Timezone, Onboarding, Notification delivery via Email or CURQ, CURQBot "
-"Status, Email Signature, and Calendar Default Privacy)*, **Menus "
-"Customization** *(Home Action and Redirect to Home)*, and **Maps** "
-"preferences *(Map Website, Route Map Website, and Start Address for Route "
-"Map)*."
+"**Preferences Tab**: Set individual **Localization** preferences "
+"*(Language, Timezone, Onboarding, Notification delivery via Email or "
+"CURQ, CURQBot Status, Email Signature, and Calendar Default Privacy)*, "
+"**Menus Customization** *(Home Action and Redirect to Home)*, and "
+"**Maps** preferences *(Map Website, Route Map Website, and Start Address "
+"for Route Map)*."
 msgstr ""
-"**Tabblad Voorkeuren**: Stel individuele **Lokalisatie**-voorkeuren in "
-"*(Taal, Tijdzone, Onboarding, Meldingen via e-mail of CURQ, CURQBot-status, "
-"E-mailhandtekening en Standaard privacy van agenda)*, **Menu's aanpassen** "
-"*(Startactie en Doorsturen naar startpagina)* en **Kaarten**-voorkeuren "
-"*(Kaartwebsite, Routekaartwebsite en Startadres voor routekaart)*."
+"**Tabblad Voorkeuren**: Stel individuele "
+"**Lokalisatie**-voorkeuren in *(Taal, Tijdzone, Onboarding, "
+"Melding (Afhandeling via e-mails of Afhandeling in Odoo), CURQBot Status, E-mail handtekening en "
+"Standaardprivacy kalender)*, **Menu's aanpassen** *(Actie beginscherm en "
+"Redirect to Home)* en **Kaarten**-voorkeuren *(Kaartwebsite, Route Map Website "
+"en Start Address for Route Map)*."
 
-#: ../../docs/General 3f96d1974a284c87b169e1aac42c2934
-#: Settings/configurations/01-general-settings-configuration.md:61
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:61
+#: da32024e1fce471fa5d6ad7296ae5cc5
 msgid ""
-"![User form Preferences tab with Localization, Menus Customization, and Maps"
-" options](../media/004.png)"
+"![User form Preferences tab with Localization, Menus Customization, and "
+"Maps options](../media/004.png)"
 msgstr ""
-"![Tabblad Voorkeuren van het gebruikersformulier met opties voor "
-"Lokalisatie, Menu's aanpassen en Kaarten](../media/004.png)"
+"![Tabblad Preferences op het gebruikersformulier met opties voor "
+"Localization, Menus Customization en Maps](../media/004.png)"
 
-#: ../../docs/General 2250c15df05642a5ae01fd23e17f0d3d
-#: Settings/configurations/01-general-settings-configuration.md:61
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:61
+#: ee6bc192186c42eaad19261f69c19f04
 msgid ""
-"User form Preferences tab with Localization, Menus Customization, and Maps "
-"options"
+"User form Preferences tab with Localization, Menus Customization, and "
+"Maps options"
 msgstr ""
-"Tabblad Voorkeuren van het gebruikersformulier met opties voor Lokalisatie, "
-"Menu's aanpassen en Kaarten"
+"Tabblad Preferences op het gebruikersformulier met opties voor "
+"Localization, Menus Customization en Maps"
 
-#: ../../docs/General 07365b20218c4dacbe4874d7a142b8ca
-#: Settings/configurations/01-general-settings-configuration.md:63
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:63
+#: 4bb5bc1bf9fd4323ae0d6bdde2aa8e83
 msgid ""
 "**Oauth Tab**: Configure external authentication bindings using **OAuth "
 "Provider**, **OAuth User ID**, and **OAuth Access Token**."
 msgstr ""
-"**Tabblad Oauth**: Configureer externe authenticatiekoppelingen met **OAuth-"
-"provider**, **OAuth-gebruikers-ID** en **OAuth-toegangstoken**."
+"**Tabblad Oauth**: Configureer externe authenticatiekoppelingen met "
+"**OAuth-provider**, **OAuth-gebruikers-ID** en **OAuth-toegangstoken**."
 
-#: ../../docs/General 2132ea959f9947e8a1950fddf7cf064c
-#: Settings/configurations/01-general-settings-configuration.md:65
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:65
+#: bc1ac459cbe743759e709f4f9f4fa848
 msgid ""
 "![User form Oauth tab showing OAuth Provider, OAuth User ID, and OAuth "
 "Access Token fields](../media/030.png)"
 msgstr ""
-"![Tabblad Oauth van het gebruikersformulier met de velden OAuth Provider, "
+"![Tabblad Oauth op het gebruikersformulier met de velden OAuth Provider, "
 "OAuth User ID en OAuth Access Token](../media/030.png)"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:65
-#: eb2761692298440593cc7a0b654465cc
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:65
+#: a7cfcec68495498189eb25a5e2762bce
 msgid ""
-"User form Oauth tab showing OAuth Provider, OAuth User ID, and OAuth Access "
-"Token fields"
+"User form Oauth tab showing OAuth Provider, OAuth User ID, and OAuth "
+"Access Token fields"
 msgstr ""
-"Tabblad Oauth van het gebruikersformulier met de velden OAuth Provider, "
+"Tabblad Oauth op het gebruikersformulier met de velden OAuth Provider, "
 "OAuth User ID en OAuth Access Token"
 
-#: ../../docs/General 412c5a119e4443478484af015844bd9a
-#: Settings/configurations/01-general-settings-configuration.md:67
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:67
+#: 1c4cb2f9781c48d2af9d9667f8b1cdd4
 msgid ""
 "**Account Security Tab**: Enable **Two-Factor Authentication** or click "
-"**Invite to use 2FA** to require mobile authenticator codes *(such as Authy,"
-" Google Authenticator, or Microsoft Authenticator)* on login."
+"**Invite to use 2FA** to require mobile authenticator codes *(such as "
+"Authy, Google Authenticator, or Microsoft Authenticator)* on login."
 msgstr ""
-"**Tabblad Accountbeveiliging**: Schakel **Tweefactorauthenticatie** in of "
-"klik op **Uitnodigen voor 2FA** om mobiele authenticatorcodes *(zoals Authy,"
-" Google Authenticator of Microsoft Authenticator)* te vereisen bij het "
-"inloggen."
+"**Tabblad Accountbeveiliging**: Schakel **TWEESTAPSVERIFICATIE** in of "
+"klik op **Uitnodigen om 2FA te gebruiken** om mobiele "
+"authenticatorcodes *(zoals Authy, Google Authenticator of Microsoft "
+"Authenticator)* te vereisen bij het inloggen."
 
-#: ../../docs/General 1d6dd3d75b184562a2d1dcb806d76750
-#: Settings/configurations/01-general-settings-configuration.md:69
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:69
+#: 70a7b90b45aa4544a15ef2c118a10490
 msgid ""
-"![Account Security tab showing Two-Factor Authentication toggle and Invite "
-"to use 2FA button](../media/005.png)"
+"![Account Security tab showing Two-Factor Authentication toggle and "
+"Invite to use 2FA button](../media/005.png)"
 msgstr ""
-"![Tabblad Accountbeveiliging met de schakelaar Tweefactorauthenticatie en de"
-" knop Uitnodigen voor 2FA](../media/005.png)"
+"![Tabblad Account Security met schakelaar voor Two-Factor Authentication "
+"en knop Invite to use 2FA](../media/005.png)"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:69
-#: eef1fedf06d0437082b61b841e9b4ce6
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:69
+#: 75dc450f61bc4b39bb4d85c6e089020b
 msgid ""
-"Account Security tab showing Two-Factor Authentication toggle and Invite to "
-"use 2FA button"
+"Account Security tab showing Two-Factor Authentication toggle and Invite "
+"to use 2FA button"
 msgstr ""
-"Tabblad Accountbeveiliging met de schakelaar Tweefactorauthenticatie en de "
-"knop Uitnodigen voor 2FA"
+"Tabblad Account Security met schakelaar voor Two-Factor Authentication "
+"en knop Invite to use 2FA"
 
-#: ../../docs/General 4d12ab0fb7f647789d9c781bbdf67106
-#: Settings/configurations/01-general-settings-configuration.md:73
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:71
+#: 090e2bad367a43d4b1969d184ba3f09e
+msgid ""
+"For complete field descriptions, smart button metrics, and tab-by-tab "
+"user options, see [**Users & Access Control Fields**](../settings-and-"
+"fields/01-users-companies-and-security-field-definitions.md#1-users"
+"--access-control-fields)."
+msgstr ""
+"Zie voor volledige veldbeschrijvingen, statistieken van slimme knoppen en "
+"gebruikersopties per tabblad [**Velden voor gebruikers en toegangscontrole**"
+"](../settings-and-fields/01-users-companies-and-security-field-definitions.md#1-users"
+"--access-control-fields)."
+
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:75
+#: 0c5115024ffb47158de9054201670ee5
 msgid "4. Setting System Languages"
 msgstr "4. Systeemtalen instellen"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:75
-#: c16e30064f164fa9b335827ab3c8926e
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:77
+#: e5d27e96a2d7424bb5ce18d10d5dbae3
 msgid "Scroll to the **Languages** section in General Settings."
-msgstr "Scrol naar de sectie **Talen** in Algemene instellingen."
+msgstr "Scroll naar de sectie **Talen** onder Algemeen."
 
-#: ../../docs/General 95c8f77a530749799e7ad26f10258ffd
-#: Settings/configurations/01-general-settings-configuration.md:76
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:78
+#: 12b4ab4f77d44d46873b8059cd154977
 msgid ""
 "View the active language count *(for example, `2 Languages`)* or click "
 "**Manage Languages** to review installed packs."
 msgstr ""
-"Bekijk het aantal actieve talen *(bijvoorbeeld `2 Languages`)* of klik op "
-"**Talen beheren** om geïnstalleerde taalpakketten te controleren."
+"Bekijk het aantal actieve talen *(bijvoorbeeld `2 Talen`)* of klik op "
+"**Talen beheren** om geïnstalleerde taalpakketten te bekijken."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:78
-#: dacef4d9f9cb4d27a602391000e6d2c2
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:80
+#: 2b785fe288bc4d2e901f29ac26f69a1f
 msgid ""
-"![General Settings Languages section highlighting active language count and "
-"management links](../media/006.png)"
+"![General Settings Languages section highlighting active language count "
+"and management links](../media/006.png)"
 msgstr ""
-"![Sectie Talen in Algemene instellingen met het aantal actieve talen en "
-"beheerlinks](../media/006.png)"
+"![Sectie Languages in Algemene instellingen met het aantal actieve talen "
+"en beheerlinks](../media/006.png)"
 
-#: ../../docs/General 8ec408a89cd549ffa5e731e48a2d9e33
-#: Settings/configurations/01-general-settings-configuration.md:78
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:80
+#: 19225c2bdddc4470bc9f105a7fbee57c
 msgid ""
-"General Settings Languages section highlighting active language count and "
-"management links"
+"General Settings Languages section highlighting active language count and"
+" management links"
 msgstr ""
-"Sectie Talen in Algemene instellingen met het aantal actieve talen en "
-"beheerlinks"
+"Sectie Languages in Algemene instellingen met het aantal actieve talen "
+"en beheerlinks"
 
-#: ../../docs/General 38c850dec57d4251b5ccd75c21510912
-#: Settings/configurations/01-general-settings-configuration.md:80
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:82
+#: d3a7ccd302134f15a0d6467ac38a869a
 msgid "Click **Add Languages** to open the **Add Languages** dialog:"
-msgstr ""
-"Klik op **Talen toevoegen** om het dialoogvenster **Talen toevoegen** te "
-"openen:"
+msgstr "Klik op **Talen toevoegen** om het dialoogvenster **Talen toevoegen** te openen:"
 
-#: ../../docs/General 2f50f311a2a44c608f16ea1357719981
-#: Settings/configurations/01-general-settings-configuration.md:81
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:83
+#: 5007105d0eaf42f5939083e601d0a157
 msgid ""
-"**Languages**: Select your desired language and dialect *(such as `Dutch / "
-"Nederlands`)* from the dropdown list."
+"**Languages**: Select your desired language and dialect *(such as `Dutch "
+"/ Nederlands`)* from the dropdown list."
 msgstr ""
-"**Talen**: Selecteer de gewenste taal en het dialect *(zoals `Dutch / "
-"Nederlands`)* in de vervolgkeuzelijst."
+"**Talen**: Selecteer de gewenste taal en het gewenste dialect *(zoals "
+"`Dutch / Nederlands`)* uit de keuzelijst."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:83
-#: c3f5ac03398049a2aeedc665a69854a1
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:85
+#: c2ff0c1903dc4b06a727f49cfdb2698f
 msgid ""
 "![Add Languages dialog showing the Languages selection dropdown "
 "list](../media/007.png)"
 msgstr ""
-"![Dialoogvenster Talen toevoegen met de vervolgkeuzelijst voor "
-"taalselectie](../media/007.png)"
+"![Dialoogvenster Add Languages met de keuzelijst voor "
+"talen](../media/007.png)"
 
-#: ../../docs/General 38dff104b7354bfeb284ae479919ffcf
-#: Settings/configurations/01-general-settings-configuration.md:83
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:85
+#: 95dcfd34cd5441bca3f2ca9a55d67fc5
 msgid "Add Languages dialog showing the Languages selection dropdown list"
-msgstr "Dialoogvenster Talen toevoegen met de vervolgkeuzelijst voor taalselectie"
+msgstr "Dialoogvenster Add Languages met de keuzelijst voor talen"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:85
-#: e3b54cac355c4a1a930c334f154f8c01
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:87
+#: 7085ca3866ab4188b468d7a698346047
 msgid ""
 "**Overwrite Existing Terms**: Keep enabled if you want the imported "
 "translation pack to overwrite existing customized translations."
 msgstr ""
-"**Bestaande termen overschrijven**: Laat ingeschakeld als het geïmporteerde "
-"vertaalpakket bestaande aangepaste vertalingen moet overschrijven."
+"**Bestaande vertalingen overschrijven**: Laat dit ingeschakeld als je wilt dat het "
+"geïmporteerde vertaalpakket bestaande aangepaste vertalingen overschrijft."
 
-#: ../../docs/General 1973998776284dea80dbd09dfcb50cf5
-#: Settings/configurations/01-general-settings-configuration.md:86
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:88
+#: bc27e4505438438b85a423c2c6177974
 msgid ""
 "**Websites to translate**: Select any active websites *(such as `My "
-"Website`)* to enable front-end translations, then click **Add** to install "
-"the language pack."
+"Website`)* to enable front-end translations, then click **Add** to "
+"install the language pack."
 msgstr ""
-"**Te vertalen websites**: Selecteer actieve websites *(zoals `My Website`)* "
-"om front-endvertalingen in te schakelen en klik op **Toevoegen** om het "
+"**Websites om te vertalen**: Selecteer actieve websites *(zoals `My Website`)* "
+"om frontendvertalingen in te schakelen en klik vervolgens op **Toevoegen** om het "
 "taalpakket te installeren."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:88
-#: d8e3ee6a8fe147e1bf094026974a7928
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:90
+#: cc3f64d1d3a04c7998c3dada0110b789
 msgid ""
 "![Add Languages dialog with Dutch selected, Overwrite Existing Terms "
 "enabled, and Add button highlighted](../media/008.png)"
 msgstr ""
-"![Dialoogvenster Talen toevoegen met Nederlands geselecteerd, Bestaande "
-"termen overschrijven ingeschakeld en de knop Toevoegen "
-"gemarkeerd](../media/008.png)"
+"![Dialoogvenster Add Languages met Nederlands geselecteerd, Overwrite Existing "
+"Terms ingeschakeld en de knop Add gemarkeerd](../media/008.png)"
 
-#: ../../docs/General 9b3f30fb510a4f34a1966d4ba4acc169
-#: Settings/configurations/01-general-settings-configuration.md:88
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:90
+#: cbb36d36892246e1b42b019c695bf03e
 msgid ""
-"Add Languages dialog with Dutch selected, Overwrite Existing Terms enabled, "
-"and Add button highlighted"
+"Add Languages dialog with Dutch selected, Overwrite Existing Terms "
+"enabled, and Add button highlighted"
 msgstr ""
-"Dialoogvenster Talen toevoegen met Nederlands geselecteerd, Bestaande termen"
-" overschrijven ingeschakeld en de knop Toevoegen gemarkeerd"
+"Dialoogvenster Add Languages met Nederlands geselecteerd, Overwrite Existing "
+"Terms ingeschakeld en de knop Add gemarkeerd"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:92
-#: ceeffd6747194969bfc81067bd29de08
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:92
+#: ff4efe62262f48cba89bc02246fc47fe
+msgid ""
+"For complete field descriptions of language installation and website "
+"translation options, see [**Languages & Add Languages Dialog"
+"**](../settings-and-fields/02-email-discuss-integrations-and-system-"
+"field-definitions.md#11-languages--add-languages-dialog)."
+msgstr ""
+"Zie voor volledige veldbeschrijvingen van taalinstallatie en opties voor "
+"websitevertaling [**Talen en dialoogvenster Talen toevoegen**"
+"](../settings-and-fields/02-email-discuss-integrations-and-system-"
+"field-definitions.md#11-languages--add-languages-dialog)."
+
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:96
+#: 0d12833475db4715b2e6fff2baa12310
 msgid "5. Configuring Company Information and Branding"
 msgstr "5. Bedrijfsgegevens en huisstijl configureren"
 
-#: ../../docs/General 43d98839154942a4b22f074e3a27dfd8
-#: Settings/configurations/01-general-settings-configuration.md:94
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:98
+#: 6d44b401cd4c499a95b182ac2dd3d538
 msgid ""
 "The **Companies** section defines corporate identity, addresses, and "
 "document styling:"
 msgstr ""
-"De sectie **Bedrijven** bepaalt de bedrijfsidentiteit, adressen en "
-"documentopmaak:"
+"De sectie **Bedrijven** definieert de bedrijfsidentiteit, "
+"adressen en documentopmaak:"
 
-#: ../../docs/General 323d8ea467df4cbdb27abe59b941d27a
-#: Settings/configurations/01-general-settings-configuration.md:96
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:100
+#: 791c4628457147e6b0eb3fe650faed8c
 msgid ""
-"Review the primary company summary and click **Update Info** *(highlighted "
-"below)* to edit company details."
+"Review the primary company summary and click **Update Info** "
+"*(highlighted below)* to edit company details."
 msgstr ""
-"Bekijk de samenvatting van het hoofdbedrijf en klik op **Gegevens "
-"bijwerken** *(hieronder gemarkeerd)* om bedrijfsgegevens te bewerken."
+"Bekijk het overzicht van het hoofdbedrijf en klik op **Info bijwerken** "
+"*(hieronder gemarkeerd)* om bedrijfsgegevens te bewerken."
 
-#: ../../docs/General 17e81ca912d04bfa9e1daab40ba9ecf7
-#: Settings/configurations/01-general-settings-configuration.md:98
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:102
+#: f0753adf948745b1bd02265c350359a8
 msgid ""
 "![General Settings Companies section highlighting the Update Info "
 "action](../media/009.png)"
 msgstr ""
-"![Sectie Bedrijven in Algemene instellingen met de actie Gegevens bijwerken "
+"![Sectie Companies in Algemene instellingen met de actie Update Info "
 "gemarkeerd](../media/009.png)"
 
-#: ../../docs/General 90f700a2d7674405a1c682f34da45ddd
-#: Settings/configurations/01-general-settings-configuration.md:98
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:102
+#: 98d90fb6628644618fff6c98bec6ef34
 msgid "General Settings Companies section highlighting the Update Info action"
-msgstr ""
-"Sectie Bedrijven in Algemene instellingen met de actie Gegevens bijwerken "
-"gemarkeerd"
+msgstr "Sectie Companies in Algemene instellingen met de actie Update Info gemarkeerd"
 
-#: ../../docs/General 63105f0a53b24a21a0d2c252dd957450
-#: Settings/configurations/01-general-settings-configuration.md:100
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:104
+#: 5f1f70ab42db40e7ab8770871c0813d0
 msgid "In the company details form:"
 msgstr "In het formulier met bedrijfsgegevens:"
 
-#: ../../docs/General 6cbc75ea6cfa49d0bac23dc2dbfee43d
-#: Settings/configurations/01-general-settings-configuration.md:101
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:105
+#: 3569af82c764417fa211dda2a1060812
 msgid ""
 "**General Information Tab**: Update **Company Name**, **Your logo**, "
 "**Contact**, **Address**, **VAT**, **Company ID**, **Currency**, "
 "**Watermark**, **Phone**, **Mobile**, **Email**, **Website**, **Parent "
-"Company**, **Email Domain** *(Bounce, Catchall, Default From)*, **Color**, "
-"**Social Media** accounts, and **Operating Units** settings."
+"Company**, **Email Domain** *(Bounce, Catchall, Default From)*, "
+"**Color**, **Social Media** accounts, and **Operating Units** settings."
 msgstr ""
-"**Tabblad Algemene informatie**: Werk **Bedrijfsnaam**, **Uw logo**, "
-"**Contactpersoon**, **Adres**, **Btw**, **Bedrijfs-ID**, **Valuta**, "
-"**Watermerk**, **Telefoon**, **Mobiel**, **E-mail**, **Website**, "
-"**Moederbedrijf**, **E-maildomein** *(Bounce, Catchall, Standaard "
-"Afzender)*, **Kleur**, **Social media**-accounts en instellingen voor "
-"**Operating Units** bij."
+"**Tabblad Algemene informatie**: Werk **Bedrijfsnaam**, "
+"**Jouw logo**, **Contactpersoon**, **Adres**, **Btw nr.**, **Bedrijfs-ID**, "
+"**Valuta**, **Watermerk**, **Telefoon**, **Mobiel**, **E-mail**, **Website**, "
+"**Moederbedrijf**, **E-maildomein** *(Bounce, Catchall, Default From)*, "
+"**Kleur**, **Sociale media**-accounts en **Bedrijfseenheden**-instellingen bij."
 
-#: ../../docs/General 2d910b3149cb4b28aaf598013912faed
-#: Settings/configurations/01-general-settings-configuration.md:103
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:107
+#: 269530bb1d0c4e18b03f7f71133462af
 msgid ""
 "![Company form view General Information tab showing VAT, Company ID, "
 "Currency, Watermark, Email Domain, Social Media, and Operating "
 "Units](../media/010.png)"
 msgstr ""
-"![Tabblad Algemene informatie van het bedrijfsformulier met Btw, Bedrijfs-"
-"ID, Valuta, Watermerk, E-maildomein, Social media en Operating "
+"![Tabblad General Information op het bedrijfsformulier met VAT, Company ID, "
+"Currency, Watermark, Email Domain, Social Media en Operating "
 "Units](../media/010.png)"
 
-#: ../../docs/General 8c19ba9db2bf42d683cc7889f841832b
-#: Settings/configurations/01-general-settings-configuration.md:103
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:107
+#: c69c3b8a26dc4d0ebf4d09c93aa07d21
 msgid ""
-"Company form view General Information tab showing VAT, Company ID, Currency,"
-" Watermark, Email Domain, Social Media, and Operating Units"
+"Company form view General Information tab showing VAT, Company ID, "
+"Currency, Watermark, Email Domain, Social Media, and Operating Units"
 msgstr ""
-"Tabblad Algemene informatie van het bedrijfsformulier met Btw, Bedrijfs-ID, "
-"Valuta, Watermerk, E-maildomein, Social media en Operating Units"
+"Tabblad General Information op het bedrijfsformulier met VAT, Company ID, "
+"Currency, Watermark, Email Domain, Social Media en Operating Units"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:105
-#: b833aeb5cd474418853db23e9c0afd7d
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:109
+#: 431bcc95dae04ae0a35f52c2a28eb640
 msgid ""
-"**Branches Tab**: Manage operational branch offices linked directly under "
-"this parent entity using **Add a line** *(displaying Company Name, Partner, "
-"and Branches)*."
+"**Branches Tab**: Manage operational branch offices linked directly under"
+" this parent entity using **Add a line** *(displaying Company Name, "
+"Partner, and Branches)*."
 msgstr ""
-"**Tabblad Vestigingen**: Beheer operationele vestigingen die rechtstreeks "
-"onder deze moederentiteit vallen via **Regel toevoegen** *(met weergave van "
-"Bedrijfsnaam, Relatie en Vestigingen)*."
+"**Tabblad Branches**: Beheer operationele nevenvestigingen die "
+"rechtstreeks aan deze moederentiteit zijn gekoppeld via **Regel toevoegen** "
+"*(met weergave van Company Name, Partner en Branches)*."
 
-#: ../../docs/General 1517f6311a4c46689f4fdfa37eea0392
-#: Settings/configurations/01-general-settings-configuration.md:107
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:111
+#: 7636496977914f54a24f79a737fef66c
 msgid ""
 "![Company form Branches tab showing Company Name, Partner, and Branches "
 "columns](../media/011.png)"
 msgstr ""
-"![Tabblad Vestigingen van het bedrijfsformulier met de kolommen "
-"Bedrijfsnaam, Relatie en Vestigingen](../media/011.png)"
+"![Tabblad Branches op het bedrijfsformulier met de kolommen Company Name, "
+"Partner en Branches](../media/011.png)"
 
-#: ../../docs/General 8e9251ef4f2e4db19457b02e6b290af7
-#: Settings/configurations/01-general-settings-configuration.md:107
-msgid "Company form Branches tab showing Company Name, Partner, and Branches columns"
-msgstr ""
-"Tabblad Vestigingen van het bedrijfsformulier met de kolommen Bedrijfsnaam, "
-"Relatie en Vestigingen"
-
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:109
-#: e3a72be9b5444315a683630b0b2d9c04
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:111
+#: 1dc98b6e5a5a4d299c9c601c4d212474
 msgid ""
-"**Account Spread Tab**: Define **Default Spread Accounts** *(Revenue Spread "
-"Account, Expense Spread Account, Allow Spread Planning)* and **Default "
-"Spread Journals** *(Revenue Spread Journal, Expense Spread Journal, Auto-"
-"post spread lines, Auto-archive spread)*."
+"Company form Branches tab showing Company Name, Partner, and Branches "
+"columns"
 msgstr ""
-"**Tabblad Spreiding**: Definieer **Standaard spreidingsrekeningen** "
-"*(Opbrengstenspreidingsrekening, Kostenspreidingsrekening, "
-"Spreidingsplanning toestaan)* en **Standaard spreidingsdagboeken** "
-"*(Opbrengstenspreidingsdagboek, Kostenspreidingsdagboek, Spreidingsregels "
-"automatisch boeken, Spreiding automatisch archiveren)*."
+"Tabblad Branches op het bedrijfsformulier met de kolommen Company Name, "
+"Partner en Branches"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:111
-#: ab2a3933d93f4dcb863f6444b8d5e83f
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:113
+#: 18b0a1dbdab64b678df977cf7f08828b
+msgid ""
+"**Account Spread Tab**: Define **Default Spread Accounts** *(Revenue "
+"Spread Account, Expense Spread Account, Allow Spread Planning)* and "
+"**Default Spread Journals** *(Revenue Spread Journal, Expense Spread "
+"Journal, Auto-post spread lines, Auto-archive spread)*."
+msgstr ""
+"**Tabblad Grootboekrekening Spreiding**: Definieer **Standaard spreidingsrekeningen** *(Revenue "
+"Spread Account, Expense Spread Account, Allow Spread Planning)* en "
+"**Standaard spreidingsdagboeken** *(Revenue Spread Journal, Expense Spread "
+"Journal, Auto-post spread lines, Auto-archive spread)*."
+
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:115
+#: 6b0a20c8bbcc49629ec7d272b8214b23
 msgid ""
 "![Company form Account Spread tab showing default spread accounts and "
 "journals](../media/031.png)"
 msgstr ""
-"![Tabblad Spreiding van het bedrijfsformulier met standaard "
+"![Tabblad Account Spread op het bedrijfsformulier met standaard "
 "spreidingsrekeningen en -dagboeken](../media/031.png)"
 
-#: ../../docs/General 2cefbf1c03594a50b7ba68d1e1b6ecb6
-#: Settings/configurations/01-general-settings-configuration.md:111
-msgid "Company form Account Spread tab showing default spread accounts and journals"
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:115
+#: 1b06a497bd714952990b8508491f58f6
+msgid ""
+"Company form Account Spread tab showing default spread accounts and "
+"journals"
 msgstr ""
-"Tabblad Spreiding van het bedrijfsformulier met standaard "
+"Tabblad Account Spread op het bedrijfsformulier met standaard "
 "spreidingsrekeningen en -dagboeken"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:113
-#: c345f8929a1345df943db4ba34c91e20
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:117
+#: 897d8ed47f8140d7a9e8711b73a1463d
 msgid "**Multi-Company Management**:"
-msgstr "**Beheer van meerdere bedrijven**:"
+msgstr "**Multi-Company-beheer**:"
 
-#: ../../docs/General 247c55f03aad4347a440ac46c393f0a4
-#: Settings/configurations/01-general-settings-configuration.md:114
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:118
+#: 7536a90bde9645e1b21d1270b8424edf
 msgid ""
 "Click **Manage Companies** in the **Companies** section to switch to the "
 "complete company directory."
 msgstr ""
-"Klik op **Bedrijven beheren** in de sectie **Bedrijven** om over te "
-"schakelen naar de volledige bedrijvenlijst."
+"Klik op **Bedrijven beheren** in de sectie **Bedrijven** om naar het "
+"volledige bedrijfsoverzicht te gaan."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:116
-#: e056b76873a54e39853d13ae48899bfe
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:120
+#: 17256469661c42c19f51f08693a238df
 msgid ""
 "![General Settings Companies section highlighting the Manage Companies "
 "action](../media/032.png)"
 msgstr ""
-"![Sectie Bedrijven in Algemene instellingen met de actie Bedrijven beheren "
+"![Sectie Companies in Algemene instellingen met de actie Manage Companies "
 "gemarkeerd](../media/032.png)"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:116
-#: c5576f7b60a74a7983a91f251a4be3c7
-msgid "General Settings Companies section highlighting the Manage Companies action"
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:120
+#: 11629d46837a4b5ca5f3ad387d4a7a26
+msgid ""
+"General Settings Companies section highlighting the Manage Companies "
+"action"
 msgstr ""
-"Sectie Bedrijven in Algemene instellingen met de actie Bedrijven beheren "
+"Sectie Companies in Algemene instellingen met de actie Manage Companies "
 "gemarkeerd"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:118
-#: c0d6dd57f4f84cf6a97e2eba34c0a6f9
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:122
+#: b2f07a6d79d049fb9bc26b3765c468ce
 msgid ""
-"In the **Companies** list view, review registered entities *(Company Name, "
-"Partner, Branches)* or click **New** to create additional parent or child "
-"organizations."
+"In the **Companies** list view, review registered entities *(Company "
+"Name, Partner, Branches)* or click **New** to create additional parent or"
+" child organizations."
 msgstr ""
 "Bekijk in de lijstweergave **Bedrijven** de geregistreerde entiteiten "
-"*(Bedrijfsnaam, Relatie, Vestigingen)* of klik op **Nieuw** om extra moeder-"
-" of dochterorganisaties aan te maken."
+"*(Company Name, Partner, Branches)* of klik op **Nieuw** om extra moeder- of "
+"dochterorganisaties aan te maken."
 
-#: ../../docs/General 1cff11c872e845b1b9fe561050ae76e0
-#: Settings/configurations/01-general-settings-configuration.md:120
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:124
+#: 71e6ec0fc5de41e1b8e3228f79720185
 msgid ""
 "![Companies list view showing registered corporate entities and New "
 "button](../media/012.png)"
 msgstr ""
-"![Lijstweergave Bedrijven met geregistreerde bedrijfsentiteiten en de knop "
-"Nieuw](../media/012.png)"
+"![Lijstweergave Companies met geregistreerde bedrijfsentiteiten en de knop "
+"New](../media/012.png)"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:120
-#: e793662f5556434399a4b04b6e49bcf2
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:124
+#: 9d06236a54c241d78600b3f389d22dbd
 msgid "Companies list view showing registered corporate entities and New button"
-msgstr ""
-"Lijstweergave Bedrijven met geregistreerde bedrijfsentiteiten en de knop "
-"Nieuw"
+msgstr "Lijstweergave Companies met geregistreerde bedrijfsentiteiten en de knop New"
 
-#: ../../docs/General 751d033302d5426fa6626af80f45ced7
-#: Settings/configurations/01-general-settings-configuration.md:122
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:126
+#: fd1fe5ae0a844e879b59d23ff9a12828
 msgid "**Document Layout**:"
-msgstr "**Documentopmaak**:"
+msgstr "**Documentlay-out**:"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:123
-#: e95dfd625e1f4815a621382b746944b5
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:127
+#: a81aef5d369a48b0b222df9406c97b71
 msgid ""
-"Under **Document Layout**, click **Configure Document Layout** *(highlighted"
-" below)* to customize the appearance of printed quotations, invoices, and "
-"purchase orders."
+"Under **Document Layout**, click **Configure Document Layout** "
+"*(highlighted below)* to customize the appearance of printed quotations, "
+"invoices, and purchase orders."
 msgstr ""
-"Klik onder **Documentopmaak** op **Documentopmaak configureren** *(hieronder"
-" gemarkeerd)* om het uiterlijk van afgedrukte offertes, facturen en "
-"inkooporders aan te passen."
+"Klik onder **Document Lay-out** op **Lay-out van documenten configureren** "
+"*(hieronder gemarkeerd)* om het uiterlijk van afgedrukte offertes, facturen "
+"en inkooporders aan te passen."
 
-#: ../../docs/General 5eae486c4831417e97b535595f5d2bbb
-#: Settings/configurations/01-general-settings-configuration.md:125
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:129
+#: 48086113cada4b7fba582052a40facd5
 msgid ""
-"![General Settings Companies section highlighting Configure Document Layout "
-"action](../media/033.png)"
+"![General Settings Companies section highlighting Configure Document "
+"Layout action](../media/033.png)"
 msgstr ""
-"![Sectie Bedrijven in Algemene instellingen met de actie Documentopmaak "
-"configureren gemarkeerd](../media/033.png)"
+"![Sectie Companies in Algemene instellingen met de actie Configure Document "
+"Layout gemarkeerd](../media/033.png)"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:125
-#: c7c5afd740544521bbc9f83e2a4d2eef
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:129
+#: 5a4bc06a61e64db391bed5507a80c6d5
 msgid ""
-"General Settings Companies section highlighting Configure Document Layout "
-"action"
+"General Settings Companies section highlighting Configure Document Layout"
+" action"
 msgstr ""
-"Sectie Bedrijven in Algemene instellingen met de actie Documentopmaak "
-"configureren gemarkeerd"
+"Sectie Companies in Algemene instellingen met de actie Configure Document "
+"Layout gemarkeerd"
 
-#: ../../docs/General 435b036c2f804442bdad0fa33e199cdd
-#: Settings/configurations/01-general-settings-configuration.md:127
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:131
+#: 7de6612b66e1480c94db18673bdc65e8
 msgid ""
-"Choose a **Layout** style *(Light, Boxed, Bold, Striped, Bubble, Wave, or "
-"Folder)*, **Background**, **Watermark**, **Text** font *(such as Lato)*, "
-"**Logo**, **Colors**, **Address**, **Tagline**, **Footer**, **Paper "
-"format**, **Tax ID**, **Bank Account Number**, and **QR Code** toggle, then "
-"review the live preview invoice on the right."
+"Choose a **Layout** style *(Light, Boxed, Bold, Striped, Bubble, Wave, or"
+" Folder)*, **Background**, **Watermark**, **Text** font *(such as Lato)*,"
+" **Logo**, **Colors**, **Address**, **Tagline**, **Footer**, **Paper "
+"format**, **Tax ID**, **Bank Account Number**, and **QR Code** toggle, "
+"then review the live preview invoice on the right."
 msgstr ""
-"Kies een **Opmaak**-stijl *(Light, Boxed, Bold, Striped, Bubble, Wave of "
-"Folder)*, **Achtergrond**, **Watermerk**, **Tekst**-lettertype *(zoals "
-"Lato)*, **Logo**, **Kleuren**, **Adres**, **Slogan**, **Voettekst**, "
-"**Papierformaat**, **Btw-nummer**, **Bankrekeningnummer** en de schakelaar "
-"voor **QR-code**, en bekijk rechts de live factuurvoorvertoning."
+"Kies een **Lay-out**-stijl *(Light, Boxed, Bold, Striped, Bubble, Wave of "
+"Folder)*, **Achtergrond**, **Watermerk**, **Tekst**-lettertype *(zoals Lato)*, "
+"**Logo**, **Kleuren**, **Adres**, **Slogan**, **Voettekst**, **Papierformaat**, "
+"**Btw nr.**, **Bankrekeningnummer** en de schakelaar voor **QR-code**, "
+"en bekijk vervolgens rechts het live factuurvoorbeeld."
 
-#: ../../docs/General 915e580ec94a4efb83081e3d2ee43d8e
-#: Settings/configurations/01-general-settings-configuration.md:129
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:133
+#: 474a9e136f0c4949bfe7975503a176e7
 msgid ""
 "![Configure your document layout dialog with layout styles, watermark, "
-"colors, address, bank account, and live invoice preview](../media/013.png)"
+"colors, address, bank account, and live invoice "
+"preview](../media/013.png)"
 msgstr ""
-"![Dialoogvenster Documentopmaak configureren met opmaakstijlen, watermerk, "
-"kleuren, adres, bankrekening en live factuurvoorvertoning](../media/013.png)"
+"![Dialoogvenster voor documentlay-out met lay-outstijlen, watermerk, "
+"kleuren, adres, bankrekening en live factuurvoorbeeld](../media/013.png)"
 
-#: ../../docs/General 4ef129e7e23a4b7cb3e41f37aeb1e6ed
-#: Settings/configurations/01-general-settings-configuration.md:129
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:133
+#: 10759d762ed141cf9a3311be1ced7c02
 msgid ""
-"Configure your document layout dialog with layout styles, watermark, colors,"
-" address, bank account, and live invoice preview"
+"Configure your document layout dialog with layout styles, watermark, "
+"colors, address, bank account, and live invoice preview"
 msgstr ""
-"Dialoogvenster Documentopmaak configureren met opmaakstijlen, watermerk, "
-"kleuren, adres, bankrekening en live factuurvoorvertoning"
+"Dialoogvenster voor documentlay-out met lay-outstijlen, watermerk, "
+"kleuren, adres, bankrekening en live factuurvoorbeeld"
 
-#: ../../docs/General 5a6474d19c9442ed9cc25bdef0e577c7
-#: Settings/configurations/01-general-settings-configuration.md:131
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:135
+#: bd51317009e64b7fbd859c269cdd5a4d
 msgid "Click **Continue** to save the document branding settings."
-msgstr ""
-"Klik op **Doorgaan** om de instellingen voor de documenthuisstijl op te "
-"slaan."
+msgstr "Klik op **Doorgaan** om de instellingen voor de documenthuisstijl op te slaan."
 
-#: ../../docs/General 9d8c2ad29bd544e083d7f74ffccd91ac
-#: Settings/configurations/01-general-settings-configuration.md:135
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:137
+#: c9e379515e5740c3b056d743b9cc9680
+msgid ""
+"For complete field descriptions of company profile, branches, account "
+"spread, and document layout options, see [**Companies, Branches, Document"
+" Layout, and Mail Styling Fields**](../settings-and-fields/01-users-"
+"companies-and-security-field-definitions.md#3-companies-branches-"
+"document-layout-and-mail-styling-fields)."
+msgstr ""
+"Zie voor volledige veldbeschrijvingen van bedrijfsprofiel, vestigingen, "
+"rekeningspreiding en opties voor documentlay-out [**Velden voor bedrijven, "
+"vestigingen, documentlay-out en e-mailopmaak**](../settings-and-fields/01-users-"
+"companies-and-security-field-definitions.md#3-companies-branches-"
+"document-layout-and-mail-styling-fields)."
+
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:141
+#: 2b8d1fe275e640409933a91e5f181e1f
 msgid "6. Managing Automated Email Templates"
 msgstr "6. Geautomatiseerde e-mailsjablonen beheren"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:137
-#: a02c9129d52e4273b2eb40a21871aff4
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:143
+#: af12c57d85d944a298a69abca69fccb4
 msgid ""
 "To inspect and customize the automated emails sent to customers and team "
 "members:"
@@ -834,1572 +835,1057 @@ msgstr ""
 "Om de geautomatiseerde e-mails aan klanten en teamleden te bekijken en aan "
 "te passen:"
 
-#: ../../docs/General 1b791f7dac934ef0ac3c73dbc2e341ee
-#: Settings/configurations/01-general-settings-configuration.md:139
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:145
+#: ec9559cd190f4c6ea73a5bcf655d0526
 msgid ""
-"In the **Companies** section under **Email Templates**, click **Review All "
-"Templates** *(highlighted below)* to open the templates directory."
+"In the **Companies** section under **Email Templates**, click **Review "
+"All Templates** *(highlighted below)* to open the templates directory."
 msgstr ""
 "Klik in de sectie **Bedrijven** onder **E-mailsjablonen** op **Alle "
-"sjablonen bekijken** *(hieronder gemarkeerd)* om het sjablonenoverzicht te "
-"openen."
+"sjablonen bekijken** *(hieronder gemarkeerd)* om het sjablonenoverzicht te openen."
 
-#: ../../docs/General 659633b2d932412395be08872a5196cf
-#: Settings/configurations/01-general-settings-configuration.md:141
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:147
+#: f78663ce376442e5b83e711df96fc973
 msgid ""
-"![General Settings Companies section highlighting the Review All Templates "
-"action](../media/034.png)"
+"![General Settings Companies section highlighting the Review All "
+"Templates action](../media/034.png)"
 msgstr ""
-"![Sectie Bedrijven in Algemene instellingen met de actie Alle sjablonen "
-"bekijken gemarkeerd](../media/034.png)"
+"![Sectie Companies in Algemene instellingen met de actie Review All "
+"Templates gemarkeerd](../media/034.png)"
 
-#: ../../docs/General 6c929c7b43d24a7887637a872b0a28d3
-#: Settings/configurations/01-general-settings-configuration.md:141
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:147
+#: 069d1a8384b94f73ad2e16c7a3bf4e2d
 msgid ""
 "General Settings Companies section highlighting the Review All Templates "
 "action"
 msgstr ""
-"Sectie Bedrijven in Algemene instellingen met de actie Alle sjablonen "
-"bekijken gemarkeerd"
+"Sectie Companies in Algemene instellingen met de actie Review All Templates "
+"gemarkeerd"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:143
-#: d240477ab21545928604b4089601ed21
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:149
+#: cfeedb6f1dcd42ff9dc231d48aed64aa
 msgid ""
-"The **Email Templates** list view displays all predefined templates across "
-"calendar events, invoices, sales orders, and customer portal invites *(or "
-"click **New** to create a custom template)*."
+"The **Email Templates** list view displays all predefined templates "
+"across calendar events, invoices, sales orders, and customer portal "
+"invites *(or click **New** to create a custom template)*."
 msgstr ""
-"De lijstweergave **E-mailsjablonen** toont alle voorgedefinieerde sjablonen "
-"voor agenda-afspraken, facturen, verkooporders en portaaluitnodigingen *(of "
-"klik op **Nieuw** om een aangepast sjabloon te maken)*."
+"De lijstweergave **E-mailsjablonen** toont alle vooraf gedefinieerde "
+"sjablonen voor agenda-afspraken, facturen, verkooporders en uitnodigingen "
+"voor het klantenportaal *(of klik op **Nieuw** om een eigen sjabloon aan te maken)*."
 
-#: ../../docs/General 6175b89690d84eceaf7a9f04714c40c2
-#: Settings/configurations/01-general-settings-configuration.md:145
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:151
+#: 4132864eb5914f5387f02be338c7f27e
 msgid ""
 "![Email Templates list view highlighting the New button and displaying "
 "automated notification templates](../media/014.png)"
 msgstr ""
-"![Lijstweergave E-mailsjablonen met de knop Nieuw gemarkeerd en "
+"![Lijstweergave Email Templates met de knop New gemarkeerd en "
 "geautomatiseerde meldingssjablonen](../media/014.png)"
 
-#: ../../docs/General 6a31f18426ff4e43b1d8743035ba8118
-#: Settings/configurations/01-general-settings-configuration.md:145
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:151
+#: acc239b1438449b4876aa2088b2a2851
 msgid ""
 "Email Templates list view highlighting the New button and displaying "
 "automated notification templates"
 msgstr ""
-"Lijstweergave E-mailsjablonen met de knop Nieuw gemarkeerd en "
+"Lijstweergave Email Templates met de knop New gemarkeerd en "
 "geautomatiseerde meldingssjablonen"
 
-#: ../../docs/General 1b34f1e06dbd43818cd12baf81b9cc91
-#: Settings/configurations/01-general-settings-configuration.md:147
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:153
+#: 338f104d537146eeb0c9c04893672e9c
 msgid ""
 "Click on any template *(such as `Calendar: Date Updated`)* to open the "
 "template editor:"
 msgstr ""
-"Klik op een sjabloon *(zoals `Calendar: Date Updated`)* om de sjablooneditor"
-" te openen:"
+"Klik op een willekeurig sjabloon *(zoals `Calendar: Date Updated`)* om de "
+"sjablooneditor te openen:"
 
-#: ../../docs/General 52947c4b79394be3906fdbfb958e1439
-#: Settings/configurations/01-general-settings-configuration.md:148
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:154
+#: c830b75b5f0847cfa03153580ac92010
 msgid ""
-"**Content Tab**: Edit the template **Name**, target model (**Applies to**), "
-"**Subject**, dynamic body text, interactive buttons, and **Attachments** "
-"*(type `/field` to insert dynamic placeholders)*."
+"**Content Tab**: Edit the template **Name**, target model (**Applies "
+"to**), **Subject**, dynamic body text, interactive buttons, and "
+"**Attachments** *(type `/field` to insert dynamic placeholders)*."
 msgstr ""
-"**Tabblad Inhoud**: Bewerk de **Naam** van het sjabloon, het doelmodel "
-"(**Van toepassing op**), **Onderwerp**, dynamische berichttekst, "
-"interactieve knoppen en **Bijlagen** *(typ `/field` om dynamische tijdelijke"
-" aanduidingen in te voegen)*."
+"**Tabblad Inhoud**: Bewerk de sjabloon-**Naam**, het doelmodel "
+"(**Heeft betrekking op**), **Onderwerp**, dynamische berichttekst, interactieve knoppen "
+"en **Bijlagen** *(typ `/field` om dynamische tijdelijke aanduidingen in te voegen)*."
 
-#: ../../docs/General 4d6cea4d0e0941e49bc5cdcbd39699da
-#: Settings/configurations/01-general-settings-configuration.md:150
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:156
+#: f86f83b9964d425b813dd6e12f52ff9b
 msgid ""
 "![Email Template editor Content tab showing Applies to, Subject, dynamic "
 "body text, and Attachments](../media/015.png)"
 msgstr ""
-"![Tabblad Inhoud van de e-mailsjablooneditor met Van toepassing op, "
-"Onderwerp, dynamische berichttekst en Bijlagen](../media/015.png)"
+"![Tabblad Content van de e-mailsjablooneditor met Applies to, Subject, "
+"dynamische berichttekst en Attachments](../media/015.png)"
 
-#: ../../docs/General 93ae99127c22469bbf2f21f563fe06ab
-#: Settings/configurations/01-general-settings-configuration.md:150
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:156
+#: c6439e91268f49f0ba1da1fca27fc98f
 msgid ""
-"Email Template editor Content tab showing Applies to, Subject, dynamic body "
-"text, and Attachments"
+"Email Template editor Content tab showing Applies to, Subject, dynamic "
+"body text, and Attachments"
 msgstr ""
-"Tabblad Inhoud van de e-mailsjablooneditor met Van toepassing op, Onderwerp,"
-" dynamische berichttekst en Bijlagen"
+"Tabblad Content van de e-mailsjablooneditor met Applies to, Subject, "
+"dynamische berichttekst en Attachments"
 
-#: ../../docs/General 4f18e781526648d8867b8f6fa8d68dc3
-#: Settings/configurations/01-general-settings-configuration.md:152
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:158
+#: 14e3dcbed32e4c8fbed7f8a2675318bb
 msgid ""
-"**Email Configuration Tab**: Define sender addresses (**From**), **Default "
-"recipients**, dynamic recipient expressions (**To (Emails)** and **To "
-"(Partners)**), **Cc**, **Reply To**, and **Scheduled Send Date**."
+"**Email Configuration Tab**: Define sender addresses (**From**), "
+"**Default recipients**, dynamic recipient expressions (**To (Emails)** "
+"and **To (Partners)**), **Cc**, **Reply To**, and **Scheduled Send "
+"Date**."
 msgstr ""
-"**Tabblad E-mailconfiguratie**: Definieer afzenderadressen (**Van**), "
-"**Standaard ontvangers**, dynamische ontvangersexpressies (**Aan (E-mails)**"
-" en **Aan (Relaties)**), **Cc**, **Antwoorden aan** en **Geplande "
-"verzenddatum**."
+"**Tabblad E-mail instellingen**: Definieer afzenderadressen (**Van**), "
+"**Standaard ontvangers**, dynamische ontvangerexpressies (**Aan (e-mails)** en "
+"**Aan (Partners)**), **CC**, **Antwoorden naar** en **Geplande verzenddatum**."
 
-#: ../../docs/General 7354d04c676b4c35bfc69d1a95d7e419
-#: Settings/configurations/01-general-settings-configuration.md:154
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:160
+#: 76f3ad33c21546e2bf598a600fc45972
 msgid ""
-"![Email Configuration tab specifying From, Default recipients, To (Emails), "
-"To (Partners), Cc, Reply To, and Scheduled Send Date](../media/016.png)"
+"![Email Configuration tab specifying From, Default recipients, To "
+"(Emails), To (Partners), Cc, Reply To, and Scheduled Send "
+"Date](../media/016.png)"
 msgstr ""
-"![Tabblad E-mailconfiguratie met Van, Standaard ontvangers, Aan (E-mails), "
-"Aan (Relaties), Cc, Antwoorden aan en Geplande "
-"verzenddatum](../media/016.png)"
+"![Tabblad Email Configuration met From, Default recipients, To (Emails), "
+"To (Partners), Cc, Reply To en Scheduled Send Date](../media/016.png)"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:154
-#: b69820c0f4734179bfb8ad5f72d99b3b
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:160
+#: 57f5421a19a244b88663f1255eedcac1
 msgid ""
-"Email Configuration tab specifying From, Default recipients, To (Emails), To"
-" (Partners), Cc, Reply To, and Scheduled Send Date"
+"Email Configuration tab specifying From, Default recipients, To (Emails),"
+" To (Partners), Cc, Reply To, and Scheduled Send Date"
 msgstr ""
-"Tabblad E-mailconfiguratie met Van, Standaard ontvangers, Aan (E-mails), Aan"
-" (Relaties), Cc, Antwoorden aan en Geplande verzenddatum"
+"Tabblad Email Configuration met From, Default recipients, To (Emails), "
+"To (Partners), Cc, Reply To en Scheduled Send Date"
 
-#: ../../docs/General 9e8b10187bd54de795891733515ef062
-#: Settings/configurations/01-general-settings-configuration.md:156
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:162
+#: 982242e290aa4201af596bfa67222eb3
 msgid ""
 "**Settings Tab**: Specify the **Language** expression, **Outgoing Mail "
-"Server**, **Auto Delete** behavior, **Dynamic Reports**, owning **User**, "
-"and **Template Description**."
+"Server**, **Auto Delete** behavior, **Dynamic Reports**, owning **User**,"
+" and **Template Description**."
 msgstr ""
-"**Tabblad Instellingen**: Geef de **Taal**-expressie, **Uitgaande "
-"e-mailserver**, **Automatisch verwijderen**, **Dynamische rapportages**, "
-"eigenaar (**Gebruiker**) en **Sjabloonbeschrijving** op."
+"**Tabblad Instellingen**: Geef de **Taal**-expressie, "
+"**Uitgaande e-mailserver**, **Automatisch wissen**-gedrag, **Dynamische rapportages**, "
+"eigenaar (**Gebruiker**) en **Template beschrijving** op."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:158
-#: e25c10f40bca4bdf9a0a8730a1b217c9
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:164
+#: 6bfff215d9ad416a8186223d37662d9d
 msgid ""
-"![Email Template Settings tab showing Language, Outgoing Mail Server, Auto "
-"Delete, Dynamic Reports, and Template Description](../media/017.png)"
+"![Email Template Settings tab showing Language, Outgoing Mail Server, "
+"Auto Delete, Dynamic Reports, and Template Description](../media/017.png)"
 msgstr ""
-"![Tabblad Instellingen van het e-mailsjabloon met Taal, Uitgaande "
-"e-mailserver, Automatisch verwijderen, Dynamische rapportages en "
-"Sjabloonbeschrijving](../media/017.png)"
+"![Tabblad Settings van de e-mailsjabloon met Language, Outgoing Mail Server, "
+"Auto Delete, Dynamic Reports en Template Description](../media/017.png)"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:158
-#: e148821d60fa461fa16c438848560283
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:164
+#: d01ff89f744b47a4aa063da60e3c15d1
 msgid ""
 "Email Template Settings tab showing Language, Outgoing Mail Server, Auto "
 "Delete, Dynamic Reports, and Template Description"
 msgstr ""
-"Tabblad Instellingen van het e-mailsjabloon met Taal, Uitgaande "
-"e-mailserver, Automatisch verwijderen, Dynamische rapportages en "
-"Sjabloonbeschrijving"
+"Tabblad Settings van de e-mailsjabloon met Language, Outgoing Mail Server, "
+"Auto Delete, Dynamic Reports en Template Description"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:160
-#: b4aeed04957f4f7bb0884b5b91462cf4
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:166
+#: 81401e2c94dc4f008c56c019d6dd93f3
 msgid ""
-"**Previewing Templates**: Click **Preview** in the top action bar to select "
-"a **Test Record**, optionally **Force a Language**, and inspect the rendered"
-" email before saving."
+"**Previewing Templates**: Click **Preview** in the top action bar to "
+"select a **Test Record**, optionally **Force a Language**, and inspect "
+"the rendered email before saving."
 msgstr ""
-"**Voorvertoning van sjablonen**: Klik bovenaan in de actiebalk op "
-"**Voorvertoning** om een **Testrecord** te selecteren, optioneel een **Taal "
-"afdwingen** in te stellen en de opgemaakte e-mail te controleren voordat u "
-"opslaat."
+"**Sjablonen voorvertonen**: Klik op **Voorbeeld** in de bovenste actiebalk "
+"om een **Testrecord** te selecteren, optioneel **Een taal forceren** in te "
+"stellen en de weergegeven e-mail te controleren voordat je opslaat."
 
-#: ../../docs/General 10feb65aba5a48398342af4bf1fd2aa2
-#: Settings/configurations/01-general-settings-configuration.md:162
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:168
+#: c90b26ee42ac47af8c39d241ca40ac76
 msgid ""
-"![Template Preview dialog displaying Test Record selector, Force a Language "
-"option, and rendered email](../media/018.png)"
+"![Template Preview dialog displaying Test Record selector, Force a "
+"Language option, and rendered email](../media/018.png)"
 msgstr ""
-"![Dialoogvenster Sjabloonvoorvertoning met Testrecord-kiezer, optie Taal "
-"afdwingen en weergegeven e-mail](../media/018.png)"
+"![Dialoogvenster Template Preview met Test Record-kiezer, optie Force a "
+"Language en weergegeven e-mail](../media/018.png)"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:162
-#: d9f3e62cb17b44ce8c271014bf299033
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:168
+#: 4df62f112a5b43e3b608d51193001bfe
 msgid ""
-"Template Preview dialog displaying Test Record selector, Force a Language "
-"option, and rendered email"
+"Template Preview dialog displaying Test Record selector, Force a Language"
+" option, and rendered email"
 msgstr ""
-"Dialoogvenster Sjabloonvoorvertoning met Testrecord-kiezer, optie Taal "
-"afdwingen en weergegeven e-mail"
+"Dialoogvenster Template Preview met Test Record-kiezer, optie Force a "
+"Language en weergegeven e-mail"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:166
-#: f6b8197aa8db40a7be6fb978c742628d
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:170
+#: 02ef9c50edf34cb996ed7b0efd0136a5
+msgid ""
+"For complete field descriptions across email template tabs and preview "
+"options, see [**Email Servers, Templates, and Digest Fields"
+"**](../settings-and-fields/02-email-discuss-integrations-and-system-"
+"field-definitions.md#2-email-servers-templates-and-digest-fields)."
+msgstr ""
+"Zie voor volledige veldbeschrijvingen van tabbladen voor e-mailsjablonen en "
+"voorvertoningsopties [**Velden voor e-mailservers, sjablonen en samenvattingen**"
+"](../settings-and-fields/02-email-discuss-integrations-and-system-"
+"field-definitions.md#2-email-servers-templates-and-digest-fields)."
+
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:174
+#: 93358665c79c4852aa770888e16baa35
 msgid "7. Defining Global Name Formatting and Units of Measure"
-msgstr "7. Globale naamnotatie en maateenheden definiëren"
+msgstr "7. Globale naamopmaak en maateenheden definiëren"
 
-#: ../../docs/General 52da7bb7ca01427eb89659e30b2cee7a
-#: Settings/configurations/01-general-settings-configuration.md:168
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:176
+#: 6034babfbf774a04ae62a203f209a5eb
 msgid ""
-"Ensure consistency across employee directories, contact lists, inventory, "
-"and sales by configuring global naming order and measurement standards:"
+"Ensure consistency across employee directories, contact lists, inventory,"
+" and sales by configuring global naming order and measurement standards:"
 msgstr ""
-"Zorg voor consistentie in personeelsoverzichten, contactlijsten, voorraad en"
-" verkoop door een globale naamvolgorde en meetstandaarden in te stellen:"
+"Zorg voor consistentie in medewerkersoverzichten, contactenlijsten, "
+"voorraad en verkoop door globale naamvolgorde en maatstandaarden te configureren:"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:170
-#: ce138ba7edf3468f85ae0f2d0282d481
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:178
+#: d19d2500ea22457c86e02d16dd580c3c
 msgid ""
-"**Employee Names Order**: Under **Employee Names Order**, choose the display"
-" order format *(for example, `Firstname Lastname`)* used across HR and "
-"employee views."
+"**Employee Names Order**: Under **Employee Names Order**, choose the "
+"display order format *(for example, `Firstname Lastname`)* used across HR"
+" and employee views."
 msgstr ""
-"**Volgorde medewerkersnamen**: Kies onder **Volgorde medewerkersnamen** de "
-"weergavevolgorde *(bijvoorbeeld `Firstname Lastname`)* die wordt gebruikt in"
-" HR- en medewerkersweergaven."
+"**Employee Names Order**: Kies onder **Employee Names Order** de "
+"weergavevolgorde *(bijvoorbeeld `Firstname Lastname`)* die "
+"wordt gebruikt in HR- en werknemersweergaven."
 
-#: ../../docs/General 7a5ed21eb50f482ba74c82406cb24ef2
-#: Settings/configurations/01-general-settings-configuration.md:172
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:180
+#: 117b9803939a4fa6bbda8651225478a3
 msgid ""
 "![Employee Names Order section highlighting the name format "
 "dropdown](../media/035.png)"
 msgstr ""
-"![Sectie Volgorde medewerkersnamen met de keuzelijst voor naamnotatie "
+"![Sectie Employee Names Order met de keuzelijst voor naamopmaak "
 "gemarkeerd](../media/035.png)"
 
-#: ../../docs/General 2bdc3822ae334a10b09fb94e56f5cb39
-#: Settings/configurations/01-general-settings-configuration.md:172
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:180
+#: 53161b3a63dd47de9273c2435aae075d
 msgid "Employee Names Order section highlighting the name format dropdown"
-msgstr ""
-"Sectie Volgorde medewerkersnamen met de keuzelijst voor naamnotatie "
-"gemarkeerd"
+msgstr "Sectie Employee Names Order met de keuzelijst voor naamopmaak gemarkeerd"
 
-#: ../../docs/General 4fa60f60bcc94d91a7a455ac276138dc
-#: Settings/configurations/01-general-settings-configuration.md:174
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:182
+#: 53d30315a2d142ce89d05007f0e51881
 msgid ""
 "**Units of Measure**: Under **Units of Measure**, set company-wide "
 "measurement defaults:"
 msgstr ""
-"**Maateenheden**: Stel onder **Maateenheden** de bedrijfsbrede "
-"standaardmaateenheden in:"
+"**Maateenheden**: Stel onder **Maateenheden** de "
+"bedrijfsbrede standaardmaateenheden in:"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:175
-#: fd4fc6db49f4416db0d06d400160d130
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:183
+#: 033a8e2dd7fc4d80b8e1a6e8da7143e3
 msgid ""
-"**Weight**: Select **Kilograms** or **Pounds** as the default system weight "
-"unit."
+"**Weight**: Select **Kilograms** or **Pounds** as the default system "
+"weight unit."
 msgstr ""
-"**Gewicht**: Selecteer **Kilogram** of **Pond** als standaard "
-"gewichtseenheid in het systeem."
+"**Gewicht**: Selecteer **Kilogram** of **Ponden** als standaard "
+"gewichtseenheid van het systeem."
 
-#: ../../docs/General 123c7aca618749cf897f951be9e0865d
-#: Settings/configurations/01-general-settings-configuration.md:176
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:184
+#: d6e40df225a140bc85ec422c394ab8b0
 msgid ""
-"**Volume**: Select **Cubic Meters** or **Cubic Feet** as the default volume "
-"packaging unit."
+"**Volume**: Select **Cubic Meters** or **Cubic Feet** as the default "
+"volume packaging unit."
 msgstr ""
-"**Volume**: Selecteer **Kubieke meter** of **Kubieke voet** als standaard "
-"volume-eenheid voor verpakkingen."
+"**Volume**: Selecteer **Kubieke meters** of **Kubieke feet** als standaard "
+"verpakkingsvolume-eenheid."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:178
-#: c132b617822b4cdcb9dd1fde67be0276
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:186
+#: 35edb900d2fc4c5090b5188f2abcbf94
 msgid ""
-"![Units of Measure section showing default Weight and Volume configuration "
-"options](../media/019.png)"
+"![Units of Measure section showing default Weight and Volume "
+"configuration options](../media/019.png)"
 msgstr ""
-"![Sectie Maateenheden met configuratieopties voor standaard Gewicht en "
+"![Sectie Units of Measure met standaard configuratieopties voor Weight en "
 "Volume](../media/019.png)"
 
-#: ../../docs/General 07cbad32e30a4ee185ce63e38dfc76df
-#: Settings/configurations/01-general-settings-configuration.md:178
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:186
+#: eaece1bfbb2c4d06a1d0c71cf50e2ad4
 msgid ""
 "Units of Measure section showing default Weight and Volume configuration "
 "options"
-msgstr "Sectie Maateenheden met configuratieopties voor standaard Gewicht en Volume"
-
-#: ../../docs/General 165253868855458c83e494e2f7da7446
-#: Settings/configurations/01-general-settings-configuration.md:180
-msgid ""
-"**Partner Names Order**: Under **Partner Names Order**, select how contact "
-"names are ordered *(for example, `Firstname Lastname`)* across customers, "
-"vendors, and contacts."
 msgstr ""
-"**Volgorde relatienamen**: Selecteer onder **Volgorde relatienamen** hoe "
-"contactnamen worden geordend *(bijvoorbeeld `Firstname Lastname`)* bij "
-"klanten, leveranciers en contactpersonen."
+"Sectie Units of Measure met standaard configuratieopties voor Weight en "
+"Volume"
 
-#: ../../docs/General 2092edddd3ed482380fb0e3f39578351
-#: Settings/configurations/01-general-settings-configuration.md:182
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:188
+#: 5dc81370cdb04256aaeda91c296f9f70
+msgid ""
+"**Partner Names Order**: Under **Partner Names Order**, select how "
+"contact names are ordered *(for example, `Firstname Lastname`)* across "
+"customers, vendors, and contacts."
+msgstr ""
+"**Relatienaam volgorde**: Selecteer onder **Relatienaam volgorde** "
+"hoe contactnamen worden geordend *(bijvoorbeeld `Firstname "
+"Lastname`)* bij klanten, leveranciers en contactpersonen."
+
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:190
+#: c7afa7bae42043129be00602e2873464
 msgid ""
 "![Partner Names Order section highlighting the contact name format "
 "dropdown](../media/036.png)"
 msgstr ""
-"![Sectie Volgorde relatienamen met de keuzelijst voor contactnaamnotatie "
-"gemarkeerd](../media/036.png)"
+"![Sectie Partner Names Order met de keuzelijst voor naamopmaak van "
+"contactpersonen gemarkeerd](../media/036.png)"
 
-#: ../../docs/General 2303f50b6ca746958fc4d723cc6fd058
-#: Settings/configurations/01-general-settings-configuration.md:182
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:190
+#: 99bb3dd859a04171813bdc9f5c0e00d6
 msgid "Partner Names Order section highlighting the contact name format dropdown"
 msgstr ""
-"Sectie Volgorde relatienamen met de keuzelijst voor contactnaamnotatie "
-"gemarkeerd"
+"Sectie Partner Names Order met de keuzelijst voor naamopmaak van "
+"contactpersonen gemarkeerd"
 
-#: ../../docs/General 2048ba9b6b0846c59817f17fca984dca
-#: Settings/configurations/01-general-settings-configuration.md:186
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:192
+#: 020b985e0b7a4592b54c6db1971cffc0
+msgid ""
+"For complete field descriptions of name ordering and default unit of "
+"measure options, see [**Name Formatting & Units of Measure"
+"**](../settings-and-fields/02-email-discuss-integrations-and-system-"
+"field-definitions.md#12-name-formatting--units-of-measure)."
+msgstr ""
+"Zie voor volledige veldbeschrijvingen van naamvolgorde en standaard "
+"maateenheden [**Naamopmaak en maateenheden**"
+"](../settings-and-fields/02-email-discuss-integrations-and-system-"
+"field-definitions.md#12-name-formatting--units-of-measure)."
+
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:196
+#: 8272119ed12e4970890588b72dbafaf7
 msgid "8. Setting Up Communication and Email Options"
 msgstr "8. Communicatie- en e-mailopties instellen"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:188
-#: a58bb7e930bf40f5ab8fd6fd5fc15ac7
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:198
+#: f54105df5ac74c71af0203d626c66da5
 msgid ""
-"Manage how CURQ handles outgoing emails, notifications, and incoming message"
-" routing:"
+"Manage how CURQ handles outgoing emails, notifications, and incoming "
+"message routing:"
 msgstr ""
-"Beheer hoe CURQ omgaat met uitgaande e-mails, meldingen en routering van "
-"inkomende berichten:"
+"Beheer hoe CURQ omgaat met uitgaande e-mails, meldingen en routeringsregels "
+"voor inkomende berichten:"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:190
-#: eb8065109a454e3d81a1f28f3e3b205a
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:200
+#: de2e87d545e346bcbfe129928a33b75c
 msgid "Navigate to the **Emails** section in General Settings:"
-msgstr "Ga naar de sectie **E-mails** in Algemene instellingen:"
+msgstr "Navigeer naar de sectie **E-mails** in Algemene instellingen:"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:191
-#: fb27ccfe48854908a2d78fe3c316e7bb
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:201
+#: 4af96cf1be7340068ac61a7cf08c67f3
 msgid ""
-"**Use Custom Email Servers**: Connect corporate outgoing SMTP and incoming "
-"IMAP gateways."
+"**Use Custom Email Servers**: Connect corporate outgoing SMTP and "
+"incoming IMAP gateways."
 msgstr ""
 "**Aangepaste e-mailservers gebruiken**: Koppel zakelijke uitgaande SMTP- en "
-"inkomende IMAP-servers."
+"inkomende IMAP-gateways."
 
-#: ../../docs/General 98a1c415c3204d2489b15ebaebf01c2d
-#: Settings/configurations/01-general-settings-configuration.md:192
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:202
+#: 6d2106bf1b7146e5897b57d557ed14f6
 msgid ""
-"**Alias Domain**: Define your mail alias domain *(such as `@mycompany.com`)*"
-" to route incoming emails into CRM leads or support tickets."
+"**Alias Domain**: Define your mail alias domain *(such as "
+"`@mycompany.com`)* to route incoming emails into CRM leads or support "
+"tickets."
 msgstr ""
-"**Aliasdomein**: Definieer uw e-mailaliasdomein *(zoals `@mycompany.com`)* "
-"om inkomende e-mails door te sturen naar CRM-leads of supporttickets."
+"**Aliasdomein**: Definieer je e-mailaliasdomein *(zoals `@vandijktechniek.nl`)* "
+"om inkomende e-mails te routeren naar CRM-leads of supporttickets."
 
-#: ../../docs/General 6d4aa1653f9f4370b7496fbc8b7fa03f
-#: Settings/configurations/01-general-settings-configuration.md:193
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:203
+#: 985e22e7d328483cbb011691894e07b1
 msgid "**Digest Email**: Enable periodic executive digest summaries."
-msgstr ""
-"**Samenvattings-e-mail**: Schakel periodieke samenvattingsmails voor het "
-"management in."
+msgstr "**Samenvattingsmail**: Schakel periodieke managementsamenvattingen per e-mail in."
 
-#: ../../docs/General 21108f6e9c89410bbcaa4921343a3ec4
-#: Settings/configurations/01-general-settings-configuration.md:194
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:204
+#: cc41da53cfda4f44a7fb7ba2a80bfa98
 msgid "**Google Maps**: Enable dynamic Google Maps previews in email templates."
-msgstr ""
-"**Google Maps**: Schakel dynamische Google Maps-voorvertoningen in "
-"e-mailsjablonen in."
+msgstr "**Google Maps**: Schakel dynamische Google Maps-voorvertoningen in e-mailsjablonen in."
 
-#: ../../docs/General 6ece0e9c12fd41ae95454353021a6c28
-#: Settings/configurations/01-general-settings-configuration.md:195
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:205
+#: 0a992b3003994cc1b249d4eb9bafe9da
 msgid ""
 "**Restrict Template Rendering**: Lock mail template edition and QWEB "
 "placeholder usage to authorized editors."
 msgstr ""
-"**Sjabloonweergave beperken**: Beperk het bewerken van e-mailsjablonen en "
-"het gebruik van QWEB-tijdelijke aanduidingen tot geautoriseerde bewerkers."
+"**Sjabloonweergave beperken**: Beperk het bewerken van e-mailsjablonen "
+"en het gebruik van QWEB-tijdelijke aanduidingen tot geautoriseerde redacteuren."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:196
-#: e03c5ecef3cb41a2b4917bc81754a4b8
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:206
+#: 9978dfd8ca714bdcbd1460b3519577d8
 msgid ""
 "**Show Aliases in Mail Tracking**: Display aliases inside mail tracking "
 "records."
 msgstr ""
-"**Aliassen tonen in e-mailtracking**: Geef e-mailaliassen weer in "
-"e-mailtrackingrecords."
+"**Aliassen weergeven in e-mailtracking**: Toon aliassen in records voor e-mailtracking."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:197
-#: dcc1ac28aec34109b4486cecfc675ee7
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:207
+#: d114d026cf884f45899b9b1f3d325ce2
 msgid ""
-"**Max age in days of mail tracking email records**: Set a positive integer "
-"to automatically clean up old mail tracking records and limit database size."
+"**Max age in days of mail tracking email records**: Set a positive "
+"integer to automatically clean up old mail tracking records and limit "
+"database size."
 msgstr ""
-"**Maximale bewaartermijn in dagen voor e-mailtrackingrecords**: Stel een "
-"positief geheel getal in om oude e-mailtrackingrecords automatisch op te "
-"schonen en de databasegrootte te beperken."
+"**Maximale leeftijd in dagen van e-mailtrackingrecords**: Stel een positief "
+"geheel getal in om oude e-mailtrackingrecords automatisch op te schonen en "
+"de databasegrootte te beperken."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:199
-#: ca121e84de4b44ec9eb2620b41645b96
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:209
+#: e01953a3b150434ababdc41f6b7aea17
 msgid ""
-"![Emails section showing Custom Email Servers, Alias Domain, Digest Email, "
-"Restrict Template Rendering, and tracking retention](../media/020.png)"
+"![Emails section showing Custom Email Servers, Alias Domain, Digest "
+"Email, Restrict Template Rendering, and tracking "
+"retention](../media/020.png)"
 msgstr ""
-"![Sectie E-mails met Aangepaste e-mailservers, Aliasdomein, "
-"Samenvattings-e-mail, Sjabloonweergave beperken en bewaartermijn voor "
-"tracking](../media/020.png)"
+"![Sectie Emails met Custom Email Servers, Alias Domain, Digest Email, "
+"Restrict Template Rendering en bewaartermijn voor tracking](../media/020.png)"
 
-#: ../../docs/General 717a6cba23a2446da5801126c758e40e
-#: Settings/configurations/01-general-settings-configuration.md:199
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:209
+#: 6b97f9327f424987b799eb7e130d8f36
 msgid ""
 "Emails section showing Custom Email Servers, Alias Domain, Digest Email, "
 "Restrict Template Rendering, and tracking retention"
 msgstr ""
-"Sectie E-mails met Aangepaste e-mailservers, Aliasdomein, "
-"Samenvattings-e-mail, Sjabloonweergave beperken en bewaartermijn voor "
-"tracking"
+"Sectie Emails met Custom Email Servers, Alias Domain, Digest Email, "
+"Restrict Template Rendering en bewaartermijn voor tracking"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:201
-#: ab565a8fedb7479e9601e9dfe11b8a90
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:211
+#: 21631ba56b2044bba052b69f35fda114
 msgid "**Configuring Digest Emails**:"
-msgstr "**Samenvattings-e-mails configureren**:"
+msgstr "**Samenvattingsmails configureren**:"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:202
-#: f74861c55642417caf8af794305b2126
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:212
+#: 87cf775a006f4f99a9771bde27417fc4
 msgid ""
-"Enable **Digest Email** and click **Configure Digest Emails** *(highlighted "
-"below)* to view the active periodic digest list."
+"Enable **Digest Email** and click **Configure Digest Emails** "
+"*(highlighted below)* to view the active periodic digest list."
 msgstr ""
-"Schakel **Samenvattings-e-mail** in en klik op **Samenvattings-e-mails "
-"configureren** *(hieronder gemarkeerd)* om de lijst met actieve periodieke "
-"samenvattingen te bekijken."
+"Schakel **Samenvattingsmail** in en klik op **Samenvattingsmails instellen** "
+"*(hieronder gemarkeerd)* om de lijst met actieve periodieke samenvattingen "
+"te bekijken."
 
-#: ../../docs/General 9585b728028545a1a8e652bf568668da
-#: Settings/configurations/01-general-settings-configuration.md:204
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:214
+#: b0fc7f4cd3b54bee91673a04b334b05e
 msgid ""
 "![Emails section highlighting Configure Digest Emails under Digest "
 "Email](../media/037.png)"
 msgstr ""
-"![Sectie E-mails met Samenvattings-e-mails configureren gemarkeerd onder "
-"Samenvattings-e-mail](../media/037.png)"
+"![Sectie Emails met Configure Digest Emails gemarkeerd onder Digest "
+"Email](../media/037.png)"
 
-#: ../../docs/General 54c11b4cbe17483e8c8a049c8ce1e7a7
-#: Settings/configurations/01-general-settings-configuration.md:204
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:214
+#: c37f9a22e68a4456b2277c705d60f5c5
 msgid "Emails section highlighting Configure Digest Emails under Digest Email"
-msgstr ""
-"Sectie E-mails met Samenvattings-e-mails configureren gemarkeerd onder "
-"Samenvattings-e-mail"
+msgstr "Sectie Emails met Configure Digest Emails gemarkeerd onder Digest Email"
 
-#: ../../docs/General 16fb43cada3646b9a8f49b70527f293d
-#: Settings/configurations/01-general-settings-configuration.md:206
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:216
+#: 271f1fcdd85a4281877d9fdbc1d54d2c
 msgid ""
-"In the **Digest Emails** list view, click **New** to create a digest or open"
-" an existing digest record *(such as `Your CURQ Periodic Digest`)*."
+"In the **Digest Emails** list view, click **New** to create a digest or "
+"open an existing digest record *(such as `Your CURQ Periodic Digest`)*."
 msgstr ""
-"Klik in de lijstweergave **Samenvattings-e-mails** op **Nieuw** om een "
-"samenvatting aan te maken of open een bestaand record *(zoals `Your CURQ "
-"Periodic Digest`)*."
+"Klik in de lijstweergave **Samenvattingsmails** op **Nieuw** om een samenvatting "
+"aan te maken of open een bestaand samenvattingsrecord *(zoals `Your CURQ Periodic Digest`)*."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:208
-#: cefb22d8c858492d8b7eef0514430788
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:218
+#: 0fb99376137d4d9aa369bed652055c67
 msgid ""
-"![Digest Emails list view highlighting New and displaying Periodicity and "
-"Status](../media/021.png)"
+"![Digest Emails list view highlighting New and displaying Periodicity and"
+" Status](../media/021.png)"
 msgstr ""
-"![Lijstweergave Samenvattings-e-mails met Nieuw gemarkeerd en weergave van "
-"Periodiciteit en Status](../media/021.png)"
+"![Lijstweergave Digest Emails met New gemarkeerd en weergave van "
+"Periodicity en Status](../media/021.png)"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:208
-#: b44fd2f646fc465dbbb5e11b0e648048
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:218
+#: 85ee0d935955438381eaab3ed677ae5f
 msgid ""
 "Digest Emails list view highlighting New and displaying Periodicity and "
 "Status"
 msgstr ""
-"Lijstweergave Samenvattings-e-mails met Nieuw gemarkeerd en weergave van "
-"Periodiciteit en Status"
+"Lijstweergave Digest Emails met New gemarkeerd en weergave van "
+"Periodicity en Status"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:210
-#: aaa523b5ba404461874431303abb37f6
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:220
+#: faba39fe22754237b0826905e6b3b311
 msgid ""
 "On the **KPIs** tab, enter a **Digest Title**, choose **Periodicity** "
 "*(Daily, Weekly, Monthly, or Quarterly)*, and check the KPI metrics to "
-"include across **General**, **Sales**, **CRM**, **Invoicing**, **Project**, "
-"**Recruitment**, and **Custom** sections."
+"include across **General**, **Sales**, **CRM**, **Invoicing**, "
+"**Project**, **Recruitment**, and **Custom** sections."
 msgstr ""
-"Voer op het tabblad **KPI's** een **Titel van samenvatting** in, kies "
-"**Periodiciteit** *(Dagelijks, Wekelijks, Maandelijks of Per kwartaal)* en "
-"vink de KPI-statistieken aan binnen de secties **Algemeen**, **Verkoop**, "
-"**CRM**, **Facturatie**, **Project**, **Werving** en **Aangepast**."
+"Voer op het tabblad **KPIs** een **Titel samenvatting** in, kies **Frequentie** "
+"*(Dagelijks, Wekelijks, Maandelijks of Per kwartaal)* en vink de KPI-statistieken aan die "
+"moeten worden opgenomen in de secties **Algemeen**, **Verkoop**, **CRM**, "
+"**Facturatie**, **Project**, **Werving** en **Aangepast**."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:212
-#: c8e398a82d904a4780bafaed0ed3f8c8
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:222
+#: 91053fa81f454a4b888146f769425c56
 msgid ""
 "![Digest Email form KPIs tab showing KPI metric checkboxes across "
 "departments](../media/022.png)"
 msgstr ""
-"![Tabblad KPI's van het samenvattings-e-mailformulier met selectievakjes "
-"voor KPI-statistieken per afdeling](../media/022.png)"
+"![Tabblad KPIs van het formulier Digest Email met selectievakjes voor "
+"KPI-statistieken per afdeling](../media/022.png)"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:212
-#: de3e0a48a58e4f009658804ce2a870c9
-msgid "Digest Email form KPIs tab showing KPI metric checkboxes across departments"
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:222
+#: d1da56b60b6f474597f18accda3ffa06
+msgid ""
+"Digest Email form KPIs tab showing KPI metric checkboxes across "
+"departments"
 msgstr ""
-"Tabblad KPI's van het samenvattings-e-mailformulier met selectievakjes voor "
+"Tabblad KPIs van het formulier Digest Email met selectievakjes voor "
 "KPI-statistieken per afdeling"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:214
-#: eb7e86ca6249428c9835dab01c285d09
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:224
+#: 97c1aa7f7c2f40039c30696ce3b092bd
 msgid ""
-"On the **Recipients** tab, click **Add a line** to add recipients and their "
-"**Email Address** values."
+"On the **Recipients** tab, click **Add a line** to add recipients and "
+"their **Email Address** values."
 msgstr ""
-"Klik op het tabblad **Ontvangers** op **Regel toevoegen** om ontvangers en "
-"hun **E-mailadres** toe te voegen."
+"Klik op het tabblad **Ontvangers** op **Regel toevoegen** om "
+"ontvangers en hun **E-mailadres**-waarden toe te voegen."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:216
-#: c0cd751e011c4c9f99f83dcbd54429b6
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:226
+#: 8c8bf6e81fbe4d069cb378357f0d0f0c
 msgid ""
 "![Digest Email form Recipients tab showing Name and Email Address "
 "lines](../media/038.png)"
 msgstr ""
-"![Tabblad Ontvangers van het samenvattings-e-mailformulier met regels voor "
-"Naam en E-mailadres](../media/038.png)"
+"![Tabblad Recipients van het formulier Digest Email met regels voor Name "
+"en Email Address](../media/038.png)"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:216
-#: bd9ce8d0a3f14f7eb18d4274185defc9
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:226
+#: 3dc31846d0b34b5aa9fda20814553cc0
 msgid "Digest Email form Recipients tab showing Name and Email Address lines"
+msgstr "Tabblad Recipients van het formulier Digest Email met regels voor Name en Email Address"
+
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:228
+#: b54ece40d11c47bb92707101ed7b3e48
+msgid ""
+"For complete field descriptions of custom mail servers, mail tracking "
+"retention, and digest KPIs, see [**Email Servers, Templates, and Digest "
+"Fields**](../settings-and-fields/02-email-discuss-integrations-and-"
+"system-field-definitions.md#2-email-servers-templates-and-digest-fields)."
 msgstr ""
-"Tabblad Ontvangers van het samenvattings-e-mailformulier met regels voor "
-"Naam en E-mailadres"
+"Zie voor volledige veldbeschrijvingen van aangepaste mailservers, "
+"bewaartermijn voor e-mailtracking en samenvattings-KPI's [**Velden voor "
+"e-mailservers, sjablonen en samenvattingen**](../settings-and-fields/02-email-discuss-integrations-and-"
+"system-field-definitions.md#2-email-servers-templates-and-digest-fields)."
 
-#: ../../docs/General 0d34238eeb524d26a76f33026dcc983c
-#: Settings/configurations/01-general-settings-configuration.md:220
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:232
+#: a80408a038024349bb2cd910a7b02109
 msgid "9. Setting Up Discuss and Communication Infrastructure"
-msgstr "9. Discuss en communicatie-infrastructuur instellen"
+msgstr "9. Chat en communicatie-infrastructuur instellen"
 
-#: ../../docs/General 15081889aa054f8b959f016ed9feedd0
-#: Settings/configurations/01-general-settings-configuration.md:222
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:234
+#: 127e99ec14c04fdfbd8f7f2e6eab80cc
 msgid ""
 "Configure team collaboration tools, video calling servers, and chat "
 "integrations:"
 msgstr ""
-"Configureer tools voor teamsamenwerking, servers voor videogesprekken en "
-"chatintegraties:"
+"Configureer hulpmiddelen voor teamsamenwerking, servers voor "
+"videogesprekken en chatintegraties:"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:224
-#: aaf5bb8b90064a4bac05d1f59c33d6fc
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:236
+#: b598bc4cad2240ea8d9b5db8cb185bd7
 msgid "Scroll to the **Discuss** section in General Settings:"
-msgstr "Scrol naar de sectie **Discuss** in Algemene instellingen:"
+msgstr "Scroll naar de sectie **Chat** onder Algemeen:"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:225
-#: e23915f89c79496d839b1285d9c41d71
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:237
+#: db1880e6c4be4341a6bb56cf534509ea
 msgid ""
 "**Activities**: Click **Activity Types** to configure scheduling types "
 "*(Call, Meeting, Email, To-Do)*."
 msgstr ""
-"**Activiteiten**: Klik op **Activiteitstypen** om planningstypen *(Bellen, "
-"Afspraak, E-mail, Te doen)* te configureren."
+"**Activiteiten**: Klik op **Activiteitensoorten** om planningstypen te "
+"configureren *(Call, Meeting, Email, To-Do)*."
 
-#: ../../docs/General 18e8141bd61a425996b4cb60b710b6d2
-#: Settings/configurations/01-general-settings-configuration.md:226
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:238
+#: dbdd9be70b8e4fce84f8571a2cab270d
 msgid ""
-"**SFU server / Use Twilio ICE servers / Custom ICE server list**: Configure "
-"SFU **URL** and **Key**, Twilio ICE credentials, or a custom WebRTC **ICE "
-"Servers** list."
+"**SFU server / Use Twilio ICE servers / Custom ICE server list**: "
+"Configure SFU **URL** and **Key**, Twilio ICE credentials, or a custom "
+"WebRTC **ICE Servers** list."
 msgstr ""
-"**SFU-server / Twilio ICE-servers gebruiken / Aangepaste ICE-serverlijst**: "
+"**SFU server / Twilio ICE-servers gebruiken / Aangepaste ICE-serverlijst**: "
 "Configureer SFU **URL** en **Sleutel**, Twilio ICE-inloggegevens of een "
-"aangepaste WebRTC-lijst met **ICE-servers**."
+"aangepaste WebRTC **ICE-servers**-lijst."
 
-#: ../../docs/General 614f9930fcc6407fa808d0f5c43705df
-#: Settings/configurations/01-general-settings-configuration.md:227
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:239
+#: 237a8825869b45f48c1ed0dac9dc6ff8
 msgid ""
-"**Klipy GIF API key / Content filter / Limits**: Enter your Klipy API key, "
-"choose the content filter level *(such as `Low`)*, and set GIF fetch limits "
-"for chat."
+"**Klipy GIF API key / Content filter / Limits**: Enter your Klipy API "
+"key, choose the content filter level *(such as `Low`)*, and set GIF fetch"
+" limits for chat."
 msgstr ""
-"**Klipy GIF API-sleutel / Inhoudsfilter / Limieten**: Voer uw Klipy API-"
-"sleutel in, kies het filter-niveau voor inhoud *(zoals `Low`)* en stel "
-"ophaallimieten voor GIF's in de chat in."
+"**Klipy GIF API-sleutel / Klipy GIF inhoudsfilter / Klipy GIF limieten**: Voer je Klipy API-sleutel "
+"in, kies het niveau voor het inhoudsfilter *(zoals `Low`)* en stel de "
+"limieten voor het ophalen van GIF's in de chat in."
 
-#: ../../docs/General 6f789c82c77942a18b8a632732c5042b
-#: Settings/configurations/01-general-settings-configuration.md:228
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:240
+#: 30eae96d3d8545168ef1d8cf1bb02456
 msgid ""
 "**Message Translation**: Paste a Google Translate API key to enable real-"
 "time message translation in channels."
 msgstr ""
-"**Berichtvertaling**: Plak een Google Translate API-sleutel om realtime "
-"berichtvertaling in kanalen in te schakelen."
+"**Berichtvertaling**: Plak een Google Translate API-sleutel om "
+"realtime berichtvertaling in kanalen in te schakelen."
 
-#: ../../docs/General 24dd63bd56ac4b0bb3fc23ef10f1eea7
-#: Settings/configurations/01-general-settings-configuration.md:230
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:242
+#: 9377267ee2d54d779e364285ff8b671b
 msgid ""
-"![Discuss section showing Activities, SFU server, ICE Servers link, Klipy "
-"GIF settings, and Message Translation](../media/023.png)"
+"![Discuss section showing Activities, SFU server, ICE Servers link, Klipy"
+" GIF settings, and Message Translation](../media/023.png)"
 msgstr ""
-"![Sectie Discuss met Activiteiten, SFU-server, link ICE-servers, Klipy GIF-"
-"instellingen en Berichtvertaling](../media/023.png)"
+"![Sectie Discuss met Activities, SFU server, link naar ICE Servers, Klipy "
+"GIF-instellingen en Message Translation](../media/023.png)"
 
-#: ../../docs/General 403b6415b1664bf282bdad630b7ba717
-#: Settings/configurations/01-general-settings-configuration.md:230
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:242
+#: 8b80aee5fb1044cfa6232e1323b8c34f
 msgid ""
-"Discuss section showing Activities, SFU server, ICE Servers link, Klipy GIF "
-"settings, and Message Translation"
+"Discuss section showing Activities, SFU server, ICE Servers link, Klipy "
+"GIF settings, and Message Translation"
 msgstr ""
-"Sectie Discuss met Activiteiten, SFU-server, link ICE-servers, Klipy GIF-"
-"instellingen en Berichtvertaling"
+"Sectie Discuss met Activities, SFU server, link naar ICE Servers, Klipy "
+"GIF-instellingen en Message Translation"
 
-#: ../../docs/General 210ee6c44300418eb5e6c8fd3f130e85
-#: Settings/configurations/01-general-settings-configuration.md:232
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:244
+#: 1dc4d49fa76347ad866e6edad399d044
 msgid ""
-"Click **ICE Servers** under **Custom ICE server list**, then click **New** "
-"to register a STUN or TURN endpoint:"
+"Click **ICE Servers** under **Custom ICE server list**, then click "
+"**New** to register a STUN or TURN endpoint:"
 msgstr ""
 "Klik op **ICE-servers** onder **Aangepaste ICE-serverlijst** en klik "
 "vervolgens op **Nieuw** om een STUN- of TURN-eindpunt te registreren:"
 
-#: ../../docs/General 449727525023410caf23d5b6ecf97106
-#: Settings/configurations/01-general-settings-configuration.md:234
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:246
+#: 36ab3c57b62d4ff5b1bcddd16b9f49a7
 msgid "![ICE servers list view highlighting the New button](../media/039.png)"
-msgstr "![Lijstweergave ICE-servers met de knop Nieuw gemarkeerd](../media/039.png)"
+msgstr "![Lijstweergave ICE servers met de knop New gemarkeerd](../media/039.png)"
 
-#: ../../docs/General 28a0728351e345d1ac81ef2b91e69f10
-#: Settings/configurations/01-general-settings-configuration.md:234
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:246
+#: 1bfc342b24b04767a3c019e1e0d9af45
 msgid "ICE servers list view highlighting the New button"
-msgstr "Lijstweergave ICE-servers met de knop Nieuw gemarkeerd"
+msgstr "Lijstweergave ICE servers met de knop New gemarkeerd"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:236
-#: f2c36f596d0548ec86d4a4331acc702a
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:248
+#: ab64316501c04fcb8d426daf2261aa84
 msgid ""
 "Choose the server **Type** *(such as `stun:`)*, enter the **URI**, "
 "**Username**, and **Credential**, then click **Save**."
 msgstr ""
-"Kies het **Type** server *(zoals `stun:`)*, voer **URI**, **Gebruikersnaam**"
-" en **Credential** in en klik op **Opslaan**."
+"Kies het server-**Soort** *(zoals `stun:`)*, voer de **URL**, **Gebruikersnaam** "
+"en **Inloggegevens** in en klik vervolgens op **Opslaan**."
 
-#: ../../docs/General 5b9d6eae3cb14ab0a0d584cacc8c517a
-#: Settings/configurations/01-general-settings-configuration.md:238
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:250
+#: 04a4ab513078462c980aa8922f4e2387
 msgid ""
 "![ICE servers inline creation row highlighting Type, URI, Username, and "
 "Credential](../media/024.png)"
 msgstr ""
-"![Inline aanmaakregel voor ICE-servers met Type, URI, Gebruikersnaam en "
+"![Inline aanmaakrij voor ICE-servers met Type, URI, Username en "
 "Credential gemarkeerd](../media/024.png)"
 
-#: ../../docs/General 1f793165d8664e7fba6f3bc649a9b4de
-#: Settings/configurations/01-general-settings-configuration.md:238
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:250
+#: ea69d421cbe34a799570dccb5dbe6d53
 msgid ""
 "ICE servers inline creation row highlighting Type, URI, Username, and "
 "Credential"
 msgstr ""
-"Inline aanmaakregel voor ICE-servers met Type, URI, Gebruikersnaam en "
+"Inline aanmaakrij voor ICE-servers met Type, URI, Username en "
 "Credential gemarkeerd"
 
-#: ../../docs/General 78c93cd723cb495cad17ab56b7efbd71
-#: Settings/configurations/01-general-settings-configuration.md:242
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:252
+#: 59c129dfeb4e43c9a5d89d6354e372a3
+msgid ""
+"For complete field descriptions of SFU, ICE server, GIF, and message "
+"translation settings, see [**Discuss & Custom ICE Servers**](../settings-"
+"and-fields/02-email-discuss-integrations-and-system-field-"
+"definitions.md#31-discuss--custom-ice-servers)."
+msgstr ""
+"Zie voor volledige veldbeschrijvingen van SFU-, ICE-server-, GIF- en "
+"berichtvertalingsinstellingen [**Discuss en aangepaste ICE-servers**"
+"](../settings-and-fields/02-email-discuss-integrations-and-system-field-"
+"definitions.md#31-discuss--custom-ice-servers)."
+
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:256
+#: 1f720eccbaae4ea8bd9d3154b8b83ab4
 msgid "10. Configuring Permissions and Security"
 msgstr "10. Rechten en beveiliging configureren"
 
-#: ../../docs/General 7e1f4704ac5f4504a33571245c96666c
-#: Settings/configurations/01-general-settings-configuration.md:244
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:258
+#: 2d6c4c79d2a94fa7ad5692ea722f0b51
 msgid "Define baseline access rules and password policies:"
-msgstr "Definieer standaard toegangsregels en wachtwoordbeleid:"
+msgstr "Definieer basisregels voor toegang en wachtwoordbeleid:"
 
-#: ../../docs/General 06d6d73f92874a4aa5f9998fb4d91c39
-#: Settings/configurations/01-general-settings-configuration.md:246
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:260
+#: b87ff7cf58e24c9da2ac2418b8477cd7
 msgid "Navigate to the **Permissions** section:"
-msgstr "Ga naar de sectie **Rechten**:"
+msgstr "Navigeer naar de sectie **Rechten**:"
 
-#: ../../docs/General 1e55e5d967d14924a327e951504b8a05
-#: Settings/configurations/01-general-settings-configuration.md:247
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:261
+#: e8a0e63b6721405b9255a4fda42d9f35
 msgid ""
-"**Password Reset**: Check to allow users to reset their passwords directly "
-"from the login page."
+"**Password Reset**: Check to allow users to reset their passwords "
+"directly from the login page."
 msgstr ""
-"**Wachtwoord opnieuw instellen**: Vink aan zodat gebruikers hun wachtwoord "
-"rechtstreeks vanaf de inlogpagina kunnen resetten."
+"**Wachtwoord resetten**: Vink aan om gebruikers toe te staan hun wachtwoord "
+"rechtstreeks vanaf de inlogpagina opnieuw in te stellen."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:248
-#: dbcf645bd97c46a78f87285a21f2b399
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:262
+#: 0436ee71054a47ac95e582f0306eaa55
 msgid ""
-"**Default Access Rights**: Automatically apply standardized access roles to "
-"newly created users, and click **Default Access Rights** *(highlighted "
-"below)* to edit the template."
+"**Default Access Rights**: Automatically apply standardized access roles "
+"to newly created users, and click **Default Access Rights** *(highlighted"
+" below)* to edit the template."
 msgstr ""
 "**Standaard toegangsrechten**: Pas automatisch gestandaardiseerde "
 "toegangsrollen toe op nieuw aangemaakte gebruikers en klik op **Standaard "
 "toegangsrechten** *(hieronder gemarkeerd)* om het sjabloon te bewerken."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:249
-#: fda4304d6ffc4f088feb5b6f80c99e44
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:263
+#: ab65ea81382241fc8b1b8583fdf73ffe
 msgid ""
 "**API Keys / Customers can generate API Keys**: Manage personal API keys "
 "*(via **Manage API Keys**)* and optionally let portal customers generate "
 "their own API keys when 2FA is active."
 msgstr ""
-"**API-sleutels / Klanten kunnen API-sleutels genereren**: Beheer "
-"persoonlijke API-sleutels *(via **API-sleutels beheren**)* en sta "
-"portaalklanten optioneel toe om eigen API-sleutels te genereren wanneer 2FA "
-"actief is."
+"**API keys / Klanten kunnen API Keys genereren**: Beheer persoonlijke "
+"API-sleutels *(via **API Keys beheren**)* en laat portaalklanten optioneel "
+"hun eigen API-sleutels genereren wanneer 2FA actief is."
 
-#: ../../docs/General 3ba7b19450014d679a70d11296a70155
-#: Settings/configurations/01-general-settings-configuration.md:250
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:264
+#: 24fb0299c8564a9e8a92218ef10ef432
 msgid ""
 "**Show Effect**: Enable celebratory visual feedback animations across "
 "workflows."
 msgstr ""
-"**Effect tonen**: Schakel feestelijke visuele feedbackanimaties in binnen "
-"workflows."
+"**Effect weergeven**: Schakel feestelijke visuele feedbackanimaties in voor "
+"werkwijzen in het systeem."
 
-#: ../../docs/General 762276781d084e8b80d9abcf0c79e77f
-#: Settings/configurations/01-general-settings-configuration.md:252
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:266
+#: 5378bd0e03374ae0901b4f828267cc14
 msgid ""
 "![Permissions section highlighting Default Access Rights and showing "
 "Password Reset, API Keys, and Show Effect](../media/025.png)"
 msgstr ""
-"![Sectie Rechten met Standaard toegangsrechten gemarkeerd en opties voor "
-"Wachtwoord opnieuw instellen, API-sleutels en Effect "
-"tonen](../media/025.png)"
+"![Sectie Permissions met Default Access Rights gemarkeerd en weergave "
+"van Password Reset, API Keys en Show Effect](../media/025.png)"
 
-#: ../../docs/General 5933e8a44c034cc08dabc9e1f0c368ee
-#: Settings/configurations/01-general-settings-configuration.md:252
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:266
+#: 60d5c072e50e4904b601071b56cb863a
 msgid ""
-"Permissions section highlighting Default Access Rights and showing Password "
-"Reset, API Keys, and Show Effect"
+"Permissions section highlighting Default Access Rights and showing "
+"Password Reset, API Keys, and Show Effect"
 msgstr ""
-"Sectie Rechten met Standaard toegangsrechten gemarkeerd en opties voor "
-"Wachtwoord opnieuw instellen, API-sleutels en Effect tonen"
+"Sectie Permissions met Default Access Rights gemarkeerd en weergave "
+"van Password Reset, API Keys en Show Effect"
 
-#: ../../docs/General 0a96ece3784a42b2bfdc8aa548e55aae
-#: Settings/configurations/01-general-settings-configuration.md:254
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:268
+#: 102b91338b754d768edc6a062b4f4ebf
 msgid ""
-"Clicking **Default Access Rights** opens the **Default User Template** form "
-"*(defining baseline Operating Units, User Type, and default roles across "
-"Sales, Services, Accounting, Inventory, Website, and Marketing)*."
+"Clicking **Default Access Rights** opens the **Default User Template** "
+"form *(defining baseline Operating Units, User Type, and default roles "
+"across Sales, Services, Accounting, Inventory, Website, and Marketing)*."
 msgstr ""
-"Door op **Standaard toegangsrechten** te klikken opent u het formulier "
-"**Standaard gebruikerssjabloon** *(waarmee standaard Operating Units, "
-"Gebruikerstype en standaardrollen voor Verkoop, Diensten, Boekhouding, "
-"Voorraad, Website en Marketing worden ingesteld)*."
+"Klikken op **Standaard toegangsrechten** opent het formulier **Standaard "
+"gebruikerssjabloon** *(waarin standaard Operating Units, User Type en standaardrollen "
+"voor Verkoop, Services, Boekhouding, Voorraad, Website en Marketing worden gedefinieerd)*."
 
-#: ../../docs/General 63f1baa2027542a7a876d187f2eaf9eb
-#: Settings/configurations/01-general-settings-configuration.md:256
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:270
+#: 297292f80c11484aa0541bf490df2e42
 msgid ""
-"![Default User Template form defining baseline access rights applied to new "
-"accounts](../media/026.png)"
+"![Default User Template form defining baseline access rights applied to "
+"new accounts](../media/026.png)"
 msgstr ""
-"![Formulier Standaard gebruikerssjabloon waarmee standaard toegangsrechten "
-"voor nieuwe accounts worden ingesteld](../media/026.png)"
+"![Formulier Default User Template dat basis-toegangsrechten definieert "
+"voor nieuwe accounts](../media/026.png)"
 
-#: ../../docs/General 154379b657834f00adf1a195c1ebfdad
-#: Settings/configurations/01-general-settings-configuration.md:256
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:270
+#: 1c36f0177e5e4011aa30e61719d20efa
 msgid ""
-"Default User Template form defining baseline access rights applied to new "
-"accounts"
+"Default User Template form defining baseline access rights applied to new"
+" accounts"
 msgstr ""
-"Formulier Standaard gebruikerssjabloon waarmee standaard toegangsrechten "
-"voor nieuwe accounts worden ingesteld"
+"Formulier Default User Template dat basis-toegangsrechten definieert "
+"voor nieuwe accounts"
 
-#: ../../docs/General 0845e0d76d6c47a5a01ccacdff36f4a7
-#: Settings/configurations/01-general-settings-configuration.md:260
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:272
+#: d152fb60eff746538debe657ae67ecea
+msgid ""
+"For complete field descriptions of password reset, API keys, and default "
+"access rights, see [**Permissions & Default User Template Fields"
+"**](../settings-and-fields/01-users-companies-and-security-field-"
+"definitions.md#2-permissions--default-user-template-fields)."
+msgstr ""
+"Zie voor volledige veldbeschrijvingen van wachtwoordherstel, API-sleutels "
+"en standaard toegangsrechten [**Velden voor rechten en standaard "
+"gebruikerssjabloon**](../settings-and-fields/01-users-companies-and-security-field-"
+"definitions.md#2-permissions--default-user-template-fields)."
+
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:276
+#: 3c67df80971c46c7929cb68da62d255f
 msgid "11. Managing Progressive Web App, Integrations, Performance, and Contacts"
 msgstr "11. Progressive Web App, integraties, prestaties en contacten beheren"
 
-#: ../../docs/General 07a6a756f03e4b09956b94e51ec7aa43
-#: Settings/configurations/01-general-settings-configuration.md:262
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:278
+#: 3f20868e479449cc8296a8388fa4596c
 msgid ""
 "Configure browser app branding, authentication integrations, performance "
 "diagnostics, and contact utilities:"
 msgstr ""
-"Configureer de branding van de browser-app, authenticatie-integraties, "
-"prestatiediagnostiek en hulpprogramma's voor contacten:"
+"Configureer browser-apphuisstijl, authenticatie-integraties, "
+"prestatiediagnose en hulpmiddelen voor contacten:"
 
-#: ../../docs/General 6132d900194542758f136c3c8b594c3e
-#: Settings/configurations/01-general-settings-configuration.md:264
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:280
+#: 4b66934f58f74e21a720388fb5c1ea8f
 msgid ""
 "Scroll through **Progressive Web App**, **Integrations**, and "
 "**Performance**:"
-msgstr "Scrol door **Progressive Web App**, **Integraties** en **Prestaties**:"
+msgstr ""
+"Scroll door **Progressieve Web App**, **Integraties** en **Prestaties**:"
 
-#: ../../docs/General 031f3abf62284310b371a86584c8309f
-#: Settings/configurations/01-general-settings-configuration.md:265
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:281
+#: 24dc176954854902adc7ac44970ecf9d
 msgid ""
 "**Progressive Web App — Web App Name**: Set the application name *(for "
 "example, `CURQ`)* displayed when installed through a web browser."
 msgstr ""
-"**Progressive Web App — Webapp-naam**: Stel de applicatienaam *(bijvoorbeeld"
-" `CURQ`)* in die wordt weergegeven bij installatie via een webbrowser."
+"**Progressieve Web App — Web App Naam**: Stel de applicatienaam in "
+"*(bijvoorbeeld `CURQ`)* die wordt weergegeven bij installatie via een webbrowser."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:266
-#: b8f19f3c817b42449a1e736801c493d5
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:282
+#: c32e4aae437f4b13a08ae26b797d2f03
 msgid ""
 "**Integrations — Google Authentication**: Enable sign-in with Google "
 "accounts *(additional integrations such as Mail Plugin, Unsplash, "
 "Geolocation, or CAPTCHA appear here when their modules are installed)*."
 msgstr ""
-"**Integraties — Google-authenticatie**: Schakel aanmelden met Google-"
-"accounts in *(extra integraties zoals E-mailplug-in, Unsplash, Geolocatie of"
-" CAPTCHA verschijnen hier zodra de bijbehorende modules zijn "
-"geïnstalleerd)*."
+"**Integraties — Google Authenticatie**: Schakel inloggen met "
+"Google-accounts in *(extra integraties zoals Mail Plugin, Unsplash, "
+"Geolocation of CAPTCHA verschijnen hier wanneer de bijbehorende modules zijn geïnstalleerd)*."
 
-#: ../../docs/General 7a1e2f4e0c1a4419a346bef7d6de2911
-#: Settings/configurations/01-general-settings-configuration.md:267
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:283
+#: 2627dac9a03d484b82824421135384ca
 msgid ""
-"**Performance — Profiling enabled until**: Set an expiration timestamp to "
-"temporarily enable performance profiling."
+"**Performance — Profiling enabled until**: Set an expiration timestamp to"
+" temporarily enable performance profiling."
 msgstr ""
-"**Prestaties — Profilering ingeschakeld tot**: Stel een vervaltijdstip in om"
-" prestatieprofilering tijdelijk in te schakelen."
+"**Prestaties — Profilering ingeschakeld t/m**: Stel een vervaltijdstip in om "
+"prestatieprofilering tijdelijk in te schakelen."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:269
-#: a3fc9e9988bc4ea7a56229e702bb64dc
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:285
+#: faaf3c2cb71d4b6c9e014256508c8323
 msgid ""
 "![General Settings showing Progressive Web App, Google Authentication "
 "integration, and Performance profiling options](../media/027.png)"
 msgstr ""
-"![Algemene instellingen met opties voor Progressive Web App, Google-"
-"authenticatie en prestatieprofilering](../media/027.png)"
+"![Algemene instellingen met opties voor Progressive Web App, "
+"Google Authentication-integratie en Performance-profilering](../media/027.png)"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:269
-#: d52852e2fa854e3ea0783f45d7723cff
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:285
+#: 4abf75343b8e4954a662feb69251357e
 msgid ""
 "General Settings showing Progressive Web App, Google Authentication "
 "integration, and Performance profiling options"
 msgstr ""
-"Algemene instellingen met opties voor Progressive Web App, Google-"
-"authenticatie en prestatieprofilering"
+"Algemene instellingen met opties voor Progressive Web App, "
+"Google Authentication-integratie en Performance-profilering"
 
-#: ../../docs/General 1be585738ffe41529ceaf9103d5a27ea
-#: Settings/configurations/01-general-settings-configuration.md:271
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:287
+#: 4a7c5064a0674963aee2f85db7a59c72
 msgid "Scroll to the **Contacts** section:"
-msgstr "Scrol naar de sectie **Contacten**:"
+msgstr "Scroll naar de sectie **Contacten**:"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:272
-#: b95a3bd21d5a462ab8ff82f5d5b8754f
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:288
+#: bb5f9158899f4944bed2c43a1113ca0d
 msgid ""
-"**Send SMS**: Click **Manage Service & Buy Credits** to send text messages "
-"to contacts."
+"**Send SMS**: Click **Manage Service & Buy Credits** to send text "
+"messages to contacts."
 msgstr ""
-"**Sms verzenden**: Klik op **Service beheren en credits kopen** om sms-"
-"berichten naar contactpersonen te sturen."
+"**SMS verzenden**: Klik op **Dienst beheren & credits kopen** om sms-berichten "
+"naar contactpersonen te sturen."
 
-#: ../../docs/General 2ac99e1a94b24983a9d0c86674cf6123
-#: Settings/configurations/01-general-settings-configuration.md:273
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:289
+#: 0cba9230c11d488e8d85184574cd8498
 msgid ""
-"**Default External Map**: Choose the system-wide **Map Website** and **Route"
-" Map Website** providers *(such as `OpenStreetMap`)*."
+"**Default External Map**: Choose the system-wide **Map Website** and "
+"**Route Map Website** providers *(such as `OpenStreetMap`)*."
 msgstr ""
-"**Standaard externe kaart**: Kies de systeembrede providers voor "
-"**Kaartwebsite** en **Routekaartwebsite** *(zoals `OpenStreetMap`)*."
+"**Default External Map**: Kies de systeembrede providers voor **Kaartwebsite** "
+"en **Route Map Website** *(zoals `OpenStreetMap`)*."
 
-#: ../../docs/General 90137b8bddfd4982a69666423867d841
-#: Settings/configurations/01-general-settings-configuration.md:274
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:290
+#: 4722a55a19d94b87b90b4e14618967fa
 msgid ""
-"**CURQ IAP**: Click **View My Services** to review active In-App Purchase "
-"services and recharge credits."
+"**CURQ IAP**: Click **View My Services** to review active In-App Purchase"
+" services and recharge credits."
 msgstr ""
-"**CURQ IAP**: Klik op **Mijn services bekijken** om actieve In-App Purchase-"
-"services te bekijken en credits op te waarderen."
+"**CURQ IAP**: Klik op **Mijn diensten bekijken** om actieve In-App Purchase-diensten "
+"te bekijken en tegoed op te waarderen."
 
-#: ../../docs/General 6c77416707c84d32842533c914fd6fce
-#: Settings/configurations/01-general-settings-configuration.md:276
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:292
+#: 7405f7ee47474126a4008cc53c8dbc2b
 msgid ""
 "![Contacts section showing Send SMS, Default External Map providers, and "
 "CURQ IAP services](../media/040.png)"
 msgstr ""
-"![Sectie Contacten met Sms verzenden, providers voor Standaard externe kaart"
-" en CURQ IAP-services](../media/040.png)"
+"![Sectie Contacts met Send SMS, Default External Map-providers en "
+"CURQ IAP-diensten](../media/040.png)"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:276
-#: b7ddec1f896e4c8dbac751302c6c2e3e
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:292
+#: d6653f446cb04e37b5d537c0f897107f
 msgid ""
-"Contacts section showing Send SMS, Default External Map providers, and CURQ "
-"IAP services"
+"Contacts section showing Send SMS, Default External Map providers, and "
+"CURQ IAP services"
 msgstr ""
-"Sectie Contacten met Sms verzenden, providers voor Standaard externe kaart "
-"en CURQ IAP-services"
+"Sectie Contacts met Send SMS, Default External Map-providers en "
+"CURQ IAP-diensten"
 
-#: ../../docs/General 77a6f9fa3d124fe3a131fc5fa5a8bb2a
-#: Settings/configurations/01-general-settings-configuration.md:280
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:294
+#: 9765fca8cfb4448d95d59f32e2edae39
+msgid ""
+"For complete field descriptions of PWA, integrations, performance "
+"profiling, and Contacts utilities, see [**Progressive Web App, "
+"Integrations & Performance**](../settings-and-fields/02-email-discuss-"
+"integrations-and-system-field-definitions.md#32-progressive-web-app-"
+"integrations--performance)."
+msgstr ""
+"Zie voor volledige veldbeschrijvingen van PWA, integraties, "
+"prestatieprofilering en hulpmiddelen voor Contacten [**Progressive Web App, "
+"integraties en prestaties**](../settings-and-fields/02-email-discuss-"
+"integrations-and-system-field-definitions.md#32-progressive-web-app-"
+"integrations--performance)."
+
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:298
+#: 98bb02a0ce5143469590587f3c1d5481
 msgid "12. Developer Tools and Diagnostics"
-msgstr "12. Ontwikkelaarshulpprogramma's en diagnostiek"
+msgstr "12. Ontwikkelaarshulpmiddelen en diagnose"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:282
-#: b7193b50b11843a199efcd328d74df6b
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:300
+#: 3cc9f18b3b2c4f8b830c38362794e364
 msgid "For technical administrators and system developers:"
-msgstr "Voor technisch beheerders en systeemontwikkelaars:"
+msgstr "Voor technische beheerders en systeemontwikkelaars:"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:284
-#: de272229f707488b88c9e6cfc38d819f
-msgid "Scroll to the **Developer Tools** section at the bottom of General Settings."
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:302
+#: 404ef2ae807147be94aea3c072f2df5a
+msgid ""
+"Scroll to the **Developer Tools** section at the bottom of General "
+"Settings."
 msgstr ""
-"Scrol naar de sectie **Ontwikkelaarshulpprogramma's** onderaan Algemene "
-"instellingen."
+"Scroll naar de sectie **Ontwikkelaarstools** onderaan in Algemene instellingen."
 
-#: ../../docs/General 82205445dc264fbba11fd1f9091de233
-#: Settings/configurations/01-general-settings-configuration.md:285
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:303
+#: 62a05cb8a105401fbaf7d6171e994ade
 msgid "Select your desired mode:"
 msgstr "Selecteer de gewenste modus:"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:286
-#: aa13d85a3d8644d7bbd50c62022a6b6a
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:304
+#: 929902823d944aa28b82ffb752b5e6f9
 msgid ""
-"**Activate the developer mode**: Enables technical debug menus, external ID "
-"inspections, and model metadata."
+"**Activate the developer mode**: Enables technical debug menus, external "
+"ID inspections, and model metadata."
 msgstr ""
-"**Ontwikkelaarsmodus activeren**: Schakelt technische debugmenu's, inspectie"
-" van externe ID's en modelmetadata in."
+"**Ontwikkelaarsmodus activeren**: Schakelt technische debugmenu's, inspecties "
+"van externe ID's en modelmetadata in."
 
-#: ../../docs/General 004ac0c2acba4eb89cf9a13b872d360e
-#: Settings/configurations/01-general-settings-configuration.md:287
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:305
+#: 02f9c54d50304cbdb5f787ce55bf28cb
 msgid ""
-"**Activate the developer mode (with assets)**: Unminifies JavaScript and CSS"
-" for frontend debugging."
+"**Activate the developer mode (with assets)**: Unminifies JavaScript and "
+"CSS for frontend debugging."
 msgstr ""
-"**Ontwikkelaarsmodus activeren (met assets)**: Gebruikt onverkleinde "
+"**Ontwikkelaarsmodus activeren (met assets)**: Laadt ongecomprimeerde "
 "JavaScript en CSS voor front-end debugging."
 
-#: ../../docs/General 8e8ac93f32744d98bf77c2c2c97da28d
-#: Settings/configurations/01-general-settings-configuration.md:288
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:306
+#: a6d6aec38e4545e4ad5339b08ea49817
 msgid ""
-"**Activate the developer mode (with tests assets)**: Loads frontend testing "
-"fixtures."
+"**Activate the developer mode (with tests assets)**: Loads frontend "
+"testing fixtures."
 msgstr ""
-"**Ontwikkelaarsmodus activeren (met test-assets)**: Laadt test-assets voor "
-"front-end tests."
+"**Ontwikkelaarsmodus activeren (met test assets)**: Laadt front-end "
+"testfixtures."
 
-#: ../../docs/General 88dee5bd2620428681f97841346fb0a0
-#: Settings/configurations/01-general-settings-configuration.md:290
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:308
+#: 9d6a41f6cade42eea00c36381d98597b
 msgid ""
 "![Developer Tools section showing developer mode activation "
 "options](../media/028.png)"
 msgstr ""
-"![Sectie Ontwikkelaarshulpprogramma's met activatieopties voor de "
+"![Sectie Developer Tools met opties voor het activeren van de "
 "ontwikkelaarsmodus](../media/028.png)"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:290
-#: e69711d2f0fa4925afa15a88a30fc6cd
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:308
+#: 13d80f55143e4603a32e1632eb3da4d7
 msgid "Developer Tools section showing developer mode activation options"
-msgstr ""
-"Sectie Ontwikkelaarshulpprogramma's met activatieopties voor de "
-"ontwikkelaarsmodus"
+msgstr "Sectie Developer Tools met opties voor het activeren van de ontwikkelaarsmodus"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:294
-#: e9e06f39c8fb43cca22183ac9c7f833b
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:312
+#: 8c53ee693d4240c5b56535e26ef40908
 msgid "13. Saving or Discarding Configuration Changes"
 msgstr "13. Configuratiewijzigingen opslaan of negeren"
 
-#: ../../docs/General 50b17aa295504ecb99f1b2e725384d09
-#: Settings/configurations/01-general-settings-configuration.md:296
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:314
+#: be283487ee1541d481fcffdeeb9acdf4
 msgid "After modifying checkboxes, text inputs, or color pickers:"
-msgstr "Na het aanpassen van selectievakjes, tekstvelden of kleurkiezers:"
+msgstr "Na het wijzigen van selectievakjes, tekstvelden of kleurkiezers:"
 
-#: ../../docs/General 8c920b08224048ae8e8cddb96b4b29f2
-#: Settings/configurations/01-general-settings-configuration.md:298
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:316
+#: 7c7104a515f1443098fea441520a2dad
 msgid ""
-"Click the **Save** button at the top left of the Settings form to apply all "
-"changes across the database."
+"Click the **Save** button at the top left of the Settings form to apply "
+"all changes across the database."
 msgstr ""
-"Klik linksboven in het formulier Instellingen op **Opslaan** om alle "
-"wijzigingen door te voeren in de database."
+"Klik linksboven in het instellingenformulier op de knop **Opslaan** om alle "
+"wijzigingen in de database toe te passen."
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:299
-#: f919970601524ec1bed56eddcf23b550
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:317
+#: 36d210f415d64e6db1f6a5ebf18ec20c
 msgid ""
 "If you do not wish to keep your edits, click **Discard** to revert all "
 "inputs back to their saved state."
 msgstr ""
-"Als u uw wijzigingen niet wilt behouden, klikt u op **Negeren** om alle "
-"velden terug te zetten naar de opgeslagen status."
+"Als je je wijzigingen niet wilt behouden, klik je op **Negeren** om alle "
+"invoerwaarden terug te zetten naar de opgeslagen status."
 
-#: ../../docs/General 50a0c3e43a70445a88048ec80fcf78ad
-#: Settings/configurations/01-general-settings-configuration.md:303
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:321
+#: 06acc75ad74d4ee48090ecf389c6d806
 msgid ""
-"**Tip:** For structured field-by-field explanations of every option shown "
-"above, see [Users, Companies, and Security Field Definitions](../settings-"
-"and-fields/01-users-companies-and-security-field-definitions.md) and [Email,"
-" Discuss, Integrations, and System Field Definitions](../settings-and-"
-"fields/02-email-discuss-integrations-and-system-field-definitions.md)."
+"For complete field-by-field explanations of every option shown above, see"
+" [**Users, Companies, and Security Field Definitions**](../settings-and-"
+"fields/01-users-companies-and-security-field-definitions.md) and "
+"[**Email, Discuss, Integrations, and System Field Definitions"
+"**](../settings-and-fields/02-email-discuss-integrations-and-system-"
+"field-definitions.md)."
 msgstr ""
-"**Tip:** Zie [Velddefinities voor gebruikers, bedrijven en beveiliging"
-"](../settings-and-fields/01-users-companies-and-security-field-"
-"definitions.md) en [Velddefinities voor e-mail, Discuss, integraties en "
-"systeem](../settings-and-fields/02-email-discuss-integrations-and-system-"
-"field-definitions.md) voor een gestructureerde uitleg per veld van alle "
-"bovenstaande opties."
+"Zie voor een volledige uitleg per veld van elke hierboven getoonde optie "
+"[**Velddefinities voor gebruikers, bedrijven en beveiliging**](../settings-and-"
+"fields/01-users-companies-and-security-field-definitions.md) en "
+"[**Velddefinities voor e-mail, Chat, integraties en systeem**"
+"](../settings-and-fields/02-email-discuss-integrations-and-system-"
+"field-definitions.md)."
 
-#: ../../docs/General 3e9920da0e6d4fb1b7b97f23792b2a9a
-#: Settings/configurations/01-general-settings-configuration.md:307
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:325
+#: 6fe051c4516b426a825045c25c13bf56
 msgid "Related Documentation"
 msgstr "Gerelateerde documentatie"
 
-#: ../../docs/General 45c45923a9d94c609ddbe42256aa3b15
-#: Settings/configurations/01-general-settings-configuration.md:309
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:327
+#: cc70c3f6f8764fc1a8ab10dcca25e95d
 msgid ""
-"[Users, Companies, and Security Field Definitions](../settings-and-fields/01"
-"-users-companies-and-security-field-definitions.md)"
+"[Users, Companies, and Security Field Definitions](../settings-and-"
+"fields/01-users-companies-and-security-field-definitions.md)"
 msgstr ""
 "[Velddefinities voor gebruikers, bedrijven en beveiliging](../settings-and-"
 "fields/01-users-companies-and-security-field-definitions.md)"
 
-#: ../../docs/General
-#: Settings/configurations/01-general-settings-configuration.md:310
-#: f0918d0562a641be8fd30c16b0054bb3
+#: ../../docs/general-settings/configurations/01-general-settings-configuration.md:328
+#: dcee5fb42d1e4db2a97c5dd702fd8eb6
 msgid ""
 "[Email, Discuss, Integrations, and System Field Definitions](../settings-"
 "and-fields/02-email-discuss-integrations-and-system-field-definitions.md)"
 msgstr ""
-"[Velddefinities voor e-mail, Discuss, integraties en systeem](../settings-"
+"[Velddefinities voor e-mail, Chat, integraties en systeem](../settings-"
 "and-fields/02-email-discuss-integrations-and-system-field-definitions.md)"
-
-#~ msgid ""
-#~ "Type any feature keyword *(such as "
-#~ "`Email`, `reCAPTCHA`, `Language`, or "
-#~ "`Developer`)*."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**Pending Invitations**: Review any pending "
-#~ "user invitations that have not yet "
-#~ "been accepted. Click any pending badge "
-#~ "to open and review the draft user "
-#~ "profile."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![General Settings Users section showing "
-#~ "email invite input and active user "
-#~ "count](../media/001.png)"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "General Settings Users section showing "
-#~ "email invite input and active user "
-#~ "count"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**Manage Active Accounts**: Click the "
-#~ "**Active Users** link *(such as `3 "
-#~ "Active Users`)* or **Manage Users** to "
-#~ "open the complete user list."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "In the users list, inspect account "
-#~ "names, login usernames, language preferences, "
-#~ "latest authentication timestamps, and status "
-#~ "badges *(such as `Confirmed` or `Never "
-#~ "Connected`)*."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Click on any user row *(such as "
-#~ "`John`)* to open their complete user "
-#~ "form view:"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**Access Rights Tab**: Define access levels"
-#~ " across business domains *(Sales, Accounting,"
-#~ " Inventory, Human Resources, and "
-#~ "Administration)*."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![User detail form showing application role"
-#~ " assignments under the Access Rights "
-#~ "tab](../media/003.png)"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "User detail form showing application role"
-#~ " assignments under the Access Rights tab"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**Preferences Tab**: Set individual localization"
-#~ " settings *(Language, Timezone)*, notification "
-#~ "delivery method *(Handle by Emails vs. "
-#~ "Handle in CURQ)*, and email signature."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![User form Preferences tab with language,"
-#~ " timezone, and notification delivery "
-#~ "options](../media/004.png)"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "User form Preferences tab with language,"
-#~ " timezone, and notification delivery options"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**Account Security Tab**: Configure Two-"
-#~ "Factor Authentication (2FA) or click "
-#~ "**Invite to use 2FA** to require "
-#~ "mobile authenticator codes for login."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![Account Security tab showing Two-Factor"
-#~ " Authentication configuration and invitation "
-#~ "button](../media/005.png)"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Account Security tab showing Two-Factor "
-#~ "Authentication configuration and invitation "
-#~ "button"
-#~ msgstr ""
-
-#~ msgid "View the number of currently active system languages."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![General Settings Languages section displaying"
-#~ " active language count and add "
-#~ "link](../media/006.png)"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "General Settings Languages section displaying "
-#~ "active language count and add link"
-#~ msgstr ""
-
-#~ msgid "Click **Add Languages** to open the language installation dialog:"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**Languages**: Select your desired language "
-#~ "and dialect from the dropdown list."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![Add Languages modal showing language "
-#~ "selection dropdown list](../media/007.png)"
-#~ msgstr ""
-
-#~ msgid "Add Languages modal showing language selection dropdown list"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**Websites to translate**: If multi-website"
-#~ " features are active, check the specific"
-#~ " public websites to enable front-end "
-#~ "translations."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![Add Languages modal highlighting website "
-#~ "translation options](../media/008.png)"
-#~ msgstr ""
-
-#~ msgid "Add Languages modal highlighting website translation options"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Click **Add** to install the translation"
-#~ " pack and make it available across "
-#~ "user preferences and customer documents."
-#~ msgstr ""
-
-#~ msgid "Review the primary company address card and available setup actions."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![General Settings Companies section highlighting"
-#~ " actions for info, companies, layout, "
-#~ "and templates](../media/009.png)"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "General Settings Companies section highlighting"
-#~ " actions for info, companies, layout, "
-#~ "and templates"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Click **Update Info** on the company "
-#~ "card to open the company details "
-#~ "form:"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**General Information Tab**: Update official "
-#~ "company name, logo, street address, Tax "
-#~ "ID, default currency, phone numbers, email,"
-#~ " website, and company color tag."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![Company form view General Information tab"
-#~ " showing address, tax ID, and "
-#~ "currency](../media/010.png)"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Company form view General Information tab"
-#~ " showing address, tax ID, and currency"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**Branches Tab**: Manage operational branch "
-#~ "offices linked directly under this parent"
-#~ " entity."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![Company form Branches tab showing company"
-#~ " hierarchy and branch lines](../media/011.png)"
-#~ msgstr ""
-
-#~ msgid "Company form Branches tab showing company hierarchy and branch lines"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**Multi-Company Management**: Click **Manage "
-#~ "Companies** to open the complete companies"
-#~ " list view, where administrators can add"
-#~ " new parent or child organizations."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![Companies list view showing registered "
-#~ "corporate entities](../media/012.png)"
-#~ msgstr ""
-
-#~ msgid "Companies list view showing registered corporate entities"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Click **Configure Document Layout** to "
-#~ "customize the appearance of printed "
-#~ "quotations, invoices, and purchase orders."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Choose a layout style *(Light, Boxed, "
-#~ "Bold, Striped, Bubble, Wave, or Folder)*,"
-#~ " upload the company logo, set header "
-#~ "colors, footer text, paper format, and "
-#~ "optional payment QR code."
-#~ msgstr ""
-
-#~ msgid "Review the live preview invoice displayed on the right side."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![Configure your document layout modal with"
-#~ " layout styles, logo upload, and live"
-#~ " invoice preview](../media/013.png)"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Configure your document layout modal with"
-#~ " layout styles, logo upload, and live"
-#~ " invoice preview"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "In the **Companies** section under **Email"
-#~ " Templates**, click **Review All Templates**"
-#~ " to open the templates directory."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "The **Email Templates** list view displays"
-#~ " all predefined templates across calendar "
-#~ "events, invoices, sales orders, and "
-#~ "customer portal invites."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![Email Templates list view displaying "
-#~ "automated notification templates across "
-#~ "apps](../media/014.png)"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Email Templates list view displaying "
-#~ "automated notification templates across apps"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**Content Tab**: Edit the email subject "
-#~ "line, body text, buttons, and dynamic "
-#~ "placeholders using the rich text editor."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![Email Template editor showing dynamic "
-#~ "subject and message body "
-#~ "content](../media/015.png)"
-#~ msgstr ""
-
-#~ msgid "Email Template editor showing dynamic subject and message body content"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**Email Configuration Tab**: Define sender "
-#~ "addresses (**From**), automated recipient routing"
-#~ " (**To**), carbon copy (**Cc**), and "
-#~ "reply-to mailboxes."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![Email Configuration tab specifying sender, "
-#~ "recipients, and carbon-copy "
-#~ "rules](../media/016.png)"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Email Configuration tab specifying sender, "
-#~ "recipients, and carbon-copy rules"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**Settings Tab**: Specify the template "
-#~ "language, linked outgoing mail server, "
-#~ "auto-delete policy, and dynamic report "
-#~ "attachments."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![Email Template Settings tab with outgoing"
-#~ " mail server and auto-delete "
-#~ "settings](../media/017.png)"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Email Template Settings tab with outgoing"
-#~ " mail server and auto-delete settings"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**Previewing Templates**: Click the **Preview**"
-#~ " button in the top action bar to"
-#~ " inspect how the template renders with"
-#~ " live sample data from a test "
-#~ "record."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![Template Preview dialog displaying rendered "
-#~ "email with test record data](../media/018.png)"
-#~ msgstr ""
-
-#~ msgid "Template Preview dialog displaying rendered email with test record data"
-#~ msgstr ""
-
-#~ msgid "7. Defining Global Units of Measure"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Ensure consistency across inventory, shipping,"
-#~ " and sales by setting company-wide "
-#~ "measurement standards:"
-#~ msgstr ""
-
-#~ msgid "Scroll to the **Units of Measure** section."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![Units of Measure section showing default"
-#~ " weight and volume configuration "
-#~ "options](../media/019.png)"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Units of Measure section showing default"
-#~ " weight and volume configuration options"
-#~ msgstr ""
-
-#~ msgid "**Google Maps**: Enable dynamic Google Maps previews in email messages."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**Restrict Template Rendering**: Lock mail "
-#~ "template editing and placeholders to "
-#~ "authorized administrators."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![Emails configuration section showing custom "
-#~ "mail servers, alias domains, and digest "
-#~ "email](../media/020.png)"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Emails configuration section showing custom "
-#~ "mail servers, alias domains, and digest "
-#~ "email"
-#~ msgstr ""
-
-#~ msgid "Click **Configure Digest Emails** to view the active periodic digest list."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![Digest Emails list view showing periodic"
-#~ " digest frequency and target "
-#~ "company](../media/021.png)"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Digest Emails list view showing periodic"
-#~ " digest frequency and target company"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Open the digest record *(such as "
-#~ "`Your CURQ Periodic Digest`)* to set "
-#~ "mailing frequency *(Daily, Weekly, Monthly, "
-#~ "or Quarterly)* and select the exact "
-#~ "KPI metrics to include across Sales, "
-#~ "CRM, Invoicing, and Project teams."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![Digest Email form showing KPI metric "
-#~ "checkboxes across sales, CRM, and "
-#~ "operations](../media/022.png)"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Digest Email form showing KPI metric "
-#~ "checkboxes across sales, CRM, and "
-#~ "operations"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**SFU and Twilio ICE servers**: Enter "
-#~ "credentials for WebRTC voice and video "
-#~ "calls."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**Klipy GIF Integration**: Enter your Klipy"
-#~ " API key, content filter level, and "
-#~ "fetch limits to support GIFs in chat."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**Message Translation**: Connect Google Translate"
-#~ " API to enable real-time message "
-#~ "translation in international channels."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![Discuss section showing activity types, "
-#~ "Twilio ICE, and GIF "
-#~ "integrations](../media/023.png)"
-#~ msgstr ""
-
-#~ msgid "Discuss section showing activity types, Twilio ICE, and GIF integrations"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Click **ICE Servers** under Custom ICE "
-#~ "server list to manage WebRTC STUN and"
-#~ " TURN server endpoints."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![ICE servers list view showing WebRTC "
-#~ "STUN and TURN server "
-#~ "credentials](../media/024.png)"
-#~ msgstr ""
-
-#~ msgid "ICE servers list view showing WebRTC STUN and TURN server credentials"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**Default Access Rights**: Automatically apply"
-#~ " standardized access roles to new users."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**API Keys**: Enable secure external API"
-#~ " authentication for integrations when 2FA "
-#~ "is active."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![Permissions section showing password reset, "
-#~ "default access rights, and API "
-#~ "keys](../media/025.png)"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Permissions section showing password reset, "
-#~ "default access rights, and API keys"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Click **Default Access Rights** to "
-#~ "customize the default permission template "
-#~ "applied to newly invited accounts."
-#~ msgstr ""
-
-#~ msgid "11. Managing Integrations and Form Security"
-#~ msgstr ""
-
-#~ msgid "Connect third-party platforms and protect online forms against spam:"
-#~ msgstr ""
-
-#~ msgid "Scroll to the **Integrations** section:"
-#~ msgstr ""
-
-#~ msgid "**Mail Plugin**: Integrate with desktop email clients *(Outlook / Gmail)*."
-#~ msgstr ""
-
-#~ msgid "**Google Images**: Retrieve product imagery via barcode lookups."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**OAuth & LDAP Authentication**: Enable "
-#~ "single sign-on using Google, Microsoft, "
-#~ "or LDAP directories."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**Unsplash Image Library**: Enable royalty-"
-#~ "free photo search for websites and "
-#~ "marketing."
-#~ msgstr ""
-
-#~ msgid "**Geolocation**: Geolocate customer and partner addresses on maps."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "**reCAPTCHA & Cloudflare Turnstile**: Protect "
-#~ "public forms from automated bots with "
-#~ "site keys and score thresholds."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "![Integrations section showing third-party "
-#~ "plugins, Unsplash, and spam "
-#~ "protection](../media/027.png)"
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Integrations section showing third-party "
-#~ "plugins, Unsplash, and spam protection"
-#~ msgstr ""
