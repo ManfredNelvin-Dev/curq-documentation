@@ -23,7 +23,7 @@ msgstr ""
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md:1
 #: 21d48fa65509423d90a7f1e1bf9d693a
 msgid "Meeting Form Field Definitions"
-msgstr ""
+msgstr "Velddefinities van het afspraakformulier"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md:3
 #: 4e56b91e947c4691ab945900673f7fe6
@@ -32,11 +32,14 @@ msgid ""
 "attributes, recurrence controls, invitation tracking columns, and "
 "classification fields on the Meeting form in CURQ 18 Calendar."
 msgstr ""
+"Dit referentiedocument beschrijft de kopparameters, planningskenmerken, "
+"herhalingsinstellingen, kolommen voor uitnodigingsstatus en "
+"classificatievelden op het afspraakformulier in CURQ 18 Agenda."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md:7
 #: 1431c34cc08a4a24bcce761505ce86be
 msgid "1. Primary Event Header & Scheduling Fields"
-msgstr ""
+msgstr "1. Primaire kop- en planningsvelden"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md:9
 #: 0b00ce911b1b46aca62ccc0853c63df3
@@ -44,22 +47,24 @@ msgid ""
 "Defines the essential scheduling parameters, timestamps, duration, and "
 "access controls for the calendar event:"
 msgstr ""
+"Bepaalt de belangrijkste planningsparameters, tijdstippen, duur en "
+"toegangsrechten voor de agenda-afspraak:"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 1074d9bc135f4458ad4c30a24d1ecfa4 acd7414604554c5c974907215d868bea
 msgid "Field Name"
-msgstr ""
+msgstr "Veldnaam"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 07566531dc534fd0b37b8259561931e4 307bec3c7f0d446492ea59c1ca62baa5
 #: 9a3563078e614fe89c83b4ec96203692
 msgid "Description"
-msgstr ""
+msgstr "Beschrijving"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 3cf897d3756a418d9a7509458348b44a
 msgid "**Meeting Subject**"
-msgstr ""
+msgstr "**Onderwerp**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: a0be374240454cc3a833193abecb6504
@@ -67,31 +72,33 @@ msgid ""
 "Descriptive title or agenda header of the meeting (e.g., `Quarterly "
 "Product Roadmap Review`)."
 msgstr ""
+"Beschrijvende titel of agendakop van de afspraak (bijvoorbeeld "
+"`Kwartaalevaluatie productroadmap`)."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 2ec9d6519add4839b6e7dd52877aff33
 msgid "**Start**"
-msgstr ""
+msgstr "**Start**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: adc96ad09cae4231a7755ab498cc6df2
 msgid "Starting date and specific time for the scheduled session."
-msgstr ""
+msgstr "Begindatum en specifiek begintijdstip van de geplande afspraak."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: d7206094c78341c9bf9f375d330c1c92
 msgid "**End**"
-msgstr ""
+msgstr "**Einde**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: b1b0c8f254ba45c69d2e169be8abf176
 msgid "Concluding date and specific time for the session."
-msgstr ""
+msgstr "Einddatum en specifiek eindtijdstip van de afspraak."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: cae0c17c2aa7400b894e16fb480ac8ef
 msgid "**Duration**"
-msgstr ""
+msgstr "**Duur**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: bebcdbc2250c43ae8442e8d2c49b8f39
@@ -99,11 +106,13 @@ msgid ""
 "Total length of the meeting expressed in decimal hours (e.g., `0.50` for "
 "30 minutes, `1.00` for 1 hour)."
 msgstr ""
+"Totale duur van de afspraak in decimale uren (bijvoorbeeld `0.50` voor "
+"30 minuten, `1.00` voor 1 uur)."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 88b6bf43e4624323b52f466ea251299d
 msgid "**All Day**"
-msgstr ""
+msgstr "**Hele dag**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: d367728c836b40519536e274e96eb0ef
@@ -111,31 +120,33 @@ msgid ""
 "Checkbox indicating whether the event spans the entire calendar day "
 "without specific hourly start/end constraints."
 msgstr ""
+"Selectievakje dat aangeeft of de afspraak de hele kalenderdag beslaat "
+"zonder specifieke begin- of eindtijden."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 64d87bda77e2437bab3bcd88e76bde10
 msgid "**Recurrent**"
-msgstr ""
+msgstr "**Terugkerend**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: a0f4e83c57ff4835ab3fa748d37f23cf
 msgid "Toggle enabling the recurrence engine for repeating series."
-msgstr ""
+msgstr "Schakelaar waarmee je een terugkerende reeks van afspraken inschakelt."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 2d87712537734c119f9a7e02f772f495
 msgid "**Location**"
-msgstr ""
+msgstr "**Locatie**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 1e6ee164cf114db98829f7a66cdb224f
 msgid "Physical room designation, office branch name, or geographical address."
-msgstr ""
+msgstr "Aanduiding van de vergaderruimte, vestigingsnaam of fysiek adres."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 9d459e15696444deadcf69782d42560f
 msgid "**Videocall URL**"
-msgstr ""
+msgstr "**URL voor videogesprek**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 3f2f30a14e794ce489d1191d46ce1282
@@ -143,11 +154,13 @@ msgid ""
 "URL link to an online conferencing room (e.g., Google Meet, MS Teams, "
 "Zoom, or CURQ Discuss)."
 msgstr ""
+"URL-link naar een online vergaderruimte (bijvoorbeeld Google Meet, MS "
+"Teams, Zoom of CURQ Chat)."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 5f7bd2328550460e813bc3ca701607d7
 msgid "**Tags**"
-msgstr ""
+msgstr "**Labels**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 604ab3ffe2864546abc03ae5763937d5
@@ -155,11 +168,13 @@ msgid ""
 "Categorical labels used to filter and visually classify calendar entries "
 "(e.g., *Internal*, *Customer Demo*, *Urgent*)."
 msgstr ""
+"Categorielabels om agenda-afspraken te filteren en visueel in te delen "
+"(bijvoorbeeld *Intern*, *Klantdemo*, *Urgent*)."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 94f82ad9c5194791adaeddb72a610d29
 msgid "**Privacy**"
-msgstr ""
+msgstr "**Privacy**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 1ac5e9972248488ab724a0f975181055
@@ -167,11 +182,14 @@ msgid ""
 "Controls visibility: *Public* (visible to all users), *Private* (visible "
 "only to attendees), or *Only internal users*."
 msgstr ""
+"Bepaalt de zichtbaarheid: *Openbaar* (zichtbaar voor alle gebruikers), "
+"*Privé* (alleen zichtbaar voor deelnemers) of *Alleen interne "
+"gebruikers*."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: a0d5a4da111a43eb90bc5b890a864469
 msgid "**Organizer**"
-msgstr ""
+msgstr "**Organisator**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 452bc3486a824240a5ba6300a9be33a7
@@ -179,11 +197,13 @@ msgid ""
 "User account responsible for scheduling and managing the meeting "
 "lifecycle."
 msgstr ""
+"Gebruikersaccount dat verantwoordelijk is voor het plannen en beheren "
+"van de afspraak."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 9b69c5aeab8045a788b660c689dcf57f
 msgid "**Description**"
-msgstr ""
+msgstr "**Beschrijving**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 46a39386f9104bef9028b8adc496ee7e
@@ -191,11 +211,13 @@ msgid ""
 "Rich-text narrative field for meeting agendas, meeting minutes, shared "
 "URLs, or preparation requirements."
 msgstr ""
+"Tekstveld met opmaak voor de agenda, notulen, gedeelde URL's of "
+"voorbereidingsinstructies."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 599ddfda676d4074b5c9b7dfddbd8cf8
 msgid "**Reminders**"
-msgstr ""
+msgstr "**Herinneringen**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 8859066e031645f1bb8b957aaea37ffd
@@ -203,11 +225,14 @@ msgid ""
 "Multi-select notification rules configuring pop-up alerts, automated "
 "emails, or SMS alerts prior to event start."
 msgstr ""
+"Meerkeuzeveld voor meldingsregels waarmee je pop-upmeldingen, "
+"automatische e-mails of sms-meldingen voorafgaand aan de afspraak "
+"instelt."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 6325cab8e0b74c2fbcbc2e81b300758a
 msgid "**Attendees**"
-msgstr ""
+msgstr "**Deelnemers**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 4c6211b7d6d841299b22ccd948fa3857
@@ -215,11 +240,13 @@ msgid ""
 "Multi-select field containing all internal colleagues and external "
 "contacts invited to the event."
 msgstr ""
+"Meerkeuzeveld met alle interne collega's en externe contacten die voor "
+"de afspraak zijn uitgenodigd."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md:30
 #: ed56d32d630f4160b6143c77cc8bd868
 msgid "2. Recurrence Configuration Fields"
-msgstr ""
+msgstr "2. Velden voor herhalingsconfiguratie"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md:32
 #: 823cf4d316774f3aab3b957f1b96583d
@@ -227,21 +254,25 @@ msgid ""
 "When the **Recurrent** checkbox is active, the following recurrence rules"
 " are exposed:"
 msgstr ""
+"Wanneer het selectievakje **Terugkerend** is ingeschakeld, verschijnen "
+"de volgende herhalingsregels:"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: a712ed80504b4849992afabb72b49610
 msgid "**Repeat**"
-msgstr ""
+msgstr "**Herhalen**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 1384706bb7cc49b6b665b119f4f0515f
 msgid "Recurrence frequency interval: *Daily*, *Weekly*, *Monthly*, or *Yearly*."
 msgstr ""
+"Herhalingsfrequentie: *Dagelijks*, *Wekelijks*, *Maandelijks* of "
+"*Jaarlijks*."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: f576715c8dd14b1f84576e29105b3139
 msgid "**Repeat Every**"
-msgstr ""
+msgstr "**Herhaal elke**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 0d076cd6a3614988bc073101acc91eb5
@@ -249,11 +280,13 @@ msgid ""
 "Numerical multiplier determining interval spacing (e.g., repeat every `2`"
 " weeks)."
 msgstr ""
+"Numerieke waarde die de tussenpoos bepaalt (bijvoorbeeld elke `2` weken "
+"herhalen)."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: e00fdc8e14f546c69a0977984b3fb540
 msgid "**Timezone**"
-msgstr ""
+msgstr "**Tijdzone**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 6c694b2218f345d9bb9b7236b039e070
@@ -261,11 +294,13 @@ msgid ""
 "Reference geographical timezone evaluated when scheduling recurring "
 "instances across global participants."
 msgstr ""
+"Geografische referentietijdzone die wordt gebruikt bij het plannen van "
+"terugkerende afspraken voor internationale deelnemers."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: d09eaf3ef7ee4a0c9fa88d7ec3a91108
 msgid "**Until**"
-msgstr ""
+msgstr "**Tot**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: e19d30a19e1f45fd824af8802fb455b7
@@ -273,11 +308,13 @@ msgid ""
 "Defines when the series terminates: by fixed *End Date*, after a "
 "specified *Number of repetitions*, or *Forever*."
 msgstr ""
+"Bepaalt wanneer de reeks eindigt: op een vaste *Einddatum*, na een "
+"opgegeven *Aantal herhalingen* of *Altijd*."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md:43
 #: 5e58bf9e8256446b85f66e17ba4b60c4
 msgid "3. Attendee Invitation Tracking Columns"
-msgstr ""
+msgstr "3. Kolommen voor uitnodigingsstatus van deelnemers"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md:45
 #: 861f742750994a6cbc37cf2013f8c76d
@@ -285,46 +322,48 @@ msgid ""
 "Defines the invitation status and communication coordinates for each "
 "invited participant:"
 msgstr ""
+"Toont de uitnodigingsstatus en contactgegevens voor elke uitgenodigde "
+"deelnemer:"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 41fb76ffaa0844f8a7d06fcecc505dca
 msgid "Column Name"
-msgstr ""
+msgstr "Kolomnaam"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: a191aa2a834d4bdc827e7b3577c9c18c
 msgid "**Attendee**"
-msgstr ""
+msgstr "**Deelnemer**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: c31366bc0bf94e21a46bc5272c12e4d2
 msgid "Name of the invited user or external contact."
-msgstr ""
+msgstr "Naam van de uitgenodigde gebruiker of het externe contact."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 42c92366890a4d22943d9f7ef39ca27d
 msgid "**Email**"
-msgstr ""
+msgstr "**E-mail**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 4aa8d7491ebc4d6c91a9d2a1a95bc24b
 msgid "Contact email address used for invitation and reminder delivery."
-msgstr ""
+msgstr "E-mailadres van het contact voor het versturen van uitnodigingen en herinneringen."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 52fb3f39859447c7ae2ecb573083effd
 msgid "**Phone**"
-msgstr ""
+msgstr "**Telefoon**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: b3f6266b69a04bb28b261f9734d3866a
 msgid "Contact telephone or mobile number used for SMS alerts."
-msgstr ""
+msgstr "Telefoon- of mobiel nummer van het contact voor sms-meldingen."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 3f185f18dca74e7db10eaa9bd935b6ed
 msgid "**Status**"
-msgstr ""
+msgstr "**Status**"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md
 #: 1a1899f3d9d94f85a517a8e2c949bede
@@ -332,11 +371,13 @@ msgid ""
 "Current RSVP response state: *Needs Action*, *Accepted*, *Declined*, or "
 "*Tentative*."
 msgstr ""
+"Huidige reactiestatus op de uitnodiging: *Actie vereist*, *Geaccepteerd*, "
+"*Geweigerd* of *Onder voorbehoud*."
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md:56
 #: 6ddab745356c4c2988a57890c7e7303f
 msgid "Related Documentation"
-msgstr ""
+msgstr "Gerelateerde documentatie"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md:58
 #: 6964f77484fd4d5093b6cf09382d3f62
@@ -344,6 +385,8 @@ msgid ""
 "[Create Your First Meeting](../getting-started/01-create-your-first-"
 "meeting.md)"
 msgstr ""
+"[Je eerste afspraak aanmaken](../getting-started/01-create-your-first-"
+"meeting.md)"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md:59
 #: add98d4fb8e44756b4008fa1a18b5f46
@@ -351,6 +394,8 @@ msgid ""
 "[Plan a Recurring Meeting](../getting-started/02-plan-a-recurring-"
 "meeting.md)"
 msgstr ""
+"[Een terugkerende afspraak plannen](../getting-started/02-plan-a-"
+"recurring-meeting.md)"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md:60
 #: 8ab5baafee9d4c9a9b900599d07a5966
@@ -358,6 +403,8 @@ msgid ""
 "[Calendar Views and Navigation Controls](./02-calendar-views-and-"
 "navigation-controls.md)"
 msgstr ""
+"[Agendaweergaven en navigatie-elementen](./02-calendar-views-and-"
+"navigation-controls.md)"
 
 #: ../../docs/Calendar/settings-and-fields/01-meeting-form-field-definitions.md:61
 #: 15e8b0e26e0a4e1d995c8c0fe2fc3466
@@ -365,3 +412,5 @@ msgid ""
 "[Calendar Settings and Integrations](03-calendar-settings-and-"
 "integrations.md)"
 msgstr ""
+"[Agenda-instellingen en integraties](03-calendar-settings-and-"
+"integrations.md)"

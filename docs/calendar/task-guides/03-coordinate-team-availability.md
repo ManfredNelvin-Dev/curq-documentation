@@ -20,7 +20,7 @@ When arranging sessions involving several colleagues, you can overlay their indi
 4. If a colleague's name is not listed, click **+ Add Attendees** in the attendees section and select their user profile.
 5. CURQ dynamically overlays their scheduled bookings on the time grid, rendering each attendee in a distinct color.
 
-   ![Attendees section in the right-side calendar panel](../media/018.png)
+   ![Attendees section in the right-side calendar panel](../media/017.png)
 
 ---
 

@@ -18,7 +18,7 @@ You can initiate a calendar event directly from any business document that suppo
 2. Scroll to the **Chatter** section on the right or bottom of the form.
 3. Click the **Activities** button (clock icon) to open the **Schedule Activity** modal dialog.
 
-   ![Schedule Activity button in record chatter](../media/017.png)
+   ![Schedule Activity button in record chatter](../media/016.png)
 
 4. In the **Activity Type** field, select an activity type linked to the calendar, such as **Meeting** or **Call for Demo**.
 5. Set the **Due Date** and enter a brief summary or agenda in the note area.

@@ -28,7 +28,7 @@ This tutorial guides you through scheduling an event in CURQ 18 Calendar, specif
 2. Click directly on the required start time slot in the calendar grid (or click and drag downwards across hours to set the initial duration).
 3. In the **New Event** quick-create modal pop-up:
    * Enter the **Meeting Subject** (e.g., `Project Kickoff with Client`).
-   * Verify the start date and time (e.g., `11/01/2026 13:30:00` to `11/01/2026 14:30:00`).
+   * Verify the start date and time (e.g., `12/09/2026 05:15:00` to `12/09/2026 06:15:00`).
    * Select or verify **Attendees** (defaults to your user profile; type to add teammates or external email addresses).
    * Optionally click **+ CURQ Meeting** to generate an integrated video call URL.
    * Enter an optional meeting **Description**.
@@ -65,8 +65,8 @@ Clicking **Edit** opens the comprehensive meeting management form:
 1. **Duration and Recurrence**: Review the **Start** and end timestamps, adjust the **Duration**, toggle **All Day** if applicable, or check **Recurrent** to schedule a repeating event.
 2. **Videocall URL & Location**: Click **+ CURQ Meeting** to attach an integrated video room, or specify a room/branch in **Location** (e.g., `Online Meeting`).
 3. **Reminders**: Configure automated reminder alerts using the **EMAIL** and **SMS** notification options.
-4. **Attendees & Status Tracking**: Add participants using **Select attendees...**. The panel tracks real-time RSVPs (e.g., *1 yes, 0 maybe, 0 no, 0 awaiting*).
-5. **Invitations Tab**: In the bottom notebook tab, view attendee email addresses, phone numbers, and individual response statuses (**Yes**, **Uncertain**, or **Decline**). Click **Send Invitations** to dispatch invite emails.
+4. **Attendees & Status Tracking**: Add participants using **Select attendees...**. The panel tracks real-time RSVPs (e.g., *0 yes, 0 maybe, 0 no, 1 awaiting*).
+5. **Invitations Tab**: In the bottom notebook tab, view attendee email addresses, phone numbers, and individual response statuses (**Uncertain**, **Accept**, or **Decline**). Click **Send Invitations** to dispatch invite emails.
 6. **Chatter Pane**: Use the right-side communication pane to **Send message** to participants or **Log note** for internal coordination.
 
 ---

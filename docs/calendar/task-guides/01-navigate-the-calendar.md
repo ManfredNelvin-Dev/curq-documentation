@@ -17,7 +17,7 @@ CURQ Calendar provides four distinct display perspectives to accommodate short-t
 1. Open **Calendar** from the main apps dashboard.
 2. In the top-left navigation controls, click the active view dropdown (defaults to **Week**):
 
-   ![Calendar view switcher dropdown with Day, Week, Month, Year, and Show weekends options](../media/010.png)
+   ![Calendar view switcher dropdown with Day, Week, Month, Year, and Show weekends options](../media/009.png)
 
 3. Select your preferred display mode:
    * **Day**: Displays a granular single-day timeline divided by hourly increments. Ideal for detailed daily agenda management.
@@ -35,7 +35,7 @@ Use the top-left date navigation controls to traverse your schedule:
 1. Click the **←** (Previous) arrow button to move back by one time period (one day, week, month, or year depending on the active view).
 2. Click the **→** (Next) arrow button to advance forward by one time period.
 
-   ![Date navigation arrow controls for moving backwards and forwards](../media/011.png)
+   ![Date navigation arrow controls for moving backwards and forwards](../media/010.png)
 
 3. Click the **Today** button to immediately center the view back on the current date and time.
 
@@ -48,7 +48,7 @@ The right-hand side panel contains an interactive monthly **Mini Calendar**:
 1. Click on any specific day in the mini calendar to instantly jump the primary workspace grid to that date.
 2. Use the left and right arrow icons on the mini calendar header to browse past or future months without altering your current view mode.
 
-   ![Right-sidebar interactive monthly mini calendar picker](../media/012.png)
+   ![Right-sidebar interactive monthly mini calendar picker](../media/011.png)
 
 > For complete descriptions of view perspectives and date navigation controls, see [**Calendar View Modes**](../settings-and-fields/02-calendar-views-and-navigation-controls.md#1-calendar-view-modes) and [**Navigation Elements**](../settings-and-fields/02-calendar-views-and-navigation-controls.md#2-navigation-elements).
 
@@ -60,7 +60,7 @@ Directly underneath the mini calendar, the **Attendees** panel allows you to con
 
 1. Locate the **Attendees** section in the right sidebar:
 
-   ![Right-sidebar attendee calendar visibility filters and overlay controls](../media/013.png)
+   ![Right-sidebar attendee calendar visibility filters and overlay controls](../media/012.png)
 
 2. Check or uncheck the box next to your name (e.g., *Siddharth Sathyan*) to show or hide your personal schedule.
 3. Check **Everybody's calendar...** or check specific colleagues' names to overlay their active bookings alongside yours.

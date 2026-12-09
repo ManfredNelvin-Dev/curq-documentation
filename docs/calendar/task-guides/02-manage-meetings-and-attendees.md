@@ -24,7 +24,7 @@ This guide covers how to modify existing events, invite participants, dispatch f
 
 1. On the meeting form, locate the **Attendees** section and click the **Select attendees...** dropdown:
 
-   ![Attendee selection dropdown and invitations tracking table](../media/014.png)
+   ![Attendee selection dropdown and invitations tracking table](../media/013.png)
 
 2. Choose colleagues, partners, or contacts from the searchable list, or type an external email address to invite guest participants.
 3. The attendees panel displays an attendance summary (e.g., *1 yes, 0 maybe, 0 no, 1 awaiting*).
@@ -43,7 +43,7 @@ This guide covers how to modify existing events, invite participants, dispatch f
 
 Provide clear attendance instructions for physical or remote participants:
 
-![Location and Videocall URL configuration on meeting form](../media/015.png)
+![Location and Videocall URL configuration on meeting form](../media/014.png)
 
 1. **Location**: For in-person or hybrid events, specify the physical conference room, branch office, or site address. For virtual events, designate as `Online Meeting`.
 2. **Videocall URL**: For online meetings, click **+ CURQ Meeting** to automatically generate an integrated video conference link, or paste a third-party conference URL (e.g., Google Meet, Teams, or Zoom).
@@ -56,7 +56,7 @@ Provide clear attendance instructions for physical or remote participants:
 
 1. **Reminders**: Click the **Reminders** field to open the alert preset dropdown:
 
-   ![Reminders preset selection dropdown and notification controls](../media/016.png)
+   ![Reminders preset selection dropdown and notification controls](../media/015.png)
 
 2. Select your desired notification lead time:
    * **In-app notifications**: *Notification - 15 Minutes*, *Notification - 30 Minutes*, *Notification - 1 Hours*, *Notification - 2 Hours*, or *Notification - 1 Days*.
