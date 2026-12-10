@@ -16,14 +16,13 @@ This article explains how these three apps work together across **Dashboards**, 
 ## How Information Moves Across Apps
 
 ```mermaid
-flowchart TD
-    D1["Dashboards: Manager checks KPI cards and trends"] -->|"Spot issue and drill down"| R1["Operational App: Open Sales Order, Opportunity, or Task"]
-    R1 -->|"Open Chatter pane"| C1["Discuss: Click Log note and @mention teammate"]
-    C1 -->|"Need live review?"| C2["Discuss: Chat in team channel or start voice/video call"]
-    R1 -->|"Click Activities clock icon"| A1["Chatter: Select Meeting activity and click Open Calendar"]
-    A1 -->|"Check Attendees panel"| CAL1["Calendar: Pick open slot and book meeting"]
-    CAL1 -->|"Meeting finishes"| R2["Chatter: Click Mark as Done or Done & Schedule Next"]
-    R2 -->|"Work updated"| D2["Dashboards: Live KPIs refresh automatically"]
+flowchart LR
+    D1["Dashboards<br/>Check KPIs"] -->|Drill Down| R["Operational App<br/>Order / Deal / Task"]
+    R --> C["Discuss<br/>Log Note & Chat"]
+    R --> CAL["Calendar<br/>Book Meeting"]
+    C --> R2["Chatter<br/>Mark Activity Done"]
+    CAL --> R2
+    R2 --> D2["Dashboards<br/>KPIs Refresh"]
 ```
 
 ---

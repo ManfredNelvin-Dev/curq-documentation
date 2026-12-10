@@ -17,20 +17,15 @@ This article explains each step of that journey across **Website**, **CRM**, **C
 ## How Information Moves Across Apps
 
 ```mermaid
-flowchart TD
-    W["Website: Customer fills out a form"] -->|"Creates a Lead"| L["CRM: New Lead arrives"]
-    L --> D{"Is this customer already in Contacts?"}
-    D -->|"Yes"| C1["Contacts: Link to existing customer"]
-    D -->|"No"| C2["Contacts: Create a new customer"]
-    C1 --> Q["CRM: Turn Lead into an Opportunity"]
+flowchart LR
+    W["Website<br/>Form"] --> L["CRM<br/>New Lead"]
+    L --> D{"In Contacts?"}
+    D -->|Yes| C1["Link Contact"]
+    D -->|No| C2["Create Contact"]
+    C1 --> Q["CRM<br/>Opportunity"]
     C2 --> Q
-    Q -->|"Move deal forward"| S1["Sales: Click New Quotation"]
-    S1 --> S2["Sales: Add products, prices, and payment terms"]
-    S2 -->|"Send by Email"| S3["Sales: Customer agrees to the quote"]
-    S3 -->|"Click Confirm"| SO["Sales: Quote becomes a Sales Order"]
-    SO -->|"Click Create Invoice"| INV1["Accounting: Draft Invoice created"]
-    INV1 -->|"Click Confirm"| INV2["Accounting: Invoice posted and sent"]
-    INV2 -->|"Customer pays"| PAID["Accounting: Invoice marked as Paid"]
+    Q --> S["Sales<br/>Quote → Order"]
+    S --> A["Accounting<br/>Invoice → Paid"]
 ```
 
 ---

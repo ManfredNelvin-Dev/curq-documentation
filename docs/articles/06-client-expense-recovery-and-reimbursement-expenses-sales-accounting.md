@@ -17,15 +17,13 @@ This article explains the complete functional flow across **Expenses**, **Sales*
 ## How Information Moves Across Apps
 
 ```mermaid
-flowchart TD
-    E1["Expenses: Employee logs travel/meal cost and picks Customer to Reinvoice"] -->|"Attach Receipt and Create Report"| E2["Expenses: Click Submit to Manager"]
-    E2 -->|"Manager reviews"| D{"Approved?"}
-    D -->|"No - Click Refuse"| E1
-    D -->|"Yes - Click Approve"| E3["Expenses: Report moves to Approved"]
-    E3 -->|"Finance clicks Post Journal Entries"| A1["Accounting: Journal Entry posted in Vendor Bills"]
-    A1 -->|"Pay employee back"| A2["Expenses: Click Pay and Create Payment - Status Done"]
-    A1 -->|"Line auto-added to Sales Order"| S1["Sales: Open Sales Order and click Create Invoice"]
-    S1 -->|"Click Confirm and Send"| A3["Accounting: Customer Invoice posted and paid"]
+flowchart LR
+    E1["Expenses<br/>Log & Submit"] --> D{"Approved?"}
+    D -->|Refused| E1
+    D -->|Yes| A1["Accounting<br/>Post Journal"]
+    A1 -->|Reimburse| E2["Expenses<br/>Pay Employee"]
+    A1 -->|Reinvoicing| S["Sales<br/>Invoice Customer"]
+    S --> A2["Accounting<br/>Invoice Paid"]
 ```
 
 ---

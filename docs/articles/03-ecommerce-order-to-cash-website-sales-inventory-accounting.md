@@ -18,20 +18,18 @@ This article explains each step of an online purchase across **Website**, **Cont
 ## How Information Moves Across Apps
 
 ```mermaid
-flowchart TD
-    W1["Website: Shopper adds items to cart"] --> D1{"Completed checkout?"}
-    D1 -->|"Left before paying"| W2["Website: Abandoned Carts - Send a Recovery Email"]
-    W2 -->|"Returns to cart"| W3["Website: Shopper clicks Pay Now"]
-    D1 -->|"Submitted"| W3
-    W3 --> C["Contacts: Billing and shipping address saved"]
-    C --> D2{"Paid online or offline?"}
-    D2 -->|"Offline like Wire Transfer"| S1["Website: Unpaid Orders - Quotation Sent"]
-    S1 -->|"Payment received - Click Confirm"| S2["Sales: Confirmed Sales Order"]
-    D2 -->|"Paid online"| S2
-    S2 -->|"Stock reserved"| I1["Inventory: Outbound Delivery Order Ready"]
-    I1 -->|"Pick, pack, click Validate"| I2["Inventory: Delivery Done - Stock deducted"]
-    I2 -->|"Click Create Invoice"| A1["Accounting: Draft Customer Invoice"]
-    A1 -->|"Click Confirm"| A2["Accounting: Invoice Posted - Pay or match payment to mark Paid"]
+flowchart LR
+    W1["Website<br/>Add to Cart"] --> D1{"Checkout<br/>Complete?"}
+    D1 -->|Left| W2["Recovery Email<br/>Abandoned Cart"]
+    W2 --> W3["Pay Now"]
+    D1 -->|Submitted| W3
+    W3 --> C["Contacts<br/>Save Address"]
+    C --> D2{"Paid<br/>Online?"}
+    D2 -->|Offline| S1["Unpaid Order<br/>Confirm Later"]
+    S1 --> S2["Sales<br/>Order Confirmed"]
+    D2 -->|Yes| S2
+    S2 --> I["Inventory<br/>Pick, Pack & Deliver"]
+    I --> A["Accounting<br/>Invoice → Paid"]
 ```
 
 ---

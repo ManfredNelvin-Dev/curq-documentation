@@ -16,15 +16,13 @@ This article explains the complete functional flow across **Purchase**, **Invent
 ## How Information Moves Across Apps
 
 ```mermaid
-flowchart TD
-    P1["Purchase: Confirm Purchase Order for 10 units"] -->|"Click Receive Products"| I1["Inventory: Inbound Receipt WH/IN opens"]
-    I1 -->|"Enter 6.00 received and click Validate"| D{"Partial delivery?"}
-    D -->|"Click Create Backorder"| I2["Inventory: First Receipt Done for 6.00 units"]
-    I2 -->|"Auto-creates secondary receipt"| I3["Inventory: Backorder WH/IN waits for 4.00 units"]
-    I2 -->|"Click Create Bill on PO"| A1["Accounting: Draft Vendor Bill pre-filled with 6.00 units"]
-    A1 -->|"Enter Bill Reference and click Confirm"| A2["Accounting: Bill Posted and ready to Pay"]
-    A2 -->|"Check PO smart button"| P2["Purchase: Bill Matching - Select lines and click Match"]
-    I3 -->|"Remaining 4.00 units arrive"| I4["Inventory: Click Validate on backorder receipt"]
+flowchart LR
+    P1["Purchase<br/>PO (10 units)"] --> I1["Inventory<br/>Receive 6 units"]
+    I1 --> D{"Partial<br/>Delivery?"}
+    D -->|Backorder| I2["Backorder<br/>Wait 4 units"]
+    I2 --> I3["Inventory<br/>Validate Rest"]
+    I1 --> A["Accounting<br/>Vendor Bill (6)"]
+    A --> P2["Purchase<br/>Bill Matching"]
 ```
 
 ---

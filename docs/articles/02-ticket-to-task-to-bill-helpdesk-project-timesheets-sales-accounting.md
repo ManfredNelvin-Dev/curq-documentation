@@ -17,16 +17,14 @@ This article explains how a support request flows across **Website / Portal**, *
 ## How Information Moves Across Apps
 
 ```mermaid
-flowchart TD
-    W["Website or Portal: Customer submits support request"] -->|"Creates Ticket"| H1["Helpdesk: New Ticket in support board"]
-    H1 -->|"Support checks issue"| D{"Needs developer work?"}
-    D -->|"No"| H2["Helpdesk: Support moves ticket to Done"]
-    D -->|"Yes"| P1["Helpdesk: Agent selects Project and Task on Ticket"]
-    P1 -->|"Links to Task"| P2["Project: Task opens in customer Project"]
-    P2 -->|"Developers work"| T["Timesheets: Team logs and approves hours"]
-    T -->|"Approved hours sync"| S["Sales: Delivered quantity updates on Sales Order"]
-    S -->|"Click Create Invoice"| A1["Accounting: Draft Invoice with logged hours"]
-    A1 -->|"Click Confirm"| A2["Accounting: Click Pay and mark Paid"]
+flowchart LR
+    W["Website/Portal<br/>Support Request"] --> H1["Helpdesk<br/>New Ticket"]
+    H1 --> D{"Needs Dev<br/>Work?"}
+    D -->|No| H2["Helpdesk<br/>Ticket Done"]
+    D -->|Yes| P["Project<br/>Link & Open Task"]
+    P --> T["Timesheets<br/>Log & Approve Hours"]
+    T --> S["Sales<br/>Delivered Qty Synced"]
+    S --> A["Accounting<br/>Invoice → Paid"]
 ```
 
 ---

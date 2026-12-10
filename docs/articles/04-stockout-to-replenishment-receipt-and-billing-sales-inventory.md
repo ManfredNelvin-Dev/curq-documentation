@@ -16,16 +16,14 @@ This article explains the full cycle across **Sales**, **Inventory**, and **Acco
 ## How Information Moves Across Apps
 
 ```mermaid
-flowchart TD
-    S1["Sales: Customer confirms Sales Order"] -->|"Low stock in WH/Stock"| I1["Inventory: Outbound Delivery Order waits for stock"]
-    I1 -->|"Forecast drops below Min"| I2["Inventory: Replenishment calculates To Order"]
-    I2 -->|"Click Order"| P1["Replenishment: Draft Purchase Order P00132 created"]
-    P1 -->|"Click Confirm Order"| I3["Inventory: Inbound Receipt WH/IN created"]
-    I3 -->|"Click Validate"| I4["Inventory: Stock enters WH/Stock and Valuation updates"]
-    I4 -->|"Stock now Available"| I5["Inventory: Delivery Order WH/OUT Ready - Click Validate"]
-    I4 -->|"Three-way match ready"| A1["Accounting: Vendors > Bills - Auto-Complete PO and Confirm"]
-    I5 -->|"Items delivered"| S2["Sales: Click Create Invoice"]
-    S2 -->|"Click Confirm and Pay"| A2["Accounting: Customer Invoice marked Paid"]
+flowchart LR
+    S1["Sales<br/>Order Confirmed"] -->|Low Stock| I1["Inventory<br/>Replenishment"]
+    I1 -->|Order| P["Purchase<br/>PO Confirmed"]
+    P --> I2["Inventory<br/>Receive & Validate"]
+    I2 --> I3["Inventory<br/>Deliver WH/OUT"]
+    I2 --> A1["Accounting<br/>Vendor Bill"]
+    I3 --> S2["Sales<br/>Create Invoice"]
+    S2 --> A2["Accounting<br/>Customer Paid"]
 ```
 
 ---

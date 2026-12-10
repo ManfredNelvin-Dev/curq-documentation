@@ -17,13 +17,11 @@ This article explains the complete functional flow across **Contacts**, **Email 
 ## How Information Moves Across Apps
 
 ```mermaid
-flowchart TD
-    C1["Contacts: Customer profiles and tags"] -->|"Build subscriber list"| EM1["Email Marketing: Create Mailing List and Import Contacts"]
-    EM1 -->|"Skips Opt-out and Blacklist"| EM2["Email Marketing: Design Mailing and Send Test"]
-    EM2 -->|"Click Send or Schedule"| EM3["Email Marketing: Broadcast dispatched"]
-    EM3 -->|"Track Delivered, Opened, Clicked"| CRM1["CRM: Follow up on interested leads / replies"]
-    CRM1 -->|"Qualify and move stages"| CRM2["CRM: Click New Quotation on Opportunity"]
-    CRM2 -->|"Send by Email and Confirm"| S1["Sales: Confirmed Sales Order"]
+flowchart LR
+    C["Contacts<br/>Profiles & Tags"] --> EM1["Email Marketing<br/>Mailing List & Test"]
+    EM1 -->|Send| EM2["Broadcast<br/>Track Opens/Clicks"]
+    EM2 --> CRM["CRM<br/>Qualify Leads"]
+    CRM -->|New Quotation| S["Sales<br/>Confirmed Order"]
 ```
 
 ---
