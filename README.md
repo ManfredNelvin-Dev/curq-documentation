@@ -16,7 +16,7 @@ Comprehensive technical and operational documentation for the CURQ business suit
    * [5.3 Cross-Referencing](#53-cross-referencing)
    * [5.4 Related Documentation Rules](#54-related-documentation-rules)
    * [5.5 Flowcharts & Mermaid Diagrams](#55-flowcharts--mermaid-diagrams)
-6. [Local Preview & Build Commands](#6-local-preview--build-commands)
+6. [Build Commands](#6-build-commands)
 7. [Translation & Localization Workflow (Dutch / i18n)](#7-translation--localization-workflow-dutch--i18n)
 8. [Multi-Version Documentation & Git Tagging](#8-multi-version-documentation--git-tagging)
 9. [Docker & Production Deployment](#9-docker--production-deployment)
@@ -38,8 +38,8 @@ Before getting started, ensure you have the following installed on your machine:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/CITOpenRep/curq-docs.git
-cd curq-docs
+git clone <repository-url>
+cd curq-documentation
 ```
 
 ### 2. Create and Activate a Virtual Environment
@@ -198,31 +198,21 @@ All architectural diagrams in `core-concepts/` are rendered dynamically using **
 4. **No HTML / Markdown in Node Declarations**: Never place `<i>`, `<b>`, or `**bold**` inside Mermaid node strings. Use `<br/>` for line breaks and plain text.
 5. **No `stateDiagram-v2` with Bullseyes**: Avoid `stateDiagram-v2` with start/end dots (`[*]`). Use modern `flowchart LR` pills with clear stage labels.
 
-**Example of a Clean Lifecycle Diagram:**
-```mermaid
-flowchart LR
-    New["New<br/>Intake & Backlog"] -->|"Assign Specialist"| Assigned["Assigned<br/>Scoping & Readiness"]
-    Assigned -->|"Start Work Timer"| InProgress["In Progress<br/>Active Execution"]
-    InProgress -->|"Complete & Verify"| Done["Done<br/>Delivered & Verified"]
+---
 
-    InProgress -.->|"Re-open / Blocked"| Assigned
-    Done -.->|"Rework / Defect"| InProgress
-```
+### 5.6 Pre-Commit & CI Validation
+Commits and pull requests are validated automatically via `.pre-commit-config.yaml` and GitHub Actions (`.github/workflows/`):
+* **File naming (`check_file_names.py`)**: Files under `docs/` must use lowercase `kebab-case` (`a-z`, `0-9`, `-`, `.`).
+* **Media location (`check_media_directory.py`)**: Images under `docs/` must live inside a module's `media/` (or `media/<lang>/`) directory.
+* **Brand capitalization (`check_brand_names.py`)**: Enforces `CURQ` and `GitHub` capitalization across `.md` and `.po` files.
+* **Empty file guard (`detect_empty_files.py`)**: Rejects empty or whitespace-only `.md` files.
+* **Code & build integrity**: `flake8` on Python files, strict EN/NL Sphinx builds (`-n -W -a -E`), `linkcheck`, and Docker build verification.
 
 ---
 
-## 6. Local Preview & Build Commands
+## 6. Build Commands
 
 Build automation is managed through the project `Makefile`:
-
-### Live Preview Server (Instant Auto-Reload)
-Run the auto-building dev server while writing:
-```bash
-make livehtml
-```
-*(Runs `sphinx-autobuild --ignore "_build/*" --ignore "locale/*" . _build/html`)*
-
-Open **[http://localhost:8000](http://localhost:8000)** in your browser. Whenever you edit and save any `.md` file, the browser automatically rebuilds and refreshes the page.
 
 ### Clean Full Rebuild (English + Dutch)
 To clean build outputs, compile translations, and build both English (`_build/html/`) and single-version Dutch (`_build/html/nl/`):
@@ -241,15 +231,6 @@ make prod
 ```
 *(Runs `make build-po`, `make multiversion`, and `make dutch-multiversion`.)*
 
-### Local Documentation Server
-To preview both the English documentation and Dutch localized pages (`/nl/`):
-```bash
-make serve
-```
-* **English root**: `http://localhost:8000`
-* **Dutch localized**: `http://localhost:8000/nl/`
-* **Custom 404 preview**: `http://localhost:8000/404.html` and `http://localhost:8000/nl/404.html` *(note: Python's built-in `http.server` only displays custom 404 pages at `/404.html`, whereas production Nginx serves them automatically on any missing URL)*.
-
 ### Clean Build Output
 To delete all generated HTML artifacts:
 ```bash
@@ -265,17 +246,16 @@ CURQ documentation supports full Dutch (`nl`) internationalization powered by Sp
 ### 7.1 Translation Architecture
 * **Source catalogs (`.po`)**: Located in `locale/nl/LC_MESSAGES/`.
 * **Binary compiled catalogs (`.mo`)**: Generated locally by `make build-po` (`*.mo` is gitignored; during `make prod` multi-version builds, Sphinx automatically compiles each Git tag's `.po` files into `.mo` inside temporary checkouts).
-* **Output directory**: Built into `_build/html/nl/` via `make dutch` (single-version local preview) or `_build/html/nl/<version>/` via `make dutch-multiversion` / `make prod`.
+* **Output directory**: Built into `_build/html/nl/` via `make dutch` or `_build/html/nl/<version>/` via `make dutch-multiversion` / `make prod`.
 
 ### 7.2 Core Translation Commands
 
 | Command | Action | Description |
 | :--- | :--- | :--- |
 | `make update-po` | **Extract & Merge** | Scans templates and Markdown files, extracts translatable text, and merges into `locale/nl/` using gettext `msgmerge`. **Existing translations are preserved.** |
-| `make build-po` | **Compile** | Compiles editable `.po` text catalogs into binary `.mo` catalogs required by local Sphinx builds. |
+| `make build-po` | **Compile** | Compiles editable `.po` text catalogs into binary `.mo` catalogs required by Sphinx builds. |
 | `make dutch` | **Build Dutch Site** | Builds single-version Dutch HTML documentation at `_build/html/nl/`. |
 | `make dutch-multiversion` | **Build Versioned Dutch** | Builds multi-version Dutch HTML documentation per Git tag/branch at `_build/html/nl/<version>/`. |
-| `make serve` | **Preview** | Runs a local HTTP server serving both the English docs (`/`) and Dutch docs (`/nl/`). |
 
 ### 7.3 How Incremental Updates Work
 
@@ -304,9 +284,6 @@ make build-po
 
 # 4. Build the Dutch documentation site
 make dutch
-
-# 5. Preview locally
-make serve
 ```
 
 ---
@@ -369,12 +346,12 @@ The Docker builder automatically runs `make prod || (make build-po && make html 
 3. Builds all tagged Dutch versions + `/nl/` redirect + `/nl/404.html` (`make dutch-multiversion`).
 4. Falls back cleanly to single-version `make html && make dutch` if run without matching Git refs (e.g. shallow/detached CI checkout).
 
-### 2. Access the Documentation
-The container serves all documentation via Nginx (`nginx/default.conf`, non-root UID `101` on port `8000` mapped to host `8080`):
-* **English Multi-Version**: `http://localhost:8080` (redirects to the latest version, e.g. `/0.4/` or `/18.0.1.9.1/`)
-* **Dutch Multi-Version**: `http://localhost:8080/nl/` (redirects to the latest Dutch version, e.g. `/nl/0.4/` or `/nl/18.0.1.9.1/`)
+### 2. Container Routing & Endpoints
+The container serves all documentation via Nginx (`nginx/default.conf`, non-root UID `101` on internal port `8000`, mapped to host port `8080` in `docker-compose.yml`):
+* **English Multi-Version (`/`)**: Redirects to the latest version (e.g. `/18.0.9.1.9/`).
+* **Dutch Multi-Version (`/nl/`)**: Redirects to the latest Dutch version (e.g. `/nl/18.0.9.1.9/`).
 * **Custom Error Pages**: Missing URLs serve `/404.html` (or `/nl/404.html` under `/nl/...`) with true HTTP `404` status.
-* **Health Check**: Port `8080` (mapped to internal Nginx port `8000`).
+* **Health Check**: Internal Nginx port `8000` checked every 30s.
 
 ### 3. Stop Container
 ```bash
@@ -387,6 +364,7 @@ docker compose down
 
 ```text
 curq-documentation/
+├── .github/workflows/        # CI workflows (integrity.yaml, pre-commit.yaml)
 ├── _ext/                     # Custom Sphinx extensions
 │   ├── __init__.py           # Extension setup hook, page context & version metadata
 │   ├── git_metadata.py       # Git commit date extractor for page timestamps
@@ -420,7 +398,7 @@ curq-documentation/
 │   └── whats_new.html        # Version release notes feed
 ├── docs/                     # Documentation content organized by lowercase module slugs
 │   ├── accounting/           # Financials, Invoicing & Bank Reconciliation
-│   ├── articles/             # System Administration & Global Security
+│   ├── articles/             # Cross-module end-to-end business workflows
 │   ├── calendar/             # Schedules & Meeting Management
 │   ├── contacts/             # Customer & Vendor Directory
 │   ├── crm/                  # Lead Pipelines & Opportunities
@@ -441,10 +419,12 @@ curq-documentation/
 │   └── nl/LC_MESSAGES/       # Dutch translation files (.po) and compiled (.mo)
 ├── nginx/
 │   └── default.conf          # Production Nginx config, caching & localized 404 routing
+├── pre_commit_hooks/         # Custom documentation & media validation hooks
 ├── .dockerignore             # Docker build context exclusions
+├── .pre-commit-config.yaml   # Pre-commit hook configuration
 ├── conf.py                   # Sphinx, MyST & Mermaid configuration
 ├── module_registry.py        # Central module catalog metadata & icons
-├── Makefile                  # Build commands (livehtml, multiversion, dutch-multiversion, prod, clean)
+├── Makefile                  # Build commands (build-po, html, dutch, multiversion, prod, clean)
 ├── requirements.txt          # Python library dependencies
 ├── Dockerfile                # Multi-stage non-root Nginx production container
 └── docker-compose.yml        # Docker service definitions
