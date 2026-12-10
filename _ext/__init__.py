@@ -16,18 +16,12 @@ from .git_metadata import get_git_file_dates_for_ref
 from .modules_context import build_modules_context
 from .whats_new import get_whats_new_from_git
 
-# Ensure parent directory is in sys.path to import module_registry
 root_dir = Path(__file__).resolve().parent.parent
 if str(root_dir) not in sys.path:
     sys.path.insert(0, str(root_dir))
 
 from module_registry import MODULE_REGISTRY  # noqa: E402
 
-# Patch Sphinx i18n msgstr publisher for Markdown:
-# When using myst_parser, headings starting with an integer and a period (e.g., '1. ', '2. ')
-# are parsed as CommonMark ordered list items (<enumerated_list>) instead of titles/paragraphs.
-# This causes Sphinx's i18n transform to silently discard the title translation.
-# Escaping the dot ('1\. ') prevents CommonMark list parsing and correctly generates title nodes.
 _orig_publish_msgstr = sphinx.transforms.i18n.publish_msgstr
 
 
@@ -48,12 +42,6 @@ __all__ = [
 
 
 def get_available_doc_versions(app) -> List[str]:
-    """
-    Returns available doc versions for single-version builds.
-    In local preview / single-version builds (such as make livehtml), returns
-    an empty list so only the active local version is displayed without Git tags.
-    Set SMV_SHOW_TAGS_IN_SINGLE_VERSION=1 if Git tags are ever desired in single-version builds.
-    """
     import os
     if not os.getenv("SMV_SHOW_TAGS_IN_SINGLE_VERSION"):
         return []
@@ -79,7 +67,6 @@ def get_available_doc_versions(app) -> List[str]:
 
 
 def _get_static_asset_version(srcdir: str | Path) -> str:
-    """Compute a short deterministic hash of CSS and JS assets for cache busting."""
     static_dir = Path(srcdir).resolve() / "_static"
     hasher = hashlib.sha256()
     for folder in ("css", "js"):
@@ -94,10 +81,6 @@ def _get_static_asset_version(srcdir: str | Path) -> str:
 
 
 def setup(app) -> Dict[str, Any]:
-    """
-    Sphinx extension entrypoint. Connects context injectors and page hooks.
-    """
-
     def on_html_page_context(app, pagename, templatename, context, doctree):
         context["modules"] = build_modules_context(app.srcdir)
 
@@ -111,8 +94,6 @@ def setup(app) -> Dict[str, Any]:
         if pagename in ("docs/whats-new", "whats-new"):
             context["active_release_version"] = doc_version
 
-        # In sphinx-multiversion, smv_current_version is set ('main', '0.1', '0.2')
-        # In single-version builds, fallback to 'HEAD'
         target_ref = getattr(app.config, "smv_current_version", None) or "HEAD"
         git_dates = get_git_file_dates_for_ref(target_ref)
 
@@ -126,7 +107,6 @@ def setup(app) -> Dict[str, Any]:
             except Exception:
                 pass
 
-        # If not found in git (e.g. new uncommitted file), fall back to file mtime
         if not page_date and hasattr(app.env, "doc2path"):
             try:
                 doc_path = Path(app.env.doc2path(pagename)).resolve()
@@ -139,8 +119,6 @@ def setup(app) -> Dict[str, Any]:
         context["page_last_updated"] = page_date
         context["last_updated"] = page_date
 
-        # Dynamically inject the Release/Feature badge pill under the primary H1
-        # on all module documentation pages without requiring HTML in markdown source files.
         module_name = None
         parts = pagename.split("/")
         if len(parts) >= 2 and parts[0] == "docs":

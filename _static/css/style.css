@@ -372,7 +372,6 @@ body {
     margin-left: 20px;
 }
 
-/* Collapsible Interactive FAQ Accordions for FAQ Pages */
 .faq-accordion-item {
     background: var(--color-bg-card);
     border: 1px solid var(--color-border);
@@ -760,7 +759,6 @@ a:hover {
     transform: scale(1.12);
 }
 
-/* Generic Overview Buttons */
 .overview-buttons {
     display: flex;
     gap: 16px;
@@ -796,8 +794,6 @@ a:hover {
     background: var(--color-bg-hover);
 }
 
-
-/* JS Optimization Overrides */
 .custom-overview-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -849,8 +845,6 @@ a:hover {
     word-break: break-word;
 }
 
-
-/* Dedicated Contact & Support Page Styles */
 .support-content-layout {
     justify-content: center !important;
     padding: 30px 48px;
@@ -863,11 +857,6 @@ a:hover {
     margin: 0 auto !important;
 }
 
-/* ==========================================================================
-   Image Zoom / Lightbox Popup Modal (Border & Border-Radius Free)
-   ========================================================================== */
-
-/* Zoomable Images in Content: Clean with no border and no radius */
 .sphinx-content img:not(.no-zoom):not(.onestein-badge-logo) {
     cursor: zoom-in;
     border: none !important;
@@ -880,7 +869,6 @@ a:hover {
     opacity: 0.94;
 }
 
-/* Viewer.js Theme Customization */
 .viewer-container {
     z-index: 999999 !important;
 }
@@ -951,7 +939,6 @@ a:hover {
     transition: all 0.15s cubic-bezier(0, 0, 0.2, 1) !important;
 }
 
-/* Page Footer & Last Updated */
 .page-footer {
     margin-top: 48px;
     padding-top: 18px;
@@ -975,7 +962,6 @@ a:hover {
     color: #94a3b8;
 }
 
-/* Related documentation section moved to FURTHER WITH sidebar */
 .sphinx-content section#related-documentation,
 .sphinx-content div#related-documentation,
 .sphinx-content hr:has(+ section#related-documentation) {
@@ -990,9 +976,6 @@ a:hover {
     display: none !important;
 }
 
-/* =========================================================
-   CURQ Logo-Themed Mermaid Flowcharts
-   ========================================================= */
 .mermaid-container {
     margin: 1.5rem auto !important;
     max-width: min(100%, 1020px);
@@ -1029,7 +1012,6 @@ pre.mermaid svg {
     max-width: 100% !important;
 }
 
-/* CURQ Logo Yellow Theme for Flowchart Nodes */
 .mermaid .node rect,
 .mermaid .node polygon,
 .mermaid .node circle,
@@ -1041,7 +1023,6 @@ pre.mermaid svg {
     ry: 8px !important;
 }
 
-/* Edge & Arrow styling in CURQ Navy */
 .mermaid .edgePath .path,
 .mermaid .flowchart-link {
     stroke: #16345f !important;
@@ -1054,7 +1035,6 @@ pre.mermaid svg {
     stroke: #16345f !important;
 }
 
-/* Node text styling in CURQ Navy */
 .mermaid .node .label,
 .mermaid .node text,
 .mermaid .label text,
@@ -1073,7 +1053,6 @@ pre.mermaid svg {
     font-weight: 700 !important;
 }
 
-/* Edge labels (clean badges on connectors) */
 .mermaid .edgeLabel {
     background-color: #ffffff !important;
     color: #16345f !important;
@@ -1091,7 +1070,6 @@ pre.mermaid svg {
     opacity: 0.98 !important;
 }
 
-/* Subgraphs / Clusters (e.g. Sales Pipeline Kanban) */
 .mermaid .cluster rect {
     fill: #fffdf5 !important;
     stroke: #ffd875 !important;
@@ -1117,9 +1095,6 @@ pre.mermaid svg {
     }
 }
 
-/* -------------------------------------------------------------
- * Document Header Metadata Styles: Badges, Pills, Submeta, Table
- * ------------------------------------------------------------- */
 .doc-badge-container {
     display: inline-flex;
     align-items: center;
@@ -1190,10 +1165,6 @@ pre.mermaid svg {
     font-size: 0.85rem !important;
 }
 
-
-/* -------------------------------------------------------------
- * Small Pill Metadata Styles
- * ------------------------------------------------------------- */
 .small-pill {
     display: inline-flex;
     align-items: center;
@@ -1246,12 +1217,6 @@ pre.mermaid svg {
     border-color: #dbeafe;
 }
 
-
-/* -------------------------------------------------------------
- * Colorful & Bold Pill Styles
- * ------------------------------------------------------------- */
-
-/* Style 1: Electric Blue Vibrant Pill */
 .small-pill.pill-blue {
     display: inline-flex;
     align-items: center;
@@ -1283,7 +1248,6 @@ pre.mermaid svg {
     font-weight: 800;
 }
 
-/* Style 2: Dual-Tone Badge Pill (Vibrant Badge + Bold Text) */
 .small-pill.pill-dual {
     display: inline-flex;
     align-items: center;
@@ -1317,7 +1281,6 @@ pre.mermaid svg {
     font-weight: 800;
 }
 
-/* Style 3: Deep Navy Brand with Gold & Cyan Accents */
 .small-pill.pill-brand {
     display: inline-flex;
     align-items: center;
@@ -1353,12 +1316,6 @@ pre.mermaid svg {
     font-weight: 800;
 }
 
-
-/* -------------------------------------------------------------
- * CURQ Theme Yellow & Gold Pill Styles
- * ------------------------------------------------------------- */
-
-/* Style 1: CURQ Theme Warm Gold Pill */
 .small-pill.pill-yellow {
     display: inline-flex;
     align-items: center;
@@ -1391,7 +1348,6 @@ pre.mermaid svg {
     font-weight: 800;
 }
 
-/* Style 2: Dual-Tone Gold Badge Pill */
 .small-pill.pill-yellow-dual {
     display: inline-flex;
     align-items: center;
@@ -1425,7 +1381,6 @@ pre.mermaid svg {
     font-weight: 800;
 }
 
-/* Style 3: Crisp Bright Amber Pill */
 .small-pill.pill-amber {
     display: inline-flex;
     align-items: center;

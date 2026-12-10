@@ -1,4 +1,3 @@
-// CURQ Documentation Main Entrypoint
 function initCurqDocs() {
     initSelectorControls();
     initSidebarScroll();

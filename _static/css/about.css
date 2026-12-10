@@ -1,8 +1,3 @@
-/* ==========================================================================
-   About CURQ Page Styling — Enhanced Edition
-   Preserves exact CURQ Navy (#162238), Golden Yellow (#f5b800), and Warm Cream
-   ========================================================================== */
-
 .about-page-wrapper {
     --about-navy: #162238;
     --about-navy-light: #1e2e4a;
@@ -22,10 +17,6 @@
     --about-shadow-soft: 0 4px 20px -2px rgba(22, 34, 56, 0.05);
     --about-shadow-hover: 0 12px 28px -6px rgba(22, 34, 56, 0.09);
 }
-
-/* ==========================================================================
-   Container & Alignment
-   ========================================================================== */
 
 .support-content-layout .sphinx-content,
 .sphinx-content:has(.about-page-wrapper) {
@@ -49,10 +40,6 @@
 .about-page-wrapper *::after {
     box-sizing: border-box;
 }
-
-/* ==========================================================================
-   Shared Typography & Section Headers
-   ========================================================================== */
 
 .about-section-header {
     margin-bottom: 28px;
@@ -94,10 +81,6 @@
     margin: 0;
     max-width: 780px;
 }
-
-/* ==========================================================================
-   1. Hero Section
-   ========================================================================== */
 
 .about-hero-section {
     display: grid;
@@ -216,10 +199,6 @@
     object-fit: contain;
 }
 
-/* ==========================================================================
-   2. Our Vision Section
-   ========================================================================== */
-
 .about-vision-section {
     display: grid;
     grid-template-columns: 420px 1fr;
@@ -264,10 +243,6 @@
 .about-vision-desc:last-child {
     margin-bottom: 0;
 }
-
-/* ==========================================================================
-   3. The CURQ Experience Section
-   ========================================================================== */
 
 .about-experience-section {
     margin-bottom: 64px;
@@ -360,10 +335,6 @@
     margin-top: 3px;
 }
 
-/* ==========================================================================
-   4. Who We Support Section
-   ========================================================================== */
-
 .about-support-section {
     margin-bottom: 64px;
 }
@@ -425,10 +396,6 @@
     line-height: 1.6;
     margin: 0;
 }
-
-/* ==========================================================================
-   5. Our Solutions Section
-   ========================================================================== */
 
 .about-solutions-section {
     margin-bottom: 64px;
@@ -507,7 +474,6 @@
     background: var(--about-accent-yellow);
 }
 
-/* Solutions Highlight Banner */
 .solutions-highlight-banner {
     background: var(--about-cream-bg);
     border: 1px solid var(--about-cream-border);
@@ -567,10 +533,6 @@
     line-height: 1.5 !important;
     margin: 0 !important;
 }
-
-/* ==========================================================================
-   6. Accounting & Financial Management (RGS)
-   ========================================================================== */
 
 .about-accounting-section {
     margin-bottom: 64px;
@@ -635,7 +597,6 @@
     margin: 0;
 }
 
-/* Grouped Finance Control Panel */
 .finance-control-panel {
     background: var(--about-surface-soft);
     border: 1px solid var(--about-border);
@@ -735,10 +696,6 @@
     margin: 0;
 }
 
-/* ==========================================================================
-   7. Technology Partners Section
-   ========================================================================== */
-
 .about-partners-section {
     margin-bottom: 64px;
 }
@@ -816,10 +773,6 @@
     margin: 0;
 }
 
-/* ==========================================================================
-   8. Why Choose CURQ? Section (3 + 2 Balanced Grid)
-   ========================================================================== */
-
 .about-why-curq-section {
     margin-bottom: 64px;
 }
@@ -892,10 +845,6 @@
     line-height: 1.6;
     margin: 0;
 }
-
-/* ==========================================================================
-   9. Onestein Dark Navy Product Banner
-   ========================================================================== */
 
 .about-onestein-footer-card {
     position: relative;
@@ -1000,10 +949,6 @@
     transform: translateY(-2px);
     box-shadow: 0 6px 20px rgba(245, 184, 0, 0.4);
 }
-
-/* ==========================================================================
-   Responsive Design
-   ========================================================================== */
 
 @media (max-width: 1024px) {
     .about-hero-section {

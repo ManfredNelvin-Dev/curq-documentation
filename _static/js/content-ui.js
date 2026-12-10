@@ -1,4 +1,3 @@
-// Content UI Enhancements (Cards, FAQ Accordion, Image Viewer, Related Docs, Mermaid)
 function createCardElement(url, title, subtitle, type) {
     const card = document.createElement('a');
     card.href = url || 'javascript:void(0)';

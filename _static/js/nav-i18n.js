@@ -15,13 +15,11 @@ async function _resolveReachablePath(candidates) {
     return '';
 }
 
-// Language & Version Switching
 async function switchLanguage(lang) {
     try {
         localStorage.setItem('preferred_lang', lang);
     } catch (e) {}
 
-    // On What's New page, toggle directly between English and Dutch release feeds
     if (typeof window.setWhatsNewLanguage === 'function') {
         window.setWhatsNewLanguage(lang);
         return;

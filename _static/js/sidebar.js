@@ -1,4 +1,3 @@
-// Sidebar Navigation, Scroll Persistence & Mobile Drawers
 function initSidebarScroll() {
     const sidebarContent = document.querySelector('.sidebar-content');
     if (!sidebarContent) return;

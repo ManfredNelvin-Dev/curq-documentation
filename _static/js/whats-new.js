@@ -14,13 +14,11 @@ function setWhatsNewLanguage(lang) {
         localStorage.setItem('preferred_lang', isNl ? 'nl' : 'en');
     } catch (e) {}
 
-    // Synchronize all language selector dropdowns
     document.querySelectorAll('.language-selector').forEach(function(sel) {
         sel.value = isNl ? 'nl' : 'en';
     });
 }
 
-// Expose globally so main.js switchLanguage calls it
 window.setWhatsNewLanguage = setWhatsNewLanguage;
 
 (function initWhatsNewLanguage() {

@@ -1,28 +1,13 @@
-# Virtual environments
 .venv/
-
-# Python caching
 __pycache__/
 *.pyc
-
-# Sphinx build directory
 _build/
-
-# IDEs and editors
 .vscode/
 .idea/
 **/.idea/
-
-# OS files
 .DS_Store
 Thumbs.db
-
-# Logs
 *.log
-
-# Temporary worktrees for multiversion builds
 .worktrees/
-
-# Compiled gettext message catalogs (binary artifacts generated from .po)
 *.mo
 locale/**/.doctrees/

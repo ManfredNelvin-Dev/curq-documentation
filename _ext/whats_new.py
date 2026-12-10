@@ -1,8 +1,4 @@
-"""
-Sphinx extension module for parsing CURQ release notes from NEWS.md.
-Directly reads from local addons-curq repository or fetches live from GitHub,
-without creating any local cached files on disk.
-"""
+"""Fetch and parse CURQ release notes from GitHub (NEWS.md / NEWS.nl_NL.md)."""
 
 import re
 import urllib.request
@@ -21,10 +17,6 @@ NL_MONTHS = {
 
 
 def load_news_content(app=None, lang: Optional[str] = None) -> str:
-    """
-    Fetch NEWS.md directly from the GitHub addons-curq repository.
-    Fetches NEWS.nl_NL.md for Dutch, or NEWS.md for English.
-    """
     if not lang:
         lang = getattr(app.config, "language", "en") if app and hasattr(app, "config") else "en"
     filename = "NEWS.nl_NL.md" if lang in ("nl", "nl_NL") else "NEWS.md"
@@ -37,7 +29,6 @@ def load_news_content(app=None, lang: Optional[str] = None) -> str:
     except Exception:
         pass
 
-    # If localized file was not found, fallback to default English NEWS.md from GitHub
     if filename != "NEWS.md":
         fallback_url = "https://raw.githubusercontent.com/onesteinbv/addons-curq/18.0/NEWS.md"
         try:
@@ -51,10 +42,6 @@ def load_news_content(app=None, lang: Optional[str] = None) -> str:
 
 
 def parse_news_markdown(raw_content: str, lang: str = "en") -> List[Dict[str, Any]]:
-    r"""
-    Parse NEWS.md using the exact regex pattern defined in addons-curq's release_note module:
-    r"^#\ (?P<project>.*?)\ (?P<version>[^\ ]+)\ \((?P<date>[^)]+)\)\s*\n(?P<content>.*?)(?=^#\ |\Z)"
-    """
     md = markdown_it.MarkdownIt("commonmark", {"html": True}).enable("table")
     matches = list(re.finditer(RELEASE_HEADER_REGEX, raw_content, re.DOTALL | re.MULTILINE))
 
@@ -66,7 +53,6 @@ def parse_news_markdown(raw_content: str, lang: str = "en") -> List[Dict[str, An
         raw_date = m.group("date").strip()
         content = m.group("content").strip()
 
-        # Format date cleanly (supports YYYY-MM-DD or DD-MM-YYYY)
         formatted_date = raw_date
         for fmt in ("%Y-%m-%d", "%d-%m-%Y"):
             try:
@@ -80,7 +66,6 @@ def parse_news_markdown(raw_content: str, lang: str = "en") -> List[Dict[str, An
                 pass
 
         body_html = md.render(content)
-        # Ensure external links open securely in new tab
         body_html = re.sub(
             r'<a\s+href="(https?://[^"]+)"(?![^>]*target=)',
             r'<a href="\1" target="_blank" rel="noopener noreferrer"',
@@ -114,10 +99,6 @@ def parse_news_markdown(raw_content: str, lang: str = "en") -> List[Dict[str, An
 
 
 def get_whats_new(app=None, lang: Optional[str] = None) -> List[Dict[str, Any]]:
-    """
-    Fetch and parse NEWS.md into structured releases for specified language ('en' or 'nl').
-    Cached in-memory for the duration of the Sphinx build process.
-    """
     if not lang:
         lang = getattr(app.config, "language", "en") if app and hasattr(app, "config") else "en"
     cache_key = "nl" if lang in ("nl", "nl_NL") else "en"
@@ -132,5 +113,4 @@ def get_whats_new(app=None, lang: Optional[str] = None) -> List[Dict[str, Any]]:
     return releases
 
 
-# Alias for backward compatibility with Sphinx build hooks
 get_whats_new_from_git = get_whats_new

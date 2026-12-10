@@ -1,20 +1,19 @@
+"""Build module navigation context from docs/ and export sidebar strings to sphinx.pot."""
+
 import functools
 import re
 import sys
 from pathlib import Path
 from typing import Any, Dict, List
 
-# Ensure parent directory is in sys.path to import module_registry
 root_dir = Path(__file__).resolve().parent.parent
 if str(root_dir) not in sys.path:
     sys.path.insert(0, str(root_dir))
 
 from module_registry import MODULE_REGISTRY  # noqa: E402
 
-# Pre-compiled regex for stripping numeric prefixes from filenames
 LEADING_NUMBER_RE = re.compile(r"^\d+[-\s]+")
 
-# Standard Diátaxis module categories in canonical display order
 STANDARD_CATEGORIES = [
     ("getting-started", "Getting Started"),
     ("configurations", "Configurations"),
@@ -25,7 +24,6 @@ STANDARD_CATEGORIES = [
 
 
 def format_page_label(stem: str) -> str:
-    """Convert a markdown file stem into a polished display label."""
     cleaned = LEADING_NUMBER_RE.sub("", stem.replace("-", " ").replace("_", " ")).strip()
     return " ".join(
         w if w.isupper() else w.capitalize()
@@ -35,9 +33,6 @@ def format_page_label(stem: str) -> str:
 
 @functools.lru_cache(maxsize=16)
 def _cached_build_modules_context(base_dir_str: str) -> List[Dict[str, Any]]:
-    """
-    Scan docs/ based on standard Diátaxis module structure and cache results.
-    """
     base_dir = Path(base_dir_str)
     doc_root = base_dir / "docs"
     modules = []
@@ -56,7 +51,6 @@ def _cached_build_modules_context(base_dir_str: str) -> List[Dict[str, Any]]:
 
         pages = []
         if folder_path.is_dir():
-            # 1. Standard Diátaxis categories in strict display order
             for cat_slug, cat_display in STANDARD_CATEGORIES:
                 cat_dir = folder_path / cat_slug
                 if cat_dir.is_dir():
@@ -67,7 +61,6 @@ def _cached_build_modules_context(base_dir_str: str) -> List[Dict[str, Any]]:
                             "category": cat_display,
                         })
 
-            # 2. Standalone root-level pages (for single-page modules like General Settings)
             for md_file in sorted(folder_path.glob("*.md")):
                 if md_file.name.lower() == "faq.md":
                     continue
@@ -77,7 +70,6 @@ def _cached_build_modules_context(base_dir_str: str) -> List[Dict[str, Any]]:
                     "category": "",
                 })
 
-            # 3. Module FAQ (placed at bottom of submenu)
             faq_file = folder_path / "faq.md"
             if faq_file.is_file():
                 pages.append({
@@ -102,19 +94,11 @@ def _cached_build_modules_context(base_dir_str: str) -> List[Dict[str, Any]]:
 
 
 def build_modules_context(sourcedir: str | Path | None = None) -> List[Dict[str, Any]]:
-    """
-    Scan the docs/ directory and build module metadata
-    dictionaries for use in Sphinx HTML templates.
-    """
     base_dir = root_dir if sourcedir is None else Path(sourcedir).resolve()
     return _cached_build_modules_context(str(base_dir))
 
 
 def append_sidebar_strings_to_pot(pot_path: str | Path, sourcedir: str | Path | None = None) -> int:
-    """
-    Merge dynamic module names, descriptions, category headers, and sidebar page labels
-    into Sphinx's generated sphinx.pot so sphinx-intl / gettext can translate them.
-    """
     from babel.messages import pofile
 
     pot_file = Path(pot_path)

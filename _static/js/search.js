@@ -1,4 +1,3 @@
-// CURQ Documentation Search Engine (MiniSearch + Mark.js)
 (function () {
     const searchCache = new Map();
     const MODULE_DISPLAY_MAP = {
