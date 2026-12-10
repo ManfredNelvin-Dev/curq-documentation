@@ -23,7 +23,7 @@ msgstr ""
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:1
 #: 77d9334c32544ef4a948b0e8ccdbb54d
 msgid "Understanding Spreadsheet Dashboards vs. My Dashboard"
-msgstr ""
+msgstr "Spreadsheetdashboards versus Mijn dashboard begrijpen"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:3
 #: 3487cb3dc3484ee498a97f183ff309be
@@ -35,6 +35,11 @@ msgid ""
 "reporting architectures that balance strategic aggregate analytics with "
 "daily tactical execution."
 msgstr ""
+"Dit document legt de architectuurprincipes, onderliggende datapijplijnen en "
+"werkmethoden uit die de twee dashboardframeworks van CURQ onderscheiden: "
+"**Standaard spreadsheetdashboards** en **Mijn dashboard**. Als je dit "
+"verschil begrijpt, bouw je effectieve rapportagestructuren die strategische "
+"geaggregeerde analyses combineren met de dagelijkse uitvoering."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:7
 #: 0c43cf85014e47088b69e9b5a7ab7edc
@@ -42,6 +47,7 @@ msgid ""
 "1. The Dual Operational Challenge: Strategic Visibility vs. Tactical "
 "Execution"
 msgstr ""
+"1. De dubbele uitdaging: strategisch inzicht versus dagelijkse uitvoering"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:9
 #: d2d9e2abf1cb4b63a3b94c30c1c0c321
@@ -49,11 +55,13 @@ msgid ""
 "Modern enterprise management demands two fundamentally different "
 "analytical capabilities:"
 msgstr ""
+"Modern bedrijfsbeheer vraagt om twee fundamenteel verschillende "
+"analysemogelijkheden:"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:11
 #: 77f7187c59d54e11afcecc11a4b47382
 msgid "**Strategic Aggregated Visibility (The Macro View)**:"
-msgstr ""
+msgstr "**Strategisch geaggregeerd inzicht (het macro-overzicht)**:"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:12
 #: 157727c75cab491da5c05ec3ee0980ca
@@ -63,6 +71,10 @@ msgid ""
 "profitability, customer acquisition costs, and employee headcount "
 "distributions."
 msgstr ""
+"De directie en afdelingsmanagers hebben overkoepelende samenvattingen op "
+"hoog niveau nodig: de omzetontwikkeling per kwartaal, de winstgevendheid "
+"per productcategorie, de kosten voor klantwerving en de verdeling van het "
+"personeelsbestand."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:13
 #: f3a57f52da9d406097eb6b63b20f2082
@@ -70,11 +82,13 @@ msgid ""
 "This view requires mathematical aggregations, historical trend "
 "comparisons, period-over-period percentages, and visual charts."
 msgstr ""
+"Dit overzicht vereist wiskundige aggregaties, historische "
+"trendvergelijkingen, periode-op-periodepercentages en visuele grafieken."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:15
 #: e98a868fa8a8418b8ee2a120149f268b
 msgid "**Tactical Operational Execution (The Micro View)**:"
-msgstr ""
+msgstr "**Dagelijkse operationele uitvoering (het micro-overzicht)**:"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:16
 #: 734b477162254556978409d74b1a9ef9
@@ -84,6 +98,10 @@ msgid ""
 "scheduled for today, overdue customer invoices needing phone follow-up, "
 "or unanswered support tickets assigned to their desk."
 msgstr ""
+"Medewerkers en operationele teamleden hebben direct zicht nodig op hun "
+"dagelijkse werkvoorraad: urgente leverorders die vandaag gepland staan, "
+"vervallen klantfacturen die telefonisch opgevolgd moeten worden of "
+"onbeantwoorde supporttickets die aan hen zijn toegewezen."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:17
 #: 7cd2d8f10a2543b8822625f78c7292cc
@@ -91,6 +109,8 @@ msgid ""
 "This view requires interactive list, Kanban, and card views with direct "
 "single-click record modification."
 msgstr ""
+"Dit overzicht vereist interactieve lijst-, kanban- en kaartweergaven "
+"waarin je records met één klik direct kunt aanpassen."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:19
 #: 01ac87b0a9734817b4d416842ff4b2fd
@@ -100,6 +120,10 @@ msgid ""
 "cluttered with complex formulas or rigid executive charts that cannot "
 "link back to frontline tasks."
 msgstr ""
+"Traditionele ERP-oplossingen proberen vaak beide scenario's in één starre "
+"interface te persen. Het resultaat is óf een trage operationele lijst vol "
+"ingewikkelde formules, óf een starre directiegrafiek zonder directe "
+"koppeling naar het dagelijkse werk."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:21
 #: 1cddc2e90ddf46589852b500de238eb5
@@ -108,61 +132,65 @@ msgid ""
 " **Standard Dashboards** for aggregated cross-functional reporting, and "
 "**My Dashboard** for personalized operational tracking."
 msgstr ""
+"CURQ lost dit op met twee gespecialiseerde dashboardarchitecturen: "
+"**Standaarddashboards** voor geaggregeerde, afdelingsoverschrijdende "
+"rapportages en **Mijn dashboard** voor persoonlijke operationele "
+"opvolging."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:37
 #: 4af8c106fa4941559e779a0e207f01e5
 msgid "2. Architectural Comparison"
-msgstr ""
+msgstr "2. Vergelijking van de architecturen"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: 16b9f56116fb4a069e79eb21d871a95b
 msgid "Architectural Dimension"
-msgstr ""
+msgstr "Architectuurdimensie"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: aabfb3e283594c35ab40ab689ea49322
 msgid "Standard Dashboards"
-msgstr ""
+msgstr "Standaarddashboards"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: a157875a40e8456dbbc62ca343c01c66
 msgid "My Dashboard"
-msgstr ""
+msgstr "Mijn dashboard"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: a929476d8c814aa78542e89b794dd16e
 msgid "**Primary Framework**"
-msgstr ""
+msgstr "**Primair framework**"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: e8e446d9ade743f19180cd3451788175
 msgid "CURQ Spreadsheet Engine."
-msgstr ""
+msgstr "CURQ Spreadsheet-engine."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: 7514ccd7aab24ed6af6c15e8129ec439
 msgid "Action Window Board Engine."
-msgstr ""
+msgstr "Actievenster-boardengine."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: 90fcb3d282bc4c9fa5aa3da82082a437
 msgid "**Primary Audience**"
-msgstr ""
+msgstr "**Primaire doelgroep**"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: 8ca395482b9a477bb78ba51f493a9bd9
 msgid "Executives, department managers, business analysts."
-msgstr ""
+msgstr "Directie, afdelingsmanagers, businessanalisten."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: 86b084798222408c98dbbb4c1dae4207
 msgid "Individual contributors, operators, team members."
-msgstr ""
+msgstr "Medewerkers, uitvoerders, teamleden."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: 0423759f9fd542b8b99b0b07f7b0a15c
 msgid "**Scope & Privacy**"
-msgstr ""
+msgstr "**Bereik en privacy**"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: b6d601560df34c25b9f5d33789866f0b
@@ -170,6 +198,8 @@ msgid ""
 "Organization-wide or department-wide; shared layout across authorized "
 "roles."
 msgstr ""
+"Organisatie- of afdelingsbreed; gedeelde indeling voor geautoriseerde "
+"rollen."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: 9ab1ac87c5a9435286b6b3cb1a68e48f
@@ -177,11 +207,13 @@ msgid ""
 "100% private per user login; layout and pinned cards visible only to the "
 "creator."
 msgstr ""
+"100% privé per gebruikersaccount; de indeling en vastgezette kaarten zijn "
+"alleen zichtbaar voor de maker."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: 552336be21b14d2abc1a02bd498df81b
 msgid "**Data Engine**"
-msgstr ""
+msgstr "**Data-engine**"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: 0425f6fa172e4b55b9a28b409524b4ed
@@ -189,16 +221,18 @@ msgid ""
 "Embedded spreadsheet grid executing dynamic mathematical formulas "
 "(`=SUM`, `=AVERAGE`)."
 msgstr ""
+"Ingesloten spreadsheetraster dat dynamische wiskundige formules uitvoert "
+"(`=SUM`, `=AVERAGE`)."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: 4c052d40a2eb44f3b80a671cdecd570b
 msgid "Relational database views embedding live action windows."
-msgstr ""
+msgstr "Relationele databaseweergaven met live actievensters."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: c883793d525c4afabea66cc94226db17
 msgid "**Filter Mechanics**"
-msgstr ""
+msgstr "**Filtermechanisme**"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: 59d6d770b92a4b978e32ea3fba8233e4
@@ -206,16 +240,20 @@ msgid ""
 "Global header filters (Date, Country, Product, Team) that recalculate all"
 " connected widgets simultaneously."
 msgstr ""
+"Algemene kopfilters (Datum, Land, Product, Team) die alle gekoppelde "
+"widgets tegelijk opnieuw berekenen."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: d21fd904a5dc4036ae17b886c3b14866
 msgid "Independent per-widget query domains configured at the time of pinning."
 msgstr ""
+"Onafhankelijke querydomeinen per widget, ingesteld op het moment van "
+"vastzetten."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: 328181b553c048ef9daf3c4de6902e48
 msgid "**Drill-Down Capability**"
-msgstr ""
+msgstr "**Doorklikmogelijkheden**"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: 7a50e382a09c48b895ab59fa580c73dd
@@ -223,21 +261,25 @@ msgid ""
 "Clicking a KPI card or chart bar dynamically opens filtered source "
 "records."
 msgstr ""
+"Als je op een KPI-kaart of grafiekbalk klikt, openen de gefilterde "
+"bronrecords automatisch."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: 16a0b21f7d1342868b3485a80639d41b
 msgid "Embedded records are directly clickable to open full form views."
 msgstr ""
+"Ingesloten records zijn direct aanklikbaar om de volledige "
+"formulierweergave te openen."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: 1f2354d5cbce4037a56a7e3eecc10d4f
 msgid "**Creation Mechanism**"
-msgstr ""
+msgstr "**Aanmaakwijze**"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: 3d02d06c21804255b320f44f5e0b1687
 msgid "Created by System Administrators via **Configuration > Dashboards**."
-msgstr ""
+msgstr "Aangemaakt door systeembeheerders via **Configuratie > Dashboards**."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:23
 #: d7e8f71b8d364289bcdbfbb4b0919807
@@ -245,11 +287,13 @@ msgid ""
 "Self-service; pinned by any user via the view's **Actions / Settings (⚙) "
 "> Dashboard** menu."
 msgstr ""
+"Zelfservice; elke gebruiker zet weergaven vast via het menu **Acties / "
+"Instellingen (⚙) > Dashboard** van de weergave."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:51
 #: 160e98f85efa4d9fbea130cdfa374201
 msgid "3. How Standard Dashboards Work: The Spreadsheet Architecture"
-msgstr ""
+msgstr "3. Hoe Standaarddashboards werken: de spreadsheetarchitectuur"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:53
 #: fd0f8f6cc0fb4b658a6bd4ebc5dc4851
@@ -259,11 +303,15 @@ msgid ""
 " store a JSON payload representing a complete multi-tab spreadsheet "
 "model."
 msgstr ""
+"Standaarddashboards draaien op de rekenengine van CURQ Spreadsheet. In "
+"plaats van statische afbeeldingen van grafieken slaan standaarddashboards "
+"een JSON-bestand op dat een compleet spreadsheetmodel met meerdere "
+"tabbladen vertegenwoordigt."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:55
 #: 830784903aa2493290d65db6f99c40b8
 msgid "3.1 Embedded Data Queries"
-msgstr ""
+msgstr "3.1 Ingesloten dataquery's"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:56
 #: 7f26045b084f4a37ad5a5cbdd3e88472
@@ -272,6 +320,9 @@ msgid ""
 "`=ODOO.FILTER(...)`) that query the relational database. When a user "
 "opens a dashboard:"
 msgstr ""
+"Spreadsheets bevatten speciale formules (zoals `=ODOO.PIVOT(...)` of "
+"`=ODOO.FILTER(...)`) die de relationele database bevragen. Wanneer je een "
+"dashboard opent:"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:57
 #: cde8353de6474c89a0941c12c29070e0
@@ -279,6 +330,8 @@ msgid ""
 "The spreadsheet engine evaluates the global filters selected in the top "
 "bar (such as `Date = Last 90 Days` and `Country = United States`)."
 msgstr ""
+"De spreadsheet-engine verwerkt de algemene filters die in de bovenste balk "
+"zijn geselecteerd (zoals `Datum = Laatste 90 dagen` en `Land = Nederland`)."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:58
 #: 4dc373671e1d46c3a90e89e21de5f42d
@@ -286,11 +339,15 @@ msgid ""
 "These filter parameters are injected dynamically into the spreadsheet's "
 "data queries."
 msgstr ""
+"Deze filterparameters worden dynamisch doorgegeven aan de dataquery's van "
+"de spreadsheet."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:59
 #: d301589473c34cbf8ee470c1fdcdd081
 msgid "The formulas recalculate cell values across the grid in real time."
 msgstr ""
+"De formules berekenen de celwaarden in het hele raster in real time "
+"opnieuw."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:60
 #: 006a1fd92ce04e79885bdd0140db0186
@@ -298,11 +355,13 @@ msgid ""
 "Bound SVG charts and Scorecards update immediately to reflect the "
 "calculated cells."
 msgstr ""
+"Gekoppelde SVG-grafieken en scorecards worden direct bijgewerkt op basis "
+"van de berekende cellen."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:62
 #: 226cb93e82654a7db2ad0380282d5c88
 msgid "3.2 Drill-Down Action Routing"
-msgstr ""
+msgstr "3.2 Doorklikken naar onderliggende acties"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:63
 #: fb647ebcc8804051be54dd60fafd710a
@@ -311,16 +370,19 @@ msgid ""
 "business model and search filter. When an executive clicks on the "
 "**Quotations** card:"
 msgstr ""
+"Elke KPI-kaart en grafiekreeks kan worden gekoppeld aan een onderliggend "
+"bedrijfsmodel en zoekfilter. Wanneer een manager op de kaart **Offertes** "
+"klikt:"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:64
 #: 335af787e5c04faa89fb5df89798108e
 msgid "The dashboard framework extracts the active global filters."
-msgstr ""
+msgstr "Haalt het dashboardframework de actieve algemene filters op."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:65
 #: 7de5cf2bea5e444fab4d9a29e82b1a4f
 msgid "It constructs an action window with a combined domain filter."
-msgstr ""
+msgstr "Bouwt het een actievenster op met een gecombineerd domeinfilter."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:66
 #: 4025e6e39e484dcbb59e05c658baa2c2
@@ -328,11 +390,13 @@ msgid ""
 "The system opens the standard list view for Sales Orders, pre-filtered to"
 " the exact records contributing to that KPI."
 msgstr ""
+"Opent het systeem de standaard lijstweergave voor verkooporders, al "
+"gefilterd op de exacte records die aan die KPI bijdragen."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:70
 #: 8746bdb634d84c02b124e1ccc8bbe9f6
 msgid "4. How My Dashboard Works: The Board Architecture"
-msgstr ""
+msgstr "4. Hoe Mijn dashboard werkt: de boardarchitectuur"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:72
 #: 3be25a6b74ab4a8dac025661e8c3daee
@@ -340,11 +404,14 @@ msgid ""
 "My Dashboard functions as a modular layout container that aggregates "
 "disparate action windows into a responsive multi-column CSS grid."
 msgstr ""
+"Mijn dashboard werkt als een modulaire indelingscontainer die "
+"verschillende actievensters samenbrengt in een responsief CSS-raster met "
+"meerdere kolommen."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:74
 #: e48dd2d9e66546cf94f5006a371e5ff6
 msgid "4.1 View Serialization and Embedding"
-msgstr ""
+msgstr "4.1 Weergaven vastleggen en insluiten"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:75
 #: bed50b276cee4c51914bb50e345f8e94
@@ -352,6 +419,8 @@ msgid ""
 "When a view is appended to My Dashboard via **Actions / Settings (⚙) > "
 "Dashboard**:"
 msgstr ""
+"Wanneer je een weergave toevoegt aan Mijn dashboard via **Acties / "
+"Instellingen (⚙) > Dashboard**:"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:76
 #: 12bd5604e70442fc9e6e7e3b1c30c483
@@ -360,6 +429,9 @@ msgid ""
 "Invoices), the view type (e.g., list), and the active search filter "
 "criteria."
 msgstr ""
+"Haalt CURQ de actieve weergavedefinitie op: de doelweergave (bijvoorbeeld "
+"Facturen), het weergavetype (bijvoorbeeld lijst) en de actieve "
+"zoekfilters."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:77
 #: db3d2ab2bb484d49a2c887175c3f3e87
@@ -367,6 +439,8 @@ msgid ""
 "It registers the dashboard widget associated with the user's personal "
 "profile."
 msgstr ""
+"Registreert het systeem de dashboardwidget bij het persoonlijke profiel "
+"van de gebruiker."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:78
 #: c06186ded82c487cba7eefa60a4cad5d
@@ -374,11 +448,13 @@ msgid ""
 "The widget definition is serialized into an XML architecture stored in "
 "the user's session profile."
 msgstr ""
+"Wordt de widgetdefinitie opgeslagen als XML-structuur in het "
+"sessieprofiel van de gebruiker."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:80
 #: 7412efb2d98649a68513cf0745f5bce3
 msgid "4.2 Live Transactional Execution"
-msgstr ""
+msgstr "4.2 Live uitvoering van transacties"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:81
 #: 7942db6d06f447d4825a3a7d2a2f9a34
@@ -389,11 +465,17 @@ msgid ""
 "delivery order from their dashboard widget, the changes persist "
 "immediately into the database without requiring formula recalculation."
 msgstr ""
+"In tegenstelling tot spreadsheetdashboards gebruiken widgets in Mijn "
+"dashboard geen vooraf berekende formules. Elke kaart voert een live "
+"databasequery uit die past bij het opgeslagen actievenster. Wanneer een "
+"magazijnmedewerker een leverorder bijwerkt vanuit een dashboardwidget, "
+"worden de wijzigingen direct opgeslagen in de database zonder dat "
+"formules opnieuw berekend hoeven te worden."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:85
 #: 9ae76d17cb934672a6d1dd3253cfdf58
 msgid "5. Choosing the Right Framework"
-msgstr ""
+msgstr "5. Het juiste framework kiezen"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:87
 #: 947d059c9daf4a63afd25678e525de2f
@@ -401,11 +483,13 @@ msgid ""
 "Use this operational guideline when deciding where to build or access "
 "reports:"
 msgstr ""
+"Gebruik deze richtlijn om te bepalen waar je rapportages het best kunt "
+"bouwen of openen:"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:89
 #: 00d5ee54359a4090a7fe451c80aeb1bb
 msgid "**Choose Standard Dashboards when**:"
-msgstr ""
+msgstr "**Kies Standaarddashboards als**:"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:90
 #: 4aee066e211f45f3bb5d559192cf411c
@@ -413,6 +497,8 @@ msgid ""
 "You need to track high-level department KPIs (Revenue, Gross Margin, Burn"
 " Rate)."
 msgstr ""
+"Je afdelings-KPI's op hoog niveau wilt volgen (omzet, brutomarge, "
+"burnrate)."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:91
 #: 190ae597f86b4da4b995b53c43a6a526
@@ -420,6 +506,8 @@ msgid ""
 "Multiple users need to analyze the same dataset with shared comparison "
 "benchmarks."
 msgstr ""
+"Meerdere gebruikers dezelfde dataset moeten analyseren met gedeelde "
+"benchmarks."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:92
 #: d356cef806d64f46bca840fc505d1e7a
@@ -427,6 +515,8 @@ msgid ""
 "You require advanced mathematical modeling, percentage variances, or "
 "multi-metric combo charts."
 msgstr ""
+"Je geavanceerde wiskundige modellen, procentuele afwijkingen of "
+"gecombineerde grafieken met meerdere statistieken nodig hebt."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:93
 #: fc190a69891e445da9c00228a1d04ca1
@@ -434,11 +524,13 @@ msgid ""
 "You need to filter performance across global dimensions (Timeframe, "
 "Country, Sales Team)."
 msgstr ""
+"Je prestaties wilt filteren op algemene dimensies (periode, land, "
+"verkoopteam)."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:95
 #: 56deff926c5e44f7bfb0b0c0069c09bd
 msgid "**Choose My Dashboard when**:"
-msgstr ""
+msgstr "**Kies Mijn dashboard als**:"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:96
 #: e8564c30c80b43c181cab2ea6742b04b
@@ -446,6 +538,8 @@ msgid ""
 "You need a personal morning triage screen showing tasks assigned directly"
 " to you."
 msgstr ""
+"Je een persoonlijk startscherm wilt dat direct de taken toont die aan jou "
+"zijn toegewezen."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:97
 #: ac4985e7d2bb40968b0e0163e057828c
@@ -453,6 +547,8 @@ msgid ""
 "You want to monitor active operational queues (Overdue Invoices, "
 "Deliveries Waiting Availability)."
 msgstr ""
+"Je actieve werkvoorraden wilt bewaken (vervallen facturen, leveringen in "
+"afwachting van voorraad)."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:98
 #: 6ad45918286d4d6390bc34ebd97a66b6
@@ -460,6 +556,8 @@ msgid ""
 "You require immediate record editing and status progression without "
 "leaving the dashboard page."
 msgstr ""
+"Je records direct wilt bewerken en statussen wilt bijwerken zonder de "
+"dashboardpagina te verlaten."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:99
 #: 2070fb7fcc8142e98499f089d6710d29
@@ -467,11 +565,13 @@ msgid ""
 "You want to customize your layout without requiring system administrator "
 "intervention."
 msgstr ""
+"Je jouw eigen indeling wilt aanpassen zonder tussenkomst van een "
+"systeembeheerder."
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:103
 #: 223bbc661a164803bb97cf6ca54a0bac
 msgid "Related Documentation"
-msgstr ""
+msgstr "Gerelateerde documentatie"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:105
 #: 9fc84f7501624b43b64e100e9d888a11
@@ -479,6 +579,8 @@ msgid ""
 "[Explore Standard Dashboards and KPIs](../getting-started/01-explore-"
 "standard-dashboards-and-kpis.md)"
 msgstr ""
+"[Standaarddashboards en KPI's verkennen](../getting-started/01-explore-"
+"standard-dashboards-and-kpis.md)"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:106
 #: 103f93df40024a288bfe376eab11dad1
@@ -486,6 +588,8 @@ msgid ""
 "[Set Up Your First Custom Dashboard](../getting-started/02-set-up-your-"
 "first-custom-dashboard.md)"
 msgstr ""
+"[Je eerste eigen dashboard instellen](../getting-started/02-set-up-your-"
+"first-custom-dashboard.md)"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:107
 #: 0225b756fda748a7b7f2c0ad033b9227
@@ -493,6 +597,8 @@ msgid ""
 "[Understanding Dashboard Security and Data Aggregation](./02"
 "-understanding-dashboard-security-and-data-aggregation.md)"
 msgstr ""
+"[Dashboardbeveiliging en data-aggregatie begrijpen](./02-understanding-"
+"dashboard-security-and-data-aggregation.md)"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:108
 #: f2501eb5060845558a123f35677bab8e
@@ -500,6 +606,8 @@ msgid ""
 "[Dashboard Configuration and Group Specifications](../settings-and-"
 "fields/01-dashboard-configuration-and-group-specifications.md)"
 msgstr ""
+"[Dashboardconfiguratie en groepsspecificaties](../settings-and-fields/01"
+"-dashboard-configuration-and-group-specifications.md)"
 
 #: ../../docs/Dashboards/core-concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md:109
 #: d72e69c8b5134c01918b223514b22089
@@ -507,3 +615,5 @@ msgid ""
 "[Dashboard Chart and Filter Definitions](../settings-and-fields/02"
 "-dashboard-chart-and-filter-definitions.md)"
 msgstr ""
+"[Grafiek- en filterdefinities voor dashboards](../settings-and-fields/02"
+"-dashboard-chart-and-filter-definitions.md)"

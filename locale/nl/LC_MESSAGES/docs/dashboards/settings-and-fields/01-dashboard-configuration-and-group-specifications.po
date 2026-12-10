@@ -23,7 +23,7 @@ msgstr ""
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:1
 #: fbd2875474e748819a2dce94fdab3f23
 msgid "Dashboard Configuration and Group Specifications"
-msgstr ""
+msgstr "Dashboardconfiguratie en groepsspecificaties"
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:3
 #: 8a4647b63c3c4609a48c2267dce0cfa7
@@ -32,11 +32,13 @@ msgid ""
 "configuration models, fields, and security parameters governing CURQ "
 "Dashboards."
 msgstr ""
+"Dit document biedt een feitelijk, overzichtelijk naslagwerk van de "
+"configuratiemodellen, velden en beveiligingsparameters voor CURQ Dashboards."
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:7
 #: 9490d0dccaae42a38576922eb9fff71f
 msgid "1. Dashboard Group Configuration Fields"
-msgstr ""
+msgstr "1. Configuratievelden voor dashboardgroepen"
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:9
 #: 665b11b7000f4cd9a9e463d73790d5b2
@@ -44,21 +46,23 @@ msgid ""
 "The following fields define dashboard groups in **Dashboards > "
 "Configuration > Dashboards**:"
 msgstr ""
+"De volgende velden definiëren dashboardgroepen in **Dashboards > "
+"Configuratie > Dashboards**:"
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
 #: 5adc986347264011b8c0387ed88fbc19 8eb172b3cc4a442f8e674a3938d519d0
 msgid "Field Name"
-msgstr ""
+msgstr "Veldnaam"
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
 #: 1c92377dce154dbd9693c32af0a440c6 7ab192cf62764f04a69d25f8fed2a2e0
 msgid "Description"
-msgstr ""
+msgstr "Omschrijving"
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
 #: d731e25a03244d84b3a877e6690ecd0a dc03b327174b4f79aa05cfbc15c50dae
 msgid "**Name**"
-msgstr ""
+msgstr "**Naam**"
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
 #: 3174b50cc73e4d1987043551ee387621
@@ -67,11 +71,14 @@ msgid ""
 "`Logistics`, or `Human Resources`). Displayed as a top-level category "
 "header in the sidebar navigation drawer."
 msgstr ""
+"De unieke titel van de dashboardgroep (zoals `Verkoop`, `Financiën`, "
+"`Logistiek` of `Personeelszaken`). Wordt weergegeven als hoofdcategorie in "
+"het navigatiemenu aan de zijkant."
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
 #: 3471075282a2474abc6c552dd9069206
 msgid "**Sequence**"
-msgstr ""
+msgstr "**Volgorde**"
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
 #: c93d2c2ccae543899f5468af5d3c777c
@@ -80,11 +87,13 @@ msgid ""
 "group in the sidebar. Adjusted visually via drag-and-drop handles in the "
 "list view."
 msgstr ""
+"Geheel getal dat de sorteervolgorde van boven naar beneden in de zijbalk "
+"bepaalt. Je past dit visueel aan met de sleepgrepen in de lijstweergave."
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
 #: f83db839dc8a46afa9a22d5d98715a9f
 msgid "**Spreadsheets**"
-msgstr ""
+msgstr "**Spreadsheets**"
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
 #: 9299251c35074af69e3977e1860123d3
@@ -92,11 +101,13 @@ msgid ""
 "One-to-many relationship linking individual spreadsheet dashboards to "
 "this category group."
 msgstr ""
+"Een-op-veelrelatie die individuele spreadsheetdashboards aan deze "
+"categoriegroep koppelt."
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:19
 #: 90df0aa7431f43119a05303acbebce1d
 msgid "2. Spreadsheet Dashboard Line Attributes"
-msgstr ""
+msgstr "2. Kenmerken van spreadsheetdashboardregels"
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:21
 #: 372fdcd756584735807dfdd0bac42bed
@@ -110,6 +121,15 @@ msgid ""
 "wide slowdowns. Always restrict sensitive dashboards to designated "
 "manager roles and benchmark query performance before publishing."
 msgstr ""
+"**Waarschuwing (gegevensprivacy en serverprestaties):** Als je het veld "
+"**Groep** leeg laat, is het dashboard toegankelijk voor alle interne "
+"gebruikers. Hierdoor kunnen vertrouwelijke financiële cijfers, marges of "
+"beloningsgegevens zichtbaar worden. Daarnaast kunnen niet-geïndexeerde "
+"domeinquery's met een hoge frequentie of automatische "
+"vernieuwingsintervallen van minder dan een minuut bij grote "
+"transactievolumes leiden tot databasevergrendelingen en vertraging van het "
+"hele systeem. Beperk gevoelige dashboards daarom altijd tot aangewezen "
+"beheerdersrollen en test de queryprestaties voordat je ze publiceert."
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:23
 #: f66776712a65436c9f6caf84e70dc91d
@@ -117,6 +137,8 @@ msgid ""
 "The following settings are configured per dashboard line under the "
 "**Spreadsheets** tab:"
 msgstr ""
+"De volgende instellingen configureer je per dashboardregel op het tabblad "
+"**Spreadsheets**:"
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
 #: dff26f28121949fb8af1b9ec50b7357e
@@ -124,11 +146,13 @@ msgid ""
 "The title of the individual dashboard. Displayed as a selectable sub-item"
 " under its parent category in the navigation sidebar."
 msgstr ""
+"De titel van het individuele dashboard. Wordt weergegeven als selecteerbaar "
+"subitem onder de bovenliggende categorie in de navigatiezijbalk."
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
 #: 16ca530fc1b440aa99dae7bf71d13796
 msgid "**Group**"
-msgstr ""
+msgstr "**Groep**"
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
 #: 0f21a7bbc7b44265af9ba69e7292288f
@@ -137,11 +161,15 @@ msgid ""
 "Resources / Officer`) required to view this dashboard. When left blank, "
 "all internal users can access the dashboard."
 msgstr ""
+"De toegangsrechtengroep (bijvoorbeeld `Verkoop / Beheerder`, "
+"`Personeelszaken / Medewerker`) die nodig is om dit dashboard te bekijken. "
+"Als dit veld leeg blijft, hebben alle interne gebruikers toegang tot het "
+"dashboard."
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
 #: bf7108102d7a4be293ffb6fa95e231d7
 msgid "**Company**"
-msgstr ""
+msgstr "**Bedrijf**"
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
 #: b083e463700c46ebb3dbeede2ca141a7
@@ -150,11 +178,14 @@ msgid ""
 "populated, the dashboard appears exclusively when users operate within "
 "the designated company context."
 msgstr ""
+"Specificeert het werkbedrijf voor omgevingen met meerdere bedrijven. Als "
+"dit veld is ingevuld, verschijnt het dashboard alleen wanneer gebruikers "
+"binnen de gekozen bedrijfscontext werken."
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
 #: 62f39016786b4ee1b0873afd438d8b93
 msgid "**Is Published**"
-msgstr ""
+msgstr "**Gepubliceerd**"
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
 #: 371eab7ec4fd4dc48b455d550bb76ae3
@@ -163,11 +194,14 @@ msgid ""
 "renders in the user workspace; when unchecked, it remains hidden in draft"
 " configuration."
 msgstr ""
+"Bepaalt de zichtbaarheid voor eindgebruikers. Wanneer dit is aangevinkt, "
+"verschijnt het dashboard in de werkruimte van de gebruiker; wanneer dit is "
+"uitgevinkt, blijft het verborgen als concept."
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
 #: 9ae12dffa7a44f11a32de72722980ade
 msgid "**Active**"
-msgstr ""
+msgstr "**Actief**"
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
 #: ad80684458e64cdcb468a6b5f27b102b
@@ -175,11 +209,13 @@ msgid ""
 "Archive toggle. Inactive dashboards are archived and excluded from both "
 "the sidebar and calculation engine."
 msgstr ""
+"Archiefschakelaar. Inactieve dashboards worden gearchiveerd en uitgesloten "
+"van zowel de zijbalk als de berekeningsengine."
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
 #: 3f66cd52a1c84a20bfc43072ea296828
 msgid "**Data (Spreadsheet JSON)**"
-msgstr ""
+msgstr "**Gegevens (Spreadsheet JSON)**"
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md
 #: 98a7949b315142e7a5eb4e56fd0d32d0
@@ -187,11 +223,13 @@ msgid ""
 "Binary/JSON payload storing grid cell contents, calculation formulas, "
 "scorecards, chart definitions, and embedded Odoo data queries."
 msgstr ""
+"Binaire/JSON-payload waarin celinhoud, rekenformules, scorekaarten, "
+"grafiekdefinities en ingevoegde CURQ-gegevensquery's worden opgeslagen."
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:36
 #: 441241a2882b48d4a3fcfd13f15fadb2
 msgid "Related Documentation"
-msgstr ""
+msgstr "Gerelateerde documentatie"
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:38
 #: bce9cb70c03a435aad8c090855ccda1c
@@ -199,6 +237,8 @@ msgid ""
 "[Configure Dashboard Groups and Access Rights](../task-guides/03"
 "-configure-dashboard-groups-and-access-rights.md)"
 msgstr ""
+"[Dashboardgroepen en toegangsrechten configureren](../task-guides/03"
+"-configure-dashboard-groups-and-access-rights.md)"
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:39
 #: a68c151d3ddf47f4a04033faa15001c2
@@ -206,6 +246,8 @@ msgid ""
 "[Dashboard Chart and Filter Definitions](./02-dashboard-chart-and-filter-"
 "definitions.md)"
 msgstr ""
+"[Definities van dashboardgrafieken en filters](./02-dashboard-chart-and-"
+"filter-definitions.md)"
 
 #: ../../docs/Dashboards/settings-and-fields/01-dashboard-configuration-and-group-specifications.md:40
 #: 8c1be80ff8ea41c3ab9b7cf31c321feb
@@ -213,3 +255,5 @@ msgid ""
 "[Understanding Dashboard Security and Data Aggregation](../core-"
 "concepts/02-understanding-dashboard-security-and-data-aggregation.md)"
 msgstr ""
+"[Dashboardbeveiliging en gegevensaggregatie begrijpen](../core-concepts/02-"
+"understanding-dashboard-security-and-data-aggregation.md)"

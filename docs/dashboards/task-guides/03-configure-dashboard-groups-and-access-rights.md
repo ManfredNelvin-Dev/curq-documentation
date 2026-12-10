@@ -19,9 +19,9 @@ To configure dashboard groups and manage associated spreadsheets:
 2. In the top navigation bar, click **Configuration**.
 3. Select **Dashboards**:
 
-   ![Dashboards Configuration dropdown highlighting the Dashboards menu item](../media/023.png)
+   ![Dashboards Configuration dropdown highlighting the Dashboards menu item](../media/019.png)
 
-4. The **Dashboards** list displays all active category groups *(such as Sales, Finance, Logistics, Services, and Human Resources)* showing each group's **Name**, **Sequence**, and attached **Spreadsheets**.
+4. The **Dashboards** list displays all active category groups *(such as Sales, Finance, Logistics, Services, and Human Resources)* showing each group's **Name**.
 
 > For complete field definitions of dashboard category containers, see [**Dashboard Group Configuration Fields**](../settings-and-fields/01-dashboard-configuration-and-group-specifications.md#1-dashboard-group-configuration-fields).
 
@@ -35,7 +35,7 @@ The vertical sequence in the Dashboards list view directly dictates the display 
 2. Click and hold the drag handle.
 3. Drag the row vertically to the desired sequence position and release:
 
-   ![Dashboards list view showing category groups and drag-and-drop handles](../media/024.png)
+   ![Dashboards list view showing category groups and drag-and-drop handles](../media/020.png)
 
 4. The new display sequence saves automatically and updates the sidebar order across all user sessions.
 

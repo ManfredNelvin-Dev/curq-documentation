@@ -23,7 +23,7 @@ msgstr ""
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:1
 #: d92bd593e5ca4a7989061af370eda502
 msgid "Understanding Dashboard Security and Data Aggregation"
-msgstr ""
+msgstr "Dashboardbeveiliging en data-aggregatie begrijpen"
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:3
 #: 1b35ae6d1d194b18a09207fbe04f3a03
@@ -34,11 +34,16 @@ msgid ""
 "administrators can design high-performance reporting suites while "
 "maintaining rigorous data privacy and compliance."
 msgstr ""
+"Dit document beschrijft de technische beveiligingsarchitectuur, scheiding "
+"tussen meerdere bedrijven, data-aggregatiepijplijnen en cachingmechanismen "
+"van CURQ Dashboards. Met deze kennis richt je als beheerder snelle "
+"rapportagesuites in, terwijl gegevensbescherming en naleving van regels "
+"gewaarborgd blijven."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:7
 #: 97143c3e6a5745c685b404dacf63c492
 msgid "1. The Security Paradigm: Multi-Tiered Access Enforcement"
-msgstr ""
+msgstr "1. Het beveiligingsmodel: toegangscontrole in meerdere lagen"
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:9
 #: a41f4369688644a182d0e885f0eecd55
@@ -47,6 +52,9 @@ msgid ""
 "blanket access to the underlying metrics. Instead, access control is "
 "enforced across three sequential architectural layers:"
 msgstr ""
+"Wanneer je een dashboard opent in CURQ, geeft het systeem niet zomaar "
+"onbeperkte toegang tot de onderliggende statistieken. In plaats daarvan "
+"controleert CURQ de toegang in drie opeenvolgende architectuurlagen:"
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:11
 #: 00d1266c8c6d4c678fc3cef7c59614ed
@@ -55,6 +63,9 @@ msgid ""
 "memberships to show or hide dashboard titles and entire category folders "
 "in the left navigation sidebar."
 msgstr ""
+"**Laag 1: zichtbaarheid van interface en categorieën** – Controleert "
+"groepslidmaatschappen om dashboardtitels en volledige categoriemappen in "
+"de linkerzijbalk te tonen of te verbergen."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:12
 #: c6ed76efc1c745b28568142f6b8394d2
@@ -63,6 +74,9 @@ msgid ""
 "dashboard is assigned to the user's active company branch or marked "
 "globally accessible."
 msgstr ""
+"**Laag 2: scheiding tussen meerdere bedrijven** – Controleert of het "
+"dashboard is toegewezen aan de actieve bedrijfsvestiging van de "
+"gebruiker of wereldwijd toegankelijk is."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:13
 #: 517174bf21384ba0b7b88941b674eab2
@@ -71,16 +85,19 @@ msgid ""
 "record rules and domain filters during SQL metric aggregation so users "
 "only see aggregates of records they are authorized to read."
 msgstr ""
+"**Laag 3: beveiliging op rijniveau en recordregels** – Voert individuele "
+"recordregels en domeinfilters uit tijdens de SQL-aggregatie, zodat "
+"gebruikers alleen totalen zien van records die ze mogen lezen."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:26
 #: 7fdd12ea718b478ebb46abcf3a5eda45
 msgid "2. Interface & Category Visibility (Layer 1)"
-msgstr ""
+msgstr "2. Zichtbaarheid van interface en categorieën (laag 1)"
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:28
 #: fdc08ddc66a64397bc7d45e764830208
 msgid "The first line of defense operates at the menu and navigation level:"
-msgstr ""
+msgstr "De eerste beveiligingslaag werkt op het niveau van menu's en navigatie:"
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:30
 #: fa982b644c5e46068318987e795971b1
@@ -89,6 +106,10 @@ msgid ""
 "in **Configuration > Dashboards** can be assigned to a specific security "
 "user group (such as `Sales / Administrator` or `Accounting / Officer`)."
 msgstr ""
+"**Groepsbeperkingen voor dashboards**: Elk spreadsheetdashboard in "
+"**Configuratie > Dashboards** kun je toewijzen aan een specifieke "
+"beveiligingsgroep (zoals `Verkoop / Beheerder` of `Boekhouding / "
+"Medewerker`)."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:31
 #: dd9a18c63c634f46b05bcaa0667ba00d
@@ -97,6 +118,10 @@ msgid ""
 "evaluates the current user's group memberships. If a user lacks the "
 "required group for a dashboard, that dashboard is excluded from the DOM."
 msgstr ""
+"**Opschonen van de zijbalk**: Wanneer het linkernavigatiemenu wordt "
+"opgebouwd, controleert CURQ de groepslidmaatschappen van de huidige "
+"gebruiker. Heeft een gebruiker niet de vereiste groep voor een dashboard, "
+"dan wordt dat dashboard helemaal niet geladen in de interface."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:32
 #: f271f448286f4a8c80e000523bd076ae
@@ -106,11 +131,15 @@ msgid ""
 "category folder is hidden automatically, preventing visual clutter for "
 "unauthorized staff."
 msgstr ""
+"**Lege categorieën automatisch verbergen**: Als alle dashboards binnen "
+"een bovenliggende categoriegroep (bijvoorbeeld `Financiën`) zijn "
+"afgeschermd, wordt de volledige categoriemap automatisch verborgen. Zo "
+"blijft de zijbalk overzichtelijk voor medewerkers zonder toegang."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:36
 #: bf75654636c549238b010357a460adde
 msgid "3. Multi-Company Data Isolation (Layer 2)"
-msgstr ""
+msgstr "3. Gegevensscheiding tussen bedrijven (laag 2)"
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:38
 #: 09d9fa1b82cb40f1b548c7499bf4f322
@@ -118,6 +147,8 @@ msgid ""
 "In multi-company enterprise environments, corporate governance requires "
 "strict data segregation between separate legal operating entities:"
 msgstr ""
+"In omgevingen met meerdere bedrijven vereist goed bestuur een strikte "
+"scheiding van gegevens tussen afzonderlijke rechtspersonen:"
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:40
 #: f32178ba3e54490a89fc8b0df23dafce
@@ -125,6 +156,9 @@ msgid ""
 "**Explicit Dashboard Binding**: When creating a dashboard, administrators"
 " can link it to a specific company via the **Company** field."
 msgstr ""
+"**Expliciete bedrijfskoppeling**: Bij het aanmaken van een dashboard "
+"koppel je als beheerder het dashboard aan een specifiek bedrijf via het "
+"veld **Bedrijf**."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:41
 #: 67ffb29c66574c1fb6520e6ff6be2897
@@ -133,6 +167,9 @@ msgid ""
 "sidebar when the user has selected that specific company in the top-right"
 " company switcher."
 msgstr ""
+"**Actieve bedrijfscontext**: Het dashboard verschijnt alleen in de "
+"navigatiezijbalk wanneer je dat specifieke bedrijf hebt geselecteerd in "
+"de bedrijfswisselaar rechtsboven."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:42
 #: 7757dc4d5a9440339970df9e4d3a014b
@@ -142,11 +179,15 @@ msgid ""
 "inside the dashboard will dynamically filter records based on the user's "
 "currently active company selection."
 msgstr ""
+"**Algemene dashboards**: Laat je het veld Bedrijf leeg, dan is het "
+"dashboard beschikbaar voor alle bedrijven. De dataquery's in het "
+"dashboard filteren de records echter dynamisch op basis van het bedrijf "
+"dat je op dat moment hebt geselecteerd."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:46
 #: 69072fbd5cfd4b949725fdef55e6539a
 msgid "4. Row-Level Security and Record Rules (Layer 3)"
-msgstr ""
+msgstr "4. Beveiliging op rijniveau en recordregels (laag 3)"
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:48
 #: dca22001fd7648a8901a4dd89c277dc1
@@ -156,6 +197,11 @@ msgid ""
 "via service accounts with broad database read access, CURQ's spreadsheet "
 "and board engines execute queries through the active user's ORM session:"
 msgstr ""
+"Het belangrijkste onderdeel van de rapportagebeveiliging in CURQ is "
+"**overerving van recordregels**. In tegenstelling tot externe BI-tools "
+"die verbinding maken via een serviceaccount met brede leestoegang tot de "
+"database, voeren de spreadsheet- en boardengines van CURQ query's uit "
+"via de actieve ORM-sessie van de gebruiker:"
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:50
 #: d8248e8653344e1f955fd9db12e2be33
@@ -164,6 +210,9 @@ msgid ""
 "tables and record counts) pass through CURQ's core access control and "
 "security rule framework."
 msgstr ""
+"**Automatische beveiligingsovererving**: Alle dataformules (zoals "
+"draaitabellen en recordtellingen) lopen via de standaard toegangscontrole "
+"en beveiligingsregels van CURQ."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:51
 #: 21725f516ca642b9af50ac09c2aaadc5
@@ -173,6 +222,10 @@ msgid ""
 "displaying will automatically evaluate only their permitted records. They"
 " will not see colleagues' revenues or confidential enterprise accounts."
 msgstr ""
+"**Geen datalekken**: Als een regionale verkoper door recordregels alleen "
+"zijn eigen verkooporders mag zien, berekent een standaarddashboard "
+"automatisch alleen die toegestane records. Je ziet dus nooit de omzet "
+"van collega's of vertrouwelijke bedrijfsaccounts."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:52
 #: 6b86503d7dd344209cdae6f4cac86303
@@ -182,11 +235,16 @@ msgid ""
 "enforces identical security domains. The user cannot access records "
 "during drill-down that were hidden in the aggregate calculation."
 msgstr ""
+"**Consistente doorklikbeveiliging**: Klik je op een KPI-score of "
+"grafieksegment om door te klikken naar onderliggende transactielijsten, "
+"dan gelden in die lijstweergave precies dezelfde beveiligingsregels. Je "
+"krijgt bij het doorklikken geen toegang tot records die in de "
+"samenvatting verborgen waren."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:56
 #: baa892d7d9c54a3db757d1dd2e00ab2d
 msgid "5. Data Aggregation and Performance Optimization"
-msgstr ""
+msgstr "5. Data-aggregatie en prestatieoptimalisatie"
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:58
 #: 53ee19e0fd744bbf840afefdc1ccce3b
@@ -196,11 +254,15 @@ msgid ""
 " raw transactional tables can introduce severe database contention if not"
 " properly architected."
 msgstr ""
+"Grote bedrijfsdatabases verwerken dagelijks honderdduizenden transacties. "
+"Als je realtime analyserapporten rechtstreeks uit ruwe transactietabellen "
+"opbouwt, kan dat zonder goede architectuur voor zware belasting van de "
+"database zorgen."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:60
 #: 2059168444684077a0da306fa965ae69
 msgid "5.1 Read-Optimized SQL Aggregation"
-msgstr ""
+msgstr "5.1 Leesgeoptimaliseerde SQL-aggregatie"
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:61
 #: c503e6014ffa44498a734c47395138e6
@@ -208,6 +270,8 @@ msgid ""
 "CURQ's reporting framework bypasses row-by-row object loading in favor of"
 " database-native SQL grouping:"
 msgstr ""
+"Het rapportageframework van CURQ laadt objecten niet rij voor rij, maar "
+"gebruikt directe SQL-groepering in de database:"
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:62
 #: d6ad08a906264dedbc998787cc774a23
@@ -215,6 +279,8 @@ msgid ""
 "Queries leverage PostgreSQL `GROUP BY`, `SUM`, and `COUNT` operations "
 "directly at the database layer."
 msgstr ""
+"Query's gebruiken PostgreSQL-bewerkingen zoals `GROUP BY`, `SUM` en "
+"`COUNT` rechtstreeks op databaseniveau."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:63
 #: b551a9089c5f4b4682a58aaf00889609
@@ -223,16 +289,19 @@ msgid ""
 "into indexed SQL `WHERE` clauses prior to execution, ensuring queries "
 "scan only relevant index partitions."
 msgstr ""
+"Filterselecties (zoals datumbereiken of landcodes) worden vóór uitvoering "
+"omgezet in geïndexeerde SQL `WHERE`-clausules, zodat query's alleen "
+"relevante indexpartities scannen."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:65
 #: 66c85c001413418e95f13a6a13b79859
 msgid "5.2 Server-Side Calculation Caching"
-msgstr ""
+msgstr "5.2 Berekeningscaching op de server"
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:66
 #: f258d11631a04463af1f9b889722d1cd
 msgid "To maintain sub-second page loads across frequent dashboard visits:"
-msgstr ""
+msgstr "Om dashboards bij herhaald bezoek binnen een seconde te laden:"
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:67
 #: c1dddd828f7b4f398ef716d4e2adb56b
@@ -240,6 +309,8 @@ msgid ""
 "The spreadsheet dashboard engine maintains a server-side JSON cache of "
 "evaluated spreadsheet models."
 msgstr ""
+"Houdt de spreadsheet-dashboardengine een server-side JSON-cache bij van "
+"doorgerekende spreadsheetmodellen."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:68
 #: 6b27c0e3d20c4f88a015dbff1183a4a9
@@ -248,6 +319,10 @@ msgid ""
 "dashboard, the pre-computed cell grid is delivered from cache rather than"
 " re-executing dozens of raw SQL queries."
 msgstr ""
+"Wanneer meerdere gebruikers met dezelfde toegangsrechten een "
+"afdelingsdashboard openen, wordt het vooraf berekende celraster uit de "
+"cache geleverd in plaats van tientallen ruwe SQL-query's opnieuw uit te "
+"voeren."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:69
 #: 91767c691de5408799efdce6c93ff3fb
@@ -255,11 +330,14 @@ msgid ""
 "Cache invalidation occurs automatically when underlying transactions are "
 "confirmed or when a user applies non-default global filter parameters."
 msgstr ""
+"De cache wordt automatisch ongeldig gemaakt zodra onderliggende "
+"transacties worden bevestigd of wanneer je afwijkende algemene "
+"filterparameters toepast."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:71
 #: c295100dc11e416ab12e6720b267927a
 msgid "5.3 Drill-Down Action Domain Construction"
-msgstr ""
+msgstr "5.3 Domeinopbouw voor doorklikacties"
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:72
 #: 80b62d0db7794f96b83bd63f3f42fdc7
@@ -267,6 +345,8 @@ msgid ""
 "Rather than storing static record links, CURQ dynamically compiles search"
 " domains:"
 msgstr ""
+"In plaats van statische recordlinks op te slaan, stelt CURQ zoekdomeinen "
+"dynamisch samen:"
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:73
 #: 6ef916cc59144e98a676264a104fb38d
@@ -275,6 +355,9 @@ msgid ""
 "parameters, and the clicked chart series' specific categorical values "
 "into an optimized domain tuple."
 msgstr ""
+"Het systeem combineert het basisdomein van het dashboard, de algemene "
+"filterparameters en de specifieke categoriewaarden van de aangeklikte "
+"grafiekreeks in één geoptimaliseerd domein."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:74
 #: 681d1d9c879b419cba5a72a09c313861
@@ -283,11 +366,13 @@ msgid ""
 "This ensures that drill-downs are always 100% synchronized with the live "
 "database state at the precise second of interaction."
 msgstr ""
+"Zo zijn doorklikacties altijd 100% synchroon met de live databasestatus "
+"op het exacte moment dat je klikt."
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:78
 #: 5ef0d7f19f284f489a091e45411f432f
 msgid "Related Documentation"
-msgstr ""
+msgstr "Gerelateerde documentatie"
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:80
 #: 6850de37a7d34f8399890516c15bf287
@@ -295,6 +380,8 @@ msgid ""
 "[Configure Dashboard Groups and Access Rights](../task-guides/03"
 "-configure-dashboard-groups-and-access-rights.md)"
 msgstr ""
+"[Dashboardgroepen en toegangsrechten instellen](../task-guides/03"
+"-configure-dashboard-groups-and-access-rights.md)"
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:81
 #: f80f5bbde0954c64bbf5f2630c5065d5
@@ -302,6 +389,8 @@ msgid ""
 "[Dashboard Configuration and Group Specifications](../settings-and-"
 "fields/01-dashboard-configuration-and-group-specifications.md)"
 msgstr ""
+"[Dashboardconfiguratie en groepsspecificaties](../settings-and-fields/01"
+"-dashboard-configuration-and-group-specifications.md)"
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:82
 #: e527d42c68454d269b1be672ecbc62d3
@@ -309,6 +398,8 @@ msgid ""
 "[Dashboard Chart and Filter Definitions](../settings-and-fields/02"
 "-dashboard-chart-and-filter-definitions.md)"
 msgstr ""
+"[Grafiek- en filterdefinities voor dashboards](../settings-and-fields/02"
+"-dashboard-chart-and-filter-definitions.md)"
 
 #: ../../docs/Dashboards/core-concepts/02-understanding-dashboard-security-and-data-aggregation.md:83
 #: 21faccff7da94d97be65b23512eacf85
@@ -316,3 +407,5 @@ msgid ""
 "[Understanding Spreadsheet Dashboards vs. My Dashboard](./01"
 "-understanding-spreadsheet-dashboards-vs-my-dashboard.md)"
 msgstr ""
+"[Spreadsheetdashboards versus Mijn dashboard begrijpen](./01"
+"-understanding-spreadsheet-dashboards-vs-my-dashboard.md)"

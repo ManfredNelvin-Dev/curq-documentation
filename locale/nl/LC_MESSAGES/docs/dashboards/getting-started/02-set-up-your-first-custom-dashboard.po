@@ -23,7 +23,7 @@ msgstr ""
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:1
 #: 4bf7c4f55e5648b5bbdbc9bd3b396b75
 msgid "Set Up Your First Custom Dashboard"
-msgstr ""
+msgstr "Je eerste eigen dashboard instellen"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:3
 #: ef839ed5dfa943dd9f1a7a0bf0286d22
@@ -35,6 +35,12 @@ msgid ""
 "and pivot tables from across the entire business suite into a single, "
 "cohesive command center."
 msgstr ""
+"Waar standaarddashboards bedrijfsbrede afdelingsanalyses bieden, geeft "
+"**Mijn dashboard** elke CURQ-gebruiker een persoonlijke, volledig "
+"aanpasbare werkruimte. Op basis van het `board`-framework van CURQ "
+"verzamel je in Mijn dashboard persoonlijke lijsten, kanbankaarten, "
+"grafieken en draaitabellen uit alle apps in één overzichtelijk "
+"startscherm."
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:5
 #: 6089c21df74042b5b36ce4c6f17ff88c
@@ -43,11 +49,14 @@ msgid ""
 "CURQ to your personal dashboard, configure multi-column layouts, and "
 "organize responsive widgets to streamline your daily morning routine."
 msgstr ""
+"In deze handleiding leer je hoe je weergaven uit heel CURQ vastzet op je "
+"persoonlijke dashboard, kolomindelingen instelt en responsieve widgets "
+"ordent om je dagelijkse opstart te stroomlijnen."
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:18
 #: b66a7eb498e5468c9dd63705907b468b
 msgid "**Prerequisites**"
-msgstr ""
+msgstr "**Vereisten**"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:19
 #: b4ed0b2e3b9a490f853330e12c9116cb
@@ -55,21 +64,23 @@ msgid ""
 "Access to a standard CURQ instance with the **Dashboards** and **My "
 "Dashboard** modules installed."
 msgstr ""
+"Toegang tot een standaard CURQ-omgeving waarop de modules **Dashboards** "
+"en **Mijn dashboard** zijn geïnstalleerd."
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:20
 #: e8d3f34229854eaca72ebc8dcf3eefb9
 msgid "Standard user account permissions."
-msgstr ""
+msgstr "Standaard gebruikersrechten."
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:24
 #: e319dc7a7ab14c7e998ecf63dddad65e
 msgid "1. Build and Organize Your Custom Dashboard"
-msgstr ""
+msgstr "1. Je eigen dashboard opbouwen en indelen"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:26
 #: 4b79111b68d24a67a44a3b5861d040bc
 msgid "1.1 Open and Filter a Source View"
-msgstr ""
+msgstr "1.1 Een bronweergave openen en filteren"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:28
 #: 775f98aa6b454b7683a53dbfaf035176
@@ -78,11 +89,14 @@ msgid ""
 "Dashboard. Begin by navigating to a view that you check frequently "
 "throughout your workday:"
 msgstr ""
+"Je kunt vrijwel elke Lijst-, Kanban-, Grafiek- of Draaitabelweergave "
+"vastzetten op Mijn dashboard. Open eerst een weergave die je tijdens je "
+"werkdag vaak bekijkt:"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:30
 #: c8a90c6587d54feaa91999daccd0b2a0
 msgid "Open **Sales > Orders** (or **Sales > Quotations**)."
-msgstr ""
+msgstr "Open **Verkoop > Orders** (of **Verkoop > Offertes**)."
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:31
 #: 0670f7f57851460ca1f753b9fd646167
@@ -91,16 +105,20 @@ msgid ""
 "search bar to apply your desired filters and groupings *(such as "
 "filtering by **My Quotations** and grouping by **Customer**)*:"
 msgstr ""
+"Schakel over naar het gewenste weergavetype *(zoals de Kanbanweergave)* "
+"en gebruik de zoekbalk om de gewenste filters en groeperingen toe te "
+"passen *(filter bijvoorbeeld op **Mijn offertes** en groepeer op "
+"**Klant**)*:"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:33
 #: 9a16c6075ed4454ea853fd4ed5103cd4
 msgid "![Apply desired filters and grouping to the view](../media/007.png)"
-msgstr ""
+msgstr "![Gewenste filters en groepering toepassen op de weergave](../media/007.png)"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:33
 #: 35b9a337eb1a4092ac31fcfc4e77e6d5
 msgid "Apply desired filters and grouping to the view"
-msgstr ""
+msgstr "Gewenste filters en groepering toepassen op de weergave"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:35
 #: c4acffc6cc43415b8cdd6d4a06af4986
@@ -108,11 +126,13 @@ msgid ""
 "Make sure the displayed cards and filter criteria reflect exactly what "
 "you want to see on your dashboard."
 msgstr ""
+"Controleer of de getoonde kaarten en filtercriteria precies weergeven wat "
+"je op je dashboard wilt zien."
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:39
 #: c63bed13becb412a8e880872114e3697
 msgid "1.2 Pin the View to My Dashboard"
-msgstr ""
+msgstr "1.2 De weergave vastzetten op Mijn dashboard"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:41
 #: 6586d5f140cf427d8d7ef26f863b1f21
@@ -120,6 +140,8 @@ msgid ""
 "Once your view is filtered, pin it directly into your personal dashboard "
 "workspace:"
 msgstr ""
+"Zodra de weergave is gefilterd, zet je deze rechtstreeks vast in je "
+"persoonlijke dashboard:"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:43
 #: d61c0ae7c9874544a0fcb6b7ae8fd3d9
@@ -127,21 +149,25 @@ msgid ""
 "Click the **Actions / Settings gear icon** (`⚙`) located in the control "
 "bar next to the view title:"
 msgstr ""
+"Klik op het pictogram **Acties / Instellingen** (`⚙`) in de "
+"bedieningsbalk naast de titel van de weergave:"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:44
 #: 86e6f0cbe50a47a5b155a6fb8a6918fd
 msgid "Select **Dashboard** from the dropdown menu:"
-msgstr ""
+msgstr "Kies **Dashboard** in het dropdownmenu:"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:46
 #: 155fa8d55a44435b9825fab72334f2cf
 msgid "![Select Dashboard from the view settings gear icon](../media/008.png)"
 msgstr ""
+"![Dashboard selecteren via het instellingenpictogram van de "
+"weergave](../media/008.png)"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:46
 #: 4dbe3f9eef3f4148b1613ae5f858ac25
 msgid "Select Dashboard from the view settings gear icon"
-msgstr ""
+msgstr "Dashboard selecteren via het instellingenpictogram van de weergave"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:48
 #: 6bb4a0c467b84f52b404faa94f46f5e3
@@ -149,16 +175,18 @@ msgid ""
 "In the flyout menu under **Add to my dashboard**, enter or confirm the "
 "title for your new widget *(for example, `Quotations`)*:"
 msgstr ""
+"Vul in het uitklapmenu onder **Aan mijn dashboard toevoegen** de titel "
+"voor je nieuwe widget in of bevestig deze *(bijvoorbeeld `Offertes`)*:"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:50
 #: a5cf625b9c4643a190b44bd71af28277
 msgid "![Add view to My Dashboard](../media/009.png)"
-msgstr ""
+msgstr "![Weergave toevoegen aan Mijn dashboard](../media/009.png)"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:50
 #: 07cc2c908352463f950ca256a79c232d
 msgid "Add view to My Dashboard"
-msgstr ""
+msgstr "Weergave toevoegen aan Mijn dashboard"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:52
 #: 878f77359ed642c3b139cb3237069e7f
@@ -166,26 +194,28 @@ msgid ""
 "Click **Add**. CURQ registers the view query and attaches it to your "
 "dashboard profile."
 msgstr ""
+"Klik op **Toevoegen**. CURQ slaat de weergavequery op en voegt de widget "
+"toe aan jouw dashboardprofiel."
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:56
 #: 0c16276d8ac049f99a3406bb5e869073
 msgid "1.3 Access My Dashboard and Review Pinned Widgets"
-msgstr ""
+msgstr "1.3 Mijn dashboard openen en vastgezette widgets bekijken"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:58
 #: 44d42adcc02b4063887d98453dcb325c
 msgid "Now, view your new widget inside the centralized dashboard environment:"
-msgstr ""
+msgstr "Bekijk nu je nieuwe widget in je persoonlijke dashboardomgeving:"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:60
 #: d83d28d207144d28a343e06245b71ce0
 msgid "Open the **Dashboards** application from the main menu."
-msgstr ""
+msgstr "Open de app **Dashboards** via het hoofdmenu."
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:61
 #: 8dbcd76bdce94f90a5cb5f2da14ea945
 msgid "In the navigation bar, click **My Dashboard**."
-msgstr ""
+msgstr "Klik in de navigatiebalk op **Mijn dashboard**."
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:62
 #: 577b378bf5d944699893d1f4749f42de
@@ -193,16 +223,18 @@ msgid ""
 "Your newly pinned Kanban view appears immediately as an interactive "
 "widget:"
 msgstr ""
+"Je zojuist vastgezette kanbanweergave verschijnt direct als interactieve "
+"widget:"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:64
 #: 4d0953e1101841b5b338de5bba6ef98b
 msgid "![View pinned widgets in My Dashboard](../media/010.png)"
-msgstr ""
+msgstr "![Vastgezette widgets bekijken in Mijn dashboard](../media/010.png)"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:64
 #: 4c2241ffc1ae45159496d6b1d8841e1e
 msgid "View pinned widgets in My Dashboard"
-msgstr ""
+msgstr "Vastgezette widgets bekijken in Mijn dashboard"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:66
 #: 350f318929334a8b932770637dc6f0dc
@@ -210,36 +242,41 @@ msgid ""
 "Test clicking on any record card inside the widget. CURQ opens the full "
 "form view without navigating away permanently from your dashboard."
 msgstr ""
+"Klik ter controle op een recordkaart in de widget. CURQ opent de "
+"volledige formulierweergave zonder dat je je dashboard definitief "
+"verlaat."
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:70
 #: ed9dface6a5d429bb78a8bea6426559c
 msgid "1.4 Adjust the Column Layout"
-msgstr ""
+msgstr "1.4 De kolomindeling aanpassen"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:72
 #: 1252863670e7427eb02b9b322a9db368
 msgid "Customize the layout structure of My Dashboard to fit your display screen:"
-msgstr ""
+msgstr "Pas de indeling van Mijn dashboard aan op het formaat van je scherm:"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:74
 #: 9c2b37b4d67741228488be411e94810e
 msgid "In the top action bar of My Dashboard, click the **Change Layout** button:"
 msgstr ""
+"Klik in de bovenste actiebalk van Mijn dashboard op de knop **Opmaak "
+"wijzigen**:"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:76
 #: bc8af60a963d4519892e551f6f7c54ce
 msgid "![Select a column layout in My Dashboard](../media/011.png)"
-msgstr ""
+msgstr "![Een kolomindeling kiezen in Mijn dashboard](../media/011.png)"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:76
 #: 5ae419edffee4e6f8d13caeab59e6c42
 msgid "Select a column layout in My Dashboard"
-msgstr ""
+msgstr "Een kolomindeling kiezen in Mijn dashboard"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:78
 #: 4fc788b41de14032bd5ce9abaec49bf6
 msgid "Choose your preferred column arrangement:"
-msgstr ""
+msgstr "Kies de gewenste kolomverdeling:"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:79
 #: e9f1cf061edd4951a7158ac5598cf1ff
@@ -247,6 +284,8 @@ msgid ""
 "**1 Column**: Full-width display, ideal for wide data tables and detailed"
 " financial lists."
 msgstr ""
+"**1 kolom**: Weergave over de volledige breedte, ideaal voor brede "
+"datatabellen en uitgebreide financiële lijsten."
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:80
 #: dcae1829f17c4170a81787c946fec6a6
@@ -254,6 +293,8 @@ msgid ""
 "**2 Columns**: Balanced split layout, perfect for comparing daily "
 "priorities side-by-side."
 msgstr ""
+"**2 kolommen**: Gebalanceerde verdeling, ideaal om dagelijkse "
+"prioriteiten naast elkaar te vergelijken."
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:81
 #: d651a938a1644d1284fb4c8c79493f2b
@@ -261,21 +302,27 @@ msgid ""
 "**3 Columns**: Compact multi-column dashboard, suited for high-resolution"
 " monitors and operational monitoring."
 msgstr ""
+"**3 kolommen**: Compact dashboard met drie kolommen, geschikt voor grote "
+"schermen en operationele opvolging."
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:82
 #: 82bd8c2c310c4844b64dfa98388cce1b
 msgid "The workspace automatically shifts widgets into the selected column grid."
 msgstr ""
+"De werkruimte verdeelt de widgets automatisch over het gekozen "
+"kolomraster."
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:86
 #: 2d74b617ed2a4924934520cf452d9d33
 msgid "1.5 Reorder, Minimize, and Organize Widgets"
-msgstr ""
+msgstr "1.5 Widgets verplaatsen, minimaliseren en ordenen"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:88
 #: ecba5d9188324b3d9656d5e0fce1819e
 msgid "Tailor widget positioning and visibility to maintain a clean workspace:"
 msgstr ""
+"Pas de positie en zichtbaarheid van widgets aan om je werkruimte "
+"overzichtelijk te houden:"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:90
 #: 9349bafa987944c3b480660ea9b2e31c
@@ -284,6 +331,9 @@ msgid ""
 "to a different column or vertical position, and release to drop it in "
 "place."
 msgstr ""
+"**Widgets verplaatsen**: Klik op de titelbalk van een widget en houd de "
+"muisknop ingedrukt, sleep de widget naar een andere kolom of positie en "
+"laat los."
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:91
 #: 93e17fbd942c426789d7e0f583b7a72e
@@ -291,6 +341,8 @@ msgid ""
 "**Minimize Widgets**: Click the minus (`-`) icon in the top right of the "
 "widget header:"
 msgstr ""
+"**Widgets minimaliseren**: Klik rechtsboven in de kopbalk van een widget "
+"op het min-pictogram (`-`):"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:93
 #: 25f3dadea0eb481db7712dc00cbe221a
@@ -298,11 +350,13 @@ msgid ""
 "![Widget header controls showing minimize and close "
 "buttons](../media/012.png)"
 msgstr ""
+"![Knoppen in de widgetkopbalk met minimaliseren en "
+"sluiten](../media/012.png)"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:93
 #: b6b8bbb8533948e7852c86a8cade68a0
 msgid "Widget header controls showing minimize and close buttons"
-msgstr ""
+msgstr "Knoppen in de widgetkopbalk met minimaliseren en sluiten"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:95
 #: e71d00d157df419d8d991532a45a3ad9
@@ -310,16 +364,18 @@ msgid ""
 "The widget collapses into a compact bar, saving valuable vertical screen "
 "space while remaining instantly accessible:"
 msgstr ""
+"De widget klapt in tot een compacte balk, zodat je verticale schermruimte "
+"bespaart terwijl de widget direct toegankelijk blijft:"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:97
 #: 9292b8a8ac8343b1b224c9bcffd4cd0a
 msgid "![Minimized widget on My Dashboard](../media/013.png)"
-msgstr ""
+msgstr "![Geminimaliseerde widget op Mijn dashboard](../media/013.png)"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:97
 #: cc8cfdb6824b41ea989c8af97c0210d9
 msgid "Minimized widget on My Dashboard"
-msgstr ""
+msgstr "Geminimaliseerde widget op Mijn dashboard"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:99
 #: c7e478d260324d739b69c717be10800a
@@ -327,6 +383,8 @@ msgid ""
 "Click the expand (`+`) icon (**Maximize / Expand**) to reopen the widget "
 "when needed."
 msgstr ""
+"Klik op het plus-pictogram (`+`) (**Maximaliseren / Uitklappen**) om de "
+"widget weer te openen."
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:101
 #: e724cc8f9c084bb6aa4883bf358d68d6
@@ -338,11 +396,17 @@ msgid ""
 "and-fields/02-dashboard-chart-and-filter-definitions.md#3-my-dashboard-"
 "layout-and-action-parameters)."
 msgstr ""
+"Zie [**Indeling- en actieparameters van Mijn dashboard**](../settings-and-"
+"fields/02-dashboard-chart-and-filter-definitions.md#3-my-dashboard-"
+"layout-and-action-parameters) voor de volledige specificaties van "
+"**Indeling met 1 kolom**, **Indeling met 2 kolommen**, **Indeling met 3 "
+"kolommen**, **Slepen en neerzetten**, **Minimaliseren / Inklappen (`-`)**, "
+"**Maximaliseren / Uitklappen (`+`)** en **Sluiten / Verwijderen (`x`)**."
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:105
 #: 486af6466b1840e9a306d94aa341fa74
 msgid "Related Documentation"
-msgstr ""
+msgstr "Gerelateerde documentatie"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:107
 #: f5d19faadd8347f1a9747be44a346e0a
@@ -350,6 +414,8 @@ msgid ""
 "[Explore Standard Dashboards and KPIs](./01-explore-standard-dashboards-"
 "and-kpis.md)"
 msgstr ""
+"[Standaarddashboards en KPI's verkennen](./01-explore-standard-"
+"dashboards-and-kpis.md)"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:108
 #: 8d52de61a5654cb2afcb73176df8e080
@@ -357,6 +423,8 @@ msgid ""
 "[Create and Manage My Dashboard](../task-guides/02-create-and-manage-my-"
 "dashboard.md)"
 msgstr ""
+"[Mijn dashboard aanmaken en beheren](../task-guides/02-create-and-"
+"manage-my-dashboard.md)"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:109
 #: 3dc614727ce940618784569359467dd7
@@ -364,6 +432,8 @@ msgid ""
 "[Dashboard Configuration and Group Specifications](../settings-and-"
 "fields/01-dashboard-configuration-and-group-specifications.md)"
 msgstr ""
+"[Dashboardconfiguratie en groepsspecificaties](../settings-and-fields/01"
+"-dashboard-configuration-and-group-specifications.md)"
 
 #: ../../docs/Dashboards/getting-started/02-set-up-your-first-custom-dashboard.md:110
 #: bd3fe966b9d94d7a8e9653814f1946dc
@@ -371,3 +441,5 @@ msgid ""
 "[Understanding Spreadsheet Dashboards vs. My Dashboard](../core-"
 "concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md)"
 msgstr ""
+"[Spreadsheetdashboards versus Mijn dashboard begrijpen](../core-"
+"concepts/01-understanding-spreadsheet-dashboards-vs-my-dashboard.md)"

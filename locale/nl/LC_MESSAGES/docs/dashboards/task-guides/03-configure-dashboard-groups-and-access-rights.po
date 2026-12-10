@@ -23,7 +23,7 @@ msgstr ""
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:1
 #: 8898851e3d384a83bedc242e4db7b817
 msgid "Configure Dashboard Groups and Access Rights"
-msgstr ""
+msgstr "Dashboardgroepen en toegangsrechten configureren"
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:3
 #: f9223b3b9dfd4ddcbd463f9efe59d673
@@ -34,21 +34,28 @@ msgid ""
 "functional department, adjust category display sequences, assign granular"
 " access rights, and manage multi-company visibility."
 msgstr ""
+"Dashboardgroepen vormen de categorieën in de linkerzijbalk van de app "
+"**Dashboards**. Systeembeheerders gebruiken deze groepen om "
+"standaarddashboards per afdeling in te delen, de weergavevolgorde aan te"
+" passen, toegangsrechten toe te wijzen en de zichtbaarheid per bedrijf "
+"in te stellen."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:5
 #: 62f9e856bee7449bbf9f1379975d8a49
 msgid "**Prerequisites**"
-msgstr ""
+msgstr "**Vereisten**"
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:6
 #: 0e7f129806c74187ab141a71e18faac4
 msgid "Active user account with **Dashboards / Administrator** rights."
-msgstr ""
+msgstr "Een actief gebruikersaccount met **Dashboards / Beheerder**-rechten."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:7
 #: 68291ed4e7cb46bebbcb37a0ea675b35
 msgid "Underlying business application activity and reporting data available."
 msgstr ""
+"Beschikbare activiteit en rapportagegegevens in de onderliggende "
+"bedrijfsapps."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:9
 #: 63bd0448951b4152ad70f124ad8d1b2d
@@ -59,51 +66,66 @@ msgid ""
 "configuration by a user administrator with the assistance of an "
 "authorized CURQ advisor or consultant is advised."
 msgstr ""
+"**Waarschuwing (configuratieadvies):** Voor het wijzigen van "
+"dashboardgroepen en toegangsrechten heb je beheerdersrechten nodig. Een "
+"verkeerde instelling kan zorgen voor verstoringen of fouten in het "
+"gebruik. Laat de configuratie daarom uitvoeren door een "
+"gebruikersbeheerder, bij voorkeur met hulp van een erkende CURQ-adviseur "
+"of consultant."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:14
 #: 55eee181e23e47468fcbe2d5fabde47d
 msgid "1. Access the Dashboards Configuration Interface"
-msgstr ""
+msgstr "1. De configuratie van Dashboards openen"
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:16
 #: a8dcba8f75d94356aa5dbefb6f76ce8b
 msgid "To configure dashboard groups and manage associated spreadsheets:"
 msgstr ""
+"Volg deze stappen om dashboardgroepen in te stellen en gekoppelde "
+"spreadsheets te beheren:"
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:18
 #: 286a2e76b78d4d008ebc6b1c44379b20
 msgid "Open the **Dashboards** application from the main navigation menu."
-msgstr ""
+msgstr "Open de app **Dashboards** vanuit het hoofdmenu."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:19
 #: a39ecc79c96548648a05df494ada2a9e
 msgid "In the top navigation bar, click **Configuration**."
-msgstr ""
+msgstr "Klik in de bovenste menubalk op **Configuratie**."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:20
 #: a51756e5c6104858943d9b3d7b465223
 msgid "Select **Dashboards**:"
-msgstr ""
+msgstr "Selecteer **Dashboards**:"
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:22
 #: 938ca0d9d56a4ebcb79d5ae98657813d
 msgid ""
 "![Dashboards Configuration dropdown highlighting the Dashboards menu "
-"item](../media/023.png)"
+"item](../media/019.png)"
 msgstr ""
+"![Uitklapmenu Configuratie in Dashboards met het menu-item Dashboards "
+"uitgelicht](../media/019.png)"
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:22
 #: 584f39d365034e36aa4116c1d19f6df3
 msgid "Dashboards Configuration dropdown highlighting the Dashboards menu item"
 msgstr ""
+"Uitklapmenu Configuratie in Dashboards met het menu-item Dashboards "
+"uitgelicht"
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:24
 #: 5e614e8a2d474b2d8c54c72e8c420962
 msgid ""
 "The **Dashboards** list displays all active category groups *(such as "
 "Sales, Finance, Logistics, Services, and Human Resources)* showing each "
-"group's **Name**, **Sequence**, and attached **Spreadsheets**."
+"group's **Name**."
 msgstr ""
+"De lijst **Dashboards** toont alle actieve categoriegroepen *(zoals "
+"Verkoop, Boekhouding, Logistiek, Diensten en Personeelszaken)* met per "
+"groep de **Naam**."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:26
 #: 5fb9d61b357c4b1f8d481d74db751726
@@ -113,11 +135,15 @@ msgid ""
 "-dashboard-configuration-and-group-specifications.md#1-dashboard-group-"
 "configuration-fields)."
 msgstr ""
+"Bekijk voor alle velddefinities van dashboardgroepen "
+"[**Configuratievelden voor dashboardgroepen**](../settings-and-fields/01"
+"-dashboard-configuration-and-group-specifications.md#1-dashboard-group-"
+"configuration-fields)."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:30
 #: f9a5b2b7ab1540edb7bcbdc3c82c7333
 msgid "2. Reorder Groups in the Sidebar Navigation"
-msgstr ""
+msgstr "2. De volgorde van groepen in de zijbalk aanpassen"
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:32
 #: d2259ad343c54778902f6d939abdf412
@@ -125,6 +151,8 @@ msgid ""
 "The vertical sequence in the Dashboards list view directly dictates the "
 "display order of categories in the left navigation drawer:"
 msgstr ""
+"De verticale volgorde in de lijstweergave van Dashboards bepaalt direct "
+"de volgorde van de categorieën in de linkerzijbalk:"
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:34
 #: 5577ce303083453c9ac71973733a69df
@@ -132,28 +160,32 @@ msgid ""
 "In the **Dashboards > Configuration > Dashboards** list view, locate the "
 "drag handle (`⠿`) on the far left edge of each group row."
 msgstr ""
+"Zoek in de lijstweergave **Dashboards > Configuratie > Dashboards** de "
+"sleepgreep (`⠿`) helemaal links van elke groepsrij."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:35
 #: ebbaf71319ca4d79aeb9796d362333ec
 msgid "Click and hold the drag handle."
-msgstr ""
+msgstr "Klik op de sleepgreep en houd de muisknop ingedrukt."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:36
 #: 9f98e18cb2b74c93bdec8947f0332b52
 msgid "Drag the row vertically to the desired sequence position and release:"
-msgstr ""
+msgstr "Sleep de rij omhoog of omlaag naar de gewenste plek en laat los:"
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:38
 #: b51154fb167448e4804ad24202a28bce
 msgid ""
 "![Dashboards list view showing category groups and drag-and-drop "
-"handles](../media/024.png)"
+"handles](../media/020.png)"
 msgstr ""
+"![Lijstweergave van Dashboards met categoriegroepen en "
+"sleepgrepen](../media/020.png)"
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:38
 #: 488464de26df42eea7ce5e21492bc367
 msgid "Dashboards list view showing category groups and drag-and-drop handles"
-msgstr ""
+msgstr "Lijstweergave van Dashboards met categoriegroepen en sleepgrepen"
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:40
 #: 2e56d42cf91b46739fdef57683ad6bf1
@@ -161,11 +193,13 @@ msgid ""
 "The new display sequence saves automatically and updates the sidebar "
 "order across all user sessions."
 msgstr ""
+"De nieuwe volgorde wordt automatisch opgeslagen en geldt direct in de "
+"zijbalk voor alle gebruikers."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:44
 #: 2d0eb0ec75e54d178a7c4bb86f23dfd6
 msgid "3. Configure Spreadsheet Dashboards, Access Groups, and Publishing"
-msgstr ""
+msgstr "3. Spreadsheetdashboards, toegangsgroepen en publicatie instellen"
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:46
 #: c124e267fa91468b80c0ee3e192d0184
@@ -174,6 +208,9 @@ msgid ""
 "spreadsheet visibility, multi-company scoping, and user access "
 "permissions under the **Spreadsheets** tab:"
 msgstr ""
+"In elk groepsrecord beheren beheerders onder het tabblad **Spreadsheets**"
+" de zichtbaarheid per spreadsheet, de bedrijfsinstelling en de "
+"toegangsrechten:"
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:48
 #: 8aecc34aceaa449ea7c495f0d813ac76
@@ -181,18 +218,20 @@ msgid ""
 "Click a dashboard group row from **Dashboards > Configuration > "
 "Dashboards** to open its form."
 msgstr ""
+"Klik in **Dashboards > Configuratie > Dashboards** op een dashboardgroep"
+" om het formulier te openen."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:49
 #: 81674299854747f0b200ebe7d47bc37d
 msgid ""
 "Locate the **Spreadsheets** line items and configure the required "
 "attributes:"
-msgstr ""
+msgstr "Ga naar de regels onder **Spreadsheets** en stel de gewenste velden in:"
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:50
 #: 7ba804e4ec7749e5a934d4f7549debc6
 msgid "**Name**: Define the display title shown in the left navigation sidebar."
-msgstr ""
+msgstr "**Naam**: De weergavenaam die in de linkerzijbalk verschijnt."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:51
 #: 662922f0739c493f876af7a4b0682489
@@ -201,6 +240,10 @@ msgid ""
 "`Accounting / Officer`)* to restrict access. Leave blank only for non-"
 "sensitive organization-wide dashboards."
 msgstr ""
+"**Groep**: Wijs een beveiligingsgroep toe *(zoals `Verkoop / Beheerder`"
+" of `Boekhouding / Medewerker`)* om de toegang te beperken. Laat dit "
+"veld alleen leeg voor niet-gevoelige dashboards die voor de hele "
+"organisatie bedoeld zijn."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:52
 #: b3fa1eef94ec43c28de048e825858230
@@ -209,6 +252,9 @@ msgid ""
 "environments so the dashboard renders only when operating within that "
 "entity."
 msgstr ""
+"**Bedrijf**: Koppel een specifiek bedrijf in een omgeving met meerdere "
+"bedrijven, zodat het dashboard alleen verschijnt als je binnen dat "
+"bedrijf werkt."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:53
 #: f3c1f8cb8bc041a7b0fd0af083288ca3
@@ -216,6 +262,8 @@ msgid ""
 "**Is Published**: Check to make the dashboard visible in user workspaces,"
 " or uncheck to keep it hidden while editing."
 msgstr ""
+"**Is gepubliceerd**: Vink dit aan om het dashboard zichtbaar te maken "
+"voor gebruikers, of vink het uit zolang je het nog bewerkt."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:54
 #: ed6cd4813f1e4489bc09f4dc26502afc
@@ -223,6 +271,8 @@ msgid ""
 "**Active**: Toggle off to archive obsolete dashboards without deleting "
 "underlying data."
 msgstr ""
+"**Actief**: Schakel dit uit om verouderde dashboards te archiveren "
+"zonder onderliggende gegevens te verwijderen."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:55
 #: cc2d64e66e274a9895044f66760cffe1
@@ -230,6 +280,8 @@ msgid ""
 "**Data (Spreadsheet JSON)**: Underlying spreadsheet grid formulas, "
 "scorecards, and embedded queries."
 msgstr ""
+"**Gegevens (Spreadsheet-JSON)**: De onderliggende formules, scorecards "
+"en query's van het spreadsheet."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:56
 #: 897380b1686f49ec8e182d484aa25e3c
@@ -237,6 +289,8 @@ msgid ""
 "Click the cloud icon (or save) to commit your updated access groups and "
 "publishing controls."
 msgstr ""
+"Klik op het wolkpictogram (of op **Opslaan**) om je wijzigingen in "
+"toegangsgroepen en publicatie-instellingen vast te leggen."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:58
 #: 9f03b808b24d4967b93302191e6f227f
@@ -246,6 +300,10 @@ msgid ""
 "configuration-and-group-specifications.md#2-spreadsheet-dashboard-line-"
 "attributes)."
 msgstr ""
+"Bekijk voor een uitgebreide uitleg van de velden en publicatieopties "
+"[**Kenmerken van spreadsheetdashboardregels**](../settings-and-fields/01"
+"-dashboard-configuration-and-group-specifications.md#2-spreadsheet-"
+"dashboard-line-attributes)."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:62
 #: ae275f3d9b3c475c9c16e03055285055
@@ -254,11 +312,14 @@ msgid ""
 "administrative roles; grant view-only access to standard user groups to "
 "prevent accidental layout alteration."
 msgstr ""
+"**Tip (aanbevolen instellingen):** Beperk het beheer van "
+"dashboardgroepen tot beheerdersrollen. Geef standaardgebruikers alleen "
+"leesrechten, zodat de indeling niet per ongeluk wordt gewijzigd."
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:66
 #: 857e176459ce4097b0ac78f9265e0670
 msgid "Related Documentation"
-msgstr ""
+msgstr "Gerelateerde documentatie"
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:68
 #: 2a3ed02dd1ec465584bab9ea9fbda4e4
@@ -266,6 +327,8 @@ msgid ""
 "[Dashboard Configuration and Group Specifications](../settings-and-"
 "fields/01-dashboard-configuration-and-group-specifications.md)"
 msgstr ""
+"[Dashboardconfiguratie en groepsspecificaties](../settings-and-fields/01"
+"-dashboard-configuration-and-group-specifications.md)"
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:69
 #: 3b9baa97a11145729c62c60d18f90049
@@ -273,6 +336,8 @@ msgid ""
 "[Understanding Dashboard Security and Data Aggregation](../core-"
 "concepts/02-understanding-dashboard-security-and-data-aggregation.md)"
 msgstr ""
+"[Inzicht in dashboardbeveiliging en gegevensaggregatie](../core-"
+"concepts/02-understanding-dashboard-security-and-data-aggregation.md)"
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:70
 #: d1a27341f892433b86786ef0de7111e7
@@ -280,6 +345,8 @@ msgid ""
 "[Navigate and Filter Standard Dashboards](./01-navigate-and-filter-"
 "standard-dashboards.md)"
 msgstr ""
+"[Standaarddashboards verkennen en filteren](./01-navigate-and-filter-"
+"standard-dashboards.md)"
 
 #: ../../docs/Dashboards/task-guides/03-configure-dashboard-groups-and-access-rights.md:71
 #: 302be9f75514466caacb7f87d7e026ae
@@ -287,3 +354,5 @@ msgid ""
 "[Dashboard Chart and Filter Definitions](../settings-and-fields/02"
 "-dashboard-chart-and-filter-definitions.md)"
 msgstr ""
+"[Definities van dashboardgrafieken en filters](../settings-and-fields/02"
+"-dashboard-chart-and-filter-definitions.md)"

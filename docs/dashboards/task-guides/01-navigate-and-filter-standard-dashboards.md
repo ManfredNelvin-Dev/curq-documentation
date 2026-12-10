@@ -55,43 +55,27 @@ Top performer cards isolate high-impact items driving business outcomes:
 * **Best Seller**: Ranks top products by volume or gross revenue.
 * **Best Category**: Highlights top-performing product categories.
 
-### 2.3 Qualitative Gauges and Ratings
-Gauge widgets display scores along a defined radial scale to illustrate benchmark health at a glance *(such as customer satisfaction ratings out of 5 stars)*:
+### 2.3 Plotted Timelines: Area Charts
+Area charts emphasize volume under the curve for cumulative measures *(such as monthly invoiced revenue)*:
 
-![Gauge chart KPI card showing Average Rating](../media/016.png)
+![Area chart showing monthly invoiced revenue trajectory](../media/016.png)
 
-### 2.4 Plotted Timelines: Line and Area Charts
-Timelines visualize historical trends, trajectory pacing, and seasonality:
-
-* **Line Charts**: Track periodic counts or milestones over time *(such as orders per month)*:
-
-  ![Line chart showing orders across months](../media/017.png)
-
-* **Area Charts**: Emphasize volume under the curve for cumulative measures *(such as monthly invoiced revenue)*:
-
-  ![Area chart showing monthly invoiced revenue trajectory](../media/018.png)
-
-### 2.5 Categorical Comparisons: Bar and Column Charts
+### 2.4 Categorical Comparisons: Bar and Column Charts
 Bar charts compare distinct entities or categories side-by-side:
 
-![Bar chart showing Best Sellers by Revenue](../media/019.png)
+![Bar chart showing Best Sellers by Revenue](../media/003.png)
 
 * Identifies top-performing sales reps, product families, or regional branches.
 
-### 2.6 Component Breakdowns: Stacked Bar Charts
+### 2.5 Component Breakdowns: Stacked Bar Charts
 Stacked charts divide a single aggregate bar into component segments, illustrating both the overall total and each constituent element *(such as monthly expenses broken into mileage, meals, and general operating costs)*:
 
-![Stacked bar chart showing Expenses Analysis by category](../media/020.png)
+![Stacked bar chart showing Expenses Analysis by category](../media/017.png)
 
-### 2.7 Dual-Metric Relationships: Combo Charts
-Combo charts plot two metrics sharing a common horizontal axis but utilizing different scales—such as total revenue plotted as vertical bars and average revenue per order plotted as an overlay line:
-
-![Combo chart displaying hourly revenue bars with average per order line](../media/021.png)
-
-### 2.8 Proportional Share: Pie / Donut Charts
+### 2.6 Proportional Share: Pie / Donut Charts
 **Pie / Donut Chart** widgets illustrate how a 100% total distributes across defined operational stages or categories *(such as project tasks divided across In Progress, Blocked, Review, and Done)*:
 
-![Pie chart showing distribution of Tasks by State](../media/022.png)
+![Pie chart showing distribution of Tasks by State](../media/018.png)
 
 > For full configuration attributes across all chart formats (**Scorecard**, **Column Chart**, **Bar Chart**, **Stacked Bar Chart**, **Line Chart**, **Area Chart**, **Combo Chart**, **Pie / Donut Chart**, and **Gauge / Rating**), see [**Chart and Metric Types Catalog**](../settings-and-fields/02-dashboard-chart-and-filter-definitions.md#1-chart-and-metric-types-catalog).
 
